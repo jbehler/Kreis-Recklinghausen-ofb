@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""Erzeugt aus verknuepfungen_manuell.csv (Spalte Begruendung) Texte für WikiTree-Biografien.
+python3 begruendung.py  -> wikitree_begruendungen.txt
+[[ID]] im Text wird zu einem <ref> mit Quellenangabe und Digitalisat-Link (Matricula bzw. DFG-Viewer/LAV NRW)."""
+import csv, os, re, sys
+D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
+import sta
+L = lambda f: list(csv.DictReader(open(os.path.join(D, f), encoding="utf-8-sig"), delimiter=";"))
+Q = {}
+for t in L("taufen.csv"): t["_art"] = "T"; Q[t["ID"]] = t
+for h in L("heiraten.csv"): h["_art"] = "H"; Q[h["ID"]] = h
+for s in L("sterbefaelle.csv"): s["_art"] = "S"; Q[s["ID"]] = s
+for h in sta.heiraten(): h["_art"] = "H"; Q[h["ID"]] = h
+for s in sta.tode(): s["_art"] = "S"; Q[s["ID"]] = s
+MON = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
+def dat(iso):
+    m = re.match(r"(\d{4})-(\d{2})-(\d{2})", iso or "")
+    return f"{int(m[3])}. {MON[int(m[2])-1]} {m[1]}" if m else (iso or "")
+def inhalt(r):
+    a = r["_art"]
+    if a == "T":
+        return f"Taufe {r['Kind_Vorname']}, {dat(r['Datum_ISO'])}, Eltern {r['Vater_Vorname']} {r['Vater_Nachname']} und {r['Mutter_Vorname']} {r['Mutter_Nachname']}"
+    if a == "H":
+        return f"Heirat {r['Br_VN']} {r['Br_NN']} und {r['Braut_VN']} {r['Braut_NN']}, {dat(r['Datum_ISO'])}"
+    return f"Sterbefall {r['VN']} {r['NN']}, {dat(r.get('Datum_Tod') or r.get('Datum_Begraebnis'))}"
+def zitat(i):
+    r = Q[i]
+    if r.get("STA"):
+        band = r["Signatur"].split("_")[-1]; art = "Sterberegister" if r["Signatur"].startswith("STA_S") else "Heiratsregister"
+        jahr = (r.get("Datum_ISO") or r.get("Datum_Tod") or "")[:4]
+        return (f"Standesamt Waltrop, {art} {jahr} Nr. {r['Nr']} (Nebenregister), Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 9/13 Nr. {band}: "
+                f"{inhalt(r)}. Digitalisat: [{r['Link']} DFG-Viewer, Bild {sta.bildnr(r['Bild'])}] (CC BY-SA 4.0)")
+    bild = r.get("Matricula_Bild") or r.get("Bild")
+    return (f"Katholische Kirchengemeinde St. Maria Magdalena Horneburg, Kirchenbuch {r['Signatur']}, S. {r['KB_Seite']}: {inhalt(r)}. "
+            f"Digitalisat: [{r['Link']} Matricula, Bild {int(bild)}]")
+def wikitext(txt):
+    gesehen = set()
+    def ref(m):
+        i = m.group(1)
+        if i in gesehen: return f'<ref name="{i}" />'
+        gesehen.add(i); return f'<ref name="{i}">{zitat(i)}</ref>'
+    return re.sub(r"\s*\[\[([^\]]+)\]\]", ref, txt)
+bloecke, fertig = [], set()
+for r in L("verknuepfungen_manuell.csv"):
+    b = (r.get("Begruendung") or "").strip()
+    if not b or (r.get("Person"), b) in fertig: continue
+    fertig.add((r.get("Person"), b))
+    bloecke.append("\n".join(["=" * 78, f"Profil: {r.get('Person')}", "-" * 78,
+                              "=== Identifizierung ===", wikitext(b), "", "(Quellenliste: <references /> unter == Quellen ==)", ""]))
+out = os.path.join(D, "wikitree_begruendungen.txt")
+open(out, "w", encoding="utf-8").write("WikiTree – Begründungen der Personen-Identifizierung (OFB Horneburg)\n"
+    "Abschnitt '=== Identifizierung ===' in die Biografie kopieren (vor == Quellen ==).\n\n" + "\n".join(bloecke))
+print(len(bloecke), "Begründungen ->", out)

@@ -1,0 +1,68 @@
+# AGENTS.md – Arbeitsanweisung für KI-Modelle und Helfer
+
+Dieses Repository enthält Ortsfamilienbücher (OFB) für Orte im Kreis Recklinghausen, aufgebaut aus Kirchenbüchern (Matricula) und Standesamtsregistern (Landesarchiv NRW). Projektleitung: Jörg Behler (WikiTree: Behler-24). Sprache aller Dateien und Antworten: Deutsch.
+
+Lies diese Datei vollständig, bevor du etwas änderst.
+
+## Grundregeln (immer gültig)
+1. **Nie raten.** Unsicheres beim Lesen direkt am Wort mit `?` markieren (`Schmidt?`), Unleserliches als `?`, betroffene Felder in der Spalte `Unsicher` nennen.
+2. **Quellengetreu.** Namen nicht normalisieren, keine Schreibweisen „verbessern“. Normalisierung passiert nur in Auswertungsskripten.
+3. **Jede Identifizierung braucht eine Begründung mit Quellenverweis.** Manuelle Entscheidungen stehen in `horneburg/verknuepfungen_manuell.csv` mit Begründungstext; Verweise als `[[ID]]` (z. B. `[[KB004-017-05]]`). Daraus entsteht Biografietext für WikiTree.
+4. **Eindeutiges wird automatisch verknüpft, alles andere ist ein Vorschlag** für Jörg (J/N). Johann, Maria und Anna sind häufig nur Taufnamen-Zusätze; hat nur ein Kandidat den vollen Namen bzw. Rufnamen, gilt das als eindeutig.
+5. **Originalbilder zeigen.** Bei jeder Rückfrage an Jörg den Bildausschnitt bzw. Matricula-/DFG-Link angeben (Spalten `Link`, `Ausschnitt`).
+6. **Nichts löschen, was manuell entschieden wurde.** Zeilen mit `J`, `N` oder `VERBOTEN` in `verknuepfungen_manuell.csv` bleiben erhalten.
+7. **Kleine Arbeitspakete nacheinander** (2–3 Bilder je Paket), Fortschritt nach jedem Bild sichern (siehe unten). Nicht stark parallelisieren.
+8. **Ausgeschlossen:** KB014 Horneburg (Aldekerk). Nur katholische Bücher. Horneburg: Sterbefälle bis 1938, Standesamts-Heiraten 1874–1899.
+9. Bei Software-Updates immer Doku und Release Notes (Breaking Changes) prüfen; wenn nicht auffindbar: nachfragen.
+
+## Lizenzen der Quellen
+- Matricula (Bistumsarchiv Münster): Bilder **CC BY-NC-ND** – Bilder nicht ins Repository, nur Links.
+- Landesarchiv NRW / DFG-Viewer: **CC BY-SA 4.0**.
+- Deutsches Zeitungsportal (DDB): Hinweis „Powered by Deutsche Digitale Bibliothek“, Lizenz je Ausgabe prüfen.
+Scans werden deshalb **nicht** eingecheckt; sie lassen sich mit den Download-Skripten neu laden (die `index.csv` je Buch enthält alle Bild-URLs).
+
+## Aufbau
+```
+horneburg/                 OFB Horneburg (St. Maria Magdalena) – vollständig erfasst
+  taufen.csv, heiraten.csv, sterbefaelle.csv     Kirchenbücher (Matricula), eine Zeile je Eintrag
+  standesamt_heiraten.csv, standesamt_sterbefaelle.csv   Standesamt Waltrop (LAV NRW P 9/13), nur Horneburg
+  verknuepfungen_manuell.csv   Jörgs Entscheidungen (J/N/VERBOTEN) mit Begründung  ← wichtigste Handarbeit
+  verknuepfungen_auto.csv, verknuepfung_vorschlaege.csv   erzeugt von ofb_link.py
+  ofb_personen.csv, ofb_familien.csv, horneburg_ofb.ged   Ergebnis (erzeugt)
+  ofb_unstimmigkeiten.csv, ofb_konflikte.csv              Prüfergebnis (erzeugt, Ziel: leer)
+  wikitree_*.csv/.txt          WikiTree-Abgleich und Begründungstexte
+  zeitung/                     Ergebnisse der Zeitungssuche (DDB)
+  agenten/                     Transkriptions-Anleitungen und Rohdateien der Agenten
+  scans/<Buch>/index.csv       Bildliste mit Matricula-/LAV-URLs (Bilder selbst nicht im Repo)
+datteln/                   Taufen Datteln St. Amandus (in Arbeit), eigener Bestand
+  taufen_datteln.csv           zusammengeführt aus agenten/*.txt (datteln2csv.py)
+  agenten/ANLEITUNG_TAB.md     Transkriptionsanleitung (verbindlich)
+  agenten/fortschritt.txt      erledigte Bilder, je Zeile „<Buch> <Bild> fertig“
+  status.py                    zeigt Stand und nächstes offenes Paket
+```
+
+## Arbeitsabläufe
+**Transkription Datteln (Taufen)**
+1. `python3 datteln/status.py` → nächstes offenes Paket (Reihenfolge KB028, KB024, KB022, KB019, KB016, …).
+2. Scans laden, falls nicht vorhanden: `PFARREI=datteln-st-amandus python3 horneburg/matricula_dl.py KB024 datteln/scans`
+3. Nach `datteln/agenten/ANLEITUNG_TAB.md` 2–3 Bilder erfassen → `datteln/agenten/<Buch>_<von>-<bis>.txt`, nach jedem Bild Zeile in `fortschritt.txt`.
+4. `python3 datteln/datteln2csv.py` prüft Feldanzahl/doppelte IDs und schreibt `taufen_datteln.csv`. Kontrolle: laufende Nummern je Jahrgang lückenlos (siehe Jahresabschlüsse in `*_sonstiges`).
+
+**Verknüpfung Horneburg** (im Ordner `horneburg/`)
+1. `python3 ofb_link.py` (erzeugt Personen, Familien, GEDCOM, Vorschläge)
+2. `python3 pruefe.py` → muss `0 -> ofb_unstimmigkeiten.csv` melden
+3. Vorschläge ansehen: `python3 vorschlag.py next`; Entscheidungen speichern mit `entscheidung_add.py` (immer mit Begründung)
+4. `python3 begruendung.py` → `wikitree_begruendungen.txt`
+Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Prüfung).
+
+## Stand (Dezember 2026)
+- Horneburg: Kirchenbücher und Standesamt erfasst und verknüpft; ca. 8.480 Personen, 2.178 Familien, Prüfung 0 Unstimmigkeiten.
+- Offene Entscheidungen für Jörg: Wesener (Tod 1852 = Ehemann Füsting; Taufe 1771), Pühs/Püks gleiche Familie, Werner Bencke 1795; ca. 360 Heirat→Taufe- und 290 Tod→Person-Vorschläge.
+- Datteln Taufen: KB028 (1878–1897) fertig, 2.411 Taufen, Nummern lückenlos. KB024 (1854–1877) Bilder 1–132 fertig, weiter ab Bild 133. Danach KB022, KB019, KB016 …
+- Bekannte Leseunsicherheiten Datteln: Stand „Weber?“ (evtl. Maler) und „Höfner?“ (evtl. Kötter) einheitlich markiert, später gesammelt prüfen; Namensvarianten (Pflips/Philips, Joemann/Jömann, S/L/T-Anfangsbuchstaben).
+- Test lokaler Modelle (Open WebUI, „Inkling 2 Mini“) für Kurrent-Rohlesung läuft separat; Referenz: 30 geprüfte Zeilen aus KB028.
+
+## Hinweise für Modelle mit wenig Kontext
+- Arbeite immer nur an einem Paket. Lies `fortschritt.txt`, nicht alle Rohdateien.
+- Große Dateien (`dubletten_vorschlaege.csv`, `vorkommen.csv`, GEDCOM) nicht komplett lesen, sondern gezielt filtern.
+- Ändere `ofb_link.py` nur mit anschließendem `pruefe.py`-Lauf und vergleiche `verknuepfungen_auto.csv` vorher/nachher.

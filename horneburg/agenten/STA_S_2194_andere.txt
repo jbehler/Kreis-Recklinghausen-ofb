@@ -1,0 +1,276 @@
+1|005|1914-10-24|Franz Nierhoff|24 Jahre|Waltrop (gefallen bei Ostende)
+2|006|1915-01-02|Anna Schmidt geb. Faust|70 Jahre|Bauerschaft Leveringhausen
+3|007|1915-01-04|Joseph Stricker|44 Jahre|Waltrop
+4|008|1915-01-06?|Leo Averberg|1 Jahr|Waltrop
+5|009|1915-01-09|Friedrich August Döbler|10 Wochen|Waltrop
+6|010|1915-01-10|Emilie Toupal|2 Wochen|Brockenscheidt 76
+7|011|1915-01-11|Paula Hölscher|4 Monate|Waltrop
+8|012|1914-11-29|Theodor Koch|32 Jahre|Bauerschaft Leveringhausen 6 (Kriegssterbefall)
+9|013|1915-01-22|Franz Möker|56 Jahre|Leveringhausen 28/1
+10|014|1915-01-23|Maria Bönner|3 Monate|Waltrop
+11|015|1915-01-23|Franz Stephan? Ernst|4 Monate|Lippe 27c
+12|016|1915-01-30|Hedwig Paula Böllhauve|5 Jahre|Waltrop
+14|018|1915-02-06|Ewald August Pieper|1 Jahr|Waltrop
+15|019|1915-02-02|Anton Horstmann|24 Jahre|Lippe 30 (gest. Berlin)
+16|020|1914-09-24|Franz Kroll|22 Jahre|Waltrop (gefallen Frankreich)
+17|021|1914-09-23|Robert Stenzel|23 Jahre|Waltrop (gefallen bei Verry)
+18|022|1915-02-17|Joseph Stephan Kupieper|10 Tage|Oberwiese 38
+19|023|1915-02-17|Wilhelm Bernhard Branckmann|4 Stunden|Waltrop
+20|024|1915-02-17|Wilhelm Kautenberg|54 Jahre|Waltrop
+21|025|1915-02-18|Hermann Westhoff|4 Jahre|Bauerschaft Leveringhausen 20
+22|026|1915-02-20|Margareta Maria Graë|2 Jahre|Elmenhorst 1
+23|027|1915-02-20|Arnold Wickenkamp|62 Jahre|Waltrop
+24|028|1915-02-20|Angela Kusemann|4 Stunden|Bauerschaft Oberwiese 32
+25|029|1915-02-22|Wilhelm Overthun|81 Jahre|Waltrop
+26|030|1915-02-23|Johann Hordenkamp gen. Schäfer|78 Jahre|Oberwiese
+27|031|1914-09-09|Theodor Wesselbaum|21 Jahre|Bauerschaft Oberwiese 37 (Kriegssterbefall)
+28|032|1915-02-26|Bernhardine Predeck geb. Velmerig|27 Jahre|Waltrop
+29|033|1915-02-26|Frieda Brunne|16 Tage|Waltrop
+30|034|1915-02-21|Anna Maria Engelhardt geb. Simon|64 Jahre|Lippe 21
+31|035|1915-02-27|Wilhelm Feugmann|4 Jahre|Waltrop
+32|036|1915-03-02|totgeb. Mädchen Scheidle|tot geboren|Lippe
+33|037|1915-03-03|Maria Sibylla Hölscher geb. Trappe|75 Jahre|Waltrop
+34|038|1915-03-05|Pauline Wickenkamp geb. Weisener|73 Jahre|Waltrop
+35|039|1914-08-20|Anton Hülsmann|23 Jahre|Waltrop (gefallen bei Saarburg)
+36|040|1915-03-05|Franz Erve|1/2 Stunde|Waltrop
+37|041|1915-03-08|Johannes Jakob|37 Jahre|Waltrop
+38|042|1915-03-08|Johannes Sander|53 Jahre|Bauerschaft Elmenhorst 9/1
+39|043|1914-09-07|Gustav Buk|24 Jahre|Waltrop (gefallen bei St. André)
+40|044|1915-03-12|Wilhelm Reinermann|72 Jahre|Lippe 16
+41|045|1915-03-15|Eduard Beckmann|70 Jahre|Waltrop
+42|046|1915-03-13|Anna Lamkowski geb. Dzaeck|33 Jahre|Waltrop
+43|047|1915-03-21|totgeb. Knabe Overwien|tot geboren|Waltrop
+44|048|1914-09-14|Wilhelm Klems|30 Jahre|Bauerschaft Holthausen (gefallen)
+45|049|1914-09-28|Heinrich Uhlenbrock|26 Jahre|Waltrop (gefallen bei Verry)
+46|050|1914-09-14|Christian Gottfried Meyer|29 Jahre|Waltrop (gefallen)
+48|052|1914-12-19|Otto Haase|32 Jahre|Waltrop (Lazarett Merles)
+49|053|1914-10-26|Joseph Mayer|31 Jahre|Waltrop (gefallen bei Nieuve Chapelle; Eintrag lt. Abschlussvermerk auf gerichtl. Anordnung gelöscht)
+50|054|1914-11-30|Johann Schäfer|22 Jahre|Bauerschaft Oberwiese 9 (gefallen)
+51|055|1914-12-14|August Dworak|30 Jahre|Bauerschaft Oberwiese 33 (gefallen bei Lille)
+52|056|1914-11-09|August Kelch|34 Jahre|Bauerschaft Elmenhorst 42 (gefallen)
+53|057|1914-10-19|Friedrich Narbuth|32 Jahre|Waltrop (gefallen bei Cortemark)
+54|058|1914-10-22|Friedrich Henrich|32 Jahre|Waltrop (gefallen bei Bixschoote)
+55|059|1914-11-12|Anton Schrader|34 Jahre|Bauerschaft Leveringhausen 5 (gefallen bei Merken)
+56|060|1915-03-25|totgeb. Mädchen Bräucker|tot geboren|Holthausen
+57|061|1915-03-27|Josephine Rottmann geb. Windmüller|32 Jahre|Waltrop
+58|062|1914-10-23|Norbert Kantorski|33 Jahre|Waltrop (gefallen bei Bixschoote)
+59|063|1914-11-05|Karl Hottenrott|33 Jahre|Bauerschaft Oberwiese 70 (gefallen bei Merken)
+60|064|1915-03-29|Franziska Krampe geb. Schöpper|37 Jahre|Bauerschaft Altenbork, Gem. Bork
+62|066|1914-11-11|Hermann Pulwitt|33 Jahre|Bauerschaft Oberwiese 33 (gefallen)
+63|067|1915-04-01|Gertrud Paßmann geb. Lenz|71 Jahre|Lippe
+64|068|1915-04-01|Friedrich Weischenberg|25 Jahre|Brambauer
+65|069|1915-04-05|Ehefrau Maria Wickinghoff geb. Budde? (Anzeigender Ehemann Theodor Hermann W.)|62 Jahre|Holthausen 28
+66|070|1914-10-27|Heinrich Reinermann|30 Jahre|Waltrop, Brockenscheidt 6 (gefallen bei Cerny)
+67|071|1915-04-06|Sophie Soddemann|3 Jahre|Brockenscheidt 47
+68|072|1915-04-07|Gertrud Küper|8 Monate|Waltrop
+69|073|1915-01-21|Bernhard Heinrich Munsch|20 Jahre|Waltrop (gefallen vor Perthes)
+70|074|1915-04-08|Anna Dirks|49 Jahre|Waltrop
+71|075|1915-04-06|Thomas Schreiber|53 Jahre|Waltrop (Bergwerk)
+72|076|1915-04-11|Theodora Goebel geb. Lehmkühler|65 Jahre|Leveringhausen 30
+73|077|1915-04-12|Maria Diekhöfer gen. Löer|48 Jahre|Bauerschaft Brockenscheidt
+75|079|1915-04-13|Joseph Heinrich Runge|9 Tage|Waltrop
+76|080|1915-04-13|Maria Maczkowski|1 Jahr|Waltrop
+77|081|1914-12-22|Theodor Pieper|33 Jahre|Waltrop, Leveringhausen 77 (gefallen bei Rawka, Russland)
+78|082|1914-12-05/15|Ferdinand Hülsmann|28 Jahre|Waltrop (gefallen bei Rzegocina)
+79|083|1915-04-17|Klara Anna van Remmen|4 Jahre|Waltrop
+80|084|1915-04-19|Heinrich Nierhoff gen. Kolmann|82 Jahre|Holthausen 2
+81|085|1915-04-23|Maria Posedel geb. Lang|72 Jahre|Brockenscheidt 46
+82|086|1915-02-22|Heinrich Kökmann|23 Jahre|Waltrop (Feldlazarett)
+83|087|1915-03-23|Karl Flöring|21 Jahre|Waltrop (Festungslazarett Köln)
+84|088|1914-11-12|Friedrich Nierhoff|34 Jahre|Waltrop (gefallen bei Merkem)
+85|089|1915-02-20|Stephan Hernes|24 Jahre|Waltrop (gefallen bei Combres)
+86|090|1915-02-20|Adolf Gustav Hartmann|27 Jahre|Waltrop (gefallen bei Combres)
+87|091|1915-04-28|Heinrich Linn|12 Jahre|Waltrop
+88|092|1915-04-28|Anna Feugmann|11 Jahre|Waltrop
+89|093|1915-04-28|Rosa Gottschalk geb. Bernsdorf|31 Jahre|Waltrop
+90|094|1915-02-20|Wilhelm Bernhard Frenking|25 Jahre|Bauerschaft Leveringhausen 10 (gefallen bei Combres)
+91|095|1915-04-2?|unbekannter Mann (Leiche im Dortmund-Ems-Kanal)|28-34 Jahre|Fundort Bauerschaft Oberwiese (Eintrag als Randtext, Formular gestrichen)
+92|096|1915-04-26|Karl Friedrich Breimann|31 Jahre|Bauerschaft Altenbork, Gem. Bork
+93|097|1915-04-30|Heinrich Sieger|7 Monate|Waltrop
+94|098|1915-04-30|Johann Heinrich Wienand|3 Monate|Waltrop
+95|099|1915-05-03|Johann Bernhard Overwien|56 Jahre|Waltrop
+96|100|1914-09-14|Fridolin Tillmann|26 Jahre|Bauerschaft Elmenhorst 38 (gefallen)
+97|101|1915-05-08|Anna Franziska Klems geb. Kibbrock|25 Jahre|Holthausen 5
+98|102|1915-05-09|Anton Horstmann|63 Jahre|Waltrop (Randvermerk mit Stempel vorhanden)
+99|103|1915-05-11|Anna Henriette Lohmann|2 Jahre|Holthausen 35
+100|104|1915-05-12|Anna Maria Hülsmann geb. Ahswerus|74 Jahre|Waltrop
+101|105|1915-05-12|Emil Buxel|1 Jahr|Leveringhausen 85
+102|106|1915-05-15|Walter Erich Hedtrich|9 Monate|Brockenscheidt 81
+103|107|1915-05-11|Karl August Hibbeln|34 Jahre|Waltrop (gefallen, Priesterwald)
+105|109|1915-02-12|Stanislaus Baranowski|20 Jahre|Waltrop (gefallen)
+106|110|1915-05-20|Hilde Hülsmann|5 Monate|Waltrop
+107|111|1915-05-21|Johannes Lampferhoff|1/2 Stunde|Waltrop
+108|112|1915-05-09|Johann Wilhelm Rüker?|35 Jahre|Waltrop (Feldlazarett Pagny)
+110|114|1915-05-23|Heinrich Pohl|71 Jahre|Waltrop
+111|115|1915-05-26|Stanislaus Kwasniewski|9 Jahre|Waltrop
+112|116|1915-01-20|Bernhard Heinrich Averberg|32 Jahre|Waltrop (Knappschaftskrankenhaus Recklinghausen)
+113|117|1915-04-28|Franz Grobelny|24 Jahre|Bauerschaft Elmenhorst 45 (gefallen bei Lyse?)
+114|118|1915-05-27|Joseph Krüger|6 Monate|Herne (gest. Waltrop)
+115|119|1914-11-22|Friedrich Sirrenberg|25 Jahre|Waltrop (gefallen bei Szgow?)
+116|120|1915-06-01|Martha Henke|20 Jahre|Waltrop
+118|122|1915-06-09|Maria Matthé|15 Minuten|Waltrop
+119|123|1915-06-09|Helene Katajczak|4 Monate|Holthausen 4b
+120|124|1915-06-10|Heinrich Kupczyk|4 Monate|Brockenscheidt 22
+121|125|1915-06-13|Bernhardina Maria Grundmann geb. Weber|31 Jahre|Bauerschaft Brockenscheidt 22
+122|126|1915-06-15|August Friedrich Landwehr|58 Jahre|Waltrop
+123|127|1915-06-16|Heinrich Bülhoff|57 Jahre|Waltrop
+124|128|1915-06-22|Agnes Schapmann geb. Holtkamp?|84 Jahre|Holthausen 18
+125|129|1915-04-24|Peter Henning|34 Jahre|Waltrop (gefallen bei Steenstraat)
+126|130|1915-04-11|Friedrich Rudolf Schulz|26 Jahre|Waltrop (gefallen, Priesterwald)
+127|131|1915-04-18|Gustav Adolf Ertelt|20 Jahre|Waltrop (gefallen bei Souain)
+129|133|1915-06-29|Hugo Gröning|11 Monate|Waltrop
+130|134|1915-03-02|Paul Parischok|28 Jahre|Waltrop (Lazarett Bouillonville)
+131|135|1914-10-01|Bernhard Breucker|33 Jahre|Bauerschaft Holthausen 32 (gefallen bei Beuvraignes)
+132|136|1915-01-16|Ludwig Heinrich Beveringen|20 Jahre|Waltrop (gefallen vor Perthes)
+133|137|1915-07-03|Johann Heckmann|2 Jahre|Waltrop
+134|138|1915-07-04|totgeb. Mädchen Lechtenfeld|tot geboren|Henrichenburg (gest. Waltrop Hospital)
+135|139|1915-07-05|Pauline Henke geb. Ferkinghoff|37 Jahre|Waltrop
+136|140|1914-12-05|August Jasper|25 Jahre|Waltrop (gefallen bei Bytomsko, Galizien)
+137|141|1915-07-08|Franz Teuber|42 Jahre|Bauerschaft Elmenhorst 52
+138|142|1915-07-08|Klementine Markmann|11 Wochen|Brockenscheidt 42/I
+140|144|1915-07-08|Heinrich Kalkhoff|76 Jahre|Bauerschaft Oberwiese 36/II
+141|145|1915-07-08|Karl Siemann|10 Monate|Waltrop
+142|146|1915-07-09|Anton Bisquolm|4 Jahre|Lippe 27d
+143|147|1915-07-10|Klemens Otto Uhlenbrock|2 Wochen|Holthausen 3
+144|148|1915-07-12|Wilhelm Ernst Uhlenbrock|2 Wochen|Holthausen 3
+145|149|1914-12-27|Jakob Friedrich Heuer|25 Jahre|Bauerschaft Leveringhausen 3b (Seuchenlazarett Leczyca)
+146|150|1915-06-21|Hermann Steiner|13 Jahre|Huckarde (gest. Bauerschaft Leveringhausen)
+147|151|1915-07-13|Heinrich Westhoff|59 Jahre|Waltrop
+148|152|1915-07-14|Theodor Sieverding|7 Monate|Waltrop
+149|153|1915-07-16|Heinrich Wojtakowski|19 Jahre|Elmenhorst 10b
+151|155|1915-07-16|Alfred Schänzer|1/2 Stunde|Waltrop
+152|156|1915-07-17|Maria Elisabeth Hoppmann|30 Jahre|Waltrop
+153|157|1915-04-26|Peter Wozniak|27 Jahre|Waltrop (gefallen bei Steenstraate)
+154|158|1915-07-20|Lorenz Gorny|33 Jahre|Waltrop
+155|159|1915-07-21|Ludwig Cordes|4 Monate|Waltrop
+156|160|1915-07-26|Wilhelm Sadlowski|56 Jahre|Leveringhausen 24/I
+158|162|1914-10-30|Wilhelm Brüendermann|24 Jahre|Waltrop (gefallen vor Ypern)
+159|163|1915-06-22|Theodor Wildoer|24 Jahre|Bauerschaft Elmenhorst 4 (Feldlazarett)
+160|164|1915-07-28|Bernhard Mennemeier|1 Jahr|Waltrop
+161|165|1915-07-30|Arnold Reiland|55 Jahre|Elmenhorst 6
+162|166|1915-08-01|Heinrich Windt|64 Jahre|Bauerschaft Leveringhausen 59
+163|167|1915-08-02|Eleonore Kessen|5 Monate|Waltrop
+164|168|1915-08-03|Theresia Gröning geb. Werland|64 Jahre|Waltrop
+165|169|1915-08-03|Theodor Kranefoer|87 Jahre|Leveringhausen 3
+166|170|1915-08-03|Anton Hecker|52 Jahre|Waltrop
+167|171|1914-11-12|Johann Georg Piastowski|22 Jahre|Bauerschaft Brockenscheidt 7c (gefallen bei Borzymie)
+168|172|1914-11-03|Wilhelm Holstein|26 Jahre|Bauerschaft Holthausen 4 (gefallen bei Flirey)
+169|173|1915-08-05|Franz Josef König|1/2 Stunde|Waltrop
+170|174|1915-08-04|Adalbert Kustosz|41 Jahre|Henrichenburg (gest. Waltrop Hospital)
+171|175|1915-04-15|Artur Georg Müller|22 Jahre|Waltrop (gefallen bei Flirey)
+172|176|1914-12-07|Joseph Heinrich Fischer|21 Jahre|Bauerschaft Oberwiese 48 (Feldlazarett Chehéry)
+173|177|1914-09-07|August Hermann Rimer|23 Jahre|Waltrop (gefallen bei Vaubecourt)
+174|178|1915-08-09|Hildegard Ida Fuck|9 Monate|Waltrop
+175|179|1915-08-10|Ignatz Baranowski|6 Monate|Waltrop
+176|180|1915-02-12|Ferdinand Hermann Franz Schröder|20 Jahre|Waltrop (gefallen bei Zwinin)
+178|182|1915-08-13|Franziska Henberg geb. Rüping|44 Jahre|Oberwiese 38
+179|183|1915-08-13|Heinrich Albert Schäfer|6 Tage|Waltrop
+180|184|1914-10-28|Wilhelm Baumann|34 Jahre|Bauerschaft Oberwiese 59 (Kriegslazarett Douai)
+181|185|1915-08-16|Hildegard Elisabeth Füßmann|4 Monate|Brockenscheidt 75
+182|186|1915-08-17|Johann Jansen|72 Jahre|Leveringhausen 70/2
+183|187|1915-08-17|Franz Heinrich Sandhofe|46 Jahre|Waltrop
+184|188|1915-08-19|Maria Gertrud Westhoff geb. Michelis|62 Jahre|Waltrop
+185|189|1915-02-02|Joseph Grafenkamp|26 Jahre|Bauerschaft Lippe 22 (gefallen bei Tahure)
+186|190|1915-08-23|Theodor Wilhelm Schäfer|2 Wochen|Waltrop
+187|191|1915-08-25|Josef Niehues|72 Jahre|Bauerschaft Altenbork 49, Gem. Bork (gest. Waltrop Hospital)
+188|192|1915-03-06|Karl August Gerstenberg|21 Jahre|Bauerschaft Leveringhausen 3c (gefallen Argonnen)
+189|193|1915-07-29|Bartholomäus Kurpisz|38 Jahre|Waltrop (gefallen Weichselübergang)
+190|194|1915-08-29|Hermann Küper|42 Jahre|Waltrop (Randvermerk: Wort "verheiratet" gestrichen)
+191|195|1915-08-30|Bernhard Krellmann|72 Jahre|Waltrop
+192|196|1915-08-31|totgeb. Knabe Korbanek|tot geboren|Brockenscheidt 46
+193|197|1915-08-28|Wilhelm Gröning|51 Jahre|Waltrop
+194|198|1915-08-28|Johann Krischok|32 Jahre|Brambauer (Randvermerk Berichtigung, AG Recklinghausen 20. März 191?)
+195|199|1915-08-31|Heinrich Malkemus|61 Jahre|Brockenscheidt 75
+196|200|1915-08-31|Karl Zink|56 Jahre|Bauerschaft Holthausen 13
+198|202|1915-06-11|Franz Julius Gallus|30 Jahre|Waltrop (gefallen bei Stryj)
+199|203|1915-06-23|Friedrich Wilhelm Ortwein|21 Jahre|Bauerschaft Brockenscheidt 80 (gefallen bei Koto Przewoz?)
+200|204|1915-09-06|Antonia Funke|1/4 Stunde|Waltrop
+201|205|1915-05-09|Wilhelm Bussmann|23 Jahre|Waltrop (gefallen bei Neuve-Chapelle)
+202|206|1915-09-08|Anna Trzionka|3 Jahre|Waltrop
+203|207|1915-09-10|Wilhelm Bölhauve|9 Monate|Waltrop
+205|209|1915-07-16|Theodor Grundmann|33 Jahre|Bauerschaft Brockenscheidt 28 (gefallen bei Podosje?)
+206|210|1915-08-07|Hermann Köster|22 Jahre|Bauerschaft Oberwiese 33/I (gefallen bei Sagrody)
+207|211|1915-09-20|Gustav Bukowski|24 Jahre|Waltrop
+208|212|1915-06-11|Franz Höver|20 Jahre|Bauerschaft Holthausen 34 (gefallen bei Neuville)
+209|213|1915-09-23|Theodor Burstedde|54 Jahre|Waltrop
+210|214|1914-10-30|Klemens August Schröer|29 Jahre|Bauerschaft Leveringhausen 71/I (gefallen bei Bixschoote)
+211|215|1915-04-12|Emanuel Dittrich|24 Jahre|Bauerschaft Brockenscheidt 8c (gefallen Argonnen)
+212|216|1915-09-25|Paul Ubeländer|13 Wochen|Elmenhorst 12
+213|217|1915-09-27|Maria Bernhardine Dirks geb. Adler|39 Jahre|Waltrop
+214|218|1915-09-25|Franziska Kloth|4 Jahre|Henrichenburg (gest. Waltrop Hospital)
+216|220|1915-09-29|Hermine Merschmeier|2 Jahre|Waltrop
+217|221|1915-09-30|Leopold Weißmüller|44 Jahre|Waltrop
+218|222|1915-09-29|totgeb. Knabe Lübbert|tot geboren|Waltrop
+219|223|1915-09-30|Katharina Gröning|9 Jahre|Waltrop
+220|224|1915-09-30|Gertrud Longerich|2 Monate|Oberwiese 13
+221|225|1915-10-01|Anna Lübbert geb. Viedenz|35 Jahre|Waltrop
+222|226|1915-10-03|Hermann Voß|90 Jahre|Waltrop (geb. Rapen)
+223|227|1915-10-03|Karl Feibmann?|30 Jahre|Henrichenburg (gest. Waltrop Hospital)
+224|228|1915-10-05|Hildegard Kessen|7 Monate|Waltrop
+225|229|1915-10-05|Bernhard Buxel|1 Jahr|Waltrop
+226|230|1915-09-14|Hermann Paul Krause|21 Jahre|Waltrop (Vereinslazarett Mannheim)
+227|231|1915-03-07|Wilhelm Breimann|39 Jahre|Waltrop (gefallen bei Kapusnik?)
+228|232|1915-09-22|Heinrich Schmidt|30 Jahre|Waltrop (Feldlazarett)
+229|233|1914-11-09|Thomas Trzcionka|24 Jahre|Waltrop (gefallen Argonnen)
+230|234|1914-09-19|Josef Pozucek?|30 Jahre|Waltrop (gest. Braisne)
+231|235|1915-08-11|Karl Ernst Friedrich Rusch|39 Jahre|Bauerschaft Brockenscheidt 19 (gefallen bei Tomaszow?)
+232|236|1915-09-19|Bernhard Boelhauve|23 Jahre|Waltrop (Hauptverbandplatz Westende)
+233|237|1915-10-12|Josef Heitkamp|9 Jahre|Waltrop
+234|238|1915-10-10|Anna Birke|6 Wochen|Brockenscheidt 7/5
+235|239|1915-10-13|Emil Bernhard Fries|7 Monate|Brockenscheidt 48
+236|240|1915-10-16|Josef Heitger|71 Jahre|Waltrop
+237|241|1915-08-02|Franz Bönecke|36 Jahre|Waltrop (Russland, Iwangorod)
+238|242|1915-10-16|Paul Brinker|1 Jahr|Waltrop
+239|243|1915-10-16|Anna Maria Katharina Kolöchter geb. Benthaus|83 Jahre|Leveringhausen 8a
+240|244|1915-07-26|Bernhard Bomert|35 Jahre|Waltrop (gefallen bei Rozan)
+241|245|1915-09-29|Josef Schülken|26 Jahre|Bauerschaft Leveringhausen 51 (gefallen bei Ville-sur-Tourbe)
+242|246|1915-09-02|Johann Paszkowiak|31 Jahre|Waltrop (gefallen bei Milagora?)
+243|247|1915-08-13|Johann Schmitz|33 Jahre|Waltrop (gefallen bei Opole, Russland)
+244|248|1915-10-20|Wilhelm Breimann|9 Monate|Waltrop
+245|249|1915-10-25|totgeb. Mädchen Schmitz|tot geboren|Oberwiese 66
+246|250|1915-10-24|Hubert Runge|2 Jahre|Waltrop
+247|251|1915-10-26|Manfred Nolden|3 Wochen|Waltrop
+248|252|1914-11-22|Paul Albert Johann Fromm|17 Jahre|Waltrop (gefallen bei Strykow)
+251|255|1915-11-03|Elisabeth Wesselbaum geb. Schänzer (Witwe)|78 Jahre|Waltrop
+252|256|1915-08-11|Otto Renkhoff|22 Jahre|Waltrop (gefallen bei Czyzew, Russland)
+253|257|1915-11-04|Josef Spors|4 Tage|Oberwiese 46
+255|259|1915-11-05|Maria Katharina Schänzer geb. Schulte-Kapell (Witwe)|85 Jahre|Waltrop
+256|260|1915-09-30|Wilhelm Rewinkel|35 Jahre|Waltrop (gefallen bei Gorodischtsche)
+257|261|1915-08-20|Theodor Schulte|19 Jahre|Waltrop (gefallen bei Olszewo?, Russland)
+258|262|1915-09-09|Franz Burbaum|24 Jahre|Waltrop (gefallen bei Solowjschki?, Russland)
+259|263|1915-07-19|Fritz Ferdinand Hellwig|23 Jahre|Bauerschaft Elmenhorst 51 (gefallen bei Krupe)
+260|264|1915-11-10|Karolina Drucks|4 Jahre|Waltrop
+261|265|1915-11-11|Elisabeth Uhlenbrock geb. Holtkotte|77 Jahre|Waltrop
+262|266|1915-09-03|Robert Oskar Böhm|20 Jahre|Bauerschaft Elmenhorst 46 (gefallen bei Bojary?, Russland)
+263|267|1915-11-11|Josef Heinrich Heimann|10 Jahre|Bauerschaft Holthausen 39
+264|268|1915-11-16|Heinrich Peters|37 Jahre|Waltrop
+265|269|1915-09-29|Heinrich Engemann|19 Jahre|Waltrop (gefallen südl. Sainte-Marie-à-Py)
+266|270|1915-11-18|Friedrich Küper|3 Jahre|Waltrop
+267|271|1915-11-18|Achille Carena|67 Jahre|Waltrop (geb. Gussola, Italien)
+268|272|1915-08-19|Franz Böcker|26 Jahre|Waltrop (gefallen bei Rokitno, Russland)
+269|273|1915-08-14|Stanislaus Drozda|32 Jahre|Waltrop (gefallen bei Dawke?, Russland)
+270|274|1915-11-19|Berta Emilie Golob|8 Wochen|Brockenscheidt 76
+271|275|1915-11-20|Heinrich Hummelt|69 Jahre|Bauerschaft Elmenhorst 46
+272|276|1915-09-30|Hermann Karl Ewald|33 Jahre|Waltrop (gefallen Champagne; Randvermerk mit Stempel vorhanden)
+273|277|1915-09-18|Peter Faryś|20 Jahre|Bauerschaft Leveringhausen 51 (gefallen bei Wornjany; Randvermerk 7.3.1916: VN des Vaters "nicht Franz")
+275|279|1915-11-25|Louise Schneider|6 Monate|Waltrop
+276|280|1915-08-29|Martin Walczak|34 Jahre|Waltrop (gefallen bei Grodek)
+279|283|1915-08-27|Adam Kominzak|21 Jahre|Waltrop (gefallen Zlota Lipa)
+280|284|1915-12-05|Heinrich Horstmann|1 Jahr|Waltrop
+281|285|1915-12-07|Josef Schickling|1 Jahr|Waltrop
+282|286|1915-12-05|Hedwig Maczkowski|4 Jahre|Waltrop
+283|287|1915-12-08|Heinrich Jankowski|2 Monate|Brockenscheidt 49
+284|288|1915-10-23|Heinrich Wilhelm Breukmann|35 Jahre|Waltrop (gefallen vor Dünaburg)
+285|289|1915-12-12|Anna Hachtkemper|10 Monate|Waltrop
+287|291|1915-12-13|Hedwig Kupieper|5 Jahre|Lippe 44 (Randvermerk: Sterbetag "dreizehnten" statt "dreiundzwanzigsten")
+288|292|1915-12-15|Wilhelm Ferkinghoff|61 Jahre|Waltrop
+289|293|1915-08-19|Wilhelm Wiersch|28 Jahre|Bauerschaft Brockenscheidt 48 (gefallen am Bug)
+290|294|1915-12-17|August Jasper|56 Jahre|Waltrop
+291|295|1915-12-18|Elisabeth Groß|10 Jahre|Waltrop
+292|296|1915-02-19|Karl Heinrich Wirdeier|21 Jahre|Bauerschaft Lippe 27b (gefallen bei Rozankawyzna?)
+293|297|1914-09-10|Friedrich Braun|27 Jahre|Bauerschaft Lippe 27 (Lazarett Lunéville)
+294|298|1915-08-19|Franz Wilms|31 Jahre|Bauerschaft Holthausen 19 (gefallen bei Rokitno)
+295|299|1915-12-27|Josef Brzenski|27 Jahre|Bauerschaft Leveringhausen 4a
+296|300|1915-08-10|Bernhard Heinrich Halfmann|21 Jahre|Waltrop (Festungslazarett Köln)
+297|301|1915-12-28|Heinrich Ulrich|77 Jahre|Waltrop
+298|302|1915-12-30|Henriette Adam|2 Tage|Waltrop

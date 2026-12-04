@@ -1,0 +1,144 @@
+Bild;RT_Seite;Buchstabe;Name;Jahr;KB_Seite;Bemerkung;Unsicher
+1;110;A;Averkamp;1779;2;;
+1;110;A;Averkamp;1782;4;Wiederholungszeichen (wie vorige Zeile);
+1;110;A;Averkamp;1788;17;Wiederholungszeichen (wie vorige Zeile);
+1;111;B;Biesenbach;1779;1;;
+1;111;B;Bencke;1779;1;;
+1;111;B;Backhaus;1779;2;;
+1;111;B;Bröß;1780;3;;
+1;111;B;Bochum;1780;3;;Seite
+1;111;B;Biesenbach;1780;3;;
+1;111;B;Behler;1781;4;;
+1;111;B;Bröß;1782;5;;
+1;111;B;Bencke;1782;5;;
+1;111;B;Bencke;1782;5;Wiederholungszeichen (wie vorige Zeile);
+1;111;B;Bencke;1782;5;Wiederholungszeichen (wie vorige Zeile);
+1;111;B;Biesenbach;1783;6;;
+1;111;B;Behler;1783;7;;
+1;111;B;Bencke;1783;7;;
+1;111;B;Backhaus;1784;9;;
+1;111;B;Bröß;1785;9;;
+1;111;B;Bencke;1785;9;;
+1;111;B;Biesenbach;1785;9;;
+1;111;B;Bröß;1785;10;;
+1;111;B;Behler;1785;10;;
+1;111;B;Bröß;1786;12;;
+1;111;B;Backhaus;1786;13;;
+1;111;B;Bencke;1787;14;;
+1;111;B;Buse;1787;15;;
+1;111;B;Behler;1787;15;;
+1;111;B;Bröß;1788;16;;
+1;111;B;Breiman;1788;16;;
+1;111;B;Bernsman;1789;18;;
+1;111;B;Burstedde;1789;18;;
+1;111;B;Plankermann;1789;19;"""Backhaus"" gestrichen, ""Plankermann"" darübergeschrieben";
+1;111;B;Bokum;1790;20;spätere Hand/Tinte;Name
+1;111;B;Breimann;1791;23?;"spätere Hand; Seitenzahl evtl. gestrichen/unterstrichen";Seite
+2;113;D;Dithe;1789;;keine Seitenzahl angegeben;
+3;114;E;Elfert;1780;2;;
+3;114;E;Elfert;1782;6;Wiederholungszeichen (wie vorige Zeile);
+3;114;E;Elfert;1785;9;Wiederholungszeichen (wie vorige Zeile);
+3;114;E;Elfert;1787;15;Wiederholungszeichen (wie vorige Zeile);
+3;114;E;Engelskamp;1784;7;;
+3;114;E;Erfman?;1789;19;evtl. Eßman;Name
+3;115;F;Fischer;1786;11;;
+3;115;F;Fischer;1789;18;Wiederholungszeichen (wie vorige Zeile);
+4;116;G;Gladdi;1784;8;geminí (Zwillinge);
+4;116;G;Gladdi;1786;12;;
+4;116;G;Gladdi;1789;18;Wiederholungszeichen (wie vorige Zeile);
+4;117;H;Horn;1781?;4;Jahreszahl überschrieben (1781/1782);Jahr
+4;117;H;Holtfort;1782;5;;
+4;117;H;Horn;1784;8;;
+4;117;H;Hölken?;1786;11;evtl. Hölsken;Name
+4;117;H;Horn;1787;15;davor ein gestrichener Name (H…?);
+4;117;H;Hölken?;1788;17;evtl. Hölsken;Name
+5;118;J;Jäger;1780;2;;
+5;119;K;Kiep;1783;6;;
+5;119;K;Keus;1783;7;;
+5;119;K;Keus;1784;9;Wiederholungszeichen (wie vorige Zeile);
+5;119;K;Keus;1785;10;Wiederholungszeichen (wie vorige Zeile);
+5;119;K;Kiep;1786;11;;
+5;119;K;Keus;1786;13;;
+5;119;K;Kampe;1787;14;;
+5;119;K;Keus;1788;16;;
+5;119;K;Krimpman;1788;17;;
+5;119;K;Keus;1789;19;;
+5;119;K;Kessen;1789;20;;
+6;120;L;Lötte;1785;10;;
+6;120;L;Luneman;1785;10;;
+6;120;L;Lambert;1786;11;;
+6;120;L;Luthe;1787;15;;
+6;120;L;Lugge;1788;17;;
+6;120;L;Lötte;1789;19;;
+6;121;M;Mues;1780;2;;
+6;121;M;Mues;1781;4;;
+6;121;M;Mues;1784;8;Wiederholungszeichen (wie vorige Zeile);
+6;121;M;Mues;1785;10;Wiederholungszeichen (wie vorige Zeile);
+6;121;M;Meer gen. Schültgen;1788;16;Abkürzung zwischen den Namen als 'gen.' gelesen;
+6;121;M;Mues;1788;16;;
+7;122;N;Nierhof;1780;3;;
+7;122;N;Nierhof;1783;6;Wiederholungszeichen (wie vorige Zeile);
+7;122;N;Nienhaus;1786;12;;
+7;122;N;Neveling;1789;18;;
+8;124;P;Plumpe;1782;4;;
+8;124;P;Plankerman;1784;8;;
+8;124;P;Peveling;1786;12;;
+8;124;P;Plumpe;1786;13;;
+8;124;P;Peveling;1789;19;;
+8;124;P;Plankerman;1789;19;;
+9;126;R;Rensing;1782;5;;
+9;126;R;Rauls?;1786;11;evtl. Raulf;Name
+9;126;R;Rensing;1786;12;;
+9;126;R;Rombeck;1787;14;;
+9;126;R;Rosenbaum gen. Cremer;1788;16;;
+9;126;R;Rensing;1789;20;;
+9;127;S;Schönebeck;1779;1;;
+9;127;S;Schlüter;1779;1;;
+9;127;S;Springmülle;1779;1;so geschrieben (Springmüller?);
+9;127;S;Stratman;1779;1;;
+9;127;S;Sporkel;1779;1;;
+9;127;S;Schulte gen. Dirks;1780;3;;
+9;127;S;Schürman;1780;3;;
+9;127;S;Sporkel;1781;4;;
+9;127;S;Schulte Hubbert;1782;5;zu Horneb[urg];
+9;127;S;Schulte Hubbert;1782;5?;zu Erken…? (evtl. Erkenschwick);Ort, Seite
+9;127;S;Stratman;1782;6;;
+9;127;S;Schulte gen. Schenk;1782;6;;
+9;127;S;Schumacher;1782;6;;
+9;127;S;Schürman;1783;6;;
+9;127;S;Schulte gen. Dirks;1784?;7;Jahreszahl überschrieben (1783/1784);Jahr
+9;127;S;Sporkel;1784?;7;Jahreszahl überschrieben (1783/1784);Jahr
+9;127;S;Schulte gen. Wilms;1784;7;;
+9;127;S;Schulte Hubbert;1784?;8;"zu Horneb[urg]; Jahreszahl überschrieben";Jahr
+9;127;S;Schulte Meckingh[oven];1784;9;;
+9;127;S;Schulte Hubbert;1785;9;;
+9;127;S;Schulte gen. Wilms;1786;11;;
+9;127;S;Stratman;1786;11;;
+9;127;S;Schulte gen. Schenk;1786;11;;
+9;127;S;Sporkel;1786;12;;
+9;127;S;Schulte Hubbert;1786;12;;
+9;127;S;Schürman;1786;13;;
+9;127;S;Schulte Hubbert;1786;13;zu Horneb[urg];
+9;127;S;Schulte gen. Dirks;1786;13;;
+9;127;S;Schepers;1787;14;;
+9;127;S;Schumacher;1787;14;;
+9;127;S;Schlüter;1787;14;;
+9;127;S;Schulte Meckingh[oven];1787;15;;
+9;127;S;Süntrop;1787;15;;
+9;127;S;Schulte gen. Dirks;1788;16;;
+9;127;S;Stürman;1788;16;so geschrieben (vgl. Schürman);
+9;127;S;Schulte gen. Wilms;1788;17;;
+9;127;S;Sträterhof;1789;18;;
+9;127;S;Stürman;1789;18;;
+9;127;S;Schulte Hubbert;1789;19;zu Horn[eburg];
+9;127;S;Schulte Hubbert;1789;19;zu Erken…? (evtl. Erkenschwick);Ort
+9;127;S;Sporkel;1789;19;;
+9;127;S;Schulte Meckingh[oven];1789;20;;
+9;127;S;Schumacher;1789;20;;
+10;129;U;Uphof;1786;12?;;Seite
+11;131;W;Winkelman;1780;2;;
+11;131;W;Wusman;1786;12;"u-Bogen; evtl. = Wiesman";Name
+11;131;W;Wegman;1786;13;;
+11;131;W;Winkelman;1787;14;;
+11;131;W;Wegman;1788;17;;
+11;131;W;Wusman;1789;18;"u-Bogen; evtl. = Wiesman";Name

@@ -1,0 +1,14 @@
+# Scans und Bildausschnitte (Lizenz, Größe) – neu ladbar über matricula_dl.py / lav_dl.py
+*.jpg
+*.jpeg
+*.png
+tiles/
+belege/
+**/scans/**/*.jpg
+# Python / Logs / Zugangsdaten
+__pycache__/
+*.pyc
+*.log
+*.bak
+.env
+*token*
