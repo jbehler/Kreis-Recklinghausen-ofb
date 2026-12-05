@@ -1066,7 +1066,7 @@ def sour(q, typ):
 BEGR = defaultdict(list)
 for r_ in (L("verknuepfungen_manuell.csv") if os.path.exists(P("verknuepfungen_manuell.csv")) else []):
     b_ = (r_.get("Begruendung") or "").strip()
-    if not b_: continue
+    if not b_ or (r_.get("Entscheidung") or "").strip().upper() not in ("J", "N"): continue  # offene Vorschläge (?) nicht ins GEDCOM
     kandid = []
     q_ = r_["Quelle"]
     kandid.append(q_ if q_.count(":") == 2 else (f"H:{q_}" if ":" in q_ else f"S:{q_}:D" if f"S:{q_}:D" in pid else f"T:{q_}:K"))
