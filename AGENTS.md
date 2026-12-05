@@ -39,6 +39,12 @@ datteln/                   Taufen Datteln St. Amandus (in Arbeit), eigener Besta
   agenten/ANLEITUNG_TAB.md     Transkriptionsanleitung (verbindlich)
   agenten/fortschritt.txt      erledigte Bilder, je Zeile „<Buch> <Bild> fertig“
   status.py                    zeigt Stand und nächstes offenes Paket
+waltrop/                   Waltrop St. Peter – angelegt, Erfassung noch nicht begonnen
+  buecher.csv                  alle 50 Matricula-Bücher (Art, Zeitraum, Bildzahl)
+  scans/<Buch>/index.csv       Bildlisten aller Bücher (Bilder nicht geladen)
+  agenten/ANLEITUNG_TAB.md     Entwurf der Transkriptionsanleitung (Abweichungen zu Datteln)
+  agenten/fortschritt.txt, status.py, waltrop2csv.py   wie Datteln
+  bekannte_eintraege.csv       aus Horneburg schon zitierte Waltroper Einträge (bei Erfassung gegenprüfen)
 ```
 
 ## Arbeitsabläufe
@@ -61,6 +67,7 @@ Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Pr
 - Datteln Taufen: KB028 (1878–1897) fertig, 2.411 Taufen, Nummern lückenlos. KB024 (1854–1877) fertig (Bilder 1–241), 2.583 Taufen, Nummern je Jahrgang lückenlos, Jahresabschlüsse in `*_sonstiges`. KB022 (1840–1853, 144 Bilder, 10 Einträge je Doppelseite): Bilder 1–10 fertig (1840 Nr. 1–79), weiter ab Bild 11. Danach KB019, KB016 …
 - Arbeitsweise ab KB022 (mit Jörg abgestimmt): Pakete zu 5 Bildern; je Doppelseite nur 4 Ausschnitte (y 0.12–0.58 und 0.54–1.0, jeweils links x 0–0.52 und rechts x 0.48–1.0, Zielbreite 900) mit `horneburg/tile.py`. Nummerierte Nottaufen/Totgeburten ohne Namen stehen in `*_sonstiges` mit „Nr. x/Jahr“ (für die Lückenprüfung mitzählen). Taufender 1840: Hackfurth Pfr., vertretungsweise Lephoff? (Horneburg).
 - Bekannte Leseunsicherheiten Datteln: Stand „Weber?“ (evtl. Maler) und „Höfner?“ (evtl. Kötter) einheitlich markiert, später gesammelt prüfen; Namensvarianten (Pflips/Philips, Joemann/Jömann, S/L/T-Anfangsbuchstaben).
+- Waltrop St. Peter (Dez. 2026 angelegt): Bildlisten aller Bücher, Anleitungsentwurf für KB022_1 (Taufen 1855–1874). Vor Beginn mit Jörg klären: ID-Schema (Signaturen wie KB024/KB028 gibt es auch in Datteln), Reihenfolge der Bücher. Nur Bildliste laden: `NUR_INDEX=1 PFARREI=waltrop-st-peter python3 horneburg/matricula_dl.py <Buch> waltrop/scans`.
 - Test lokaler Modelle (Open WebUI, „Inkling 2 Mini“) für Kurrent-Rohlesung läuft separat; Referenz: 30 geprüfte Zeilen aus KB028.
 
 ## Hinweise für Modelle mit wenig Kontext
