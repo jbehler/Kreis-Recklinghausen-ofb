@@ -1,9 +1,4 @@
 ﻿Entscheidung;Typ;Quelle;Ziel;Punkte;Grund
-;STA-Heirat=Heirat;STA_H_1886-011;KB008_1-009-02;55;nur ein Partner gleich (Ernst Saarmann ⚭ Sophie Goer), 1 Tage Abstand
-;STA-Tod=Tod;STA_S_1891-068;KB008_2-045-03;90;gleicher Name, Tod/Begräbnis 0 Tage Abstand
-;STA-Tod=Tod;STA_S_1891-068;KB008_2-045-04;90;gleicher Name, Tod/Begräbnis 1 Tage Abstand
-;STA-Tod=Tod;STA_S_1914-050;KB009_2-043-06;90;gleicher Name, Tod/Begräbnis 0 Tage Abstand
-;STA-Tod=Tod;STA_S_1914-050;KB009_2-043-07;90;gleicher Name, Tod/Begräbnis 3 Tage Abstand
 ;Taufe->Heirat;KB001_1-015-07;KB001_2-004-05;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
 ;Taufe->Heirat;KB001_1-015-08;KB001_2-003-01;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
 N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
@@ -84,7 +79,6 @@ N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mu
 ;Tod->Person;KB008_2-013-03;T:KB003-041-04:V;50;"Ehemann von Anna Catharina Elis. Mues; Geburtsname abweichend (Göbel / Mues)"
 ;Tod->Person;KB008_2-028-01;T:KB006_1-017-07:M;80;Ehefrau von Adolph Stratmann
 ;Tod->Person;KB008_2-028-01;T:KB006_1-030-11:M;80;Ehefrau von Adolph Stratmann
-;Tod->Person;KB008_2-045-04;T:KB006_1-030-09:M;80;Ehefrau von Franz Wegmann
 ;Tod->Person;KB008_2-053-11;T:KB007-062-07:M;80;Ehefrau von Wilhelm Sinder
 ;Tod->Person;KB005-017-05;T:KB003-035-14:K;75;"Taufe 1815, Geburtsjahr lt. Alter ≈1814; Eltern passen"
 ;Tod->Person;KB005-017-05;T:KB003-035-11:K;20;"Taufe 1814, Geburtsjahr lt. Alter ≈1814; Sterbeeintrag nennt andere Eltern?"
@@ -254,7 +248,6 @@ N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mu
 ;Tod->Person;STA_S_1875-059;T:KB003-023-12:K;35;"Taufe 1800, Geburtsjahr lt. Alter ≈1802; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;STA_S_1885-005;T:KB003-025-17:K;35;"Taufe 1804, Geburtsjahr lt. Alter ≈1801; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?; als einziger alle Vornamen gleich"
 ;Tod->Person;STA_S_1885-005;T:KB003-024-09:K;20;"Taufe 1801, Geburtsjahr lt. Alter ≈1801; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;STA_S_1891-068;T:KB007-052-09:K;35;"Taufe 1891, Geburtsjahr lt. Alter ≈1891; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;KB009_2-014-05;T:KB007-086-02:K;35;"Taufe 1904, Geburtsjahr lt. Alter ≈1905; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;STA_S_1882-033;T:KB007-032-09:K;20;"Taufe 1879, Geburtsjahr lt. Alter ≈1879; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;STA_S_1887-049;T:KB003-044-03:K;20;"Taufe 1820, Geburtsjahr lt. Alter ≈1820; Sterbeeintrag nennt andere Eltern?"

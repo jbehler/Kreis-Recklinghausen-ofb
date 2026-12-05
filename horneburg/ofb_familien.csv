@@ -1517,7 +1517,7 @@ F01515;I05464;Henrich Harwick;I05465;Dina Wember;;I05463;1
 F01516;I05470;Bernard Huster;I05471;Anna Maria Elisabeth Jochem Höving gnt Klapheck;;I05469, I05537;2
 F01517;I05474;Wilhelm Elfert;I05475;Dina Stratmann;;I05473;1
 F01518;I05479;Henrich Schulte;I05480;Josephina Böhmer;;I05478;1
-F01519;I04541;Franz Theodor Wegmann;I05462;Elisabeth Schültchen;1853-02-01 (KB006_2-011-06);I05487, I05521, I05645, I05753, I05823;5
+F01519;I04541;Franz Theodor Wegmann;I05462;Elisabeth Schültken;1853-02-01 (KB006_2-011-06);I05487, I05521, I05645, I05753, I05823;5
 F01520;I05489;Henrich Stratmann;I05490;Phina Kiep;;I05488;1
 F01521;I04685;Franz Theodor Henrich Schulte;I04599;Maria Sybilla Predeck;1853-04-19 (KB006_2-011-07);I05519, I05860, I05914, I05949;4
 F01522;I05481;Johann Bäckenstreter;I05482;Gertrud Stratmann;1853-09-27 (KB006_2-011-09);I05529;1
@@ -1620,18 +1620,18 @@ F01618;I05947;Peter Halmann;I05948;Cath. Eugenia Stöve;;I05946;1
 F01619;I05951;Wilhelm Brautmann;I05952;Elisabeth Knipping;;I05950;1
 F01620;I05956;Wilhelm Söndern;I05957;Antonette Bönte;;I05955, I05974, I06033, I06083;4
 F01621;I05983;Joseph Westhoff genannt Hullermann;I05984;Anna Maria Huster;1872-09-10 (KB006_2-024-02);I06002;1
-F01622;I05981;Joseph Tüllmann;I05982;Anna Maria Catharina Pflips;1872-08-10 (KB006_2-024-01);I06034, I06062, I06099, I06131, I06169, I06204, I06205, I06241, I06280, I06328, I06420, I06502;12
+F01622;I05981;Joseph Tüllmann;I05982;Anna Maria Catharina Pflips;1872-08-10 (KB006_2-024-01);I06034, I06062, I06099, I06131, I06169, I06204, I06205, I06241, I06280, I06328, I06418, I06500;12
 F01623;I05997;Joseph Tönnes;I05998;Gertrud Schäfer;;I05996, I06100;2
 F01624;;;I06001;Bernardine Winterberg;;I06000;1
 F01625;I06006;Heinrich Teigeler;I05351;Maria Agnes Ketteler;;I06005, I06043, I06066, I06118;4
-F01626;I05356;Joseph Adolph Behler;I05991;Anna Maria Elis. Wesener;1873-05-10 (KB006_2-024-03);I06010, I06063, I06107, I06220, I06357;5
-F01627;I05994;Bernard Theodor Abenath;I05995;Anna Maria genannt Lina Stöve;1873-08-12 (KB006_2-024-04);I06015, I06103, I06133, I06203, I06276, I06370, I06443, I06528;8
+F01626;I05356;Joseph Adolph Behler;I05991;Anna Maria Elis. Wesener;1873-05-10 (KB006_2-024-03);I06010, I06063, I06107, I06220, I06355;5
+F01627;I05994;Bernard Theodor Abenath;I05995;Anna Maria genannt Lina Stöve;1873-08-12 (KB006_2-024-04);I06015, I06103, I06133, I06203, I06276, I06368, I06441, I06524;8
 F01628;I05029;Johannes Henricus Wilhelmus Elfert;I05250;Machtildis Josepha Stratmann;1873-11-25 (KB006_2-024-05);I06035, I06073, I06106, I06166;4
 F01629;I06012;Franz Heinrich Leinke;I06013;Lucia Wieland;;I06011;1
 F01630;I06020;Johann Huster;I06021;Josephina Paul;;I06019, I06064;2
 F01631;I06026;Johannes Luckas;I06027;Anna Maria Albert;;I06025;1
 F01632;I06031;Theodor Havermann;I06032;Gertrud Iffland;;I06030, I06093, I06147, I06197, I06247, I06311;6
-F01633;I05332;Godfrid Behler;I05359;Francisca Bernadina Fleitmann;1874-01-13 (KB006_2-025-01);I06038, I06085, I06546;3
+F01633;I05332;Godfrid Behler;I05359;Francisca Bernadina Fleitmann;1874-01-13 (KB006_2-025-01);I06038, I06085, I06542;3
 F01634;I06007;Friedrich (Gottfried) Spörkel;I06008;Helena Tappe genannt Göddeken;1874-01-20 (KB006_2-025-02);I06045;1
 F01635;I06009;Hermann Plessmann;I05369;Anna Maria Gertrud Schwarzhoff;1874-01-27 (KB006_2-025-03);;0
 F01636;I06017;Hubert Friedomer Keimer;I05375;Johanna Henrietta Louise Stratmann;1874-05-19 (KB006_2-025-04);;0
@@ -1641,24 +1641,24 @@ F01639;I06047;Franz Winkelmann;I06048;Anna Hövener;;I06046;1
 F01640;I06051;Joseph Westhoff gt. Hullern;I06052;Friederica Schildkamp;;I06050, I06084;2
 F01641;I05266;Franz Theodor Beckmann;I06053;Elisabeth Paul;1875-10-05 (KB006_2-026-01), 1875-10-02 (STA_H_1875-025);I06089, I06140;2
 F01642;I06054;Heinrich Hubert Nicolaus Stratmann;I06055;Maria Gertrud Bönte;1875-10-09 (KB006_2-026-02), 1875-11-06 (STA_H_1875-034);;0
-F01643;I06069;Gottfried Spörkel;I06070;Lena Tappe gt. Göddeken;;I06068, I06116, I06221, I06394, I06460, I06490;6
-F01644;I05366;Hugo Hopmann;I05473;Elisabeth Sybilla Elfert;1876-06-20 (KB006_2-026-04), 1876-06-17 (STA_H_1876-013);I06076, I06119, I06172, I06232, I06286, I06363, I06431, I06512, I06652, I06777;10
+F01643;I06069;Gottfried Spörkel;I06070;Lena Tappe gt. Göddeken;;I06068, I06116, I06221, I06392, I06458, I06488;6
+F01644;I05366;Hugo Hopmann;I05473;Elisabeth Sybilla Elfert;1876-06-20 (KB006_2-026-04), 1876-06-17 (STA_H_1876-013);I06076, I06119, I06172, I06232, I06286, I06361, I06429, I06508, I06648, I06773;10
 F01645;I06078;Theodor Idelmann gt. Schönebeck;I06079;Anna Maria Lippe;;I06077, I06111;2
-F01646;I06060;Johann Hermann Wieland;I06061;Anna Maria Sibilla Hofzumberge;1876-01-11 (KB006_2-026-03), 1876-01-08 (STA_H_1876-001);I06082, I06142, I06206, I06285, I06371, I06459;6
-F01647;I04973;Johann Hermann Sindern;I06081;Maria Sibilla Sindern;1876-09-12 (KB006_2-027-01), 1876-09-09 (STA_H_1876-017);I06223, I06596;2
+F01646;I06060;Johann Hermann Wieland;I06061;Anna Maria Sibilla Hofzumberge;1876-01-11 (KB006_2-026-03), 1876-01-08 (STA_H_1876-001);I06082, I06142, I06206, I06285, I06369, I06457;6
+F01647;I04973;Johann Hermann Sindern;I06081;Maria Sibilla Sindern;1876-09-12 (KB006_2-027-01), 1876-09-09 (STA_H_1876-017);I06223, I06592;2
 F01648;I06095;Heinrich Kalthoff;I06096;Maria Köster;;I06094;1
-F01649;I06108;Joseph Heinrich Fimpler;I05618;Maria Schulte;1877-10-16 (KB008_1-004-04), 1877-10-15 (STA_H_1877-021);I06112, I06165, I06188, I06240, I06331, I06808;6
-F01650;I06102;Wilhelm Peter Sinder;I05552;Francisca Wilhelmina Bergfort genannt Küper;1877-07-17 (KB008_1-004-03), 1877-07-14 (STA_H_1877-012);I06120, I06746;2
+F01649;I06108;Joseph Heinrich Fimpler;I05618;Maria Schulte;1877-10-16 (KB008_1-004-04), 1877-10-15 (STA_H_1877-021);I06112, I06165, I06188, I06240, I06331, I06804;6
+F01650;I06102;Wilhelm Peter Sinder;I05552;Francisca Wilhelmina Bergfort genannt Küper;1877-07-17 (KB008_1-004-03), 1877-07-14 (STA_H_1877-012);I06120, I06742;2
 F01651;I05310;Nicolaus Wilhelm Elfert;I06098;Cath. Gertrud Papenhoff;1877-06-05 (KB008_1-004-01);I06121, I06174, I06224;3
-F01652;I06101;Heinrich Theodor Sindern;I05523;Josephine Elisabeth Ketteler;1877-07-14 (KB008_1-004-02), 1877-07-09 (STA_H_1877-009);I06132, I06199, I06271, I06341, I06445, I06545;6
+F01652;I06101;Heinrich Theodor Sindern;I05523;Josephine Elisabeth Ketteler;1877-07-14 (KB008_1-004-02), 1877-07-09 (STA_H_1877-009);I06132, I06199, I06271, I06341, I06443, I06541;6
 F01653;I06114;Heinrich Lettmann;I06115;Billa Jukmann;;I06113, I06162, I06333;3
 F01654;I06129;Hermann Sindern;I06130;Billa Sindern;;I06128, I06173;2
 F01655;I06122;Wilhelm Bese;I06123;Maria Francisca Breukmann;1878-05-14 (KB008_1-005-01);;0
 F01656;I06124;Franz Wilhelm Neveling;I05591;Clara Bernardine Spörkel;1878-05-21 (KB008_1-005-02), 1878-05-20 (STA_H_1878-013);;0
 F01657;I06125;Johann Wilh. Ovelgönne;I05258;Maria Josepha Antonnia Bäcker;1878-06-18 (KB008_1-005-03);;0
 F01658;I04770;Franz Joseph Besselmann;I06136;Anna Maria Gertrud Plesmann geb. Schwarzhoff;1878-11-30 (KB008_1-005-04), 1878-11-29 (STA_H_1878-024);;0
-F01659;I06138;Gottfried Behler;I06139;Dina Fleitmann;;I06137, I06447;2
-F01660;I06149;Joseph Klaus;I06150;Caroline Breukmann;;I06148, I06179, I06231, I06279, I06456, I06493;6
+F01659;I06138;Gottfried Behler;I06139;Dina Fleitmann;;I06137, I06445;2
+F01660;I06149;Joseph Klaus;I06150;Caroline Breukmann;;I06148, I06179, I06231, I06279, I06454, I06491;6
 F01661;I06152;Gottfried Spörkel;I06153;Helena Göttken;;I06151;1
 F01662;I06155;Wilhelm Reeling;I06156;Bernardine Spörkel;;I06154;1
 F01663;I06158;Wilhelm Jömann;I06159;Elisabeth Sindern;;I06157, I06191;2
@@ -1666,506 +1666,505 @@ F01664;;;I06164;Anna Maria Schulte;;I06163;1
 F01665;;;I06171;Anna Schwarzhoff;;I06170;1
 F01666;I06176;Wilh. Lipperheide;I06177;Anna Buse;;I06175;1
 F01667;I06181;Gottfried Spörkel;I06182;Lene Tappe gt. Göddeke;;I06180;1
-F01668;I05519;Theodor Wilhelm Schulte;I06168;Bernardine Wilhelmine von der Wiede;1880-02-05 (KB008_1-006-01), 1880-02-04 (STA_H_1880-004);I06187, I06300, I06563;3
-F01669;I05488;Henrich Hubertus Nicolaus Stratmann;I06184;Gertrud Josephine Distelkamp;1880-11-16 (KB008_1-006-02);I06198, I06246, I06284, I06337, I06401, I06485;6
-F01670;I06193;Wilh. Sindern;I06194;Mina Küper;;I06192, I06225, I06398;3
+F01668;I05519;Theodor Wilhelm Schulte;I06168;Bernardine Wilhelmine von der Wiede;1880-02-05 (KB008_1-006-01), 1880-02-04 (STA_H_1880-004);I06187, I06300, I06559;3
+F01669;I05488;Henrich Hubertus Nicolaus Stratmann;I06184;Gertrud Josephine Distelkamp;1880-11-16 (KB008_1-006-02);I06198, I06246, I06284, I06337, I06399, I06483;6
+F01670;I06193;Wilh. Sindern;I06194;Mina Küper;;I06192, I06225, I06396;3
 F01671;I06207;Theodor Idelmann gt. Schönebeck;I06208;Elisabeth Sieger;1881-11-08 (KB008_1-006-04);I06242, I06305;2
-F01672;I05511;August Koppelkamp;I06209;Gertrud Hans gt. Heinkolt;1881-11-15 (KB008_1-006-05);I06245, I06299, I06397, I06482, I06632, I06765, I06932;7
+F01672;I05511;August Koppelkamp;I06209;Gertrud Hans gt. Heinkolt;1881-11-15 (KB008_1-006-05);I06245, I06299, I06395, I06480, I06628, I06761, I06928;7
 F01673;I06195;Conrad Wessinghage;I06196;Catharina Caroline Fischer;1881-05-21 (KB008_1-006-03);;0
 F01674;I06215;Friedrich Behler;I06216;Bernardine Fleitmann;;I06214;1
 F01675;I05029;Johannes Henricus Wilhelmus Elfert;I06228;Josephine Stratmann;;I06227;1
-F01676;I05594;Theodor Rombeck;I06222;Maria Gertrud Franziska Sobbe;1882-06-21 (STA_H_1882-013);I06229, I06373, I06549, I06676;4
+F01676;I05594;Theodor Rombeck;I06222;Maria Gertrud Franziska Sobbe;1882-06-21 (STA_H_1882-013);I06229, I06371, I06545, I06672;4
 F01677;I06234;Wilhelm Jaspers;I06235;Christine Jansen;;I06233, I06296;2
-F01678;I06237;Wilhelm Peveling;I06238;Dina Spörkel;;I06236, I06239, I06332, I06430;4
+F01678;I06237;Wilhelm Peveling;I06238;Dina Spörkel;;I06236, I06239, I06332, I06428;4
 F01679;I06218;Hermann Ruspieper;I06219;Clara Baumeister;1882-04-26 (STA_H_1882-005);;0
 F01680;I05537;Johann Henrich Huster;I06230;Friederika Gräwe;1882-09-04 (STA_H_1882-022);;0
-F01681;I05417;Franz Fleitmann;I06252;Elisabeth Elfert;1883-07-10 (KB008_1-007-01), 1883-07-09 (STA_H_1883-007);I06277, I06369, I06489, I08440;4
+F01681;I05417;Franz Fleitmann;I06252;Elisabeth Elfert;1883-07-10 (KB008_1-007-01), 1883-07-09 (STA_H_1883-007);I06277, I06367, I06487, I08435;4
 F01682;I06249;Wilh. Beckmann;I06250;Billa Seer;;I06248;1
 F01683;I06254;Heinrich Lettmann;I06255;Billa Lakmann;;I06253;1
 F01684;I06258;Fritz Spörkel;I06259;Lena Göddeke;;I06257;1
 F01685;I06261;Hermann Pennekamp;I06262;Theresia Junker;;I06260, I06298;2
 F01686;I06268;Bernard Schulz;I06269;Bernardine Baumeister;;I06267;1
-F01687;I06265;Hermann Breukmann;I05663;Maria Gertrud Westermann;1883-11-20 (KB008_1-007-02), 1883-11-19 (STA_H_1883-025);I06287, I06356, I06448, I06645, I06646, I06735, I06851, I07076;8
+F01687;I06265;Hermann Breukmann;I05663;Maria Gertrud Westermann;1883-11-20 (KB008_1-007-02), 1883-11-19 (STA_H_1883-025);I06287, I06354, I06446, I06641, I06642, I06731, I06847, I07072;8
 F01688;I06266;Anton Joseph Johannes Kleinalstedde;I05681;Anna Maria Elisabeth Kleinalstedde geb. Rombeck;1883-11-26 (STA_H_1883-029);;0
 F01689;I06274;Hermann Küper;I06275;Maria Cath. Droste;;I06273;1
 F01690;I06282;Fritz Behler;I06283;Dina Fleitmann;;I06281;1
-F01691;I06289;Wilhelm Joseph Meer;I06290;Elisabeth Schülken;;I06288, I06399, I06450, I06600, I06724, I06843;6
+F01691;I06289;Wilhelm Joseph Meer;I06290;Elisabeth Schülken;;I06288, I06397, I06448, I06596, I06720, I06839;6
 F01692;I06294;Fritz Spörkel;I06295;Helene Göddeken;;I06293, I06338;2
-F01693;I05660;Bernard Joseph Schulte;I05733;Maria Elisabeth Schülken;1884-11-29 (KB008_1-007-03), 1884-11-28 (STA_H_1884-034);I06310, I06396, I06434, I06527, I06677, I06762, I06862, I06990;8
+F01693;I05660;Bernard Joseph Schulte;I05733;Maria Elisabeth Schülken;1884-11-29 (KB008_1-007-03), 1884-11-28 (STA_H_1884-034);I06310, I06394, I06432, I06523, I06673, I06758, I06858, I06986;8
 F01694;I05545;Joseph Schulte;I05616;Maria Sibilla Elisabeth Elfert;1884-10-20 (STA_H_1884-025);;0
-F01695;I05832;Wilhelm Beste;I06301;Anna Elisabeth Mathilde Berning;1885-05-22 (KB008_1-007-04), 1885-05-22 (STA_H_1885-007);I06308, I06364, I06419, I06462, I06554;5
-F01696;I06313;Heinrich Deitermann;I06314;Josephine Neuhaus;;I06312, I06368, I06449;3
-F01697;I06316;Anton Theodor Schwarzhoff;I06317;Elisabeth Stoltenbauer;;I06315, I06400, I06557, I06688, I06879;5
-F01698;I06318;Johann Heinrich Fischer;I06319;Maria Josephina Winkelmann;1885-10-03 (KB008_1-008-02), 1885-10-02 (STA_H_1885-024);I06346, I06435, I06473, I06553, I06626, I06720, I06818, I06914;8
-F01699;I06325;Eusebius Kalb;I06326;Maria Elisabeth Netthövel;1885-11-05 (KB008_1-008-04), 1885-11-03 (STA_H_1885-033);I06352, I06415, I06501, I06686, I06802, I06933;6
-F01700;I05615;Hermann Koppelkamp;I06327;Maria Elisabeth Hölken;1885-11-17 (KB008_1-008-05);I06354, I06429, I06541, I06679, I06799, I06860, I07025, I07258;8
-F01701;I05418;Victor Joseph Wilhelm Benke;I06324;Maria Sibilla Henrica Berger;1885-10-27 (KB008_1-008-03), 1885-10-24 (STA_H_1885-031);I06362, I06425, I06477, I06585, I06791, I06880;6
-F01702;I06321;Johann Bernard Heinrich Gellenbeck;I06322;Antonetta Agnes Lucas;1885-10-21 (STA_H_1885-030);I06372, I06427, I06496, I06628, I06774, I06854, I07108;7
+F01695;I05832;Wilhelm Beste;I06301;Anna Elisabeth Mathilde Berning;1885-05-22 (KB008_1-007-04), 1885-05-22 (STA_H_1885-007);I06308, I06362, I06417, I06460, I06550;5
+F01696;I06313;Heinrich Deitermann;I06314;Josephine Neuhaus;;I06312, I06366, I06447;3
+F01697;I06316;Anton Theodor Schwarzhoff;I06317;Elisabeth Stoltenbauer;;I06315, I06398, I06553, I06684, I06875;5
+F01698;I06318;Johann Heinrich Fischer;I06319;Maria Josephina Winkelmann;1885-10-03 (KB008_1-008-02), 1885-10-02 (STA_H_1885-024);I06346, I06433, I06471, I06549, I06622, I06716, I06814, I06910;8
+F01699;I06325;Eusebius Kalb;I06326;Maria Elisabeth Netthövel;1885-11-05 (KB008_1-008-04), 1885-11-03 (STA_H_1885-033);I06350, I06413, I06499, I06682, I06798, I06929;6
+F01700;I05615;Hermann Koppelkamp;I06327;Maria Elisabeth Hölken;1885-11-17 (KB008_1-008-05);I06352, I06427, I06537, I06675, I06795, I06856, I07021, I07254;8
+F01701;I05418;Victor Joseph Wilhelm Benke;I06324;Maria Sibilla Henrica Berger;1885-10-27 (KB008_1-008-03), 1885-10-24 (STA_H_1885-031);I06360, I06423, I06475, I06581, I06787, I06876;6
+F01702;I06321;Johann Bernard Heinrich Gellenbeck;I06322;Antonetta Agnes Lucas;1885-10-21 (STA_H_1885-030);I06370, I06425, I06494, I06624, I06770, I06850, I07104;7
 F01703;I06302;Theodor Ludwig Schwarzhoff;I06303;Elisabeth Theresia Stalterbauer;1885-05-30 (KB008_1-008-01), 1885-05-29 (STA_H_1885-008);;0
 F01704;I06335;Wilh. Beckmann;I06336;Sibilla Gröne gnt. Seher;;I06334;1
-F01705;I06344;Georg Hofzumberge;I06345;Maria Hilberg;;I06343, I06416;2
-F01706;;;I06359;Antonette Nethövel;;I06358;1
-F01707;I06350;Ernst Saarmann;I06351;Sophie Goer;1886-07-22 (KB008_1-009-02);I06393, I06436, I06467;3
-F01708;I05758;Henrich Georg Stimberg;I06355;Maria Catharina Brinkert;1886-10-05 (KB008_1-009-03), 1886-10-04 (STA_H_1886-018);I06395, I06451, I06520, I06697, I06790, I06907;6
+F01705;I06344;Georg Hofzumberge;I06345;Maria Hilberg;;I06343, I06414;2
+F01706;;;I06357;Antonette Nethövel;;I06356;1
+F01707;I06348;Ernst Saarmann;I06349;Sophie Goer;1886-07-22 (KB008_1-009-02), 1886-07-21 (STA_H_1886-011);I06391, I06434, I06465;3
+F01708;I05758;Henrich Georg Stimberg;I06353;Maria Catharina Brinkert;1886-10-05 (KB008_1-009-03), 1886-10-04 (STA_H_1886-018);I06393, I06449, I06516, I06693, I06786, I06903;6
 F01709;I05603;Friedrich Küper genannt Bergfort;I06347;Maria Bernardine Beckmann;1886-07-13 (KB008_1-009-01), 1886-07-12 (STA_H_1886-010);;0
-F01710;I06360;Wilhelm Peter Schulte;I06361;Maria Sophie Elisabeth Korts;1886-11-23 (KB008_1-009-04), 1886-11-15 (STA_H_1886-024);;0
-F01711;I06348;August Garmann;I06349;Sophia Goer;1886-07-21 (STA_H_1886-011);;0
-F01712;I06366;Fritz Behler;I06367;Bernardine Fleitmann;;I06365;1
-F01713;I06375;Theodor Schulte;I06376;Dina von der Wiede;;I06374;1
-F01714;;;I06380;Agnes Feigeler geb. Ketteler;;I06379;1
-F01715;I06386;Fritz Bergforth gt. Küper;I06387;Dina Beckmann;;I06385, I06442, I06491;3
-F01716;I06391;Anton Pühs;I06392;Theresia Schütte;;I06390, I06428, I06499, I06855, I07063;5
-F01717;I06405;Heinrich Timpler;I06406;Maria Schulte;;I06404, I06463, I06583, I06657, I06742, I06910;6
-F01718;I06402;Franz Heinrich Hubbert;I06403;Anna Maria Fischer;1887-11-26 (KB008_1-010-01), 1887-11-25 (STA_H_1887-038);I06444, I06472, I06617;3
-F01719;;;I06410;Maria Deitermann;;I06409;1
-F01720;I06423;Heinrich Buse;I06424;Anna Krimpmann;;I06422;1
-F01721;I05600;Heinrich Wilhelm Stratmann;I05869;Josephine Elisabeth Halstrick;1888-07-18 (KB008_1-010-03), 1888-07-05 (STA_H_1888-029);I06509, I06653, I06768, I06835, I06925, I07288;6
-F01722;I05563;Hermann Koch;I06414;Maria Antonia Gremm;1888-06-26 (KB008_1-010-02), 1888-06-18 (STA_H_1888-025);I06577, I06714;2
-F01723;I05899;Johann Heinrich Buse;I06421;Maria Krimpmann;1888-08-14 (KB008_1-010-04);;0
-F01724;I06412;Joseph Fischer;I06413;Maria Bernardine Wilhelmine Winkelmann;1888-06-08 (STA_H_1888-021);;0
-F01725;I06417;Johann Christoph Meer;I06418;Ludovica Leinke;1888-08-06 (STA_H_1888-034);;0
-F01726;I06438;Hubbert Stratmann;I06439;Josephine Disselkamp;;I06437;1
-F01727;I06440;Johannes Quirinus Neisen;I06441;Maria Deitermann;1889-06-01 (KB008_1-011-01), 1889-05-31 (STA_H_1889-012);I06518;1
-F01728;I06465;Theodor von Overheidt;I06466;Hendrika van Brakel;;I06464;1
-F01729;I06469;Hermann Koch;I06470;Antonette Gremm;;I06468;1
-F01730;I05826;Hermann Heinrich Schulte;I06455;Elisabeth Hüttner;1890-02-15 (KB008_1-011-02);I06471, I06500, I06564, I06623, I06719, I06816, I07062, I07137;8
-F01731;I06480;Otto Wach;I06481;Maria Catharina Meer;1890-11-22 (KB008_1-011-04), 1890-11-17 (STA_H_1890-031);I06495, I06612;2
-F01732;I06478;Joseph Bußmann;I06479;Maria Catharina Averkamp;1890-11-11 (KB008_1-011-03);I06508, I06582, I06656, I06705, I06760, I06827, I06886, I06993, I07110, I07398;10
-F01733;I06475;Joseph Bussmann;I06476;Maria Katharina Behlert;1890-10-31 (STA_H_1890-027);I07197;1
-F01734;I06522;Heinr. Passling;I06523;Antonette Oberhag;;I06521;1
-F01735;I06510;Otto Heinrich Müller;I06511;Pauline Bernardine Schülken;1891-10-24 (KB008_1-012-05), 1891-10-23 (STA_H_1891-032);I06540;1
-F01736;I06492;Franz Eberhard Röckinghausen genannt Holtmann;I05742;Anna Maria Elisabeth Mertens;1891-04-14 (KB008_1-012-02), 1891-04-13 (STA_H_1891-006);I06544;1
-F01737;I06516;Ernst Saarmann;I06517;Bernardina Wehs;1891-11-26 (KB008_1-012-06);I06586, I06678, I06767, I06850;4
-F01738;I06486;Hermann Pennekamp;I06487;Anna Sophia Krimpmann;1891-01-27 (KB008_1-012-01), 1891-01-26 (STA_H_1891-002);I06712, I06809, I06882, I06989;4
-F01739;I06497;Melchior Hermann Wegmann;I06498;Maria Bramsell genannt Nierhoff;1891-05-26 (KB008_1-012-03), 1891-05-25 (STA_H_1891-013);;0
-F01740;I05879;Franz Bernard Schlüter;I06507;Maria Anna Böhmer;1891-10-10 (KB008_1-012-04), 1891-10-09 (STA_H_1891-026);;0
-F01741;I06514;Ernst Laarmann;I06515;Bernardine Weber;1891-11-25 (STA_H_1891-045);;0
-F01742;I06530;Heinrich Mückhaupt;I06531;Caroline Paul;;I06529;1
-F01743;I05885;Theodor Julius Möller;I06533;Caroline Wilhelmine Maria Haase;1892-02-20 (KB008_1-013-03), 1892-02-19 (STA_H_1892-008);I06532;1
-F01744;I06538;Friedrich Haase;I06539;Amalie Reiff;;I06537;1
-F01745;I05841;Johann Wilhelm Schulte;I06526;Elisabeth Bramsel;1892-01-16 (KB008_1-013-01), 1892-01-15 (STA_H_1892-004);I06542, I06644, I06831, I06924, I07114;5
-F01746;I06551;Wilhelm Lucas;I06552;Auguste Grosshonnacke;;I06550, I06661, I06761, I06834, I06945, I07118, I07397;7
-F01747;;;I06556;Maria Stoltenbauer;;I06555;1
-F01748;I06561;Heinrich Hinsse;I06562;Bernardine Schulz;;I06560;1
-F01749;I06566;Friederich Bergforth gt. Küper;I06567;Maria Bernardina Beckmann;;I06565, I06639, I06733, I06830, I06878;5
-F01750;I06569;Laurenz Kalb;I06570;Antonette Netthövel;;I06568;1
-F01751;I06573;Wilhelm Peveling;I06574;Bernardina Spörkel;;I06572;1
-F01752;I06579;Thomas Michalak;I06580;Anna Crescentia Neumann;1893-02-04 (KB008_1-013-05), 1893-02-03 (STA_H_1893-005);I06578, I06667, I06775, I06857, I06983, I07109;6
-F01753;I06536;Friederich Wegmann;I05694;Maria Josephine Inkmann;1892-02-16 (KB008_1-013-02), 1892-02-15 (STA_H_1892-007);I06597, I06662, I06716, I06803, I06852, I06985, I07115;7
-F01754;I05388;Hermann Elfert;I06558;Antonette Wilhelmine Neveling;1892-07-26 (KB008_1-013-04), 1892-07-25 (STA_H_1892-021);;0
-F01755;I06547;Joseph Brauckhoff;I06548;Anna Maria Leitz;1892-05-20 (STA_H_1892-011);;0
-F01756;I06588;Franz Bomholt;I06589;Anna Limberg;;I06587, I06766;2
-F01757;;;I06591;Elisabeth Schmüling;;I06590;1
-F01758;I06593;Hubert Stratmann;I06594;Josephina Disselkamp;;I06592, I06844;2
-F01759;I06602;Anton Püks;I06603;Theresia Schütte;;I06601, I06682, I06740, I06741;4
-F01760;I06607;Carl Dirkes;I06608;Francisca Bals;;I06606;1
-F01761;;;I06610;Anna Abenath;;I06609;1
-F01762;I06614;Joseph Sträterhoff;I06615;Theresia Isenberg;;I06613, I06660, I06713, I06773, I06859, I07201;6
-F01763;I06630;Philipp Saarmann;I06631;Maria Lipperheide;;I06629, I06743, I06778, I06902, I07026, I07284;6
-F01764;I06634;Theodor Pieper;I06635;Bernardina Baumeister;;I06633;1
-F01765;I06637;Heinrich Heisse;I06638;Bernardina Schultz;;I06636;1
-F01766;I06621;Gustav Gabriel;I06622;Anna Lina Abenath;1893-08-29 (KB008_1-013-08), 1893-08-28 (STA_H_1893-019);I06650, I06698;2
-F01767;I06598;Laurenz Kaab;I06599;Antonette Nethöfel;1893-03-23 (KB008_1-013-06);;0
-F01768;I06604;Johann Heinrich Hugendieck;I06605;Helene Neimel;1893-04-14 (KB008_1-013-07);;0
-F01769;I06641;Laurenz Staab;I06642;Antonette Netthövel;;I06640, I06756;2
-F01770;I06648;Johann Hugendieck;I06649;Helena Steimel;;I06647, I06690;2
-F01771;I06658;Wilhelm Bergmann;I06659;Anna Maria Sibylla Fischer;1894-06 (KB008_1-014-03);I06663, I06664, I06988, I07154, I07289;5
-F01772;I06669;Bernard Abenath;I06670;Carolina Stöve;;I06668, I06787, I06891;3
-F01773;I05921;Johann Heinrich Möller;I06651;Maria Sibylla Beckmann;1894-04-10 (KB008_1-014-01), 1894-04-09 (STA_H_1894-008);I06673, I06771, I06893, I07117, I07388;5
-F01774;;;I06675;Anna Bomholt;;I06674;1
-F01775;I06654;Franz Everhard Röckinghausen gt. Holtmann;I06655;Anna Catharina Stentrup;1894-05-08 (KB008_1-014-02), 1894-05-07 (STA_H_1894-017);I06824;1
-F01776;I06665;Wilhelm Kaiser;I06666;Anna Gertrud Kleinübbing geb. Dreiskemper;1894-08 (KB008_1-014-04);;0
-F01777;I06671;Hermann Hasselhoff;I05967;Maria Francisca Bergforth gt. Küper;1894-09 (KB008_1-014-05);;0
-F01778;I06672;Wilh. Joseph Pepping;I05824;Maria Bernardine Streiterhoff;1894-09 (KB008_1-014-06);;0
-F01779;I06680;Hermann Joseph Schülken;I06681;Elisabeth Gertrud Havermann geb. Iffland;1894-11-22 (KB008_1-014-07), 1894-11-19 (STA_H_1894-044);;0
-F01780;I06684;Joseph Schülken;I06685;Gertrud Ißland;;I06683;1
-F01781;I06701;Franz Röckinghausen gt Holtmann;I06702;Catharina Stentrup;;I06700, I06764, I06869, I06968, I07069, I07195;6
-F01782;I06703;Johann Matena;I06704;A[nna] Mar. Elisabeth Schmülling;1895-08 (KB008_1-014-11);I06706;1
-F01783;I06709;Heinrich Sinder;I06710;Josephina Ketteler;;I06708;1
-F01784;I06722;Heinrich Vortkamp;I06723;Anna Zuhorn;;I06721;1
-F01785;I06726;Wilhelm Neuhaus;I06727;Bernardina Heger;;I06725, I06920, I07070, I07188;4
-F01786;I06731;Wilhelm Hugendieck;I06732;Maria Holtröde;;I06730;1
-F01787;I05919;Hermann Werner Bergforth gt Küper;I06707;Anna Maria Bergmann;1895-08-27 (KB008_1-015-01), 1895-08-26 (STA_H_1895-024);I06752, I06826, I06972, I07116;4
-F01788;I06717;Ignatz Michalak;I06718;Elis. Antonia Drüing;1895-11 (KB008_1-015-02);I06763, I06864, I06973, I07066, I07283;5
-F01789;I05896;Heinrich Schulte;I06699;Maria Katharina Schmülling;1895-07-16 (KB008_1-014-10), 1895-07-15 (STA_H_1895-018);I06833, I06889, I07071, I07381;4
-F01790;I06693;Carl Hüttner;I06694;Maria van Ueven;1895-04-30 (KB008_1-014-08), 1895-04-29 (STA_H_1895-007);I06892;1
-F01791;I06695;Clemens Kranefeld;I06696;Paulina Kurig;1895-06 (KB008_1-014-09);;0
-F01792;I06737;Carl Hüttner;I06738;Maria van Weven;;I06736;1
-F01793;I06750;Schulte;I06751;Maria Schmülling;;I06749;1
-F01794;;;I06754;Anna Bomholt;;I06753;1
-F01795;I05932;Carl Philip Müschenborn;I06759;Anna Maria Louise Michels;1896-08-04 (KB008_1-015-05), 1896-08-03 (STA_H_1896-015);I06798, I06829, I06863, I06960, I07171;5
-F01796;I06755;Hugo Rudolph Schulte;I05979;Paula Schulte;1896-07-21 (KB008_1-015-04), 1896-07-18 (STA_H_1896-014);I06825, I06975, I07132;3
-F01797;I06747;Casimir Karpinski;I06015;Anna Maria Elisabeth Abenath;1896-04-21 (KB008_1-015-03), 1896-04-20 (STA_H_1896-007);;0
-F01798;I06757;Friedrich Wilhelm Senft;I06758;Elisabeth Anna Schnitzler;1896-08 (KB008_1-015-06);;0
-F01799;I06769;Friederich Bergforth gt. Küper;I06770;Helena Hannemann geb. Voss;1896-11-28 (KB008_1-015-07);;0
-F01800;;;I06782;Catharina Heineken;;I06781;1
-F01801;I06784;Theodor Franke;I06785;Theodora Böjen;;I06783;1
-F01802;I06793;Georg Helfrich;I06794;Johanna Bohne;;I06792;1
-F01803;I06796;Martin Prick;I06797;Christina Bock;;I06795;1
-F01804;I06801;Franz Schwalvenberg;I05785;Elisabeth Cäcilia Schulte;;I06800;1
-F01805;I06813;Wilhelm Elfert;I06814;Auguste Finster;;I06812, I06815, I06839, I06903, I07050, I07330;6
-F01806;I06003;Franz (Heinrich genannt) Schlüter;I06010;Bernardine Elisabeth Behler;1897-05-18 (KB008_1-015-09), 1897-05-17 (STA_H_1897-016);I06817, I06874, I07400;3
-F01807;I06810;Theodor Idelmann;I06811;Maria Louise Rothe;1897-11-09 (KB008_1-016-03), 1897-11-08 (STA_H_1897-035);I06838, I06951, I07086, I07362;4
-F01808;I05310;Nicolaus Wilhelm Elfert;I06780;Anna Augusta Finster;1897-02-23 (KB008_1-015-08), 1897-02-20 (STA_H_1897-003);;0
-F01809;I06804;Joseph Ferdinand Krengel;I06805;Anna Maria Carolina Klaus;1897-09-02 (KB008_1-016-01), 1897-09-08 (STA_H_1897-028);;0
-F01810;I06806;Valentin Franz Jacob Hildebrandt;I06807;Maria Catharina Röckinghausen gt. Holtmann;1897-09-23 (KB008_1-016-02), 1897-09-22 (STA_H_1897-030);;0
-F01811;I06822;Nicolaus Kotterbach;I06823;Gertrud Höwer;;I06821;1
-F01812;I06841;Laurenz Haab;I06842;Antonette Netthövel;;I06840;1
-F01813;I06819;Heinrich Havermann;I06820;Antoinette Schmülling;1898-01-11 (KB008_1-016-04), 1898-01-10 (STA_H_1898-001);I06883, I07064;2
-F01814;I06023;Friederich Wilhelm Möller;I06828;Auguste Henning;1898-04-18 (STA_H_1898-005);;0
-F01815;I06866;Wilhelm Pathe;I06867;Maria Sprenger;;I06865, I07098, I07342;3
-F01816;I06846;Heinrich Bramsel genannt Niehoff;I06847;Bernardina Schröer;1899-01-24 (KB008_1-016-06), 1899-01-23 (STA_H_1899-005);I06868;1
-F01817;I06872;Carl Teves;I06873;Clara Bülthoff;;I06871, I07080;2
-F01818;;;I06888;Anna Metz geb. Pothe;;I06887;1
-F01819;I06895;Ferdinand Burstedde;I06896;Wilhelmina Hilbring;;I06894, I07194;2
-F01820;I06900;Wilhelm Möllmann;I06901;Clara Nowack;;I06899, I07042, I07173, I07401;4
-F01821;I06066;Theodor Heinrich Hermann Teigeler;I06845;Anna Mar. Cath. Küper;1899-01-18 (KB008_1-016-05), 1899-01-16 (STA_H_1899-003);I06911, I07072, I07364;3
-F01822;I06884;Carl Klein;I06885;Josepha Kalkhoff;1899-10-31 (KB008_1-016-09);I06913, I07032, I07148;3
-F01823;I06848;Hugo Börsken;I06849;Theresia Müller;1899-02 (KB008_1-016-07);;0
-F01824;I06875;Victor Dorn;I06876;Carolina Wickel;1899-09 (KB008_1-016-08);;0
-F01825;I05937;Wilh. Julius Rombeck;I06881;Maria Denneborg;1899-09-25 (STA_H_1899-038);;0
-F01826;I06905;Joseph Schnieder;I06906;Maria Elsbeck;;I06904;1
-F01827;I06918;Hermann Schulte;I06919;Elisabeth Hüffner;;I06917;1
-F01828;I06922;Theodor Gössling;I06923;Maria Kuhlmann;;I06921, I07125;2
-F01829;I06927;Wilhelm Voß;I06928;Maria Teves;;I06926;1
-F01830;I06930;Hermann Tillmann;I06931;Maria Stallmann;;I06929, I07135;2
-F01831;I06937;Wilhelm Wesselbaum;I06938;Bernardina Rüping;;I06936, I07087, I07223;3
-F01832;I06940;Stephan Denninghaus gt Henneke;I06941;Maria Elisabeth Dreischhoff;;I06939, I07010, I07299;3
-F01833;I06948;Joseph Goos;I06949;Elisabeth Mellmann;;I06947;1
-F01834;I06953;Wilhelm Röling;I06954;Theresia Lüke;;I06952, I07091;2
-F01835;I06957;Franz Lettmann;I06958;Maria Maas;;I06956;1
-F01836;I06978;Hermann Maß;I06979;Gertrud Witte;;I06977;1
-F01837;I05832;Wilhelm Beste;I06966;Josephina Pentrup;1900-10-02 (KB008_1-017-05);I06980, I07209;2
-F01838;I06970;Heinrich Arndt;I06971;Sophia Schlechter;1900-10-23 (KB008_1-017-06);I07142, I07405;2
-F01839;I06908;Joseph Wenner;I06909;Anna Goos;1900-02 (KB008_1-017-01);;0
-F01840;I06934;Wilhelm Rüter gt. Freihoff;I06935;Anna Schonlau;1900-05 (KB008_1-017-02);;0
-F01841;I06961;Joh. Heinrich Ruhoff;I06962;Theresia Holtmann;1900-09-18 (KB008_1-017-03);;0
-F01842;I06963;Heinrich Pothmann;I06964;Augusta Elfert;1900-09-20 (KB008_1-017-04);;0
-F01843;I06997;Johann Strothkemper;I06998;Josephina Neuhaus;;I06996;1
-F01844;I07000;Heinrich Arndt;I07001;Josephina Schlechter;;I06999;1
-F01845;I07008;Bernard Kotarp;I07009;Maria Plumpe;;I07007;1
-F01846;I07016;Theodor Wember;I07017;Elisabeth Hemeier;;I07015, I07206;2
-F01847;I07019;Anton Hanz;I07020;Franziska Dluzewski;;I07018;1
-F01848;I07022;Hermann Rohmann;I07023;Elisabeth König;;I07021, I07172;2
-F01849;I07029;Johann Gößling;I07030;Anna Sommer;;I07028, I07031, I07307;3
-F01850;I07034;Heinrich Schlüter;I07035;Dina Behler;;I07033;1
-F01851;I07044;Carl Hüttner;I07045;Maria Hüttner geb. …;;I07043;1
-F01852;;;I07047;Maria Theresia Kalkhoff;;I07046;1
-F01853;I07052;Karl Müschenborn;I07053;Louise Michels;;I07051;1
-F01854;I07055;Heinrich Bramsel gt Nierhoff;I07056;Dina Schröer;;I07054;1
-F01855;I07058;Johann Drombrowski;I07059;Franziska Kurezka;;I07057, I07229;2
-F01856;I06030;Heinrich Hermann Havermann;I07002;Christina Anna Schilling;1901-05-30 (KB008_1-017-09);I07090;1
-F01857;I07038;Theodor Plumpe;I07039;Wilhelmine Siemann;1901-11 (KB008_1-018-03);I07127, I07308;2
-F01858;I05563;Hermann Koch;I07037;Elisabeth Sinder;1901-10-29 (KB008_1-018-01);I07165;1
-F01859;I07011;Joseph Behler;I07012;Maria Gertrud Schmülling;1901-07-16 (KB008_1-017-12);I07190, I07382;2
-F01860;I06981;Heinrich Ballensiefer;I06142;Johanna Sibilla Wieland;1901-01-08 (KB008_1-017-07);;0
-F01861;I06994;Heinr. August Meßbauer;I06995;Maria Bernardina Lipporte;1901-04-16 (KB008_1-017-08);;0
-F01862;I07003;Johann Kerebom;I07004;Maria Winkelmann gt. Buerstedde;1901-06 (KB008_1-017-13);;0
-F01863;I07005;Valentin Welniczack;I07006;Agnes Adamska;1901-06-05 (KB008_1-017-10);;0
-F01864;I07013;Wilhelm Tewes;I07014;Wilhelmina Bölthoff;1901-07-16 (KB008_1-017-11);;0
-F01865;I07040;Joseph Sniadowski;I07041;Martha Küchmeister;1901-11 (KB008_1-018-02);;0
-F01866;I07078;Johann Baumeister;I07079;Olga Halfmann;;I07077, I07394;2
-F01867;I07084;Johannes Bellers;I07085;Wilhelmina Klocke;;I07083;1
-F01868;I07093;August Mehlbauer;I07094;Dina Lipporte;;I07092;1
-F01869;I07096;Wilhelm Sinder;I07097;Clementina Sinder geborene Müller;;I07095;1
-F01870;I07106;Wilhelm Teves;I07107;Wilhelmina Büllhoff;;I07105;1
-F01871;I07112;Theodor Hegemann;I07113;Carolina Sellinghoff;;I07111;1
-F01872;I07121;Johann Strackemper;I07122;Josephine Neuhaus;;I07120;1
-F01873;I07139;Catharino Pelizaro;I07140;Antonia Schlaviro;;I07138, I07363;2
-F01874;I07146;Joseph Goos;I07147;Elisabeth Wellmann;;I07145;1
-F01875;I06107;Theodor Hubertus Behler;I07104;Antonia Johanna Schmülling;1902-05-14 (KB008_1-018-07);I07182, I07309;2
-F01876;I07136;Anton Hölter;I06132;Francisca Sindern;1902-11-11 (KB008_1-019-03);I07219, I07404;2
-F01877;I06099;Carl Joseph Tüllmann;I07119;Maria Bernardina Goos;1902-10 (KB008_1-018-09);I07233;1
-F01878;I07143;Joseph Brüning;I07144;Maria Rüter;1902-11-25 (KB008_1-019-05);I07256;1
-F01879;I07067;Heinrich Lüns;I07068;Gertrud Klüsener;1902-01 (KB008_1-018-04);;0
-F01880;I07089;Bernard Genius;I06085;Elisabeth Bernardine Behler;1902-04 (KB008_1-018-05);;0
-F01881;I07099;Johann Heinrich Gössling;I07100;Anna Maria Ketteler;1902-05 (KB008_1-018-08);;0
-F01882;I07102;Caspar Kalkhoff;I07103;Auguste Klaus;1902-05-13 (KB008_1-018-06);;0
-F01883;I07123;Carl Wilhelm Wiemers;I07124;Maria Elisabeth Klaus;1902-10-14 (KB008_1-019-01);;0
-F01884;I07130;Theodor Heinrich Fissahn;I07131;Anna Antonette Frentrop;1902-11 (KB008_1-019-04);;0
-F01885;I07133;Wilhelm Runge;I07134;Athanasia Schulte;1902-11-04 (KB008_1-019-02);;0
-F01886;I07169;Wilhelm Benke;I07170;Henrika Strathaus gen. Berger;;I07168;1
-F01887;I07177;Johann Trimborn;I07178;Elisabeth Schäfer;;I07176;1
-F01888;I07180;Joseph Dolny;I07181;Maria Wlodarek;;I07179, I07341;2
-F01889;I07192;Heinrich Recker;I07193;Ludovica Limberg;;I07191;1
-F01890;I07199;Anton Brinkmöller;I07200;Elisabeth Thier;;I07198;1
-F01891;I07216;Wilhelm Runge;I07217;Theresia Schulte;;I07215, I07361;2
-F01892;I07221;Heinrich Schnüü;I07222;Louise Riese;;I07220;1
-F01893;I07225;Heinrich Gremm;I07226;Alwine Klaus;;I07224;1
-F01894;I07231;Heinrich Kettler;I07232;Christina Schäfer;;I07230;1
-F01895;I07241;Thomas Markowiak;I07242;Maria Przybylak;;I07240;1
-F01896;I07244;Heinrich Hoppe;I07245;Gertrud Baumann;;I07243;1
-F01897;I07247;Wilhelm Stracke;I07248;Antonia Frerick;;I07246;1
-F01898;I07251;Bernard Notarp;I07252;Maria Plumpe;;I07250;1
-F01899;I07254;Carl Hüttner;I07255;Maria van Uren;;I07253;1
-F01900;I07213;Ludwig Clemens Lücke;I07214;Maria Louise Beckmann;1903-09-17 (KB008_1-020-08);I07351;1
-F01901;I07155;Martin Krajczewski;I07156;Angelica Klenner;1903 (KB008_1-019-07);;0
-F01902;I07157;Franz Emil Grothoff;I07158;Francisca Schulte-Hafermann;1903 (KB008_1-019-08);;0
-F01903;I07159;Heinrich Joseph Gremm;I07160;Carolina Albina Claus;1903-01-15 (KB008_1-019-06);;0
-F01904;I07162;Johannes Vinken;I07163;Elisabeth Neumann;1903-02-14 (KB008_1-020-01);;0
-F01905;I07174;Heinrich Ferdinand Hölken;I07175;Maria Agnes Hölken geb. Kleine Holtforth;1903-04-21 (KB008_1-020-02);;0
-F01906;I07184;Wilhelm Berkenkamp;I07185;Elisabeth Goos;1903-05 (KB008_1-020-04);;0
-F01907;I07186;Wilhelm Welphoff gnt. Goos;I07187;Maria Urnek;1903-05-02 (KB008_1-020-03);;0
-F01908;I07204;Johannes Hüning;I07205;Anna Berning;1903-08 (KB008_1-020-06);;0
-F01909;I07207;Stephan Kaczmarek;I07208;Louise Auwerkamp;1903-08-18 (KB008_1-020-05);;0
-F01910;I07211;Friedrich Wilhelm Heitfeld;I07212;Anna Maria Abenath geb. Stöve;1903-09-10 (KB008_1-020-07);;0
-F01911;I07236;Franz Robert;I07237;Anna Maria Lötte;1903-11-24 (KB008_1-021-01);;0
-F01912;I07238;Wilhelm Joseph Leushacke;I07239;Emma Haffner;1903-11-28 (KB008_1-021-02);;0
-F01913;I07280;Alexander Haffner;I07281;Maria Wallasek;;I07279;1
-F01914;I07286;Theodor Tüker;I07287;Lina Schwarze;;I07285;1
-F01915;I07291;Joseph Leider;I07292;Anna Zurhorst;;I07290;1
-F01916;I07302;Theodor Imenkamp;I07303;Gertrud Mertens;;I07301;1
-F01917;I07305;Hermann Havermann;I07306;Anna Havermann geb. Schilling;;I07304;1
-F01918;I07311;Johann Pieper;I07312;Theresia Lensing;;I07310;1
-F01919;I07315;Franz Joseph Ende;I07316;Maria Sternberg;;I07314;1
-F01920;I07318;Anton Kazmierczak;I07319;Marijanna Dudziak;;I07317;1
-F01921;I07323;Joseph Thönnissen;I07324;Maria Keimes;;I07322;1
-F01922;I07326;Anton Breidebach;I07327;Maria Koch;;I07325;1
-F01923;I07332;Johann Jablonski;I07333;Auguste Ebert;;I07331;1
-F01924;I07335;Röckinghausen gen. Holtmann;I07336;Catharina Stentrup;;I07334;1
-F01925;I07339;Carl Tewes;I07340;Clara Böllhoff;;I07338;1
-F01926;I07346;Anton Schalla;I07347;Franziska Klein;;I07345;1
-F01927;I07349;Franz Rother;I07350;Maria Pepping;;I07348;1
-F01928;I07354;Heinrich Kötter;I07355;Maria Hubbert;;I07353;1
-F01929;I07359;Stephan Averkamp;I07360;Louise Averkamp;;I07358;1
-F01930;I07366;Theodor Otte;I07367;Bernardina Kurig;;I07365;1
-F01931;I07369;Otto Kranz;I07370;Wilhelmine Schwarze;;I07368;1
-F01932;I07372;Vincent Kurowski;I07373;Maria Rybartzyk;;I07371;1
-F01933;I07375;Jakob Peter;I07376;Elisabeth Scholz;;I07374;1
-F01934;I07386;Hermann Kesper;I07387;Maria Bergmann;;I07385;1
-F01935;I07390;Anton Pikali;I07391;Genovefa Lipa;;I07389;1
-F01936;I07259;Joseph Willmer;I07260;Antonie Bramsell gen. Nierhoff;1904 (KB009_1-003-04);;0
-F01937;I07261;Johann Goer;I07262;Elisabeth Joemann;1904 (KB009_1-003-05);;0
-F01938;I07263;Heinrich Joseph Lenshake;I07264;Franziska Leonardine Berkenkamp;1904 (KB009_1-003-09);;0
-F01939;I07265;Hubert Schrüer;I07266;Emma Schwarze;1904 (KB009_1-003-10);;0
-F01940;I07267;Isidor Dombrowski;I07268;Marianna Mikolayczak;1904 (KB009_1-003-11);;0
-F01941;I07269;Johann Stöve;I07270;Bernardine Dingemann geb. Buermann;1904 (KB009_1-004-01);;0
-F01942;I07271;Wilhelm Kastner;I07272;Gertrud Maus;1904 (KB009_1-004-03);;0
-F01943;I07273;Adolf Kottbusch;I07274;Maria Fuchs;1904 (KB009_1-004-04);;0
-F01944;I07275;Wendelin Rützel;I07276;Anna Catharina Dora Schlechter;1904 (KB009_1-004-05);;0
-F01945;I07277;Johann Sachewicz;I07278;Mathilde Ristau;1904 (KB009_1-004-06);;0
-F01946;I07293;Franz Joseph Beckmann;I07294;Lisette Lindemann;1904-02-09 (KB009_1-003-01);;0
-F01947;I07295;Heinrich Paus;I07296;Maria Adelheid Nienhaus;1904-02-09 (KB009_1-003-02);;0
-F01948;I06030;Heinrich Hermann Havermann;I07297;Catharina Bleßmann;1904-02-09 (KB009_1-003-03);;0
-F01949;I07320;Wilhelm Beckmann;I07321;Alwine Gertrud Lindemann;1904-05-10 (KB009_1-003-06);;0
-F01950;I07328;Anton Kammermann;I07329;Regina Sprenger;1904-05-17 (KB009_1-003-07);;0
-F01951;I07343;Franz Küper;I07344;Maria Louise Lettmann;1904-07-06 (KB009_1-003-08);;0
-F01952;I07395;Wilhelm Wolf;I07396;Susanna Backes;1904-11-15 (KB009_1-004-02);;0
-F01953;I07413;Peter Schwarz;I07414;Regina Bassdorf;1905-01-15 (KB009_1-004-07);;0
-F01954;I07416;Andreas Zachewicz;I06419;Elis. Josephine Beste;1905-01-31 (KB009_1-004-08);;0
-F01955;I07417;Bernard Wormland;I07418;Maria Theresia Hubbert;1905-02-28 (KB009_1-004-10);;0
-F01956;I07419;Anton Jansen;I07420;Maria Agatha Mettemeyer;1905-03-02 (KB009_1-004-09);;0
-F01957;I07423;Heinrich Hennigfeld;I07424;Pauline Henriette Maus;1905-04-30 (KB009_1-005-01);;0
-F01958;I07428;Wenzel Krimpmann;I07429;Maria Joemann;1905-05-14 (KB009_1-005-02);;0
-F01959;I07430;Bernard Boelhauve;I07431;Elisabeth Schemberg (Schomberg);1905-05-14 (KB009_1-005-03);;0
-F01960;I07432;Wilhelm Sinder;I07433;Martha Leopold;1905-06-08 (KB009_1-005-04);;0
-F01961;I07438;Franz Sander;I07439;Josephine Elfert;1905-08-23 (KB009_1-005-05);;0
-F01962;I07441;Valentin Conradi;I07442;Bernardine Hemmann;1905-09-17 (KB009_1-005-11);;0
-F01963;I07444;Anton Lobert;I06311;Josephine Havermann;1905-09-26 (KB009_1-005-06);;0
-F01964;I07446;Heinrich Johann Heimeier;I07447;Anna Maria Louise Idelmann geb. Rothe;1905-10-10 (KB009_1-005-07);;0
-F01965;I07448;Peter Beckbauer;I07449;Clementine Schulte Hubbert gen. Hölken;1905-10-31 (KB009_1-005-08);;0
-F01966;I07451;Wilhelm Stratmann;I07452;Anna Maria Theresia Klose;1905-11-09 (KB009_1-005-09);;0
-F01967;I07454;Franz Černý;I07455;Aloisia Kreidl;1905-11-19 (KB009_1-005-10);;0
-F01968;I07456;Friedrich Hahn;I07457;Maria Bröckerhoff;1905-11-26 (KB009_1-006-01);;0
-F01969;I07459;Heinrich Ohmann;I07460;Mathilde Hegemann;1906 (KB009_1-006-04);;0
-F01970;I07461;Johann Tappe;I07462;Elisabeth Gössling;1906 (KB009_1-006-05);;0
-F01971;I07463;Paul Jancic;I07464;Theresia Lukanc;1906-01-09 (KB009_1-006-02);;0
-F01972;I07465;Andreas Hottenrott;I07466;Wilhelmine Helene Kerwer;1906-01-18 (KB009_1-006-03);;0
-F01973;I07475;Felix Aloysius Schwank;I07476;Elisabeth Klären;1906-05-12 (KB009_1-006-06);;0
-F01974;I07479;Philipp Kracht;I07480;Anna Vinkemeyer;1906-06-03 (KB009_1-006-07);;0
-F01975;I07482;Wenzel Tuestra;I07483;Anna Vondrlik;1906-07-12 (KB009_1-006-08);;0
-F01976;I07484;Hermann Schomberg;I07485;Rosa Seewald;1906-07-17 (KB009_1-006-09);;0
-F01977;I07486;Johann Wilhelm Kostedde;I07487;Maria Christine Schomberg;1906-07-17 (KB009_1-006-10);;0
-F01978;I07492;Carl Anton Köbbing;I06284;Maria Clementine Stratmann;1906-08-01 (KB009_1-007-01);;0
-F01979;I07497;Franz Preuss;I07498;Wilhelmine Bienert;1906-09-09 (KB009_1-007-02);;0
-F01980;I07504;Heinrich Degener;I07505;Gertrud Klären;1906-10-21 (KB009_1-007-03);;0
-F01981;I07506;Mathias Marquart;I07507;Elisabeth Materna;1906-10-30 (KB009_1-007-04);;0
-F01982;I07515;Ernst Joseph von der Locht;I07516;Bernardine Lötte;1907-01-08 (KB009_1-007-05);;0
-F01983;I07517;Johann Dobrzynski;I07518;Elisabeth Zimmermann;1907-01-08 (KB009_1-007-06);;0
-F01984;I07519;David Kasna;I07520;Agnes Kleinbenschädl;1907-01-08 (KB009_1-007-07);;0
-F01985;I07521;Friedrich Behler;I07522;Bernardine Auguste Feldkämper;1907-01-15 (KB009_1-007-08);;0
-F01986;I07523;Emil Friedrich Goldammer;I07524;Anna Gertrud Ickerrodt;1907-01-24 (KB009_1-007-09);;0
-F01987;I07525;Leo Rützel;I07526;Anna Mathilde Gies;1907-01-27 (KB009_1-008-01);;0
-F01988;I07527;Johann Theodor Otte;I07528;Maria Gertrud Hörsgen;1907-01-29 (KB009_1-007-10);;0
-F01989;I07531;Aloys Block;I07532;Louise Gertrud Lötte;1907-02-06 (KB009_1-008-02);;0
-F01990;I07533;Ferdinand Tillmann;I07534;Maria Helena Bergfort;1907-02-07 (KB009_1-008-03);;0
-F01991;I07538;August Schulte-Ladbeck;I07539;Caroline Tömann;1907-04-28 (KB009_1-008-06);;0
-F01992;I07540;Johann van den Boogaart;I07541;Veronika Schreiner;1907-04-30 (KB009_1-008-04);;0
-F01993;I07543;Johann Kodat;I07544;Josephine Lukanc;1907-05-18 (KB009_1-008-05);;0
-F01994;I07546;Johann August Koschyk;I07547;Maria Anna Dittrich;1907-05-25 (KB009_1-008-07);;0
-F01995;I07551;Theodor Ludwig Sprenger;I07552;Maria Josephine Hölscher;1907-07-17 (KB009_1-008-08);;0
-F01996;I07554;Laurenz Gallistl;I07555;Maria Wagner;1907-07-27 (KB009_1-008-09);;0
-F01997;I07556;Franz Harlinghausen;I07557;Hedwig Enning;1907-07-28 (KB009_1-008-10);;0
-F01998;I07558;Heinrich Bergstermann;I07559;Mathilde Woytaschek;1907-08-11 (KB009_1-009-01);;0
-F01999;I07561;Nicolaus Salden;I07562;Josina van Bergen;1907-08-25 (KB009_1-009-02);;0
-F02000;I07566;Heinrich John;I07567;Theodora Gertrud Kleine Asbrock;1907-09-04 (KB009_1-009-03);;0
-F02001;I07569;Hermann Koppelkamp;I07570;Franziska Frentrop;1907-09-08 (KB009_1-009-04);;0
-F02002;I07574;Johann Fister;I07575;Louise Maria Tappe gen. Gödeken;1907-09-17 (KB009_1-009-05);;0
-F02003;I07577;Johann Müller;I07578;Maria Ginsky;1907-09-22 (KB009_1-009-06);;0
-F02004;I07579;Richard Zimmermann;I06436;Johanna Saarmann;1907-09-25 (KB009_1-009-07);;0
-F02005;I07582;Viktor Riedel;I07583;Anna Krüger;1907-10-20 (KB009_1-009-08);;0
-F02006;I07586;Joseph Makowiak;I07587;Rosa Schattka;1907-11-18 (KB009_1-009-10);;0
-F02007;I07588;Theodor Neuhaus;I07589;Antonia Chmielewski;1907-11-20 (KB009_1-009-09);;0
-F02008;I07590;Wilhelm Köster;I07591;Bernardine Beckmann;1907-11-24 (KB009_1-009-11);;0
-F02009;I07596;Ignatius Pawlak;I07597;Hedwig Kauch;1908 (KB009_1-010-01);;0
-F02010;I07598;Franz Pindara;I07599;Marianna Petzold;1908 (KB009_1-010-02);;0
-F02011;I07600;Ignaz Kodat;I07601;Friederike Buschmann;1908 (KB009_1-011-02);;0
-F02012;I07602;Heinrich Elfert;I07603;Maria Tigges;1908 (KB009_1-011-03);;0
-F02013;I07604;Joseph Perdec;I07605;Johanna Plaker;1908 (KB009_1-011-04);;0
-F02014;I07606;Albert Ostowicz;I07607;Jadwiga Gogol;1908 (KB009_1-011-05);;0
-F02015;I07608;Thomas Kopec;I07609;Catharina Paszkosiak;1908 (KB009_1-011-06);;0
-F02016;I07614;Franz August Bomholt;I07615;Clara Nowak verw. Mollmann;1908-02-11 (KB009_1-010-03);;0
-F02017;I07618;Stanislaus Pilarski;I07619;Catharina Cukiernik;1908-02-27 (KB009_1-010-04);;0
-F02018;I07621;Adalbert Taterka;I07622;Boleslawa Lubiejewski;1908-03-03 (KB009_1-010-05);;0
-F02019;I07635;Wilhelm Pieper;I07636;Anna Frentrup;1908-05-05 (KB009_1-010-06);;0
-F02020;I06271;Wilhelm Sinder;I07639;Friederike Rothe;1908-05-19 (KB009_1-010-07);;0
-F02021;I06246;Joseph Hubert Stratmann;I07641;Emma Stratmann geb. Leupold;1908-05-27 (KB009_1-010-08);;0
-F02022;I07645;Michael Michalak;I07646;Maria Catharina Saarmann;1908-06-11 (KB009_1-010-09);;0
-F02023;I07648;August Klären;I06239;Francisca Peveling;1908-06-23 (KB009_1-010-10);;0
-F02024;I07649;Franz Kotzbach;I07650;Marianna Sobaszek;1908-06-23 (KB009_1-010-11);;0
-F02025;I07657;Johann Tuchshofer;I07658;Anna Krottmeyer;1908-07-28 (KB009_1-011-01);;0
-F02026;I07671;Matthäus Smrekar;I07672;Anna Lukanc;1908-09-28 (KB009_1-011-07);;0
-F02027;I07678;Heinrich Wilhelm Julius Brenzel;I06082;Francisca Johanna Wieland;1908-11-10 (KB009_1-011-08);;0
-F02028;I07680;Adalbert Kempinski;I07681;Constantia Łakowska;1908-12-19 (KB009_1-011-09);;0
-F02029;I07684;Franz Klarzynski;I07685;Johanna Makrutzki;1908-12-22 (KB009_1-011-10);;0
-F02030;I05932;Carl Philip Müschenborn;I07694;Theresia Heisterkamp;1909-02-16 (KB009_1-012-01);;0
-F02031;I07695;Anton Maniak;I07696;Cornelia Kalinowska;1909-02-16 (KB009_1-012-02);;0
-F02032;I07698;Joseph Filipiak;I07699;Franziska Wielinska;1909-03-02 (KB009_1-012-03);;0
-F02033;I07706;Heinrich Gottfried Elfert;I07707;Auguste Michels;1909-04-27 (KB009_1-012-04);;0
-F02034;I07710;Heinrich Goos;I07711;Maria Bernardine Schröder;1909-05-11 (KB009_1-012-05);;0
-F02035;I07715;Heinrich Wilhelm Zigger;I06373;Gertrud Josephine Rombeck;1909-06-16 (KB009_1-012-06);;0
-F02036;I07723;Johannes Tönnes;I06362;Elisabeth Bencke;1909-09-09 (KB009_1-012-07);;0
-F02037;I07724;Paul Stiller;I07725;Anna Steppling;1909-09-12 (KB009_1-012-08);;0
-F02038;I07726;Johannes Schnettger;I07727;Johanna Schulte-Havermann;1909-09-19 (KB009_1-012-09);;0
-F02039;I07732;Carl Schwarzhoff;I07733;Carolina Tullius;1909-10-10 (KB009_1-012-10);;0
-F02040;I07735;Gustav Wiesmann;I07736;Anna Peveling gen. Schlüter;1909-10-26 (KB009_1-013-01);;0
-F02041;I07741;Friedrich Karl Berens;I06206;Lucia Wieland;1909-11-24 (KB009_1-013-02);;0
-F02042;I07747;Anton Michalak;I07748;Stanislawa Kosik;1910 (KB009_1-013-08);;0
-F02043;I07749;Joseph Taczkiewicz;I07750;Antonia Kolanczyk;1910 (KB009_1-013-10);;0
-F02044;I07751;Joseph Michalak;I07752;Marianna Konieczna;1910 (KB009_1-014-02);;0
-F02045;I07753;Heinrich Brüggemann;I07754;Eugenie Haesel;1910 (KB009_1-014-03);;0
-F02046;I07755;Adalbert Kowala;I07756;Josepha Dankowska;1910-01-16 (KB009_1-013-03);;0
-F02047;I06162;Joseph Anton Lettmann;I07759;Anna Strotmann;1910-01-25 (KB009_1-013-04);;0
-F02048;I07760;Johann Wieczorek;I07761;Josepha Szczepaniak;1910-02-05 (KB009_1-013-05);;0
-F02049;I07770;Carl Wilhelm Klauke;I06248;Elis. Sibilla Beckmann;1910-04-12 (KB009_1-013-06);;0
-F02050;I06287;Johannes Hermann Breukmann;I07773;Anna Mertens;1910-04-20 (KB009_1-013-07);;0
-F02051;I07777;Johann Giezek;I07778;Marianna Psikus;1910-05-24 (KB009_1-013-09);;0
-F02052;I05840;Franz Schwalvenberg;I05785;Elisabeth Cäcilia Schulte;1910-06-07 (KB009_1-013-11);;0
-F02053;I07782;Joseph Lüning;I06300;Hermine Johanna Schulte;1910-06-23 (KB009_1-014-01);;0
-F02054;I07785;Franz Tennemann;I07786;Maria Hölscher;1910-07-10 (KB009_1-014-04);;0
-F02055;I07792;Joseph Hölscher;I07793;Anna Schulte-Havermann;1910-08-07 (KB009_1-014-05);;0
-F02056;I07800;Hermann Bomas;I07801;Anna Kaufmanns-Ännken;1910-08-21 (KB009_1-014-06);;0
-F02057;I07802;Anton Rennefeld;I07803;Carolina Tönnies gen. Lötte;1910-09-01 (KB009_1-014-08);;0
-F02058;I07804;Heinrich Trachternach;I06399;Anna Maria Elisabeth Mehr;1910-09-06 (KB009_1-014-07);;0
-F02059;I07810;Albert Timpler;I07811;Maria Stroth;1910-10-09 (KB009_1-014-09);;0
-F02060;I07812;Wilhelm Weitkamp-Neuhaus;I07813;Luise Steller;1910-10-16 (KB009_1-014-10);;0
-F02061;I07816;Stanislaus Grobelny;I07817;Gertrud Ader;1910-10-25 (KB009_1-014-11);;0
-F02062;I07821;Laurentius Pindara;I07822;Maria Kajorowska;1910-11-20 (KB009_1-015-01);;0
-F02063;I07829;Stanislaus Jerusel;I07830;Veronika Makowiak;1911-01-29 (KB009_1-015-02);;0
-F02064;I07836;Theodor Wilhelm Lukas;I07837;Maria Liebing;1911-02-22 (KB009_1-015-03);;0
-F02065;I06352;Wilhelm Kalb;I07842;Maria Waterkotte;1911-04-27 (KB009_1-015-04);;0
-F02066;I07848;Emil Wiesmann;I07849;Elisabeth Schlingermann;1911-05-28 (KB009_1-015-05);;0
-F02067;I07850;Casimir Gaszka;I07851;Marianna Surdyk;1911-05-28 (KB009_1-015-06);;0
-F02068;I07875;Johannes Dzienny;I07876;Victoria Wezek;1911-10-15 (KB009_1-015-07);;0
-F02069;I07878;Wilhelm Elfert;I07879;Auguste Brockmann;1911-11-15 (KB009_1-015-08);;0
-F02070;I07885;Johann Schulte-Havermann;I07886;Wilhelmine Teismann;1912-01-14 (KB009_1-015-09);;0
-F02071;I07889;Joseph Kazmierczak;I07890;Anna Petzold;1912-01-21 (KB009_1-015-10);;0
-F02072;I07900;Joseph Adolf Triffterer;I06365;Antonia Hedwig Behler;1912-04-16 (KB009_1-016-01);;0
-F02073;I07903;Heinrich Kettler;I07904;Lisette Kalb;1912-05-05 (KB009_1-016-02);;0
-F02074;I06214;Wilhelm Behler;I06372;Antonette Gellenbeck;1912-05-14 (KB009_1-016-03);;0
-F02075;I07908;Eugen Gustav Gies;I06425;Maria Anna Benke;1912-05-21 (KB009_1-016-04);;0
-F02076;I07921;Anton Brinkmöller;I07922;Elisabeth Beckmann;1912-08-25 (KB009_1-016-05);;0
-F02077;I07928;Emil Gebauer;I07929;Helene Wlazik;1912-10-13 (KB009_1-016-06);;0
-F02078;I07933;Heinrich Brinkmöller;I07934;Maria Buermann;1912-10-27 (KB009_1-016-07);;0
-F02079;I07935;Hermann Teismann;I07936;Anna Lissmann;1912-10-27 (KB009_1-016-08);;0
-F02080;I07940;Valentin Kmieczak;I07941;Veronika Barowiak;1912-11-10 (KB009_1-016-09);;0
-F02081;I06229;Franz Clemens Rombeck;I07944;Maria Dierkes;1912-11-28 (KB009_1-016-10);;0
-F02082;I07951;Ignatz Tomaszewski;I07952;Marianna Patalas;1913 (KB009_1-017-08);;0
-F02083;I07955;Carl Schwarzhoff;I07956;Frieda Witteborg;1913-01-15 (KB009_1-017-01);;0
-F02084;I07968;Michael Kuzlan;I07969;Josepha Kuzlan geb. Jankowiak;1913-04-24 (KB009_1-017-02);;0
-F02085;I07970;Franz Giezek;I07971;Marianna Bawolska;1913-04-29 (KB009_1-017-03);;0
-F02086;I07973;Theodor Tömann;I07974;Maria Kötter gen. Hülshoff;1913-06-10 (KB009_1-017-04);;0
-F02087;I07975;Adolf Peveling;I07976;Anna Böster;1913-06-17 (KB009_1-017-05);;0
-F02088;I07977;Albert Piehs;I07978;Johanna Dreber;1913-06-18 (KB009_1-017-06);;0
-F02089;I06346;Johann Hermann Fischer;I07979;Ludovica Siepe;1913-06-25 (KB009_1-017-07);;0
-F02090;I07996;Heinrich Johann Wessinghagen;I07997;Carolina Fischer;1913-10-23 (KB009_1-017-09);;0
-F02091;I08004;Paul Schulz;I08005;Valeria Ziolkowski;1914-01-13 (KB009_1-018-01);;0
-F02092;I05896;Heinrich Schulte;I08008;Franziska Baumeister;1914-01-21 (KB009_1-018-02);;0
-F02093;I08017;Ignatz Kaczmarek (jetzt Kreczman);I06582;Elisabeth Bussmann;1914-04-25 (KB009_1-018-03);;0
-F02094;I06236;Hermann Wilhelm Peveling;I08022;Josephine Aufderkamp;1914-05-12 (KB009_1-018-04);;0
-F02095;I08024;Anton Kaczmarek;I08025;Gertrud Riemann;1914-05-14 (KB009_1-018-05);;0
-F02096;I08026;Friedrich Hüning;I08027;Johanna Sinder;1914-05-19 (KB009_1-018-06);;0
-F02097;I08028;Paul Neugebauer;I08029;Pauline Geissler;1914-05-22 (KB009_1-018-07);;0
-F02098;I06356;Johannes Brockmann (Breukmann);I06371;Antonia Bernardine Wieland;1914-07-08 (KB009_1-018-08);;0
-F02099;I08034;Hugo Schippmann;I06509;Elisabeth Stratmann;1914-07-08 (KB009_1-018-09);;0
-F02100;I08038;Johannes Gores;I08039;Agnes Brinckmöller;1914-08-02 (KB009_1-018-10);;0
-F02101;I08040;Valentin Kaluzni;I08041;Auguste Schulte;1914-08-02 (KB009_1-018-11);;0
-F02102;I08060;Heinrich Wiebringhaus;I08061;Emilie Benke;1915-01-20 (KB009_1-019-01);;0
-F02103;I08083;Bernard Saarmann;I08084;Agnes Elisabeth Bauernfeind;1915-06-26 (KB009_1-019-02);;0
-F02104;I08123;Maximilian Krause;I08124;Auguste Lukas;1916-05-09 (KB009_1-019-03);;0
-F02105;I08130;Johann Kott;I08131;Stanislawa Stutzki;1916-06-19 (KB009_1-019-04);;0
-F02106;I08133;Wilhelm Anton Hubert Hölsker;I08134;Anna Antonette Neissen;1916-08-26 (KB009_1-019-05);;0
-F02107;I06612;Johann Otto Wach;I08145;Anna Maria Nocker;1917-01-30 (KB009_1-019-06);;0
-F02108;I08149;August Lukas;I08150;Adelheid Catharina van Hüth;1917-03-02 (KB009_1-019-07);;0
-F02109;I06429;Hermann Koppelkamp;I08154;Maria Aufderheide;1917-05-16 (KB009_1-020-01);;0
-F02110;I08157;Stanislaus Paul;I08158;Catharina Paul geb. Janas;1917-06-14 (KB009_1-020-02);;0
-F02111;I06527;Wilhelm Schulte;I08162;Elisabeth Waterkotte;1917-10-16 (KB009_1-020-03);;0
-F02112;I08167;Hermann Rupieper;I08168;Maria Wach;1917-11-25 (KB009_1-020-04);;0
-F02113;I08179;Theodor Heinrich Vierhaus;I08180;Hedwig Hermine Dirks;1918-05-11 (KB009_1-020-05);;0
-F02114;I08182;Joseph Koppelkamp;I08183;Maria Hulda Send;1918-06-23 (KB009_1-020-06);;0
-F02115;I08185;Gustav Dirks;I08186;Elisabeth Dingemann;1918-09-01 (KB009_1-020-07);;0
-F02116;I08198;Joseph Grewe;I06818;Theresia Fischer;1919-01-28 (KB009_1-020-08);;0
-F02117;I06501;Johannes Kalb;I08200;Gertrud Spelbrink;1919-02-18 (KB009_1-020-09);;0
-F02118;I08204;Heinrich Hubbert;I06765;Francisca Wilhelmina Koppelkamp;1919-02-27 (KB009_1-020-10);;0
-F02119;I08205;Wilhelm Joseph Queren;I08206;Stanislawa Osiecka;1919-03-18 (KB009_1-021-01);;0
-F02120;I06686;Heinrich Kalb;I08215;Luise Müller;1919-10-28 (KB009_1-021-02);;0
-F02121;I08216;Friedrich Joszt;I08217;Franziska Barczak;1919-11-04 (KB009_1-021-03);;0
-F02122;I08219;Wilhelm Heinrich Trachternach;I08220;Maria Meer;1919-11-12 (KB009_1-021-04);;0
-F02123;I08223;Franz Kostedde;I06341;Bernardine Catharina Sinder;1919-11-25 (KB009_1-021-05);;0
-F02124;I08224;Hermann Spellbrink;I08225;Dorothea Zobel;1919-11-27 (KB009_1-021-06);;0
-F02125;I08226;Wilhelm Teismann;I08227;Antonia Lissmann;1920 (KB009_1-022-01);;0
-F02126;I08229;Friedrich Bergfort;I08230;Anna Wehlmann;1920-02-04 (KB009_1-021-07);;0
-F02127;I06676;Julius Rombeck;I08232;Antonia Hartmann;1920-02-11 (KB009_1-021-08);;0
-F02128;I08240;Franz Joseph Kraus;I08241;Maria Bernardine Pohlmann gen. Schürmann;1920-04-14 (KB009_1-021-09);;0
-F02129;I08242;Gerhard Stimberg;I08243;Johanna Brüske;1920-04-25 (KB009_1-021-11);;0
-F02130;I08244;Theodor Neisen;I06945;Bernardina Lucas;1920-04-29 (KB009_1-021-10);;0
-F02131;I08245;Johannes Wieland;I06653;Anna Stratmann;1920-05-16 (KB009_1-022-04);;0
-F02132;I06199;Heinrich Joseph Sindern;I08246;Theresia Schlinger;1920-05-19 (KB009_1-022-02);;0
-F02133;I08247;August Sindern;I08248;Anna Bilke;1920-05-19 (KB009_1-022-03);;0
-F02134;I08249;August Schaepe;I08250;Johanna Voogd;1920-05-24 (KB009_1-022-05);;0
-F02135;I08252;Theodor Tüllmann;I08253;Bernardine Jansen;1920-06-06 (KB009_1-022-06);;0
-F02136;I08255;Johannes Krandiek;I08256;Emma Elfert;1920-06-27 (KB009_1-022-07);;0
-F02137;I08257;Heinrich Elfert;I08258;Elisabeth Krandiek;1920-06-29 (KB009_1-022-08);;0
-F02138;I08259;Wilhelm Schneider;I08260;Maria Küper;1920-07-11 (KB009_1-022-09);;0
-F02139;I08263;Paul Löbbert;I08264;Elisabeth Notarp;1920-09-09 (KB009_1-022-10);;0
-F02140;I08265;Franz Rensmann;I08266;Maria Buerstedde;1920-09-19 (KB009_1-023-01);;0
-F02141;I08267;Georg Neisen;I06879;Antonia Gertrud Schwarzhoff;1920-09-30 (KB009_1-023-02);;0
-F02142;I08268;Wilhelm August Schnettger;I08269;Antonia Cäcilia Berenbrock;1920-10-07 (KB009_1-023-03);;0
-F02143;I08270;Heinrich Heimeyer;I08271;Anna Leinweber;1920-10-10 (KB009_1-023-04);;0
-F02144;I08275;Karl Haffkemeyer;I08276;Emma Stratmann;1920-12-05 (KB009_1-023-05);;0
-F02145;I08280;Wilhelm Heinrich;I08281;Katharina Lüning;1921 (KB009_1-025-07);;0
-F02146;I08282;Heinrich Rerker;I08283;Elisabeth Sophia Schürmann verw. Stegemann;1921-01-11 (KB009_1-023-06);;0
-F02147;I08290;Joseph Neumann;I08291;Antonia Piehs;1921-01-29 (KB009_1-023-07);;0
-F02148;I08292;Heinrich Koch;I08293;Helene Saarmann;1921-02-02 (KB009_1-023-08);;0
-F02149;I08295;Vinzent Lyskawka;I08296;Stanislawa Sobaszek;1921-04-13 (KB009_1-023-09);;0
-F02150;I06778;Theodor Saarmann;I06857;Antonia Michalak;1921-04-13 (KB009_1-024-01);;0
-F02151;I06578;Thomas Michalek;I08297;Antonia Möller;1921-06-15 (KB009_1-024-02);;0
-F02152;I08300;Emil Weichler;I08301;Johanna Barczak;1921-06-30 (KB009_1-024-03);;0
-F02153;I08302;Theodor Scheidtmann;I08303;Antonia Pohlmann gen. Schürmann;1921-06-30 (KB009_1-024-04);;0
-F02154;I08304;Gustav Schwarze;I08305;Gertrud Meyer;1921-07-21 (KB009_1-024-05);;0
-F02155;I08308;Heinrich Frie;I08309;Maria Hoppe;1921-07-31 (KB009_1-024-08);;0
-F02156;I08310;Gottfried Josef Heinrich Haarkötter;I06839;Elisabeth Auguste Elfert;1921-08-05 (KB009_1-024-06);;0
-F02157;I08311;Anton Stowasser;I08312;Franziska Prochaszka;1921-08-07 (KB009_1-024-07);;0
-F02158;I08315;Johann Schneider;I08316;Maria Bilke;1921-09-28 (KB009_1-024-09);;0
-F02159;I06800;Franz Schwalvenberg;I06716;Anna Maria Wegmann;1921-10-05 (KB009_1-024-10);;0
-F02160;I08317;Wilhelm Predeck;I08318;Auguste Hoppmann;1921-10-12 (KB009_1-025-01);;0
-F02161;I08319;Wilhelm Schröder;I08320;Lucia Schneider;1921-10-12 (KB009_1-025-02);;0
-F02162;I08321;Anton Kulisch;I08322;Wilhelmine Kranz;1921-10-18 (KB009_1-025-03);;0
-F02163;I08323;Franz Sträterhoff;I08324;Theresia Röling;1921-11-08 (KB009_1-025-04);;0
-F02164;I08325;Heinrich Wilhelm Kölker;I08326;Elisabeth Berens;1921-11-22 (KB009_1-025-05);;0
-F02165;I08327;Arnold Fischbeck;I08328;Sybilla Sinder;1921-11-26 (KB009_1-025-06);;0
-F02166;I08335;Valentin Bätz;I08336;Mathilde Nürenberg;1922-02-05 (KB009_1-025-08);;0
-F02167;I08337;Jakob Kalb;I08338;Hermine Bauernfeind;1922-02-22 (KB009_1-025-09);;0
-F02168;I08442;Johann Hegemann;I08443;Maria Dirks;;I08441;1
-F02169;I08445;Germitsch;;;;I08444;1
-F02170;I08450;Bencke;I08451;Elisabeth Hamphoff;;I08449;1
+F01710;I06358;Wilhelm Peter Schulte;I06359;Maria Sophie Elisabeth Korts;1886-11-23 (KB008_1-009-04), 1886-11-15 (STA_H_1886-024);;0
+F01711;I06364;Fritz Behler;I06365;Bernardine Fleitmann;;I06363;1
+F01712;I06373;Theodor Schulte;I06374;Dina von der Wiede;;I06372;1
+F01713;;;I06378;Agnes Feigeler geb. Ketteler;;I06377;1
+F01714;I06384;Fritz Bergforth gt. Küper;I06385;Dina Beckmann;;I06383, I06440, I06489;3
+F01715;I06389;Anton Pühs;I06390;Theresia Schütte;;I06388, I06426, I06497, I06851, I07059;5
+F01716;I06403;Heinrich Timpler;I06404;Maria Schulte;;I06402, I06461, I06579, I06653, I06738, I06906;6
+F01717;I06400;Franz Heinrich Hubbert;I06401;Anna Maria Fischer;1887-11-26 (KB008_1-010-01), 1887-11-25 (STA_H_1887-038);I06442, I06470, I06613;3
+F01718;;;I06408;Maria Deitermann;;I06407;1
+F01719;I06421;Heinrich Buse;I06422;Anna Krimpmann;;I06420;1
+F01720;I05600;Heinrich Wilhelm Stratmann;I05869;Josephine Elisabeth Halstrick;1888-07-18 (KB008_1-010-03), 1888-07-05 (STA_H_1888-029);I06505, I06649, I06764, I06831, I06921, I07284;6
+F01721;I05563;Hermann Koch;I06412;Maria Antonia Gremm;1888-06-26 (KB008_1-010-02), 1888-06-18 (STA_H_1888-025);I06573, I06710;2
+F01722;I05899;Johann Heinrich Buse;I06419;Maria Krimpmann;1888-08-14 (KB008_1-010-04);;0
+F01723;I06410;Joseph Fischer;I06411;Maria Bernardine Wilhelmine Winkelmann;1888-06-08 (STA_H_1888-021);;0
+F01724;I06415;Johann Christoph Meer;I06416;Ludovica Leinke;1888-08-06 (STA_H_1888-034);;0
+F01725;I06436;Hubbert Stratmann;I06437;Josephine Disselkamp;;I06435;1
+F01726;I06438;Johannes Quirinus Neisen;I06439;Maria Deitermann;1889-06-01 (KB008_1-011-01), 1889-05-31 (STA_H_1889-012);I06514;1
+F01727;I06463;Theodor von Overheidt;I06464;Hendrika van Brakel;;I06462;1
+F01728;I06467;Hermann Koch;I06468;Antonette Gremm;;I06466;1
+F01729;I05826;Hermann Heinrich Schulte;I06453;Elisabeth Hüttner;1890-02-15 (KB008_1-011-02);I06469, I06498, I06560, I06619, I06715, I06812, I07058, I07133;8
+F01730;I06478;Otto Wach;I06479;Maria Catharina Meer;1890-11-22 (KB008_1-011-04), 1890-11-17 (STA_H_1890-031);I06493, I06608;2
+F01731;I06476;Joseph Bußmann;I06477;Maria Catharina Averkamp;1890-11-11 (KB008_1-011-03);I06504, I06578, I06652, I06701, I06756, I06823, I06882, I06989, I07106, I07394;10
+F01732;I06473;Joseph Bussmann;I06474;Maria Katharina Behlert;1890-10-31 (STA_H_1890-027);I07193;1
+F01733;I06518;Heinr. Passling;I06519;Antonette Oberhag;;I06517;1
+F01734;I06506;Otto Heinrich Müller;I06507;Pauline Bernardine Schülken;1891-10-24 (KB008_1-012-05), 1891-10-23 (STA_H_1891-032);I06536;1
+F01735;I06490;Franz Eberhard Röckinghausen genannt Holtmann;I05742;Anna Maria Elisabeth Mertens;1891-04-14 (KB008_1-012-02), 1891-04-13 (STA_H_1891-006);I06540;1
+F01736;I06512;Ernst Saarmann;I06513;Bernardina Wehs;1891-11-26 (KB008_1-012-06);I06582, I06674, I06763, I06846;4
+F01737;I06484;Hermann Pennekamp;I06485;Anna Sophia Krimpmann;1891-01-27 (KB008_1-012-01), 1891-01-26 (STA_H_1891-002);I06708, I06805, I06878, I06985;4
+F01738;I06495;Melchior Hermann Wegmann;I06496;Maria Bramsell genannt Nierhoff;1891-05-26 (KB008_1-012-03), 1891-05-25 (STA_H_1891-013);;0
+F01739;I05879;Franz Bernard Schlüter;I06503;Maria Anna Böhmer;1891-10-10 (KB008_1-012-04), 1891-10-09 (STA_H_1891-026);;0
+F01740;I06510;Ernst Laarmann;I06511;Bernardine Weber;1891-11-25 (STA_H_1891-045);;0
+F01741;I06526;Heinrich Mückhaupt;I06527;Caroline Paul;;I06525;1
+F01742;I05885;Theodor Julius Möller;I06529;Caroline Wilhelmine Maria Haase;1892-02-20 (KB008_1-013-03), 1892-02-19 (STA_H_1892-008);I06528;1
+F01743;I06534;Friedrich Haase;I06535;Amalie Reiff;;I06533;1
+F01744;I05841;Johann Wilhelm Schulte;I06522;Elisabeth Bramsel;1892-01-16 (KB008_1-013-01), 1892-01-15 (STA_H_1892-004);I06538, I06640, I06827, I06920, I07110;5
+F01745;I06547;Wilhelm Lucas;I06548;Auguste Grosshonnacke;;I06546, I06657, I06757, I06830, I06941, I07114, I07393;7
+F01746;;;I06552;Maria Stoltenbauer;;I06551;1
+F01747;I06557;Heinrich Hinsse;I06558;Bernardine Schulz;;I06556;1
+F01748;I06562;Friederich Bergforth gt. Küper;I06563;Maria Bernardina Beckmann;;I06561, I06635, I06729, I06826, I06874;5
+F01749;I06565;Laurenz Kalb;I06566;Antonette Netthövel;;I06564;1
+F01750;I06569;Wilhelm Peveling;I06570;Bernardina Spörkel;;I06568;1
+F01751;I06575;Thomas Michalak;I06576;Anna Crescentia Neumann;1893-02-04 (KB008_1-013-05), 1893-02-03 (STA_H_1893-005);I06574, I06663, I06771, I06853, I06979, I07105;6
+F01752;I06532;Friederich Wegmann;I05694;Maria Josephine Inkmann;1892-02-16 (KB008_1-013-02), 1892-02-15 (STA_H_1892-007);I06593, I06658, I06712, I06799, I06848, I06981, I07111;7
+F01753;I05388;Hermann Elfert;I06554;Antonette Wilhelmine Neveling;1892-07-26 (KB008_1-013-04), 1892-07-25 (STA_H_1892-021);;0
+F01754;I06543;Joseph Brauckhoff;I06544;Anna Maria Leitz;1892-05-20 (STA_H_1892-011);;0
+F01755;I06584;Franz Bomholt;I06585;Anna Limberg;;I06583, I06762;2
+F01756;;;I06587;Elisabeth Schmüling;;I06586;1
+F01757;I06589;Hubert Stratmann;I06590;Josephina Disselkamp;;I06588, I06840;2
+F01758;I06598;Anton Püks;I06599;Theresia Schütte;;I06597, I06678, I06736, I06737;4
+F01759;I06603;Carl Dirkes;I06604;Francisca Bals;;I06602;1
+F01760;;;I06606;Anna Abenath;;I06605;1
+F01761;I06610;Joseph Sträterhoff;I06611;Theresia Isenberg;;I06609, I06656, I06709, I06769, I06855, I07197;6
+F01762;I06626;Philipp Saarmann;I06627;Maria Lipperheide;;I06625, I06739, I06774, I06898, I07022, I07280;6
+F01763;I06630;Theodor Pieper;I06631;Bernardina Baumeister;;I06629;1
+F01764;I06633;Heinrich Heisse;I06634;Bernardina Schultz;;I06632;1
+F01765;I06617;Gustav Gabriel;I06618;Anna Lina Abenath;1893-08-29 (KB008_1-013-08), 1893-08-28 (STA_H_1893-019);I06646, I06694;2
+F01766;I06594;Laurenz Kaab;I06595;Antonette Nethöfel;1893-03-23 (KB008_1-013-06);;0
+F01767;I06600;Johann Heinrich Hugendieck;I06601;Helene Neimel;1893-04-14 (KB008_1-013-07);;0
+F01768;I06637;Laurenz Staab;I06638;Antonette Netthövel;;I06636, I06752;2
+F01769;I06644;Johann Hugendieck;I06645;Helena Steimel;;I06643, I06686;2
+F01770;I06654;Wilhelm Bergmann;I06655;Anna Maria Sibylla Fischer;1894-06 (KB008_1-014-03);I06659, I06660, I06984, I07150, I07285;5
+F01771;I06665;Bernard Abenath;I06666;Carolina Stöve;;I06664, I06783, I06887;3
+F01772;I05921;Johann Heinrich Möller;I06647;Maria Sibylla Beckmann;1894-04-10 (KB008_1-014-01), 1894-04-09 (STA_H_1894-008);I06669, I06767, I06889, I07113, I07384;5
+F01773;;;I06671;Anna Bomholt;;I06670;1
+F01774;I06650;Franz Everhard Röckinghausen gt. Holtmann;I06651;Anna Catharina Stentrup;1894-05-08 (KB008_1-014-02), 1894-05-07 (STA_H_1894-017);I06820;1
+F01775;I06661;Wilhelm Kaiser;I06662;Anna Gertrud Kleinübbing geb. Dreiskemper;1894-08 (KB008_1-014-04);;0
+F01776;I06667;Hermann Hasselhoff;I05967;Maria Francisca Bergforth gt. Küper;1894-09 (KB008_1-014-05);;0
+F01777;I06668;Wilh. Joseph Pepping;I05824;Maria Bernardine Streiterhoff;1894-09 (KB008_1-014-06);;0
+F01778;I06676;Hermann Joseph Schülken;I06677;Elisabeth Gertrud Havermann geb. Iffland;1894-11-22 (KB008_1-014-07), 1894-11-19 (STA_H_1894-044);;0
+F01779;I06680;Joseph Schülken;I06681;Gertrud Ißland;;I06679;1
+F01780;I06697;Franz Röckinghausen gt Holtmann;I06698;Catharina Stentrup;;I06696, I06760, I06865, I06964, I07065, I07191;6
+F01781;I06699;Johann Matena;I06700;A[nna] Mar. Elisabeth Schmülling;1895-08 (KB008_1-014-11);I06702;1
+F01782;I06705;Heinrich Sinder;I06706;Josephina Ketteler;;I06704;1
+F01783;I06718;Heinrich Vortkamp;I06719;Anna Zuhorn;;I06717;1
+F01784;I06722;Wilhelm Neuhaus;I06723;Bernardina Heger;;I06721, I06916, I07066, I07184;4
+F01785;I06727;Wilhelm Hugendieck;I06728;Maria Holtröde;;I06726;1
+F01786;I05919;Hermann Werner Bergforth gt Küper;I06703;Anna Maria Bergmann;1895-08-27 (KB008_1-015-01), 1895-08-26 (STA_H_1895-024);I06748, I06822, I06968, I07112;4
+F01787;I06713;Ignatz Michalak;I06714;Elis. Antonia Drüing;1895-11 (KB008_1-015-02);I06759, I06860, I06969, I07062, I07279;5
+F01788;I05896;Heinrich Schulte;I06695;Maria Katharina Schmülling;1895-07-16 (KB008_1-014-10), 1895-07-15 (STA_H_1895-018);I06829, I06885, I07067, I07377;4
+F01789;I06689;Carl Hüttner;I06690;Maria van Ueven;1895-04-30 (KB008_1-014-08), 1895-04-29 (STA_H_1895-007);I06888;1
+F01790;I06691;Clemens Kranefeld;I06692;Paulina Kurig;1895-06 (KB008_1-014-09);;0
+F01791;I06733;Carl Hüttner;I06734;Maria van Weven;;I06732;1
+F01792;I06746;Schulte;I06747;Maria Schmülling;;I06745;1
+F01793;;;I06750;Anna Bomholt;;I06749;1
+F01794;I05932;Carl Philip Müschenborn;I06755;Anna Maria Louise Michels;1896-08-04 (KB008_1-015-05), 1896-08-03 (STA_H_1896-015);I06794, I06825, I06859, I06956, I07167;5
+F01795;I06751;Hugo Rudolph Schulte;I05979;Paula Schulte;1896-07-21 (KB008_1-015-04), 1896-07-18 (STA_H_1896-014);I06821, I06971, I07128;3
+F01796;I06743;Casimir Karpinski;I06015;Anna Maria Elisabeth Abenath;1896-04-21 (KB008_1-015-03), 1896-04-20 (STA_H_1896-007);;0
+F01797;I06753;Friedrich Wilhelm Senft;I06754;Elisabeth Anna Schnitzler;1896-08 (KB008_1-015-06);;0
+F01798;I06765;Friederich Bergforth gt. Küper;I06766;Helena Hannemann geb. Voss;1896-11-28 (KB008_1-015-07);;0
+F01799;;;I06778;Catharina Heineken;;I06777;1
+F01800;I06780;Theodor Franke;I06781;Theodora Böjen;;I06779;1
+F01801;I06789;Georg Helfrich;I06790;Johanna Bohne;;I06788;1
+F01802;I06792;Martin Prick;I06793;Christina Bock;;I06791;1
+F01803;I06797;Franz Schwalvenberg;I05785;Elisabeth Cäcilia Schulte;;I06796;1
+F01804;I06809;Wilhelm Elfert;I06810;Auguste Finster;;I06808, I06811, I06835, I06899, I07046, I07326;6
+F01805;I06003;Franz (Heinrich genannt) Schlüter;I06010;Bernardine Elisabeth Behler;1897-05-18 (KB008_1-015-09), 1897-05-17 (STA_H_1897-016);I06813, I06870, I07396;3
+F01806;I06806;Theodor Idelmann;I06807;Maria Louise Rothe;1897-11-09 (KB008_1-016-03), 1897-11-08 (STA_H_1897-035);I06834, I06947, I07082, I07358;4
+F01807;I05310;Nicolaus Wilhelm Elfert;I06776;Anna Augusta Finster;1897-02-23 (KB008_1-015-08), 1897-02-20 (STA_H_1897-003);;0
+F01808;I06800;Joseph Ferdinand Krengel;I06801;Anna Maria Carolina Klaus;1897-09-02 (KB008_1-016-01), 1897-09-08 (STA_H_1897-028);;0
+F01809;I06802;Valentin Franz Jacob Hildebrandt;I06803;Maria Catharina Röckinghausen gt. Holtmann;1897-09-23 (KB008_1-016-02), 1897-09-22 (STA_H_1897-030);;0
+F01810;I06818;Nicolaus Kotterbach;I06819;Gertrud Höwer;;I06817;1
+F01811;I06837;Laurenz Haab;I06838;Antonette Netthövel;;I06836;1
+F01812;I06815;Heinrich Havermann;I06816;Antoinette Schmülling;1898-01-11 (KB008_1-016-04), 1898-01-10 (STA_H_1898-001);I06879, I07060;2
+F01813;I06023;Friederich Wilhelm Möller;I06824;Auguste Henning;1898-04-18 (STA_H_1898-005);;0
+F01814;I06862;Wilhelm Pathe;I06863;Maria Sprenger;;I06861, I07094, I07338;3
+F01815;I06842;Heinrich Bramsel genannt Niehoff;I06843;Bernardina Schröer;1899-01-24 (KB008_1-016-06), 1899-01-23 (STA_H_1899-005);I06864;1
+F01816;I06868;Carl Teves;I06869;Clara Bülthoff;;I06867, I07076;2
+F01817;;;I06884;Anna Metz geb. Pothe;;I06883;1
+F01818;I06891;Ferdinand Burstedde;I06892;Wilhelmina Hilbring;;I06890, I07190;2
+F01819;I06896;Wilhelm Möllmann;I06897;Clara Nowack;;I06895, I07038, I07169, I07397;4
+F01820;I06066;Theodor Heinrich Hermann Teigeler;I06841;Anna Mar. Cath. Küper;1899-01-18 (KB008_1-016-05), 1899-01-16 (STA_H_1899-003);I06907, I07068, I07360;3
+F01821;I06880;Carl Klein;I06881;Josepha Kalkhoff;1899-10-31 (KB008_1-016-09);I06909, I07028, I07144;3
+F01822;I06844;Hugo Börsken;I06845;Theresia Müller;1899-02 (KB008_1-016-07);;0
+F01823;I06871;Victor Dorn;I06872;Carolina Wickel;1899-09 (KB008_1-016-08);;0
+F01824;I05937;Wilh. Julius Rombeck;I06877;Maria Denneborg;1899-09-25 (STA_H_1899-038);;0
+F01825;I06901;Joseph Schnieder;I06902;Maria Elsbeck;;I06900;1
+F01826;I06914;Hermann Schulte;I06915;Elisabeth Hüffner;;I06913;1
+F01827;I06918;Theodor Gössling;I06919;Maria Kuhlmann;;I06917, I07121;2
+F01828;I06923;Wilhelm Voß;I06924;Maria Teves;;I06922;1
+F01829;I06926;Hermann Tillmann;I06927;Maria Stallmann;;I06925, I07131;2
+F01830;I06933;Wilhelm Wesselbaum;I06934;Bernardina Rüping;;I06932, I07083, I07219;3
+F01831;I06936;Stephan Denninghaus gt Henneke;I06937;Maria Elisabeth Dreischhoff;;I06935, I07006, I07295;3
+F01832;I06944;Joseph Goos;I06945;Elisabeth Mellmann;;I06943;1
+F01833;I06949;Wilhelm Röling;I06950;Theresia Lüke;;I06948, I07087;2
+F01834;I06953;Franz Lettmann;I06954;Maria Maas;;I06952;1
+F01835;I06974;Hermann Maß;I06975;Gertrud Witte;;I06973;1
+F01836;I05832;Wilhelm Beste;I06962;Josephina Pentrup;1900-10-02 (KB008_1-017-05);I06976, I07205;2
+F01837;I06966;Heinrich Arndt;I06967;Sophia Schlechter;1900-10-23 (KB008_1-017-06);I07138, I07401;2
+F01838;I06904;Joseph Wenner;I06905;Anna Goos;1900-02 (KB008_1-017-01);;0
+F01839;I06930;Wilhelm Rüter gt. Freihoff;I06931;Anna Schonlau;1900-05 (KB008_1-017-02);;0
+F01840;I06957;Joh. Heinrich Ruhoff;I06958;Theresia Holtmann;1900-09-18 (KB008_1-017-03);;0
+F01841;I06959;Heinrich Pothmann;I06960;Augusta Elfert;1900-09-20 (KB008_1-017-04);;0
+F01842;I06993;Johann Strothkemper;I06994;Josephina Neuhaus;;I06992;1
+F01843;I06996;Heinrich Arndt;I06997;Josephina Schlechter;;I06995;1
+F01844;I07004;Bernard Kotarp;I07005;Maria Plumpe;;I07003;1
+F01845;I07012;Theodor Wember;I07013;Elisabeth Hemeier;;I07011, I07202;2
+F01846;I07015;Anton Hanz;I07016;Franziska Dluzewski;;I07014;1
+F01847;I07018;Hermann Rohmann;I07019;Elisabeth König;;I07017, I07168;2
+F01848;I07025;Johann Gößling;I07026;Anna Sommer;;I07024, I07027, I07303;3
+F01849;I07030;Heinrich Schlüter;I07031;Dina Behler;;I07029;1
+F01850;I07040;Carl Hüttner;I07041;Maria Hüttner geb. …;;I07039;1
+F01851;;;I07043;Maria Theresia Kalkhoff;;I07042;1
+F01852;I07048;Karl Müschenborn;I07049;Louise Michels;;I07047;1
+F01853;I07051;Heinrich Bramsel gt Nierhoff;I07052;Dina Schröer;;I07050;1
+F01854;I07054;Johann Drombrowski;I07055;Franziska Kurezka;;I07053, I07225;2
+F01855;I06030;Heinrich Hermann Havermann;I06998;Christina Anna Schilling;1901-05-30 (KB008_1-017-09);I07086;1
+F01856;I07034;Theodor Plumpe;I07035;Wilhelmine Siemann;1901-11 (KB008_1-018-03);I07123, I07304;2
+F01857;I05563;Hermann Koch;I07033;Elisabeth Sinder;1901-10-29 (KB008_1-018-01);I07161;1
+F01858;I07007;Joseph Behler;I07008;Maria Gertrud Schmülling;1901-07-16 (KB008_1-017-12);I07186, I07378;2
+F01859;I06977;Heinrich Ballensiefer;I06142;Johanna Sibilla Wieland;1901-01-08 (KB008_1-017-07);;0
+F01860;I06990;Heinr. August Meßbauer;I06991;Maria Bernardina Lipporte;1901-04-16 (KB008_1-017-08);;0
+F01861;I06999;Johann Kerebom;I07000;Maria Winkelmann gt. Buerstedde;1901-06 (KB008_1-017-13);;0
+F01862;I07001;Valentin Welniczack;I07002;Agnes Adamska;1901-06-05 (KB008_1-017-10);;0
+F01863;I07009;Wilhelm Tewes;I07010;Wilhelmina Bölthoff;1901-07-16 (KB008_1-017-11);;0
+F01864;I07036;Joseph Sniadowski;I07037;Martha Küchmeister;1901-11 (KB008_1-018-02);;0
+F01865;I07074;Johann Baumeister;I07075;Olga Halfmann;;I07073, I07390;2
+F01866;I07080;Johannes Bellers;I07081;Wilhelmina Klocke;;I07079;1
+F01867;I07089;August Mehlbauer;I07090;Dina Lipporte;;I07088;1
+F01868;I07092;Wilhelm Sinder;I07093;Clementina Sinder geborene Müller;;I07091;1
+F01869;I07102;Wilhelm Teves;I07103;Wilhelmina Büllhoff;;I07101;1
+F01870;I07108;Theodor Hegemann;I07109;Carolina Sellinghoff;;I07107;1
+F01871;I07117;Johann Strackemper;I07118;Josephine Neuhaus;;I07116;1
+F01872;I07135;Catharino Pelizaro;I07136;Antonia Schlaviro;;I07134, I07359;2
+F01873;I07142;Joseph Goos;I07143;Elisabeth Wellmann;;I07141;1
+F01874;I06107;Theodor Hubertus Behler;I07100;Antonia Johanna Schmülling;1902-05-14 (KB008_1-018-07);I07178, I07305;2
+F01875;I07132;Anton Hölter;I06132;Francisca Sindern;1902-11-11 (KB008_1-019-03);I07215, I07400;2
+F01876;I06099;Carl Joseph Tüllmann;I07115;Maria Bernardina Goos;1902-10 (KB008_1-018-09);I07229;1
+F01877;I07139;Joseph Brüning;I07140;Maria Rüter;1902-11-25 (KB008_1-019-05);I07252;1
+F01878;I07063;Heinrich Lüns;I07064;Gertrud Klüsener;1902-01 (KB008_1-018-04);;0
+F01879;I07085;Bernard Genius;I06085;Elisabeth Bernardine Behler;1902-04 (KB008_1-018-05);;0
+F01880;I07095;Johann Heinrich Gössling;I07096;Anna Maria Ketteler;1902-05 (KB008_1-018-08);;0
+F01881;I07098;Caspar Kalkhoff;I07099;Auguste Klaus;1902-05-13 (KB008_1-018-06);;0
+F01882;I07119;Carl Wilhelm Wiemers;I07120;Maria Elisabeth Klaus;1902-10-14 (KB008_1-019-01);;0
+F01883;I07126;Theodor Heinrich Fissahn;I07127;Anna Antonette Frentrop;1902-11 (KB008_1-019-04);;0
+F01884;I07129;Wilhelm Runge;I07130;Athanasia Schulte;1902-11-04 (KB008_1-019-02);;0
+F01885;I07165;Wilhelm Benke;I07166;Henrika Strathaus gen. Berger;;I07164;1
+F01886;I07173;Johann Trimborn;I07174;Elisabeth Schäfer;;I07172;1
+F01887;I07176;Joseph Dolny;I07177;Maria Wlodarek;;I07175, I07337;2
+F01888;I07188;Heinrich Recker;I07189;Ludovica Limberg;;I07187;1
+F01889;I07195;Anton Brinkmöller;I07196;Elisabeth Thier;;I07194;1
+F01890;I07212;Wilhelm Runge;I07213;Theresia Schulte;;I07211, I07357;2
+F01891;I07217;Heinrich Schnüü;I07218;Louise Riese;;I07216;1
+F01892;I07221;Heinrich Gremm;I07222;Alwine Klaus;;I07220;1
+F01893;I07227;Heinrich Kettler;I07228;Christina Schäfer;;I07226;1
+F01894;I07237;Thomas Markowiak;I07238;Maria Przybylak;;I07236;1
+F01895;I07240;Heinrich Hoppe;I07241;Gertrud Baumann;;I07239;1
+F01896;I07243;Wilhelm Stracke;I07244;Antonia Frerick;;I07242;1
+F01897;I07247;Bernard Notarp;I07248;Maria Plumpe;;I07246;1
+F01898;I07250;Carl Hüttner;I07251;Maria van Uren;;I07249;1
+F01899;I07209;Ludwig Clemens Lücke;I07210;Maria Louise Beckmann;1903-09-17 (KB008_1-020-08);I07347;1
+F01900;I07151;Martin Krajczewski;I07152;Angelica Klenner;1903 (KB008_1-019-07);;0
+F01901;I07153;Franz Emil Grothoff;I07154;Francisca Schulte-Hafermann;1903 (KB008_1-019-08);;0
+F01902;I07155;Heinrich Joseph Gremm;I07156;Carolina Albina Claus;1903-01-15 (KB008_1-019-06);;0
+F01903;I07158;Johannes Vinken;I07159;Elisabeth Neumann;1903-02-14 (KB008_1-020-01);;0
+F01904;I07170;Heinrich Ferdinand Hölken;I07171;Maria Agnes Hölken geb. Kleine Holtforth;1903-04-21 (KB008_1-020-02);;0
+F01905;I07180;Wilhelm Berkenkamp;I07181;Elisabeth Goos;1903-05 (KB008_1-020-04);;0
+F01906;I07182;Wilhelm Welphoff gnt. Goos;I07183;Maria Urnek;1903-05-02 (KB008_1-020-03);;0
+F01907;I07200;Johannes Hüning;I07201;Anna Berning;1903-08 (KB008_1-020-06);;0
+F01908;I07203;Stephan Kaczmarek;I07204;Louise Auwerkamp;1903-08-18 (KB008_1-020-05);;0
+F01909;I07207;Friedrich Wilhelm Heitfeld;I07208;Anna Maria Abenath geb. Stöve;1903-09-10 (KB008_1-020-07);;0
+F01910;I07232;Franz Robert;I07233;Anna Maria Lötte;1903-11-24 (KB008_1-021-01);;0
+F01911;I07234;Wilhelm Joseph Leushacke;I07235;Emma Haffner;1903-11-28 (KB008_1-021-02);;0
+F01912;I07276;Alexander Haffner;I07277;Maria Wallasek;;I07275;1
+F01913;I07282;Theodor Tüker;I07283;Lina Schwarze;;I07281;1
+F01914;I07287;Joseph Leider;I07288;Anna Zurhorst;;I07286;1
+F01915;I07298;Theodor Imenkamp;I07299;Gertrud Mertens;;I07297;1
+F01916;I07301;Hermann Havermann;I07302;Anna Havermann geb. Schilling;;I07300;1
+F01917;I07307;Johann Pieper;I07308;Theresia Lensing;;I07306;1
+F01918;I07311;Franz Joseph Ende;I07312;Maria Sternberg;;I07310;1
+F01919;I07314;Anton Kazmierczak;I07315;Marijanna Dudziak;;I07313;1
+F01920;I07319;Joseph Thönnissen;I07320;Maria Keimes;;I07318;1
+F01921;I07322;Anton Breidebach;I07323;Maria Koch;;I07321;1
+F01922;I07328;Johann Jablonski;I07329;Auguste Ebert;;I07327;1
+F01923;I07331;Röckinghausen gen. Holtmann;I07332;Catharina Stentrup;;I07330;1
+F01924;I07335;Carl Tewes;I07336;Clara Böllhoff;;I07334;1
+F01925;I07342;Anton Schalla;I07343;Franziska Klein;;I07341;1
+F01926;I07345;Franz Rother;I07346;Maria Pepping;;I07344;1
+F01927;I07350;Heinrich Kötter;I07351;Maria Hubbert;;I07349;1
+F01928;I07355;Stephan Averkamp;I07356;Louise Averkamp;;I07354;1
+F01929;I07362;Theodor Otte;I07363;Bernardina Kurig;;I07361;1
+F01930;I07365;Otto Kranz;I07366;Wilhelmine Schwarze;;I07364;1
+F01931;I07368;Vincent Kurowski;I07369;Maria Rybartzyk;;I07367;1
+F01932;I07371;Jakob Peter;I07372;Elisabeth Scholz;;I07370;1
+F01933;I07382;Hermann Kesper;I07383;Maria Bergmann;;I07381;1
+F01934;I07386;Anton Pikali;I07387;Genovefa Lipa;;I07385;1
+F01935;I07255;Joseph Willmer;I07256;Antonie Bramsell gen. Nierhoff;1904 (KB009_1-003-04);;0
+F01936;I07257;Johann Goer;I07258;Elisabeth Joemann;1904 (KB009_1-003-05);;0
+F01937;I07259;Heinrich Joseph Lenshake;I07260;Franziska Leonardine Berkenkamp;1904 (KB009_1-003-09);;0
+F01938;I07261;Hubert Schrüer;I07262;Emma Schwarze;1904 (KB009_1-003-10);;0
+F01939;I07263;Isidor Dombrowski;I07264;Marianna Mikolayczak;1904 (KB009_1-003-11);;0
+F01940;I07265;Johann Stöve;I07266;Bernardine Dingemann geb. Buermann;1904 (KB009_1-004-01);;0
+F01941;I07267;Wilhelm Kastner;I07268;Gertrud Maus;1904 (KB009_1-004-03);;0
+F01942;I07269;Adolf Kottbusch;I07270;Maria Fuchs;1904 (KB009_1-004-04);;0
+F01943;I07271;Wendelin Rützel;I07272;Anna Catharina Dora Schlechter;1904 (KB009_1-004-05);;0
+F01944;I07273;Johann Sachewicz;I07274;Mathilde Ristau;1904 (KB009_1-004-06);;0
+F01945;I07289;Franz Joseph Beckmann;I07290;Lisette Lindemann;1904-02-09 (KB009_1-003-01);;0
+F01946;I07291;Heinrich Paus;I07292;Maria Adelheid Nienhaus;1904-02-09 (KB009_1-003-02);;0
+F01947;I06030;Heinrich Hermann Havermann;I07293;Catharina Bleßmann;1904-02-09 (KB009_1-003-03);;0
+F01948;I07316;Wilhelm Beckmann;I07317;Alwine Gertrud Lindemann;1904-05-10 (KB009_1-003-06);;0
+F01949;I07324;Anton Kammermann;I07325;Regina Sprenger;1904-05-17 (KB009_1-003-07);;0
+F01950;I07339;Franz Küper;I07340;Maria Louise Lettmann;1904-07-06 (KB009_1-003-08);;0
+F01951;I07391;Wilhelm Wolf;I07392;Susanna Backes;1904-11-15 (KB009_1-004-02);;0
+F01952;I07409;Peter Schwarz;I07410;Regina Bassdorf;1905-01-15 (KB009_1-004-07);;0
+F01953;I07412;Andreas Zachewicz;I06417;Elis. Josephine Beste;1905-01-31 (KB009_1-004-08);;0
+F01954;I07413;Bernard Wormland;I07414;Maria Theresia Hubbert;1905-02-28 (KB009_1-004-10);;0
+F01955;I07415;Anton Jansen;I07416;Maria Agatha Mettemeyer;1905-03-02 (KB009_1-004-09);;0
+F01956;I07419;Heinrich Hennigfeld;I07420;Pauline Henriette Maus;1905-04-30 (KB009_1-005-01);;0
+F01957;I07424;Wenzel Krimpmann;I07425;Maria Joemann;1905-05-14 (KB009_1-005-02);;0
+F01958;I07426;Bernard Boelhauve;I07427;Elisabeth Schemberg (Schomberg);1905-05-14 (KB009_1-005-03);;0
+F01959;I07428;Wilhelm Sinder;I07429;Martha Leopold;1905-06-08 (KB009_1-005-04);;0
+F01960;I07434;Franz Sander;I07435;Josephine Elfert;1905-08-23 (KB009_1-005-05);;0
+F01961;I07437;Valentin Conradi;I07438;Bernardine Hemmann;1905-09-17 (KB009_1-005-11);;0
+F01962;I07440;Anton Lobert;I06311;Josephine Havermann;1905-09-26 (KB009_1-005-06);;0
+F01963;I07442;Heinrich Johann Heimeier;I07443;Anna Maria Louise Idelmann geb. Rothe;1905-10-10 (KB009_1-005-07);;0
+F01964;I07444;Peter Beckbauer;I07445;Clementine Schulte Hubbert gen. Hölken;1905-10-31 (KB009_1-005-08);;0
+F01965;I07447;Wilhelm Stratmann;I07448;Anna Maria Theresia Klose;1905-11-09 (KB009_1-005-09);;0
+F01966;I07450;Franz Černý;I07451;Aloisia Kreidl;1905-11-19 (KB009_1-005-10);;0
+F01967;I07452;Friedrich Hahn;I07453;Maria Bröckerhoff;1905-11-26 (KB009_1-006-01);;0
+F01968;I07455;Heinrich Ohmann;I07456;Mathilde Hegemann;1906 (KB009_1-006-04);;0
+F01969;I07457;Johann Tappe;I07458;Elisabeth Gössling;1906 (KB009_1-006-05);;0
+F01970;I07459;Paul Jancic;I07460;Theresia Lukanc;1906-01-09 (KB009_1-006-02);;0
+F01971;I07461;Andreas Hottenrott;I07462;Wilhelmine Helene Kerwer;1906-01-18 (KB009_1-006-03);;0
+F01972;I07471;Felix Aloysius Schwank;I07472;Elisabeth Klären;1906-05-12 (KB009_1-006-06);;0
+F01973;I07475;Philipp Kracht;I07476;Anna Vinkemeyer;1906-06-03 (KB009_1-006-07);;0
+F01974;I07478;Wenzel Tuestra;I07479;Anna Vondrlik;1906-07-12 (KB009_1-006-08);;0
+F01975;I07480;Hermann Schomberg;I07481;Rosa Seewald;1906-07-17 (KB009_1-006-09);;0
+F01976;I07482;Johann Wilhelm Kostedde;I07483;Maria Christine Schomberg;1906-07-17 (KB009_1-006-10);;0
+F01977;I07488;Carl Anton Köbbing;I06284;Maria Clementine Stratmann;1906-08-01 (KB009_1-007-01);;0
+F01978;I07493;Franz Preuss;I07494;Wilhelmine Bienert;1906-09-09 (KB009_1-007-02);;0
+F01979;I07500;Heinrich Degener;I07501;Gertrud Klären;1906-10-21 (KB009_1-007-03);;0
+F01980;I07502;Mathias Marquart;I07503;Elisabeth Materna;1906-10-30 (KB009_1-007-04);;0
+F01981;I07511;Ernst Joseph von der Locht;I07512;Bernardine Lötte;1907-01-08 (KB009_1-007-05);;0
+F01982;I07513;Johann Dobrzynski;I07514;Elisabeth Zimmermann;1907-01-08 (KB009_1-007-06);;0
+F01983;I07515;David Kasna;I07516;Agnes Kleinbenschädl;1907-01-08 (KB009_1-007-07);;0
+F01984;I07517;Friedrich Behler;I07518;Bernardine Auguste Feldkämper;1907-01-15 (KB009_1-007-08);;0
+F01985;I07519;Emil Friedrich Goldammer;I07520;Anna Gertrud Ickerrodt;1907-01-24 (KB009_1-007-09);;0
+F01986;I07521;Leo Rützel;I07522;Anna Mathilde Gies;1907-01-27 (KB009_1-008-01);;0
+F01987;I07523;Johann Theodor Otte;I07524;Maria Gertrud Hörsgen;1907-01-29 (KB009_1-007-10);;0
+F01988;I07527;Aloys Block;I07528;Louise Gertrud Lötte;1907-02-06 (KB009_1-008-02);;0
+F01989;I07529;Ferdinand Tillmann;I07530;Maria Helena Bergfort;1907-02-07 (KB009_1-008-03);;0
+F01990;I07534;August Schulte-Ladbeck;I07535;Caroline Tömann;1907-04-28 (KB009_1-008-06);;0
+F01991;I07536;Johann van den Boogaart;I07537;Veronika Schreiner;1907-04-30 (KB009_1-008-04);;0
+F01992;I07539;Johann Kodat;I07540;Josephine Lukanc;1907-05-18 (KB009_1-008-05);;0
+F01993;I07542;Johann August Koschyk;I07543;Maria Anna Dittrich;1907-05-25 (KB009_1-008-07);;0
+F01994;I07547;Theodor Ludwig Sprenger;I07548;Maria Josephine Hölscher;1907-07-17 (KB009_1-008-08);;0
+F01995;I07550;Laurenz Gallistl;I07551;Maria Wagner;1907-07-27 (KB009_1-008-09);;0
+F01996;I07552;Franz Harlinghausen;I07553;Hedwig Enning;1907-07-28 (KB009_1-008-10);;0
+F01997;I07554;Heinrich Bergstermann;I07555;Mathilde Woytaschek;1907-08-11 (KB009_1-009-01);;0
+F01998;I07557;Nicolaus Salden;I07558;Josina van Bergen;1907-08-25 (KB009_1-009-02);;0
+F01999;I07562;Heinrich John;I07563;Theodora Gertrud Kleine Asbrock;1907-09-04 (KB009_1-009-03);;0
+F02000;I07565;Hermann Koppelkamp;I07566;Franziska Frentrop;1907-09-08 (KB009_1-009-04);;0
+F02001;I07570;Johann Fister;I07571;Louise Maria Tappe gen. Gödeken;1907-09-17 (KB009_1-009-05);;0
+F02002;I07573;Johann Müller;I07574;Maria Ginsky;1907-09-22 (KB009_1-009-06);;0
+F02003;I07575;Richard Zimmermann;I06434;Johanna Saarmann;1907-09-25 (KB009_1-009-07);;0
+F02004;I07578;Viktor Riedel;I07579;Anna Krüger;1907-10-20 (KB009_1-009-08);;0
+F02005;I07582;Joseph Makowiak;I07583;Rosa Schattka;1907-11-18 (KB009_1-009-10);;0
+F02006;I07584;Theodor Neuhaus;I07585;Antonia Chmielewski;1907-11-20 (KB009_1-009-09);;0
+F02007;I07586;Wilhelm Köster;I07587;Bernardine Beckmann;1907-11-24 (KB009_1-009-11);;0
+F02008;I07592;Ignatius Pawlak;I07593;Hedwig Kauch;1908 (KB009_1-010-01);;0
+F02009;I07594;Franz Pindara;I07595;Marianna Petzold;1908 (KB009_1-010-02);;0
+F02010;I07596;Ignaz Kodat;I07597;Friederike Buschmann;1908 (KB009_1-011-02);;0
+F02011;I07598;Heinrich Elfert;I07599;Maria Tigges;1908 (KB009_1-011-03);;0
+F02012;I07600;Joseph Perdec;I07601;Johanna Plaker;1908 (KB009_1-011-04);;0
+F02013;I07602;Albert Ostowicz;I07603;Jadwiga Gogol;1908 (KB009_1-011-05);;0
+F02014;I07604;Thomas Kopec;I07605;Catharina Paszkosiak;1908 (KB009_1-011-06);;0
+F02015;I07610;Franz August Bomholt;I07611;Clara Nowak verw. Mollmann;1908-02-11 (KB009_1-010-03);;0
+F02016;I07614;Stanislaus Pilarski;I07615;Catharina Cukiernik;1908-02-27 (KB009_1-010-04);;0
+F02017;I07617;Adalbert Taterka;I07618;Boleslawa Lubiejewski;1908-03-03 (KB009_1-010-05);;0
+F02018;I07631;Wilhelm Pieper;I07632;Anna Frentrup;1908-05-05 (KB009_1-010-06);;0
+F02019;I06271;Wilhelm Sinder;I07635;Friederike Rothe;1908-05-19 (KB009_1-010-07);;0
+F02020;I06246;Joseph Hubert Stratmann;I07637;Emma Stratmann geb. Leupold;1908-05-27 (KB009_1-010-08);;0
+F02021;I07641;Michael Michalak;I07642;Maria Catharina Saarmann;1908-06-11 (KB009_1-010-09);;0
+F02022;I07644;August Klären;I06239;Francisca Peveling;1908-06-23 (KB009_1-010-10);;0
+F02023;I07645;Franz Kotzbach;I07646;Marianna Sobaszek;1908-06-23 (KB009_1-010-11);;0
+F02024;I07653;Johann Tuchshofer;I07654;Anna Krottmeyer;1908-07-28 (KB009_1-011-01);;0
+F02025;I07667;Matthäus Smrekar;I07668;Anna Lukanc;1908-09-28 (KB009_1-011-07);;0
+F02026;I07674;Heinrich Wilhelm Julius Brenzel;I06082;Francisca Johanna Wieland;1908-11-10 (KB009_1-011-08);;0
+F02027;I07676;Adalbert Kempinski;I07677;Constantia Łakowska;1908-12-19 (KB009_1-011-09);;0
+F02028;I07680;Franz Klarzynski;I07681;Johanna Makrutzki;1908-12-22 (KB009_1-011-10);;0
+F02029;I05932;Carl Philip Müschenborn;I07690;Theresia Heisterkamp;1909-02-16 (KB009_1-012-01);;0
+F02030;I07691;Anton Maniak;I07692;Cornelia Kalinowska;1909-02-16 (KB009_1-012-02);;0
+F02031;I07694;Joseph Filipiak;I07695;Franziska Wielinska;1909-03-02 (KB009_1-012-03);;0
+F02032;I07702;Heinrich Gottfried Elfert;I07703;Auguste Michels;1909-04-27 (KB009_1-012-04);;0
+F02033;I07706;Heinrich Goos;I07707;Maria Bernardine Schröder;1909-05-11 (KB009_1-012-05);;0
+F02034;I07711;Heinrich Wilhelm Zigger;I06371;Gertrud Josephine Rombeck;1909-06-16 (KB009_1-012-06);;0
+F02035;I07719;Johannes Tönnes;I06360;Elisabeth Bencke;1909-09-09 (KB009_1-012-07);;0
+F02036;I07720;Paul Stiller;I07721;Anna Steppling;1909-09-12 (KB009_1-012-08);;0
+F02037;I07722;Johannes Schnettger;I07723;Johanna Schulte-Havermann;1909-09-19 (KB009_1-012-09);;0
+F02038;I07728;Carl Schwarzhoff;I07729;Carolina Tullius;1909-10-10 (KB009_1-012-10);;0
+F02039;I07731;Gustav Wiesmann;I07732;Anna Peveling gen. Schlüter;1909-10-26 (KB009_1-013-01);;0
+F02040;I07737;Friedrich Karl Berens;I06206;Lucia Wieland;1909-11-24 (KB009_1-013-02);;0
+F02041;I07743;Anton Michalak;I07744;Stanislawa Kosik;1910 (KB009_1-013-08);;0
+F02042;I07745;Joseph Taczkiewicz;I07746;Antonia Kolanczyk;1910 (KB009_1-013-10);;0
+F02043;I07747;Joseph Michalak;I07748;Marianna Konieczna;1910 (KB009_1-014-02);;0
+F02044;I07749;Heinrich Brüggemann;I07750;Eugenie Haesel;1910 (KB009_1-014-03);;0
+F02045;I07751;Adalbert Kowala;I07752;Josepha Dankowska;1910-01-16 (KB009_1-013-03);;0
+F02046;I06162;Joseph Anton Lettmann;I07755;Anna Strotmann;1910-01-25 (KB009_1-013-04);;0
+F02047;I07756;Johann Wieczorek;I07757;Josepha Szczepaniak;1910-02-05 (KB009_1-013-05);;0
+F02048;I07766;Carl Wilhelm Klauke;I06248;Elis. Sibilla Beckmann;1910-04-12 (KB009_1-013-06);;0
+F02049;I06287;Johannes Hermann Breukmann;I07769;Anna Mertens;1910-04-20 (KB009_1-013-07);;0
+F02050;I07773;Johann Giezek;I07774;Marianna Psikus;1910-05-24 (KB009_1-013-09);;0
+F02051;I05840;Franz Schwalvenberg;I05785;Elisabeth Cäcilia Schulte;1910-06-07 (KB009_1-013-11);;0
+F02052;I07778;Joseph Lüning;I06300;Hermine Johanna Schulte;1910-06-23 (KB009_1-014-01);;0
+F02053;I07781;Franz Tennemann;I07782;Maria Hölscher;1910-07-10 (KB009_1-014-04);;0
+F02054;I07788;Joseph Hölscher;I07789;Anna Schulte-Havermann;1910-08-07 (KB009_1-014-05);;0
+F02055;I07796;Hermann Bomas;I07797;Anna Kaufmanns-Ännken;1910-08-21 (KB009_1-014-06);;0
+F02056;I07798;Anton Rennefeld;I07799;Carolina Tönnies gen. Lötte;1910-09-01 (KB009_1-014-08);;0
+F02057;I07800;Heinrich Trachternach;I06397;Anna Maria Elisabeth Mehr;1910-09-06 (KB009_1-014-07);;0
+F02058;I07806;Albert Timpler;I07807;Maria Stroth;1910-10-09 (KB009_1-014-09);;0
+F02059;I07808;Wilhelm Weitkamp-Neuhaus;I07809;Luise Steller;1910-10-16 (KB009_1-014-10);;0
+F02060;I07812;Stanislaus Grobelny;I07813;Gertrud Ader;1910-10-25 (KB009_1-014-11);;0
+F02061;I07817;Laurentius Pindara;I07818;Maria Kajorowska;1910-11-20 (KB009_1-015-01);;0
+F02062;I07825;Stanislaus Jerusel;I07826;Veronika Makowiak;1911-01-29 (KB009_1-015-02);;0
+F02063;I07832;Theodor Wilhelm Lukas;I07833;Maria Liebing;1911-02-22 (KB009_1-015-03);;0
+F02064;I06350;Wilhelm Kalb;I07838;Maria Waterkotte;1911-04-27 (KB009_1-015-04);;0
+F02065;I07844;Emil Wiesmann;I07845;Elisabeth Schlingermann;1911-05-28 (KB009_1-015-05);;0
+F02066;I07846;Casimir Gaszka;I07847;Marianna Surdyk;1911-05-28 (KB009_1-015-06);;0
+F02067;I07871;Johannes Dzienny;I07872;Victoria Wezek;1911-10-15 (KB009_1-015-07);;0
+F02068;I07874;Wilhelm Elfert;I07875;Auguste Brockmann;1911-11-15 (KB009_1-015-08);;0
+F02069;I07881;Johann Schulte-Havermann;I07882;Wilhelmine Teismann;1912-01-14 (KB009_1-015-09);;0
+F02070;I07885;Joseph Kazmierczak;I07886;Anna Petzold;1912-01-21 (KB009_1-015-10);;0
+F02071;I07896;Joseph Adolf Triffterer;I06363;Antonia Hedwig Behler;1912-04-16 (KB009_1-016-01);;0
+F02072;I07899;Heinrich Kettler;I07900;Lisette Kalb;1912-05-05 (KB009_1-016-02);;0
+F02073;I06214;Wilhelm Behler;I06370;Antonette Gellenbeck;1912-05-14 (KB009_1-016-03);;0
+F02074;I07904;Eugen Gustav Gies;I06423;Maria Anna Benke;1912-05-21 (KB009_1-016-04);;0
+F02075;I07917;Anton Brinkmöller;I07918;Elisabeth Beckmann;1912-08-25 (KB009_1-016-05);;0
+F02076;I07924;Emil Gebauer;I07925;Helene Wlazik;1912-10-13 (KB009_1-016-06);;0
+F02077;I07929;Heinrich Brinkmöller;I07930;Maria Buermann;1912-10-27 (KB009_1-016-07);;0
+F02078;I07931;Hermann Teismann;I07932;Anna Lissmann;1912-10-27 (KB009_1-016-08);;0
+F02079;I07936;Valentin Kmieczak;I07937;Veronika Barowiak;1912-11-10 (KB009_1-016-09);;0
+F02080;I06229;Franz Clemens Rombeck;I07940;Maria Dierkes;1912-11-28 (KB009_1-016-10);;0
+F02081;I07947;Ignatz Tomaszewski;I07948;Marianna Patalas;1913 (KB009_1-017-08);;0
+F02082;I07951;Carl Schwarzhoff;I07952;Frieda Witteborg;1913-01-15 (KB009_1-017-01);;0
+F02083;I07964;Michael Kuzlan;I07965;Josepha Kuzlan geb. Jankowiak;1913-04-24 (KB009_1-017-02);;0
+F02084;I07966;Franz Giezek;I07967;Marianna Bawolska;1913-04-29 (KB009_1-017-03);;0
+F02085;I07969;Theodor Tömann;I07970;Maria Kötter gen. Hülshoff;1913-06-10 (KB009_1-017-04);;0
+F02086;I07971;Adolf Peveling;I07972;Anna Böster;1913-06-17 (KB009_1-017-05);;0
+F02087;I07973;Albert Piehs;I07974;Johanna Dreber;1913-06-18 (KB009_1-017-06);;0
+F02088;I06346;Johann Hermann Fischer;I07975;Ludovica Siepe;1913-06-25 (KB009_1-017-07);;0
+F02089;I07992;Heinrich Johann Wessinghagen;I07993;Carolina Fischer;1913-10-23 (KB009_1-017-09);;0
+F02090;I08000;Paul Schulz;I08001;Valeria Ziolkowski;1914-01-13 (KB009_1-018-01);;0
+F02091;I05896;Heinrich Schulte;I08004;Franziska Baumeister;1914-01-21 (KB009_1-018-02);;0
+F02092;I08013;Ignatz Kaczmarek (jetzt Kreczman);I06578;Elisabeth Bussmann;1914-04-25 (KB009_1-018-03);;0
+F02093;I06236;Hermann Wilhelm Peveling;I08017;Josephine Aufderkamp;1914-05-12 (KB009_1-018-04);;0
+F02094;I08019;Anton Kaczmarek;I08020;Gertrud Riemann;1914-05-14 (KB009_1-018-05);;0
+F02095;I08021;Friedrich Hüning;I08022;Johanna Sinder;1914-05-19 (KB009_1-018-06);;0
+F02096;I08023;Paul Neugebauer;I08024;Pauline Geissler;1914-05-22 (KB009_1-018-07);;0
+F02097;I06354;Johannes Brockmann (Breukmann);I06369;Antonia Bernardine Wieland;1914-07-08 (KB009_1-018-08);;0
+F02098;I08029;Hugo Schippmann;I06505;Elisabeth Stratmann;1914-07-08 (KB009_1-018-09);;0
+F02099;I08033;Johannes Gores;I08034;Agnes Brinckmöller;1914-08-02 (KB009_1-018-10);;0
+F02100;I08035;Valentin Kaluzni;I08036;Auguste Schulte;1914-08-02 (KB009_1-018-11);;0
+F02101;I08055;Heinrich Wiebringhaus;I08056;Emilie Benke;1915-01-20 (KB009_1-019-01);;0
+F02102;I08078;Bernard Saarmann;I08079;Agnes Elisabeth Bauernfeind;1915-06-26 (KB009_1-019-02);;0
+F02103;I08118;Maximilian Krause;I08119;Auguste Lukas;1916-05-09 (KB009_1-019-03);;0
+F02104;I08125;Johann Kott;I08126;Stanislawa Stutzki;1916-06-19 (KB009_1-019-04);;0
+F02105;I08128;Wilhelm Anton Hubert Hölsker;I08129;Anna Antonette Neissen;1916-08-26 (KB009_1-019-05);;0
+F02106;I06608;Johann Otto Wach;I08140;Anna Maria Nocker;1917-01-30 (KB009_1-019-06);;0
+F02107;I08144;August Lukas;I08145;Adelheid Catharina van Hüth;1917-03-02 (KB009_1-019-07);;0
+F02108;I06427;Hermann Koppelkamp;I08149;Maria Aufderheide;1917-05-16 (KB009_1-020-01);;0
+F02109;I08152;Stanislaus Paul;I08153;Catharina Paul geb. Janas;1917-06-14 (KB009_1-020-02);;0
+F02110;I06523;Wilhelm Schulte;I08157;Elisabeth Waterkotte;1917-10-16 (KB009_1-020-03);;0
+F02111;I08162;Hermann Rupieper;I08163;Maria Wach;1917-11-25 (KB009_1-020-04);;0
+F02112;I08174;Theodor Heinrich Vierhaus;I08175;Hedwig Hermine Dirks;1918-05-11 (KB009_1-020-05);;0
+F02113;I08177;Joseph Koppelkamp;I08178;Maria Hulda Send;1918-06-23 (KB009_1-020-06);;0
+F02114;I08180;Gustav Dirks;I08181;Elisabeth Dingemann;1918-09-01 (KB009_1-020-07);;0
+F02115;I08193;Joseph Grewe;I06814;Theresia Fischer;1919-01-28 (KB009_1-020-08);;0
+F02116;I06499;Johannes Kalb;I08195;Gertrud Spelbrink;1919-02-18 (KB009_1-020-09);;0
+F02117;I08199;Heinrich Hubbert;I06761;Francisca Wilhelmina Koppelkamp;1919-02-27 (KB009_1-020-10);;0
+F02118;I08200;Wilhelm Joseph Queren;I08201;Stanislawa Osiecka;1919-03-18 (KB009_1-021-01);;0
+F02119;I06682;Heinrich Kalb;I08210;Luise Müller;1919-10-28 (KB009_1-021-02);;0
+F02120;I08211;Friedrich Joszt;I08212;Franziska Barczak;1919-11-04 (KB009_1-021-03);;0
+F02121;I08214;Wilhelm Heinrich Trachternach;I08215;Maria Meer;1919-11-12 (KB009_1-021-04);;0
+F02122;I08218;Franz Kostedde;I06341;Bernardine Catharina Sinder;1919-11-25 (KB009_1-021-05);;0
+F02123;I08219;Hermann Spellbrink;I08220;Dorothea Zobel;1919-11-27 (KB009_1-021-06);;0
+F02124;I08221;Wilhelm Teismann;I08222;Antonia Lissmann;1920 (KB009_1-022-01);;0
+F02125;I08224;Friedrich Bergfort;I08225;Anna Wehlmann;1920-02-04 (KB009_1-021-07);;0
+F02126;I06672;Julius Rombeck;I08227;Antonia Hartmann;1920-02-11 (KB009_1-021-08);;0
+F02127;I08235;Franz Joseph Kraus;I08236;Maria Bernardine Pohlmann gen. Schürmann;1920-04-14 (KB009_1-021-09);;0
+F02128;I08237;Gerhard Stimberg;I08238;Johanna Brüske;1920-04-25 (KB009_1-021-11);;0
+F02129;I08239;Theodor Neisen;I06941;Bernardina Lucas;1920-04-29 (KB009_1-021-10);;0
+F02130;I08240;Johannes Wieland;I06649;Anna Stratmann;1920-05-16 (KB009_1-022-04);;0
+F02131;I06199;Heinrich Joseph Sindern;I08241;Theresia Schlinger;1920-05-19 (KB009_1-022-02);;0
+F02132;I08242;August Sindern;I08243;Anna Bilke;1920-05-19 (KB009_1-022-03);;0
+F02133;I08244;August Schaepe;I08245;Johanna Voogd;1920-05-24 (KB009_1-022-05);;0
+F02134;I08247;Theodor Tüllmann;I08248;Bernardine Jansen;1920-06-06 (KB009_1-022-06);;0
+F02135;I08250;Johannes Krandiek;I08251;Emma Elfert;1920-06-27 (KB009_1-022-07);;0
+F02136;I08252;Heinrich Elfert;I08253;Elisabeth Krandiek;1920-06-29 (KB009_1-022-08);;0
+F02137;I08254;Wilhelm Schneider;I08255;Maria Küper;1920-07-11 (KB009_1-022-09);;0
+F02138;I08258;Paul Löbbert;I08259;Elisabeth Notarp;1920-09-09 (KB009_1-022-10);;0
+F02139;I08260;Franz Rensmann;I08261;Maria Buerstedde;1920-09-19 (KB009_1-023-01);;0
+F02140;I08262;Georg Neisen;I06875;Antonia Gertrud Schwarzhoff;1920-09-30 (KB009_1-023-02);;0
+F02141;I08263;Wilhelm August Schnettger;I08264;Antonia Cäcilia Berenbrock;1920-10-07 (KB009_1-023-03);;0
+F02142;I08265;Heinrich Heimeyer;I08266;Anna Leinweber;1920-10-10 (KB009_1-023-04);;0
+F02143;I08270;Karl Haffkemeyer;I08271;Emma Stratmann;1920-12-05 (KB009_1-023-05);;0
+F02144;I08275;Wilhelm Heinrich;I08276;Katharina Lüning;1921 (KB009_1-025-07);;0
+F02145;I08277;Heinrich Rerker;I08278;Elisabeth Sophia Schürmann verw. Stegemann;1921-01-11 (KB009_1-023-06);;0
+F02146;I08285;Joseph Neumann;I08286;Antonia Piehs;1921-01-29 (KB009_1-023-07);;0
+F02147;I08287;Heinrich Koch;I08288;Helene Saarmann;1921-02-02 (KB009_1-023-08);;0
+F02148;I08290;Vinzent Lyskawka;I08291;Stanislawa Sobaszek;1921-04-13 (KB009_1-023-09);;0
+F02149;I06774;Theodor Saarmann;I06853;Antonia Michalak;1921-04-13 (KB009_1-024-01);;0
+F02150;I06574;Thomas Michalek;I08292;Antonia Möller;1921-06-15 (KB009_1-024-02);;0
+F02151;I08295;Emil Weichler;I08296;Johanna Barczak;1921-06-30 (KB009_1-024-03);;0
+F02152;I08297;Theodor Scheidtmann;I08298;Antonia Pohlmann gen. Schürmann;1921-06-30 (KB009_1-024-04);;0
+F02153;I08299;Gustav Schwarze;I08300;Gertrud Meyer;1921-07-21 (KB009_1-024-05);;0
+F02154;I08303;Heinrich Frie;I08304;Maria Hoppe;1921-07-31 (KB009_1-024-08);;0
+F02155;I08305;Gottfried Josef Heinrich Haarkötter;I06835;Elisabeth Auguste Elfert;1921-08-05 (KB009_1-024-06);;0
+F02156;I08306;Anton Stowasser;I08307;Franziska Prochaszka;1921-08-07 (KB009_1-024-07);;0
+F02157;I08310;Johann Schneider;I08311;Maria Bilke;1921-09-28 (KB009_1-024-09);;0
+F02158;I06796;Franz Schwalvenberg;I06712;Anna Maria Wegmann;1921-10-05 (KB009_1-024-10);;0
+F02159;I08312;Wilhelm Predeck;I08313;Auguste Hoppmann;1921-10-12 (KB009_1-025-01);;0
+F02160;I08314;Wilhelm Schröder;I08315;Lucia Schneider;1921-10-12 (KB009_1-025-02);;0
+F02161;I08316;Anton Kulisch;I08317;Wilhelmine Kranz;1921-10-18 (KB009_1-025-03);;0
+F02162;I08318;Franz Sträterhoff;I08319;Theresia Röling;1921-11-08 (KB009_1-025-04);;0
+F02163;I08320;Heinrich Wilhelm Kölker;I08321;Elisabeth Berens;1921-11-22 (KB009_1-025-05);;0
+F02164;I08322;Arnold Fischbeck;I08323;Sybilla Sinder;1921-11-26 (KB009_1-025-06);;0
+F02165;I08330;Valentin Bätz;I08331;Mathilde Nürenberg;1922-02-05 (KB009_1-025-08);;0
+F02166;I08332;Jakob Kalb;I08333;Hermine Bauernfeind;1922-02-22 (KB009_1-025-09);;0
+F02167;I08437;Johann Hegemann;I08438;Maria Dirks;;I08436;1
+F02168;I08440;Germitsch;;;;I08439;1
+F02169;I08445;Bencke;I08446;Elisabeth Hamphoff;;I08444;1
