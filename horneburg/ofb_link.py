@@ -51,7 +51,7 @@ def vnall(vn):
 def vnset(vn):
     return set(vorname_norm(vn or "").split()) - {"Maria"} or set(vorname_norm(vn or "").split())
 
-TAUFNAMEN_OHNE_RUF = {"Johann", "Maria", "Anna"}
+TAUFNAMEN_OHNE_RUF = {"Johann", "Johanna", "Maria", "Anna"}
 def rufnamen(vn):
     """normierte Vornamen ohne die üblichen Taufnamen Johann/Maria/Anna (außer wenn nur diese da sind)"""
     alle = vorname_norm(vn or "").split()

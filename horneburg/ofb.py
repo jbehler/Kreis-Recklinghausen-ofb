@@ -48,8 +48,10 @@ VORNAMEN = {
     "petrus": "Peter", "peter": "Peter", "reiner": "Reiner", "reinerus": "Reiner",
     "jobst": "Jobst", "jodocus": "Jobst", "melchior": "Melchior", "vincent": "Vincenz", "vincentius": "Vincenz",
     "wessel": "Wessel", "anna": "Anna", "josina": "Josina", "sophia": "Sophia",
+    # weibliche Formen eigens, sonst würde die Endung -a abgeschnitten (Johanna -> Johann, Theodora -> Dietrich)
+    "johanna": "Johanna", "joanna": "Johanna", "joana": "Johanna", "johana": "Johanna", "theodora": "Theodora",
 }
-WEIBLICH = {"Gertrud", "Elisabeth", "Katharina", "Margaretha", "Engel", "Mechthild", "Anna", "Josina", "Sophia", "Agatha", "Maria", "Sibilla", "Clara", "Christina", "Gertrudis", "Helena", "Ursula", "Magdalena", "Agnes", "Lucia", "Barbara", "Adelheid", "Bernardina"}
+WEIBLICH = {"Gertrud", "Elisabeth", "Katharina", "Margaretha", "Engel", "Mechthild", "Anna", "Josina", "Sophia", "Agatha", "Maria", "Sibilla", "Clara", "Christina", "Gertrudis", "Helena", "Ursula", "Magdalena", "Agnes", "Lucia", "Barbara", "Adelheid", "Bernardina", "Johanna", "Theodora"}
 
 def lade_zusatznormen():
     pfad = P("vornamen_normen.csv")
