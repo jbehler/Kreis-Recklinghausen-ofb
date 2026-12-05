@@ -103,18 +103,18 @@ def koelner_phonetik(wort):
     codes = []
     for i, c in enumerate(w):
         vor = w[i - 1] if i > 0 else ""
-        nach = w[i + 1] if i + 1 < len(w) else ""
+        nach = w[i + 1] if i + 1 < len(w) else ""  # leerer String: Python wertet "" in "xyz" als wahr, daher unten "nach and …"
         if c in "aeijouy": k = "0"
         elif c == "h": k = ""
         elif c == "b": k = "1"
         elif c == "p": k = "3" if nach == "h" else "1"
-        elif c in "dt": k = "8" if nach in "csz" else "2"
+        elif c in "dt": k = "8" if nach and nach in "csz" else "2"
         elif c in "fvw": k = "3"
         elif c in "gkq": k = "4"
         elif c == "c":
-            if i == 0: k = "4" if nach in "ahkloqrux" else "8"
-            else: k = "8" if vor in "sz" or nach not in "ahkoqux" else "4"
-        elif c == "x": k = "8" if vor in "ckq" else "48"
+            if i == 0: k = "4" if nach and nach in "ahkloqrux" else "8"
+            else: k = "8" if vor in "sz" or not nach or nach not in "ahkoqux" else "4"
+        elif c == "x": k = "8" if vor and vor in "ckq" else "48"
         elif c == "l": k = "5"
         elif c in "mn": k = "6"
         elif c == "r": k = "7"

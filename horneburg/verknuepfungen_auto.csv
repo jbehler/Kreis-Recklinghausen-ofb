@@ -1386,6 +1386,7 @@
 ;Taufe->Heirat;KB006_1-046-03;KB006_2-013-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB006_1-046-04;KB006_2-007-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB006_1-046-06;KB006_2-009-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;KB006_1-046-07;KB006_2-012-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB006_1-046-10;KB006_2-014-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB006_1-047-01;KB006_2-010-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB006_1-047-05;KB006_2-011-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1404,6 +1405,7 @@
 ;Taufe->Heirat;KB007-003-07;KB006_2-016-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-004-01;KB006_2-014-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-004-02;KB006_2-011-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;KB007-004-05;KB006_2-012-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-005-02;KB006_2-007-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-005-03;KB006_2-013-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-005-04;KB006_2-010-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1417,6 +1419,7 @@
 ;Taufe->Heirat;KB007-008-01;KB006_2-013-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-008-02;KB006_2-010-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-008-03;KB006_2-014-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;KB007-008-04;KB006_2-012-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-009-03;KB006_2-020-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-009-06;KB006_2-011-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-010-04;KB006_2-018-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1440,6 +1443,7 @@
 ;Taufe->Heirat;KB007-014-07;KB006_2-013-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-015-01;KB006_2-020-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-015-02;KB006_2-021-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;KB007-015-03;KB006_2-012-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-015-08;KB006_2-015-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-016-01;KB006_2-023-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-017-01;KB006_2-013-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1449,6 +1453,7 @@
 ;Taufe->Heirat;KB007-018-02;KB006_2-022-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-018-04;KB006_2-020-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-019-01;KB006_2-023-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;KB007-019-03;KB006_2-012-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-019-04;KB006_2-020-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-019-05;KB006_2-015-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-020-01;KB006_2-023-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1475,6 +1480,7 @@
 ;Taufe->Heirat;KB007-025-06;KB006_2-013-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-026-01;KB006_2-012-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-026-03;KB006_2-024-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;KB007-026-05;KB006_2-020-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-026-07;KB006_2-022-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-027-01;KB006_2-024-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-027-02;KB006_2-026-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1506,6 +1512,7 @@
 ;Taufe->Heirat;KB007-035-07;KB008_1-004-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-035-08;KB006_2-020-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-036-08;KB006_2-023-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;KB007-036-09;KB006_2-024-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-036-10;KB006_2-026-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-037-02;KB006_2-024-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;KB007-037-04;KB006_2-027-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1751,6 +1758,7 @@
 ;Tod->Person;KB002_3-009-13;T:KB002_1-011-09:K;"Taufe 1733, Geburtsjahr lt. Alter ≈1730; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 12 Tage vor dem Tod; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB002_3-009-17;T:KB002_1-012-01:K;"Taufe 1733, Geburtsjahr lt. Alter ≈1730; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 34 Tage vor dem Tod; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;KB002_3-010-09;T:KB002_1-013-09:K;"Taufe 1735, Geburtsjahr lt. Alter ≈1732; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 17 Tage vor dem Tod; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;KB002_3-011-02;T:KB002_1-015-10:K;"Taufe 1738, Geburtsjahr lt. Alter ≈1734; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 19 Tage vor dem Tod; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB002_3-011-04;T:KB002_1-015-09:K;"Taufe 1738, Geburtsjahr lt. Alter ≈1734; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 95 Tage vor dem Tod; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB002_3-011-08;T:KB002_1-015-14:K;"Taufe 1738, Geburtsjahr lt. Alter ≈1736; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 48 Tage vor dem Tod; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB002_3-011-19;T:KB002_1-016-10:K;"Taufe 1740, Geburtsjahr lt. Alter ≈1736; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 59 Tage vor dem Tod; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
@@ -1817,6 +1825,7 @@
 ;Tod->Person;STA_S_1892-085;T:KB007-055-04:K;"Taufe 1892, Geburtsjahr lt. Alter ≈1892; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1892-089;T:KB007-055-08:K;"Taufe 1892, Geburtsjahr lt. Alter ≈1892; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1892-090;T:KB007-046-03:K;"Taufe 1887, Geburtsjahr lt. Alter ≈1887; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;STA_S_1893-019;T:KB007-055-10:K;"Taufe 1892, Geburtsjahr lt. Alter ≈1893; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1893-034;T:KB006_1-046-10:K;"Taufe 1861, Geburtsjahr lt. Alter ≈1862; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;STA_S_1893-083;T:KB007-057-04:K;"Taufe 1893, Geburtsjahr lt. Alter ≈1893; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1894-005;T:KB007-028-02:K;"Taufe 1877, Geburtsjahr lt. Alter ≈1878; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
@@ -1933,6 +1942,7 @@
 ;Tod->Person;KB006_3-008-01;T:KB003-042-03:K;"Taufe 1819, Geburtsjahr lt. Alter ≈1820; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; als einziger exakt gleiche Vornamen"
 ;Tod->Person;KB006_3-008-03;T:KB006_1-009-02:K;"Taufe 1838, Geburtsjahr lt. Alter ≈1838; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB006_3-008-04;T:KB006_1-003-10:K;"Taufe 1833, Geburtsjahr lt. Alter ≈1834; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;KB006_3-008-05;T:KB006_1-008-02:K;"Taufe 1837, Geburtsjahr lt. Alter ≈1838; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB006_3-008-06;T:KB006_1-003-09:K;"Taufe 1833, Geburtsjahr lt. Alter ≈1834; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB006_3-008-07;T:KB006_1-007-01:K;"Taufe 1836, Geburtsjahr lt. Alter ≈1836; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB006_3-009-03;T:KB006_1-007-02:K;"Taufe 1836, Geburtsjahr lt. Alter ≈1836; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
@@ -2045,7 +2055,6 @@
 ;Tod->Person;KB008_2-029-02;T:KB007-030-03:K;"Taufe 1878, Geburtsjahr lt. Alter ≈1877; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB008_2-030-07;T:KB007-030-05:K;"Taufe 1878, Geburtsjahr lt. Alter ≈1878; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB008_2-031-06;T:KB007-028-03:K;"Taufe 1877, Geburtsjahr lt. Alter ≈1877; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;KB008_2-047-08;T:KB007-055-10:K;"Taufe 1892, Geburtsjahr lt. Alter ≈1892; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB008_2-048-09;T:KB007-048-05:K;"Taufe 1889, Geburtsjahr lt. Alter ≈1889; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB008_2-050-03;T:KB007-058-10:K;"Taufe 1894, Geburtsjahr lt. Alter ≈1894; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB008_2-050-09;T:KB007-061-01:K;"Taufe 1895, Geburtsjahr lt. Alter ≈1895; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
@@ -2155,6 +2164,7 @@
 ;Tod->Person;KB002_3-008-16;T:KB002_1-009-09:K;"Taufe 1731, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB002_3-008-19;T:KB002_1-008-01:K;"Taufe 1729, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB002_3-008-20;T:KB002_1-007-07:K;"Taufe 1728, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;KB002_3-009-20;T:KB002_1-007-09:K;"Taufe 1728, Geburtsjahr lt. Alter ≈1730; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB002_3-009-23;T:KB002_1-012-04:K;"Taufe 1734, Geburtsjahr lt. Alter ≈1730; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB002_3-010-24;T:KB002_1-014-04:K;"Taufe 1737, Geburtsjahr lt. Alter ≈1734; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB002_3-014-07;T:KB002_1-014-13:K;"Taufe 1737, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; als einziger exakt gleiche Vornamen"
@@ -2286,7 +2296,7 @@
 ;Tod->Person;STA_S_1877-010;T:KB006_1-026-08:M;Ehefrau von Wilhelm Westermann
 ;Tod->Person;STA_S_1877-090;T:KB007-005-01:V;"Ehemann von Anna Catharina Rottmann; 2 Taufeltern-Einträge desselben Paares (1864–1866) zusammengeführt"
 ;Tod->Person;STA_S_1878-055;T:KB006_1-003-04:V;Ehemann von Maria Catharina Ophoff
-;Tod->Person;STA_S_1878-069;T:KB007-008-04:V;Ehemann von Anna Maria Burstedde
+;Tod->Person;STA_S_1878-069;T:KB006_1-037-05:V;Ehemann von Anna Maria Burstedde
 ;Tod->Person;STA_S_1878-074;H:KB006_2-026-02:F;Ehefrau von Hubert Stratmann
 ;Tod->Person;STA_S_1879-018;T:KB003-038-06:V;Ehemann von Clara Middeldorf genannt Holtermann
 ;Tod->Person;STA_S_1879-020;T:KB007-022-03:V;Ehemann von Agnes Ketteler
@@ -2328,7 +2338,7 @@
 ;Tod->Person;STA_S_1904-036;T:KB006_1-049-09:V;"Ehemann von Lisette Schulte Meckinghoven; 2 Taufeltern-Einträge desselben Paares (1854–1862) zusammengeführt"
 ;Tod->Person;STA_S_1904-041;T:KB007-079-04:M;"Ehefrau von Wilhelm Beste; 2 Taufeltern-Einträge desselben Paares (1901–1903) zusammengeführt"
 ;Tod->Person;STA_S_1904-045;T:KB006_1-034-08:M;Ehefrau von Hermann Sträterhoff
-;Tod->Person;STA_S_1904-062;T:KB007-008-04:M;Ehefrau von Franz Bergforth gnt Küper
+;Tod->Person;STA_S_1904-062;T:KB006_1-037-05:M;Ehefrau von Franz Küper genannt Bergfort
 ;Tod->Person;STA_S_1904-142;H:KB008_1-020-07:B;Ehemann von Anna Maria Abenath geb. Stöve
 ;Tod->Person;STA_S_1905-062;T:KB007-070-06:V;Ehemann von Elisabeth Netthövel
 ;Tod->Person;STA_S_1905-126;H:KB008_1-008-02:F;"Ehefrau von Johann Heinrich Fischer; 2 Taufeltern-Einträge desselben Paares (1885–1893) zusammengeführt"
@@ -2338,13 +2348,14 @@
 ;Tod->Person;STA_S_1912-061;T:KB007-066-07:M;Ehefrau von Heinrich Schulte
 ;Tod->Person;STA_S_1912-104;H:KB008_1-012-06:B;Ehemann von Bernardine Wehs
 ;Tod->Person;STA_S_1913-115;T:KB007-058-13:M;Ehefrau von Wilhelm Lucas
+;Tod->Person;STA_S_1914-031;T:KB007-055-10:M;Ehefrau von Friederich Bergforth gt. Küper
 ;Tod->Person;STA_S_1914-050;H:KB009_1-017-02:F;Ehefrau von Michael Kuzlan
 ;Tod->Person;STA_S_1915-013;T:KB007-046-09:V;Ehemann von Elisabeth Schülken
 ;Tod->Person;STA_S_1915-204;T:KB007-056-10:V;Ehemann von Sybilla Sinder
 ;Tod->Person;STA_S_1916-035;T:KB006_1-023-03:K;"Taufe 1848, Geburtsjahr lt. Alter ≈1849; Eltern passen; zugleich Ehemann von Elis. Wesener (Heirat/Kinder 1882–1882)"
 ;Tod->Person;STA_S_1916-058;T:KB007-049-05:V;Ehemann von Josephine Kettler
 ;Tod->Person;STA_S_1916-109;T:KB007-024-06:M;"Ehefrau von Gottfried Behler; 2 Taufeltern-Einträge desselben Paares (1874–1876) zusammengeführt"
-;Tod->Person;STA_S_1917-018;T:KB007-026-05:V;Ehemann von Maria Cath. Otte gt. Droste
+;Tod->Person;STA_S_1917-018;T:KB007-040-01:V;Ehemann von Maria Cath. Droste
 ;Tod->Person;STA_S_1918-040;T:KB007-073-07:V;"Ehemann von Therese Schütte; 2 Taufeltern-Einträge desselben Paares (1887–1901) zusammengeführt"
 ;Tod->Person;STA_S_1918-145;T:KB006_1-037-02:K;"Taufe 1857, Geburtsjahr lt. Alter ≈1857; Eltern passen; zugleich Ehemann von Elisabeth Halstrick (Heirat/Kinder 1891–1891)"
 ;Tod->Person;STA_S_1918-196;T:KB007-038-18:V;"Ehemann von Gertrud Hans gt. Heinkolt; 2 Taufeltern-Einträge desselben Paares (1882–1900) zusammengeführt"
@@ -2466,7 +2477,7 @@
 ;Tod->Person;KB005-016-08;T:KB002_1-044-07:K;"Taufe 1769, Geburtsjahr lt. Alter ≈1769; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Joannes Christophorus Lugge (Heirat/Kinder 1794–1794)"
 ;Tod->Person;KB005-017-07;T:KB003-038-08:M;"Ehefrau von Vinzenz Schulte; 2 Taufeltern-Einträge desselben Paares (1805–1816) zusammengeführt"
 ;Tod->Person;KB005-020-01;T:KB002_1-021-09:K;"Taufe 1745, Geburtsjahr lt. Alter ≈1746; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Henricus Schulte (Heirat/Kinder 1777–1777)"
-;Tod->Person;KB005-020-02;T:KB002_1-044-06:K;"Taufe 1768, Geburtsjahr lt. Alter ≈1769; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Angela Elfert (Heirat/Kinder 1815–1815)"
+;Tod->Person;KB005-020-02;T:KB003-036-08:V;"Ehemann von Angela Elfert; 2 Taufeltern-Einträge desselben Paares (1799–1815) zusammengeführt"
 ;Tod->Person;KB005-020-03;T:KB003-036-08:M;Ehefrau von Franz Rombeck
 ;Tod->Person;KB005-021-03;T:KB002_1-042-01:K;"Taufe 1766, Geburtsjahr lt. Alter ≈1766; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Wilhelmus Josephus Schulte (Heirat/Kinder 1795–1795)"
 ;Tod->Person;KB005-023-01;H:KB004-013-01:F;Ehefrau von Gottfried Döene
@@ -2475,7 +2486,7 @@
 ;Tod->Person;KB005-024-04;T:KB003-041-09:M;Ehefrau von Anton Schwarzhoff
 ;Tod->Person;KB005-026-04;H:KB004-020-07:F;Ehefrau von Theodor Schwarzhoff
 ;Tod->Person;KB005-028-10;T:KB003-048-06:V;Ehemann von Bernadina Beisinghoff
-;Tod->Person;KB006_3-004-03;H:KB004-012-01:F;Ehefrau von Franz Möller
+;Tod->Person;KB006_3-004-03;H:KB004-012-01:F;"Ehefrau von Franz Möller; 2 Taufeltern-Einträge desselben Paares (1796–1798) zusammengeführt"
 ;Tod->Person;KB006_3-005-08;T:KB003-026-03:M;Ehefrau von Wilhelmus Behler
 ;Tod->Person;KB006_3-006-02;H:KB004-009-05:B;Ehemann von Gisbertina Buse
 ;Tod->Person;KB006_3-006-04;H:KB004-017-02:B;Ehemann von Maria Elisabeth Josepha Schulte
@@ -2513,11 +2524,12 @@
 ;Tod->Person;KB006_3-022-02;T:KB003-055-05:M;Ehefrau von Henrich Küper
 ;Tod->Person;KB006_3-022-03;T:KB003-055-05:V;Ehemann von Anna Maria Philips
 ;Tod->Person;KB006_3-022-04;H:KB006_2-009-06:B;Ehemann von Bernadina Schnidersmann
+;Tod->Person;KB006_3-023-01;T:KB003-025-19:M;"Ehefrau von Franciscus Beckman; 2 Taufeltern-Einträge desselben Paares (1800–1804) zusammengeführt"
 ;Tod->Person;KB006_3-023-05;T:KB006_1-023-04:M;Ehefrau von Wilhelm Schulte
 ;Tod->Person;KB006_3-024-02;T:KB003-043-05:M;Ehefrau von Henrich Wegmann
 ;Tod->Person;KB006_3-024-04;T:KB006_1-003-06:M;Ehefrau von Johann Bernard Hustert
 ;Tod->Person;KB006_3-026-03;T:KB006_1-010-07:M;Ehefrau von Carl Ferdinand Müschenborn
-;Tod->Person;KB006_3-026-07;T:KB006_1-008-02:M;Ehefrau von Franz Bergforth
+;Tod->Person;KB006_3-026-07;T:KB006_1-003-13:M;Ehefrau von Franz Bergfort gen. Küper
 ;Tod->Person;KB006_3-026-08;T:KB003-047-10:V;Ehemann von Agnes Dortland
 ;Tod->Person;KB006_3-027-04;T:KB006_1-012-10:M;Ehefrau von Joseph Benke
 ;Tod->Person;KB006_3-028-01;T:KB003-047-06:M;Ehefrau von Georg Rombeck
@@ -2598,6 +2610,7 @@
 ;Tod->Person;STA_S_1893-111;T:KB003-028-11:K;"Taufe 1808, Geburtsjahr lt. Alter ≈1808; Eltern passen"
 ;Tod->Person;STA_S_1895-066;T:KB007-041-15:K;"Taufe 1885, Geburtsjahr lt. Alter ≈1885; Eltern passen"
 ;Tod->Person;STA_S_1898-076;T:KB007-035-01:K;"Taufe 1880, Geburtsjahr lt. Alter ≈1881; Eltern passen"
+;Tod->Person;STA_S_1898-083;T:KB007-066-05:K;"Taufe 1898, kein Alter; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1904-173;T:KB007-065-11:K;"Taufe 1898, Geburtsjahr lt. Alter ≈1897; Eltern passen"
 ;Tod->Person;STA_S_1905-099;T:KB007-085-09:K;"Taufe 1904, Geburtsjahr lt. Alter ≈1904; Eltern passen"
 ;Tod->Person;STA_S_1905-130;T:KB007-079-06:K;"Taufe 1903, Geburtsjahr lt. Alter ≈1904; Eltern passen"
@@ -2605,17 +2618,16 @@
 ;Tod->Person;KB001_3-003-14;T:KB001_1-007-06:K;"Taufe 1655, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;KB001_3-004-04;T:KB001_1-007-09:K;"Taufe 1656, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;KB001_3-004-07;T:KB001_1-013-03:K;"Taufe 1660, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
-;Tod->Person;KB001_3-005-14;T:KB001_1-020-08:K;"Taufe 1665, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;KB001_3-008-05;T:KB001_1-020-06:K;"Taufe 1665, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;KB001_3-011-04;T:KB001_1-036-10:K;"Taufe 1681, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;KB002_3-008-21;T:KB002_1-006-07:K;"Taufe 1726, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;KB002_3-009-01;T:KB002_1-010-01:K;"Taufe 1731, kein Alter; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;KB002_3-009-20;T:KB002_1-007-09:K;"Taufe 1728, Geburtsjahr lt. Alter ≈1730; Eltern passen"
 ;Tod->Person;KB002_3-023-11;T:KB002_1-037-07:K;"Taufe 1761, Geburtsjahr lt. Alter ≈1758; Eltern passen"
 ;Tod->Person;KB002_3-026-03;T:KB002_1-039-09:K;"Taufe 1763, Geburtsjahr lt. Alter ≈1762; Eltern passen; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;KB005-007-09;T:KB003-009-10:K;"Taufe 1785, Geburtsjahr lt. Alter ≈1782; Eltern passen"
 ;Tod->Person;KB005-013-04;T:KB002_1-022-01:K;"Taufe 1746, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;KB005-013-21;T:KB003-013-11:K;"Taufe 1788, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; andere Kandidaten haben bereits einen Sterbeeintrag; als einziger exakt gleiche Vornamen"
+;Tod->Person;KB005-020-06;T:KB003-025-16:K;"Taufe 1804, Geburtsjahr lt. Alter ≈1804; Eltern passen"
 ;Tod->Person;KB005-023-05;T:KB003-038-04:K;"Taufe 1816, Geburtsjahr lt. Alter ≈1816; Eltern passen"
 ;Tod->Person;KB005-025-09;T:KB003-044-01:K;"Taufe 1820, Geburtsjahr lt. Alter ≈1820; Eltern passen"
 ;Tod->Person;KB005-030-01;T:KB003-029-15:K;"Taufe 1810, Geburtsjahr lt. Alter ≈1811; Eltern passen; andere Kandidaten haben bereits einen Sterbeeintrag"
@@ -2655,6 +2667,7 @@
 ;Tod->Person;KB002_3-003-02;T:KB001_1-055-06:K;"Taufe 1711, Geburtsjahr lt. Alter ≈1710; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;KB002_3-010-16;T:KB002_1-012-03:K;"Taufe 1734, Geburtsjahr lt. Alter ≈1732; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;KB002_3-015-11;T:KB001_1-007-04:K;"Taufe 1655, Geburtsjahr lt. Alter ≈1655; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
+;Tod->Person;KB002_3-017-05;T:KB001_1-021-03:K;"Taufe 1665, Geburtsjahr lt. Alter ≈1665; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;KB002_3-021-04;T:KB001_1-038-07:K;"Taufe 1683, Geburtsjahr lt. Alter ≈1683; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;KB005-009-11;T:KB003-018-19:K;"Taufe 1793, Geburtsjahr lt. Alter ≈1790; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;KB005-009-31;T:KB003-020-11:K;"Taufe 1796, Geburtsjahr lt. Alter ≈1794; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
@@ -2694,6 +2707,7 @@
 ;Tod->Person;KB009_2-065-05;T:KB007-027-02:K;"Taufe 1876, Geburtsjahr lt. Alter ≈1877; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;STA_S_1922-009;T:KB003-067-06:K;"Taufe 1842, Geburtsjahr lt. Alter ≈1845; alle Vornamen / Rufname gleich"
 ;Tod->Person;STA_S_1929-107;T:KB007-064-01:K;"Taufe 1897, Geburtsjahr lt. Alter ≈1897; alle Vornamen / Rufname gleich"
+;Tod->Person;STA_S_1930-084;T:KB007-023-04:K;"Taufe 1874, Geburtsjahr lt. Alter ≈1874; alle Vornamen / Rufname gleich"
 ;Tod->Person;KB005-010-22;T:KB003-019-02:K;"Taufe 1793, Geburtsjahr lt. Alter ≈1796; alle Vornamen / Rufname gleich"
 ;Tod->Person;KB005-020-04;T:KB002_1-024-09:K;"Taufe 1748, Geburtsjahr lt. Alter ≈1749; alle Vornamen / Rufname gleich"
 ;Tod->Person;KB005-028-08;T:KB002_1-039-08:K;"Taufe 1763, Geburtsjahr lt. Alter ≈1764; alle Vornamen / Rufname gleich"
@@ -2913,7 +2927,7 @@
 ;Heirat->Taufe;KB008_1-013-02:F;KB006_1-043-17;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 16.11.1859"
 ;Heirat->Taufe;KB008_1-013-03:B;KB007-012-01;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 20.08.1867"
 ;Heirat->Taufe;KB008_1-014-01:B;KB007-015-02;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 12.02.1869"
-;Heirat->Taufe;KB008_1-014-05:F;KB007-019-03;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;KB008_1-014-05:F;KB007-019-03;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; als einziger alle Vornamen gleich (andere nur Teilname)"
 ;Heirat->Taufe;KB008_1-014-06:F;KB007-006-04;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Heirat nennt andere Eltern; Geburtsdatum aus Heiratsalter = 27.11.1864"
 ;Heirat->Taufe;KB008_1-014-10:B;KB007-013-05;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 25.02.1868"
 ;Heirat->Taufe;KB008_1-015-01:B;KB007-015-01;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Heirat nennt andere Eltern; Geburtsdatum aus Heiratsalter = 23.01.1869"
