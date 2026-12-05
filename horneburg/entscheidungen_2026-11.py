@@ -46,7 +46,7 @@ B_HEMERDE = ("Maria Sibilla Hemerde heiratete am 23.7.1766 Joseph Werner Spörck
  "Tochter von Joannes Nicolaus Hemerde und Anna Catharina Wißman [[HOR_KB002_1-023-04]]. Beide Heiraten betreffen dieselbe Frau.")
 
 B_SCHULTE1816 = ("Franz Adolph Joseph Schulte, Schuster zu Horneburg, Witwer, 41 Jahre alt, Sohn des verstorbenen Johann Adolph Schulte, heiratete am 26.11.1816 "
- "Anna Angela Elisabeth Winckelmann [[HOR_KB004-018-03]]. Das Alter passt zur Taufe von Franciscus Josephus am 16.12.1775, Sohn von Joannes (Adolph) Schulte und Isabella Hemerde [[HOR_KB002_1-051-06]]. "
+ "Anna Angela Elisabeth Winckelmann [[HOR_KB004-018-03]]. Das Alter passt zur Taufe von Franciscus Josephus am 16.10.1775 (Monat nach Lesung von Jörg 12/2026), Sohn von Joannes (Adolph) Schulte und Isabella Hemer… [[HOR_KB002_1-051-06]]. "
  "Der ebenfalls in Frage kommende Bruder Adolphus Josephus (getauft 1768 [[HOR_KB002_1-044-04]]) wäre 48 Jahre alt gewesen; er heiratete 1808 Gertrud Bröss [[HOR_KB004-015-13]].")
 
 B_HENRICH1850 = ("Henrich Schulte, Leinweber, 28 Jahre, Sohn des Leinwebers Henrich Schulte, heiratete am 12.11.1850 Friderica Sibilla Böhmer [[HOR_KB006_2-010-02]]. "
