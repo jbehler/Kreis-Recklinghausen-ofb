@@ -1,13 +1,5 @@
 ﻿Entscheidung;Typ;Quelle;Ziel;Punkte;Grund
-;Taufe->Heirat;HOR_KB001_1-015-07;HOR_KB001_2-004-05;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
-;Taufe->Heirat;HOR_KB001_1-015-08;HOR_KB001_2-003-01;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
 N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
-;Taufe->Heirat;HOR_KB002_1-048-05;HOR_KB002_2-022-04;50;Brautpaar Johann Christoph Schulte ⚭ Maria Isabella Hemerde gen. Steinkuhle 1765-07-09
-;Taufe->Heirat;HOR_KB002_1-048-05;HOR_KB002_2-023-04;50;Brautpaar Adolph Joseph Schulte ⚭ Maria Isabella Hemerde 1767-09-10
-;Taufe->Heirat;HOR_KB002_1-053-09;HOR_KB002_2-022-04;50;Brautpaar Johann Christoph Schulte ⚭ Maria Isabella Hemerde gen. Steinkuhle 1765-07-09
-;Taufe->Heirat;HOR_KB002_1-053-09;HOR_KB002_2-023-04;50;Brautpaar Adolph Joseph Schulte ⚭ Maria Isabella Hemerde 1767-09-10
-;Taufe->Heirat;HOR_KB006_1-006-05;HOR_KB004-006-01;50;Brautpaar Franz Joseph Hülsmann ⚭ Johanna Maria Josepha Bornemann 1835-02
-;Taufe->Heirat;HOR_KB006_1-006-05;HOR_KB006_2-003-05;50;Brautpaar Franz Joseph Hülsmann ⚭ Joanna Maria Josepha Bornemann 1835-02-24
 ;Tod->Person;HOR_KB002_3-011-10;T:HOR_KB002_1-014-06:K;95;"Taufe 1737, Geburtsjahr lt. Alter ≈1736; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB002_3-011-10;T:HOR_KB002_1-016-01:K;95;"Taufe 1739, Geburtsjahr lt. Alter ≈1736; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;STA_S_1904-096;T:HOR_KB006_1-004-08:K;95;"Taufe 1834, Geburtsjahr lt. Alter ≈1835; Eltern passen; Mutter-Familienname passt"
@@ -32,8 +24,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;STA_S_1935-071;H:HOR_KB009_1-018-02:B;80;Ehemann von Franziska Baumeister
 ;Tod->Person;STA_S_1935-071;T:HOR_KB007-013-05:K;65;"Taufe 1868, Geburtsjahr lt. Alter ≈1868; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;STA_S_1935-071;T:HOR_KB007-007-02:K;45;Taufe 1865, Geburtsjahr lt. Alter ≈1868
-;Tod->Person;HOR_KB001_3-008-02;T:HOR_KB001_1-015-07:M;80;Ehefrau von Vincentius Westkamp
-;Tod->Person;HOR_KB001_3-008-02;H:HOR_KB001_2-004-05:F;80;Ehefrau von Vincent Woestkamp
 ;Tod->Person;HOR_KB002_3-027-04;T:HOR_KB001_1-055-09:M;80;Ehefrau von Joes Henricus Aleman
 ;Tod->Person;HOR_KB002_3-027-04;T:HOR_KB001_1-038-04:K;65;"Taufe 1683, Geburtsjahr lt. Alter ≈1683; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;HOR_KB002_3-027-04;T:HOR_KB001_1-036-11:K;45;Taufe 1681, Geburtsjahr lt. Alter ≈1683

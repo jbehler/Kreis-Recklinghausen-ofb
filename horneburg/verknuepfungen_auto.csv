@@ -808,7 +808,6 @@
 ;Taufe->Heirat;HOR_KB002_1-050-03;HOR_KB002_2-018-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB002_1-050-04;HOR_KB002_2-021-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB002_1-051-01;HOR_KB002_2-024-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
-;Taufe->Heirat;HOR_KB002_1-051-06;HOR_KB002_2-022-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB002_1-052-01;HOR_KB002_2-025-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB002_1-052-03;HOR_KB002_2-024-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB002_1-052-04;HOR_KB002_2-024-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -2382,10 +2381,11 @@
 ;Tod->Person;STA_S_1934-082;T:HOR_KB007-048-01:V;"Ehemann von Antonette Lukas; 2 Taufeltern-Einträge desselben Paares (1885–1888) zusammengeführt"
 ;Tod->Person;STA_S_1935-115;H:HOR_KB009_1-007-10:B;Ehemann von Maria Gertrud Hörsgen
 ;Tod->Person;STA_S_1936-048;H:HOR_KB009_1-024-06:B;Ehemann von Auguste Elfert
-;Tod->Person;HOR_KB001_3-011-01;T:HOR_KB001_1-015-08:V;"Ehemann von Agnes Mechtildis ; 2 Taufeltern-Einträge desselben Paares (1662–1663) zusammengeführt"
+;Tod->Person;HOR_KB001_3-008-02;T:HOR_KB001_1-015-07:M;Ehefrau von Vincentius Westkamp
+;Tod->Person;HOR_KB001_3-011-01;T:HOR_KB001_1-018-07:V;Ehemann von Agnes Mechtild Overbeck
 ;Tod->Person;HOR_KB001_3-011-12;T:HOR_KB001_1-037-09:K;"Taufe 1682, Geburtsjahr lt. Alter ≈1678; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 125 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-011-13;T:HOR_KB001_1-037-08:K;"Taufe 1682, Geburtsjahr lt. Alter ≈1678; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 239 Tage vor dem Tod"
-;Tod->Person;HOR_KB001_3-011-22;T:HOR_KB001_1-015-08:M;Ehefrau von Wilhelm Bartholdus Rive
+;Tod->Person;HOR_KB001_3-011-22;T:HOR_KB001_1-018-07:M;Ehefrau von Wilhelmus Bartholdus Rive
 ;Tod->Person;HOR_KB001_3-012-03;T:HOR_KB001_1-039-08:K;"Taufe 1685, Geburtsjahr lt. Alter ≈1682; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 4 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-012-14;T:HOR_KB001_1-041-01:K;"Taufe 1689, Geburtsjahr lt. Alter ≈1686; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 1 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-012-26;T:HOR_KB001_1-042-12:K;"Taufe 1691, Geburtsjahr lt. Alter ≈1688; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 6 Tage vor dem Tod; andere Kandidaten haben bereits einen Sterbeeintrag"
@@ -2490,7 +2490,7 @@
 ;Tod->Person;HOR_KB006_3-005-08;T:HOR_KB003-026-03:M;Ehefrau von Wilhelmus Behler
 ;Tod->Person;HOR_KB006_3-006-02;T:HOR_KB003-012-05:V;Ehemann von Gisbertina Buse
 ;Tod->Person;HOR_KB006_3-006-04;T:HOR_KB003-035-09:V;Ehemann von Josepha Schulte
-;Tod->Person;HOR_KB006_3-006-07;H:HOR_KB004-006-01:F;"Ehefrau von Franz Joseph Hülsmann; 3 Taufeltern-Einträge desselben Paares (1835–1835) zusammengeführt"
+;Tod->Person;HOR_KB006_3-006-07;H:HOR_KB004-006-01:F;"Ehefrau von Franz Joseph Hülsmann; 2 Taufeltern-Einträge desselben Paares (1835–1835) zusammengeführt"
 ;Tod->Person;HOR_KB006_3-006-08;T:HOR_KB003-026-07:M;Ehefrau von Theod. Möller
 ;Tod->Person;HOR_KB006_3-006-09;H:HOR_KB006_2-003-04:F;Ehefrau von Johann Everhard Bäcker
 ;Tod->Person;HOR_KB006_3-007-06;T:HOR_KB003-034-06:M;Ehefrau von Nicolaus Stratmann
