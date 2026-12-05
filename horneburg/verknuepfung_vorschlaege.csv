@@ -29,17 +29,17 @@ N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mu
 ;Tod->Person;KB005-013-11;T:KB003-027-07:K;95;"Taufe 1806, Geburtsjahr lt. Alter ≈1804; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB006_3-017-07;T:KB003-023-02:K;95;"Taufe 1799, Geburtsjahr lt. Alter ≈1801; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB006_3-017-07;T:KB003-025-06:K;95;"Taufe 1802, Geburtsjahr lt. Alter ≈1801; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;KB006_3-040-04;T:KB006_1-016-03:K;95;"Taufe 1843, Geburtsjahr lt. Alter ≈1843; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;KB006_3-040-04;T:KB006_1-012-07:K;95;"Taufe 1840, Geburtsjahr lt. Alter ≈1843; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1878-031;T:KB006_1-014-04:M;80;Ehefrau von Adolph Stratmann
-;Tod->Person;STA_S_1878-031;T:KB006_1-032-05:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;KB006_3-040-04;T:KB006_1-016-03:K;95;"Taufe 1843, Geburtsjahr lt. Alter ≈1843; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1878-031;T:KB006_1-017-07:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;STA_S_1878-031;T:KB006_1-030-11:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;STA_S_1878-031;T:KB006_1-014-04:M;80;Ehefrau von Adolph Stratmann
 ;Tod->Person;STA_S_1935-071;H:KB009_1-018-02:B;80;Ehemann von Franziska Baumeister
 ;Tod->Person;STA_S_1935-071;T:KB007-013-05:K;65;"Taufe 1868, Geburtsjahr lt. Alter ≈1868; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;STA_S_1935-071;T:KB007-007-02:K;45;Taufe 1865, Geburtsjahr lt. Alter ≈1868
-;Tod->Person;KB001_3-008-02;T:KB001_1-015-07:M;80;Ehefrau von Vincentius Westkamp
 ;Tod->Person;KB001_3-008-02;H:KB001_2-004-05:F;80;Ehefrau von Vincent Woestkamp
-;Tod->Person;KB002_3-027-04;T:KB002_1-005-03:M;80;Ehefrau von Joannes Henricus Aleman
+;Tod->Person;KB001_3-008-02;T:KB001_1-015-07:M;80;Ehefrau von Vincentius Westkamp
+;Tod->Person;KB002_3-027-04;T:KB002_1-003-04:M;80;Ehefrau von Joannes Henricus Aleman
 ;Tod->Person;KB002_3-027-04;T:KB001_1-038-04:K;65;"Taufe 1683, Geburtsjahr lt. Alter ≈1683; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;KB002_3-027-04;T:KB001_1-036-11:K;45;Taufe 1681, Geburtsjahr lt. Alter ≈1683
 ;Tod->Person;KB002_3-030-03;T:KB002_1-018-02:M;80;Ehefrau von Melchior Schürman
@@ -52,24 +52,24 @@ N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mu
 ;Tod->Person;KB005-014-16;T:KB002_1-046-03:M;80;Ehefrau von Christophorus Schulte
 ;Tod->Person;KB005-014-16;H:KB002_2-024-01:F;80;Ehefrau von Johann Christoph Schulte
 ;Tod->Person;KB005-014-19;T:KB003-020-03:M;80;Ehefrau von Bernardus Plankermann
-;Tod->Person;KB005-014-19;H:KB004-015-14:F;80;Ehefrau von Johann Bernhard Planckerman
 ;Tod->Person;KB005-014-19;T:KB003-029-12:M;80;Ehefrau von Bernardus Plankerman
-;Tod->Person;KB005-016-11;T:KB003-029-04:M;80;Ehefrau von Adolphus Schulte
+;Tod->Person;KB005-014-19;H:KB004-015-14:F;80;Ehefrau von Johann Bernhard Planckerman
+;Tod->Person;KB005-016-11;T:KB003-035-11:M;80;Ehefrau von Adolphus Schulte
 ;Tod->Person;KB005-016-11;T:KB003-010-01:K;60;"Taufe 1785, Geburtsjahr lt. Alter ≈1785; alle Vornamen / Rufname gleich"
 ;Tod->Person;KB005-016-11;T:KB003-007-08:K;45;Taufe 1782, Geburtsjahr lt. Alter ≈1785
-;Tod->Person;KB006_3-006-10;T:KB003-023-05:M;80;"Ehefrau von Joannes Möller; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;KB006_3-006-10;T:KB003-026-09:M;80;"Ehefrau von Joes Müller; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;KB006_3-006-10;T:KB002_1-048-06:K;65;"Taufe 1773, Geburtsjahr lt. Alter ≈1773; alle Vornamen / Rufname gleich; Vornamen exakt gleich; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB006_3-006-10;T:KB003-018-16:M;50;"Ehefrau von Joannes Wernerus Josephus Möller; Geburtsname abweichend (Fleitmann / Stermann); andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;KB006_3-006-10;T:KB003-020-04:M;50;"Ehefrau von Joannes Wernerus Josephus Möller; Geburtsname abweichend (Fleitmann / Sternemann); andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;KB006_3-015-06;T:KB003-041-07:V;80;Ehemann von A. Maria Elisabeth Kemper
 ;Tod->Person;KB006_3-015-06;T:KB003-017-12:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
 ;Tod->Person;KB006_3-015-06;H:KB004-019-06:B;50;"Ehemann von Anna Maria Elisabeth Langen; Geburtsname abweichend (Kemper / Langen)"
 ;Tod->Person;KB006_3-022-07;T:KB003-043-05:V;80;Ehemann von Maria Elisabeth Havermann
 ;Tod->Person;KB006_3-022-07;T:KB003-017-09:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
 ;Tod->Person;KB006_3-022-07;T:KB003-019-07:K;45;Taufe 1794, Geburtsjahr lt. Alter ≈1792
-;Tod->Person;KB006_3-023-01;T:KB003-038-07:M;80;Ehefrau von Franz Beckmann
+;Tod->Person;KB006_3-023-01;T:KB003-025-19:M;80;Ehefrau von Franciscus Beckman
 ;Tod->Person;KB006_3-023-01;T:KB002_1-053-04:K;60;"Taufe 1777, Geburtsjahr lt. Alter ≈1777; alle Vornamen / Rufname gleich"
 ;Tod->Person;KB006_3-023-01;T:KB002_1-049-07:K;45;Taufe 1774, Geburtsjahr lt. Alter ≈1777
-;Tod->Person;KB006_3-025-05;T:KB003-039-02:M;80;Ehefrau von Theodor Sporkel
+;Tod->Person;KB006_3-025-05;H:KB004-015-12:F;80;Ehefrau von Theodor Spörckel
 ;Tod->Person;KB006_3-025-05;T:KB006_1-008-07:M;80;Ehefrau von Theodor Spörkel
 ;Tod->Person;KB006_3-025-05;T:KB003-033-15:K;45;Taufe 1812, Geburtsjahr lt. Alter ≈1810
 ;Tod->Person;KB006_3-035-03;T:KB006_1-026-04:M;80;Ehefrau von Wilhelm Bernard Stoltenbauer
@@ -77,18 +77,18 @@ N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mu
 ;Tod->Person;KB006_3-047-08;T:KB006_1-045-02:M;80;Ehefrau von Theodor Spörkel
 ;Tod->Person;KB006_3-047-08;T:KB003-049-01:K;65;"Taufe 1824, Geburtsjahr lt. Alter ≈1825; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;KB006_3-047-08;T:KB003-050-04:K;45;Taufe 1825, Geburtsjahr lt. Alter ≈1825
-;Tod->Person;KB008_2-003-01;T:KB006_1-014-10:M;80;Ehefrau von Nicolaus Behler
-;Tod->Person;KB008_2-003-05;T:KB006_1-031-01:V;80;Ehemann von Maria Elisabeth Brüggemann
+;Tod->Person;KB008_2-003-01;T:KB006_1-003-04:M;80;Ehefrau von Nicolaus Behler
+;Tod->Person;KB008_2-003-05;T:KB006_1-015-03:V;80;Ehemann von Maria Elisabeth Wilhelmina Brüggemann
 ;Tod->Person;KB008_2-003-05;T:KB003-033-09:K;60;"Taufe 1811, Geburtsjahr lt. Alter ≈1812; alle Vornamen / Rufname gleich"
-;Tod->Person;KB008_2-008-02;T:KB003-038-04:V;80;Ehemann von Gertrud Stein
+;Tod->Person;KB008_2-008-02;T:KB003-034-09:V;80;Ehemann von Gertrudis Stein
 ;Tod->Person;KB008_2-008-02;T:KB002_1-051-04:K;60;"Taufe 1775, Geburtsjahr lt. Alter ≈1774; alle Vornamen / Rufname gleich"
 ;Tod->Person;KB008_2-013-03;T:KB006_1-010-01:V;80;Ehemann von Anna Maria Göbel
 ;Tod->Person;KB008_2-013-03;T:KB003-029-09:K;65;"Taufe 1809, Geburtsjahr lt. Alter ≈1811; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;KB008_2-013-03;T:KB003-029-09:V;50;"Ehemann von Anna Catharina Elisabetha Mues; Geburtsname abweichend (Göbel / Mues)"
-;Tod->Person;KB008_2-028-01;T:KB006_1-014-04:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;KB008_2-013-03;T:KB003-041-04:V;50;"Ehemann von Anna Catharina Elis. Mues; Geburtsname abweichend (Göbel / Mues)"
 ;Tod->Person;KB008_2-028-01;T:KB006_1-017-07:M;80;Ehefrau von Adolph Stratmann
-;Tod->Person;KB008_2-045-04;T:KB006_1-040-17:M;80;Ehefrau von Franz Wegmann
-;Tod->Person;KB008_2-053-11;H:KB008_1-004-03:F;80;Ehefrau von Wilhelm Sinder
+;Tod->Person;KB008_2-028-01;T:KB006_1-030-11:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;KB008_2-045-04;T:KB006_1-030-09:M;80;Ehefrau von Franz Wegmann
+;Tod->Person;KB008_2-053-11;T:KB007-062-07:M;80;Ehefrau von Wilhelm Sinder
 ;Tod->Person;KB005-017-05;T:KB003-035-14:K;75;"Taufe 1815, Geburtsjahr lt. Alter ≈1814; Eltern passen"
 ;Tod->Person;KB005-017-05;T:KB003-035-11:K;20;"Taufe 1814, Geburtsjahr lt. Alter ≈1814; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;STA_S_1923-123;T:KB006_1-034-05:K;65;"Taufe 1856, Geburtsjahr lt. Alter ≈1856; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
@@ -123,35 +123,35 @@ N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mu
 ;Tod->Person;KB006_3-026-06;H:KB004-023-05:F;50;"Ehefrau von Wilhelm Koch; Alter weicht vom Heiratseintrag ab (13 J.)"
 ;Tod->Person;KB008_2-038-01;T:KB003-025-17:K;60;"Taufe 1804, Geburtsjahr lt. Alter ≈1802; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
 ;Tod->Person;KB008_2-038-01;T:KB003-024-09:K;45;Taufe 1801, Geburtsjahr lt. Alter ≈1802
+;Tod->Person;KB002_3-008-17;T:KB001_1-050-08:K;55;"Taufe 1704, kein Alter; Eltern passen"
 ;Tod->Person;KB002_3-008-17;T:KB001_1-008-02:K;55;"Taufe 1656, kein Alter; Eltern passen"
 ;Tod->Person;KB002_3-008-17;T:KB001_1-042-10:K;55;"Taufe 1691, kein Alter; Eltern passen"
-;Tod->Person;KB002_3-008-17;T:KB001_1-050-08:K;55;"Taufe 1704, kein Alter; Eltern passen"
 ;Tod->Person;KB002_3-009-05;T:KB002_1-010-02:K;55;"Taufe 1731, Geburtsjahr lt. Alter ≈1728; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 72 Tage vor dem Tod; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;KB002_3-011-12;T:KB002_1-015-11:K;55;"Taufe 1738, Geburtsjahr lt. Alter ≈1736; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 126 Tage vor dem Tod; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;KB005-016-03;T:KB003-033-04:K;55;"Taufe 1811, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;KB005-016-03;T:KB002_1-024-05:K;15;"Taufe 1748, kein Alter; Eltern passen; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;KB005-016-03;T:KB002_1-051-01:K;15;"Taufe 1775, kein Alter; Eltern passen; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;KB009_2-032-02;T:KB007-063-06:K;0;"Taufe 1896, kein Alter; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;STA_S_1901-030;T:KB006_1-031-05:M;50;"Ehefrau von Ferdinand Hölken; Geburtsname abweichend (Hölken geb. Denninghaus / Honeke)"
+;Tod->Person;STA_S_1901-030;T:KB006_1-035-06:M;50;"Ehefrau von Ferdinand Hölken; Geburtsname abweichend (Hölken geb. Denninghaus / Honneke)"
 ;Tod->Person;STA_S_1914-031;H:KB008_1-009-01:F;50;"Ehefrau von Friedrich Bergfort gt. Küper; Alter weicht vom Heiratseintrag ab (6 J.)"
-;Tod->Person;STA_S_1920-152;H:KB009_1-021-04:B;50;"Ehemann von Maria Meer; Geburtsname abweichend (Hels / Meer)"
 ;Tod->Person;STA_S_1920-152;H:KB009_1-014-07:B;50;"Ehemann von Elisabeth Meer; Geburtsname abweichend (Hels / Meer); Alter weicht vom Heiratseintrag ab (11 J.)"
-;Tod->Person;STA_S_1927-043;T:KB007-063-08:V;50;"Ehemann von Maria Beckmann; Geburtsname abweichend (Müller Klemm / Beckmann)"
+;Tod->Person;STA_S_1920-152;H:KB009_1-021-04:B;50;"Ehemann von Maria Meer; Geburtsname abweichend (Hels / Meer)"
+;Tod->Person;STA_S_1927-043;T:KB007-059-05:V;50;"Ehemann von Maria Beckmann; Geburtsname abweichend (Müller Klemm / Beckmann)"
 ;Tod->Person;STA_S_1927-043;H:KB009_1-009-06:B;50;"Ehemann von Maria Ginsky; Geburtsname abweichend (Müller Klemm / Ginsky)"
 ;Tod->Person;KB001_3-014-13;H:KB001_2-014-04:F;50;"Ehefrau von Joannes Hemmerde; Geburtsname abweichend (Martmann / Mottmons)"
-;Tod->Person;KB001_3-015-07;T:KB001_1-028-06:M;50;"Ehefrau von Herman Mollers; Geburtsname abweichend (Schencke / Schmidts)"
+;Tod->Person;KB001_3-015-07;H:KB001_2-008-08:F;50;"Ehefrau von Herman Moller; Geburtsname abweichend (Schencke / Schmedt)"
 ;Tod->Person;KB002_3-007-09;H:KB002_2-006-08:F;50;"Ehefrau von Joannes Brun...; Geburtsname abweichend (Berndts / auff der Landwehr)"
-;Tod->Person;KB005-006-15;T:KB002_1-035-06:V;50;"Ehemann von Catharina Margaretha Wetterkamp; Geburtsname abweichend (Schencke / Wetterkamp)"
-;Tod->Person;KB005-007-07;H:KB002_2-024-06:F;50;"Ehefrau von Johann Heinrich Fleitman; Geburtsname abweichend (Nölker / Nolle)"
-;Tod->Person;KB005-007-16;T:KB003-009-10:V;50;"Ehemann von Anna Catharina Aders; Geburtsname abweichend (Elders / Aders)"
+;Tod->Person;KB005-006-15;T:KB002_1-038-01:V;50;"Ehemann von Catharina Margaretha Wetterkamp; Geburtsname abweichend (Schencke / Wetterkamp)"
+;Tod->Person;KB005-007-07;T:KB002_1-048-06:M;50;"Ehefrau von Henricus Fleitman; Geburtsname abweichend (Nölker / Nolle)"
 ;Tod->Person;KB005-007-16;T:KB002_1-012-10:V;50;"Ehemann von Anna Maria Mönnichaus; Geburtsname abweichend (Elders / Mönnichaus)"
 ;Tod->Person;KB005-007-16;T:KB003-010-01:V;50;"Ehemann von Anna Gertrudis Jacobs; Geburtsname abweichend (Elders / Jacobs)"
-;Tod->Person;KB005-007-17;T:KB002_1-037-07:M;50;"Ehefrau von Joannes Vincentius Beisinghoff; Geburtsname abweichend (Glolecken / Gröbleyn)"
+;Tod->Person;KB005-007-16;T:KB003-006-10:V;50;"Ehemann von Anna Catharina Aders; Geburtsname abweichend (Elders / Aders)"
+;Tod->Person;KB005-007-17;T:KB002_1-042-03:M;50;"Ehefrau von Joannes Vincentius Beisinghoff; Geburtsname abweichend (Glolecken / Gröliker)"
 ;Tod->Person;KB005-008-14;T:KB002_1-021-09:M;50;"Ehefrau von Jodocus Schülte; Geburtsname abweichend (Goss / Hölleken)"
 ;Tod->Person;KB005-014-02;T:KB002_1-018-02:M;50;"Ehefrau von Melchior Schürman; Geburtsname abweichend (Halms / Hoff zum Berge)"
-;Tod->Person;KB005-015-13;T:KB003-015-10:M;50;"Ehefrau von Joannes Adolphus Kiepe; Geburtsname abweichend (Linweber / Bokums)"
+;Tod->Person;KB005-015-13;T:KB003-008-06:M;50;"Ehefrau von Adolphus Kiepe; Geburtsname abweichend (Linweber / Bockums)"
 ;Tod->Person;KB005-023-07;H:KB004-012-04:F;50;"Ehefrau von Wilhelm Ellinghaus; Geburtsname abweichend (Wiggerhaus / Wiebringhaus sive Baumeister)"
-;Tod->Person;KB006_3-040-05;T:KB006_1-026-07:V;50;"Ehemann von Elisabeth Bröß; Geburtsname abweichend (Fellinghoff / Bröß)"
+;Tod->Person;KB006_3-040-05;T:KB006_1-024-10:V;50;"Ehemann von Elisabeth Bröß; Geburtsname abweichend (Fellinghoff / Bröß)"
 ;Tod->Person;KB006_3-043-05;H:KB006_2-007-08:F;50;"Ehefrau von Joseph Buse; Geburtsname abweichend (Falweiher? / Scheimann genannt Jochem)"
 ;Tod->Person;KB008_2-006-03;H:KB006_2-007-08:B;50;"Ehemann von Gertrud Scheimann genannt Jochem; Geburtsname abweichend (Falwecher / Scheimann genannt Jochem)"
 ;Tod->Person;KB008_2-006-03;T:KB003-012-10:K;45;Taufe 1787, Geburtsjahr lt. Alter ≈1786
@@ -220,8 +220,8 @@ N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mu
 ;Tod->Person;KB006_3-026-09;T:KB003-042-06:K;45;Taufe 1819, Geburtsjahr lt. Alter ≈1819
 ;Tod->Person;KB006_3-028-05;T:KB003-052-06:K;45;Taufe 1827, Geburtsjahr lt. Alter ≈1830
 ;Tod->Person;KB006_3-030-02;T:KB003-005-07:K;45;Taufe 1779, Geburtsjahr lt. Alter ≈1780
-;Tod->Person;KB006_3-036-04;T:KB003-019-01:K;45;Taufe 1793, Geburtsjahr lt. Alter ≈1796
 ;Tod->Person;KB006_3-036-04;T:KB003-020-15:K;45;Taufe 1796, Geburtsjahr lt. Alter ≈1796
+;Tod->Person;KB006_3-036-04;T:KB003-019-01:K;45;Taufe 1793, Geburtsjahr lt. Alter ≈1796
 ;Tod->Person;KB006_3-046-04;T:KB002_1-054-04:K;45;Taufe 1778, Geburtsjahr lt. Alter ≈1776
 ;Tod->Person;KB006_3-047-03;T:KB003-014-04:K;45;Taufe 1789, Geburtsjahr lt. Alter ≈1789
 ;Tod->Person;KB008_2-005-05;T:KB003-029-16:K;45;Taufe 1810, Geburtsjahr lt. Alter ≈1810
@@ -232,8 +232,8 @@ N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mu
 ;Tod->Person;KB008_2-042-06;T:KB003-045-08:K;45;Taufe 1822, Geburtsjahr lt. Alter ≈1822
 ;Tod->Person;KB008_2-056-03;T:KB006_1-029-08:K;45;Taufe 1853, Geburtsjahr lt. Alter ≈1854
 ;Tod->Person;KB009_2-003-02;T:KB007-020-08:K;45;Taufe 1872, Geburtsjahr lt. Alter ≈1873
-;Tod->Person;KB009_2-003-04;T:KB006_1-008-06:K;45;Taufe 1837, Geburtsjahr lt. Alter ≈1835
 ;Tod->Person;KB009_2-003-04;T:KB006_1-004-08:K;45;Taufe 1834, Geburtsjahr lt. Alter ≈1835
+;Tod->Person;KB009_2-003-04;T:KB006_1-008-06:K;45;Taufe 1837, Geburtsjahr lt. Alter ≈1835
 ;Tod->Person;KB009_2-014-03;T:KB003-053-01:K;45;"Taufe 1828, Geburtsjahr lt. Alter ≈1829; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;KB009_2-014-03;T:KB003-055-03:K;45;"Taufe 1829, Geburtsjahr lt. Alter ≈1829; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;KB009_2-053-01;T:KB006_1-007-06:K;45;Taufe 1836, Geburtsjahr lt. Alter ≈1834
@@ -274,7 +274,6 @@ N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mu
 ;Tod->Person;KB009_2-004-01;T:KB007-084-06:K;20;"Taufe 1904, Geburtsjahr lt. Alter ≈1904; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;KB009_2-008-04;T:KB007-068-13:K;20;"Taufe 1899, Geburtsjahr lt. Alter ≈1900; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;KB009_2-016-01;T:KB007-039-06:K;20;"Taufe 1883, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB008_2-033-05;T:KB006_1-009-01:K;15;"Taufe 1837, kein Alter; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;KB009_2-005-07;T:KB007-067-10:K;15;"Taufe 1899, kein Alter; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?; als einziger alle Vornamen gleich"
 ;Tod->Person;KB009_2-005-07;T:KB003-040-07:K;0;"Taufe 1818, kein Alter; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;KB009_2-005-07;T:KB007-013-02:K;0;"Taufe 1868, kein Alter; Sterbeeintrag nennt andere Eltern?"
@@ -314,8 +313,8 @@ N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mu
 ;Heirat->Taufe;KB001_2-014-12:B;KB001_1-022-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;KB001_2-014-12:F;KB001_1-015-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;KB001_2-015-01:B;KB001_1-028-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-015-02:F;KB001_1-008-02;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;KB001_2-015-02:F;KB001_1-031-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;KB001_2-015-02:F;KB001_1-008-02;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;KB001_2-015-04:B;KB001_1-028-01;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;KB001_2-015-04:F;KB001_1-032-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
 ;Heirat->Taufe;KB001_2-015-04:F;KB001_1-037-12;40;Vorname+Familienname, Alter passt
@@ -555,8 +554,8 @@ N;Heirat->Taufe;KB001_2-016-12:F;KB001_1-028-04;60;"Vorname+Familienname, Alter 
 ;Heirat->Taufe;KB004-016-06:F;KB003-019-05;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;KB004-016-06:F;KB002_1-043-07;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
 ;Heirat->Taufe;KB004-016-09:B;KB003-009-13;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;KB004-016-09:B;KB003-018-03;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
 ;Heirat->Taufe;KB004-016-09:B;KB003-012-14;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
+;Heirat->Taufe;KB004-016-09:B;KB003-018-03;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
 ;Heirat->Taufe;KB004-017-02:B;KB003-012-01;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
 ;Heirat->Taufe;KB004-017-02:B;KB003-015-09;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
 ;Heirat->Taufe;KB004-017-02:B;KB002_1-040-04;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
