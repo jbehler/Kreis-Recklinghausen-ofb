@@ -21,7 +21,7 @@ Bisher nur Bild 52 (1861), 62 (Aug./Sept. 1862) und 64 (Dez. 1862) angesehen:
 ## Ausgabeformat
 Wie Datteln (Pipe-getrennt, 18 Felder):
 ID|Bild|KB_Seite|Datum_Quelle|Datum_ISO|Kind|Geschl|Vater_VN|Vater_NN|Vater_Ort_Hof|Mutter_VN|Mutter_NN|Pate1|Pate2|Pate3|Unsicher|Bemerkung|Ausschnitt
-- ID: Schema vor Beginn mit Jörg festlegen (Waltrop hat dieselben Signaturen wie Datteln, z. B. KB024, KB028 – IDs ohne Ortskennung wären mehrdeutig).
+- ID = WAL_<SIG>-<Bild dreistellig>-<laufende Nr. zweistellig im Bild>, z. B. WAL_KB022_1-062-11 (Ortskürzel WAL_, festgelegt von Jörg 12/2026; Datteln DAT_, Horneburg HOR_).
 - Datei: waltrop/agenten/<SIG>_<von>-<bis>.txt und …_sonstiges.txt; nach jedem Bild „<SIG> <Bild> fertig“ an waltrop/agenten/fortschritt.txt anhängen.
 
 ## Schon bekannte Einträge

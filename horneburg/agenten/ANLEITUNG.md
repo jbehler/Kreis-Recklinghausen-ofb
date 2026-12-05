@@ -21,7 +21,7 @@ Datum_Quelle wörtlich. Datum_ISO: 7bris=September, 8bris=Oktober, 9bris=Novembe
 ## Ausgabeformat (Pipe-getrennt, eine Zeile pro Taufe, UTF-8)
 ID|Bild|KB_Seite|Datum_Quelle|Datum_ISO|Kind|Geschl|Vater_VN|Vater_NN|Vater_Ort_Hof|Mutter_VN|Mutter_NN|Pate1|Pate2|Pate3|Unsicher|Bemerkung|Ausschnitt
 - Ausschnitt (18. Feld, PFLICHT): Lage des Eintrags im Bild, damit man ihn später zur Kontrolle ausschneiden kann: „x0 y0 x1 y1“ als Anteile des GANZEN Bildes (0–1, zwei Nachkommastellen), z. B. „0.03 0.41 0.50 0.58“. Aus den Koordinaten deines Ausschnitts umrechnen (Zeilenposition im Ausschnitt anteilig). Bei Tabellen über beide Seiten x 0.00–1.00 und nur den y-Bereich der Zeile. Lieber etwas großzügig (±0.02).
-- ID = KB001_1-<Bild dreistellig>-<laufende Nr. zweistellig im Bild>, z. B. KB001_1-011-01
+- ID = HOR_KB001_1-<Bild dreistellig>-<laufende Nr. zweistellig im Bild>, z. B. HOR_KB001_1-011-01
 - Geschl m/w (Sohn/filius = m, Dochter/filia = w)
 - Paten: „Vorname Nachname [zu Ort]“; mehr als 3 Paten → weitere in Bemerkung
 - Unsicher: kommagetrennt, z. B. „Vater_NN, Pate2, Monat“

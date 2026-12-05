@@ -1,628 +1,628 @@
 ﻿Entscheidung;Typ;Quelle;Ziel;Punkte;Grund
-;Taufe->Heirat;KB001_1-015-07;KB001_2-004-05;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
-;Taufe->Heirat;KB001_1-015-08;KB001_2-003-01;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
-N;Taufe->Heirat;KB001_1-016-04;KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
-;Taufe->Heirat;KB002_1-048-05;KB002_2-022-04;50;Brautpaar Johann Christoph Schulte ⚭ Maria Isabella Hemerde gen. Steinkuhle 1765-07-09
-;Taufe->Heirat;KB002_1-048-05;KB002_2-023-04;50;Brautpaar Adolph Joseph Schulte ⚭ Maria Isabella Hemerde 1767-09-10
-;Taufe->Heirat;KB002_1-053-09;KB002_2-022-04;50;Brautpaar Johann Christoph Schulte ⚭ Maria Isabella Hemerde gen. Steinkuhle 1765-07-09
-;Taufe->Heirat;KB002_1-053-09;KB002_2-023-04;50;Brautpaar Adolph Joseph Schulte ⚭ Maria Isabella Hemerde 1767-09-10
-;Taufe->Heirat;KB006_1-006-05;KB004-006-01;50;Brautpaar Franz Joseph Hülsmann ⚭ Johanna Maria Josepha Bornemann 1835-02
-;Taufe->Heirat;KB006_1-006-05;KB006_2-003-05;50;Brautpaar Franz Joseph Hülsmann ⚭ Joanna Maria Josepha Bornemann 1835-02-24
-;Tod->Person;KB002_3-011-10;T:KB002_1-014-06:K;95;"Taufe 1737, Geburtsjahr lt. Alter ≈1736; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB002_3-011-10;T:KB002_1-016-01:K;95;"Taufe 1739, Geburtsjahr lt. Alter ≈1736; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;STA_S_1904-096;T:KB006_1-004-08:K;95;"Taufe 1834, Geburtsjahr lt. Alter ≈1835; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1904-096;T:KB006_1-008-06:K;95;"Taufe 1837, Geburtsjahr lt. Alter ≈1835; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1908-010;T:KB003-053-01:K;95;"Taufe 1828, Geburtsjahr lt. Alter ≈1829; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1908-010;T:KB003-055-03:K;75;"Taufe 1829, Geburtsjahr lt. Alter ≈1829; Eltern passen"
-;Tod->Person;STA_S_1908-010;T:KB003-058-08:K;75;"Taufe 1832, Geburtsjahr lt. Alter ≈1829; Eltern passen"
-;Tod->Person;STA_S_1919-133;T:KB007-062-02:K;95;"Taufe 1896, Geburtsjahr lt. Alter ≈1896; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
-;Tod->Person;KB002_3-012-09;T:KB002_1-016-07:K;95;"Taufe 1739, Geburtsjahr lt. Alter ≈1738; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;KB002_3-015-15;T:KB002_1-019-06:K;20;"Taufe 1743, Geburtsjahr lt. Alter ≈1744; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB002_3-030-12;T:KB003-005-03:K;95;"Taufe 1779, Geburtsjahr lt. Alter ≈1776; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;KB002_3-030-12;T:KB002_1-054-01:K;75;"Taufe 1778, Geburtsjahr lt. Alter ≈1776; Eltern passen"
-;Tod->Person;KB005-013-11;T:KB003-026-11:K;95;"Taufe 1805, Geburtsjahr lt. Alter ≈1804; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;KB005-013-11;T:KB003-027-07:K;95;"Taufe 1806, Geburtsjahr lt. Alter ≈1804; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;KB006_3-017-07;T:KB003-023-02:K;95;"Taufe 1799, Geburtsjahr lt. Alter ≈1801; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;KB006_3-017-07;T:KB003-025-06:K;95;"Taufe 1802, Geburtsjahr lt. Alter ≈1801; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;KB006_3-040-04;T:KB006_1-012-07:K;95;"Taufe 1840, Geburtsjahr lt. Alter ≈1843; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;KB006_3-040-04;T:KB006_1-016-03:K;95;"Taufe 1843, Geburtsjahr lt. Alter ≈1843; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1878-031;T:KB006_1-017-07:M;80;Ehefrau von Adolph Stratmann
-;Tod->Person;STA_S_1878-031;T:KB006_1-030-11:M;80;Ehefrau von Adolph Stratmann
-;Tod->Person;STA_S_1878-031;T:KB006_1-014-04:M;80;Ehefrau von Adolph Stratmann
-;Tod->Person;STA_S_1935-071;H:KB009_1-018-02:B;80;Ehemann von Franziska Baumeister
-;Tod->Person;STA_S_1935-071;T:KB007-013-05:K;65;"Taufe 1868, Geburtsjahr lt. Alter ≈1868; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;STA_S_1935-071;T:KB007-007-02:K;45;Taufe 1865, Geburtsjahr lt. Alter ≈1868
-;Tod->Person;KB001_3-008-02;H:KB001_2-004-05:F;80;Ehefrau von Vincent Woestkamp
-;Tod->Person;KB001_3-008-02;T:KB001_1-015-07:M;80;Ehefrau von Vincentius Westkamp
-;Tod->Person;KB002_3-027-04;T:KB002_1-003-04:M;80;Ehefrau von Joannes Henricus Aleman
-;Tod->Person;KB002_3-027-04;T:KB001_1-038-04:K;65;"Taufe 1683, Geburtsjahr lt. Alter ≈1683; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;KB002_3-027-04;T:KB001_1-036-11:K;45;Taufe 1681, Geburtsjahr lt. Alter ≈1683
-;Tod->Person;KB002_3-030-03;T:KB002_1-018-02:M;80;Ehefrau von Melchior Schürman
-;Tod->Person;KB002_3-030-03;T:KB002_1-024-05:M;80;Ehefrau von Joannes Melchior Schürman
-;Tod->Person;KB005-010-33;T:KB003-024-06:K;80;"Taufe 1801, Geburtsjahr lt. Alter ≈1798; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 1 Tage vor dem Tod"
-;Tod->Person;KB005-010-33;T:KB003-022-04:K;65;"Taufe 1798, Geburtsjahr lt. Alter ≈1798; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;KB005-010-33;T:KB003-022-03:K;45;Taufe 1798, Geburtsjahr lt. Alter ≈1798
-;Tod->Person;KB005-014-03;H:KB004-009-04:F;80;Ehefrau von Friedrich Wilhelm Wegman
-;Tod->Person;KB005-014-03;T:KB002_1-036-03:K;60;"Taufe 1759, Geburtsjahr lt. Alter ≈1760; alle Vornamen / Rufname gleich"
-;Tod->Person;KB005-014-16;T:KB002_1-046-03:M;80;Ehefrau von Christophorus Schulte
-;Tod->Person;KB005-014-16;H:KB002_2-024-01:F;80;Ehefrau von Johann Christoph Schulte
-;Tod->Person;KB005-014-19;T:KB003-020-03:M;80;Ehefrau von Bernardus Plankermann
-;Tod->Person;KB005-014-19;T:KB003-029-12:M;80;Ehefrau von Bernardus Plankerman
-;Tod->Person;KB005-014-19;H:KB004-015-14:F;80;Ehefrau von Johann Bernhard Planckerman
-;Tod->Person;KB005-016-11;T:KB003-035-11:M;80;Ehefrau von Adolphus Schulte
-;Tod->Person;KB005-016-11;T:KB003-010-01:K;60;"Taufe 1785, Geburtsjahr lt. Alter ≈1785; alle Vornamen / Rufname gleich"
-;Tod->Person;KB005-016-11;T:KB003-007-08:K;45;Taufe 1782, Geburtsjahr lt. Alter ≈1785
-;Tod->Person;KB006_3-006-10;T:KB003-026-09:M;80;"Ehefrau von Joes Müller; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB006_3-006-10;T:KB002_1-048-06:K;65;"Taufe 1773, Geburtsjahr lt. Alter ≈1773; alle Vornamen / Rufname gleich; Vornamen exakt gleich; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB006_3-006-10;T:KB003-020-04:M;50;"Ehefrau von Joannes Wernerus Josephus Möller; Geburtsname abweichend (Fleitmann / Sternemann); andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB006_3-015-06;T:KB003-041-07:V;80;Ehemann von A. Maria Elisabeth Kemper
-;Tod->Person;KB006_3-015-06;T:KB003-017-12:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
-;Tod->Person;KB006_3-015-06;H:KB004-019-06:B;50;"Ehemann von Anna Maria Elisabeth Langen; Geburtsname abweichend (Kemper / Langen)"
-;Tod->Person;KB006_3-022-07;T:KB003-043-05:V;80;Ehemann von Maria Elisabeth Havermann
-;Tod->Person;KB006_3-022-07;T:KB003-017-09:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
-;Tod->Person;KB006_3-022-07;T:KB003-019-07:K;45;Taufe 1794, Geburtsjahr lt. Alter ≈1792
-;Tod->Person;KB006_3-025-05;H:KB004-015-12:F;80;Ehefrau von Theodor Spörckel
-;Tod->Person;KB006_3-025-05;T:KB006_1-008-07:M;80;Ehefrau von Theodor Spörkel
-;Tod->Person;KB006_3-025-05;T:KB003-033-15:K;45;Taufe 1812, Geburtsjahr lt. Alter ≈1810
-;Tod->Person;KB006_3-035-03;T:KB006_1-026-04:M;80;Ehefrau von Wilhelm Bernard Stoltenbauer
-;Tod->Person;KB006_3-035-03;T:KB006_1-040-16:M;80;Ehefrau von Wilhelm Stoltenbauer
-;Tod->Person;KB006_3-047-08;T:KB006_1-045-02:M;80;Ehefrau von Theodor Spörkel
-;Tod->Person;KB006_3-047-08;T:KB003-049-01:K;65;"Taufe 1824, Geburtsjahr lt. Alter ≈1825; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;KB006_3-047-08;T:KB003-050-04:K;45;Taufe 1825, Geburtsjahr lt. Alter ≈1825
-;Tod->Person;KB008_2-003-01;T:KB006_1-003-04:M;80;Ehefrau von Nicolaus Behler
-;Tod->Person;KB008_2-003-05;T:KB006_1-015-03:V;80;Ehemann von Maria Elisabeth Wilhelmina Brüggemann
-;Tod->Person;KB008_2-003-05;T:KB003-033-09:K;60;"Taufe 1811, Geburtsjahr lt. Alter ≈1812; alle Vornamen / Rufname gleich"
-;Tod->Person;KB008_2-008-02;T:KB003-034-09:V;80;Ehemann von Gertrudis Stein
-;Tod->Person;KB008_2-008-02;T:KB002_1-051-04:K;60;"Taufe 1775, Geburtsjahr lt. Alter ≈1774; alle Vornamen / Rufname gleich"
-;Tod->Person;KB008_2-013-03;T:KB006_1-010-01:V;80;Ehemann von Anna Maria Göbel
-;Tod->Person;KB008_2-013-03;T:KB003-029-09:K;65;"Taufe 1809, Geburtsjahr lt. Alter ≈1811; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;KB008_2-013-03;T:KB003-041-04:V;50;"Ehemann von Anna Catharina Elis. Mues; Geburtsname abweichend (Göbel / Mues)"
-;Tod->Person;KB008_2-028-01;T:KB006_1-017-07:M;80;Ehefrau von Adolph Stratmann
-;Tod->Person;KB008_2-028-01;T:KB006_1-030-11:M;80;Ehefrau von Adolph Stratmann
-;Tod->Person;KB008_2-053-11;T:KB007-062-07:M;80;Ehefrau von Wilhelm Sinder
-;Tod->Person;KB005-017-05;T:KB003-035-14:K;75;"Taufe 1815, Geburtsjahr lt. Alter ≈1814; Eltern passen"
-;Tod->Person;KB005-017-05;T:KB003-035-11:K;20;"Taufe 1814, Geburtsjahr lt. Alter ≈1814; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;STA_S_1923-123;T:KB006_1-034-05:K;65;"Taufe 1856, Geburtsjahr lt. Alter ≈1856; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
-;Tod->Person;STA_S_1923-123;T:KB006_1-041-18:K;45;Taufe 1858, Geburtsjahr lt. Alter ≈1856
-;Tod->Person;STA_S_1936-105;T:KB007-069-02:K;65;"Taufe 1899, Geburtsjahr lt. Alter ≈1900; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
-;Tod->Person;STA_S_1936-105;T:KB007-072-12:K;45;Taufe 1901, Geburtsjahr lt. Alter ≈1900
-;Tod->Person;KB001_3-011-24;T:KB001_1-038-06:K;65;"Taufe 1683, Geburtsjahr lt. Alter ≈1682; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
-;Tod->Person;KB001_3-011-24;T:KB001_1-035-02:K;45;Taufe 1678, Geburtsjahr lt. Alter ≈1682
-;Tod->Person;KB001_3-014-09;T:KB001_1-042-07:K;65;"Taufe 1691, Geburtsjahr lt. Alter ≈1692; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;KB001_3-014-09;T:KB001_1-044-09:K;65;"Taufe 1695, Geburtsjahr lt. Alter ≈1692; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;KB001_3-014-33;T:KB001_1-045-08:K;65;"Taufe 1696, Geburtsjahr lt. Alter ≈1696; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;KB001_3-014-33;T:KB001_1-047-01:K;65;"Taufe 1698, Geburtsjahr lt. Alter ≈1696; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;KB005-025-11;T:KB003-042-08:K;65;"Taufe 1819, Geburtsjahr lt. Alter ≈1819; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
-;Tod->Person;KB005-025-11;T:KB003-043-12:K;45;Taufe 1820, Geburtsjahr lt. Alter ≈1819
-;Tod->Person;KB005-033-07;T:KB002_1-027-05:K;45;"Taufe 1750, Geburtsjahr lt. Alter ≈1753; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB006_3-023-06;T:KB003-007-07:K;65;"Taufe 1782, Geburtsjahr lt. Alter ≈1782; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
-;Tod->Person;KB006_3-023-06;T:KB003-007-15:K;45;Taufe 1782, Geburtsjahr lt. Alter ≈1782
-;Tod->Person;KB009_2-048-07;T:KB003-044-06:K;65;"Taufe 1821, Geburtsjahr lt. Alter ≈1820; alle Vornamen / Rufname gleich; Vornamen exakt gleich; andere Kandidaten haben bereits einen Sterbeeintrag; als einziger exakt gleiche Vornamen"
-;Tod->Person;KB009_2-048-07;T:KB003-045-09:K;45;"Taufe 1822, Geburtsjahr lt. Alter ≈1820; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB009_2-065-07;T:KB006_1-034-05:K;65;"Taufe 1856, Geburtsjahr lt. Alter ≈1856; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
-;Tod->Person;KB009_2-065-07;T:KB006_1-041-18:K;45;Taufe 1858, Geburtsjahr lt. Alter ≈1856
-;Tod->Person;KB005-010-17;T:KB003-022-04:K;60;"Taufe 1798, Geburtsjahr lt. Alter ≈1796; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
-;Tod->Person;KB005-010-17;T:KB003-022-03:K;45;Taufe 1798, Geburtsjahr lt. Alter ≈1796
-;Tod->Person;KB005-010-18;T:KB003-021-05:K;45;"Taufe 1797, Geburtsjahr lt. Alter ≈1796; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB005-024-08;T:KB002_1-051-05:K;60;"Taufe 1775, Geburtsjahr lt. Alter ≈1778; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
-;Tod->Person;KB005-024-08;T:KB002_1-054-02:K;45;Taufe 1778, Geburtsjahr lt. Alter ≈1778
-;Tod->Person;KB006_3-004-10;T:KB002_1-044-09:K;60;"Taufe 1769, Geburtsjahr lt. Alter ≈1766; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
-;Tod->Person;KB006_3-004-10;T:KB002_1-041-08:K;45;Taufe 1766, Geburtsjahr lt. Alter ≈1766
-;Tod->Person;KB006_3-024-06;T:KB002_1-048-02:K;60;"Taufe 1773, Geburtsjahr lt. Alter ≈1773; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
-;Tod->Person;KB006_3-024-06;T:KB002_1-045-01:K;45;Taufe 1770, Geburtsjahr lt. Alter ≈1773
-;Tod->Person;KB006_3-026-06;T:KB003-008-06:K;60;"Taufe 1783, Geburtsjahr lt. Alter ≈1783; alle Vornamen / Rufname gleich"
-;Tod->Person;KB006_3-026-06;H:KB004-023-05:F;50;"Ehefrau von Wilhelm Koch; Alter weicht vom Heiratseintrag ab (13 J.)"
-;Tod->Person;KB008_2-038-01;T:KB003-025-17:K;60;"Taufe 1804, Geburtsjahr lt. Alter ≈1802; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
-;Tod->Person;KB008_2-038-01;T:KB003-024-09:K;45;Taufe 1801, Geburtsjahr lt. Alter ≈1802
-;Tod->Person;KB002_3-008-17;T:KB001_1-050-08:K;55;"Taufe 1704, kein Alter; Eltern passen"
-;Tod->Person;KB002_3-008-17;T:KB001_1-008-02:K;55;"Taufe 1656, kein Alter; Eltern passen"
-;Tod->Person;KB002_3-008-17;T:KB001_1-042-10:K;55;"Taufe 1691, kein Alter; Eltern passen"
-;Tod->Person;KB002_3-009-05;T:KB002_1-010-02:K;55;"Taufe 1731, Geburtsjahr lt. Alter ≈1728; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 72 Tage vor dem Tod; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB002_3-011-12;T:KB002_1-015-11:K;55;"Taufe 1738, Geburtsjahr lt. Alter ≈1736; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 126 Tage vor dem Tod; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB005-016-03;T:KB003-033-04:K;55;"Taufe 1811, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB005-016-03;T:KB002_1-024-05:K;15;"Taufe 1748, kein Alter; Eltern passen; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB005-016-03;T:KB002_1-051-01:K;15;"Taufe 1775, kein Alter; Eltern passen; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB009_2-032-02;T:KB007-063-06:K;0;"Taufe 1896, kein Alter; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;STA_S_1901-030;T:KB006_1-035-06:M;50;"Ehefrau von Ferdinand Hölken; Geburtsname abweichend (Hölken geb. Denninghaus / Honneke)"
-;Tod->Person;STA_S_1920-152;H:KB009_1-014-07:B;50;"Ehemann von Elisabeth Meer; Geburtsname abweichend (Hels / Meer); Alter weicht vom Heiratseintrag ab (11 J.)"
-;Tod->Person;STA_S_1920-152;H:KB009_1-021-04:B;50;"Ehemann von Maria Meer; Geburtsname abweichend (Hels / Meer)"
-;Tod->Person;STA_S_1927-043;T:KB007-059-05:V;50;"Ehemann von Maria Beckmann; Geburtsname abweichend (Müller Klemm / Beckmann)"
-;Tod->Person;STA_S_1927-043;H:KB009_1-009-06:B;50;"Ehemann von Maria Ginsky; Geburtsname abweichend (Müller Klemm / Ginsky)"
-;Tod->Person;KB001_3-014-13;H:KB001_2-014-04:F;50;"Ehefrau von Joannes Hemmerde; Geburtsname abweichend (Martmann / Mottmons)"
-;Tod->Person;KB001_3-015-07;H:KB001_2-008-08:F;50;"Ehefrau von Herman Moller; Geburtsname abweichend (Schencke / Schmedt)"
-;Tod->Person;KB002_3-007-09;H:KB002_2-006-08:F;50;"Ehefrau von Joannes Brun...; Geburtsname abweichend (Berndts / auff der Landwehr)"
-;Tod->Person;KB005-006-15;T:KB002_1-038-01:V;50;"Ehemann von Catharina Margaretha Wetterkamp; Geburtsname abweichend (Schencke / Wetterkamp)"
-;Tod->Person;KB005-007-07;T:KB002_1-048-06:M;50;"Ehefrau von Henricus Fleitman; Geburtsname abweichend (Nölker / Nolle)"
-;Tod->Person;KB005-007-16;T:KB002_1-012-10:V;50;"Ehemann von Anna Maria Mönnichaus; Geburtsname abweichend (Elders / Mönnichaus)"
-;Tod->Person;KB005-007-16;T:KB003-010-01:V;50;"Ehemann von Anna Gertrudis Jacobs; Geburtsname abweichend (Elders / Jacobs)"
-;Tod->Person;KB005-007-16;T:KB003-006-10:V;50;"Ehemann von Anna Catharina Aders; Geburtsname abweichend (Elders / Aders)"
-;Tod->Person;KB005-007-17;T:KB002_1-042-03:M;50;"Ehefrau von Joannes Vincentius Beisinghoff; Geburtsname abweichend (Glolecken / Gröliker)"
-;Tod->Person;KB005-008-14;T:KB002_1-021-09:M;50;"Ehefrau von Jodocus Schülte; Geburtsname abweichend (Goss / Hölleken)"
-;Tod->Person;KB005-014-02;T:KB002_1-018-02:M;50;"Ehefrau von Melchior Schürman; Geburtsname abweichend (Halms / Hoff zum Berge)"
-;Tod->Person;KB005-015-13;T:KB003-008-06:M;50;"Ehefrau von Adolphus Kiepe; Geburtsname abweichend (Linweber / Bockums)"
-;Tod->Person;KB005-023-07;H:KB004-012-04:F;50;"Ehefrau von Wilhelm Ellinghaus; Geburtsname abweichend (Wiggerhaus / Wiebringhaus sive Baumeister)"
-;Tod->Person;KB006_3-040-05;T:KB006_1-024-10:V;50;"Ehemann von Elisabeth Bröß; Geburtsname abweichend (Fellinghoff / Bröß)"
-;Tod->Person;KB006_3-043-05;H:KB006_2-007-08:F;50;"Ehefrau von Joseph Buse; Geburtsname abweichend (Falweiher? / Scheimann genannt Jochem)"
-;Tod->Person;KB008_2-006-03;H:KB006_2-007-08:B;50;"Ehemann von Gertrud Scheimann genannt Jochem; Geburtsname abweichend (Falwecher / Scheimann genannt Jochem)"
-;Tod->Person;KB008_2-006-03;T:KB003-012-10:K;45;Taufe 1787, Geburtsjahr lt. Alter ≈1786
-;Tod->Person;KB008_2-026-01;T:KB006_1-026-08:M;50;"Ehefrau von Wilhelm Westermann; Geburtsname abweichend (Kaul / Raulf)"
-;Tod->Person;KB008_2-034-03;T:KB006_1-008-01:M;50;"Ehefrau von Theodor Behler; Geburtsname abweichend (Schneider / Hubbert)"
-;Tod->Person;STA_S_1926-119;T:KB006_1-043-16:K;45;Taufe 1859, Geburtsjahr lt. Alter ≈1859
-;Tod->Person;STA_S_1931-037;T:KB007-046-02:K;45;Taufe 1887, Geburtsjahr lt. Alter ≈1888
-;Tod->Person;STA_S_1933-089;T:KB006_1-044-06:K;45;"Taufe 1860, Geburtsjahr lt. Alter ≈1860; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;STA_S_1934-085;T:KB007-076-08:K;45;Taufe 1902, Geburtsjahr lt. Alter ≈1905
-;Tod->Person;STA_S_1938-064;T:KB006_1-046-05:K;45;Taufe 1861, Geburtsjahr lt. Alter ≈1861
-;Tod->Person;KB001_3-015-10;T:KB001_1-047-12:K;45;Taufe 1700, Geburtsjahr lt. Alter ≈1698
-;Tod->Person;KB001_3-015-22;T:KB001_1-049-10:K;45;Taufe 1703, Geburtsjahr lt. Alter ≈1700
-;Tod->Person;KB001_3-017-03;T:KB001_1-051-06:K;45;Taufe 1705, Geburtsjahr lt. Alter ≈1708
-;Tod->Person;KB001_3-017-03;T:KB001_1-053-12:K;45;Taufe 1708, Geburtsjahr lt. Alter ≈1708
-;Tod->Person;KB002_3-002-11;T:KB001_1-055-03:K;45;Taufe 1710, Geburtsjahr lt. Alter ≈1710
-;Tod->Person;KB002_3-002-12;T:KB001_1-053-08:K;45;Taufe 1708, Geburtsjahr lt. Alter ≈1710
-;Tod->Person;KB002_3-003-07;T:KB001_1-056-07:K;45;Taufe 1712, Geburtsjahr lt. Alter ≈1712
-;Tod->Person;KB002_3-004-09;T:KB002_1-003-10:K;45;Taufe 1714, Geburtsjahr lt. Alter ≈1716
-;Tod->Person;KB002_3-010-18;T:KB001_1-012-08:K;45;Taufe 1659, Geburtsjahr lt. Alter ≈1657
-;Tod->Person;KB002_3-025-10;T:KB001_1-037-01:K;45;Taufe 1681, Geburtsjahr lt. Alter ≈1680
-;Tod->Person;KB002_3-029-09;T:KB002_1-049-02:K;45;Taufe 1774, Geburtsjahr lt. Alter ≈1770
-;Tod->Person;KB005-009-18;T:KB003-019-01:K;45;Taufe 1793, Geburtsjahr lt. Alter ≈1790
-;Tod->Person;KB005-009-35;T:KB003-020-18:K;45;Taufe 1796, Geburtsjahr lt. Alter ≈1794
-;Tod->Person;KB005-009-38;T:KB003-021-06:K;45;Taufe 1797, Geburtsjahr lt. Alter ≈1794
-;Tod->Person;KB005-010-07;T:KB003-021-02:K;45;Taufe 1797, Geburtsjahr lt. Alter ≈1796
-;Tod->Person;KB005-010-16;T:KB003-022-03:K;45;Taufe 1798, Geburtsjahr lt. Alter ≈1796
-;Tod->Person;KB005-010-16;T:KB003-022-04:K;45;Taufe 1798, Geburtsjahr lt. Alter ≈1796
-;Tod->Person;KB005-010-19;T:KB003-022-15:K;45;Taufe 1799, Geburtsjahr lt. Alter ≈1796
-;Tod->Person;KB005-011-02;T:KB003-024-12:K;45;Taufe 1801, Geburtsjahr lt. Alter ≈1798
-;Tod->Person;KB005-011-06;T:KB003-023-14:K;45;Taufe 1800, Geburtsjahr lt. Alter ≈1800
-;Tod->Person;KB005-011-07;T:KB003-023-02:K;45;Taufe 1799, Geburtsjahr lt. Alter ≈1800
-;Tod->Person;KB005-011-07;T:KB003-025-06:K;45;Taufe 1802, Geburtsjahr lt. Alter ≈1800
-;Tod->Person;KB005-011-13;T:KB003-025-09:K;45;Taufe 1803, Geburtsjahr lt. Alter ≈1800
-;Tod->Person;KB005-011-21;T:KB003-024-15:K;45;"Taufe 1802, Geburtsjahr lt. Alter ≈1802; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB005-011-32;T:KB003-024-07:K;45;Taufe 1801, Geburtsjahr lt. Alter ≈1802
-;Tod->Person;KB005-015-07;T:KB002_1-031-05:K;45;Taufe 1754, Geburtsjahr lt. Alter ≈1752
-;Tod->Person;KB005-023-03;T:KB002_1-038-04:K;45;Taufe 1761, Geburtsjahr lt. Alter ≈1762
-;Tod->Person;KB005-026-02;T:KB002_1-027-04:K;45;Taufe 1750, Geburtsjahr lt. Alter ≈1751
-;Tod->Person;KB005-027-03;T:KB002_1-051-01:K;45;Taufe 1775, Geburtsjahr lt. Alter ≈1776
-;Tod->Person;KB005-027-04;T:KB002_1-015-12:K;45;Taufe 1738, Geburtsjahr lt. Alter ≈1735
-;Tod->Person;KB005-028-06;T:KB002_1-019-05:K;45;Taufe 1743, Geburtsjahr lt. Alter ≈1744
-;Tod->Person;KB005-028-07;T:KB003-007-09:K;45;Taufe 1782, Geburtsjahr lt. Alter ≈1783
-;Tod->Person;KB005-028-11;T:KB002_1-030-01:K;45;Taufe 1753, Geburtsjahr lt. Alter ≈1753
-;Tod->Person;KB005-029-04;T:KB003-022-08:K;45;Taufe 1799, Geburtsjahr lt. Alter ≈1800
-;Tod->Person;KB005-029-06;T:KB003-013-14:K;45;Taufe 1788, Geburtsjahr lt. Alter ≈1789
-;Tod->Person;KB005-029-07;T:KB002_1-033-01:K;45;Taufe 1757, Geburtsjahr lt. Alter ≈1756
-;Tod->Person;KB005-029-09;T:KB003-033-01:K;45;Taufe 1811, Geburtsjahr lt. Alter ≈1811
-;Tod->Person;KB005-030-03;T:KB003-009-13:K;45;Taufe 1785, Geburtsjahr lt. Alter ≈1788
-;Tod->Person;KB005-030-03;T:KB003-012-14:K;45;Taufe 1787, Geburtsjahr lt. Alter ≈1788
-;Tod->Person;KB005-030-07;T:KB002_1-036-04:K;45;Taufe 1760, Geburtsjahr lt. Alter ≈1763
-;Tod->Person;KB005-030-11;T:KB002_1-018-12:K;45;Taufe 1742, Geburtsjahr lt. Alter ≈1743
-;Tod->Person;KB005-031-02;T:KB002_1-028-05:K;45;Taufe 1751, Geburtsjahr lt. Alter ≈1750
-;Tod->Person;KB005-033-05;T:KB003-035-10:K;45;"Taufe 1814, Geburtsjahr lt. Alter ≈1815; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB005-033-08;T:KB003-033-15:K;45;Taufe 1812, Geburtsjahr lt. Alter ≈1813
-;Tod->Person;KB006_3-003-07;T:KB002_1-048-04:K;45;Taufe 1773, Geburtsjahr lt. Alter ≈1773
-;Tod->Person;KB006_3-004-12;T:KB002_1-038-01:K;45;Taufe 1761, Geburtsjahr lt. Alter ≈1761
-;Tod->Person;KB006_3-005-05;T:KB002_1-044-08:K;45;Taufe 1769, Geburtsjahr lt. Alter ≈1769
-;Tod->Person;KB006_3-007-07;T:KB002_1-032-08:K;45;Taufe 1756, Geburtsjahr lt. Alter ≈1756
-;Tod->Person;KB006_3-011-01;T:KB002_1-042-07:K;45;Taufe 1767, Geburtsjahr lt. Alter ≈1767
-;Tod->Person;KB006_3-011-01;T:KB002_1-045-09:K;45;Taufe 1770, Geburtsjahr lt. Alter ≈1767
-;Tod->Person;KB006_3-011-02;T:KB003-023-04:K;45;"Taufe 1800, Geburtsjahr lt. Alter ≈1800; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB006_3-014-04;T:KB002_1-052-04:K;45;Taufe 1776, Geburtsjahr lt. Alter ≈1777
-;Tod->Person;KB006_3-018-05;T:KB003-006-12:K;45;Taufe 1780, Geburtsjahr lt. Alter ≈1781
-;Tod->Person;KB006_3-019-07;T:KB002_1-043-04:K;45;Taufe 1767, Geburtsjahr lt. Alter ≈1768
-;Tod->Person;KB006_3-025-08;T:KB002_1-046-06:K;45;Taufe 1771, Geburtsjahr lt. Alter ≈1770
-;Tod->Person;KB006_3-026-09;T:KB003-042-06:K;45;Taufe 1819, Geburtsjahr lt. Alter ≈1819
-;Tod->Person;KB006_3-028-05;T:KB003-052-06:K;45;Taufe 1827, Geburtsjahr lt. Alter ≈1830
-;Tod->Person;KB006_3-030-02;T:KB003-005-07:K;45;Taufe 1779, Geburtsjahr lt. Alter ≈1780
-;Tod->Person;KB006_3-036-04;T:KB003-020-15:K;45;Taufe 1796, Geburtsjahr lt. Alter ≈1796
-;Tod->Person;KB006_3-036-04;T:KB003-019-01:K;45;Taufe 1793, Geburtsjahr lt. Alter ≈1796
-;Tod->Person;KB006_3-046-04;T:KB002_1-054-04:K;45;Taufe 1778, Geburtsjahr lt. Alter ≈1776
-;Tod->Person;KB006_3-047-03;T:KB003-014-04:K;45;Taufe 1789, Geburtsjahr lt. Alter ≈1789
-;Tod->Person;KB008_2-005-05;T:KB003-029-16:K;45;Taufe 1810, Geburtsjahr lt. Alter ≈1810
-;Tod->Person;KB008_2-009-03;T:KB003-017-07:K;45;Taufe 1791, Geburtsjahr lt. Alter ≈1794
-;Tod->Person;KB008_2-009-03;T:KB003-018-17:K;45;Taufe 1793, Geburtsjahr lt. Alter ≈1794
-;Tod->Person;KB008_2-009-03;T:KB003-020-01:K;45;Taufe 1795, Geburtsjahr lt. Alter ≈1794
-;Tod->Person;KB008_2-032-05;T:KB003-029-16:K;45;Taufe 1810, Geburtsjahr lt. Alter ≈1810
-;Tod->Person;KB008_2-042-06;T:KB003-045-08:K;45;Taufe 1822, Geburtsjahr lt. Alter ≈1822
-;Tod->Person;KB008_2-056-03;T:KB006_1-029-08:K;45;Taufe 1853, Geburtsjahr lt. Alter ≈1854
-;Tod->Person;KB009_2-003-02;T:KB007-020-08:K;45;Taufe 1872, Geburtsjahr lt. Alter ≈1873
-;Tod->Person;KB009_2-003-04;T:KB006_1-004-08:K;45;Taufe 1834, Geburtsjahr lt. Alter ≈1835
-;Tod->Person;KB009_2-003-04;T:KB006_1-008-06:K;45;Taufe 1837, Geburtsjahr lt. Alter ≈1835
-;Tod->Person;KB009_2-014-03;T:KB003-053-01:K;45;"Taufe 1828, Geburtsjahr lt. Alter ≈1829; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB009_2-014-03;T:KB003-055-03:K;45;"Taufe 1829, Geburtsjahr lt. Alter ≈1829; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB009_2-053-01;T:KB006_1-007-06:K;45;Taufe 1836, Geburtsjahr lt. Alter ≈1834
-;Tod->Person;KB009_2-053-05;T:KB007-011-06:K;45;Taufe 1867, Geburtsjahr lt. Alter ≈1868
-;Tod->Person;KB009_2-061-02;T:KB003-061-11:K;45;Taufe 1835, Geburtsjahr lt. Alter ≈1835
-;Tod->Person;KB009_2-061-02;T:KB003-063-02:K;45;Taufe 1837, Geburtsjahr lt. Alter ≈1835
-;Tod->Person;KB009_2-065-04;T:KB006_1-027-02:K;45;Taufe 1851, Geburtsjahr lt. Alter ≈1851
-;Tod->Person;STA_S_1891-030;T:KB007-052-03:K;40;"Taufe 1891, Geburtsjahr lt. Alter ≈1891; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;STA_S_1915-177;T:KB003-044-06:K;40;"Taufe 1821, Geburtsjahr lt. Alter ≈1820; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag; als einziger exakt gleiche Vornamen"
-;Tod->Person;STA_S_1915-177;T:KB003-045-09:K;20;"Taufe 1822, Geburtsjahr lt. Alter ≈1820; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;STA_S_1916-220;T:KB006_1-007-06:K;40;"Taufe 1836, Geburtsjahr lt. Alter ≈1834; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB008_2-052-01;T:KB007-057-10:K;40;"Taufe 1893, Geburtsjahr lt. Alter ≈1894; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB008_2-055-06;T:KB007-070-08:K;40;"Taufe 1900, Geburtsjahr lt. Alter ≈1900; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-002-04;T:KB007-081-01:K;40;"Taufe 1903, Geburtsjahr lt. Alter ≈1904; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-003-08;T:KB007-074-06:K;40;"Taufe 1902, Geburtsjahr lt. Alter ≈1902; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-004-07;T:KB007-080-08:K;40;"Taufe 1903, Geburtsjahr lt. Alter ≈1903; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-005-04;T:KB007-075-05:K;40;"Taufe 1902, Geburtsjahr lt. Alter ≈1902; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-006-08;T:KB007-083-07:K;40;"Taufe 1904, Geburtsjahr lt. Alter ≈1904; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-008-03;T:KB007-072-13:K;40;"Taufe 1901, Geburtsjahr lt. Alter ≈1902; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?; als einziger exakt gleiche Vornamen"
-;Tod->Person;KB009_2-008-03;T:KB007-080-07:K;20;"Taufe 1903, Geburtsjahr lt. Alter ≈1902; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-036-04;T:KB007-078-05:K;40;"Taufe 1903, Geburtsjahr lt. Alter ≈1903; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;STA_S_1875-059;T:KB003-023-12:K;35;"Taufe 1800, Geburtsjahr lt. Alter ≈1802; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;STA_S_1885-005;T:KB003-025-17:K;35;"Taufe 1804, Geburtsjahr lt. Alter ≈1801; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?; als einziger alle Vornamen gleich"
-;Tod->Person;STA_S_1885-005;T:KB003-024-09:K;20;"Taufe 1801, Geburtsjahr lt. Alter ≈1801; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-014-05;T:KB007-086-02:K;35;"Taufe 1904, Geburtsjahr lt. Alter ≈1905; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;STA_S_1882-033;T:KB007-032-09:K;20;"Taufe 1879, Geburtsjahr lt. Alter ≈1879; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;STA_S_1887-049;T:KB003-044-03:K;20;"Taufe 1820, Geburtsjahr lt. Alter ≈1820; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB001_3-011-07;T:KB001_1-035-11:K;20;"Taufe 1679, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB005-013-05;T:KB003-023-04:K;20;"Taufe 1800, Geburtsjahr lt. Alter ≈1804; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB005-013-05;T:KB003-026-07:K;20;"Taufe 1804, Geburtsjahr lt. Alter ≈1804; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;KB008_2-034-05;T:KB007-032-09:K;20;"Taufe 1879, Geburtsjahr lt. Alter ≈1880; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB008_2-038-05;T:KB007-041-18:K;20;"Taufe 1885, Geburtsjahr lt. Alter ≈1885; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB008_2-060-06;T:KB007-076-07:K;20;"Taufe 1902, Geburtsjahr lt. Alter ≈1902; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-003-09;T:KB007-078-08:K;20;"Taufe 1903, Geburtsjahr lt. Alter ≈1903; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-004-01;T:KB007-084-06:K;20;"Taufe 1904, Geburtsjahr lt. Alter ≈1904; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-008-04;T:KB007-068-13:K;20;"Taufe 1899, Geburtsjahr lt. Alter ≈1900; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-016-01;T:KB007-039-06:K;20;"Taufe 1883, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-005-07;T:KB007-067-10:K;15;"Taufe 1899, kein Alter; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?; als einziger alle Vornamen gleich"
-;Tod->Person;KB009_2-005-07;T:KB003-040-07:K;0;"Taufe 1818, kein Alter; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB009_2-005-07;T:KB007-013-02:K;0;"Taufe 1868, kein Alter; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB001_3-008-16;T:KB001_1-011-08:K;0;"Taufe 1659, kein Alter; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB002_3-008-08;T:KB002_1-004-07:K;0;"Taufe 1715, kein Alter; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;KB005-015-04;T:KB003-007-09:K;-40;"Taufe 1782, kein Alter; Sterbeeintrag nennt andere Eltern?; Geburtsdatum passt nicht"
-;Heirat->Taufe;KB001_2-010-01:B;KB001_1-005-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-011-03:F;KB001_1-015-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-011-04:F;KB001_1-007-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-011-08:F;KB001_1-008-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-011-09:F;KB001_1-007-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-011-09:F;KB001_1-016-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-011-09:F;KB001_1-017-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-011-10:F;KB001_1-010-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-012-04:B;KB001_1-004-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-012-05:F;KB001_1-004-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-012-07:B;KB001_1-003-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-012-07:F;KB001_1-009-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-012-10:F;KB001_1-014-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-012-12:F;KB001_1-019-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-012-14:F;KB001_1-015-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-012-15:B;KB001_1-006-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-012-15:B;KB001_1-026-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-013-01:B;KB001_1-012-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-013-04:B;KB001_1-014-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-013-05:B;KB001_1-016-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB001_2-013-07:F;KB001_1-019-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-013-13:F;KB001_1-023-03;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB001_2-014-03:F;KB001_1-012-08;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB001_2-014-04:B;KB001_1-006-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-014-04:B;KB001_1-026-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-014-07:F;KB001_1-023-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-014-09:B;KB001_1-025-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-014-09:F;KB001_1-022-04;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB001_2-014-11:F;KB001_1-028-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-014-12:B;KB001_1-016-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-014-12:B;KB001_1-022-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-014-12:F;KB001_1-015-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-015-01:B;KB001_1-028-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-015-02:F;KB001_1-031-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-015-02:F;KB001_1-008-02;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB001_2-015-04:B;KB001_1-028-01;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB001_2-015-04:F;KB001_1-032-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB001_2-015-04:F;KB001_1-037-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB001_2-015-06:F;KB001_1-036-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-015-07:F;KB001_1-037-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB001_2-015-08:F;KB001_1-031-01;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB001_2-015-09:F;KB001_1-038-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB001_2-015-09:F;KB001_1-023-03;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB001_2-015-12:F;KB001_1-035-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB001_2-016-01:F;KB001_1-036-12;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-016-01:F;KB001_1-009-01;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB001_2-016-02:F;KB001_1-038-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB001_2-016-02:F;KB001_1-036-11;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB001_2-016-04:F;KB001_1-012-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB001_2-016-06:F;KB001_1-040-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-016-07:B;KB001_1-017-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-016-07:B;KB001_1-028-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-016-07:B;KB001_1-035-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-016-08:B;KB001_1-017-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-016-08:B;KB001_1-028-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-016-08:B;KB001_1-035-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-016-08:F;KB001_1-038-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-016-09:B;KB001_1-028-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-016-10:F;KB001_1-031-08;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB001_2-016-10:F;KB001_1-042-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-N;Heirat->Taufe;KB001_2-016-12:F;KB001_1-028-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-017-01:B;KB001_1-036-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB001_2-017-01:B;KB001_1-042-04;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB001_2-017-02:F;KB001_1-040-15;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB001_2-017-03:F;KB001_1-038-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB001_2-017-03:F;KB001_1-041-11;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB001_2-017-04:F;KB001_1-037-11;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-002-03:B;KB001_1-028-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-002-03:F;KB001_1-036-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-002-03:F;KB001_1-038-04;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-002-04:B;KB001_1-040-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-002-04:F;KB001_1-040-07;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-002-05:F;KB001_1-043-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-002-06:B;KB001_1-038-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-003-01:B;KB001_1-044-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-003-02:B;KB001_1-038-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-003-03:B;KB001_1-031-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-003-03:B;KB001_1-041-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-003-04:B;KB001_1-042-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-003-04:B;KB001_1-036-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-003-07:F;KB001_1-042-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-003-07:F;KB001_1-045-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-003-08:F;KB001_1-045-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-004-01:B;KB001_1-042-04;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-005-01:B;KB001_1-037-02;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-005-04:B;KB001_1-038-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-005-04:F;KB001_1-048-13;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-005-05:F;KB001_1-038-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-006-04:F;KB001_1-044-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-006-04:F;KB001_1-033-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-006-05:B;KB001_1-040-10;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-006-07:B;KB001_1-022-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-006-07:B;KB001_1-048-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-006-07:F;KB001_1-044-15;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-006-10:B;KB001_1-025-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-006-10:B;KB001_1-046-12;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-006-10:B;KB001_1-055-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-007-01:B;KB001_1-047-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-007-03:B;KB001_1-048-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-007-04:F;KB001_1-047-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich wie bei den Taufen der eigenen Kinder"
-;Heirat->Taufe;KB002_2-007-06:F;KB001_1-052-09;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-007-07:F;KB001_1-038-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-007-07:F;KB001_1-041-11;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-007-08:B;KB001_1-048-12;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-007-10:B;KB001_1-052-12;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-007-11:B;KB001_1-051-03;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-008-01:F;KB001_1-046-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-008-02:B;KB001_1-052-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-008-02:B;KB001_1-055-05;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-008-05:F;KB002_1-003-06;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-008-05:F;KB001_1-046-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-008-09:B;KB001_1-052-12;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-008-10:F;KB001_1-045-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-008-11:B;KB001_1-047-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-008-11:F;KB002_1-003-04;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-008-12:B;KB001_1-045-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-008-12:F;KB001_1-056-06;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-008-12:F;KB002_1-004-03;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-008-13:B;KB001_1-038-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-008-13:F;KB001_1-049-06;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-009-01:F;KB001_1-053-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-009-02:F;KB001_1-048-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-009-03:B;KB001_1-051-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-009-04:F;KB001_1-043-14;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-009-06:B;KB001_1-054-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-009-06:B;KB002_1-004-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-009-07:F;KB002_1-002-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-009-08:F;KB001_1-051-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-009-09:B;KB001_1-051-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-009-11:F;KB001_1-052-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-009-12:F;KB001_1-052-09;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-010-01:F;KB001_1-042-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-010-04:F;KB001_1-051-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-010-03:F;KB001_1-054-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-010-05:B;KB001_1-045-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-010-05:F;KB001_1-051-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-010-05:F;KB001_1-053-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-010-05:F;KB002_1-004-07;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-010-07:B;KB001_1-044-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-010-11:B;KB002_1-004-09;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-010-11:B;KB001_1-041-10;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-011-01:B;KB001_1-053-11;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-011-01:F;KB002_1-003-11;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-011-04:F;KB001_1-057-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-011-07:B;KB001_1-055-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-011-09:F;KB001_1-042-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-011-09:F;KB001_1-045-14;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-012-05:F;KB001_1-051-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-012-05:F;KB001_1-053-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-012-05:F;KB002_1-004-07;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-013-02:F;KB002_1-003-11;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-013-03:F;KB002_1-003-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-013-03:F;KB002_1-005-03;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-013-04:F;KB002_1-006-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-014-01:B;KB001_1-051-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-014-02:B;KB002_1-004-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-014-04:F;KB001_1-040-13;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-014-04:F;KB001_1-053-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-015-01:B;KB002_1-011-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-015-02:F;KB001_1-043-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-015-02:F;KB001_1-046-13;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-015-05:F;KB001_1-054-03;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-015-05:F;KB002_1-009-04;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-015-06:B;KB002_1-006-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-015-06:F;KB002_1-009-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-015-08:B;KB002_1-011-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-015-08:F;KB002_1-008-10;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-016-03:B;KB002_1-003-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-016-03:B;KB002_1-013-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-016-04:B;KB002_1-003-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-016-04:B;KB002_1-013-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-016-04:F;KB002_1-009-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-016-06:B;KB002_1-011-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-016-07:B;KB002_1-009-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-017-01:F;KB002_1-009-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-017-03:F;KB002_1-002-06;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-017-07:F;KB002_1-012-07;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-018-01:B;KB002_1-012-06;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-018-03:B;KB002_1-011-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-018-04:F;KB002_1-012-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-018-04:F;KB002_1-012-10;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-018-05:F;KB002_1-005-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-019-02:F;KB002_1-011-11;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-019-03:F;KB002_1-010-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-019-04:B;KB002_1-012-08;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-019-05:F;KB002_1-008-10;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-019-08:B;KB002_1-010-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-019-08:B;KB001_1-055-05;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-019-08:F;KB002_1-018-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-019-09:F;KB002_1-012-09;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-019-09:F;KB002_1-012-10;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-020-01:F;KB002_1-017-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-020-02:F;KB002_1-013-13;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-020-06:B;KB002_1-008-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-020-06:B;KB002_1-004-09;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-020-06:B;KB002_1-012-11;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-020-09:F;KB002_1-013-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-021-07:B;KB002_1-011-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-021-09:B;KB002_1-013-03;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-021-09:B;KB002_1-013-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-021-09:B;KB002_1-018-04;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-022-01:F;KB002_1-018-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-022-03:F;KB002_1-015-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-022-03:F;KB001_1-053-04;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-022-04:B;KB002_1-015-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-022-04:F;KB002_1-023-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-022-06:B;KB002_1-024-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-022-07:B;KB002_1-018-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-022-08:B;KB002_1-018-06;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-023-02:B;KB002_1-011-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-023-03:F;KB002_1-019-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-023-04:B;KB002_1-012-13;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-023-04:B;KB002_1-015-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-023-04:B;KB002_1-015-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-023-04:F;KB002_1-023-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-023-06:B;KB002_1-015-13;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-023-07:B;KB002_1-021-06;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB002_2-024-01:B;KB002_1-015-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-024-03:F;KB002_1-012-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-024-03:F;KB002_1-012-09;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-024-03:F;KB002_1-032-04;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-024-06:B;KB002_1-020-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-024-07:B;KB002_1-024-05;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-024-10:B;KB002_1-009-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-025-03:B;KB002_1-022-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB002_2-025-06:F;KB002_1-019-05;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-025-07:F;KB002_1-031-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB002_2-025-07:F;KB002_1-028-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB002_2-026-02:B;KB002_1-015-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-009-06:B;KB002_1-033-08;30;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-011-10:B;KB002_1-019-08;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;KB004-011-10:B;KB002_1-043-09;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-011-10:B;KB002_1-019-02;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-012-03:F;KB002_1-047-04;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;KB004-012-03:F;KB002_1-049-07;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;KB004-012-03:F;KB002_1-034-04;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-012-06:F;KB002_1-048-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-012-10:F;KB002_1-043-05;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-012-11:F;KB002_1-029-08;90;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Vater-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-012-12:F;KB002_1-049-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB004-013-02:B;KB002_1-053-06;70;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Heirat nennt andere Eltern; Taufe KB002_1-024-05 gehört zur gleichzeitigen Ehe 1797 (KB004-012-08) – anderer Mann/Frau gleichen Namens"
-;Heirat->Taufe;KB004-013-02:B;KB002_1-051-01;50;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Heirat nennt andere Eltern; Taufe KB002_1-024-05 gehört zur gleichzeitigen Ehe 1797 (KB004-012-08) – anderer Mann/Frau gleichen Namens"
-;Heirat->Taufe;KB004-013-04:F;KB002_1-045-01;30;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-013-09:B;KB002_1-049-06;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-013-10:B;KB002_1-019-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-013-10:B;KB002_1-019-08;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-013-10:B;KB002_1-043-09;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-013-11:F;KB002_1-024-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB004-013-11:F;KB003-007-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB004-014-02:B;KB002_1-046-08;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-014-04:F;KB002_1-053-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB004-014-04:F;KB002_1-047-04;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-014-04:F;KB002_1-049-07;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-014-09:B;KB002_1-027-03;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-014-11:B;KB003-009-13;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-014-11:B;KB003-012-14;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-014-13:F;KB002_1-024-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB004-014-13:F;KB003-007-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB004-015-01:B;KB002_1-046-06;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-015-03:B;KB002_1-052-09;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB004-015-04:F;KB002_1-050-03;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB004-015-07:F;KB002_1-045-01;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-015-07:F;KB002_1-048-02;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-015-11:F;KB002_1-024-10;30;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-015-11:F;KB003-007-04;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-015-13:B;KB002_1-053-01;30;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Heirat nennt andere Eltern; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB004-015-13:B;KB003-008-15;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-016-02:F;KB003-010-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB004-016-06:F;KB003-019-11;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-016-06:F;KB003-019-05;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-016-06:F;KB002_1-043-07;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-016-09:B;KB003-009-13;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;KB004-016-09:B;KB003-012-14;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;KB004-016-09:B;KB003-018-03;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;KB004-017-02:B;KB003-012-01;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;KB004-017-02:B;KB003-015-09;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-017-02:B;KB002_1-040-04;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-017-08:B;KB003-017-13;30;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Heirat nennt andere Eltern; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB004-017-08:B;KB003-009-05;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-017-08:B;KB003-011-12;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-020-02:B;KB003-019-07;90;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-020-02:B;KB003-017-09;90;"Vorname+Familienname, Alter passt; alle Vornamen gleich wie bei den Taufen der eigenen Kinder; Vater-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-020-06:B;KB003-012-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB004-020-04:F;KB003-008-07;70;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-020-04:F;KB003-009-14;70;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB004-021-05:F;KB003-016-06;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB004-022-05:F;KB003-022-12;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB004-022-05:F;KB003-025-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB004-023-01:F;KB003-019-05;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
-;Heirat->Taufe;KB004-023-01:F;KB003-019-11;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
-;Heirat->Taufe;KB006_2-004-01:F;KB003-033-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB006_2-006-03:B;KB003-042-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB006_2-006-03:B;KB003-018-14;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB006_2-006-05:B;KB003-010-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB006_2-006-05:B;KB003-044-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB006_2-006-05:B;KB003-015-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB006_2-007-08:B;KB003-012-10;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB006_2-009-03:F;KB003-017-07;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB006_2-009-03:F;KB003-048-07;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB006_2-009-03:F;KB006_1-003-03;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB006_2-009-07:B;KB003-044-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB006_2-009-07:B;KB003-055-08;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB006_2-009-09:F;KB003-047-01;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB006_2-014-02:F;KB003-027-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB006_2-014-04:F;KB006_1-003-03;40;"Vorname+Familienname, Alter passt; Taufe KB003-048-07 gehört zur gleichzeitigen Ehe 1851 (KB006_2-010-06) – anderer Mann/Frau gleichen Namens"
-;Heirat->Taufe;KB006_2-015-03:F;KB003-026-15;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB006_2-015-03:F;KB003-058-09;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB006_2-018-02:F;KB006_1-012-05;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
-;Heirat->Taufe;KB006_2-018-02:F;KB006_1-007-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht; Wiederheirat möglich (Ehepartner der Ehe 1864 vor 1869 gestorben)"
-;Heirat->Taufe;KB006_2-018-02:F;KB003-066-06;30;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Heirat nennt andere Eltern"
-;Heirat->Taufe;KB006_2-023-02:B;KB006_1-015-07;-20;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-007-01:F;KB006_1-032-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-008-01:B;KB006_1-046-09;40;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-008-05:F;KB006_1-035-06;0;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Heirat nennt andere Eltern; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-009-01:F;KB006_1-031-07;0;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Heirat nennt andere Eltern; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-009-04:B;KB007-003-03;40;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-010-01:B;KB003-065-08;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB008_1-012-03:B;KB007-006-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-013-04:B;KB006_1-025-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-013-04:F;KB006_1-022-01;40;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-014-03:B;KB003-072-01;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB008_1-015-07:B;KB007-019-04;30;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB008_1-016-05:F;KB007-032-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-017-01:F;KB007-017-04;30;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB008_1-017-12:B;KB007-026-03;40;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-020-02:B;KB006_1-031-05;40;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;KB008_1-020-07:F;KB006_1-041-20;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;KB009_1-003-05:F;KB007-035-03;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-005-02:F;KB003-067-08;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-006-04:B;KB007-033-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-009-04:B;KB006_1-038-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB009_1-009-04:B;KB007-038-18;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB009_1-009-04:B;KB007-048-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB009_1-009-11:F;KB006_1-031-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB009_1-009-11:F;KB007-043-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
-;Heirat->Taufe;KB009_1-011-03:B;KB007-024-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB009_1-011-03:B;KB007-034-05;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-012-04:B;KB007-034-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB009_1-012-04:B;KB007-024-05;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-015-08:B;KB007-030-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB009_1-015-08:B;KB007-029-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-016-02:B;KB006_1-037-06;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-016-02:F;KB007-047-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB009_1-016-05:F;KB006_1-028-05;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-016-05:F;KB007-039-03;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-020-06:B;KB007-046-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB009_1-020-06:B;KB007-054-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB009_1-020-06:B;KB006_1-043-18;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-022-04:F;KB007-058-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB009_1-022-06:B;KB007-047-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB009_1-022-07:F;KB007-033-07;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-022-08:B;KB007-024-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;KB009_1-022-08:B;KB007-034-05;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-023-05:F;KB007-067-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-024-08:F;KB007-066-12;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;KB009_1-025-04:B;KB007-012-02;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-025-04:B;KB007-063-09;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-025-04:F;KB007-074-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;KB009_1-025-06:F;KB007-056-10;40;Vorname+Familienname, Alter passt
+;Taufe->Heirat;HOR_KB001_1-015-07;HOR_KB001_2-004-05;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
+;Taufe->Heirat;HOR_KB001_1-015-08;HOR_KB001_2-003-01;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
+N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar, aber Mutter in Taufe ohne Familienname
+;Taufe->Heirat;HOR_KB002_1-048-05;HOR_KB002_2-022-04;50;Brautpaar Johann Christoph Schulte ⚭ Maria Isabella Hemerde gen. Steinkuhle 1765-07-09
+;Taufe->Heirat;HOR_KB002_1-048-05;HOR_KB002_2-023-04;50;Brautpaar Adolph Joseph Schulte ⚭ Maria Isabella Hemerde 1767-09-10
+;Taufe->Heirat;HOR_KB002_1-053-09;HOR_KB002_2-022-04;50;Brautpaar Johann Christoph Schulte ⚭ Maria Isabella Hemerde gen. Steinkuhle 1765-07-09
+;Taufe->Heirat;HOR_KB002_1-053-09;HOR_KB002_2-023-04;50;Brautpaar Adolph Joseph Schulte ⚭ Maria Isabella Hemerde 1767-09-10
+;Taufe->Heirat;HOR_KB006_1-006-05;HOR_KB004-006-01;50;Brautpaar Franz Joseph Hülsmann ⚭ Johanna Maria Josepha Bornemann 1835-02
+;Taufe->Heirat;HOR_KB006_1-006-05;HOR_KB006_2-003-05;50;Brautpaar Franz Joseph Hülsmann ⚭ Joanna Maria Josepha Bornemann 1835-02-24
+;Tod->Person;HOR_KB002_3-011-10;T:HOR_KB002_1-014-06:K;95;"Taufe 1737, Geburtsjahr lt. Alter ≈1736; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB002_3-011-10;T:HOR_KB002_1-016-01:K;95;"Taufe 1739, Geburtsjahr lt. Alter ≈1736; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;STA_S_1904-096;T:HOR_KB006_1-004-08:K;95;"Taufe 1834, Geburtsjahr lt. Alter ≈1835; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;STA_S_1904-096;T:HOR_KB006_1-008-06:K;95;"Taufe 1837, Geburtsjahr lt. Alter ≈1835; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;STA_S_1908-010;T:HOR_KB003-053-01:K;95;"Taufe 1828, Geburtsjahr lt. Alter ≈1829; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;STA_S_1908-010;T:HOR_KB003-055-03:K;75;"Taufe 1829, Geburtsjahr lt. Alter ≈1829; Eltern passen"
+;Tod->Person;STA_S_1908-010;T:HOR_KB003-058-08:K;75;"Taufe 1832, Geburtsjahr lt. Alter ≈1829; Eltern passen"
+;Tod->Person;STA_S_1919-133;T:HOR_KB007-062-02:K;95;"Taufe 1896, Geburtsjahr lt. Alter ≈1896; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
+;Tod->Person;HOR_KB002_3-012-09;T:HOR_KB002_1-016-07:K;95;"Taufe 1739, Geburtsjahr lt. Alter ≈1738; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;HOR_KB002_3-015-15;T:HOR_KB002_1-019-06:K;20;"Taufe 1743, Geburtsjahr lt. Alter ≈1744; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB002_3-030-12;T:HOR_KB003-005-03:K;95;"Taufe 1779, Geburtsjahr lt. Alter ≈1776; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;HOR_KB002_3-030-12;T:HOR_KB002_1-054-01:K;75;"Taufe 1778, Geburtsjahr lt. Alter ≈1776; Eltern passen"
+;Tod->Person;HOR_KB005-013-11;T:HOR_KB003-026-11:K;95;"Taufe 1805, Geburtsjahr lt. Alter ≈1804; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;HOR_KB005-013-11;T:HOR_KB003-027-07:K;95;"Taufe 1806, Geburtsjahr lt. Alter ≈1804; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;HOR_KB006_3-017-07;T:HOR_KB003-023-02:K;95;"Taufe 1799, Geburtsjahr lt. Alter ≈1801; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;HOR_KB006_3-017-07;T:HOR_KB003-025-06:K;95;"Taufe 1802, Geburtsjahr lt. Alter ≈1801; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;HOR_KB006_3-040-04;T:HOR_KB006_1-012-07:K;95;"Taufe 1840, Geburtsjahr lt. Alter ≈1843; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;HOR_KB006_3-040-04;T:HOR_KB006_1-016-03:K;95;"Taufe 1843, Geburtsjahr lt. Alter ≈1843; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;STA_S_1878-031;T:HOR_KB006_1-014-04:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;STA_S_1878-031;T:HOR_KB006_1-032-05:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;STA_S_1878-031;T:HOR_KB006_1-017-07:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;STA_S_1935-071;H:HOR_KB009_1-018-02:B;80;Ehemann von Franziska Baumeister
+;Tod->Person;STA_S_1935-071;T:HOR_KB007-013-05:K;65;"Taufe 1868, Geburtsjahr lt. Alter ≈1868; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
+;Tod->Person;STA_S_1935-071;T:HOR_KB007-007-02:K;45;Taufe 1865, Geburtsjahr lt. Alter ≈1868
+;Tod->Person;HOR_KB001_3-008-02;T:HOR_KB001_1-015-07:M;80;Ehefrau von Vincentius Westkamp
+;Tod->Person;HOR_KB001_3-008-02;H:HOR_KB001_2-004-05:F;80;Ehefrau von Vincent Woestkamp
+;Tod->Person;HOR_KB002_3-027-04;T:HOR_KB001_1-055-09:M;80;Ehefrau von Joes Henricus Aleman
+;Tod->Person;HOR_KB002_3-027-04;T:HOR_KB001_1-038-04:K;65;"Taufe 1683, Geburtsjahr lt. Alter ≈1683; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
+;Tod->Person;HOR_KB002_3-027-04;T:HOR_KB001_1-036-11:K;45;Taufe 1681, Geburtsjahr lt. Alter ≈1683
+;Tod->Person;HOR_KB002_3-030-03;T:HOR_KB002_1-024-05:M;80;Ehefrau von Joannes Melchior Schürman
+;Tod->Person;HOR_KB002_3-030-03;T:HOR_KB002_1-018-02:M;80;Ehefrau von Melchior Schürman
+;Tod->Person;HOR_KB005-010-33;T:HOR_KB003-024-06:K;80;"Taufe 1801, Geburtsjahr lt. Alter ≈1798; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 1 Tage vor dem Tod"
+;Tod->Person;HOR_KB005-010-33;T:HOR_KB003-022-04:K;65;"Taufe 1798, Geburtsjahr lt. Alter ≈1798; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
+;Tod->Person;HOR_KB005-010-33;T:HOR_KB003-022-03:K;45;Taufe 1798, Geburtsjahr lt. Alter ≈1798
+;Tod->Person;HOR_KB005-014-03;H:HOR_KB004-009-04:F;80;Ehefrau von Friedrich Wilhelm Wegman
+;Tod->Person;HOR_KB005-014-03;T:HOR_KB002_1-036-03:K;60;"Taufe 1759, Geburtsjahr lt. Alter ≈1760; alle Vornamen / Rufname gleich"
+;Tod->Person;HOR_KB005-014-16;T:HOR_KB002_1-046-03:M;80;Ehefrau von Christophorus Schulte
+;Tod->Person;HOR_KB005-014-16;H:HOR_KB002_2-024-01:F;80;Ehefrau von Johann Christoph Schulte
+;Tod->Person;HOR_KB005-014-19;H:HOR_KB004-010-01:F;80;Ehefrau von Johann Bernhard Planckerman
+;Tod->Person;HOR_KB005-014-19;T:HOR_KB003-029-12:M;80;Ehefrau von Bernardus Plankerman
+;Tod->Person;HOR_KB005-014-19;H:HOR_KB004-015-14:F;80;Ehefrau von Johann Bernhard Planckerman
+;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-029-04:M;80;Ehefrau von Adolphus Schulte
+;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-010-01:K;60;"Taufe 1785, Geburtsjahr lt. Alter ≈1785; alle Vornamen / Rufname gleich"
+;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-007-08:K;45;Taufe 1782, Geburtsjahr lt. Alter ≈1785
+;Tod->Person;HOR_KB006_3-006-10;H:HOR_KB004-013-08:F;80;"Ehefrau von Johann Müller; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB006_3-006-10;T:HOR_KB002_1-048-06:K;65;"Taufe 1773, Geburtsjahr lt. Alter ≈1773; alle Vornamen / Rufname gleich; Vornamen exakt gleich; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB006_3-006-10;H:HOR_KB004-010-05:F;50;"Ehefrau von Johann Joseph Werner Möller; Geburtsname abweichend (Fleitmann / Sterman); andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB006_3-015-06;T:HOR_KB003-043-11:V;80;Ehemann von Elisabeth Kemper
+;Tod->Person;HOR_KB006_3-015-06;T:HOR_KB003-017-12:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
+;Tod->Person;HOR_KB006_3-015-06;H:HOR_KB004-019-06:B;50;"Ehemann von Anna Maria Elisabeth Langen; Geburtsname abweichend (Kemper / Langen)"
+;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-043-05:V;80;Ehemann von Maria Elisabeth Havermann
+;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-017-09:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
+;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-019-07:K;45;Taufe 1794, Geburtsjahr lt. Alter ≈1792
+;Tod->Person;HOR_KB006_3-025-05;H:HOR_KB006_2-004-02:F;80;Ehefrau von Theodor Spörckel
+;Tod->Person;HOR_KB006_3-025-05;T:HOR_KB003-030-09:M;80;Ehefrau von Theodorus Sporkel
+;Tod->Person;HOR_KB006_3-025-05;T:HOR_KB003-033-15:K;45;Taufe 1812, Geburtsjahr lt. Alter ≈1810
+;Tod->Person;HOR_KB006_3-035-03;T:HOR_KB006_1-040-16:M;80;Ehefrau von Wilhelm Stoltenbauer
+;Tod->Person;HOR_KB006_3-035-03;T:HOR_KB006_1-022-07:M;80;Ehefrau von Wilhelm Bernard Stoltenbur
+;Tod->Person;HOR_KB006_3-047-08;H:HOR_KB006_2-011-05:F;80;Ehefrau von Theodor Spörckel
+;Tod->Person;HOR_KB006_3-047-08;T:HOR_KB003-049-01:K;65;"Taufe 1824, Geburtsjahr lt. Alter ≈1825; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
+;Tod->Person;HOR_KB006_3-047-08;T:HOR_KB003-050-04:K;45;Taufe 1825, Geburtsjahr lt. Alter ≈1825
+;Tod->Person;HOR_KB008_2-003-01;T:HOR_KB006_1-003-04:M;80;Ehefrau von Nicolaus Behler
+;Tod->Person;HOR_KB008_2-003-05;T:HOR_KB006_1-015-03:V;80;Ehemann von Maria Elisabeth Wilhelmina Brüggemann
+;Tod->Person;HOR_KB008_2-003-05;T:HOR_KB003-033-09:K;60;"Taufe 1811, Geburtsjahr lt. Alter ≈1812; alle Vornamen / Rufname gleich"
+;Tod->Person;HOR_KB008_2-008-02;T:HOR_KB003-038-04:V;80;Ehemann von Gertrud Stein
+;Tod->Person;HOR_KB008_2-008-02;T:HOR_KB002_1-051-04:K;60;"Taufe 1775, Geburtsjahr lt. Alter ≈1774; alle Vornamen / Rufname gleich"
+;Tod->Person;HOR_KB008_2-013-03;T:HOR_KB006_1-010-01:V;80;Ehemann von Anna Maria Göbel
+;Tod->Person;HOR_KB008_2-013-03;T:HOR_KB003-029-09:K;65;"Taufe 1809, Geburtsjahr lt. Alter ≈1811; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
+;Tod->Person;HOR_KB008_2-013-03;T:HOR_KB003-029-09:V;50;"Ehemann von Anna Catharina Elisabetha Mues; Geburtsname abweichend (Göbel / Mues)"
+;Tod->Person;HOR_KB008_2-028-01;T:HOR_KB006_1-014-04:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;HOR_KB008_2-028-01;T:HOR_KB006_1-017-07:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;HOR_KB008_2-053-11;T:HOR_KB007-062-07:M;80;Ehefrau von Wilhelm Sinder
+;Tod->Person;HOR_KB005-017-05;T:HOR_KB003-035-14:K;75;"Taufe 1815, Geburtsjahr lt. Alter ≈1814; Eltern passen"
+;Tod->Person;HOR_KB005-017-05;T:HOR_KB003-035-11:K;20;"Taufe 1814, Geburtsjahr lt. Alter ≈1814; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;STA_S_1923-123;T:HOR_KB006_1-034-05:K;65;"Taufe 1856, Geburtsjahr lt. Alter ≈1856; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
+;Tod->Person;STA_S_1923-123;T:HOR_KB006_1-041-18:K;45;Taufe 1858, Geburtsjahr lt. Alter ≈1856
+;Tod->Person;STA_S_1936-105;T:HOR_KB007-069-02:K;65;"Taufe 1899, Geburtsjahr lt. Alter ≈1900; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
+;Tod->Person;STA_S_1936-105;T:HOR_KB007-072-12:K;45;Taufe 1901, Geburtsjahr lt. Alter ≈1900
+;Tod->Person;HOR_KB001_3-011-24;T:HOR_KB001_1-038-06:K;65;"Taufe 1683, Geburtsjahr lt. Alter ≈1682; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
+;Tod->Person;HOR_KB001_3-011-24;T:HOR_KB001_1-035-02:K;45;Taufe 1678, Geburtsjahr lt. Alter ≈1682
+;Tod->Person;HOR_KB001_3-014-09;T:HOR_KB001_1-042-07:K;65;"Taufe 1691, Geburtsjahr lt. Alter ≈1692; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
+;Tod->Person;HOR_KB001_3-014-09;T:HOR_KB001_1-044-09:K;65;"Taufe 1695, Geburtsjahr lt. Alter ≈1692; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
+;Tod->Person;HOR_KB001_3-014-33;T:HOR_KB001_1-045-08:K;65;"Taufe 1696, Geburtsjahr lt. Alter ≈1696; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
+;Tod->Person;HOR_KB001_3-014-33;T:HOR_KB001_1-047-01:K;65;"Taufe 1698, Geburtsjahr lt. Alter ≈1696; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
+;Tod->Person;HOR_KB005-025-11;T:HOR_KB003-042-08:K;65;"Taufe 1819, Geburtsjahr lt. Alter ≈1819; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
+;Tod->Person;HOR_KB005-025-11;T:HOR_KB003-043-12:K;45;Taufe 1820, Geburtsjahr lt. Alter ≈1819
+;Tod->Person;HOR_KB005-033-07;T:HOR_KB002_1-027-05:K;45;"Taufe 1750, Geburtsjahr lt. Alter ≈1753; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB006_3-023-06;T:HOR_KB003-007-07:K;65;"Taufe 1782, Geburtsjahr lt. Alter ≈1782; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
+;Tod->Person;HOR_KB006_3-023-06;T:HOR_KB003-007-15:K;45;Taufe 1782, Geburtsjahr lt. Alter ≈1782
+;Tod->Person;HOR_KB009_2-048-07;T:HOR_KB003-044-06:K;65;"Taufe 1821, Geburtsjahr lt. Alter ≈1820; alle Vornamen / Rufname gleich; Vornamen exakt gleich; andere Kandidaten haben bereits einen Sterbeeintrag; als einziger exakt gleiche Vornamen"
+;Tod->Person;HOR_KB009_2-048-07;T:HOR_KB003-045-09:K;45;"Taufe 1822, Geburtsjahr lt. Alter ≈1820; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB009_2-065-07;T:HOR_KB006_1-034-05:K;65;"Taufe 1856, Geburtsjahr lt. Alter ≈1856; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
+;Tod->Person;HOR_KB009_2-065-07;T:HOR_KB006_1-041-18:K;45;Taufe 1858, Geburtsjahr lt. Alter ≈1856
+;Tod->Person;HOR_KB005-010-17;T:HOR_KB003-022-04:K;60;"Taufe 1798, Geburtsjahr lt. Alter ≈1796; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
+;Tod->Person;HOR_KB005-010-17;T:HOR_KB003-022-03:K;45;Taufe 1798, Geburtsjahr lt. Alter ≈1796
+;Tod->Person;HOR_KB005-010-18;T:HOR_KB003-021-05:K;45;"Taufe 1797, Geburtsjahr lt. Alter ≈1796; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB005-024-08;T:HOR_KB002_1-051-05:K;60;"Taufe 1775, Geburtsjahr lt. Alter ≈1778; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
+;Tod->Person;HOR_KB005-024-08;T:HOR_KB002_1-054-02:K;45;Taufe 1778, Geburtsjahr lt. Alter ≈1778
+;Tod->Person;HOR_KB006_3-004-10;T:HOR_KB002_1-044-09:K;60;"Taufe 1769, Geburtsjahr lt. Alter ≈1766; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
+;Tod->Person;HOR_KB006_3-004-10;T:HOR_KB002_1-041-08:K;45;Taufe 1766, Geburtsjahr lt. Alter ≈1766
+;Tod->Person;HOR_KB006_3-024-06;T:HOR_KB002_1-048-02:K;60;"Taufe 1773, Geburtsjahr lt. Alter ≈1773; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
+;Tod->Person;HOR_KB006_3-024-06;T:HOR_KB002_1-045-01:K;45;Taufe 1770, Geburtsjahr lt. Alter ≈1773
+;Tod->Person;HOR_KB006_3-026-06;T:HOR_KB003-008-06:K;60;"Taufe 1783, Geburtsjahr lt. Alter ≈1783; alle Vornamen / Rufname gleich"
+;Tod->Person;HOR_KB006_3-026-06;H:HOR_KB004-023-05:F;50;"Ehefrau von Wilhelm Koch; Alter weicht vom Heiratseintrag ab (13 J.)"
+;Tod->Person;HOR_KB008_2-038-01;T:HOR_KB003-025-17:K;60;"Taufe 1804, Geburtsjahr lt. Alter ≈1802; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
+;Tod->Person;HOR_KB008_2-038-01;T:HOR_KB003-024-09:K;45;Taufe 1801, Geburtsjahr lt. Alter ≈1802
+;Tod->Person;HOR_KB002_3-008-17;T:HOR_KB001_1-050-08:K;55;"Taufe 1704, kein Alter; Eltern passen"
+;Tod->Person;HOR_KB002_3-008-17;T:HOR_KB001_1-008-02:K;55;"Taufe 1656, kein Alter; Eltern passen"
+;Tod->Person;HOR_KB002_3-008-17;T:HOR_KB001_1-042-10:K;55;"Taufe 1691, kein Alter; Eltern passen"
+;Tod->Person;HOR_KB002_3-009-05;T:HOR_KB002_1-010-02:K;55;"Taufe 1731, Geburtsjahr lt. Alter ≈1728; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 72 Tage vor dem Tod; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB002_3-011-12;T:HOR_KB002_1-015-11:K;55;"Taufe 1738, Geburtsjahr lt. Alter ≈1736; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 126 Tage vor dem Tod; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB005-016-03;T:HOR_KB003-033-04:K;55;"Taufe 1811, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB005-016-03;T:HOR_KB002_1-024-05:K;15;"Taufe 1748, kein Alter; Eltern passen; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB005-016-03;T:HOR_KB002_1-051-01:K;15;"Taufe 1775, kein Alter; Eltern passen; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB009_2-032-02;T:HOR_KB007-063-06:K;0;"Taufe 1896, kein Alter; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;STA_S_1901-030;T:HOR_KB006_1-035-06:M;50;"Ehefrau von Ferdinand Hölken; Geburtsname abweichend (Hölken geb. Denninghaus / Honneke)"
+;Tod->Person;STA_S_1920-152;H:HOR_KB009_1-021-04:B;50;"Ehemann von Maria Meer; Geburtsname abweichend (Hels / Meer)"
+;Tod->Person;STA_S_1920-152;H:HOR_KB009_1-014-07:B;50;"Ehemann von Elisabeth Meer; Geburtsname abweichend (Hels / Meer); Alter weicht vom Heiratseintrag ab (11 J.)"
+;Tod->Person;STA_S_1927-043;T:HOR_KB007-059-05:V;50;"Ehemann von Maria Beckmann; Geburtsname abweichend (Müller Klemm / Beckmann)"
+;Tod->Person;STA_S_1927-043;H:HOR_KB009_1-009-06:B;50;"Ehemann von Maria Ginsky; Geburtsname abweichend (Müller Klemm / Ginsky)"
+;Tod->Person;HOR_KB001_3-014-13;H:HOR_KB001_2-014-04:F;50;"Ehefrau von Joannes Hemmerde; Geburtsname abweichend (Martmann / Mottmons)"
+;Tod->Person;HOR_KB001_3-015-07;T:HOR_KB001_1-028-06:M;50;"Ehefrau von Herman Mollers; Geburtsname abweichend (Schencke / Schmidts)"
+;Tod->Person;HOR_KB002_3-007-09;H:HOR_KB002_2-006-08:F;50;"Ehefrau von Joannes Brun...; Geburtsname abweichend (Berndts / auff der Landwehr)"
+;Tod->Person;HOR_KB005-006-15;T:HOR_KB002_1-035-06:V;50;"Ehemann von Catharina Margaretha Wetterkamp; Geburtsname abweichend (Schencke / Wetterkamp)"
+;Tod->Person;HOR_KB005-007-07;H:HOR_KB002_2-024-06:F;50;"Ehefrau von Johann Heinrich Fleitman; Geburtsname abweichend (Nölker / Nolle)"
+;Tod->Person;HOR_KB005-007-16;T:HOR_KB003-009-10:V;50;"Ehemann von Anna Catharina Aders; Geburtsname abweichend (Elders / Aders)"
+;Tod->Person;HOR_KB005-007-16;H:HOR_KB004-008-08:B;50;"Ehemann von Anna Maria Gertrud Jacobs; Geburtsname abweichend (Elders / Jacobs)"
+;Tod->Person;HOR_KB005-007-16;T:HOR_KB002_1-017-10:V;50;"Ehemann von Anna Mönnichausen; Geburtsname abweichend (Elders / Mönnichausen)"
+;Tod->Person;HOR_KB005-007-17;T:HOR_KB002_1-045-08:M;50;"Ehefrau von Joannes Vincentius Beisinghoff; Geburtsname abweichend (Glolecken / Grölken)"
+;Tod->Person;HOR_KB005-008-14;T:HOR_KB002_1-021-09:M;50;"Ehefrau von Jodocus Schülte; Geburtsname abweichend (Goss / Hölleken)"
+;Tod->Person;HOR_KB005-014-02;T:HOR_KB002_1-024-05:M;50;"Ehefrau von Joannes Melchior Schürman; Geburtsname abweichend (Halms / Hoffzumberge)"
+;Tod->Person;HOR_KB005-015-13;T:HOR_KB003-008-06:M;50;"Ehefrau von Adolphus Kiepe; Geburtsname abweichend (Linweber / Bockums)"
+;Tod->Person;HOR_KB005-023-07;H:HOR_KB004-012-04:F;50;"Ehefrau von Wilhelm Ellinghaus; Geburtsname abweichend (Wiggerhaus / Wiebringhaus sive Baumeister)"
+;Tod->Person;HOR_KB006_3-040-05;T:HOR_KB006_1-024-10:V;50;"Ehemann von Elisabeth Bröß; Geburtsname abweichend (Fellinghoff / Bröß)"
+;Tod->Person;HOR_KB006_3-043-05;H:HOR_KB006_2-007-08:F;50;"Ehefrau von Joseph Buse; Geburtsname abweichend (Falweiher? / Scheimann genannt Jochem)"
+;Tod->Person;HOR_KB008_2-006-03;H:HOR_KB006_2-007-08:B;50;"Ehemann von Gertrud Scheimann genannt Jochem; Geburtsname abweichend (Falwecher / Scheimann genannt Jochem)"
+;Tod->Person;HOR_KB008_2-006-03;T:HOR_KB003-012-10:K;45;Taufe 1787, Geburtsjahr lt. Alter ≈1786
+;Tod->Person;HOR_KB008_2-026-01;H:HOR_KB006_2-009-09:F;50;"Ehefrau von Wilhelm Westermann; Geburtsname abweichend (Kaul / Raulf verw. Spörckel)"
+;Tod->Person;HOR_KB008_2-034-03;T:HOR_KB006_1-008-01:M;50;"Ehefrau von Theodor Behler; Geburtsname abweichend (Schneider / Hubbert)"
+;Tod->Person;STA_S_1926-119;T:HOR_KB006_1-043-16:K;45;Taufe 1859, Geburtsjahr lt. Alter ≈1859
+;Tod->Person;STA_S_1931-037;T:HOR_KB007-046-02:K;45;Taufe 1887, Geburtsjahr lt. Alter ≈1888
+;Tod->Person;STA_S_1933-089;T:HOR_KB006_1-044-06:K;45;"Taufe 1860, Geburtsjahr lt. Alter ≈1860; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;STA_S_1934-085;T:HOR_KB007-076-08:K;45;Taufe 1902, Geburtsjahr lt. Alter ≈1905
+;Tod->Person;STA_S_1938-064;T:HOR_KB006_1-046-05:K;45;Taufe 1861, Geburtsjahr lt. Alter ≈1861
+;Tod->Person;HOR_KB001_3-015-10;T:HOR_KB001_1-047-12:K;45;Taufe 1700, Geburtsjahr lt. Alter ≈1698
+;Tod->Person;HOR_KB001_3-015-22;T:HOR_KB001_1-049-10:K;45;Taufe 1703, Geburtsjahr lt. Alter ≈1700
+;Tod->Person;HOR_KB001_3-017-03;T:HOR_KB001_1-051-06:K;45;Taufe 1705, Geburtsjahr lt. Alter ≈1708
+;Tod->Person;HOR_KB001_3-017-03;T:HOR_KB001_1-053-12:K;45;Taufe 1708, Geburtsjahr lt. Alter ≈1708
+;Tod->Person;HOR_KB002_3-002-11;T:HOR_KB001_1-055-03:K;45;Taufe 1710, Geburtsjahr lt. Alter ≈1710
+;Tod->Person;HOR_KB002_3-002-12;T:HOR_KB001_1-053-08:K;45;Taufe 1708, Geburtsjahr lt. Alter ≈1710
+;Tod->Person;HOR_KB002_3-003-07;T:HOR_KB001_1-056-07:K;45;Taufe 1712, Geburtsjahr lt. Alter ≈1712
+;Tod->Person;HOR_KB002_3-004-09;T:HOR_KB002_1-003-10:K;45;Taufe 1714, Geburtsjahr lt. Alter ≈1716
+;Tod->Person;HOR_KB002_3-010-18;T:HOR_KB001_1-012-08:K;45;Taufe 1659, Geburtsjahr lt. Alter ≈1657
+;Tod->Person;HOR_KB002_3-025-10;T:HOR_KB001_1-037-01:K;45;Taufe 1681, Geburtsjahr lt. Alter ≈1680
+;Tod->Person;HOR_KB002_3-029-09;T:HOR_KB002_1-049-02:K;45;Taufe 1774, Geburtsjahr lt. Alter ≈1770
+;Tod->Person;HOR_KB005-009-18;T:HOR_KB003-019-01:K;45;Taufe 1793, Geburtsjahr lt. Alter ≈1790
+;Tod->Person;HOR_KB005-009-35;T:HOR_KB003-020-18:K;45;Taufe 1796, Geburtsjahr lt. Alter ≈1794
+;Tod->Person;HOR_KB005-009-38;T:HOR_KB003-021-06:K;45;Taufe 1797, Geburtsjahr lt. Alter ≈1794
+;Tod->Person;HOR_KB005-010-07;T:HOR_KB003-021-02:K;45;Taufe 1797, Geburtsjahr lt. Alter ≈1796
+;Tod->Person;HOR_KB005-010-16;T:HOR_KB003-022-03:K;45;Taufe 1798, Geburtsjahr lt. Alter ≈1796
+;Tod->Person;HOR_KB005-010-16;T:HOR_KB003-022-04:K;45;Taufe 1798, Geburtsjahr lt. Alter ≈1796
+;Tod->Person;HOR_KB005-010-19;T:HOR_KB003-022-15:K;45;Taufe 1799, Geburtsjahr lt. Alter ≈1796
+;Tod->Person;HOR_KB005-011-02;T:HOR_KB003-024-12:K;45;Taufe 1801, Geburtsjahr lt. Alter ≈1798
+;Tod->Person;HOR_KB005-011-06;T:HOR_KB003-023-14:K;45;Taufe 1800, Geburtsjahr lt. Alter ≈1800
+;Tod->Person;HOR_KB005-011-07;T:HOR_KB003-023-02:K;45;Taufe 1799, Geburtsjahr lt. Alter ≈1800
+;Tod->Person;HOR_KB005-011-07;T:HOR_KB003-025-06:K;45;Taufe 1802, Geburtsjahr lt. Alter ≈1800
+;Tod->Person;HOR_KB005-011-13;T:HOR_KB003-025-09:K;45;Taufe 1803, Geburtsjahr lt. Alter ≈1800
+;Tod->Person;HOR_KB005-011-21;T:HOR_KB003-024-15:K;45;"Taufe 1802, Geburtsjahr lt. Alter ≈1802; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB005-011-32;T:HOR_KB003-024-07:K;45;Taufe 1801, Geburtsjahr lt. Alter ≈1802
+;Tod->Person;HOR_KB005-015-07;T:HOR_KB002_1-031-05:K;45;Taufe 1754, Geburtsjahr lt. Alter ≈1752
+;Tod->Person;HOR_KB005-023-03;T:HOR_KB002_1-038-04:K;45;Taufe 1761, Geburtsjahr lt. Alter ≈1762
+;Tod->Person;HOR_KB005-026-02;T:HOR_KB002_1-027-04:K;45;Taufe 1750, Geburtsjahr lt. Alter ≈1751
+;Tod->Person;HOR_KB005-027-03;T:HOR_KB002_1-051-01:K;45;Taufe 1775, Geburtsjahr lt. Alter ≈1776
+;Tod->Person;HOR_KB005-027-04;T:HOR_KB002_1-015-12:K;45;Taufe 1738, Geburtsjahr lt. Alter ≈1735
+;Tod->Person;HOR_KB005-028-06;T:HOR_KB002_1-019-05:K;45;Taufe 1743, Geburtsjahr lt. Alter ≈1744
+;Tod->Person;HOR_KB005-028-07;T:HOR_KB003-007-09:K;45;Taufe 1782, Geburtsjahr lt. Alter ≈1783
+;Tod->Person;HOR_KB005-028-11;T:HOR_KB002_1-030-01:K;45;Taufe 1753, Geburtsjahr lt. Alter ≈1753
+;Tod->Person;HOR_KB005-029-04;T:HOR_KB003-022-08:K;45;Taufe 1799, Geburtsjahr lt. Alter ≈1800
+;Tod->Person;HOR_KB005-029-06;T:HOR_KB003-013-14:K;45;Taufe 1788, Geburtsjahr lt. Alter ≈1789
+;Tod->Person;HOR_KB005-029-07;T:HOR_KB002_1-033-01:K;45;Taufe 1757, Geburtsjahr lt. Alter ≈1756
+;Tod->Person;HOR_KB005-029-09;T:HOR_KB003-033-01:K;45;Taufe 1811, Geburtsjahr lt. Alter ≈1811
+;Tod->Person;HOR_KB005-030-03;T:HOR_KB003-009-13:K;45;Taufe 1785, Geburtsjahr lt. Alter ≈1788
+;Tod->Person;HOR_KB005-030-03;T:HOR_KB003-012-14:K;45;Taufe 1787, Geburtsjahr lt. Alter ≈1788
+;Tod->Person;HOR_KB005-030-07;T:HOR_KB002_1-036-04:K;45;Taufe 1760, Geburtsjahr lt. Alter ≈1763
+;Tod->Person;HOR_KB005-030-11;T:HOR_KB002_1-018-12:K;45;Taufe 1742, Geburtsjahr lt. Alter ≈1743
+;Tod->Person;HOR_KB005-031-02;T:HOR_KB002_1-028-05:K;45;Taufe 1751, Geburtsjahr lt. Alter ≈1750
+;Tod->Person;HOR_KB005-033-05;T:HOR_KB003-035-10:K;45;"Taufe 1814, Geburtsjahr lt. Alter ≈1815; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB005-033-08;T:HOR_KB003-033-15:K;45;Taufe 1812, Geburtsjahr lt. Alter ≈1813
+;Tod->Person;HOR_KB006_3-003-07;T:HOR_KB002_1-048-04:K;45;Taufe 1773, Geburtsjahr lt. Alter ≈1773
+;Tod->Person;HOR_KB006_3-004-12;T:HOR_KB002_1-038-01:K;45;Taufe 1761, Geburtsjahr lt. Alter ≈1761
+;Tod->Person;HOR_KB006_3-005-05;T:HOR_KB002_1-044-08:K;45;Taufe 1769, Geburtsjahr lt. Alter ≈1769
+;Tod->Person;HOR_KB006_3-007-07;T:HOR_KB002_1-032-08:K;45;Taufe 1756, Geburtsjahr lt. Alter ≈1756
+;Tod->Person;HOR_KB006_3-011-01;T:HOR_KB002_1-042-07:K;45;Taufe 1767, Geburtsjahr lt. Alter ≈1767
+;Tod->Person;HOR_KB006_3-011-01;T:HOR_KB002_1-045-09:K;45;Taufe 1770, Geburtsjahr lt. Alter ≈1767
+;Tod->Person;HOR_KB006_3-011-02;T:HOR_KB003-023-04:K;45;"Taufe 1800, Geburtsjahr lt. Alter ≈1800; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB006_3-014-04;T:HOR_KB002_1-052-04:K;45;Taufe 1776, Geburtsjahr lt. Alter ≈1777
+;Tod->Person;HOR_KB006_3-018-05;T:HOR_KB003-006-12:K;45;Taufe 1780, Geburtsjahr lt. Alter ≈1781
+;Tod->Person;HOR_KB006_3-019-07;T:HOR_KB002_1-043-04:K;45;Taufe 1767, Geburtsjahr lt. Alter ≈1768
+;Tod->Person;HOR_KB006_3-025-08;T:HOR_KB002_1-046-06:K;45;Taufe 1771, Geburtsjahr lt. Alter ≈1770
+;Tod->Person;HOR_KB006_3-026-09;T:HOR_KB003-042-06:K;45;Taufe 1819, Geburtsjahr lt. Alter ≈1819
+;Tod->Person;HOR_KB006_3-028-05;T:HOR_KB003-052-06:K;45;Taufe 1827, Geburtsjahr lt. Alter ≈1830
+;Tod->Person;HOR_KB006_3-030-02;T:HOR_KB003-005-07:K;45;Taufe 1779, Geburtsjahr lt. Alter ≈1780
+;Tod->Person;HOR_KB006_3-036-04;T:HOR_KB003-020-15:K;45;Taufe 1796, Geburtsjahr lt. Alter ≈1796
+;Tod->Person;HOR_KB006_3-036-04;T:HOR_KB003-019-01:K;45;Taufe 1793, Geburtsjahr lt. Alter ≈1796
+;Tod->Person;HOR_KB006_3-046-04;T:HOR_KB002_1-054-04:K;45;Taufe 1778, Geburtsjahr lt. Alter ≈1776
+;Tod->Person;HOR_KB006_3-047-03;T:HOR_KB003-014-04:K;45;Taufe 1789, Geburtsjahr lt. Alter ≈1789
+;Tod->Person;HOR_KB008_2-005-05;T:HOR_KB003-029-16:K;45;Taufe 1810, Geburtsjahr lt. Alter ≈1810
+;Tod->Person;HOR_KB008_2-009-03;T:HOR_KB003-017-07:K;45;Taufe 1791, Geburtsjahr lt. Alter ≈1794
+;Tod->Person;HOR_KB008_2-009-03;T:HOR_KB003-018-17:K;45;Taufe 1793, Geburtsjahr lt. Alter ≈1794
+;Tod->Person;HOR_KB008_2-009-03;T:HOR_KB003-020-01:K;45;Taufe 1795, Geburtsjahr lt. Alter ≈1794
+;Tod->Person;HOR_KB008_2-032-05;T:HOR_KB003-029-16:K;45;Taufe 1810, Geburtsjahr lt. Alter ≈1810
+;Tod->Person;HOR_KB008_2-042-06;T:HOR_KB003-045-08:K;45;Taufe 1822, Geburtsjahr lt. Alter ≈1822
+;Tod->Person;HOR_KB008_2-056-03;T:HOR_KB006_1-029-08:K;45;Taufe 1853, Geburtsjahr lt. Alter ≈1854
+;Tod->Person;HOR_KB009_2-003-02;T:HOR_KB007-020-08:K;45;Taufe 1872, Geburtsjahr lt. Alter ≈1873
+;Tod->Person;HOR_KB009_2-003-04;T:HOR_KB006_1-004-08:K;45;Taufe 1834, Geburtsjahr lt. Alter ≈1835
+;Tod->Person;HOR_KB009_2-003-04;T:HOR_KB006_1-008-06:K;45;Taufe 1837, Geburtsjahr lt. Alter ≈1835
+;Tod->Person;HOR_KB009_2-014-03;T:HOR_KB003-053-01:K;45;"Taufe 1828, Geburtsjahr lt. Alter ≈1829; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB009_2-014-03;T:HOR_KB003-055-03:K;45;"Taufe 1829, Geburtsjahr lt. Alter ≈1829; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB009_2-053-01;T:HOR_KB006_1-007-06:K;45;Taufe 1836, Geburtsjahr lt. Alter ≈1834
+;Tod->Person;HOR_KB009_2-053-05;T:HOR_KB007-011-06:K;45;Taufe 1867, Geburtsjahr lt. Alter ≈1868
+;Tod->Person;HOR_KB009_2-061-02;T:HOR_KB003-061-11:K;45;Taufe 1835, Geburtsjahr lt. Alter ≈1835
+;Tod->Person;HOR_KB009_2-061-02;T:HOR_KB003-063-02:K;45;Taufe 1837, Geburtsjahr lt. Alter ≈1835
+;Tod->Person;HOR_KB009_2-065-04;T:HOR_KB006_1-027-02:K;45;Taufe 1851, Geburtsjahr lt. Alter ≈1851
+;Tod->Person;STA_S_1891-030;T:HOR_KB007-052-03:K;40;"Taufe 1891, Geburtsjahr lt. Alter ≈1891; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;STA_S_1915-177;T:HOR_KB003-044-06:K;40;"Taufe 1821, Geburtsjahr lt. Alter ≈1820; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag; als einziger exakt gleiche Vornamen"
+;Tod->Person;STA_S_1915-177;T:HOR_KB003-045-09:K;20;"Taufe 1822, Geburtsjahr lt. Alter ≈1820; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;STA_S_1916-220;T:HOR_KB006_1-007-06:K;40;"Taufe 1836, Geburtsjahr lt. Alter ≈1834; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB008_2-052-01;T:HOR_KB007-057-10:K;40;"Taufe 1893, Geburtsjahr lt. Alter ≈1894; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB008_2-055-06;T:HOR_KB007-070-08:K;40;"Taufe 1900, Geburtsjahr lt. Alter ≈1900; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-002-04;T:HOR_KB007-081-01:K;40;"Taufe 1903, Geburtsjahr lt. Alter ≈1904; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-003-08;T:HOR_KB007-074-06:K;40;"Taufe 1902, Geburtsjahr lt. Alter ≈1902; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-004-07;T:HOR_KB007-080-08:K;40;"Taufe 1903, Geburtsjahr lt. Alter ≈1903; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-005-04;T:HOR_KB007-075-05:K;40;"Taufe 1902, Geburtsjahr lt. Alter ≈1902; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-006-08;T:HOR_KB007-083-07:K;40;"Taufe 1904, Geburtsjahr lt. Alter ≈1904; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-008-03;T:HOR_KB007-072-13:K;40;"Taufe 1901, Geburtsjahr lt. Alter ≈1902; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?; als einziger exakt gleiche Vornamen"
+;Tod->Person;HOR_KB009_2-008-03;T:HOR_KB007-080-07:K;20;"Taufe 1903, Geburtsjahr lt. Alter ≈1902; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-036-04;T:HOR_KB007-078-05:K;40;"Taufe 1903, Geburtsjahr lt. Alter ≈1903; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;STA_S_1875-059;T:HOR_KB003-023-12:K;35;"Taufe 1800, Geburtsjahr lt. Alter ≈1802; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;STA_S_1885-005;T:HOR_KB003-025-17:K;35;"Taufe 1804, Geburtsjahr lt. Alter ≈1801; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?; als einziger alle Vornamen gleich"
+;Tod->Person;STA_S_1885-005;T:HOR_KB003-024-09:K;20;"Taufe 1801, Geburtsjahr lt. Alter ≈1801; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-014-05;T:HOR_KB007-086-02:K;35;"Taufe 1904, Geburtsjahr lt. Alter ≈1905; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;STA_S_1882-033;T:HOR_KB007-032-09:K;20;"Taufe 1879, Geburtsjahr lt. Alter ≈1879; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;STA_S_1887-049;T:HOR_KB003-044-03:K;20;"Taufe 1820, Geburtsjahr lt. Alter ≈1820; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB001_3-011-07;T:HOR_KB001_1-035-11:K;20;"Taufe 1679, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB005-013-05;T:HOR_KB003-023-04:K;20;"Taufe 1800, Geburtsjahr lt. Alter ≈1804; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB005-013-05;T:HOR_KB003-026-07:K;20;"Taufe 1804, Geburtsjahr lt. Alter ≈1804; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB008_2-034-05;T:HOR_KB007-032-09:K;20;"Taufe 1879, Geburtsjahr lt. Alter ≈1880; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB008_2-038-05;T:HOR_KB007-041-18:K;20;"Taufe 1885, Geburtsjahr lt. Alter ≈1885; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB008_2-060-06;T:HOR_KB007-076-07:K;20;"Taufe 1902, Geburtsjahr lt. Alter ≈1902; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-003-09;T:HOR_KB007-078-08:K;20;"Taufe 1903, Geburtsjahr lt. Alter ≈1903; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-004-01;T:HOR_KB007-084-06:K;20;"Taufe 1904, Geburtsjahr lt. Alter ≈1904; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-008-04;T:HOR_KB007-068-13:K;20;"Taufe 1899, Geburtsjahr lt. Alter ≈1900; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-016-01;T:HOR_KB007-039-06:K;20;"Taufe 1883, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-005-07;T:HOR_KB007-067-10:K;15;"Taufe 1899, kein Alter; alle Vornamen / Rufname gleich; Sterbeeintrag nennt andere Eltern?; als einziger alle Vornamen gleich"
+;Tod->Person;HOR_KB009_2-005-07;T:HOR_KB003-040-07:K;0;"Taufe 1818, kein Alter; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB009_2-005-07;T:HOR_KB007-013-02:K;0;"Taufe 1868, kein Alter; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB001_3-008-16;T:HOR_KB001_1-011-08:K;0;"Taufe 1659, kein Alter; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB002_3-008-08;T:HOR_KB002_1-004-07:K;0;"Taufe 1715, kein Alter; Sterbeeintrag nennt andere Eltern?"
+;Tod->Person;HOR_KB005-015-04;T:HOR_KB003-007-09:K;-40;"Taufe 1782, kein Alter; Sterbeeintrag nennt andere Eltern?; Geburtsdatum passt nicht"
+;Heirat->Taufe;HOR_KB001_2-010-01:B;HOR_KB001_1-005-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-011-03:F;HOR_KB001_1-015-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-011-04:F;HOR_KB001_1-007-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-011-08:F;HOR_KB001_1-008-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-011-09:F;HOR_KB001_1-007-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-011-09:F;HOR_KB001_1-016-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-011-09:F;HOR_KB001_1-017-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-011-10:F;HOR_KB001_1-010-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-012-04:B;HOR_KB001_1-004-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-012-05:F;HOR_KB001_1-004-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-012-07:B;HOR_KB001_1-003-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-012-07:F;HOR_KB001_1-009-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-012-10:F;HOR_KB001_1-014-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-012-12:F;HOR_KB001_1-019-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-012-14:F;HOR_KB001_1-015-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-012-15:B;HOR_KB001_1-006-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-012-15:B;HOR_KB001_1-026-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-013-01:B;HOR_KB001_1-012-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-013-04:B;HOR_KB001_1-014-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-013-05:B;HOR_KB001_1-016-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB001_2-013-07:F;HOR_KB001_1-019-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-013-13:F;HOR_KB001_1-023-03;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB001_2-014-03:F;HOR_KB001_1-012-08;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB001_2-014-04:B;HOR_KB001_1-006-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-014-04:B;HOR_KB001_1-026-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-014-07:F;HOR_KB001_1-023-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-014-09:B;HOR_KB001_1-025-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-014-09:F;HOR_KB001_1-022-04;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB001_2-014-11:F;HOR_KB001_1-028-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-014-12:B;HOR_KB001_1-016-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-014-12:B;HOR_KB001_1-022-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-014-12:F;HOR_KB001_1-015-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-015-01:B;HOR_KB001_1-028-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-015-02:F;HOR_KB001_1-031-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-015-02:F;HOR_KB001_1-008-02;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB001_2-015-04:B;HOR_KB001_1-028-01;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB001_2-015-04:F;HOR_KB001_1-032-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB001_2-015-04:F;HOR_KB001_1-037-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB001_2-015-06:F;HOR_KB001_1-036-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-015-07:F;HOR_KB001_1-037-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB001_2-015-08:F;HOR_KB001_1-031-01;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB001_2-015-09:F;HOR_KB001_1-038-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB001_2-015-09:F;HOR_KB001_1-023-03;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB001_2-015-12:F;HOR_KB001_1-035-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB001_2-016-01:F;HOR_KB001_1-036-12;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-016-01:F;HOR_KB001_1-009-01;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB001_2-016-02:F;HOR_KB001_1-038-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB001_2-016-02:F;HOR_KB001_1-036-11;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB001_2-016-04:F;HOR_KB001_1-012-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB001_2-016-06:F;HOR_KB001_1-040-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-016-07:B;HOR_KB001_1-017-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-016-07:B;HOR_KB001_1-028-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-016-07:B;HOR_KB001_1-035-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-016-08:B;HOR_KB001_1-017-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-016-08:B;HOR_KB001_1-028-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-016-08:B;HOR_KB001_1-035-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-016-08:F;HOR_KB001_1-038-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-016-09:B;HOR_KB001_1-028-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-016-10:F;HOR_KB001_1-031-08;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB001_2-016-10:F;HOR_KB001_1-042-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-017-01:B;HOR_KB001_1-036-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB001_2-017-01:B;HOR_KB001_1-042-04;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB001_2-017-02:F;HOR_KB001_1-040-15;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB001_2-017-03:F;HOR_KB001_1-038-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB001_2-017-03:F;HOR_KB001_1-041-11;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB001_2-017-04:F;HOR_KB001_1-037-11;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-002-03:B;HOR_KB001_1-028-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-002-03:F;HOR_KB001_1-036-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-002-03:F;HOR_KB001_1-038-04;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-002-04:B;HOR_KB001_1-040-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-002-04:F;HOR_KB001_1-040-07;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-002-05:F;HOR_KB001_1-043-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-002-06:B;HOR_KB001_1-038-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-003-01:B;HOR_KB001_1-044-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-003-02:B;HOR_KB001_1-038-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-003-03:B;HOR_KB001_1-031-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-003-03:B;HOR_KB001_1-041-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-003-04:B;HOR_KB001_1-042-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-003-04:B;HOR_KB001_1-036-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-003-07:F;HOR_KB001_1-042-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-003-07:F;HOR_KB001_1-045-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-003-08:F;HOR_KB001_1-045-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-004-01:B;HOR_KB001_1-042-04;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-005-01:B;HOR_KB001_1-037-02;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-005-04:B;HOR_KB001_1-038-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-005-04:F;HOR_KB001_1-048-13;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-005-05:F;HOR_KB001_1-038-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-006-04:F;HOR_KB001_1-044-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-006-04:F;HOR_KB001_1-033-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-006-05:B;HOR_KB001_1-040-10;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-006-07:B;HOR_KB001_1-022-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-006-07:B;HOR_KB001_1-048-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-006-07:F;HOR_KB001_1-044-15;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-006-10:B;HOR_KB001_1-025-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-006-10:B;HOR_KB001_1-046-12;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-006-10:B;HOR_KB001_1-055-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-007-01:B;HOR_KB001_1-047-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-007-03:B;HOR_KB001_1-048-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-007-04:F;HOR_KB001_1-047-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich wie bei den Taufen der eigenen Kinder"
+;Heirat->Taufe;HOR_KB002_2-007-06:F;HOR_KB001_1-052-09;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-007-07:F;HOR_KB001_1-038-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-007-07:F;HOR_KB001_1-041-11;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-007-08:B;HOR_KB001_1-048-12;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-007-10:B;HOR_KB001_1-052-12;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-007-11:B;HOR_KB001_1-051-03;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-008-01:F;HOR_KB001_1-046-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-008-02:B;HOR_KB001_1-052-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-008-02:B;HOR_KB001_1-055-05;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-008-05:F;HOR_KB002_1-003-06;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-008-05:F;HOR_KB001_1-046-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-008-09:B;HOR_KB001_1-052-12;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-008-10:F;HOR_KB001_1-045-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-008-11:B;HOR_KB001_1-047-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-008-11:F;HOR_KB002_1-003-04;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-008-12:B;HOR_KB001_1-045-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-008-12:F;HOR_KB001_1-056-06;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-008-12:F;HOR_KB002_1-004-03;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-008-13:B;HOR_KB001_1-038-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-008-13:F;HOR_KB001_1-049-06;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-009-01:F;HOR_KB001_1-053-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-009-02:F;HOR_KB001_1-048-11;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-009-03:B;HOR_KB001_1-051-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-009-04:F;HOR_KB001_1-043-14;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-009-06:B;HOR_KB001_1-054-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-009-06:B;HOR_KB002_1-004-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-009-07:F;HOR_KB002_1-002-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-009-08:F;HOR_KB001_1-051-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-009-09:B;HOR_KB001_1-051-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-009-11:F;HOR_KB001_1-052-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-009-12:F;HOR_KB001_1-052-09;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-010-01:F;HOR_KB001_1-042-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-010-04:F;HOR_KB001_1-051-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-010-03:F;HOR_KB001_1-054-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-010-05:B;HOR_KB001_1-045-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-010-05:F;HOR_KB001_1-051-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-010-05:F;HOR_KB001_1-053-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-010-05:F;HOR_KB002_1-004-07;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-010-07:B;HOR_KB001_1-044-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-010-11:B;HOR_KB002_1-004-09;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-010-11:B;HOR_KB001_1-041-10;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-011-01:B;HOR_KB001_1-053-11;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-011-01:F;HOR_KB002_1-003-11;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-011-04:F;HOR_KB001_1-057-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-011-07:B;HOR_KB001_1-055-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-011-09:F;HOR_KB001_1-042-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-011-09:F;HOR_KB001_1-045-14;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-012-05:F;HOR_KB001_1-051-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-012-05:F;HOR_KB001_1-053-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-012-05:F;HOR_KB002_1-004-07;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-013-02:F;HOR_KB002_1-003-11;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-013-03:F;HOR_KB002_1-003-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-013-03:F;HOR_KB002_1-005-03;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-013-04:F;HOR_KB002_1-006-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-014-01:B;HOR_KB001_1-051-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-014-02:B;HOR_KB002_1-004-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-014-04:F;HOR_KB001_1-040-13;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-014-04:F;HOR_KB001_1-053-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-015-01:B;HOR_KB002_1-011-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-015-02:F;HOR_KB001_1-043-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-015-02:F;HOR_KB001_1-046-13;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-015-05:F;HOR_KB001_1-054-03;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-015-05:F;HOR_KB002_1-009-04;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-015-06:B;HOR_KB002_1-006-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-015-06:F;HOR_KB002_1-009-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-015-08:B;HOR_KB002_1-011-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-015-08:F;HOR_KB002_1-008-10;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-016-03:B;HOR_KB002_1-003-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-016-03:B;HOR_KB002_1-013-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-016-04:B;HOR_KB002_1-003-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-016-04:B;HOR_KB002_1-013-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-016-04:F;HOR_KB002_1-009-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-016-06:B;HOR_KB002_1-011-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-016-07:B;HOR_KB002_1-009-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-017-01:F;HOR_KB002_1-009-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-017-03:F;HOR_KB002_1-002-06;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-017-07:F;HOR_KB002_1-012-07;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-018-01:B;HOR_KB002_1-012-06;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-018-03:B;HOR_KB002_1-011-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-018-04:F;HOR_KB002_1-012-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-018-04:F;HOR_KB002_1-012-10;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-018-05:F;HOR_KB002_1-005-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-019-02:F;HOR_KB002_1-011-11;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-019-03:F;HOR_KB002_1-010-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-019-04:B;HOR_KB002_1-012-08;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-019-05:F;HOR_KB002_1-008-10;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-019-08:B;HOR_KB002_1-010-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-019-08:B;HOR_KB001_1-055-05;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-019-08:F;HOR_KB002_1-018-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-019-09:F;HOR_KB002_1-012-09;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-019-09:F;HOR_KB002_1-012-10;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-020-01:F;HOR_KB002_1-017-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-020-02:F;HOR_KB002_1-013-13;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-020-06:B;HOR_KB002_1-008-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-020-06:B;HOR_KB002_1-004-09;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-020-06:B;HOR_KB002_1-012-11;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-020-09:F;HOR_KB002_1-013-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-021-07:B;HOR_KB002_1-011-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-021-09:B;HOR_KB002_1-013-03;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-021-09:B;HOR_KB002_1-013-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-021-09:B;HOR_KB002_1-018-04;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-022-01:F;HOR_KB002_1-018-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-022-03:F;HOR_KB002_1-015-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-022-03:F;HOR_KB001_1-053-04;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-022-04:B;HOR_KB002_1-015-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-022-04:F;HOR_KB002_1-023-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-022-06:B;HOR_KB002_1-024-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-022-07:B;HOR_KB002_1-018-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-022-08:B;HOR_KB002_1-018-06;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-023-02:B;HOR_KB002_1-011-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-023-03:F;HOR_KB002_1-019-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-023-04:B;HOR_KB002_1-012-13;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-023-04:B;HOR_KB002_1-015-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-023-04:B;HOR_KB002_1-015-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-023-04:F;HOR_KB002_1-023-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-023-06:B;HOR_KB002_1-015-13;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-023-07:B;HOR_KB002_1-021-06;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB002_2-024-01:B;HOR_KB002_1-015-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-024-03:F;HOR_KB002_1-012-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-024-03:F;HOR_KB002_1-012-09;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-024-03:F;HOR_KB002_1-032-04;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-024-06:B;HOR_KB002_1-020-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-024-07:B;HOR_KB002_1-024-05;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-024-10:B;HOR_KB002_1-009-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-025-03:B;HOR_KB002_1-022-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB002_2-025-06:F;HOR_KB002_1-019-05;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-025-07:F;HOR_KB002_1-031-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB002_2-025-07:F;HOR_KB002_1-028-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-026-02:B;HOR_KB002_1-015-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-009-06:B;HOR_KB002_1-033-08;30;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-011-10:B;HOR_KB002_1-019-08;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-011-10:B;HOR_KB002_1-043-09;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-011-10:B;HOR_KB002_1-019-02;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-012-03:F;HOR_KB002_1-047-04;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-012-03:F;HOR_KB002_1-049-07;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-012-03:F;HOR_KB002_1-034-04;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-012-06:F;HOR_KB002_1-048-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-012-10:F;HOR_KB002_1-043-05;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-012-11:F;HOR_KB002_1-029-08;90;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-012-12:F;HOR_KB002_1-049-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB004-013-02:B;HOR_KB002_1-053-06;70;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Heirat nennt andere Eltern; Taufe HOR_KB002_1-024-05 gehört zur gleichzeitigen Ehe 1797 (HOR_KB004-012-08) – anderer Mann/Frau gleichen Namens"
+;Heirat->Taufe;HOR_KB004-013-02:B;HOR_KB002_1-051-01;50;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Heirat nennt andere Eltern; Taufe HOR_KB002_1-024-05 gehört zur gleichzeitigen Ehe 1797 (HOR_KB004-012-08) – anderer Mann/Frau gleichen Namens"
+;Heirat->Taufe;HOR_KB004-013-04:F;HOR_KB002_1-045-01;30;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-013-09:B;HOR_KB002_1-049-06;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-013-10:B;HOR_KB002_1-019-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-013-10:B;HOR_KB002_1-019-08;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-013-10:B;HOR_KB002_1-043-09;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-013-11:F;HOR_KB002_1-024-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB004-013-11:F;HOR_KB003-007-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB004-014-02:B;HOR_KB002_1-046-08;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-014-04:F;HOR_KB002_1-053-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB004-014-04:F;HOR_KB002_1-047-04;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-014-04:F;HOR_KB002_1-049-07;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-014-09:B;HOR_KB002_1-027-03;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-014-11:B;HOR_KB003-009-13;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-014-11:B;HOR_KB003-012-14;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-014-13:F;HOR_KB002_1-024-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB004-014-13:F;HOR_KB003-007-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB004-015-01:B;HOR_KB002_1-046-06;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-015-03:B;HOR_KB002_1-052-09;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB004-015-04:F;HOR_KB002_1-050-03;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB004-015-07:F;HOR_KB002_1-045-01;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-015-07:F;HOR_KB002_1-048-02;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-015-11:F;HOR_KB002_1-024-10;30;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-015-11:F;HOR_KB003-007-04;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-015-13:B;HOR_KB002_1-053-01;30;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Heirat nennt andere Eltern; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB004-015-13:B;HOR_KB003-008-15;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-016-02:F;HOR_KB003-010-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB004-016-06:F;HOR_KB003-019-11;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-016-06:F;HOR_KB003-019-05;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-016-06:F;HOR_KB002_1-043-07;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-016-09:B;HOR_KB003-009-13;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-016-09:B;HOR_KB003-012-14;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-016-09:B;HOR_KB003-018-03;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-017-02:B;HOR_KB003-012-01;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-017-02:B;HOR_KB003-015-09;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-017-02:B;HOR_KB002_1-040-04;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-017-08:B;HOR_KB003-017-13;30;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Heirat nennt andere Eltern; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB004-017-08:B;HOR_KB003-009-05;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-017-08:B;HOR_KB003-011-12;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-020-02:B;HOR_KB003-019-07;90;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-020-02:B;HOR_KB003-017-09;90;"Vorname+Familienname, Alter passt; alle Vornamen gleich wie bei den Taufen der eigenen Kinder; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-020-06:B;HOR_KB003-012-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB004-020-04:F;HOR_KB003-008-07;70;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-020-04:F;HOR_KB003-009-14;70;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB004-021-05:F;HOR_KB003-016-06;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-022-05:F;HOR_KB003-022-12;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB004-022-05:F;HOR_KB003-025-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB004-023-01:F;HOR_KB003-019-05;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-023-01:F;HOR_KB003-019-11;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB006_2-004-01:F;HOR_KB003-033-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB006_2-006-03:B;HOR_KB003-042-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB006_2-006-03:B;HOR_KB003-018-14;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB006_2-006-05:B;HOR_KB003-010-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB006_2-006-05:B;HOR_KB003-044-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB006_2-006-05:B;HOR_KB003-015-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB006_2-007-08:B;HOR_KB003-012-10;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB006_2-009-03:F;HOR_KB003-017-07;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB006_2-009-03:F;HOR_KB003-048-07;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB006_2-009-03:F;HOR_KB006_1-003-03;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB006_2-009-07:B;HOR_KB003-044-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB006_2-009-07:B;HOR_KB003-055-08;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB006_2-009-09:F;HOR_KB003-047-01;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB006_2-014-02:F;HOR_KB003-027-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB006_2-014-04:F;HOR_KB006_1-003-03;40;"Vorname+Familienname, Alter passt; Taufe HOR_KB003-048-07 gehört zur gleichzeitigen Ehe 1851 (HOR_KB006_2-010-06) – anderer Mann/Frau gleichen Namens"
+;Heirat->Taufe;HOR_KB006_2-015-03:F;HOR_KB003-026-15;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB006_2-015-03:F;HOR_KB003-058-09;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB006_2-018-02:F;HOR_KB006_1-012-05;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB006_2-018-02:F;HOR_KB006_1-007-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht; Wiederheirat möglich (Ehepartner der Ehe 1864 vor 1869 gestorben)"
+;Heirat->Taufe;HOR_KB006_2-018-02:F;HOR_KB003-066-06;30;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB006_2-023-02:B;HOR_KB006_1-015-07;-20;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-007-01:F;HOR_KB006_1-032-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-008-01:B;HOR_KB006_1-046-09;40;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-008-05:F;HOR_KB006_1-035-06;0;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Heirat nennt andere Eltern; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-009-01:F;HOR_KB006_1-031-07;0;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Heirat nennt andere Eltern; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-009-04:B;HOR_KB007-003-03;40;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-010-01:B;HOR_KB003-065-08;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB008_1-012-03:B;HOR_KB007-006-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-013-04:B;HOR_KB006_1-025-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-013-04:F;HOR_KB006_1-022-01;40;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-014-03:B;HOR_KB003-072-01;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB008_1-015-07:B;HOR_KB007-019-04;30;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB008_1-016-05:F;HOR_KB007-032-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-017-01:F;HOR_KB007-017-04;30;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB008_1-017-12:B;HOR_KB007-026-03;40;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-020-02:B;HOR_KB006_1-031-05;40;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
+;Heirat->Taufe;HOR_KB008_1-020-07:F;HOR_KB006_1-041-20;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
+;Heirat->Taufe;HOR_KB009_1-003-05:F;HOR_KB007-035-03;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-005-02:F;HOR_KB003-067-08;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-006-04:B;HOR_KB007-033-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-009-04:B;HOR_KB006_1-038-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB009_1-009-04:B;HOR_KB007-038-18;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB009_1-009-04:B;HOR_KB007-048-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB009_1-009-11:F;HOR_KB006_1-031-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB009_1-009-11:F;HOR_KB007-043-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
+;Heirat->Taufe;HOR_KB009_1-011-03:B;HOR_KB007-024-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB009_1-011-03:B;HOR_KB007-034-05;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-012-04:B;HOR_KB007-034-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB009_1-012-04:B;HOR_KB007-024-05;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-015-08:B;HOR_KB007-030-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB009_1-015-08:B;HOR_KB007-029-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-016-02:F;HOR_KB007-047-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB009_1-016-05:F;HOR_KB006_1-028-05;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-016-05:F;HOR_KB007-039-03;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-020-06:B;HOR_KB007-046-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB009_1-020-06:B;HOR_KB007-054-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB009_1-020-06:B;HOR_KB006_1-043-18;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-022-04:F;HOR_KB007-058-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB009_1-022-06:B;HOR_KB007-047-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB009_1-022-07:F;HOR_KB007-033-07;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-022-08:B;HOR_KB007-024-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB009_1-022-08:B;HOR_KB007-034-05;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-023-05:F;HOR_KB007-067-01;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-024-08:F;HOR_KB007-066-12;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+;Heirat->Taufe;HOR_KB009_1-025-04:B;HOR_KB007-012-02;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-025-04:B;HOR_KB007-063-09;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-025-04:F;HOR_KB007-074-12;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB009_1-025-06:F;HOR_KB007-056-10;40;Vorname+Familienname, Alter passt

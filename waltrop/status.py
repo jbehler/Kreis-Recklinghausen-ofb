@@ -5,7 +5,7 @@ Bilder laut scans/<SIG>/index.csv (Bilder selbst müssen dafür nicht geladen se
 Erledigt = Bild in agenten/fortschritt.txt ("<SIG> <Bild> fertig")."""
 import os, sys
 D = os.path.dirname(os.path.abspath(__file__))
-REIHE = ["KB022_1", "KB026", "KB019", "KB016", "KB015_2", "KB011", "KB008"]   # Vorschlag, Reihenfolge mit Jörg abstimmen
+REIHE = ["KB022_1", "KB026", "KB019", "KB016", "KB015_2", "KB011", "KB008"]   # mit Jörg abgestimmt 12/2026
 def bilder(sig):
     fp = f"{D}/scans/{sig}/index.csv"
     if not os.path.exists(fp): return []

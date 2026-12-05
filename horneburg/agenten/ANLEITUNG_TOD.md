@@ -9,7 +9,7 @@ Erst Übersicht des ganzen Bildes ansehen (Format: Doppelseite oder Hochformat m
 
 ## Ausgabeformat (Pipe-getrennt, eine Zeile pro Sterbefall, 18 Felder)
 ID|Bild|KB_Seite|Datum_Quelle|Datum_Tod|Datum_Begraebnis|VN|NN|Geschl|Alter|Stand_Beruf_Ort|Eltern|Ehepartner|Todesursache|Sakramente|Unsicher|Bemerkung|Ausschnitt
-- ID = <SIG>-<Bild dreistellig>-<lfd. Nr. zweistellig>
+- ID = HOR_<SIG>-<Bild dreistellig>-<lfd. Nr. zweistellig>
 - Datum_Tod / Datum_Begraebnis als YYYY-MM-DD (Teildaten YYYY-MM oder YYYY); was nicht genannt ist leer lassen. Wenn nur ein Datum ohne Angabe ob Tod/Begräbnis („sepultus est“ = Begräbnis, „obiit/mortuus“ = Tod), richtig zuordnen.
 - Alter wie angegeben („45 J.“, „3 Wochen“, „infans“, „proles“).
 - Eltern bei Kindern („filius/filia des …“); Ehepartner bei Verheirateten/Verwitweten („uxor/vidua/viduus des …“, „Ehefrau des …“).

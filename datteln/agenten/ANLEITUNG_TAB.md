@@ -22,7 +22,7 @@ NIE raten. Unsicheres mit „?“ direkt am Wort markieren (Schmidt?), ganz Unle
 
 ## Ausgabeformat (Pipe-getrennt, eine Zeile pro Taufe, UTF-8)
 ID|Bild|KB_Seite|Datum_Quelle|Datum_ISO|Kind|Geschl|Vater_VN|Vater_NN|Vater_Ort_Hof|Mutter_VN|Mutter_NN|Pate1|Pate2|Pate3|Unsicher|Bemerkung|Ausschnitt
-- ID = <SIG>-<Bild dreistellig>-<laufende Nr. zweistellig im Bild>, z. B. KB028-005-01
+- ID = DAT_<SIG>-<Bild dreistellig>-<laufende Nr. zweistellig im Bild>, z. B. DAT_KB028-005-01
 - KB_Seite: gedruckte/geschriebene Seitenzahl oben links (linke Seite), z. B. 5
 - Datum_Quelle = Taufdatum wie geschrieben (z. B. „16. März“, „24. —“); Datum_ISO = Taufdatum (Jahr aus dem Kopf, Monat ggf. von oben übernehmen)
 - Geschl m/w aus dem Vornamen (bei Zweifel ? und Unsicher „Geschl“)
@@ -32,8 +32,8 @@ ID|Bild|KB_Seite|Datum_Quelle|Datum_ISO|Kind|Geschl|Vater_VN|Vater_NN|Vater_Ort_
 - Ausschnitt (18. Feld, PFLICHT): „x0 y0 x1 y1“ als Anteile des GANZEN Bildes (0–1, zwei Nachkommastellen); bei diesen Tabellen x 0.00–1.00 und nur den y-Bereich der Zeile, lieber großzügig (±0.02).
 - Unsicher: kommagetrennt, z. B. „Vater_NN, Pate2, Monat“
 Beispielzeilen (KB028, geprüft):
-KB028-005-03|5|5|26. —|1878-03-26|Wilhelm|m|Wilhelm|Groß Heitfeld|Datteln|Gertrud|Spickerbaum|Stephan Spickerbaum|Dina Remmelmann?||Pate2|Nr. 27/1878; geb. 23.3.1878 6 Uhr Abends; ehelich; Vater Postillion; Taufender Jansen Pfr. (—)|0.00 0.31 1.00 0.36
-KB028-005-04|5|5|31. —|1878-03-31|Hermann|m|Wilhelm|Lettmann|Meckinghoven|Louise|Schulte Meckinghoven|Hermann Lettmann|Anna Maria Cordt||Vater_Stand|Nr. 28/1878; geb. 27.3.1878 11 Uhr Abends; ehelich; Vater Bergmann?; Taufender Jansen Pfr. (—)|0.00 0.37 1.00 0.42
+DAT_KB028-005-03|5|5|26. —|1878-03-26|Wilhelm|m|Wilhelm|Groß Heitfeld|Datteln|Gertrud|Spickerbaum|Stephan Spickerbaum|Dina Remmelmann?||Pate2|Nr. 27/1878; geb. 23.3.1878 6 Uhr Abends; ehelich; Vater Postillion; Taufender Jansen Pfr. (—)|0.00 0.31 1.00 0.36
+DAT_KB028-005-04|5|5|31. —|1878-03-31|Hermann|m|Wilhelm|Lettmann|Meckinghoven|Louise|Schulte Meckinghoven|Hermann Lettmann|Anna Maria Cordt||Vater_Stand|Nr. 28/1878; geb. 27.3.1878 11 Uhr Abends; ehelich; Vater Bergmann?; Taufender Jansen Pfr. (—)|0.00 0.37 1.00 0.42
 Taufender in KB028 meist „Jansen Pfr.“ (Pfarrer Anton Jansen). Ende jedes Jahrgangs: Abschlussvermerk („Außerdem noch … todtgeboren …“, Unterschrift) → sonstiges. Aufgelegte Zettel (Bild doppelt fotografiert mit Zettel): Zettelinhalt nur in sonstiges, Taufen nicht doppelt erfassen.
 
 Häufiger Stand, der wie „Maler“ aussieht (Kurrent-W mit hohem Anfangsbogen): einheitlich „Weber?“ schreiben und in Unsicher „Vater_Stand“ – wird später gesammelt geprüft. Ebenso das häufige Wort, das wie „Höfner“ oder „Kötter“ aussieht: einheitlich „Höfner?“.
