@@ -75,6 +75,7 @@ Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Pr
 - Bekannte Leseunsicherheiten Datteln: Stand „Weber?“ (evtl. Maler) und „Höfner?“ (evtl. Kötter) einheitlich markiert, später gesammelt prüfen; Namensvarianten (Pflips/Philips, Joemann/Jömann, S/L/T-Anfangsbuchstaben).
 - Waltrop St. Peter (Dez. 2026 angelegt): Bildlisten aller Bücher, Anleitungsentwurf für KB022_1 (Taufen 1855–1874). ID-Schema `WAL_…`, Reihenfolge KB022_1, KB026, dann rückwärts (mit Jörg abgestimmt). Nur Bildliste laden: `NUR_INDEX=1 PFARREI=waltrop-st-peter python3 horneburg/matricula_dl.py <Buch> waltrop/scans`.
 - Test lokaler Modelle (Open WebUI, „Inkling 2 Mini“) für Kurrent-Rohlesung läuft separat; Referenz: 30 geprüfte Zeilen aus KB028.
+- Modelltest (Dez. 2026): `modelltest/` – Prompt für ChatGPT u. a. (`PROMPT_CHATGPT.md`), 10 Testbilder 1651–1885 mit 102 Referenz-Taufen (`testbilder.csv`), Antworten unter `antworten/<modell>/`, Aufwand in `protokoll.csv`, Auswertung `python3 modelltest/vergleich.py <modell>`.
 
 ## Hinweise für Modelle mit wenig Kontext
 - Arbeite immer nur an einem Paket. Lies `fortschritt.txt`, nicht alle Rohdateien.
