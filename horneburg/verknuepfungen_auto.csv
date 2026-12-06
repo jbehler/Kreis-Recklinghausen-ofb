@@ -2174,7 +2174,6 @@
 ;Tod->Person;HOR_KB002_3-017-09;T:HOR_KB002_1-022-02:K;"Taufe 1746, Geburtsjahr lt. Alter ≈1746; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB002_3-018-10;T:HOR_KB002_1-024-03:K;"Taufe 1747, Geburtsjahr lt. Alter ≈1748; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB002_3-019-02;T:HOR_KB002_1-025-04:K;"Taufe 1748, Geburtsjahr lt. Alter ≈1748; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;HOR_KB002_3-019-07;T:HOR_KB002_1-025-02:K;"Taufe 1748, Geburtsjahr lt. Alter ≈1748; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB002_3-019-10;T:HOR_KB002_1-025-03:K;"Taufe 1748, Geburtsjahr lt. Alter ≈1748; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;HOR_KB002_3-021-11;T:HOR_KB002_1-031-02:K;"Taufe 1754, Geburtsjahr lt. Alter ≈1754; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB002_3-023-03;T:HOR_KB002_1-033-07:K;"Taufe 1757, Geburtsjahr lt. Alter ≈1756; Eltern passen; Mutter-Familienname passt"
@@ -3010,3 +3009,4 @@
 ;Tod->Person;STA_S_1923-092;T:HOR_KB006_1-027-02:K;"Taufe 1851, Geburtsjahr lt. Alter ≈1851; einziger Kandidat ohne Sterbeeintrag; Beruf wie bei eigener Heirat (gastwirt)"
 ;Tod->Person;HOR_KB006_3-029-07;T:HOR_KB003-030-06:K;"Taufe 1810, Geburtsjahr lt. Alter ≈1810; einziger Kandidat ohne Sterbeeintrag; Beruf wie bei eigener Heirat (schuhmacher)"
 ;Tod->Person;HOR_KB009_2-047-02;T:HOR_KB006_1-010-07:K;"Taufe 1839, Geburtsjahr lt. Alter ≈1839; einziger Kandidat ohne Sterbeeintrag; Beruf wie bei eigener Heirat (lohgerber)"
+N;Tod->Person;HOR_KB002_3-019-07;T:HOR_KB002_1-025-02:K;abgelehnt

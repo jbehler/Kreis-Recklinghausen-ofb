@@ -487,9 +487,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB002_2-025-07:F;HOR_KB002_1-028-01;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-026-02:B;HOR_KB002_1-015-01;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB004-009-06:B;HOR_KB002_1-033-08;30;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Heirat nennt andere Eltern"
-;Heirat->Taufe;HOR_KB004-011-10:B;HOR_KB002_1-019-08;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;HOR_KB004-011-10:B;HOR_KB002_1-043-09;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
-;Heirat->Taufe;HOR_KB004-011-10:B;HOR_KB002_1-019-02;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-012-03:F;HOR_KB002_1-047-04;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-012-03:F;HOR_KB002_1-049-07;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-012-03:F;HOR_KB002_1-034-04;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
@@ -503,7 +500,7 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB004-013-09:B;HOR_KB002_1-049-06;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB004-013-10:B;HOR_KB002_1-019-02;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB004-013-10:B;HOR_KB002_1-019-08;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;HOR_KB004-013-10:B;HOR_KB002_1-043-09;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB004-013-10:B;HOR_KB002_1-025-02;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB004-013-11:F;HOR_KB002_1-024-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB004-013-11:F;HOR_KB003-007-04;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB004-014-02:B;HOR_KB002_1-046-08;40;Vorname+Familienname, Alter passt
