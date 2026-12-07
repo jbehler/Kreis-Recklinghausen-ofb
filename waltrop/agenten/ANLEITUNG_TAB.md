@@ -8,15 +8,18 @@ Dateiname: waltrop/scans/<SIG>/<SIG>_<NNN>_<Label>.jpg (NNN = Bildnummer = ?pg=N
 Grundlage ist die Datteln-Anleitung (datteln/agenten/ANLEITUNG_TAB.md): Ausschnitte, „nie raten“, Fragezeichen, sonstiges-Datei, Schreiben nach jedem Bild und fortschritt.txt gelten genauso. Hier nur die Abweichungen.
 
 ## KB022_1 Taufen 1855–1874 (Matricula: „Mischbuch“)
-Bisher nur Bild 52 (1861), 62 (Aug./Sept. 1862) und 64 (Dez. 1862) angesehen:
-- Vordruck „Geborne und Getaufte im Jahre …“ über beide Seiten, ca. 15 Zeilen je Doppelseite, Seitenzahl oben links (Bild 62 = S. 109, Bild 64 = S. 113).
-- links: Nr. | Tauf-Name | Tag und Stunde der Geburt (Buchstaben und Ziffern) | ehelich/unehelich | Vor- und Zuname des Vaters, Stand darunter
-- rechts: Mutter (Vor- und Zuname) | Wohnort der Eltern | Tag der Taufe und Name des Pfarrers | Taufpaten
-- Laufende Nummer je Jahr (1862: Nr. 85–99 auf Bild 62). Nottaufen/Totgeburten ohne Namen (sinngemäß „ein nach der Nottaufe gestorbenes Mädchen“, ohne Taufdatum, Schrägstrich) → sonstiges mit „Nr. x/Jahr“, für die Lückenprüfung mitzählen.
-- Sterbevermerke unter dem Taufnamen („+ 9.10.32“) → Bemerkung.
-- Taufende 1861/62 (Lesung noch nicht geprüft): Genderich? Capellan, Lorenz Pfarrer, Drecker vic. B.M.V.
-- Wohnorte (erste Lesung, ungeprüft): Waltrop, Lippe, Holthausen?, Brockenscheidt?, Oberwiese?, Leveringhausen?, Elmenhorst – vor Beginn an einigen Bildern prüfen.
-- „Mischbuch“: vor Beginn das ganze Buch durchblättern (Übersicht der Teile, Heiraten/Sterbefälle darin?) und hier ergänzen.
+Durchsicht (Bild 1, 20, 40, 60, 80, 100, 120, 140, 148 sowie index.csv):
+- **Teile / Bildbereiche (148 Bilder):**
+  - Bild 1 (`T_000`): Innendeckel / Archivzettel (Diözesanarchivar 4.11.71): „Dieses Kirchenbuch nr. 22 von 282 + 4 Seiten enthält Taufen 1855–1874, Trauungen 1881–1883 in Rhade“. Die 4 Seiten Trauungen liegen bei Matricula separat als `KB022_2`, das Taufregister separat als `KB022_1_RT`.
+  - Bilder 2–148 (`T_001`–`T_281`, Seiten 1–282): **ausschließlich Taufen 1855–1874**, keine Heiraten, Sterbefälle oder Register im Buch `KB022_1`. Enthält 6 Einschub-/Zusatzbilder (`T_011a` Bild 8, `T_025a` Bild 16, `T_039a` Bild 24, `T_039b` Bild 25, `T_053a` Bild 33, `T_069a` Bild 42).
+  - Bild 148 (S. 281–282): endet mit 1874 Nr. 82 (3. Okt. 1874) und Abschlussvermerk Pfarrer Lorenz vom 8. Okt. 1874 zur Einführung der Zivilstandsregister.
+- **Spaltenköpfe** (Vordruck „Geborne und Getaufte im Jahre …“ über beide Seiten, ca. 15 Zeilen je Doppelseite, Seitenzahl oben links):
+  - links: `Nro` | `Tauf-Name des Kindes.` | `Tag und Stunde der Geburt in Buchstaben und Ziffern.` | `Ob es ehelich oder unehelich.` | `Vor- und Zunamen des Vaters auch Stand desselben.`
+  - rechts: `Vor- und Zunamen der Mutter.` | `Wohnort der Eltern.` | `Tag der Taufe und Name des Pfarrers, der es getauft.` | `Namen der Taufpathen.`
+- Laufende Nummer je Jahr. Nottaufen/Totgeburten ohne Namen (sinngemäß „ein nach der Nottaufe gestorbenes Knäbchen/Mädchen“, „ein todtgebornes Mädchen“, ohne Taufdatum, Schrägstrich) → sonstiges mit „Nr. x/Jahr“, für die Lückenprüfung mitzählen.
+- Randvermerke unter dem Taufnamen (Sterbevermerke wie „+ 9.10.32“, Heiratsvermerke wie „Getr. …“, Legitimationsvermerke) → vollständig in Bemerkung.
+- **Taufende (gesichert):** `Lorenz Pfarrer` / `Pfarrer Lorenz`, `Genderich Capellan` / `Caplan`, `Drecker vicar. B.M.V.` / `vic. B.M.V.` / `Vicar Drecker`, `Dorfmüller cooperator` (ab ca. 1868), `Caplan Koch` (1868).
+- **Wohnorte (gesichert):** `Waltrop`, `bey Waltrop`, `Oberwiese`, `Leveringhausen`, `Holthausen`, `Brockenscheid`, `Elmenhorst`, `Lippe` (teils mit Zusätzen wie `Brambauer` oder Kirchspiel-/Ortszusätzen; stets quellengetreu erfassen).
 
 ## Ausgabeformat
 Wie Datteln (Pipe-getrennt, 18 Felder):
