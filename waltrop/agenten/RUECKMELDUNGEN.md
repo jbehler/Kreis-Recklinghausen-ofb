@@ -41,6 +41,11 @@ Catharina Lechtenfeld steht dort nur stellvertretend („pro“), das war richti
 
 Weitere Entscheidungen von Jörg zu Paket 3: **Stöve** (nicht Stöne, Nr. 43), **Bramsel** (nicht Bramfel, Nr. 69),
 **Elfers** (Nr. 74). Nr. 37/1856 ist nicht Linke (das Zeichen ist F oder T), jetzt `Finke?`.
+Außerdem: Poth (nicht Tolte?), Hüppe (nicht Küppe), Schröder, Schevenerdel (nicht Scherenerde?), Nottbeck (nicht Nöllbeck?),
+Mohne?, Rauxel? (nicht Raudel?), Nierhauve (nicht Nierhaue?), Paßmann (nicht Pasemann), Leppelmann (nicht Seppelmann?),
+Kostedde (nicht Hofstedde), Boelhauve, Tiemann, Mußhof, Hötting (nicht Wölting?), auf Hundstein; Nr. 54/1856 geboren am
+21.6. (nicht 25.6.), Nr. 83/1856 Maykötter. Vor „Castrop“ steht dasselbe ungeklärte Wort wie vor „Lünen“: `? Castrop`.
+Diese Namen kommen in späteren Paketen wieder vor; dort bitte dieselbe Lesung verwenden.
 
 ## Paket KB022_1 Bilder 6–10 (1855 Nr. 61–89, 1856 Nr. 1–30), geprüft am 7.12.2026
 
