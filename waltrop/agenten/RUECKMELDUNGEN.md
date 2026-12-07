@@ -3,6 +3,52 @@
 Lies diese Datei **vor jedem neuen Paket**. Hier steht, was Jörg und Claude an den bisherigen Paketen geprüft
 und korrigiert haben, und was daraus für die weitere Erfassung folgt. Neueste Rückmeldung oben.
 
+## Paket KB022_1 Bilder 11–15 (1856 Nr. 31–99), teilweise geprüft am 7.12.2026
+
+Dieses Paket haben Claude und Gemini unabhängig ein zweites und drittes Mal gelesen. Alle Abweichungen stehen in
+`waltrop/agenten/vergleich_011-015.md`. Entschieden hat Jörg bisher die 17 Felder, die alle drei Modelle
+verschieden gelesen haben; die übrigen Abweichungen (zwei Lesungen gegen eine) sind noch offen.
+
+**Korrekturen von Jörg (in den Daten schon geändert):**
+
+| Was | ChatGPT | richtig | Was daraus folgt |
+|---|---|---|---|
+| Nr. 39/1856 Mutter und Patin | Oepmann? | **Oeßmann** | Das ß ist hier als langes s mit angehängtem z geschrieben (ſʒ). Es sieht aus wie p, f oder ff. |
+| Nr. 42/1856 Patin | Gerfe? | **Gerse** | |
+| Nr. 49/1856 Mutter | Lintrop? | **Suntrop** | Anfangsbuchstabe S, nicht L. |
+| Nr. 59/1856 Patin | Ruschehof? | **Mußhof** | |
+| Nr. 77/1856 Mutter | Hollia | **Mollia** | Ohne `?` erfasst. Großes M und H sind in dieser Hand leicht zu verwechseln. |
+| Nr. 52 und 55/1856 Paten | Tork? | **Fork?** | Eher F, aber nicht sicher; das `?` bleibt. |
+| Nr. 60/1856 Vater | Bröß genannt Jinkhof? | **Bröß genannt ?** | Der Name steht im Falz und ist abgeschnitten. |
+| Nr. 81/1856 Mutter | Haverkamp? | **Auverkamp?** | Der Anfang steht im Falz. |
+| Nr. 82/1856 Mutter | Fortmann? gen. Brüggemann | **?ortmann gen. Brüggemann** | Der erste Buchstabe ist nicht lesbar. |
+| Nr. 84/1856 Pate | Schminghof? | **Schmünghoff** | |
+| Nr. 92/1856 Vater | Schulte (Bockum?) | **Schulte (Bo…)** | Der Zusatz läuft in den Falz. |
+| Nr. 97/1856 Patin | Henning conj. Eßing? | **Henning cond Ößing** | |
+
+Bestätigt: „Ludwig (Rüttger)“ bei Nr. 73/1856 und „Elisab. Bergmann nupta Sträterhof“ als Patin bei Nr. 51/1856.
+Catharina Lechtenfeld steht dort nur stellvertretend („pro“), das war richtig erfasst.
+
+**Für die nächsten Pakete:**
+- **Text im Falz** (an der Bindung) nicht ergänzen. Was abgeschnitten ist, wird mit `…` oder `?` geschrieben,
+  z. B. `Schulte (Bo…)`, nicht `Schulte (Bockum?)`. Auch ein Name mit `?` ist ein Vorschlag, den es im Bild nicht gibt.
+- **ß als ſʒ:** Ein langes s mit Unterlänge, an das ein z mit Schleife anschließt, ist ein ß.
+- Großbuchstaben M/H und S/L weiterhin besonders prüfen.
+- **F und T:** Diese Hand schreibt großes F und T mit demselben Zeichen (vgl. Francisca, Franz und Florentine mit
+  Tellermann?, Tillmeier?, Fork?, Trottenberg?). Ein sicheres einzelnes T gibt es zum Vergleich nicht; „Th“ sieht anders aus.
+  Familiennamen mit diesem Anfangsbuchstaben bekommen deshalb immer ein `?`, außer Jörg hat den Namen bestätigt
+  (z. B. Tigges). In die Bemerkung: „Anfangsbuchstabe F oder T“.
+
+Weitere Entscheidungen von Jörg zu Paket 3: **Stöve** (nicht Stöne, Nr. 43), **Bramsel** (nicht Bramfel, Nr. 69),
+**Elfers** (Nr. 74). Nr. 37/1856 ist nicht Linke (das Zeichen ist F oder T), jetzt `Finke?`.
+Außerdem: Poth (nicht Tolte?), Hüppe (nicht Küppe), Schröder, Schevenerdel (nicht Scherenerde?), Nottbeck (nicht Nöllbeck?),
+Mohne?, Rauxel? (nicht Raudel?), Nierhauve (nicht Nierhaue?), Paßmann (nicht Pasemann), Leppelmann (nicht Seppelmann?),
+Kostedde (nicht Hofstedde), Boelhauve, Tiemann, Mußhof, Hötting (nicht Wölting?), auf Hundstein; Nr. 54/1856 geboren am
+21.6. (nicht 25.6.), Nr. 83/1856 Maykötter. Vor „Castrop“ steht dasselbe ungeklärte Wort wie vor „Lünen“: `? Castrop`.
+Diese Namen kommen in späteren Paketen wieder vor; dort bitte dieselbe Lesung verwenden.
+In den Paketen 16–65 sind Bramfel → **Bramsel** und Scherenerdel? → **Schevenerdel** schon angeglichen (31 Einträge).
+Nr. 31/1856 Vater: „Bröß gen.? Hüfner? Beßelmann“. Das Wort vor Lünen/Castrop bleibt `?`.
+
 ## Paket KB022_1 Bilder 6–10 (1855 Nr. 61–89, 1856 Nr. 1–30), geprüft am 7.12.2026
 
 Dieses Paket hat Claude unabhängig ein zweites Mal gelesen. Die Abweichungen beider Lesungen stehen mit Jörgs

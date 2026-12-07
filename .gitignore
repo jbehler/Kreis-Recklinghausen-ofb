@@ -12,3 +12,6 @@ __pycache__/
 *.bak
 .env
 *token*
+
+# Website: wird von website/bauen.py erzeugt (GitHub Actions), nicht einchecken
+website/_site/

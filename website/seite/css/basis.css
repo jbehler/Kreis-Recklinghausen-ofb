@@ -1,0 +1,76 @@
+/* Grundlage für die OFB-Seite: Farben, Abstände, Schriften.
+   Die Variablennamen stammen aus dem früheren Claude-Artefakt; die Seite verwendet sie weiter. */
+:root {
+  color-scheme: light dark;
+  --font-anthropic-serif: Georgia, "Times New Roman", serif;
+  --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --cds-font-size-title: 2rem;
+  --cds-font-size-heading: 1.2rem;
+  --cds-font-size-body: 1rem;
+  --cds-font-size-caption: 0.8125rem;
+  --cds-font-weight-medium: 600;
+  --cds-gap-sm: 6px;
+  --cds-gap-md: 12px;
+  --cds-gap-xl: 24px;
+  --cds-pad-sm: 4px;
+  --cds-pad-md: 8px;
+  --cds-pad-lg: 20px;
+  --cds-radius: 8px;
+
+  --color-bg: #faf9f5;
+  --color-panel: #ffffff;
+  --color-fg: #1f1e1d;
+  --color-fg-muted: #5e5d59;
+  --color-border-line: #e3e1d9;
+  --color-bad: #b3261e;
+  --cds-text-secondary: #5e5d59;
+  --cds-border: #d6d3c9;
+  --cds-surface-popover: #ffffff;
+  --cds-shadow-popover: 0 4px 16px rgba(0, 0, 0, .12);
+  --cds-chart-axis: #b9b6ac;
+  --cds-chart-grid: #ecebe5;
+  --cds-chart-reference: #8a877d;
+  --cds-chart-muted: #c9c6bc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1f1e1d;
+    --color-panel: #2a2927;
+    --color-fg: #f0eee6;
+    --color-fg-muted: #b5b2a8;
+    --color-border-line: #403e3a;
+    --color-bad: #f2b8b5;
+    --cds-text-secondary: #b5b2a8;
+    --cds-border: #4a4844;
+    --cds-surface-popover: #33322f;
+    --cds-shadow-popover: 0 4px 16px rgba(0, 0, 0, .5);
+    --cds-chart-axis: #6b6963;
+    --cds-chart-grid: #383733;
+    --cds-chart-reference: #9a978d;
+    --cds-chart-muted: #55534e;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-anthropic-sans);
+  font-size: var(--cds-font-size-body);
+  line-height: 1.5;
+}
+#dash-root { max-width: 1200px; margin: 0 auto; padding: 24px 16px 48px; }
+a { color: inherit; }
+.dash-select {
+  font: inherit;
+  font-size: var(--cds-font-size-caption);
+  color: var(--color-fg);
+  background-color: var(--color-panel);
+  border: 1px solid var(--color-border-line);
+  border-radius: var(--cds-radius);
+  padding: 5px 8px;
+}
+.dash-skeleton { color: var(--color-fg-muted); }
+.ofb-fuss { margin-top: 32px; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); max-width: 60em; }
+details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+[hidden] { display: none !important; }
