@@ -86,23 +86,23 @@ Matricula: Bild 11 https://data.matricula-online.eu/de/deutschland/muenster/walt
 
 | ID | Nr. | Feld | ChatGPT | Claude | Gemini | Jörg |
 |---|---|---|---|---|---|---|
-| WAL_KB022_1-011-09 | Nr. 39/1856 | Mutter_NN | Oepmann? | Oesmann? | Oeßmann? | |
-| WAL_KB022_1-011-09 | Nr. 39/1856 | Pate2 | Bernardina Oepmann? | Bernardina Oesmann? | Bernardina Oeßmann? | |
-| WAL_KB022_1-011-12 | Nr. 42/1856 | Pate2 | Gertrud Gerfe? | Gertrud Gerße? | Gertrud Gerse? | |
-| WAL_KB022_1-012-04 | Nr. 49/1856 | Mutter_NN | Lintrop? | Suntrop | Süntrop? | |
-| WAL_KB022_1-012-07 | Nr. 52/1856 | Pate1 | Henrich Tork? | Henrich Fork? | Henrich Gork? | |
-| WAL_KB022_1-012-10 | Nr. 55/1856 | Pate2 | Bernardina Tork? | Bernardina Fork? | Bernardina Gork? | |
-| WAL_KB022_1-012-14 | Nr. 59/1856 | Pate2 | Josephina Ruschehof? | Josephina Mußhof? | Josephina Nußhof? | |
-| WAL_KB022_1-012-15 | Nr. 60/1856 | Vater_NN | Bröß genannt Jinkhof? | Bröß genannt Finkhof? | Bröß? genannt Tirkhof? | |
-| WAL_KB022_1-013-11 | Nr. 71/1856 | Pate2 | Elisabeth Ofsmann? | Elisabeth Olsmann? | Elisabeth Offmann? | |
-| WAL_KB022_1-013-13 | Nr. 73/1856 | Vater_VN | Ludwig (Rüttger) | Ludwig | Ludwig (Röttger?) | |
-| WAL_KB022_1-014-02 | Nr. 77/1856 | Mutter_NN | Hollia | Mollia | Nollia? | |
-| WAL_KB022_1-014-02 | Nr. 77/1856 | Pate1 | Henrich Hollia | Henrich Mollia | Henrich Nollia? | |
-| WAL_KB022_1-014-06 | Nr. 81/1856 | Mutter_NN | Haverkamp? | Averkamp | Auverkamp? | |
-| WAL_KB022_1-014-07 | Nr. 82/1856 | Mutter_NN | Fortmann? gen. Brüggemann | Dortmann gen. Brüggemann | Kortmann? gen. Brüggemann | |
-| WAL_KB022_1-014-09 | Nr. 84/1856 | Pate1 | Hermann Münnich gen. Schminghof? | Hermann Münnich gen. Schmüinghof? | Hermann Münnich? gen. Schmiinghof? | |
-| WAL_KB022_1-015-02 | Nr. 92/1856 | Vater_NN | Schulte (Bockum?) | Schulte (Bo…) | Schulte (Behmer?) | |
-| WAL_KB022_1-015-07 | Nr. 97/1856 | Pate2 | Bernardina Henning conj. Eßing? | Bernardina Henning cond.? Össing? | Bernardina Henning conj.? Ößing? | |
+| WAL_KB022_1-011-09 | Nr. 39/1856 | Mutter_NN | Oepmann? | Oesmann? | Oeßmann? | **Oeßmann** (ß als ſʒ) |
+| WAL_KB022_1-011-09 | Nr. 39/1856 | Pate2 | Bernardina Oepmann? | Bernardina Oesmann? | Bernardina Oeßmann? | **Oeßmann** |
+| WAL_KB022_1-011-12 | Nr. 42/1856 | Pate2 | Gertrud Gerfe? | Gertrud Gerße? | Gertrud Gerse? | **Gerse** |
+| WAL_KB022_1-012-04 | Nr. 49/1856 | Mutter_NN | Lintrop? | Suntrop | Süntrop? | **Suntrop** (Claude) |
+| WAL_KB022_1-012-07 | Nr. 52/1856 | Pate1 | Henrich Tork? | Henrich Fork? | Henrich Gork? | Fork? (eher F, unsicher) |
+| WAL_KB022_1-012-10 | Nr. 55/1856 | Pate2 | Bernardina Tork? | Bernardina Fork? | Bernardina Gork? | Fork? (eher F, unsicher) |
+| WAL_KB022_1-012-14 | Nr. 59/1856 | Pate2 | Josephina Ruschehof? | Josephina Mußhof? | Josephina Nußhof? | **Mußhof** (Claude) |
+| WAL_KB022_1-012-15 | Nr. 60/1856 | Vater_NN | Bröß genannt Jinkhof? | Bröß genannt Finkhof? | Bröß? genannt Tirkhof? | Bröß genannt ? (abgeschnitten) |
+| WAL_KB022_1-013-11 | Nr. 71/1856 | Pate2 | Elisabeth Ofsmann? | Elisabeth Olsmann? | Elisabeth Offmann? | Olfmann? (unsicher) |
+| WAL_KB022_1-013-13 | Nr. 73/1856 | Vater_VN | Ludwig (Rüttger) | Ludwig | Ludwig (Röttger?) | **Ludwig (Rüttger)** (ChatGPT) |
+| WAL_KB022_1-014-02 | Nr. 77/1856 | Mutter_NN | Hollia | Mollia | Nollia? | **Mollia** (Claude) |
+| WAL_KB022_1-014-02 | Nr. 77/1856 | Pate1 | Henrich Hollia | Henrich Mollia | Henrich Nollia? | Nollia?, wahrscheinlich wie Mutter Mollia |
+| WAL_KB022_1-014-06 | Nr. 81/1856 | Mutter_NN | Haverkamp? | Averkamp | Auverkamp? | Auverkamp? (abgeschnitten) |
+| WAL_KB022_1-014-07 | Nr. 82/1856 | Mutter_NN | Fortmann? gen. Brüggemann | Dortmann gen. Brüggemann | Kortmann? gen. Brüggemann | ?ortmann (1. Buchstabe unklar) |
+| WAL_KB022_1-014-09 | Nr. 84/1856 | Pate1 | Hermann Münnich gen. Schminghof? | Hermann Münnich gen. Schmüinghof? | Hermann Münnich? gen. Schmiinghof? | **Schmünghoff** (ungewöhnlich geschrieben) |
+| WAL_KB022_1-015-02 | Nr. 92/1856 | Vater_NN | Schulte (Bockum?) | Schulte (Bo…) | Schulte (Behmer?) | Schulte (Bo…) (abgeschnitten) |
+| WAL_KB022_1-015-07 | Nr. 97/1856 | Pate2 | Bernardina Henning conj. Eßing? | Bernardina Henning cond.? Össing? | Bernardina Henning conj.? Ößing? | **Henning cond Ößing** |
 
 Die folgenden Abschnitte vergleichen nur ChatGPT und Claude.
 
@@ -110,40 +110,40 @@ Die folgenden Abschnitte vergleichen nur ChatGPT und Claude.
 
 | ID | Nr. | Feld | ChatGPT | Claude | Jörg |
 |---|---|---|---|---|---|
-| WAL_KB022_1-011-01 | Nr. 31/1856 | Mutter_NN | Beßelmann | Besselmann | |
-| WAL_KB022_1-011-04 | Nr. 34/1856 | Vater_Ort_Hof | Elmenhorst, ? Lünen | Elmenhorst ? Lünen | |
-| WAL_KB022_1-012-11 | Nr. 56/1856 | Kind | Friedericus Wilhelmus | Fridericus Wilhelmus | |
-| WAL_KB022_1-013-11 | Nr. 71/1856 | Vater_Ort_Hof | Elmenhorst, ? Lünen | Elmenhorst ? Lünen | |
-| WAL_KB022_1-013-12 | Nr. 72/1856 | Pate2 | Josephina Beßelmann | Josephina Besselmann | |
-| WAL_KB022_1-014-07 | Nr. 82/1856 | Vater_Ort_Hof | Brockenscheid, ? Lünen | Brockenscheid ? Lünen | |
-| WAL_KB022_1-014-09 | Nr. 84/1856 | Pate2 | Catharina Meßingfeld? gen. Althof | Catharina Messingfeld? gen. Althof | |
-| WAL_KB022_1-014-13 | Nr. 88/1856 | Vater_Ort_Hof | Brockenscheid, ? Castrop | Brockenscheid ? Castrop | |
-| WAL_KB022_1-014-14 | Nr. 89/1856 | Pate2 | Elisabeth Musshof? | Elisabeth Mußhof? | |
-| WAL_KB022_1-015-07 | Nr. 97/1856 | Mutter_NN | Beßelmann | Besselmann | |
-| WAL_KB022_1-015-09 | Nr. 99/1856 | Pate2 | Christina Markmann gen. Lücke | Christine Markmann gen. Lücke | |
+| WAL_KB022_1-011-01 | Nr. 31/1856 | Mutter_NN | Beßelmann | Besselmann | | | 
+| WAL_KB022_1-011-04 | Nr. 34/1856 | Vater_Ort_Hof | Elmenhorst, ? Lünen | Elmenhorst ? Lünen | | | 
+| WAL_KB022_1-012-11 | Nr. 56/1856 | Kind | Friedericus Wilhelmus | Fridericus Wilhelmus | | | 
+| WAL_KB022_1-013-11 | Nr. 71/1856 | Vater_Ort_Hof | Elmenhorst, ? Lünen | Elmenhorst ? Lünen | | | 
+| WAL_KB022_1-013-12 | Nr. 72/1856 | Pate2 | Josephina Beßelmann | Josephina Besselmann | | | 
+| WAL_KB022_1-014-07 | Nr. 82/1856 | Vater_Ort_Hof | Brockenscheid, ? Lünen | Brockenscheid ? Lünen | | | 
+| WAL_KB022_1-014-09 | Nr. 84/1856 | Pate2 | Catharina Meßingfeld? gen. Althof | Catharina Messingfeld? gen. Althof | | | 
+| WAL_KB022_1-014-13 | Nr. 88/1856 | Vater_Ort_Hof | Brockenscheid, ? Castrop | Brockenscheid ? Castrop | | | 
+| WAL_KB022_1-014-14 | Nr. 89/1856 | Pate2 | Elisabeth Musshof? | Elisabeth Mußhof? | | | 
+| WAL_KB022_1-015-07 | Nr. 97/1856 | Mutter_NN | Beßelmann | Besselmann | | | 
+| WAL_KB022_1-015-09 | Nr. 99/1856 | Pate2 | Christina Markmann gen. Lücke | Christine Markmann gen. Lücke | | | 
 
 ## Nur ein `?` verschieden
 
 | ID | Nr. | Feld | ChatGPT | Claude | Jörg |
 |---|---|---|---|---|---|
-| WAL_KB022_1-011-03 | Nr. 33/1856 | Pate1 | Philipp Ophof? | Philipp Ophof | |
-| WAL_KB022_1-011-09 | Nr. 39/1856 | Pate1 | Clemens Dickhäuver gen. Löer | Clemens Dickhäuver? gen. Löer | |
-| WAL_KB022_1-011-11 | Nr. 41/1856 | Mutter_NN | Schänzer | Schänzer? | |
-| WAL_KB022_1-011-11 | Nr. 41/1856 | Pate2 | Elisabeth Schänzer | Elisabeth Schänzer? | |
-| WAL_KB022_1-011-14 | Nr. 44/1856 | Mutter_NN | Rodegro | Rodegro? | |
-| WAL_KB022_1-011-14 | Nr. 44/1856 | Pate2 | Antonette Küther? | Antonette Küther | |
-| WAL_KB022_1-011-15 | Nr. 45/1856 | Pate2 | Wilhelmina Schürk? | Wilhelmina Schürk | |
-| WAL_KB022_1-013-03 | Nr. 63/1856 | Vater_NN | Berse | Berse? | |
-| WAL_KB022_1-013-04 | Nr. 64/1856 | Vater_NN | Schulte Ebing | Schulte? Ebing | |
-| WAL_KB022_1-013-05 | Nr. 65/1856 | Pate2 | Elisabeth Rübekamp? | Elisabeth Rübekamp | |
-| WAL_KB022_1-013-09 | Nr. 69/1856 | Vater_NN | Linkholt | Linkholt? | |
-| WAL_KB022_1-013-09 | Nr. 69/1856 | Mutter_NN | Bramfel | Bramfel? | |
-| WAL_KB022_1-013-09 | Nr. 69/1856 | Pate1 | Wilhelm Bramfel | Wilhelm Bramfel? | |
-| WAL_KB022_1-013-13 | Nr. 73/1856 | Vater_NN | Dortmann? | Dortmann | |
-| WAL_KB022_1-014-01 | Nr. 76/1856 | Pate1 | Franz Kuhlmann? | Franz Kuhlmann | |
-| WAL_KB022_1-014-06 | Nr. 81/1856 | Pate2 | Wilhelmina Schürk? | Wilhelmina Schürk | |
-| WAL_KB022_1-014-10 | Nr. 85/1856 | Vater_NN | Lenemann | Lenemann? | |
-| WAL_KB022_1-014-14 | Nr. 89/1856 | Vater_NN | Simshäuser | Simshäuser? | |
-| WAL_KB022_1-015-03 | Nr. 93/1856 | Pate2 | Antonette Steinhof gen. Sundag | Antonette Steinhof gen. Sundag? | |
-| WAL_KB022_1-015-08 | Nr. 98/1856 | Mutter_NN | Timpte | Timpte? | |
-| WAL_KB022_1-015-08 | Nr. 98/1856 | Pate2 | Josepha Sieger | Josepha Sieger? | |
+| WAL_KB022_1-011-03 | Nr. 33/1856 | Pate1 | Philipp Ophof? | Philipp Ophof | | | 
+| WAL_KB022_1-011-09 | Nr. 39/1856 | Pate1 | Clemens Dickhäuver gen. Löer | Clemens Dickhäuver? gen. Löer | | | 
+| WAL_KB022_1-011-11 | Nr. 41/1856 | Mutter_NN | Schänzer | Schänzer? | | | 
+| WAL_KB022_1-011-11 | Nr. 41/1856 | Pate2 | Elisabeth Schänzer | Elisabeth Schänzer? | | | 
+| WAL_KB022_1-011-14 | Nr. 44/1856 | Mutter_NN | Rodegro | Rodegro? | | | 
+| WAL_KB022_1-011-14 | Nr. 44/1856 | Pate2 | Antonette Küther? | Antonette Küther | | | 
+| WAL_KB022_1-011-15 | Nr. 45/1856 | Pate2 | Wilhelmina Schürk? | Wilhelmina Schürk | | | 
+| WAL_KB022_1-013-03 | Nr. 63/1856 | Vater_NN | Berse | Berse? | | | 
+| WAL_KB022_1-013-04 | Nr. 64/1856 | Vater_NN | Schulte Ebing | Schulte? Ebing | | | 
+| WAL_KB022_1-013-05 | Nr. 65/1856 | Pate2 | Elisabeth Rübekamp? | Elisabeth Rübekamp | | | 
+| WAL_KB022_1-013-09 | Nr. 69/1856 | Vater_NN | Linkholt | Linkholt? | | | 
+| WAL_KB022_1-013-09 | Nr. 69/1856 | Mutter_NN | Bramfel | Bramfel? | | | 
+| WAL_KB022_1-013-09 | Nr. 69/1856 | Pate1 | Wilhelm Bramfel | Wilhelm Bramfel? | | | 
+| WAL_KB022_1-013-13 | Nr. 73/1856 | Vater_NN | Dortmann? | Dortmann | | | 
+| WAL_KB022_1-014-01 | Nr. 76/1856 | Pate1 | Franz Kuhlmann? | Franz Kuhlmann | | | 
+| WAL_KB022_1-014-06 | Nr. 81/1856 | Pate2 | Wilhelmina Schürk? | Wilhelmina Schürk | | | 
+| WAL_KB022_1-014-10 | Nr. 85/1856 | Vater_NN | Lenemann | Lenemann? | | | 
+| WAL_KB022_1-014-14 | Nr. 89/1856 | Vater_NN | Simshäuser | Simshäuser? | | | 
+| WAL_KB022_1-015-03 | Nr. 93/1856 | Pate2 | Antonette Steinhof gen. Sundag | Antonette Steinhof gen. Sundag? | | | 
+| WAL_KB022_1-015-08 | Nr. 98/1856 | Mutter_NN | Timpte | Timpte? | | | 
+| WAL_KB022_1-015-08 | Nr. 98/1856 | Pate2 | Josepha Sieger | Josepha Sieger? | | | 
