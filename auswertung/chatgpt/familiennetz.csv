@@ -1,0 +1,743 @@
+Zeilentyp;ID;Knotentyp;Name;Cluster;X;Y;Von_ID;Nach_ID;Rolle
+Knoten;F00867;Familie;Joannes Nicolaus Hemerde × Anna Catharina Wißman;2;90.13;51.1;;;
+Knoten;F00880;Familie;Joannes Theodorus Körver × Maria Sybilla Aleman;16;212.54;42.27;;;
+Knoten;F00883;Familie;Joannes Adolphus Planckerman × Anna Mechtildis Muesfeld;3;-184.11;106.58;;;
+Knoten;F00903;Familie;Joannes Wenceslaus Kipe × Catharina Margaretha Wetterkamp;7;-44.18;46.78;;;
+Knoten;F00910;Familie;Theodorus Jakobs × Anna Gertrudis Plumbe;11;-161.93;-5.22;;;
+Knoten;F00912;Familie;Joannes Ludovicus Bröß × Maria Sybilla Wulffs;11;-172.16;0.66;;;
+Knoten;F00939;Familie;Franciscus Arnoldus Döhne × Anna Gertrudis Lackhaus;8;167.76;75.38;;;
+Knoten;F00942;Familie;Joannes Henricus Möllers × Clara Elisabeth Ellinghaus;12;90.3;-167.51;;;
+Knoten;F00987;Familie;Joannes Adolphus Fleitman × Anna Maria Elisabetha Bomert;14;115.88;89.99;;;
+Knoten;F00988;Familie;Wernerus Josephus Spörckel × Maria Sybilla Hemerde;2;85.17;39.3;;;
+Knoten;F01056;Familie;Joannes Nicolaus Schulte Hubert × Anna Maria Gertrudis Döhne;8;177.11;78.09;;;
+Knoten;F01062;Familie;Adolphus Josephus Nicolaus Kiepe × Anna Maria Bockums;7;-35.57;44.92;;;
+Knoten;F01069;Familie;Adolphus Nicolaus Wilhelmus Antonius Bröß × Anna Gertrudis Elisabetha Jacobs;11;-164.29;3.63;;;
+Knoten;F01102;Familie;Joannes Franciscus Bernardus Planckerman × Anna Maria Möller;3;-173.56;100.34;;;
+Knoten;F01103;Familie;Johann Melchior Halstrick × Joanna Maria Agnes Möller;17;101.98;-122.63;;;
+Knoten;F01112;Familie;Joannes Josephus Möller × Maria Elisabetha Sternemann;12;78.22;-172.72;;;
+Knoten;F01133;Familie;Joannes Franciscus Bernardus Fleitmann × Maria Catharina Wilhelmina Spörkel;14;122.48;79.0;;;
+Knoten;F01138;Familie;Joannes Wilhelmus Philipps × Anna Maria Gertrudis Döhne;8;167.77;83.63;;;
+Knoten;F01141;Familie;Godefridus Bernardus Franciscus Josephus Döhne × Maria Catharina Körver;16;205.29;47.04;;;
+Knoten;F01144;Familie;Johann Wilhelm Joseph Schulte zu Meckinghoven × Joanna Maria Agnes Möller;17;96.03;-127.7;;;
+Knoten;F01148;Familie;Wilhelmus Josephus Schulte × Joanna Maria Agnes Möller;17;92.05;-118.15;;;
+Knoten;F01161;Familie;Johann Hauve × Maria Sybilla Hemerde;2;94.26;43.59;;;
+Knoten;F01166;Familie;Joannes Bernardus Dreesmann × Anna Maria Gertrudis Döhne;8;172.86;85.07;;;
+Knoten;F01174;Familie;Godefridus Bernardus Franciscus Josephus Döhne × Maria Gertrud Busman;16;198.92;42.96;;;
+Knoten;F01184;Familie;Caspar Tappe × Maria Johanna Spörckel;2;85.98;29.95;;;
+Knoten;F01198;Familie;Joseph Schlüter × Maria Sibilla Spörckel;2;94.4;35.02;;;
+Knoten;F01209;Familie;Nicolaus Stratmann × Maria Josepha Koch;15;-60.96;0.17;;;
+Knoten;F01236;Familie;Adolphus Schulte × Anna Maria Sybilla Gertrudis Bröss;11;-155.25;5.66;;;
+Knoten;F01237;Familie;Joannes Theodorus Josephus Wilhelmus Sporkel × Maria Elisabeth Koch;9;54.37;-9.36;;;
+Knoten;F01242;Familie;Henricus Wilhelmus Monse × Maria Wilhelmina Friderica Kiep;7;-29.46;53.65;;;
+Knoten;F01246;Familie;Joannes Franciscus Bernardus Planckerman × Anna Margaretha Schulte in Herne;3;-177.01;109.68;;;
+Knoten;F01256;Familie;Franciscus Josephus Elfert × Maria Sibilla Theodora Bröß;5;-114.12;-41.0;;;
+Knoten;F01272;Familie;Joannes Victor Joseph Halstrick × Clara Middeldorf;6;93.08;-61.21;;;
+Knoten;F01273;Familie;Franciscus Adolphus Wilhelmus Bröß × Maria Mechtildis Josepha Plankermann;18;-181.14;53.73;;;
+Knoten;F01289;Familie;Joannes Melchior Schulte Hubbert × Anna Maria Elisabeth Langen;8;183.88;82.41;;;
+Knoten;F01290;Familie;Joannes Wilhelmus Bernardus Möller × Anna Elisabeth Margaretha Barke;12;76.73;-161.83;;;
+Knoten;F01306;Familie;Joannes Franciscus Bernardus Fleitmann × Anna Catharina Francisca Schulte Hubert;14;127.2;90.34;;;
+Knoten;F01327;Familie;Franciscus Adolphus Kiep × Elisabeth Lugge;7;-27.17;40.76;;;
+Knoten;F01328;Familie;Theodor Halstrick × Francisca Hüser;4;-40.41;104.16;;;
+Knoten;F01336;Familie;Melchior Tillmann × Maria Agnes Theodora Plankermann;3;-165.68;108.15;;;
+Knoten;F01342;Familie;Friedrich Clemens × Maria Elisab. Josepha Plankermann;3;-178.23;92.27;;;
+Knoten;F01359;Familie;Franz Bornemann × Wilhelmina Elisabetha Monse;10;-4.46;4.6;;;
+Knoten;F01396;Familie;Theodorus Nicolaus Spörkel × Wilhelmina Elisabetha Monse;10;-7.55;-2.5;;;
+Knoten;F01401;Familie;Franz Joseph Hülsmann × Anna Maria Josepha Stratmann;15;-69.16;5.43;;;
+Knoten;F01423;Familie;Wilhelm Möller × Clara Burbaum;1;-5.75;-70.17;;;
+Knoten;F01438;Familie;Adolphus Stratmann × Aloysia Schulte Meckinghoven;15;-58.93;-8.91;;;
+Knoten;F01447;Familie;Henr. Nicolaus Stratmann × Aloysia oder Louise Wesener;10;-8.56;-15.14;;;
+Knoten;F01474;Familie;Joannes Theodorus Wilhelmus Elfert × Anna Maria Franziska vulgo Bernardina Stratmann;5;-118.31;-30.37;;;
+Knoten;F01484;Familie;Joseph Albert × Josepha Elisabeth Bröß;18;-172.9;53.43;;;
+Knoten;F01485;Familie;Caspar Rensing × Elisabetha Josepha Stratmann;15;-69.18;-5.09;;;
+Knoten;F01508;Familie;Theodorus Nicolaus Spörkel × Maria Francisca Halstrick;9;67.38;-8.85;;;
+Knoten;F01509;Familie;Johann Henrich Stratmann × Henrica Josephina Kiep;7;-27.68;51.3;;;
+Knoten;F01523;Familie;Wilhelm Schulte × Josephine Küter;13;-130.51;-81.11;;;
+Knoten;F01530;Familie;Godfrid Theodor Joseph Halstrick × Maria Schulte;6;80.82;-65.74;;;
+Knoten;F01587;Familie;Stephan Theodor Halstrick × Elisabeth Sindern;4;-25.22;103.36;;;
+Knoten;F01590;Familie;Johann Hermann Halstrick × Elisabeth Hülsmann;6;96.59;-71.63;;;
+Knoten;F01593;Familie;Theodor Johann Spörkel × Elisabeth Josepha Theresia Stratmann;10;-2.0;-9.7;;;
+Knoten;F01599;Familie;Joseph Wilhelm Julius Möller × Maria Elisabeth Spörkel;1;-16.84;-63.89;;;
+Knoten;F01648;Familie;Nicolaus Wilhelm Elfert × Cath. Gertrud Papenhoff;5;-125.47;-36.15;;;
+Knoten;F01653;Familie;Franz Wilhelm Neveling × Clara Bernardine Spörkel;9;67.37;-18.47;;;
+Knoten;F01691;Familie;Joseph Schulte × Maria Sibilla Elisabeth Elfert;5;-120.14;-22.38;;;
+Knoten;F01717;Familie;Heinrich Wilhelm Stratmann × Josephine Elisabeth Halstrick;4;-26.85;100.81;;;
+Knoten;F01726;Familie;Hermann Heinrich Schulte × Elisabeth Hüttner;13;-132.89;-94.82;;;
+Knoten;F01739;Familie;Theodor Julius Möller × Caroline Wilhelmine Maria Haase;1;-23.73;-70.95;;;
+Knoten;F01769;Familie;Johann Heinrich Möller × Maria Sibylla Beckmann;1;-11.64;-52.93;;;
+Knoten;F01804;Familie;Nicolaus Wilhelm Elfert × Anna Augusta Finster;5;-115.92;-33.2;;;
+Knoten;F01810;Familie;Friederich Wilhelm Möller × Auguste Henning;1;-25.04;-59.66;;;
+Knoten;F02095;Familie;Hugo Schippmann × Elisabeth Stratmann;4;-21.92;111.08;;;
+Knoten;F02127;Familie;Johannes Wieland × Anna Stratmann;4;-29.65;112.25;;;
+Knoten;I02498;Person;Joannes Nicolaus Hemerde;2;92.04;48.53;;;
+Knoten;I02499;Person;Anna Catharina Wißman;2;94.16;52.95;;;
+Knoten;I02535;Person;Maria Sybilla Hemerde;2;89.54;44.66;;;
+Knoten;I02536;Person;Joanna Maria Isabella Hemmerde;2;85.54;51.7;;;
+Knoten;I02550;Person;Joannes Adolphus Planckerman;3;-182.06;109.52;;;
+Knoten;I02551;Person;Anna Mechtildis Muesfeld;3;-186.64;102.93;;;
+Knoten;I02557;Person;Anna Maria Catharina Körver;16;215.69;45.07;;;
+Knoten;I02558;Person;Joannes Theodorus Körver;16;214.59;38.54;;;
+Knoten;I02559;Person;Maria Sybilla Aleman;16;209.02;40.6;;;
+Knoten;I02589;Person;Joannes Adolphus Planckerman;3;-187.52;109.03;;;
+Knoten;I02608;Person;Angela Elisabetha Hemerde;2;92.14;54.82;;;
+Knoten;I02613;Person;Maria Gertrudis Ferdinandina Körver;16;212.55;46.49;;;
+Knoten;I02640;Person;Joannes Wenceslaus Kipe;7;-46.87;49.47;;;
+Knoten;I02641;Person;Catharina Margaretha Wetterkamp;7;-47.54;45.12;;;
+Knoten;I02649;Person;Maria Joanna Henrietta Sybilla Körver;16;216.55;41.54;;;
+Knoten;I02650;Person;Mechtildis Elisabetha Adolphina Ursula Hemerde;2;89.4;55.3;;;
+Knoten;I02654;Person;Joannes Henricus Plankerman;3;-184.9;111.02;;;
+Knoten;I02681;Person;Anna Gertrudis Elisabetha Jacobs;11;-163.09;-1.02;;;
+Knoten;I02682;Person;Theodorus Jakobs;11;-163.53;-8.34;;;
+Knoten;I02683;Person;Anna Gertrudis Plumbe;11;-158.94;-7.14;;;
+Knoten;I02695;Person;Adolphus Nicolaus Wilhelmus Antonius Bröß;11;-168.27;1.98;;;
+Knoten;I02696;Person;Joannes Ludovicus Bröß;11;-175.45;-0.5;;;
+Knoten;I02697;Person;Maria Sybilla Wulffs;11;-173.89;3.93;;;
+Knoten;I02698;Person;Maria Elisabetha Hemmerde;2;87.28;49.33;;;
+Knoten;I02699;Person;Maria Catharina Körver;16;208.72;45.19;;;
+Knoten;I02720;Person;Anna Maria Elisabetha Hemmerde;2;86.91;54.14;;;
+Knoten;I02723;Person;Joanna Maria Agnes Planckerman;3;-188.24;105.81;;;
+Knoten;I02736;Person;Clara Maria Catharina Bröß;11;-171.81;-3.01;;;
+Knoten;I02747;Person;Joanna Maria Agnes Körver;16;211.2;37.97;;;
+Knoten;I02786;Person;Anna Maria Gertrudis Wilhelmina Hemmerde;2;94.56;50.18;;;
+Knoten;I02795;Person;Franciscus Engelbertus Antonius Planckermans;3;-183.35;103.03;;;
+Knoten;I02801;Person;Franciscus Arnoldus Döhne;8;163.74;76.27;;;
+Knoten;I02802;Person;Anna Gertrudis Lackhaus;8;170.8;74.7;;;
+Knoten;I02809;Person;Anna Maria Gertrudis Döhne;8;171.47;80.25;;;
+Knoten;I02812;Person;Joannes Henricus Möllers;12;94.97;-167.73;;;
+Knoten;I02813;Person;Clara Elisabeth Ellinghaus;12;89.97;-171.86;;;
+Knoten;I02834;Person;Wenceslaus Josephus Engelbertus Kiepe;7;-43.18;50.59;;;
+Knoten;I02851;Person;Joannes Josephus Möller;12;84.4;-169.82;;;
+Knoten;I02887;Person;Joannes Victor Antonius Döhne;8;164.33;73.23;;;
+Knoten;I02900;Person;Joanna Christina Elisabetha Möllers;12;93.57;-171.24;;;
+Knoten;I02906;Person;Adolphus Josephus Nicolaus Kiepe;7;-39.93;45.91;;;
+Knoten;I02907;Person;Maria Sibilla Josepha Kiepe;7;-44.36;42.82;;;
+Knoten;I02911;Person;Joannes Franciscus Bernardus Planckerman;3;-178.23;105.1;;;
+Knoten;I02939;Person;Franciscus Antonius Josephus Döhne;8;166.75;71.39;;;
+Knoten;I02959;Person;Christianus Josephus Antonius Möllers;12;93.63;-164.17;;;
+Knoten;I02960;Person;Joanna Catharina Maria Möllers;12;90.28;-162.51;;;
+Knoten;I02978;Person;Wernerus Josephus Odilia Maria Möllers;12;87.19;-164.58;;;
+Knoten;I03008;Person;Joannes Franciscus Joseph Döhne;8;169.76;71.61;;;
+Knoten;I03009;Person;Joanna Maria Agnes Möller;17;96.63;-122.71;;;
+Knoten;I03012;Person;Wernerus Josephus Spörckel;2;82.41;38.47;;;
+Knoten;I03018;Person;Joannes Adolphus Fleitman;14;113.44;94.44;;;
+Knoten;I03019;Person;Anna Maria Elisabetha Bomert;14;110.77;90.52;;;
+Knoten;I03041;Person;Joannes Franciscus Bernardus Fleitmann;14;121.81;86.45;;;
+Knoten;I03043;Person;Wernerus Wilhelmus Nicolaus Josephus Spörckel;2;82.75;43.2;;;
+Knoten;I03067;Person;Godefridus Bernardus Franciscus Josephus Döhne;16;201.84;45.76;;;
+Knoten;I03078;Person;Maria Catharina Wilhelmina Spörkel;14;120.87;73.88;;;
+Knoten;I03105;Person;Joannes Adolphus Theodorus Fleitman;14;118.07;94.11;;;
+Knoten;I03128;Person;Adolphus Wernerus Josephus Spörckel;2;88.65;40.01;;;
+Knoten;I03146;Person;Joanna Maria Francisca Elisabetha Döhne;8;166.22;78.3;;;
+Knoten;I03189;Person;Maria Johanna Spörckel;2;85.38;33.81;;;
+Knoten;I03194;Person;Maria Josepha Fleitman;14;112.66;86.41;;;
+Knoten;I03247;Person;Maria Sibilla Spörckel;2;90.46;36.8;;;
+Knoten;I03293;Person;Joannes Theodorus Josephus Wilhelmus Sporkel;2;80.67;41.46;;;
+Knoten;I03331;Person;Joannes Nicolaus Schulte Hubert;8;180.74;76.71;;;
+Knoten;I03344;Person;Casparus Arnoldus Josephus Alexander Sporkel;2;85.66;42.6;;;
+Knoten;I03353;Person;Anna Catharina Francisca Schulte Hubert;14;131.56;88.3;;;
+Knoten;I03354;Person;Anna Maria Bockums;7;-33.18;45.79;;;
+Knoten;I03381;Person;Maria Josepha Kiepe;7;-37.25;41.2;;;
+Knoten;I03392;Person;Maria Francisca Josepha Sporkel;2;82.34;35.61;;;
+Knoten;I03404;Person;Joannes Theodorus Franciscus Schulte Hubert;8;178.99;74.21;;;
+Knoten;I03423;Person;Anna Maria Sybilla Gertrudis Bröss;11;-159.83;4.6;;;
+Knoten;I03450;Person;Maria Wilhelmina Friderica Kiep;7;-33.23;49.7;;;
+Knoten;I03461;Person;Wernerus Josephus Sporkel;2;87.03;36.49;;;
+Knoten;I03478;Person;Franciscus Arnoldus Hermannus Schulte Hubert;8;177.19;81.25;;;
+Knoten;I03516;Person;Maria Sibilla Theodora Bröß;11;-167.05;6.5;;;
+Knoten;I03540;Person;Anna Maria Möller;3;-172.9;96.31;;;
+Knoten;I03541;Person;Johann Melchior Halstrick;17;104.99;-125.59;;;
+Knoten;I03572;Person;Theodorus Nicolaus Schulte Hubert;8;176.0;74.83;;;
+Knoten;I03575;Person;Joannes Henricus Josephus Adolphus Sporkel;2;79.9;38.42;;;
+Knoten;I03584;Person;Johanna Maria Bernardina Plankerman;3;-169.68;100.06;;;
+Knoten;I03592;Person;Maria Elisabetha Sternemann;12;76.05;-169.52;;;
+Knoten;I03603;Person;Franciscus Adolphus Kiep;7;-31.67;42.01;;;
+Knoten;I03611;Person;Franciscus Adolphus Wilhelmus Bröß;11;-163.94;7.59;;;
+Knoten;I03616;Person;Joannes Victor Joseph Halstrick;17;105.12;-119.68;;;
+Knoten;I03625;Person;Joannes Henricus Josephus Möller;12;75.69;-177.17;;;
+Knoten;I03639;Person;Maria Mechtildis Josepha Plankermann;18;-179.09;50.26;;;
+Knoten;I03656;Person;Joannes Melchior Schulte Hubbert;8;180.96;80.4;;;
+Knoten;I03721;Person;Joannes Wilhelmus Bernardus Möller;12;77.69;-166.48;;;
+Knoten;I03733;Person;Joannes Wilhelmus Philipps;8;164.21;84.31;;;
+Knoten;I03750;Person;Johann Wilhelm Joseph Schulte zu Meckinghoven;17;95.19;-131.71;;;
+Knoten;I03752;Person;Joannes Henr. Josephus Philipps;8;166.65;87.1;;;
+Knoten;I03756;Person;Mar. Sibylla Wilh. Franc. Adolphina Fleitmann;14;127.77;77.53;;;
+Knoten;I03777;Person;Joanna Maria Agnes Schulte Schulte;17;94.31;-113.47;;;
+Knoten;I03778;Person;Wilhelmus Josephus Schulte;17;96.34;-116.9;;;
+Knoten;I03780;Person;Joannes Bern. Franc. Plankermann Plankermann;3;-173.78;103.52;;;
+Knoten;I03781;Person;Joannes Joseph. Möller Möller;12;81.99;-176.49;;;
+Knoten;I03820;Person;Johann Hauve;2;97.96;43.02;;;
+Knoten;I03833;Person;Joanna Theodora Wilhel. Fleitmann;14;125.05;74.33;;;
+Knoten;I03838;Person;Joannes Bernardus Dreesmann;8;175.51;87.54;;;
+Knoten;I03843;Person;Maria Agnes Theodora Plankermann;3;-169.37;104.33;;;
+Knoten;I03869;Person;Maria Gertrud Busman;16;196.77;45.91;;;
+Knoten;I03870;Person;Joannes Theod. Möller;12;73.57;-174.58;;;
+Knoten;I03872;Person;Joannes Bernard. Wilh. Joseph. Dreesmann;8;172.09;88.66;;;
+Knoten;I03878;Person;Joannes Hermann. Wilhelmus Schulte;17;90.25;-113.52;;;
+Knoten;I03879;Person;Joannes Theodorus Wilhelmus Schulte;17;87.37;-116.43;;;
+Knoten;I03908;Person;Caspar Tappe;2;87.34;27.1;;;
+Knoten;I03911;Person;(ohne Namen) infans masculus Plankermann;3;-177.12;99.53;;;
+Knoten;I03922;Person;Joannes Theod. Josephus Fleitmann;14;118.26;80.65;;;
+Knoten;I03928;Person;Joannes Joseph. Anton. Möller;12;78.91;-177.88;;;
+Knoten;I03968;Person;Joseph Schlüter;2;97.6;33.93;;;
+Knoten;I03975;Person;Bernardus Wilh. Josephus Plankerman;3;-170.01;97.02;;;
+Knoten;I03977;Person;Joannes Theod. Wilhelm. Schulte;17;87.45;-120.49;;;
+Knoten;I03986;Person;Bernardus Godefridus Döene;16;200.25;39.36;;;
+Knoten;I04002;Person;Wilhelmus Adrianus Schulte;17;90.84;-122.59;;;
+Knoten;I04005;Person;Casparus Josephus Fleitman;14;117.55;76.45;;;
+Knoten;I04032;Person;Josepha Eleonora Fleitmann;14;126.22;81.5;;;
+Knoten;I04040;Person;Joes Franciscus Möller;12;73.1;-171.13;;;
+Knoten;I04041;Person;Joes Bernardus Möller;12;81.74;-172.83;;;
+Knoten;I04050;Person;Nicolaus Stratmann;15;-62.53;-2.77;;;
+Knoten;I04051;Person;Maria Josepha Koch;15;-62.47;3.35;;;
+Knoten;I04054;Person;Maria Elisab. Stratman;15;-57.49;3.08;;;
+Knoten;I04076;Person;Maria Elisab. Josepha Plankermann;3;-176.3;95.72;;;
+Knoten;I04124;Person;Anna Maria Josepha Stratmann;15;-65.72;2.81;;;
+Knoten;I04137;Person;Anna Maria Gertrudis Döhne;16;196.13;40.66;;;
+Knoten;I04178;Person;Maria Elisabeth Koch;9;52.15;-14.23;;;
+Knoten;I04183;Person;Adolphus Schulte;11;-151.45;6.41;;;
+Knoten;I04194;Person;Anna Margaretha Schulte in Herne;3;-176.49;113.5;;;
+Knoten;I04195;Person;Henr. Nicolaus Stratmann;10;-12.39;-14.24;;;
+Knoten;I04196;Person;Henricus Wilhelmus Monse;7;-26.75;57.07;;;
+Knoten;I04197;Person;Gertrudis Schulte;11;-155.57;1.84;;;
+Knoten;I04198;Person;Franc. Joseph. Sporkel;9;49.43;-12.47;;;
+Knoten;I04227;Person;Wilhelmina Elisabetha Monse;10;-6.57;1.62;;;
+Knoten;I04237;Person;Joannes Henricus Sporkel;9;50.62;-5.68;;;
+Knoten;I04240;Person;Maria Gertrudis Schulte;11;-152.25;2.81;;;
+Knoten;I04243;Person;Adolphus Stratmann;15;-59.73;-5.06;;;
+Knoten;I04273;Person;Elisabetha Josephina Sporkel;9;57.7;-6.34;;;
+Knoten;I04274;Person;Franciscus Josephus Elfert;5;-117.46;-41.01;;;
+Knoten;I04276;Person;Angela Josepha Schulte;11;-157.34;9.0;;;
+Knoten;I04277;Person;Franciscus Josephus Elfert;5;-110.07;-40.82;;;
+Knoten;I04281;Person;Elisabetha Josepha Stratmann;15;-65.8;-2.58;;;
+Knoten;I04307;Person;Joannes Theodorus Wilhelmus Elfert;5;-116.32;-36.01;;;
+Knoten;I04312;Person;Theodorus Nicolaus Spörkel;9;61.44;-9.03;;;
+Knoten;I04323;Person;Maria Francisca Josepha Stratmann;15;-57.61;-2.19;;;
+Knoten;I04325;Person;Franciscus Vincent. Adolphus Schulte;11;-153.85;9.37;;;
+Knoten;I04342;Person;Clara Middeldorf;6;90.53;-57.9;;;
+Knoten;I04372;Person;Franz Anton Joseph Elfert;5;-114.08;-44.89;;;
+Knoten;I04377;Person;Maria Agnes Halstrick;6;96.67;-58.46;;;
+Knoten;I04384;Person;Anna Maria Franziska vulgo Bernardina Stratmann;5;-121.91;-30.65;;;
+Knoten;I04390;Person;Maria Sibylla Franziska Sporkel;9;57.77;-10.15;;;
+Knoten;I04392;Person;Johann Bernhard Bröss;18;-184.92;52.15;;;
+Knoten;I04413;Person;Anna Maria Elisabeth Langen;8;185.86;84.67;;;
+Knoten;I04421;Person;Anna Elisabeth Margaretha Barke;12;76.33;-158.04;;;
+Knoten;I04469;Person;Franz Adolph Elfert;5;-111.33;-43.6;;;
+Knoten;I04473;Person;Godefrid Sporkel;9;56.0;-3.89;;;
+Knoten;I04474;Person;Joseph Jonas Sporkel;9;51.35;-10.17;;;
+Knoten;I04483;Person;Godfrid Theodor Joseph Halstrick;6;87.45;-63.23;;;
+Knoten;I04484;Person;Johann Henrich Stratmann;7;-23.74;51.66;;;
+Knoten;I04490;Person;Franz Wilhelm Joseph Bröß;18;-182.44;49.75;;;
+Knoten;I04495;Person;Godfrid Fleitmann;14;126.47;94.98;;;
+Knoten;I04526;Person;Hermann Wilhelm Spörkel;9;53.12;-4.32;;;
+Knoten;I04527;Person;Anna Lisetta Spörkel;9;54.98;-14.83;;;
+Knoten;I04542;Person;Godfrid Adolph Elfert;5;-116.93;-44.0;;;
+Knoten;I04544;Person;Agnes Josepha Bröß;18;-178.82;56.97;;;
+Knoten;I04549;Person;Wilhelm Franz Fleitmann;14;131.18;93.25;;;
+Knoten;I04556;Person;Maria Dorothea Gertrud Stratmann;15;-56.24;0.42;;;
+Knoten;I04562;Person;Felix Wilhelm Adam Halstrick;6;93.68;-56.57;;;
+Knoten;I04564;Person;Anna Maria Elisabeth Spörkel;9;57.6;-13.39;;;
+Knoten;I04593;Person;Elisabeth Lugge;7;-23.53;42.22;;;
+Knoten;I04600;Person;Theodor Halstrick;4;-42.18;108.88;;;
+Knoten;I04601;Person;Francisca Hüser;4;-44.5;104.37;;;
+Knoten;I04604;Person;Maria Francisca Halstrick;9;66.02;-4.82;;;
+Knoten;I04605;Person;Francisca Elisabeth Elfert;5;-111.79;-38.44;;;
+Knoten;I04610;Person;Angela Elisabeth Kiep;7;-29.9;37.57;;;
+Knoten;I04614;Person;Clara Louise Stratmann;15;-59.89;4.86;;;
+Knoten;I04623;Person;Josepha Elisabeth Bröß;18;-176.56;53.54;;;
+Knoten;I04625;Person;Maria Francisca Wilhelmina Halstrick;4;-42.58;99.67;;;
+Knoten;I04626;Person;Maria Bernadina Spörkel;9;48.81;-8.33;;;
+Knoten;I04646;Person;Melchior Tillmann;3;-163.85;104.67;;;
+Knoten;I04658;Person;Maria Francisca Josephina Tillmann;3;-168.73;110.24;;;
+Knoten;I04666;Person;Friedrich Clemens;3;-180.23;89.7;;;
+Knoten;I04668;Person;Henrica Josephina Kiep;7;-26.78;46.12;;;
+Knoten;I04675;Person;Stephan Theodor Halstrick;4;-32.97;103.99;;;
+Knoten;I04690;Person;Johann Hermann Halstrick;6;94.94;-66.52;;;
+Knoten;I04701;Person;Henrich Wilhelm Bröß;18;-184.77;55.62;;;
+Knoten;I04713;Person;Francisca Gertrud Tillmann;3;-161.73;107.47;;;
+Knoten;I04743;Person;Johann Henrich Halstrick;4;-37.48;106.48;;;
+Knoten;I04752;Person;Francisca Wilhelmina Kiep;7;-23.7;38.64;;;
+Knoten;I04772;Person;Franz Bornemann;10;-6.25;7.11;;;
+Knoten;I04779;Person;Josephina Bernadina Halstrick;6;97.04;-62.0;;;
+Knoten;I04787;Person;Theodor Henrich Bornemann;10;-1.17;4.85;;;
+Knoten;I04793;Person;Victor Wilhelm Halstrick;4;-45.05;101.51;;;
+Knoten;I04818;Person;Wilhelmina Bernadina Josepha Bröss;18;-182.08;57.8;;;
+Knoten;I04820;Person;Catharina Bernadina Tillmann;3;-162.92;111.0;;;
+Knoten;I04849;Person;Marjenna Friderica Kieps;7;-26.65;36.6;;;
+Knoten;I04875;Person;Carl Joseph Halstrick;4;-44.79;107.28;;;
+Knoten;I04932;Person;Agnes Adolphina Tillmann;3;-166.14;112.45;;;
+Knoten;I04935;Person;Franz Joseph Hülsmann;15;-72.66;4.85;;;
+Knoten;I04949;Person;Maria Francisca Spörkel;10;-11.7;-2.73;;;
+Knoten;I04952;Person;Maria Josephina Halstrick;4;-37.76;101.53;;;
+Knoten;I04980;Person;Henrietta Josephina Elisabeth Hülsmann;15;-69.28;8.95;;;
+Knoten;I05051;Person;Theodor Felix Wilhelm Möller;1;-4.67;-75.12;;;
+Knoten;I05052;Person;Wilhelm Möller;1;-10.01;-73.35;;;
+Knoten;I05053;Person;Clara Burbaum;1;-9.44;-70.33;;;
+Knoten;I05063;Person;Theodor Johann Spörkel;10;-4.77;-6.51;;;
+Knoten;I05064;Person;Victor Halstrick;4;-39.19;109.25;;;
+Knoten;I05086;Person;Aloysia Schulte Meckinghoven;15;-58.75;-12.16;;;
+Knoten;I05108;Person;Josephina Wilhelmina Agnes Möller;1;-4.49;-65.27;;;
+Knoten;I05161;Person;Wilhelm Adolph Stratmann;10;-10.04;-12.13;;;
+Knoten;I05162;Person;Aloysia oder Louise Wesener;10;-8.07;-18.61;;;
+Knoten;I05174;Person;Maria Elisabeth Bernadina Halstrick;4;-39.67;98.89;;;
+Knoten;I05187;Person;Adolph Theodor Joseph Spörkel;10;-4.42;-3.5;;;
+Knoten;I05196;Person;Friderich Wilhelm Möller;1;-2.71;-69.07;;;
+Knoten;I05274;Person;Joseph Wilhelm Julius Möller;1;-11.63;-66.84;;;
+Knoten;I05281;Person;Bernard Joseph Stratmann;10;-11.38;-17.35;;;
+Knoten;I05283;Person;Maria Elisabeth Spörkel;10;-4.32;-0.85;;;
+Knoten;I05299;Person;Nicolaus Wilhelm Elfert;5;-120.55;-33.93;;;
+Knoten;I05314;Person;Antonius Josephus Wilhelmus Möller;1;-7.47;-74.74;;;
+Knoten;I05319;Person;Gustav Adolph Stratmann;10;-5.3;-16.68;;;
+Knoten;I05320;Person;Joseph Albert;18;-169.76;53.51;;;
+Knoten;I05323;Person;Caspar Rensing;15;-71.85;-7.16;;;
+Knoten;I05336;Person;Josepha Bernadina Francisca Elfert;5;-116.02;-27.11;;;
+Knoten;I05342;Person;Julia Josephina Henrietta Clara Möller;1;-1.41;-66.52;;;
+Knoten;I05344;Person;Josepha Spörkel;10;-9.88;-5.17;;;
+Knoten;I05380;Person;Elisabeth Josepha Theresia Stratmann;10;-4.99;-12.52;;;
+Knoten;I05390;Person;Godfrid Adolph Elfert;5;-121.25;-28.0;;;
+Knoten;I05391;Person;Maria Elisabeth Wilhelmina Spörkel;10;-10.41;0.01;;;
+Knoten;I05392;Person;Licetta Henrietta Möller;1;-7.36;-66.56;;;
+Knoten;I05428;Person;Maria Henrietta Clara Louise Möller;1;-0.38;-70.84;;;
+Knoten;I05491;Person;Anna Maria Schulte;13;-131.67;-76.33;;;
+Knoten;I05492;Person;Wilhelm Schulte;13;-127.66;-77.07;;;
+Knoten;I05493;Person;Josephine Küter;13;-126.68;-83.81;;;
+Knoten;I05497;Person;Josephus Wilhelm genannt August Spörkel;9;70.73;-11.37;;;
+Knoten;I05507;Person;Friedrich Wilhelm Möller;1;-2.34;-73.37;;;
+Knoten;I05525;Person;Maria Schulte;6;76.21;-68.97;;;
+Knoten;I05528;Person;Clara Halstrick;6;79.08;-62.77;;;
+Knoten;I05534;Person;Joseph Schulte;5;-122.08;-20.17;;;
+Knoten;I05553;Person;Francisca Luise Elfert;5;-114.5;-29.34;;;
+Knoten;I05555;Person;Josephina Halstrick;6;75.81;-65.74;;;
+Knoten;I05580;Person;Clara Bernardine Spörkel;9;67.41;-14.11;;;
+Knoten;I05581;Person;Maria Agnes Halstrik;6;84.3;-65.11;;;
+Knoten;I05589;Person;Heinrich Wilhelm Stratmann;7;-31.89;52.88;;;
+Knoten;I05601;Person;Wilhelmine Luise Schulte;13;-135.06;-82.3;;;
+Knoten;I05605;Person;Maria Sibilla Elisabeth Elfert;5;-119.04;-25.71;;;
+Knoten;I05612;Person;Friederica Halstrik;6;79.26;-68.63;;;
+Knoten;I05661;Person;Franz Wilhelm Halstrick;6;79.59;-71.52;;;
+Knoten;I05709;Person;Hermann Spörkel;9;71.66;-7.81;;;
+Knoten;I05711;Person;Josepha Halstrick;6;84.89;-68.46;;;
+Knoten;I05745;Person;Josephine Schulte;13;-125.29;-80.28;;;
+Knoten;I05758;Person;Maria Elisabeth Halstrick;6;83.0;-61.39;;;
+Knoten;I05788;Person;Josephine Francisca Gertrud Spörkel;9;69.56;-4.75;;;
+Knoten;I05802;Person;Elisabeth Sindern;4;-20.65;105.17;;;
+Knoten;I05810;Person;Joseph Victor Halstrick;6;76.18;-62.47;;;
+Knoten;I05815;Person;Hermann Heinrich Schulte;13;-131.61;-87.62;;;
+Knoten;I05817;Person;Elisabeth Hülsmann;6;96.09;-75.95;;;
+Knoten;I05819;Person;Adolph Halstrik;4;-20.27;101.61;;;
+Knoten;I05837;Person;Anna Maria Clara Stratmann;7;-29.75;56.07;;;
+Knoten;I05842;Person;Theodora Josepha Spörkel;10;1.25;-8.16;;;
+Knoten;I05858;Person;Josephine Elisabeth Halstrick;4;-23.6;100.14;;;
+Knoten;I05863;Person;Johann Wilh. Halstrick;6;79.98;-59.96;;;
+Knoten;I05873;Person;Johanna Alwina Spörkel;10;0.83;-11.81;;;
+Knoten;I05874;Person;Theodor Julius Möller;1;-20.94;-67.43;;;
+Knoten;I05876;Person;Maria Elisabeth Laura Halstrick;6;100.05;-69.73;;;
+Knoten;I05882;Person;Maria Josepha Francisca Schulte;13;-135.06;-78.47;;;
+Knoten;I05907;Person;Maria Anna Halstrick;6;82.78;-70.73;;;
+Knoten;I05910;Person;Johann Heinrich Möller;1;-14.16;-58.26;;;
+Knoten;I05965;Person;Hermann Victor Johann Halstrick;6;93.11;-73.56;;;
+Knoten;I06012;Person;Friederich Wilhelm Möller;1;-21.42;-61.65;;;
+Knoten;I06030;Person;Josephine Elisabeth Halstrick;6;99.83;-73.99;;;
+Knoten;I06087;Person;Cath. Gertrud Papenhoff;5;-124.66;-39.5;;;
+Knoten;I06110;Person;Wilhelm Elfert;5;-129.22;-36.06;;;
+Knoten;I06113;Person;Franz Wilhelm Neveling;9;66.61;-22.05;;;
+Knoten;I06150;Person;Joseph Möller;1;-16.5;-61.08;;;
+Knoten;I06163;Person;Heinrich Gottfried Elfert;5;-127.52;-33.25;;;
+Knoten;I06213;Person;Bernardine Elfert;5;-127.88;-39.1;;;
+Knoten;I06232;Person;Wilh. Felix Möller;1;-17.12;-67.47;;;
+Knoten;I06442;Person;Elisabeth Hüttner;13;-134.75;-91.12;;;
+Knoten;I06458;Person;August Wilhelm Schulte;13;-129.43;-92.05;;;
+Knoten;I06487;Person;Maria Elisabeth Schulte;13;-138.16;-92.06;;;
+Knoten;I06494;Person;Elisabeth Stratmann;4;-24.2;106.73;;;
+Knoten;I06517;Person;Julius Wilhelm Möller;1;-27.32;-71.03;;;
+Knoten;I06518;Person;Caroline Wilhelmine Maria Haase;1;-23.39;-74.68;;;
+Knoten;I06549;Person;Anna Schulte;13;-138.39;-95.49;;;
+Knoten;I06608;Person;Gertrud Josephina Schulte;13;-130.62;-99.91;;;
+Knoten;I06636;Person;Maria Sibylla Beckmann;1;-8.35;-49.97;;;
+Knoten;I06638;Person;Anna Stratmann;4;-28.57;107.13;;;
+Knoten;I06658;Person;Maria Elisabeth Möller;1;-9.19;-55.81;;;
+Knoten;I06704;Person;Hermann Carl Schulte;13;-128.17;-97.64;;;
+Knoten;I06753;Person;Agatha Hermine Elisabeth Stratmann;4;-24.04;96.37;;;
+Knoten;I06756;Person;Julius Johannes Wilhelm Möller;1;-11.6;-48.65;;;
+Knoten;I06765;Person;Anna Augusta Finster;5;-112.0;-32.6;;;
+Knoten;I06801;Person;Elisabeth Schulte;13;-126.9;-94.47;;;
+Knoten;I06813;Person;Auguste Henning;1;-27.89;-57.76;;;
+Knoten;I06820;Person;Heinrich Wilhelm Stratmann;4;-27.33;95.56;;;
+Knoten;I06878;Person;Maria Louise Müller;1;-14.93;-49.89;;;
+Knoten;I06910;Person;Wilhelm Aloysius Stratmann;4;-30.16;97.18;;;
+Knoten;I07047;Person;Anton Schulte;13;-137.04;-98.54;;;
+Knoten;I07102;Person;Wilhelm Möller;1;-6.98;-53.1;;;
+Knoten;I07122;Person;Sibilla Schulte;13;-133.99;-99.95;;;
+Knoten;I07273;Person;Louise Maria Theodora Stratmann;4;-29.85;101.76;;;
+Knoten;I07373;Person;Johannes Joseph August Möller;1;-15.63;-53.25;;;
+Knoten;I08018;Person;Hugo Schippmann;4;-20.41;114.54;;;
+Knoten;I08229;Person;Johannes Wieland;4;-30.54;116.22;;;
+Kante;;;;;;;F00867;I02535;Kind
+Kante;;;;;;;F00867;I02536;Kind
+Kante;;;;;;;F00867;I02608;Kind
+Kante;;;;;;;F00867;I02650;Kind
+Kante;;;;;;;F00867;I02698;Kind
+Kante;;;;;;;F00867;I02720;Kind
+Kante;;;;;;;F00867;I02786;Kind
+Kante;;;;;;;F00880;I02557;Kind
+Kante;;;;;;;F00880;I02613;Kind
+Kante;;;;;;;F00880;I02649;Kind
+Kante;;;;;;;F00880;I02699;Kind
+Kante;;;;;;;F00880;I02747;Kind
+Kante;;;;;;;F00883;I02589;Kind
+Kante;;;;;;;F00883;I02654;Kind
+Kante;;;;;;;F00883;I02723;Kind
+Kante;;;;;;;F00883;I02795;Kind
+Kante;;;;;;;F00883;I02911;Kind
+Kante;;;;;;;F00903;I02834;Kind
+Kante;;;;;;;F00903;I02906;Kind
+Kante;;;;;;;F00903;I02907;Kind
+Kante;;;;;;;F00910;I02681;Kind
+Kante;;;;;;;F00912;I02695;Kind
+Kante;;;;;;;F00912;I02736;Kind
+Kante;;;;;;;F00939;I02809;Kind
+Kante;;;;;;;F00939;I02887;Kind
+Kante;;;;;;;F00939;I02939;Kind
+Kante;;;;;;;F00939;I03008;Kind
+Kante;;;;;;;F00939;I03067;Kind
+Kante;;;;;;;F00939;I03146;Kind
+Kante;;;;;;;F00942;I02851;Kind
+Kante;;;;;;;F00942;I02900;Kind
+Kante;;;;;;;F00942;I02959;Kind
+Kante;;;;;;;F00942;I02960;Kind
+Kante;;;;;;;F00942;I02978;Kind
+Kante;;;;;;;F00942;I03009;Kind
+Kante;;;;;;;F00987;I03041;Kind
+Kante;;;;;;;F00987;I03105;Kind
+Kante;;;;;;;F00987;I03194;Kind
+Kante;;;;;;;F00988;I03043;Kind
+Kante;;;;;;;F00988;I03078;Kind
+Kante;;;;;;;F00988;I03128;Kind
+Kante;;;;;;;F00988;I03189;Kind
+Kante;;;;;;;F00988;I03247;Kind
+Kante;;;;;;;F00988;I03293;Kind
+Kante;;;;;;;F00988;I03344;Kind
+Kante;;;;;;;F00988;I03392;Kind
+Kante;;;;;;;F00988;I03461;Kind
+Kante;;;;;;;F00988;I03575;Kind
+Kante;;;;;;;F01056;I03353;Kind
+Kante;;;;;;;F01056;I03404;Kind
+Kante;;;;;;;F01056;I03478;Kind
+Kante;;;;;;;F01056;I03572;Kind
+Kante;;;;;;;F01056;I03656;Kind
+Kante;;;;;;;F01062;I03381;Kind
+Kante;;;;;;;F01062;I03450;Kind
+Kante;;;;;;;F01062;I03603;Kind
+Kante;;;;;;;F01069;I03423;Kind
+Kante;;;;;;;F01069;I03516;Kind
+Kante;;;;;;;F01069;I03611;Kind
+Kante;;;;;;;F01102;I03584;Kind
+Kante;;;;;;;F01102;I03639;Kind
+Kante;;;;;;;F01102;I03780;Kind
+Kante;;;;;;;F01102;I03843;Kind
+Kante;;;;;;;F01102;I03911;Kind
+Kante;;;;;;;F01102;I03975;Kind
+Kante;;;;;;;F01102;I04076;Kind
+Kante;;;;;;;F01103;I03616;Kind
+Kante;;;;;;;F01112;I03625;Kind
+Kante;;;;;;;F01112;I03721;Kind
+Kante;;;;;;;F01112;I03781;Kind
+Kante;;;;;;;F01112;I03870;Kind
+Kante;;;;;;;F01112;I03928;Kind
+Kante;;;;;;;F01112;I04040;Kind
+Kante;;;;;;;F01112;I04041;Kind
+Kante;;;;;;;F01133;I03756;Kind
+Kante;;;;;;;F01133;I03833;Kind
+Kante;;;;;;;F01133;I03922;Kind
+Kante;;;;;;;F01133;I04005;Kind
+Kante;;;;;;;F01133;I04032;Kind
+Kante;;;;;;;F01138;I03752;Kind
+Kante;;;;;;;F01148;I03777;Kind
+Kante;;;;;;;F01148;I03878;Kind
+Kante;;;;;;;F01148;I03879;Kind
+Kante;;;;;;;F01148;I03977;Kind
+Kante;;;;;;;F01148;I04002;Kind
+Kante;;;;;;;F01166;I03872;Kind
+Kante;;;;;;;F01174;I03986;Kind
+Kante;;;;;;;F01174;I04137;Kind
+Kante;;;;;;;F01209;I04054;Kind
+Kante;;;;;;;F01209;I04124;Kind
+Kante;;;;;;;F01209;I04195;Kind
+Kante;;;;;;;F01209;I04243;Kind
+Kante;;;;;;;F01209;I04281;Kind
+Kante;;;;;;;F01209;I04323;Kind
+Kante;;;;;;;F01209;I04384;Kind
+Kante;;;;;;;F01209;I04484;Kind
+Kante;;;;;;;F01209;I04556;Kind
+Kante;;;;;;;F01209;I04614;Kind
+Kante;;;;;;;F01236;I04197;Kind
+Kante;;;;;;;F01236;I04240;Kind
+Kante;;;;;;;F01236;I04276;Kind
+Kante;;;;;;;F01236;I04325;Kind
+Kante;;;;;;;F01237;I04198;Kind
+Kante;;;;;;;F01237;I04237;Kind
+Kante;;;;;;;F01237;I04273;Kind
+Kante;;;;;;;F01237;I04312;Kind
+Kante;;;;;;;F01237;I04390;Kind
+Kante;;;;;;;F01237;I04473;Kind
+Kante;;;;;;;F01237;I04474;Kind
+Kante;;;;;;;F01237;I04526;Kind
+Kante;;;;;;;F01237;I04527;Kind
+Kante;;;;;;;F01237;I04564;Kind
+Kante;;;;;;;F01237;I04626;Kind
+Kante;;;;;;;F01242;I04227;Kind
+Kante;;;;;;;F01256;I04277;Kind
+Kante;;;;;;;F01256;I04307;Kind
+Kante;;;;;;;F01256;I04372;Kind
+Kante;;;;;;;F01256;I04469;Kind
+Kante;;;;;;;F01256;I04542;Kind
+Kante;;;;;;;F01256;I04605;Kind
+Kante;;;;;;;F01272;I04377;Kind
+Kante;;;;;;;F01272;I04483;Kind
+Kante;;;;;;;F01272;I04562;Kind
+Kante;;;;;;;F01272;I04604;Kind
+Kante;;;;;;;F01272;I04690;Kind
+Kante;;;;;;;F01272;I04779;Kind
+Kante;;;;;;;F01273;I04392;Kind
+Kante;;;;;;;F01273;I04490;Kind
+Kante;;;;;;;F01273;I04544;Kind
+Kante;;;;;;;F01273;I04623;Kind
+Kante;;;;;;;F01273;I04701;Kind
+Kante;;;;;;;F01273;I04818;Kind
+Kante;;;;;;;F01306;I04495;Kind
+Kante;;;;;;;F01306;I04549;Kind
+Kante;;;;;;;F01327;I04610;Kind
+Kante;;;;;;;F01327;I04668;Kind
+Kante;;;;;;;F01327;I04752;Kind
+Kante;;;;;;;F01327;I04849;Kind
+Kante;;;;;;;F01328;I04625;Kind
+Kante;;;;;;;F01328;I04675;Kind
+Kante;;;;;;;F01328;I04743;Kind
+Kante;;;;;;;F01328;I04793;Kind
+Kante;;;;;;;F01328;I04875;Kind
+Kante;;;;;;;F01328;I04952;Kind
+Kante;;;;;;;F01328;I05064;Kind
+Kante;;;;;;;F01328;I05174;Kind
+Kante;;;;;;;F01336;I04658;Kind
+Kante;;;;;;;F01336;I04713;Kind
+Kante;;;;;;;F01336;I04820;Kind
+Kante;;;;;;;F01336;I04932;Kind
+Kante;;;;;;;F01359;I04787;Kind
+Kante;;;;;;;F01396;I04949;Kind
+Kante;;;;;;;F01396;I05063;Kind
+Kante;;;;;;;F01396;I05187;Kind
+Kante;;;;;;;F01396;I05283;Kind
+Kante;;;;;;;F01396;I05344;Kind
+Kante;;;;;;;F01396;I05391;Kind
+Kante;;;;;;;F01401;I04980;Kind
+Kante;;;;;;;F01423;I05051;Kind
+Kante;;;;;;;F01423;I05108;Kind
+Kante;;;;;;;F01423;I05196;Kind
+Kante;;;;;;;F01423;I05274;Kind
+Kante;;;;;;;F01423;I05314;Kind
+Kante;;;;;;;F01423;I05342;Kind
+Kante;;;;;;;F01423;I05392;Kind
+Kante;;;;;;;F01423;I05428;Kind
+Kante;;;;;;;F01423;I05507;Kind
+Kante;;;;;;;F01447;I05161;Kind
+Kante;;;;;;;F01447;I05281;Kind
+Kante;;;;;;;F01447;I05319;Kind
+Kante;;;;;;;F01447;I05380;Kind
+Kante;;;;;;;F01474;I05299;Kind
+Kante;;;;;;;F01474;I05336;Kind
+Kante;;;;;;;F01474;I05390;Kind
+Kante;;;;;;;F01474;I05553;Kind
+Kante;;;;;;;F01474;I05605;Kind
+Kante;;;;;;;F01508;I05497;Kind
+Kante;;;;;;;F01508;I05580;Kind
+Kante;;;;;;;F01508;I05709;Kind
+Kante;;;;;;;F01508;I05788;Kind
+Kante;;;;;;;F01509;I05589;Kind
+Kante;;;;;;;F01509;I05837;Kind
+Kante;;;;;;;F01523;I05491;Kind
+Kante;;;;;;;F01523;I05534;Kind
+Kante;;;;;;;F01523;I05601;Kind
+Kante;;;;;;;F01523;I05745;Kind
+Kante;;;;;;;F01523;I05815;Kind
+Kante;;;;;;;F01523;I05882;Kind
+Kante;;;;;;;F01530;I05528;Kind
+Kante;;;;;;;F01530;I05555;Kind
+Kante;;;;;;;F01530;I05581;Kind
+Kante;;;;;;;F01530;I05612;Kind
+Kante;;;;;;;F01530;I05661;Kind
+Kante;;;;;;;F01530;I05711;Kind
+Kante;;;;;;;F01530;I05758;Kind
+Kante;;;;;;;F01530;I05810;Kind
+Kante;;;;;;;F01530;I05863;Kind
+Kante;;;;;;;F01530;I05907;Kind
+Kante;;;;;;;F01587;I05819;Kind
+Kante;;;;;;;F01587;I05858;Kind
+Kante;;;;;;;F01590;I05876;Kind
+Kante;;;;;;;F01590;I05965;Kind
+Kante;;;;;;;F01590;I06030;Kind
+Kante;;;;;;;F01593;I05842;Kind
+Kante;;;;;;;F01593;I05873;Kind
+Kante;;;;;;;F01599;I05874;Kind
+Kante;;;;;;;F01599;I05910;Kind
+Kante;;;;;;;F01599;I06012;Kind
+Kante;;;;;;;F01599;I06150;Kind
+Kante;;;;;;;F01599;I06232;Kind
+Kante;;;;;;;F01648;I06110;Kind
+Kante;;;;;;;F01648;I06163;Kind
+Kante;;;;;;;F01648;I06213;Kind
+Kante;;;;;;;F01717;I06494;Kind
+Kante;;;;;;;F01717;I06638;Kind
+Kante;;;;;;;F01717;I06753;Kind
+Kante;;;;;;;F01717;I06820;Kind
+Kante;;;;;;;F01717;I06910;Kind
+Kante;;;;;;;F01717;I07273;Kind
+Kante;;;;;;;F01726;I06458;Kind
+Kante;;;;;;;F01726;I06487;Kind
+Kante;;;;;;;F01726;I06549;Kind
+Kante;;;;;;;F01726;I06608;Kind
+Kante;;;;;;;F01726;I06704;Kind
+Kante;;;;;;;F01726;I06801;Kind
+Kante;;;;;;;F01726;I07047;Kind
+Kante;;;;;;;F01726;I07122;Kind
+Kante;;;;;;;F01739;I06517;Kind
+Kante;;;;;;;F01769;I06658;Kind
+Kante;;;;;;;F01769;I06756;Kind
+Kante;;;;;;;F01769;I06878;Kind
+Kante;;;;;;;F01769;I07102;Kind
+Kante;;;;;;;F01769;I07373;Kind
+Kante;;;;;;;I02498;F00867;Elternteil/Partner
+Kante;;;;;;;I02499;F00867;Elternteil/Partner
+Kante;;;;;;;I02535;F00988;Elternteil/Partner
+Kante;;;;;;;I02535;F01161;Elternteil/Partner
+Kante;;;;;;;I02550;F00883;Elternteil/Partner
+Kante;;;;;;;I02551;F00883;Elternteil/Partner
+Kante;;;;;;;I02558;F00880;Elternteil/Partner
+Kante;;;;;;;I02559;F00880;Elternteil/Partner
+Kante;;;;;;;I02640;F00903;Elternteil/Partner
+Kante;;;;;;;I02641;F00903;Elternteil/Partner
+Kante;;;;;;;I02681;F01069;Elternteil/Partner
+Kante;;;;;;;I02682;F00910;Elternteil/Partner
+Kante;;;;;;;I02683;F00910;Elternteil/Partner
+Kante;;;;;;;I02695;F01069;Elternteil/Partner
+Kante;;;;;;;I02696;F00912;Elternteil/Partner
+Kante;;;;;;;I02697;F00912;Elternteil/Partner
+Kante;;;;;;;I02699;F01141;Elternteil/Partner
+Kante;;;;;;;I02801;F00939;Elternteil/Partner
+Kante;;;;;;;I02802;F00939;Elternteil/Partner
+Kante;;;;;;;I02809;F01056;Elternteil/Partner
+Kante;;;;;;;I02809;F01138;Elternteil/Partner
+Kante;;;;;;;I02809;F01166;Elternteil/Partner
+Kante;;;;;;;I02812;F00942;Elternteil/Partner
+Kante;;;;;;;I02813;F00942;Elternteil/Partner
+Kante;;;;;;;I02851;F01112;Elternteil/Partner
+Kante;;;;;;;I02906;F01062;Elternteil/Partner
+Kante;;;;;;;I02911;F01102;Elternteil/Partner
+Kante;;;;;;;I02911;F01246;Elternteil/Partner
+Kante;;;;;;;I03009;F01103;Elternteil/Partner
+Kante;;;;;;;I03009;F01144;Elternteil/Partner
+Kante;;;;;;;I03009;F01148;Elternteil/Partner
+Kante;;;;;;;I03012;F00988;Elternteil/Partner
+Kante;;;;;;;I03018;F00987;Elternteil/Partner
+Kante;;;;;;;I03019;F00987;Elternteil/Partner
+Kante;;;;;;;I03041;F01133;Elternteil/Partner
+Kante;;;;;;;I03041;F01306;Elternteil/Partner
+Kante;;;;;;;I03067;F01141;Elternteil/Partner
+Kante;;;;;;;I03067;F01174;Elternteil/Partner
+Kante;;;;;;;I03078;F01133;Elternteil/Partner
+Kante;;;;;;;I03189;F01184;Elternteil/Partner
+Kante;;;;;;;I03247;F01198;Elternteil/Partner
+Kante;;;;;;;I03293;F01237;Elternteil/Partner
+Kante;;;;;;;I03331;F01056;Elternteil/Partner
+Kante;;;;;;;I03353;F01306;Elternteil/Partner
+Kante;;;;;;;I03354;F01062;Elternteil/Partner
+Kante;;;;;;;I03423;F01236;Elternteil/Partner
+Kante;;;;;;;I03450;F01242;Elternteil/Partner
+Kante;;;;;;;I03516;F01256;Elternteil/Partner
+Kante;;;;;;;I03540;F01102;Elternteil/Partner
+Kante;;;;;;;I03541;F01103;Elternteil/Partner
+Kante;;;;;;;I03592;F01112;Elternteil/Partner
+Kante;;;;;;;I03603;F01327;Elternteil/Partner
+Kante;;;;;;;I03611;F01273;Elternteil/Partner
+Kante;;;;;;;I03616;F01272;Elternteil/Partner
+Kante;;;;;;;I03639;F01273;Elternteil/Partner
+Kante;;;;;;;I03656;F01289;Elternteil/Partner
+Kante;;;;;;;I03721;F01290;Elternteil/Partner
+Kante;;;;;;;I03733;F01138;Elternteil/Partner
+Kante;;;;;;;I03750;F01144;Elternteil/Partner
+Kante;;;;;;;I03778;F01148;Elternteil/Partner
+Kante;;;;;;;I03820;F01161;Elternteil/Partner
+Kante;;;;;;;I03838;F01166;Elternteil/Partner
+Kante;;;;;;;I03843;F01336;Elternteil/Partner
+Kante;;;;;;;I03869;F01174;Elternteil/Partner
+Kante;;;;;;;I03908;F01184;Elternteil/Partner
+Kante;;;;;;;I03968;F01198;Elternteil/Partner
+Kante;;;;;;;I04050;F01209;Elternteil/Partner
+Kante;;;;;;;I04051;F01209;Elternteil/Partner
+Kante;;;;;;;I04076;F01342;Elternteil/Partner
+Kante;;;;;;;I04124;F01401;Elternteil/Partner
+Kante;;;;;;;I04178;F01237;Elternteil/Partner
+Kante;;;;;;;I04183;F01236;Elternteil/Partner
+Kante;;;;;;;I04194;F01246;Elternteil/Partner
+Kante;;;;;;;I04195;F01447;Elternteil/Partner
+Kante;;;;;;;I04196;F01242;Elternteil/Partner
+Kante;;;;;;;I04227;F01359;Elternteil/Partner
+Kante;;;;;;;I04227;F01396;Elternteil/Partner
+Kante;;;;;;;I04243;F01438;Elternteil/Partner
+Kante;;;;;;;I04274;F01256;Elternteil/Partner
+Kante;;;;;;;I04281;F01485;Elternteil/Partner
+Kante;;;;;;;I04307;F01474;Elternteil/Partner
+Kante;;;;;;;I04312;F01396;Elternteil/Partner
+Kante;;;;;;;I04312;F01508;Elternteil/Partner
+Kante;;;;;;;I04342;F01272;Elternteil/Partner
+Kante;;;;;;;I04384;F01474;Elternteil/Partner
+Kante;;;;;;;I04413;F01289;Elternteil/Partner
+Kante;;;;;;;I04421;F01290;Elternteil/Partner
+Kante;;;;;;;I04483;F01530;Elternteil/Partner
+Kante;;;;;;;I04484;F01509;Elternteil/Partner
+Kante;;;;;;;I04593;F01327;Elternteil/Partner
+Kante;;;;;;;I04600;F01328;Elternteil/Partner
+Kante;;;;;;;I04601;F01328;Elternteil/Partner
+Kante;;;;;;;I04604;F01508;Elternteil/Partner
+Kante;;;;;;;I04623;F01484;Elternteil/Partner
+Kante;;;;;;;I04646;F01336;Elternteil/Partner
+Kante;;;;;;;I04666;F01342;Elternteil/Partner
+Kante;;;;;;;I04668;F01509;Elternteil/Partner
+Kante;;;;;;;I04675;F01587;Elternteil/Partner
+Kante;;;;;;;I04690;F01590;Elternteil/Partner
+Kante;;;;;;;I04772;F01359;Elternteil/Partner
+Kante;;;;;;;I04935;F01401;Elternteil/Partner
+Kante;;;;;;;I05052;F01423;Elternteil/Partner
+Kante;;;;;;;I05053;F01423;Elternteil/Partner
+Kante;;;;;;;I05063;F01593;Elternteil/Partner
+Kante;;;;;;;I05086;F01438;Elternteil/Partner
+Kante;;;;;;;I05162;F01447;Elternteil/Partner
+Kante;;;;;;;I05274;F01599;Elternteil/Partner
+Kante;;;;;;;I05283;F01599;Elternteil/Partner
+Kante;;;;;;;I05299;F01648;Elternteil/Partner
+Kante;;;;;;;I05299;F01804;Elternteil/Partner
+Kante;;;;;;;I05320;F01484;Elternteil/Partner
+Kante;;;;;;;I05323;F01485;Elternteil/Partner
+Kante;;;;;;;I05380;F01593;Elternteil/Partner
+Kante;;;;;;;I05492;F01523;Elternteil/Partner
+Kante;;;;;;;I05493;F01523;Elternteil/Partner
+Kante;;;;;;;I05525;F01530;Elternteil/Partner
+Kante;;;;;;;I05534;F01691;Elternteil/Partner
+Kante;;;;;;;I05580;F01653;Elternteil/Partner
+Kante;;;;;;;I05589;F01717;Elternteil/Partner
+Kante;;;;;;;I05605;F01691;Elternteil/Partner
+Kante;;;;;;;I05802;F01587;Elternteil/Partner
+Kante;;;;;;;I05815;F01726;Elternteil/Partner
+Kante;;;;;;;I05817;F01590;Elternteil/Partner
+Kante;;;;;;;I05858;F01717;Elternteil/Partner
+Kante;;;;;;;I05874;F01739;Elternteil/Partner
+Kante;;;;;;;I05910;F01769;Elternteil/Partner
+Kante;;;;;;;I06012;F01810;Elternteil/Partner
+Kante;;;;;;;I06087;F01648;Elternteil/Partner
+Kante;;;;;;;I06113;F01653;Elternteil/Partner
+Kante;;;;;;;I06442;F01726;Elternteil/Partner
+Kante;;;;;;;I06494;F02095;Elternteil/Partner
+Kante;;;;;;;I06518;F01739;Elternteil/Partner
+Kante;;;;;;;I06636;F01769;Elternteil/Partner
+Kante;;;;;;;I06638;F02127;Elternteil/Partner
+Kante;;;;;;;I06765;F01804;Elternteil/Partner
+Kante;;;;;;;I06813;F01810;Elternteil/Partner
+Kante;;;;;;;I08018;F02095;Elternteil/Partner
+Kante;;;;;;;I08229;F02127;Elternteil/Partner
