@@ -39,36 +39,36 @@ Matricula: Bild 11 https://data.matricula-online.eu/de/deutschland/muenster/walt
 | ID | Nr. | Feld | ChatGPT | Claude | Gemini | Mehrheit | Jörg |
 |---|---|---|---|---|---|---|---|
 | WAL_KB022_1-011-01 | Nr. 31/1856 | Vater_NN | Bröß gen. Beßelmann | Bröß | Bröß? gen. Beßelmann | Bröß gen. Beßelmann | |
-| WAL_KB022_1-011-03 | Nr. 33/1856 | Pate2 | Maria Sophia Tolte? | Maria Sophia Poth | Maria Sophia Poth? | Maria Sophia Poth | |
-| WAL_KB022_1-011-04 | Nr. 34/1856 | Pate2 | Sophia Küppe | Sophia Hüppe | Sophia Hüppe? | Sophia Hüppe | |
+| WAL_KB022_1-011-03 | Nr. 33/1856 | Pate2 | Maria Sophia Tolte? | Maria Sophia Poth | Maria Sophia Poth? | Maria Sophia Poth | **Poth** |
+| WAL_KB022_1-011-04 | Nr. 34/1856 | Pate2 | Sophia Küppe | Sophia Hüppe | Sophia Hüppe? | Sophia Hüppe | **Hüppe** |
 | WAL_KB022_1-011-05 | Nr. 35/1856 | Mutter_NN | Schulte (Bockum) | Schulte (Bockum) | Schulte | Schulte (Bockum) | |
-| WAL_KB022_1-011-06 | Nr. 36/1856 | Mutter_NN | Schräder | Schräder | Schröder | Schräder | |
-| WAL_KB022_1-011-06 | Nr. 36/1856 | Pate2 | Christina Scherenerde? | Christina Schevenerdel | Christina Schevenerdel? | Christina Schevenerdel | |
+| WAL_KB022_1-011-06 | Nr. 36/1856 | Mutter_NN | Schräder | Schräder | Schröder | Schräder | **Schröder** (Gemini) |
+| WAL_KB022_1-011-06 | Nr. 36/1856 | Pate2 | Christina Scherenerde? | Christina Schevenerdel | Christina Schevenerdel? | Christina Schevenerdel | **Schevenerdel** |
 | WAL_KB022_1-011-07 | Nr. 37/1856 | Mutter_NN | Linke | Finke | Linke? | Linke | Finke? (F oder T) |
 | WAL_KB022_1-011-12 | Nr. 42/1856 | Mutter_NN | Tellermann? | Fellermann | Tellermann? | Tellermann? | Tellermann? (F oder T) |
-| WAL_KB022_1-011-13 | Nr. 43/1856 | Datum_ISO | 1856-05-17 | 1856-05-17 | 1856-05-18 | 1856-05-17 | |
+| WAL_KB022_1-011-13 | Nr. 43/1856 | Datum_ISO | 1856-05-17 | 1856-05-17 | 1856-05-18 | 1856-05-17 | **17.** |
 | WAL_KB022_1-011-13 | Nr. 43/1856 | Vater_NN | Stöne | Stöve | Stöve? | Stöve | **Stöve** |
 | WAL_KB022_1-011-13 | Nr. 43/1856 | Pate2 | Maria Catharina Stöne | Maria Catharina Stöve | Maria Catharina Stöve? | Maria Catharina Stöve | **Stöve** |
-| WAL_KB022_1-012-01 | Nr. 46/1856 | Pate1 | Johann Theodor Nöllbeck? | Johann Theodor Nottbeck | Johann Theodor Nottbeck? | Johann Theodor Nottbeck | |
+| WAL_KB022_1-012-01 | Nr. 46/1856 | Pate1 | Johann Theodor Nöllbeck? | Johann Theodor Nottbeck | Johann Theodor Nottbeck? | Johann Theodor Nottbeck | **Nottbeck** |
 | WAL_KB022_1-012-02 | Nr. 47/1856 | Mutter_NN | Tillmeier? | Fillmeier | Tillmeier? | Tillmeier? | Tillmeier? (F oder T) |
-| WAL_KB022_1-012-04 | Nr. 49/1856 | Vater_NN | Monse? | Morse? | Monse? | Monse? | |
-| WAL_KB022_1-012-06 | Nr. 51/1856 | Mutter_NN | Raudel? | Rautel? | Rautel? | Rautel? | |
-| WAL_KB022_1-012-06 | Nr. 51/1856 | Pate1 | Bernard Raudel? | Bernard Rautel? | Bernard Rautel? | Bernard Rautel? | |
+| WAL_KB022_1-012-04 | Nr. 49/1856 | Vater_NN | Monse? | Morse? | Monse? | Monse? | Mohne? |
+| WAL_KB022_1-012-06 | Nr. 51/1856 | Mutter_NN | Raudel? | Rautel? | Rautel? | Rautel? | Rauxel? |
+| WAL_KB022_1-012-06 | Nr. 51/1856 | Pate1 | Bernard Raudel? | Bernard Rautel? | Bernard Rautel? | Bernard Rautel? | Rauxel? |
 | WAL_KB022_1-012-06 | Nr. 51/1856 | Pate2 | Elisab. Bergmann nupta Sträterhof | Catharina Lechtenfeld | Elisab. Bergmann nupta Sträterhof? | Elisab. Bergmann nupta Sträterhof | |
-| WAL_KB022_1-012-07 | Nr. 52/1856 | Vater_NN | Nierhaue? | Nierhauve | Nierhauve | Nierhauve | |
-| WAL_KB022_1-012-07 | Nr. 52/1856 | Pate2 | Antonette Nierhaue? | Antonette Nierhauve | Antonette Nierhauve | Antonette Nierhauve | |
-| WAL_KB022_1-012-10 | Nr. 55/1856 | Vater_Ort_Hof | Brockenscheid, Ksp.? Castrop | Brockenscheid ? Castrop | Brockenscheid ? Castrop | Brockenscheid ? Castrop | |
+| WAL_KB022_1-012-07 | Nr. 52/1856 | Vater_NN | Nierhaue? | Nierhauve | Nierhauve | Nierhauve | **Nierhauve** |
+| WAL_KB022_1-012-07 | Nr. 52/1856 | Pate2 | Antonette Nierhaue? | Antonette Nierhauve | Antonette Nierhauve | Antonette Nierhauve | **Nierhauve** |
+| WAL_KB022_1-012-10 | Nr. 55/1856 | Vater_Ort_Hof | Brockenscheid, Ksp.? Castrop | Brockenscheid ? Castrop | Brockenscheid ? Castrop | Brockenscheid ? Castrop | ? Castrop (Wort wie vor Lünen) |
 | WAL_KB022_1-013-03 | Nr. 63/1856 | Pate2 | Elisabeth Bennes? | Elisabeth Bennes? in Herten | Elisabeth Bennes? | Elisabeth Bennes? | |
 | WAL_KB022_1-013-04 | Nr. 64/1856 | Vater_Ort_Hof | bey Waltrop (auf Hunst(e)in?) | bey Waltrop (auf Hundstein) | bey Waltrop (auf Hundstein?) | bey Waltrop (auf Hundstein) | |
-| WAL_KB022_1-013-05 | Nr. 65/1856 | Mutter_NN | Pasemann | Paßmann | Paßmann? | Paßmann | |
+| WAL_KB022_1-013-05 | Nr. 65/1856 | Mutter_NN | Pasemann | Paßmann | Paßmann? | Paßmann | **Paßmann** |
 | WAL_KB022_1-013-06 | Nr. 66/1856 | Pate2 | Eva Hünewinkel geb. Mennemeier | Eva Hünewinkel geb. Mennemeier | Eva Hünewinkel geb. Pennemeier? | Eva Hünewinkel geb. Mennemeier | |
-| WAL_KB022_1-013-08 | Nr. 68/1856 | Pate1 | Ernst Seppelmann? | Ernst Leppelmann | Ernst Leppelmann | Ernst Leppelmann | |
+| WAL_KB022_1-013-08 | Nr. 68/1856 | Pate1 | Ernst Seppelmann? | Ernst Leppelmann | Ernst Leppelmann | Ernst Leppelmann | **Leppelmann** |
 | WAL_KB022_1-013-09 | Nr. 69/1856 | Mutter_NN | Bramfel | Bramfel? | Bramsel | Bramfel | **Bramsel** (Gemini) |
 | WAL_KB022_1-013-09 | Nr. 69/1856 | Pate1 | Wilhelm Bramfel | Wilhelm Bramfel? | Wilhelm Bramsel | Wilhelm Bramfel | **Bramsel** (Gemini) |
 | WAL_KB022_1-013-14 | Nr. 74/1856 | Mutter_NN | Elfert? | Elfers? | Elfers? | Elfers? | **Elfers** |
-| WAL_KB022_1-013-14 | Nr. 74/1856 | Pate1 | Henrich Scherenerde? | Henrich Schevenerdel | Henrich Schevenerdel? | Henrich Schevenerdel | |
+| WAL_KB022_1-013-14 | Nr. 74/1856 | Pate1 | Henrich Scherenerde? | Henrich Schevenerdel | Henrich Schevenerdel? | Henrich Schevenerdel | **Schevenerdel** |
 | WAL_KB022_1-014-06 | Nr. 81/1856 | Vater_NN | Störkenbaum | Storkenbaum | Storkenbaum? | Storkenbaum | |
-| WAL_KB022_1-014-06 | Nr. 81/1856 | Pate1 | Johann Henrich Nierhaue? | Johann Henrich Nierhauve | Johann Henrich Nierhauve | Johann Henrich Nierhauve | |
+| WAL_KB022_1-014-06 | Nr. 81/1856 | Pate1 | Johann Henrich Nierhaue? | Johann Henrich Nierhauve | Johann Henrich Nierhauve | Johann Henrich Nierhauve | **Nierhauve** |
 | WAL_KB022_1-014-07 | Nr. 82/1856 | Vater_NN | Hofstedde | Kostedde | Kostedde? | Kostedde | |
 | WAL_KB022_1-014-07 | Nr. 82/1856 | Pate1 | Everhard Hofstedde | Everhard Kostedde | Everhard Kostedde? | Everhard Kostedde | |
 | WAL_KB022_1-014-09 | Nr. 84/1856 | Mutter_VN | Anna Maria | ?ina Maria | Anna Maria | Anna Maria | |
@@ -79,8 +79,8 @@ Matricula: Bild 11 https://data.matricula-online.eu/de/deutschland/muenster/walt
 | WAL_KB022_1-015-02 | Nr. 92/1856 | Pate1 | Wilhelm Schulte | Wilhelm Schulte auf? Horst | Wilhelm Schulte | Wilhelm Schulte | |
 | WAL_KB022_1-015-02 | Nr. 92/1856 | Pate2 | Elisabeth Riphaus gen. Schulte | Elisabeth Riphaus gen. Schulte sive Behmer | Elisabeth Riphaus gen. Schulte sive Behmer | Elisabeth Riphaus gen. Schulte sive Behmer | |
 | WAL_KB022_1-015-04 | Nr. 94/1856 | Pate1 | Stephan Grottenberg? | Stephan Trottenberg | Stephan Trottenberg | Stephan Trottenberg | Trottenberg? (F oder T) |
-| WAL_KB022_1-015-05 | Nr. 95/1856 | Mutter_NN | Nierhaue? | Nierhauve | Nierhauve | Nierhauve | |
-| WAL_KB022_1-015-05 | Nr. 95/1856 | Pate2 | Antonette Nierhaue? | Antonette Nierhauve | Antonette Nierhauve | Antonette Nierhauve | |
+| WAL_KB022_1-015-05 | Nr. 95/1856 | Mutter_NN | Nierhaue? | Nierhauve | Nierhauve | Nierhauve | **Nierhauve** |
+| WAL_KB022_1-015-05 | Nr. 95/1856 | Pate2 | Antonette Nierhaue? | Antonette Nierhauve | Antonette Nierhauve | Antonette Nierhauve | **Nierhauve** |
 
 ## Alle drei verschieden
 
