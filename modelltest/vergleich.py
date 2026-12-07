@@ -7,7 +7,8 @@ Schreibt modelltest/ergebnis_<modell>.csv (jedes Feld einzeln) und gibt Übersic
 
 Bewertung je Feld (nach Normalisierung: klein, ohne ?, Satzzeichen, mehrfache Leerzeichen):
   gleich    identisch
-  ähnlich   Zeichenähnlichkeit >= 0.8 (z. B. Spörckel/Spörckels, Joannes/Johannes)
+  ähnlich   Zeichenähnlichkeit >= 0.8 (z. B. Spörckel/Spörckels, Joannes/Johannes); gebeugte Formen
+            (Vincenten/Vincent, Nicolaßen/Nicolas) und Abkürzungen (Joh./Johan) zählen höchstens als ähnlich
   falsch    sonst
   fehlt     Referenz hat Wert, Modell leer
   zusatz    Modell hat Wert, Referenz leer (oft nur andere Feldzuordnung)
@@ -27,10 +28,26 @@ def norm(s):
     s = re.sub(r"[^\wäöüß\- ]", " ", s)
     return re.sub(r"\s+", " ", s).strip()
 
+def grundform(s):
+    """nur für den Vergleich: gebeugte Formen der Quelle (Vincenten, Nicolaßen, Henrichen, Hermers) auf den Stamm"""
+    out = []
+    for w in norm(s).replace("ß", "ss").split():
+        for end in ("en", "n", "s"):
+            if len(w) > 4 and w.endswith(end): w = w[: -len(end)]; break
+        out.append(w)
+    return " ".join(out)
+
 def aehnl(a, b):
-    a, b = norm(a), norm(b)
-    if not a and not b: return 1.0
-    return difflib.SequenceMatcher(None, a, b).ratio()
+    """Zeichenähnlichkeit; gebeugte Formen und Abkürzungen ("Joh." = Johan) zählen wie die Grundform"""
+    na, nb = norm(a), norm(b)
+    if not na and not nb: return 1.0
+    q = difflib.SequenceMatcher(None, na, nb).ratio()
+    if na and nb and q < 1:
+        q = max(q, min(0.95, difflib.SequenceMatcher(None, grundform(a), grundform(b)).ratio()))
+        for x, y in ((a, b), (b, a)):   # Abkürzung mit Punkt
+            x = (x or "").strip()
+            if x.endswith(".") and len(x) > 2 and norm(y).startswith(norm(x)): q = max(q, 0.9)
+    return q
 
 def paten(r):
     return [p for p in (r.get("Pate1"), r.get("Pate2"), r.get("Pate3")) if (p or "").strip()]
@@ -77,7 +94,8 @@ def feld_bewerten(feld, r, a):
         ref_uns = "?" in rv or feld in r.get("Unsicher", "") or kurz in r.get("Unsicher", "")
         mod_uns = "?" in av or feld in (a.get("Unsicher", "") or "")
         if feld == "Datum_ISO":
-            q = 1.0 if rv.strip() == av.strip() else (0.85 if rv[:7] == av[:7] and rv[:7] else 0.0)
+            # gleicher Monat zählt nur dann als ähnlich, wenn eine Seite keinen Tag hat; anderer Tag = falsch
+            q = 1.0 if rv.strip() == av.strip() else (0.85 if rv[:7] == av[:7] and rv[:7] and min(len(rv.strip()), len(av.strip())) < 10 else 0.0)
         else:
             q = aehnl(rv, av)
     if not norm(rv) and not norm(av): return None

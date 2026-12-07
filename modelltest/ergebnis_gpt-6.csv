@@ -2,7 +2,7 @@
 HOR_KB001_1_004;HOR_KB001_1-004-01;1;Datum_ISO;1651-03-25;1651-03-25;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-01;1;Kind_Vorname;Mechtildis;Mechtildis?;1.00;gleich;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-01;1;Geschlecht;w;w;1.00;gleich;;
-HOR_KB001_1_004;HOR_KB001_1-004-01;1;Vater_Vorname;Vincent;Vincenten;0.88;ähnlich;;
+HOR_KB001_1_004;HOR_KB001_1-004-01;1;Vater_Vorname;Vincent;Vincenten;0.95;ähnlich;;
 HOR_KB001_1_004;HOR_KB001_1-004-01;1;Vater_Nachname;Schmidt?;Schmit?;0.92;ref_uns;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-01;1;Paten;"Albert Heidtfeldt; Mechtildis Westkamp";"Albert Huitsfelt?; Mechtildis? Wolskamp?";0.87;ref_uns;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-02;2;Datum_ISO;1651-04-10;1651-04-10;1.00;gleich;;
@@ -10,25 +10,25 @@ HOR_KB001_1_004;HOR_KB001_1-004-02;2;Kind_Vorname;Hans Melchior;Hans Malchior;0.
 HOR_KB001_1_004;HOR_KB001_1-004-02;2;Geschlecht;m;m;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-02;2;Vater_Vorname;Johan;Johan;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-02;2;Vater_Nachname;Becker;Krabben?;0.31;falsch;ja;
-HOR_KB001_1_004;HOR_KB001_1-004-02;2;Paten;"Melchior Wißman?; Johan Lippert; Elisabeth zu Overwasser?";"Malchior Oßing?; Elisabeth; Cristina Plimp?";0.54;ref_uns;ja;
+HOR_KB001_1_004;HOR_KB001_1-004-02;2;Paten;"Melchior Wißman?; Johan Lippert; Elisabeth zu Overwasser?";"Malchior Oßing?; Elisabeth; Cristina Plimp?";0.55;ref_uns;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-03;3;Datum_ISO;1651-04-13;1651-04-13;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-03;3;Kind_Vorname;Wilhelmus;Wilhelmus;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-03;3;Geschlecht;m;m;1.00;gleich;;
-HOR_KB001_1_004;HOR_KB001_1-004-03;3;Vater_Vorname;Nicolas;Nicolaßen;0.75;falsch;;ja
-HOR_KB001_1_004;HOR_KB001_1-004-03;3;Vater_Nachname;Klauerkamp;Planckerman?;0.48;ref_uns;ja;
-HOR_KB001_1_004;HOR_KB001_1-004-03;3;Paten;"Reinerus Otto; Gertrudis Fabritius";"Reinergis? Otto; Bertrudis? Fabricij?";0.85;ähnlich;ja;
+HOR_KB001_1_004;HOR_KB001_1-004-03;3;Vater_Vorname;Nicolas;Nicolaßen;0.86;ähnlich;;
+HOR_KB001_1_004;HOR_KB001_1-004-03;3;Vater_Nachname;Klauerkamp;Planckerman?;0.50;ref_uns;ja;
+HOR_KB001_1_004;HOR_KB001_1-004-03;3;Paten;"Reinerus Otto; Gertrudis Fabritius";"Reinergis? Otto; Bertrudis? Fabricij?";0.86;ähnlich;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-04;4;Datum_ISO;1651-06-04;1651-06-04;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-04;4;Kind_Vorname;Wilhelmus;Wilhelmus;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-04;4;Geschlecht;m;m;1.00;gleich;;
-HOR_KB001_1_004;HOR_KB001_1-004-04;4;Vater_Vorname;Melchior;Malchioren;0.78;falsch;;ja
-HOR_KB001_1_004;HOR_KB001_1-004-04;4;Vater_Nachname;Stuckele?;Stanghuls?;0.47;ref_uns;ja;
+HOR_KB001_1_004;HOR_KB001_1-004-04;4;Vater_Vorname;Melchior;Malchioren;0.88;ähnlich;;
+HOR_KB001_1_004;HOR_KB001_1-004-04;4;Vater_Nachname;Stuckele?;Stanghuls?;0.50;ref_uns;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-04;4;Paten;"Wilhelmus Schmidt; Elisabeth Schmidt";"Wilhelmus Schuyt?; Elisabeth Schmit?";0.91;ähnlich;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-05;5;Datum_ISO;1651-09-03;1651-09-03;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-05;5;Kind_Vorname;Gertrudis;Bertrudis?;0.89;ähnlich;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-05;5;Geschlecht;w;w;1.00;gleich;;
-HOR_KB001_1_004;HOR_KB001_1-004-05;5;Vater_Vorname;Joannes;Hermen;0.15;falsch;;ja
-HOR_KB001_1_004;HOR_KB001_1-004-05;5;Vater_Nachname;Sontag?;Sontags;0.92;ref_uns;;
-HOR_KB001_1_004;HOR_KB001_1-004-05;5;Paten;"Hannes? Klos zur Henrichenburg?; Gertrudis Silberfanger?";"Henrich Clos?; Barda? Eilersagers?";0.29;ref_uns;ja;
+HOR_KB001_1_004;HOR_KB001_1-004-05;5;Vater_Vorname;Joannes;Hermen;0.20;falsch;;ja
+HOR_KB001_1_004;HOR_KB001_1-004-05;5;Vater_Nachname;Sontag?;Sontags;0.95;ref_uns;;
+HOR_KB001_1_004;HOR_KB001_1-004-05;5;Paten;"Hannes? Klos zur Henrichenburg?; Gertrudis Silberfanger?";"Henrich Clos?; Barda? Eilersagers?";0.33;ref_uns;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-06;6;Datum_ISO;1651-11-26;1651-11-26;1.00;gleich;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-06;6;Kind_Vorname;Maria Margaretha;Maria Margaretha;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-06;6;Geschlecht;w;w;1.00;gleich;;
@@ -38,27 +38,27 @@ HOR_KB001_1_004;HOR_KB001_1-004-06;6;Paten;"Herman Deichman?; Margaretha Hemmerd
 HOR_KB001_1_004;HOR_KB001_1-004-07;7;Datum_ISO;1651-12-10;1651-12-10;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-07;7;Kind_Vorname;Joanna Christina;Joanna Christina;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-07;7;Geschlecht;w;w;1.00;gleich;;
-HOR_KB001_1_004;HOR_KB001_1-004-07;7;Vater_Vorname;Joachim;Jorgen;0.31;falsch;;ja
+HOR_KB001_1_004;HOR_KB001_1-004-07;7;Vater_Vorname;Joachim;Jorgen;0.36;falsch;;ja
 HOR_KB001_1_004;HOR_KB001_1-004-07;7;Vater_Nachname;Hermers?;Kramers?;0.71;ref_uns;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-07;7;Paten;"Georg Hemmerde?; Joanna Christina Dickebrock? zur Malenburg?";"Georg Hannorde?; Joanna Christina von Aschebrock?";0.69;ref_uns;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-08;;(Eintrag);Wessel Hermers?;;;nicht gefunden;;
 HOR_KB001_1_004;HOR_KB001_1-004-09;9;Datum_ISO;1652-01-06;1652-01-06;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-09;9;Kind_Vorname;Catharina;Catharina;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-09;9;Geschlecht;w;w;1.00;gleich;;
-HOR_KB001_1_004;HOR_KB001_1-004-09;9;Mutter_Vorname;;Elisabeth;0.00;zusatz;;
-HOR_KB001_1_004;HOR_KB001_1-004-09;9;Mutter_Nachname;Elisabeth;Richters;0.24;falsch;;ja
-HOR_KB001_1_004;HOR_KB001_1-004-09;9;Paten;"Richters?; Amandt Deiter? zu Meckinghoven; Anna Brandts";"Amanda? ?; Anna Bramdt?";0.46;ref_uns;ja;
+HOR_KB001_1_004;HOR_KB001_1-004-09;9;Mutter_Vorname;Elisabeth;Elisabeth;1.00;gleich;;
+HOR_KB001_1_004;HOR_KB001_1-004-09;9;Mutter_Nachname;Richters?;Richters;1.00;ref_uns;;
+HOR_KB001_1_004;HOR_KB001_1-004-09;9;Paten;"Amandt Deiter? zu Meckinghoven; Anna Brandts";"Amanda? ?; Anna Bramdt?";0.61;ref_uns;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-10;10;Datum_ISO;1652-01-14;1652-01-14;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-10;10;Kind_Vorname;Johannes;Johannes;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-10;10;Geschlecht;m;m;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-10;10;Vater_Vorname;Johan;Johan;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-10;10;Vater_Nachname;Deyers?;Seyers?;0.83;ref_uns;ja;
-HOR_KB001_1_004;HOR_KB001_1-004-10;10;Paten;"Johan Schulte zu Meckinghoven; Catharina Brass?";"Johan Cords?; Catharina Broch?";0.57;ref_uns;ja;
+HOR_KB001_1_004;HOR_KB001_1-004-10;10;Paten;"Johan Schulte zu Meckinghoven; Catharina Brass?";"Johan Cords?; Catharina Broch?";0.61;ref_uns;ja;
 HOR_KB001_1_004;;8;(Eintrag);;Elsabell? ;;zusätzlich;;
 HOR_KB001_1_020;HOR_KB001_1-020-01;1;Datum_ISO;1664-09-14;1664-09-14;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-01;1;Kind_Vorname;Catharina;Catharina;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-01;1;Geschlecht;w;w;1.00;gleich;;
-HOR_KB001_1_020;HOR_KB001_1-020-01;1;Vater_Vorname;Henrich;Henrichen;0.88;ähnlich;;
+HOR_KB001_1_020;HOR_KB001_1-020-01;1;Vater_Vorname;Henrich;Henrichen;0.95;ähnlich;;
 HOR_KB001_1_020;HOR_KB001_1-020-01;1;Vater_Nachname;Bidder?;Ridder;0.83;ref_uns;;
 HOR_KB001_1_020;HOR_KB001_1-020-01;1;Mutter_Vorname;Agatha;Agatha;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-01;1;Mutter_Nachname;Hennephoffs?;Hamphofs?;0.63;ref_uns;ja;
@@ -66,7 +66,7 @@ HOR_KB001_1_020;HOR_KB001_1-020-01;1;Paten;"Catharina auf der Heyden?; Vincent S
 HOR_KB001_1_020;HOR_KB001_1-020-02;2;Datum_ISO;1664-11-09;1664-11-09;1.00;gleich;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-02;2;Kind_Vorname;Albert Friderich;Albert Friderich;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-02;2;Geschlecht;m;m;1.00;gleich;;
-HOR_KB001_1_020;HOR_KB001_1-020-02;2;Vater_Vorname;Joh.;Johan;0.75;falsch;;ja
+HOR_KB001_1_020;HOR_KB001_1-020-02;2;Vater_Vorname;Joh.;Johan;0.90;ähnlich;;
 HOR_KB001_1_020;HOR_KB001_1-020-02;2;Vater_Nachname;Dinglage;Dinglagen?;0.94;ähnlich;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-02;2;Paten;"Albert Friderich von Westrem; Anna Lemmers?";"Albert Friderich von Westrum?; Anna Kramers?";0.86;ref_uns;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-03;3;Datum_ISO;1664-11-30;1664-11-30;1.00;gleich;;
@@ -75,32 +75,32 @@ HOR_KB001_1_020;HOR_KB001_1-020-03;3;Geschlecht;m;m;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-03;3;Vater_Vorname;Vincent;Vincent?;1.00;gleich;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-03;3;Vater_Nachname;Westkamp;Woestkamp?;0.94;ähnlich;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-03;3;Paten;"Vincent Klauerkamp; Anna Schaucke?";"Vincent Horneborger?; Anna Schmit";0.60;ref_uns;ja;
-HOR_KB001_1_020;HOR_KB001_1-020-04;4;Datum_ISO;1664-12-14;1664-12-17;0.85;ähnlich;;
+HOR_KB001_1_020;HOR_KB001_1-020-04;4;Datum_ISO;1664-12-14;1664-12-17;0.00;falsch;;ja
 HOR_KB001_1_020;HOR_KB001_1-020-04;4;Kind_Vorname;Anna Catharina;Anna Catharina;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-04;4;Geschlecht;w;w;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-04;4;Vater_Vorname;Herman;Heinman?;0.77;falsch;ja;
-HOR_KB001_1_020;HOR_KB001_1-020-04;4;Vater_Nachname;Knichemme?;Knichmans?;0.67;ref_uns;ja;
+HOR_KB001_1_020;HOR_KB001_1-020-04;4;Vater_Nachname;Knichemme?;Knichmans?;0.71;ref_uns;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-04;4;Paten;"Catharina Schlüters?; Everhard Duxall";"Catharina Schlüters?; Everhard? Huxoll?";0.93;ref_uns;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-05;5;Datum_ISO;1665-01;1665-01;1.00;gleich;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-05;5;Kind_Vorname;Catharina;Catharina;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-05;5;Geschlecht;w;w;1.00;gleich;;
-HOR_KB001_1_020;HOR_KB001_1-020-05;5;Vater_Vorname;Heinrich?;Hermann?;0.40;ref_uns;ja;
+HOR_KB001_1_020;HOR_KB001_1-020-05;5;Vater_Vorname;Heinrich?;Hermann?;0.43;ref_uns;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-05;5;Vater_Nachname;Duxall;Huxoll?;0.67;falsch;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-05;5;Vater_Ort_Hof;zu Meckinghoven;Maltinckhausen?;0.41;falsch;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-05;5;Paten;"Catharina Kruytgens?; Johan Overhage zu Meckinghoven";"Catharina Knickmans?; Johan Ouerhage?";0.64;ref_uns;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-06;6;Datum_ISO;1665-01-25;1665-01-25;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-06;6;Kind_Vorname;Joannes Henricus;Joannes Henricus;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-06;6;Geschlecht;m;m;1.00;gleich;;
-HOR_KB001_1_020;HOR_KB001_1-020-06;6;Vater_Vorname;Johann;Johannen;0.86;ähnlich;;
+HOR_KB001_1_020;HOR_KB001_1-020-06;6;Vater_Vorname;Johann;Johannen;0.91;ähnlich;;
 HOR_KB001_1_020;HOR_KB001_1-020-06;6;Vater_Nachname;Strathauß?;Strathauß?;1.00;ref_uns;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-06;6;Paten;"Johannes Dinglage; Maria Catharina Krafft?";"Johannes Dinglage?; Maria Catharina Henß?";0.88;ref_uns;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-07;7;Datum_ISO;1665-02-15;1665-02-15;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-07;7;Kind_Vorname;Mechell;Mechelt?;0.86;ähnlich;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-07;7;Geschlecht;w;w;1.00;gleich;;
-HOR_KB001_1_020;HOR_KB001_1-020-07;7;Vater_Vorname;Herman;Hermen?;0.83;ähnlich;ja;
+HOR_KB001_1_020;HOR_KB001_1-020-07;7;Vater_Vorname;Herman;Hermen?;0.89;ähnlich;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-07;7;Vater_Nachname;Kuyrell?;Huxoll?;0.46;ref_uns;ja;
-HOR_KB001_1_020;HOR_KB001_1-020-07;7;Vater_Ort_Hof;zu Beckem?;Beckem? hausen?;0.55;ref_uns;ja;
-HOR_KB001_1_020;HOR_KB001_1-020-07;7;Paten;"Mechell Kuyde?; Herman? Maijer? ?";"Mechelt? Huxols?; Henrich? Mayer?";0.57;ref_uns;ja;
+HOR_KB001_1_020;HOR_KB001_1-020-07;7;Vater_Ort_Hof;zu Beckem?;Beckem? hausen?;0.60;ref_uns;ja;
+HOR_KB001_1_020;HOR_KB001_1-020-07;7;Paten;"Mechell Kuyde?; Herman? Maijer? ?";"Mechelt? Huxols?; Henrich? Mayer?";0.59;ref_uns;ja;
 HOR_KB001_1_020;HOR_KB001_1-020-08;8;Datum_ISO;1665-05-21;1665-05-21;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-08;8;Kind_Vorname;Maria Sibilla;Maria Sibilla;1.00;gleich;;
 HOR_KB001_1_020;HOR_KB001_1-020-08;8;Geschlecht;w;w;1.00;gleich;;

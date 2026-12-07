@@ -6,15 +6,16 @@ Blindlesung laut Protokoll eingehalten.
 
 | Test | Jahre | Taufen Ref./Modell | Zeit | automatische Wertung „gut“ |
 |---|---|---|---|---|
-| HOR_KB001_1_004 | 1651–1652 | 10 / 10 | 3 Min. | 85 % |
-| HOR_KB001_1_020 | 1664–1665 | 8 / 8 | 2 Min. | 87 % |
+| HOR_KB001_1_004 | 1651–1652 | 10 / 10 | 3 Min. | 92,5 % |
+| HOR_KB001_1_020 | 1664–1665 | 8 / 8 | 2 Min. | 86,5 % |
 
 ## Die automatische Wertung allein trägt hier nicht
 - **Die Referenz ist selbst unsicher:** 17 der 18 Referenz-Taufen haben unsichere Felder. 28 Felder wertet
   `vergleich.py` deshalb gar nicht, darunter fast alle Paten.
 - **Gebeugte Formen:** Die Quelle schreibt „Vincenten“, „Nicolaßen“, „Malchioren“, „Henrichen“. ChatGPT übernimmt
   das wörtlich, wie der Prompt es verlangt. Unsere Erfassung hat die Grundform (Vincent, Nicolas, Melchior).
-  Das Skript zählt das als „ähnlich“ oder sogar als „falsch“. Es ist aber kein Lesefehler.
+  Das ist kein Lesefehler. Seit 7.12. zählt `vergleich.py` gebeugte Formen und Abkürzungen (Joh.) höchstens als
+  „ähnlich“, einen falschen Tag im Datum dagegen als „falsch“ (Werte oben nach dieser Änderung).
 - **Namen aus dem Register:** Einige Familiennamen der Referenz stammen aus dem späteren Namensregister R001_RT
   und nicht aus dem Taufeintrag selbst.
 
@@ -26,7 +27,7 @@ Blindlesung laut Protokoll eingehalten.
 | 004-05 Vater VN | Joannes | Hermen (ohne ?) | eher „Joannes“: **Referenz**, ChatGPT unbemerkt falsch |
 | 004-07 Vater VN | Joachim | Jorgen (ohne ?) | „Joachim“: **Referenz**, ChatGPT unbemerkt falsch |
 | 004-08 Kind | Wessel (Sohn) | Elsabell? (Geschl. ?) | „Sohn … Wessell“: **Referenz**; ChatGPT hat den Widerspruch selbst gemeldet |
-| 004-09 Mutter | (Spalten verschoben) | Elisabeth Richters | **ChatGPT**; die Referenzzeile in `taufen.csv` ist um eine Spalte verschoben (Datenfehler) |
+| 004-09 Mutter | (Spalten verschoben) | Elisabeth Richters | **ChatGPT**; die Referenzzeile war um eine Spalte verschoben (Datenfehler, am 7.12. mit 26 weiteren Zeilen behoben) |
 | 020-01/03 Paten | Vincent Schaucke?, Anna Schaucke? | Vincent Schmit, Anna Schmit | eher „Schmidt“: eher **ChatGPT** |
 | 020-04 Datum | 14 Xbris | 17 Xbris (ohne ?) | „14“: **Referenz**, ChatGPT unbemerkt falsch |
 | 020-05 Ort | zu Meckinghoven | Maltinckhausen? | „Mecking-hoven“: **Referenz**; ChatGPT liest Meckinghoven mehrfach als Maltinckhausen |
