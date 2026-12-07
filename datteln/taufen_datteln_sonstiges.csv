@@ -1,4 +1,22 @@
 ﻿Signatur;Bild;Seite_oder_Art;Art_oder_Datum;Inhalt;...
+KB006;006;3a;Notiz;1695;"Kopfzahl „1696“ oben auf S. 3a über dem Eintrag vom 30 Maij; nach Folge (Bild 5 endet 30.5.1695, S. 4 Kopf „1695“, Monate Juni/Juli fortlaufend) gehört die Seite zu 1695 – „1696“ wohl spätere irrige Ergänzung"
+KB006;007;4a;Notiz;;unten links unter dem letzten Eintrag Feder-/Schreibproben („v.d.?“, „N° &“), keine Einträge
+KB006;008;6;Jahresabschluss;1695;„Nomina Baptizati sunt 63“ (63 Getaufte 1695), darunter „Mutatur Annus 1696“
+KB006;008;6;Hinweis;1695;Zählung 1695 erfasst: 69 Taufen (Bilder 3–8, Zwillinge 27.7. als 2) gegenüber „63“ im Abschluss – Abweichung 6, Ursache offen (keine fehlende Seite erkennbar)
+KB006;009;7;Notiz;1696-03;unten auf S. 7 nur „Eod.“ ohne Eintrag – evtl. Fortsetzung auf Bild 010 prüfen
+KB006;014;12;Notiz;1696-12;17.12.1696: „baptizata Gertrudis parentibus“ ohne Eltern und Paten (als Taufe DAT_KB006-014-10 erfasst)
+KB006;015;12a;Jahresabschluss;1696;"„Nomina Baptizatorum 82“ (82 Getaufte 1696; erfasst 82 Einträge Bilder 8–14 – stimmt), darunter „Mutatur Annus et incipit 1697“"
+KB006;017;14a/15;Hinweis Peler-Suche;1697-04;Ähnliche Namen geprüft: Margaretha „Poer?“ (Mutter, [[DAT_KB006-017-06]]) und Cordt/Catharina „Poert“ ([[DAT_KB006-017-07]]) – Schreibung „Poert“ eindeutig mit -rt, daher nicht als Peler/Poeler gewertet
+KB006;020;18;Jahresabschluss;1697;„Nomina Baptizatorum Numero 70“ (erfasst 70 Taufen 1697, Bilder 15–20 – stimmt), darunter „Mutatur Annus et incipit Anno 1698“
+KB006;020;18;Hinweis Peler-Suche;1698-01;Familie Porte (Margaretha Porte ⚭ Joan Lüte, Joan Porte) – „Poert“ 1697 [[DAT_KB006-017-07]] gehört wohl hierher, nicht zu Peler/Poeler
+KB006;022;19a;Hinweis Peler-Suche;1698-04-12;"Bernardus Henricus, Vater Bernardus Os(ten?), Mutter Margaretha Schaper? [[DAT_KB006-022-04]] – Vorname passt, Familienname nach Schriftbild nicht Peler/Poeler (beginnt mit O/S, kein l); Bild prüfen, falls die Peler-Spur sonst leer bleibt"
+KB006;025;23;Jahresabschluss;1698;"„Nomina Baptizatorum Numero 67“ (Zahl überschrieben/gestrichen, Lesung 67? unsicher); erfasst 69 Taufen 1698 (Bilder 20–25) – Abweichung 2, Ursache offen"
+KB006;026;24;Notiz;1699-03-19;Pfarrer genannt: „D. Joes Wernerus Fabritius pastor pro tempore“ als Pate [[DAT_KB006-026-11]]
+KB006;027;24a;Hinweis Peler-Suche;1699-05-24;Bern. Henricus, Eltern Hen. Ho?derman und Anna [[DAT_KB006-027-06]] – Familienname nicht Peler
+KB006;029;27;Jahresabschluss;1699;"„Nomina Baptizatorum 56“ darunter „Mutatur Annus et incipit 1700“; erfasst 56 Taufen 1699 (Bilder 25–29) – stimmt"
+KB006;031;28a;Hinweis Peler-Suche;1700-05-16;"Familienname mit Endung -peler: Henricus Winpeler? in de Frenwinkel? ⚭ Barbara Westenbrock, Patin Angela Winpeler? [[DAT_KB006-031-05]]; ähnlich Catharina Vrnipelers 1696 [[DAT_KB006-010-06]], Catharina Winpelar? 1700 [[DAT_KB006-030-02]]. Nach Schriftbild eigener Name (Win-/Um-peler), kein Peler/Poeler – nur falls die Spur sonst leer bleibt"
+KB006;034;31a;Jahresabschluss;1700;"„Nomina Baptizatum Numero: 64“, darunter „Incipit Annus 1701“; erfasst 65 Taufen 1700 (Bilder 29–34) – Abweichung 1, evtl. Zwillinge 21.9. als ein Eintrag gezählt"
+KB006;035;33;Notiz;1701-04;"Großer Tintenfleck über dem Eintrag vom 24.4.1701 [[DAT_KB006-035-15]] und teils über 12./16.4.; Kopfzeile „Anno Domini Jubilei?“ (Jubeljahr 1700/01?)"
 KB022;Bild;Seite;Art;Datum;Kurzinhalt
 KB022;1;;Einband/leer;;Einband, keine Einträge
 KB022;2;1;Titelblatt;;"„Verzeichniß der Gebornen und Getauften in der Pfarre zum heil. Amandus? Datteln anfangend vom Jahre 1840 und endigend mit dem Jahre 1853? …“; unterschrieben „der Pfarrer …“ (Name unleserlich)"
