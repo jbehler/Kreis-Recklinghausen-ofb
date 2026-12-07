@@ -1,0 +1,66 @@
+TEIL 1 – Wortgetreue Lesung
+
+1 (links). 28 maij baptizatus Joannes fridericus filius legitimus / Christophori Settler? et Elisabethae stimans conjugum / patrinis Joanne friderico stiman et theresia muesfeld.
+
+2 (links). 1ma 8bris baptizatus Casparus franciscus Arnoldus / Xaverius Josephus Horn filius parentum Judaeorum / in Hukarde marx Samuel et Rachel Losman. / patrinis praenobili Domino advocato Casparo Arnoldo / Keus et catharina Elisabetha bergers.
+
+3 (links). 17 9bris baptizatus Casparus Arnoldus Josephus / Alexander filius legitimus werneri josephi spörkel / et mariae sibillae Hemerde conjugum patrinis praenobili / Domino advocato casparo Arnoldo Keus et catharina / Elisabetha [gestrichen: ?] Bergers.
+
+4 (links). 13 decembris baptizata Elisabetha maria? filia / legitima josephi mues et Annae mariae Bermans? / conjugum patrinis maria Elisabetha Smits? et / Henrico prein.
+
+5 (links). 20 febr. baptizatus Joannes theodorus filius legitimus / theodori plumpe et mariae Elisabethae schulte Hubert / conjugum patrinis Rdo Dno pastore theodoro Ketteler / et maria francisca schulte ostrop. [Rand: ex Raap?]
+
+6 (links). 1 martij baptizatus georgius Henricus filius legitimus / Henrici auverkamp et christinae Elisabethae Dällmans / conjugum patrinis georgio Henrico Dällman et / maria Elisabetha stratmans.
+
+7 (rechts). 10 aprilis baptizata Anna catharina francisca / filia legitima nicoli schulte Hubert et Annae / gertrudis Döhne conjugum patrinis Anna catharina / schulte Hubert et francisco Döhne.
+
+8 (rechts). 3 maij baptizata maria sibilla catharina Josepha / filia legitima Bernardi Broß? et Annae catharinae / Aders conjugum patrinis maria sibilla overbecks / et Joanne Ader.
+
+9 (rechts). 7. maij baptizata [gestrichen: fili?] maria josepha filia legitima / theodori holthort? et Annae catharinae forthmans conjugum / patrinis Joanne Antonio Rombeck et maria josepha Bielebeck?.
+
+10 (rechts). 7 maij baptizata maria gisbertina victoria filia legitima / Joannis theodori holthort? et [gestrichen: gisbertina Bule?] Annae / catharinae forthmans conjugum patrinis gisbertina Bule? / et Joanne Erich Ellinghaus.
+
+11 (rechts). 3. julij baptizatus vincentius wilhelmus Josephus / filius legitimus melchiorii Beneke et Annae mariae / Hüllsmans conjugum patrinis vincentio Beneke et / brigitta uphof.
+
+12 (rechts). 8va Julij baptizatus Joannes franciscus Bernardus / filius legitimus caspari Rensing et Helenae funke / conjugum patrinis francisco Lefert? et mariae Agathae / Rensing.
+
+13 (rechts). 10 Augusti baptizatus wernerus Josephus filius / legitimus werneri Beneke et mariae margarethae / brinckmans conjugum patrinis Josepho Beneke et Elisabetha / Cordts.
+
+14 (rechts). 17 Augusto baptizata maria Isabella theodora filia / legitima wilhelmi Beneke et Elisabethae spörkel / conjugum patrinis Isabella branckmans? et Rdo Dno / theodoro Ketteler.
+
+15 (rechts). 22 7bris baptizata francisca Lucia nicolina filia / legitima Joannis Henrici schulte Hubert et mariae / franciscae schulte ostrop conjugum patrinis Lucia / schulte ostrop et nicolao schulte Hubert. [Rand: ex ?]
+
+Sonstiges
+
+Seitenzahlen 4 und 5. Nach den Einträgen von 1781 steht: In fidem scripsi et subscripsi 31 decembris 1781 / Joannes theodorus Ketteler pastor in Horneburg. Danach Jahreskopf 1782, rechts wiederholt.
+
+TEIL 2 – Tabelle
+
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+1;links;28 maij;1781-05-28;Joannes fridericus;m;Christophori;Settler?;;Elisabethae;stimans;Joanne friderico stiman;theresia muesfeld;;Vater_Nachname;legitimus
+2;links;1ma 8bris;1781-10-01;Casparus franciscus Arnoldus Xaverius Josephus Horn;m;marx;Samuel;in Hukarde;Rachel;Losman;Casparo Arnoldo Keus;catharina Elisabetha bergers;;Vater_Vorname,Vater_Nachname;parentum Judaeorum, Aufteilung von marx Samuel unsicher, Pate praenobili Domino advocato
+3;links;17 9bris;1781-11-17;Casparus Arnoldus Josephus Alexander;m;werneri josephi;spörkel;;mariae sibillae;Hemerde;casparo Arnoldo Keus;catharina Elisabetha Bergers;;Bemerkung;legitimus, Pate praenobili Domino advocato, Streichung bei der Patin
+4;links;13 decembris;1781-12-13;Elisabetha maria?;w;josephi;mues;;Annae mariae;Bermans?;maria Elisabetha Smits?;Henrico prein;;Kind_Vorname,Mutter_Nachname,Pate1;legitima
+5;links;20 febr.;1782-02-20;Joannes theodorus;m;theodori;plumpe;;mariae Elisabethae;schulte Hubert;theodoro Ketteler;maria francisca schulte ostrop;;Bemerkung;legitimus, Pate Rdo Dno pastore, Rand ex Raap?
+6;links;1 martij;1782-03-01;georgius Henricus;m;Henrici;auverkamp;;christinae Elisabethae;Dällmans;georgio Henrico Dällman;maria Elisabetha stratmans;;;legitimus
+7;rechts;10 aprilis;1782-04-10;Anna catharina francisca;w;nicoli;schulte Hubert;;Annae gertrudis;Döhne;Anna catharina schulte Hubert;francisco Döhne;;;legitima
+8;rechts;3 maij;1782-05-03;maria sibilla catharina Josepha;w;Bernardi;Broß?;;Annae catharinae;Aders;maria sibilla overbecks;Joanne Ader;;Vater_Nachname;legitima
+9;rechts;7. maij;1782-05-07;maria josepha;w;theodori;holthort?;;Annae catharinae;forthmans;Joanne Antonio Rombeck;maria josepha Bielebeck?;;Vater_Nachname,Pate2,Bemerkung;legitima, fili? vor dem Vornamen gestrichen
+10;rechts;7 maij;1782-05-07;maria gisbertina victoria;w;Joannis theodori;holthort?;;Annae catharinae;forthmans;gisbertina Bule?;Joanne Erich Ellinghaus;;Vater_Nachname,Pate1,Bemerkung;legitima, Streichung gisbertina Bule? vor dem Namen der Mutter
+11;rechts;3. julij;1782-07-03;vincentius wilhelmus Josephus;m;melchiorii;Beneke;;Annae mariae;Hüllsmans;vincentio Beneke;brigitta uphof;;;legitimus
+12;rechts;8va Julij;1782-07-08;Joannes franciscus Bernardus;m;caspari;Rensing;;Helenae;funke;francisco Lefert?;mariae Agathae Rensing;;Pate1;legitimus
+13;rechts;10 Augusti;1782-08-10;wernerus Josephus;m;werneri;Beneke;;mariae margarethae;brinckmans;Josepho Beneke;Elisabetha Cordts;;;legitimus
+14;rechts;17 Augusto;1782-08-17;maria Isabella theodora;w;wilhelmi;Beneke;;Elisabethae;spörkel;Isabella branckmans?;theodoro Ketteler;;Pate1;legitima, zweiter Pate Rdo Dno
+15;rechts;22 7bris;1782-09-22;francisca Lucia nicolina;w;Joannis Henrici;schulte Hubert;;mariae franciscae;schulte ostrop;Lucia schulte ostrop;nicolao schulte Hubert;;Bemerkung;legitima, Rand ex ?
+```
+
+Anzahl der Taufen: 15.
+
+Fünf unsicherste Stellen
+
+1. Nr. 1, Settler?. Der unterstrichene Name ist im Wortinnern blass.
+2. Nr. 4, maria?. Dunkle Flecken bedecken den zweiten Vornamen fast vollständig.
+3. Nr. 4, Smits?. Über dem Patennamen liegen mehrere Tintenpunkte.
+4. Nr. 8, Broß?. Der Auslaut ist in blasser Tinte geschrieben.
+5. Nr. 15, ex ?. Das zweite Wort der Randnotiz liegt im Schatten des gewölbten Blattrandes.
