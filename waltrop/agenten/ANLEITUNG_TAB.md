@@ -10,12 +10,12 @@ Grundlage ist die Datteln-Anleitung (datteln/agenten/ANLEITUNG_TAB.md): Ausschni
 ## KB022_1 Taufen 1855–1874 (Matricula: „Mischbuch“)
 - Bild 1 ist das Archivdeckblatt. Es nennt Taufen 1855–1874 und Trauungen 1881–1883 in Rhade. Die Bildfolge KB022_1 enthält ab Bild 2 den Taufteil, bis zum Abschluss 1874 auf Bild 148. Grundlage ist die Stichprobe der Bilder 2, 5, 10, 20, …, 140 und 148 sowie die Bildliste. Die Trauungen sind bei Matricula separat als KB022_2 (Bilder 1–5), das Taufregister als KB022_1_RT (Bilder 1–8) abgelegt. Das Deckblatt nennt keine Firmungen oder Toten. [Deckblatt](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=1) · [Ende des Taufteils](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=148) · [Trauungen](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_2/) · [Taufregister](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1_RT/)
 - Vordruck „Geborne und Getaufte im Jahre …“ über beide Seiten, ca. 15 Zeilen je Doppelseite, Seitenzahl oben links (Bild 62 = S. 109, Bild 64 = S. 113).
-- links: Nr. | Tauf-Name | Tag und Stunde der Geburt (Buchstaben und Ziffern) | ehelich/unehelich | Vor- und Zuname des Vaters, Stand darunter
-- rechts: Mutter (Vor- und Zuname) | Wohnort der Eltern | Tag der Taufe und Name des Pfarrers | Taufpaten
+- Spaltenköpfe links: „Nro.“, „Tauf-Name des Kindes“, „Tag und Stunde der Geburt in Buchstaben und Ziffern“, „Ob es ehelich oder unehelich“, „Vor- und Zunamen des Vaters, auch Stand desselben“.
+- Spaltenköpfe rechts: „Vor- und Zunamen der Mutter“, „Wohnort der Eltern“, „Tag der Taufe und Name des Pfarrers, der es getauft“, „Namen der Taufpathen“.
 - Laufende Nummer je Jahr (1862: Nr. 85–99 auf Bild 62). Nottaufen/Totgeburten ohne Namen (sinngemäß „ein nach der Nottaufe gestorbenes Mädchen“, ohne Taufdatum, Schrägstrich) → sonstiges mit „Nr. x/Jahr“, für die Lückenprüfung mitzählen.
 - Sterbevermerke unter dem Taufnamen („+ 9.10.32“) → Bemerkung.
 - Auf Bild 2 stehen `Lorenz Pfarrer`, `Genderich? Capellan` und `Drecker vic. B.M.V.`. Bei der Lesung des Kaplans die Buchstabenfolge am jeweiligen Original prüfen.
-- Auf Bild 2 stehen unter anderem `Waltrop`, `Holthausen`, `Oberwiese`, `Leveringhausen` und `Elmenhorst` (teils mit `Bezirk Lünen`). Die jeweiligen Schreibweisen und Herkunftszusätze aus der Quelle übernehmen. [Matricula, Bild 2](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=2)
+- Im ersten Paket stehen unter anderem `Waltrop`, `Holthausen`, `Oberwiese`, `Leveringhausen`, `Lippe`, `Brockenscheid` und `Elmenhorst` (teils mit `Bezirk Lünen`). Die jeweiligen Schreibweisen und Herkunftszusätze aus der Quelle übernehmen. [Matricula, Bild 2](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=2) · [Bild 5](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=5)
 
 ## Ausgabeformat
 Wie Datteln (Pipe-getrennt, 18 Felder):
