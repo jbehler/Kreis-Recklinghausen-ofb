@@ -51,6 +51,10 @@ waltrop/                   Waltrop St. Peter – angelegt, Erfassung noch nicht 
   agenten/ANLEITUNG_TAB.md     Entwurf der Transkriptionsanleitung (Abweichungen zu Datteln)
   agenten/fortschritt.txt, status.py, waltrop2csv.py   wie Datteln
   bekannte_eintraege.csv       aus Horneburg schon zitierte Waltroper Einträge (bei Erfassung gegenprüfen)
+website/                   öffentliche Übersicht über alle OFBs (GitHub Pages), Anleitung: website/LIESMICH.md
+  seite/                       HTML/JS/CSS der Seite (hier gestalten)
+  bauen.py                     erzeugt Datensätze und Wortwolken nach website/_site/ (nicht eingecheckt)
+  quellen_stamm.csv, namensgruppen.csv, vornamen_formen.csv   von Hand gepflegte Zuordnungen
 ```
 
 ## Arbeitsabläufe
@@ -59,6 +63,12 @@ waltrop/                   Waltrop St. Peter – angelegt, Erfassung noch nicht 
 2. Scans laden, falls nicht vorhanden: `PFARREI=datteln-st-amandus python3 horneburg/matricula_dl.py KB024 datteln/scans`
 3. Nach `datteln/agenten/ANLEITUNG_TAB.md` 2–3 Bilder erfassen → `datteln/agenten/<Buch>_<von>-<bis>.txt`, nach jedem Bild Zeile in `fortschritt.txt`.
 4. `python3 datteln/datteln2csv.py` prüft Feldanzahl/doppelte IDs und schreibt `taufen_datteln.csv`. Kontrolle: laufende Nummern je Jahrgang lückenlos (siehe Jahresabschlüsse in `*_sonstiges`).
+
+**Website** (alle Agenten dürfen sie ändern, Regeln in `website/LIESMICH.md`)
+1. Seite in `website/seite/` bzw. Auswertungen in `website/bauen.py` ändern, keine Zahlen von Hand.
+2. `python3 website/bauen.py` muss fehlerfrei laufen, Seite lokal ansehen (`cd website/_site && python3 -m http.server`).
+3. Pull Request auf `main`; nach dem Merge baut `.github/workflows/website.yml` die Seite neu und veröffentlicht sie.
+4. Ist ein Buch fertig erfasst, in `website/quellen_stamm.csv` den Stand auf `erfasst` setzen.
 
 **Verknüpfung Horneburg** (im Ordner `horneburg/`)
 1. `python3 ofb_link.py` (erzeugt Personen, Familien, GEDCOM, Vorschläge)
@@ -76,6 +86,7 @@ Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Pr
 - Waltrop St. Peter (Dez. 2026 angelegt): Bildlisten aller Bücher, Anleitungsentwurf für KB022_1 (Taufen 1855–1874). ID-Schema `WAL_…`, Reihenfolge KB022_1, KB026, dann rückwärts (mit Jörg abgestimmt). Nur Bildliste laden: `NUR_INDEX=1 PFARREI=waltrop-st-peter python3 horneburg/matricula_dl.py <Buch> waltrop/scans`.
 - Querverweise zwischen den Kirchenbüchern (Dez. 2026): `querverweise.csv` im Hauptordner. Je Verweis auf ein anderes Buch oder eine andere Pfarrei (Randvermerk „getraut in …“, Wohnort Horneburg/Datteln) eine Zeile mit Quelle_ID, Ziel_ID, Status (eindeutig/vorschlag/offen/wohnort), Begründung und Spalte Entscheidung für Jörg. Horneburg und Datteln werden dabei nicht geändert. Für Waltrop gibt es dazu `waltrop/erwaehnungen_in_horneburg_datteln.csv`. Auftrag an ChatGPT zur Erfassung der Waltroper Taufen: `waltrop/agenten/AUFTRAG_CHATGPT.md`, Bilder je Paket mit `python3 waltrop/bilder_laden.py <SIG> <von> <bis>`.
 - Familie Peler/Behler (Dez. 2026): Bernardus Henricus Peler ⚭ Horneburg 24.4.1736 mit Dimissoriale (Heimatpfarrei unbekannt), sehr wahrscheinlich = Joannes Bernardus Behler ⚭ 1747 (Witwer). Dispens 16.2.1747 im Generalvikariatsprotokoll Köln GVP080 Bl. 37 gefunden (`quellen/gvp/`), ohne Herkunft. GVP-Bände haben vorne nur ein Sachregister (keine Namen); GVP069 (1736) Januar–Mai vollständig gelesen: kein Peler/Behler, keine Horneburger Lizenz (Ergebnis in `quellen/gvp/README.md`). Suche nach seiner Taufe in **Datteln KB006 (Taufen 1695–1712, lateinischer Fließtext)**: Anleitung `datteln/agenten/ANLEITUNG_KB006.md`, Bilder 1–5 fertig (`KB006_003-005.txt`), **weiter ab Bild 6** vollständig (mit Jörg abgestimmt), danach KB007 (1712–1736). Fund: 20.2.1695 Henricus, Eltern Joes Poëler et Margaretha [[DAT_KB006-004-01]] (querverweise.csv). Offen auf Bild 6: Kopfzahl „1696“ über „30 Maij“, obwohl Bild 5 schon mit 30 Maij 1695 endet – Jahr an der Folge prüfen. Scans laden: `PFARREI=datteln-st-amandus python3 horneburg/matricula_dl.py KB006 datteln/scans`.
+- Website (Dez. 2026): ersetzt das Claude-Artefakt „Ortsfamilienbuch Horneburg – Übersicht“, damit Claude, ChatGPT und Gemini sie pflegen können. Quelle `website/`, Veröffentlichung über GitHub Pages (Workflow `website.yml`). Vor dem Start muss Jörg das Repository öffentlich schalten und unter Settings → Pages die Quelle „GitHub Actions“ wählen.
 - `ofb_link.py` ist ohne festen `PYTHONHASHSEED` nicht deterministisch (Tod→Person-Zuordnungen wechseln); für Vorher/Nachher-Vergleiche `PYTHONHASHSEED=0` setzen.
 - Test lokaler Modelle (Open WebUI, „Inkling 2 Mini“) für Kurrent-Rohlesung läuft separat; Referenz: 30 geprüfte Zeilen aus KB028.
 - Modelltest (Dez. 2026): `modelltest/` – Prompt für ChatGPT u. a. (`PROMPT_CHATGPT.md`), 10 Testbilder 1651–1885 mit 102 Referenz-Taufen (`testbilder.csv`), Antworten unter `antworten/<modell>/`, Aufwand in `protokoll.csv`, Auswertung `python3 modelltest/vergleich.py <modell>`. Für Modelle, die selbst im Repository arbeiten (z. B. ChatGPT mit GitHub-Verbindung): `modelltest/ANLEITUNG_AGENT.md` (Bilder laden mit `python3 modelltest/bilder_laden.py`, blind lesen – vorhandene Lesungen nicht öffnen).
