@@ -17,24 +17,23 @@ Abschrift), ist noch nicht geprüft; das klären wir, bevor diese Bücher an der
 
 ## KB015 Taufen 1860–1901
 Stichprobe von Claude: Bilder 1, 3, 50 und 102. Alles Weitere ist ungeprüft und beim Lesen zu ergänzen.
-- Bild 1: Archivdeckblatt („Ahsen, Kirchenbuch nr. 15, 99 Blätter, Taufen 1860–1901“). Bild 2: leer bzw.
-  Vorsatz, bitte prüfen. Ab Bild 3 (Label T_001 = Blatt 1) beginnen die Taufen 1860. Bild 51 trägt das
-  Label T_048a, ist also ein eingeschobenes Blatt.
+- Bild 1: Archivdeckblatt („Ahsen, Kirchenbuch nr. 15, 99 Blätter, Taufen 1860–1901“, datiert 13.7.39, Dr. Börsting). Bild 2 (`T_000a`, Lesung Gemini, ungeprüft): linke Seite leer, rechte Seite Titelblatt „Verzeichniß der Gebornen und Getauften in der Pfarre Ahsen anfangend vom Jahre 1860 u. endigend mit 1901 … der Pfarrer zu Ahsen Niewöhner.“ Ab Bild 3 (Label T_001 = Blatt 1) beginnen die Taufen 1860. Bild 51 trägt das Label T_048a, ist also ein eingeschobenes Blatt.
   [Deckblatt](https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB015/?pg=1) ·
   [Bild 3](https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB015/?pg=3)
 - Gedruckter Vordruck „Geborne und Getaufte im Jahre …“ über beide Seiten. Das Jahr ist in Worten und
   Ziffern eingetragen. Blattzahl oben links und rechts (Bild 3 = 1, Bild 50 = 48).
-- Etwa 15–17 Einträge je Doppelseite, jeder Eintrag über zwei Zeilen.
+- Etwa 14–17 Einträge je Doppelseite, jeder Eintrag über zwei Zeilen.
 - Spaltenköpfe wie Waltrop KB022_1. Links: „No“, „Tauf-Name des Kindes“, „Tag und Stunde der Geburt in
   Buchstaben und Ziffern“, „Ob es ehelich oder unehelich“, „Vor- und Zunamen des Vaters, auch Stand
   desselben“. Rechts: „Vor- und Zunamen der Mutter“, „Wohnort der Eltern“, „Tag der Taufe und Name des
   Pfarrers, der es getauft“, „Namen der Taufpathen“.
-- Laufende Nummer je Jahr (1860: Nr. 1–17 auf Bild 3). „wie oben“ bei Vater, Mutter und Wohnort
-  (Zwillinge, z. B. Bild 50 Nr. 21) bedeutet: die Angaben des vorigen Eintrags übernehmen und in die
+- Laufende Nummer je Jahr (1860: Nr. 1–29 mit Jahresabschluss auf Bild 4; 1861: Nr. 1–14 auf Bild 5). „wie oben“ oder „dito“ bei Vater, Mutter und Wohnort
+  (Zwillinge, z. B. Bild 5 Nr. 13, Bild 50 Nr. 21) bedeutet: die Angaben des vorigen Eintrags übernehmen und in die
   Bemerkung „Eltern wie oben (Zwilling?)“ schreiben. Zwilling nur, wenn das Geburtsdatum gleich ist.
-- Taufender 1860er Jahre: „Nievöhner Pfarrer“ (wiederholt, oft „Nievöhner Pfr.“). Den Taufenden nur in die
-  Bemerkung, wenn er nicht der übliche Pfarrer ist.
-- Wohnorte in der Stichprobe: `Ahsen`, `Leven` (Bauerschaft). Andere Orte quellengetreu übernehmen.
+- Taufender 1860/61 (Lesung Gemini, ungeprüft): durchgehend `Niewöhner` (mit `w`, Unterschrift auf Bild 2 und 4: `Niewöhner, Pfarrer`).
+- Wohnorte in Paket 1 (Lesung Gemini, ungeprüft): ausschließlich `Ahsen` und `Leven` (Bauerschaft).
+- Häufige Stände in Paket 1 (Lesung Gemini, ungeprüft): `Tagelöhner`/`Taglöhner`, `Zimmermann`, `Schiffer`, `Schreiner`, `Wirth`, `Schmied`/`Schmiedemeister`, `Leinweber`, `Holzschuhmacher`, `Holzhändler`, `Colon`, `Schuster`.
+- Besonderheit der Hand Niewöhner (Lesung Gemini, ungeprüft): Paten-Einträge laufen am rechten Seitenrand öfter knapp bis an oder über die Randlinie; im Zweifel am Rand abgeschnittene Wortenden mit `…?` kennzeichnen. Uneheliche Kinder tragen in der Vaterspalte `Pater ignotus`.
 - Bild 102 (1901): kein Vordruck mehr, sondern handliniert mit den gleichen Spalten. Am Rand stehen
   spätere Heiratsvermerke („getraut mit … am … in …“). Sie kommen vollständig in die Bemerkung, und für
   jeden Ort außerhalb Ahsens kommt eine Zeile in `querverweise.csv`.
