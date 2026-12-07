@@ -23,7 +23,7 @@ Matricula: Bild 11 https://data.matricula-online.eu/de/deutschland/muenster/walt
 
 ## Ergebnis
 - 65 Taufen (1856 Nr. 31–99) und 5 sonstige Einträge, bei allen dreien mit denselben IDs; Jahresabschluss 1856 bei allen dreien Nr. 99, 59 Knaben und 40 Mädchen.
-- ChatGPT und Claude: Von 650 Namens- und Datumsfeldern (10 je Eintrag) sind 52 sind verschieden gelesen, 11 weitere unterscheiden sich nur in der Schreibweise (ß/ss, Komma, ie/i), bei 21 hat nur einer ein `?` gesetzt.
+- ChatGPT und Claude: Von 650 Namens- und Datumsfeldern (10 je Eintrag) sind 52 verschieden gelesen, 11 weitere unterscheiden sich nur in der Schreibweise (ß/ss, Komma, ie/i), bei 21 hat nur einer ein `?` gesetzt.
 - Wiederkehrende Unterschiede: Anfangsbuchstabe T/F/L (Tellermann/Fellermann, Tillmeier/Fillmeier, Tork?/Fork?, Linke/Finke), H/K und H/M (Hofstedde/Kostedde, Hollia/Mollia), Nierhaue?/Nierhauve (6 Stellen), Stöne/Stöve.
 - Sonstiges: Nr. 54/1856 Geburtstag 25.6. (ChatGPT) oder 21.6. (Claude, Gemini); Nr. 83/1856 Maijkötter? (ChatGPT), Maykötter (Claude), Pläßkötter? (Gemini).
 - Querverweise: gleich bei Wirdeier (Wanne 1909), Stöve und Koppelkamp (Horneburg) und Clemens Bergmann (STA_H_1886-011). Nur Claude: Herkunft Seppenrade? (013-04), Patin in Herten (013-03). Nur ChatGPT: Joseph Goebel (STA_H_1888-034) und 13 Verweise August Ridder → 013-05.
