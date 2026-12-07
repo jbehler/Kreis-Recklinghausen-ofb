@@ -3,6 +3,34 @@
 Lies diese Datei **vor jedem neuen Paket**. Hier steht, was Jörg und Claude an den bisherigen Paketen geprüft
 und korrigiert haben, und was daraus für die weitere Erfassung folgt. Neueste Rückmeldung oben.
 
+## Paket KB022_1 Bilder 6–10 (1855 Nr. 61–89, 1856 Nr. 1–30), geprüft am 7.12.2026
+
+Dieses Paket hat Claude unabhängig ein zweites Mal gelesen. Die Abweichungen beider Lesungen stehen mit Jörgs
+Entscheidungen in `waltrop/agenten/vergleich_006-010.md`.
+
+**Korrekturen von Jörg (in den Daten schon geändert):**
+
+| Was | ChatGPT | richtig | Was daraus folgt |
+|---|---|---|---|
+| Totgeburten Nr. 62, 63, 66/1855 | Mädchen | **Knäbchen** („todtgebornes Knäbchen“) | Gilt für alle drei Einträge: gleiches Wortbild, gleiche Lesung. |
+| Tauftag Nr. 3/1856 | 12ten | 12ten (bestätigt) | richtig gelesen |
+| Kößler? (4 Einträge) | Kößler? | **Köster** | Hier steht ein langes s vor t (ſt). |
+| Ligges (2 Einträge) | Ligges | **Tigges** | Ohne `?` erfasst. Ist der Anfangsbuchstabe nicht eindeutig (L/T/S), ein `?` setzen. |
+| Redeck (2 Einträge) | Redeck | **Predeck** | Der Anfangsbuchstabe fehlte. |
+| Vogelfang (3 Stellen) | Vogelfang | **Vogelsang** | Langes s und f verwechselt, ohne `?`. |
+| Vatermann? | Vatermann? | **Natermann** | Anfangsbuchstabe N/V; das `?` war richtig gesetzt. |
+| Pöpping | Pöpping | **Pepping** | e als ö gelesen, ohne `?`. |
+| Heuning? (2 Einträge) | Heuning? | **Henning** | u/n verwechselt; das `?` war richtig gesetzt. |
+
+**Gut war:**
+- Nummern, Jahresabschluss 1855 (Nr. 89) und Jahresdeckblatt 1856 sind richtig erfasst.
+- Der gestrichene Zusatz bei Nr. 16/1856 steht in der Bemerkung.
+- Die Gegenrichtung zum Standesamt (STA_H_1882-022) ist gefunden.
+
+**Für die nächsten Pakete:**
+- Ohne `?` geschrieben, aber falsch, waren Ligges, Redeck, Vogelfang und Pöpping.
+- Prüfe bei Familiennamen den ersten Buchstaben und lange s/f/ß besonders genau. Wenn du nicht sicher bist, setze ein `?`.
+
 ## Paket KB022_1 Bilder 1–5 (1855 Nr. 1–60), geprüft am 7.12.2026
 
 **Insgesamt gut.** Folgendes war richtig:
