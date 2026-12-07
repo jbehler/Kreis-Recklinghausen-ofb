@@ -46,6 +46,8 @@ Mohne?, Rauxel? (nicht Raudel?), Nierhauve (nicht Nierhaue?), Paßmann (nicht Pa
 Kostedde (nicht Hofstedde), Boelhauve, Tiemann, Mußhof, Hötting (nicht Wölting?), auf Hundstein; Nr. 54/1856 geboren am
 21.6. (nicht 25.6.), Nr. 83/1856 Maykötter. Vor „Castrop“ steht dasselbe ungeklärte Wort wie vor „Lünen“: `? Castrop`.
 Diese Namen kommen in späteren Paketen wieder vor; dort bitte dieselbe Lesung verwenden.
+In den Paketen 16–65 sind Bramfel → **Bramsel** und Scherenerdel? → **Schevenerdel** schon angeglichen (31 Einträge).
+Nr. 31/1856 Vater: „Bröß gen.? Hüfner? Beßelmann“. Das Wort vor Lünen/Castrop bleibt `?`.
 
 ## Paket KB022_1 Bilder 6–10 (1855 Nr. 61–89, 1856 Nr. 1–30), geprüft am 7.12.2026
 
