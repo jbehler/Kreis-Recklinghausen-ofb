@@ -18,8 +18,8 @@ Durchsicht (Bild 1, 20, 40, 60, 80, 100, 120, 140, 148 sowie index.csv):
   - rechts: `Vor- und Zunamen der Mutter.` | `Wohnort der Eltern.` | `Tag der Taufe und Name des Pfarrers, der es getauft.` | `Namen der Taufpathen.`
 - Laufende Nummer je Jahr. Nottaufen/Totgeburten ohne Namen (sinngemäß „ein nach der Nottaufe gestorbenes Knäbchen/Mädchen“, „ein todtgebornes Mädchen“, ohne Taufdatum, Schrägstrich) → sonstiges mit „Nr. x/Jahr“, für die Lückenprüfung mitzählen.
 - Randvermerke unter dem Taufnamen (Sterbevermerke wie „+ 9.10.32“, Heiratsvermerke wie „Getr. …“, Legitimationsvermerke) → vollständig in Bemerkung.
-- **Taufende (gesichert):** `Lorenz Pfarrer` / `Pfarrer Lorenz`, `Genderich Capellan` / `Caplan`, `Drecker vicar. B.M.V.` / `vic. B.M.V.` / `Vicar Drecker`, `Dorfmüller cooperator` (ab ca. 1868), `Caplan Koch` (1868).
-- **Wohnorte (gesichert):** `Waltrop`, `bey Waltrop`, `Oberwiese`, `Leveringhausen`, `Holthausen`, `Brockenscheid`, `Elmenhorst`, `Lippe` (teils mit Zusätzen wie `Brambauer` oder Kirchspiel-/Ortszusätzen; stets quellengetreu erfassen).
+- **Taufende (Lesung Gemini, ungeprüft):** `Lorenz Pfarrer` / `Pfarrer Lorenz`, `Genderich Capellan` / `Caplan`, `Drecker vicar. B.M.V.` / `vic. B.M.V.` / `Vicar Drecker`, `Dorfmüller cooperator` (ab ca. 1868), `Caplan Koch` (1868).
+- **Wohnorte (Lesung Gemini, ungeprüft):** `Waltrop`, `bey Waltrop`, `Oberwiese`, `Leveringhausen`, `Holthausen`, `Brockenscheid`, `Elmenhorst`, `Lippe` (teils mit Zusätzen wie `Brambauer` oder Kirchspiel-/Ortszusätzen; stets quellengetreu erfassen).
 
 ## Ausgabeformat
 Wie Datteln (Pipe-getrennt, 18 Felder):
