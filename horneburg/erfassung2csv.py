@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
-"""Fügt alle erfassung_<Signatur>.txt (Pipe-getrennt) zu taufen.csv zusammen."""
-import csv, glob, os
+"""Fügt alle erfassung_<Signatur>.txt (Pipe-getrennt) zu taufen.csv zusammen.
+ACHTUNG (12/2026): taufen.csv wird inzwischen direkt gepflegt (Lesungskorrekturen stehen nur dort).
+Ein Neuaufbau aus den erfassung_*.txt würde diese Korrekturen überschreiben -> nur mit --erzwingen."""
+import csv, glob, os, sys
+if "--erzwingen" not in sys.argv:
+    sys.exit("taufen.csv wird direkt gepflegt; Neuaufbau würde Korrekturen überschreiben. Nur mit --erzwingen.")
 D = os.path.dirname(os.path.abspath(__file__))
 F = ["ID","Signatur","Matricula_Bild","KB_Seite","Datum_Quelle","Datum_ISO","Kind_Vorname","Geschlecht","Vater_Vorname",
      "Vater_Nachname","Vater_Ort_Hof","Mutter_Vorname","Mutter_Nachname","Pate1","Pate2","Pate3","Unsicher","Bemerkung","Ausschnitt","Link"]

@@ -34,7 +34,7 @@ P = lambda n: os.path.join(D, n)
 L = lambda f: list(csv.DictReader(open(P(f), encoding="utf-8-sig"), delimiter=";"))
 
 # ------------------------------------------------------------ Hilfen
-GEN = re.compile(r"\s+(?:gen\.?|gt\.?|genannt|genandt|dicta|dictus|condicta|condictus|cond\.?|alias|vulgo|geb\.?|geborne|geborene|nata)\s+.*$", re.I)
+GEN = re.compile(r"\s+(?:gen\.?|gt\.?|gnt\.?|genannt|genandt|dicta|dictus|condicta|condictus|cond\.?|alias|vulgo|geb\.?|geborne|geborene|nata)\s+.*$", re.I)
 def fam(nn):
     """Lautcode des Familiennamens (Teil vor 'genannt/alias/geb.')"""
     t = GEN.sub("", sauber(nn or ""))
@@ -51,7 +51,7 @@ def vnall(vn):
 def vnset(vn):
     return set(vorname_norm(vn or "").split()) - {"Maria"} or set(vorname_norm(vn or "").split())
 
-TAUFNAMEN_OHNE_RUF = {"Johann", "Maria", "Anna"}
+TAUFNAMEN_OHNE_RUF = {"Johann", "Johanna", "Maria", "Anna"}
 def rufnamen(vn):
     """normierte Vornamen ohne die üblichen Taufnamen Johann/Maria/Anna (außer wenn nur diese da sind)"""
     alle = vorname_norm(vn or "").split()
@@ -248,13 +248,13 @@ def nn_aehnlich(a, b):
     A, B = namensteile(a), namensteile(b)
     if A & B:
         return True
-    ta = [stamm(x).lower() for x in re.split(r"\s+(?:gen\.?|gt\.?|genannt|geb\.?|geborene|verw\.?)\s+", sauber(a or ""), flags=re.I) if stamm(x)]
-    tb = [stamm(x).lower() for x in re.split(r"\s+(?:gen\.?|gt\.?|genannt|geb\.?|geborene|verw\.?)\s+", sauber(b or ""), flags=re.I) if stamm(x)]
+    ta = [stamm(x).lower() for x in re.split(r"\s+(?:gen\.?|gt\.?|gnt\.?|genannt|geb\.?|geborene|verw\.?)\s+", sauber(a or ""), flags=re.I) if stamm(x)]
+    tb = [stamm(x).lower() for x in re.split(r"\s+(?:gen\.?|gt\.?|gnt\.?|genannt|geb\.?|geborene|verw\.?)\s+", sauber(b or ""), flags=re.I) if stamm(x)]
     return any(x[:1] == y[:1] and difflib.SequenceMatcher(None, x, y).ratio() >= 0.8 for x in ta for y in tb)
 def namensteile(nn):
     """Lautcodes aller Namensteile: 'Bramsel gt. Nierhoff' -> {Bramsel, Nierhoff}; ähnliche Schreibungen über 4-stelligen Code"""
     t = re.sub(r"\(.*?\)", " ", sauber(nn or ""))
-    teile = re.split(r"\s+(?:gen\.?|gt\.?|genannt|geb\.?|geborene|geborne|verw\.?|alias|vulgo)\s+", t, flags=re.I)
+    teile = re.split(r"\s+(?:gen\.?|gt\.?|gnt\.?|genannt|geb\.?|geborene|geborne|verw\.?|alias|vulgo)\s+", t, flags=re.I)
     return {koelner_phonetik(stamm(x))[:4] for x in teile if stamm(x)} - {""}
 def geburtsname(nn):
     mg = re.search(r"\b(?:geb\.?|geborene|geborne|geb)\s+(.+)$", nn or "", re.I)
@@ -502,7 +502,7 @@ def tod_reihenfolge():
         yield s_
     DRY = False
     yield from sorted(alle, key=lambda s_: (0 if erzwungen("Tod->Person", s_["ID"]) else 1, -dry_score.get(s_["ID"], -999), 0 if s_.get("STA") else 1))
-EP_STOP = {"geb", "gen", "genannt", "gt", "geborene", "geborne", "verw", "witwe", "horneburg", "gattin", "kinder", "text", "sive", "alias", "vulgo", "zum", "zur", "auff", "auf", "der", "den", "dem"}
+EP_STOP = {"geb", "gen", "genannt", "gt", "gnt", "geborene", "geborne", "verw", "witwe", "horneburg", "gattin", "kinder", "text", "sive", "alias", "vulgo", "zum", "zur", "auff", "auf", "der", "den", "dem"}
 def ep_woerter(nn):
     t = re.sub(r"\(.*?\)|[?.,;:]", " ", sauber(nn or ""))
     return [stamm(x).lower() for x in re.split(r"[\s\-]+", t) if len(x) >= 3 and x[:1].isupper() and x.lower() not in EP_STOP and stamm(x)]
@@ -1066,7 +1066,7 @@ def sour(q, typ):
 BEGR = defaultdict(list)
 for r_ in (L("verknuepfungen_manuell.csv") if os.path.exists(P("verknuepfungen_manuell.csv")) else []):
     b_ = (r_.get("Begruendung") or "").strip()
-    if not b_: continue
+    if not b_ or (r_.get("Entscheidung") or "").strip().upper() not in ("J", "N"): continue  # offene Vorschläge (?) nicht ins GEDCOM
     kandid = []
     q_ = r_["Quelle"]
     kandid.append(q_ if q_.count(":") == 2 else (f"H:{q_}" if ":" in q_ else f"S:{q_}:D" if f"S:{q_}:D" in pid else f"T:{q_}:K"))

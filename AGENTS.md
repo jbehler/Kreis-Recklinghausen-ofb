@@ -7,13 +7,19 @@ Lies diese Datei vollständig, bevor du etwas änderst.
 ## Grundregeln (immer gültig)
 1. **Nie raten.** Unsicheres beim Lesen direkt am Wort mit `?` markieren (`Schmidt?`), Unleserliches als `?`, betroffene Felder in der Spalte `Unsicher` nennen.
 2. **Quellengetreu.** Namen nicht normalisieren, keine Schreibweisen „verbessern“. Normalisierung passiert nur in Auswertungsskripten.
-3. **Jede Identifizierung braucht eine Begründung mit Quellenverweis.** Manuelle Entscheidungen stehen in `horneburg/verknuepfungen_manuell.csv` mit Begründungstext; Verweise als `[[ID]]` (z. B. `[[KB004-017-05]]`). Daraus entsteht Biografietext für WikiTree.
+3. **Jede Identifizierung braucht eine Begründung mit Quellenverweis.** Manuelle Entscheidungen stehen in `horneburg/verknuepfungen_manuell.csv` mit Begründungstext; Verweise als `[[ID]]` (z. B. `[[HOR_KB004-017-05]]`). Daraus entsteht Biografietext für WikiTree.
 4. **Eindeutiges wird automatisch verknüpft, alles andere ist ein Vorschlag** für Jörg (J/N). Johann, Maria und Anna sind häufig nur Taufnamen-Zusätze; hat nur ein Kandidat den vollen Namen bzw. Rufnamen, gilt das als eindeutig.
 5. **Originalbilder zeigen.** Bei jeder Rückfrage an Jörg den Bildausschnitt bzw. Matricula-/DFG-Link angeben (Spalten `Link`, `Ausschnitt`).
 6. **Nichts löschen, was manuell entschieden wurde.** Zeilen mit `J`, `N` oder `VERBOTEN` in `verknuepfungen_manuell.csv` bleiben erhalten.
 7. **Kleine Arbeitspakete nacheinander** (2–3 Bilder je Paket), Fortschritt nach jedem Bild sichern (siehe unten). Nicht stark parallelisieren.
 8. **Ausgeschlossen:** KB014 Horneburg (Aldekerk). Nur katholische Bücher. Horneburg: Sterbefälle bis 1938, Standesamts-Heiraten 1874–1899.
 9. Bei Software-Updates immer Doku und Release Notes (Breaking Changes) prüfen; wenn nicht auffindbar: nachfragen.
+
+## IDs (seit Dezember 2026 mit Ortskürzel)
+- Kirchenbuch-Einträge: `<ORT>_<Signatur>-<Bild dreistellig>-<Nr. zweistellig>`, Ortskürzel `HOR_` Horneburg, `DAT_` Datteln, `WAL_` Waltrop (z. B. `HOR_KB007-046-03`, `DAT_KB024-071-05`, `WAL_KB022_1-062-11`). Die Spalte `Signatur` und die Ordner `scans/<Signatur>/` bleiben ohne Kürzel (Matricula-Signatur, daraus entstehen die Links).
+- Standesamt: `STA_H_<Jahr>-<Nr>`, `STA_S_<Jahr>-<Nr>` ohne Ortskürzel (Register Standesamt Waltrop, gilt für alle Orte des Amts).
+- Zuordnung alte → neue IDs: `id_umstellung_2026-12.csv`.
+- `horneburg/taufen.csv` wird direkt gepflegt; `erfassung2csv.py` nicht mehr ohne Not ausführen (überschreibt Lesungskorrekturen, deshalb nur mit `--erzwingen`).
 
 ## Lizenzen der Quellen
 - Matricula (Bistumsarchiv Münster): Bilder **CC BY-NC-ND** – Bilder nicht ins Repository, nur Links.
@@ -39,6 +45,12 @@ datteln/                   Taufen Datteln St. Amandus (in Arbeit), eigener Besta
   agenten/ANLEITUNG_TAB.md     Transkriptionsanleitung (verbindlich)
   agenten/fortschritt.txt      erledigte Bilder, je Zeile „<Buch> <Bild> fertig“
   status.py                    zeigt Stand und nächstes offenes Paket
+waltrop/                   Waltrop St. Peter – angelegt, Erfassung noch nicht begonnen
+  buecher.csv                  alle 50 Matricula-Bücher (Art, Zeitraum, Bildzahl)
+  scans/<Buch>/index.csv       Bildlisten aller Bücher (Bilder nicht geladen)
+  agenten/ANLEITUNG_TAB.md     Entwurf der Transkriptionsanleitung (Abweichungen zu Datteln)
+  agenten/fortschritt.txt, status.py, waltrop2csv.py   wie Datteln
+  bekannte_eintraege.csv       aus Horneburg schon zitierte Waltroper Einträge (bei Erfassung gegenprüfen)
 ```
 
 ## Arbeitsabläufe
@@ -58,9 +70,12 @@ Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Pr
 ## Stand (Dezember 2026)
 - Horneburg: Kirchenbücher und Standesamt erfasst und verknüpft; ca. 8.480 Personen, 2.178 Familien, Prüfung 0 Unstimmigkeiten.
 - Offene Entscheidungen für Jörg: Wesener (Tod 1852 = Ehemann Füsting; Taufe 1771), Pühs/Püks gleiche Familie, Werner Bencke 1795; ca. 360 Heirat→Taufe- und 290 Tod→Person-Vorschläge.
-- Datteln Taufen: KB028 (1878–1897) fertig, 2.411 Taufen, Nummern lückenlos. KB024 (1854–1877) Bilder 1–132 fertig, weiter ab Bild 133. Danach KB022, KB019, KB016 …
+- Datteln Taufen: KB028 (1878–1897) fertig, 2.411 Taufen, Nummern lückenlos. KB024 (1854–1877) fertig (Bilder 1–241), 2.583 Taufen, Nummern je Jahrgang lückenlos, Jahresabschlüsse in `*_sonstiges`. KB022 (1840–1853, 144 Bilder, 10 Einträge je Doppelseite): Bilder 1–10 fertig (1840 Nr. 1–79), weiter ab Bild 11. Danach KB019, KB016 …
+- Arbeitsweise ab KB022 (mit Jörg abgestimmt): Pakete zu 5 Bildern; je Doppelseite nur 4 Ausschnitte (y 0.12–0.58 und 0.54–1.0, jeweils links x 0–0.52 und rechts x 0.48–1.0, Zielbreite 900) mit `horneburg/tile.py`. Nummerierte Nottaufen/Totgeburten ohne Namen stehen in `*_sonstiges` mit „Nr. x/Jahr“ (für die Lückenprüfung mitzählen). Taufender 1840: Hackfurth Pfr., vertretungsweise Lephoff? (Horneburg).
 - Bekannte Leseunsicherheiten Datteln: Stand „Weber?“ (evtl. Maler) und „Höfner?“ (evtl. Kötter) einheitlich markiert, später gesammelt prüfen; Namensvarianten (Pflips/Philips, Joemann/Jömann, S/L/T-Anfangsbuchstaben).
+- Waltrop St. Peter (Dez. 2026 angelegt): Bildlisten aller Bücher, Anleitungsentwurf für KB022_1 (Taufen 1855–1874). ID-Schema `WAL_…`, Reihenfolge KB022_1, KB026, dann rückwärts (mit Jörg abgestimmt). Nur Bildliste laden: `NUR_INDEX=1 PFARREI=waltrop-st-peter python3 horneburg/matricula_dl.py <Buch> waltrop/scans`.
 - Test lokaler Modelle (Open WebUI, „Inkling 2 Mini“) für Kurrent-Rohlesung läuft separat; Referenz: 30 geprüfte Zeilen aus KB028.
+- Modelltest (Dez. 2026): `modelltest/` – Prompt für ChatGPT u. a. (`PROMPT_CHATGPT.md`), 10 Testbilder 1651–1885 mit 102 Referenz-Taufen (`testbilder.csv`), Antworten unter `antworten/<modell>/`, Aufwand in `protokoll.csv`, Auswertung `python3 modelltest/vergleich.py <modell>`.
 
 ## Hinweise für Modelle mit wenig Kontext
 - Arbeite immer nur an einem Paket. Lies `fortschritt.txt`, nicht alle Rohdateien.

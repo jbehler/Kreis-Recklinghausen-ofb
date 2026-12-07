@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Lädt die Scans eines Matricula-Buches (Horneburg) einzeln mit Pause.
 Nutzung: python matricula_dl.py KB001_1 [ziel=scans]   (andere Pfarrei: PFARREI=datteln-st-amandus python matricula_dl.py KB028 datteln/scans)
+Nur die Bildliste (index.csv) ohne Download: NUR_INDEX=1 PFARREI=waltrop-st-peter python matricula_dl.py KB022_1 waltrop/scans
 Dateiname: <Signatur>_<pg dreistellig>_<Matricula-Label>.jpg  (pg = ?pg=N im Viewer-Link)
 """
 import base64, json, os, re, sys, time, urllib.request
@@ -27,6 +28,8 @@ def main():
         index.append(f"{n};{lab};{name};{BASE}{sig}/?pg={n};{url}")
         if os.path.exists(pfad) and os.path.getsize(pfad) > 1000:
             continue
+        if os.environ.get("NUR_INDEX"):   # nur Bildliste schreiben, keine Bilder laden
+            continue
         try:
             daten = hole(url)
         except Exception as e:
@@ -40,7 +43,7 @@ def main():
         time.sleep(2)
     with open(os.path.join(ziel, "index.csv"), "w", encoding="utf-8") as fh:
         fh.write("pg;Label;Datei;Matricula_Link;Bild_URL\n" + "\n".join(index) + "\n")
-    print(f"{len(files)} Bilder in {ziel}")
+    print(f"{len(files)} Bilder in {ziel}" + (" (nur index.csv)" if os.environ.get("NUR_INDEX") else ""))
 
 if __name__ == "__main__":
     main()

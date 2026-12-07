@@ -9,7 +9,7 @@ Fließtext-Doppelseite: linke Seite x 0.02–0.52, rechte 0.48–0.98, je Seite 
 
 ## Ausgabeformat (Pipe-getrennt, eine Zeile pro Heirat, 20 Felder)
 ID|Bild|KB_Seite|Datum_Quelle|Datum_ISO|Br_VN|Br_NN|Br_Herkunft_Stand|Br_Eltern|Braut_VN|Braut_NN|Braut_Herkunft_Stand|Braut_Eltern|Zeuge1|Zeuge2|Zeuge3|Witwenstand|Unsicher|Bemerkung|Ausschnitt
-- ID = <SIG>-<Bild dreistellig>-<lfd. Nr. zweistellig>, z. B. KB002_2-005-03
+- ID = HOR_<SIG>-<Bild dreistellig>-<lfd. Nr. zweistellig>, z. B. HOR_KB002_2-005-03
 - Br = Bräutigam. Herkunft_Stand: Hof/Ort, Beruf, Alter, wenn genannt (z. B. „ex Meckinghoven; Leinweber; 28 J.“). Eltern: „Vater VN NN & Mutter VN NN“ wie genannt.
 - Witwenstand: z. B. „Br Witwer der Anna X“ / „Braut Witwe des Y“.
 - Datum_ISO = Trauungsdatum (YYYY-MM-DD; Teildaten YYYY-MM oder YYYY). Proklamationen (Aufgebote) und Dispens in Bemerkung. „dimissi/entlassen“ = Trauung anderswo: trotzdem erfassen, in Bemerkung „entlassen nach …“.
