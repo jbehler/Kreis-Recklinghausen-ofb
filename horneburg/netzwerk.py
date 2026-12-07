@@ -281,6 +281,8 @@ def main():
     }
     vorlage = Path(__file__).with_name("netzwerk_fragment.html").read_text(encoding="utf-8")
     json_daten = json.dumps(daten, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    # Rohdaten auch einzeln, für die Website (website/bauen.py)
+    (ausgabe / "horneburg-familiennetz.json").write_text(json_daten, encoding="utf-8")
     (ausgabe / "horneburg-familiennetz.html").write_text(
         vorlage.replace("__NETZWERKDATEN__", json_daten), encoding="utf-8"
     )
