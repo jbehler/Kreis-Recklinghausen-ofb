@@ -25,7 +25,7 @@ Matricula: Bild 11 https://data.matricula-online.eu/de/deutschland/muenster/walt
 - 65 Taufen (1856 Nr. 31–99) und 5 sonstige Einträge, bei allen dreien mit denselben IDs; Jahresabschluss 1856 bei allen dreien Nr. 99, 59 Knaben und 40 Mädchen.
 - ChatGPT und Claude: Von 650 Namens- und Datumsfeldern (10 je Eintrag) sind 52 verschieden gelesen, 11 weitere unterscheiden sich nur in der Schreibweise (ß/ss, Komma, ie/i), bei 21 hat nur einer ein `?` gesetzt.
 - Wiederkehrende Unterschiede: Anfangsbuchstabe T/F/L (Tellermann/Fellermann, Tillmeier/Fillmeier, Tork?/Fork?, Linke/Finke), H/K und H/M (Hofstedde/Kostedde, Hollia/Mollia), Nierhaue?/Nierhauve (6 Stellen), Stöne/Stöve.
-- Sonstiges: Nr. 54/1856 Geburtstag 25.6. (ChatGPT) oder 21.6. (Claude, Gemini); Nr. 83/1856 Maijkötter? (ChatGPT), Maykötter (Claude), Pläßkötter? (Gemini).
+- Sonstiges: Nr. 54/1856 Geburtstag 25.6. (ChatGPT) oder 21.6. (Claude, Gemini), **Jörg: 21.6.**; Nr. 83/1856 Maijkötter? (ChatGPT), Maykötter (Claude), Pläßkötter? (Gemini), **Jörg: Maykötter**.
 - Querverweise: gleich bei Wirdeier (Wanne 1909), Stöve und Koppelkamp (Horneburg) und Clemens Bergmann (STA_H_1886-011). Nur Claude: Herkunft Seppenrade? (013-04), Patin in Herten (013-03). Nur ChatGPT: Joseph Goebel (STA_H_1888-034) und 13 Verweise August Ridder → 013-05.
 
 ## Drittlesung Gemini
@@ -59,23 +59,23 @@ Matricula: Bild 11 https://data.matricula-online.eu/de/deutschland/muenster/walt
 | WAL_KB022_1-012-07 | Nr. 52/1856 | Pate2 | Antonette Nierhaue? | Antonette Nierhauve | Antonette Nierhauve | Antonette Nierhauve | **Nierhauve** |
 | WAL_KB022_1-012-10 | Nr. 55/1856 | Vater_Ort_Hof | Brockenscheid, Ksp.? Castrop | Brockenscheid ? Castrop | Brockenscheid ? Castrop | Brockenscheid ? Castrop | ? Castrop (Wort wie vor Lünen) |
 | WAL_KB022_1-013-03 | Nr. 63/1856 | Pate2 | Elisabeth Bennes? | Elisabeth Bennes? in Herten | Elisabeth Bennes? | Elisabeth Bennes? | |
-| WAL_KB022_1-013-04 | Nr. 64/1856 | Vater_Ort_Hof | bey Waltrop (auf Hunst(e)in?) | bey Waltrop (auf Hundstein) | bey Waltrop (auf Hundstein?) | bey Waltrop (auf Hundstein) | |
+| WAL_KB022_1-013-04 | Nr. 64/1856 | Vater_Ort_Hof | bey Waltrop (auf Hunst(e)in?) | bey Waltrop (auf Hundstein) | bey Waltrop (auf Hundstein?) | bey Waltrop (auf Hundstein) | **auf Hundstein** |
 | WAL_KB022_1-013-05 | Nr. 65/1856 | Mutter_NN | Pasemann | Paßmann | Paßmann? | Paßmann | **Paßmann** |
-| WAL_KB022_1-013-06 | Nr. 66/1856 | Pate2 | Eva Hünewinkel geb. Mennemeier | Eva Hünewinkel geb. Mennemeier | Eva Hünewinkel geb. Pennemeier? | Eva Hünewinkel geb. Mennemeier | |
+| WAL_KB022_1-013-06 | Nr. 66/1856 | Pate2 | Eva Hünewinkel geb. Mennemeier | Eva Hünewinkel geb. Mennemeier | Eva Hünewinkel geb. Pennemeier? | Eva Hünewinkel geb. Mennemeier | **Mennemeier** |
 | WAL_KB022_1-013-08 | Nr. 68/1856 | Pate1 | Ernst Seppelmann? | Ernst Leppelmann | Ernst Leppelmann | Ernst Leppelmann | **Leppelmann** |
 | WAL_KB022_1-013-09 | Nr. 69/1856 | Mutter_NN | Bramfel | Bramfel? | Bramsel | Bramfel | **Bramsel** (Gemini) |
 | WAL_KB022_1-013-09 | Nr. 69/1856 | Pate1 | Wilhelm Bramfel | Wilhelm Bramfel? | Wilhelm Bramsel | Wilhelm Bramfel | **Bramsel** (Gemini) |
 | WAL_KB022_1-013-14 | Nr. 74/1856 | Mutter_NN | Elfert? | Elfers? | Elfers? | Elfers? | **Elfers** |
 | WAL_KB022_1-013-14 | Nr. 74/1856 | Pate1 | Henrich Scherenerde? | Henrich Schevenerdel | Henrich Schevenerdel? | Henrich Schevenerdel | **Schevenerdel** |
-| WAL_KB022_1-014-06 | Nr. 81/1856 | Vater_NN | Störkenbaum | Storkenbaum | Storkenbaum? | Storkenbaum | |
+| WAL_KB022_1-014-06 | Nr. 81/1856 | Vater_NN | Störkenbaum | Storkenbaum | Storkenbaum? | Storkenbaum | **Storkenbaum** |
 | WAL_KB022_1-014-06 | Nr. 81/1856 | Pate1 | Johann Henrich Nierhaue? | Johann Henrich Nierhauve | Johann Henrich Nierhauve | Johann Henrich Nierhauve | **Nierhauve** |
-| WAL_KB022_1-014-07 | Nr. 82/1856 | Vater_NN | Hofstedde | Kostedde | Kostedde? | Kostedde | |
-| WAL_KB022_1-014-07 | Nr. 82/1856 | Pate1 | Everhard Hofstedde | Everhard Kostedde | Everhard Kostedde? | Everhard Kostedde | |
-| WAL_KB022_1-014-09 | Nr. 84/1856 | Mutter_VN | Anna Maria | ?ina Maria | Anna Maria | Anna Maria | |
-| WAL_KB022_1-014-12 | Nr. 87/1856 | Pate2 | Agnes Boelhaus? | Agnes Boelhauve | Agnes Boelhauve | Agnes Boelhauve | |
-| WAL_KB022_1-014-13 | Nr. 88/1856 | Pate2 | Elisabeth Liemann? | Elisabeth Siemann? | Elisabeth Siemann? | Elisabeth Siemann? | |
-| WAL_KB022_1-014-14 | Nr. 89/1856 | Pate2 | Elisabeth Musshof? | Elisabeth Mußhof? | Elisabeth Nußhof? | Elisabeth Musshof? | |
-| WAL_KB022_1-015-01 | Nr. 91/1856 | Pate2 | Cath. Wölting? | Cath. Wölting? | Cath. Hötting? | Cath. Wölting? | |
+| WAL_KB022_1-014-07 | Nr. 82/1856 | Vater_NN | Hofstedde | Kostedde | Kostedde? | Kostedde | **Kostedde** |
+| WAL_KB022_1-014-07 | Nr. 82/1856 | Pate1 | Everhard Hofstedde | Everhard Kostedde | Everhard Kostedde? | Everhard Kostedde | **Kostedde** |
+| WAL_KB022_1-014-09 | Nr. 84/1856 | Mutter_VN | Anna Maria | ?ina Maria | Anna Maria | Anna Maria | **Anna Maria** |
+| WAL_KB022_1-014-12 | Nr. 87/1856 | Pate2 | Agnes Boelhaus? | Agnes Boelhauve | Agnes Boelhauve | Agnes Boelhauve | **Boelhauve** |
+| WAL_KB022_1-014-13 | Nr. 88/1856 | Pate2 | Elisabeth Liemann? | Elisabeth Siemann? | Elisabeth Siemann? | Elisabeth Siemann? | **Tiemann** (Jörg, keine der drei Lesungen) |
+| WAL_KB022_1-014-14 | Nr. 89/1856 | Pate2 | Elisabeth Musshof? | Elisabeth Mußhof? | Elisabeth Nußhof? | Elisabeth Musshof? | **Mußhof** |
+| WAL_KB022_1-015-01 | Nr. 91/1856 | Pate2 | Cath. Wölting? | Cath. Wölting? | Cath. Hötting? | Cath. Wölting? | **Hötting** (Gemini) |
 | WAL_KB022_1-015-02 | Nr. 92/1856 | Pate1 | Wilhelm Schulte | Wilhelm Schulte auf? Horst | Wilhelm Schulte | Wilhelm Schulte | |
 | WAL_KB022_1-015-02 | Nr. 92/1856 | Pate2 | Elisabeth Riphaus gen. Schulte | Elisabeth Riphaus gen. Schulte sive Behmer | Elisabeth Riphaus gen. Schulte sive Behmer | Elisabeth Riphaus gen. Schulte sive Behmer | |
 | WAL_KB022_1-015-04 | Nr. 94/1856 | Pate1 | Stephan Grottenberg? | Stephan Trottenberg | Stephan Trottenberg | Stephan Trottenberg | Trottenberg? (F oder T) |
