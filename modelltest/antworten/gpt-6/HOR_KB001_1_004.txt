@@ -1,0 +1,51 @@
+TEIL 1 – Wortgetreue Lesung
+
+1 (links). Anno 1651 den 25 Martij ist / Vincenten Schmit? seine dochter / getauft worden und genandt / Mechtildis? die taufpatten / gewesen Albert Huitsfelt? / und Mechtildis? Wolskamp?.
+
+2 (links). Anno 1651 auf Paesmontag / ist getauft worden Johan / Krabben? sein Sohn und / genandt Hans Malchior die / Zeugen Malchior Oßing? / Johan Hippers? Elisabeth / zu ? und Cristina / Plimp?.
+
+3 (links). Anno 1651 den 13 Aprilis ist / getauft worden Nicolaßen / Planckerman? sein Sohn und / genandt Wilhelmus die / taufpatten Reinergis? Otto / und fraw Bertrudis? Fa- / bricij?.
+
+4 (links). Anno 1651 den 4 Junij ist / getauft worden Malchioren / Stanghuls? sein Sohn und genandt / Wilhelmus gezeugen gewesen / Wilhelmus Schuyt? Churfl. / Kornschriber? zur Horneborgh? / und Elisabeth Schmit?.
+
+5 (links). Anno 1651 den 3. 7bris ist / getauft worden Hermen / Sontags dochter und genandt / Bertrudis? die taufpatten / Henrich Clos? zur Horneborgh / und Barda? Eilersagers?.
+
+6 (rechts). Anno 1651? den 26. 9bris? / ist getauft worden Henrich / Dobbe? seine dochter und / genandt Maria Margaretha / die gezeugen Herman Richter? / und Margaretha Hannorde?.
+
+7 (rechts). Anno 1651 den 10 10bris ist / getauft worden Jorgen / Kramers? seine dochter und / genandt Joanna Christina / die gezeugen Georg Hannorde? / und Joanna Christina von / Aschebrock? zur Malenborgh?.
+
+8 (rechts). Anno 1651 den 26 10bris ist / getauft worden Jorgens? / Sohn und genandt Elsabell? / die taufpatten Elsabell? / auf der Lunte? und Agnes / Kramer?.
+
+9 (rechts). Anno 1652 auf der heiligen / drey Köningen? tag ist Elisa- / beth Richters von ? ihr / dochter getauft worden / und genandt Catharina / die Zeugen Amanda? de? / zu Maltinckhauß? und Anna / Bramdt?.
+
+10 (rechts). Anno 1652 den 14 Januarij / ist Johan Seyers? Sohn / getauft worden und genandt / Johannes die taufpatten / Johan Cords? zu Maltinckhausen? / und Catharina Broch?.
+
+Sonstiges
+
+- Links Seitenzahl 4. Rechts Seitenzahl 5 und darüber eine weitere Ziffer, wohl 4?.
+
+TEIL 2 – Tabelle
+
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+1;links;Anno 1651 den 25 Martij;1651-03-25;Mechtildis?;w;Vincenten;Schmit?;;;;Albert Huitsfelt?;Mechtildis? Wolskamp?;;Kind_Vorname,Vater_Nachname,Pate1,Pate2;
+2;links;Anno 1651 auf Paesmontag;1651-04-10;Hans Malchior;m;Johan;Krabben?;;;;Malchior Oßing?;Elisabeth;Cristina Plimp?;Vater_Nachname,Pate1,Pate2,Pate3,Bemerkung;Bei Elisabeth steht Johan Hippers? und zu ?
+3;links;Anno 1651 den 13 Aprilis;1651-04-13;Wilhelmus;m;Nicolaßen;Planckerman?;;;;Reinergis? Otto;Bertrudis? Fabricij?;;Vater_Nachname,Pate1,Pate2;fraw bei Bertrudis?
+4;links;Anno 1651 den 4 Junij;1651-06-04;Wilhelmus;m;Malchioren;Stanghuls?;;;;Wilhelmus Schuyt?;Elisabeth Schmit?;;Vater_Nachname,Pate1,Pate2,Bemerkung;Pate Churfl. Kornschriber? zur Horneborgh?
+5;links;Anno 1651 den 3. 7bris;1651-09-03;Bertrudis?;w;Hermen;Sontags;;;;Henrich Clos?;Barda? Eilersagers?;;Kind_Vorname,Pate1,Pate2;Pate zur Horneborgh
+6;rechts;Anno 1651? den 26. 9bris?;1651-11-26;Maria Margaretha;w;Henrich;Dobbe?;;;;Herman Richter?;Margaretha Hannorde?;;Datum_Quelle,Datum_ISO,Vater_Nachname,Pate1,Pate2;
+7;rechts;Anno 1651 den 10 10bris;1651-12-10;Joanna Christina;w;Jorgen;Kramers?;;;;Georg Hannorde?;Joanna Christina von Aschebrock?;;Vater_Nachname,Pate1,Pate2,Bemerkung;Patin zur Malenborgh?
+8;rechts;Anno 1651 den 26 10bris;1651-12-26;Elsabell?;?;Jorgens?;;;;;Elsabell?;Agnes Kramer?;;Kind_Vorname,Geschlecht,Vater_Vorname,Pate1,Pate2,Bemerkung;Sohn im Text, Patin auf der Lunte?
+9;rechts;Anno 1652 auf der heiligen drey Köningen? tag;1652-01-06;Catharina;w;;;;Elisabeth;Richters;Amanda? ?;Anna Bramdt?;;Datum_Quelle,Pate1,Pate2,Bemerkung;Bei der Mutter von ?, beim ersten Paten zu Maltinckhauß?
+10;rechts;Anno 1652 den 14 Januarij;1652-01-14;Johannes;m;Johan;Seyers?;;;;Johan Cords?;Catharina Broch?;;Vater_Nachname,Pate1,Pate2,Bemerkung;Pate zu Maltinckhausen?
+```
+
+Anzahl der Taufen: 10.
+
+Fünf unsicherste Stellen
+
+1. Nr. 2, Krabben?. Ein dunkler Fleck verdeckt den Wortanfang.
+2. Nr. 2, Elisabeth. Die Folge nach dem Namen reicht über zwei Zeilen. Der Ortsname lässt sich kaum abgrenzen.
+3. Nr. 6, 1651? und 9bris?. Die letzte Jahresziffer hat einen auffälligen Abstrich. Der Monatsziffer liegt ein langer Kürzungsstrich auf.
+4. Nr. 8, Elsabell?. Die Namensform scheint beim Kind und bei der Patin gleich zu sein. Beim Kind lese ich zugleich Sohn.
+5. Nr. 9, Amanda? de?. Die Wörter zwischen Zeugen und der Ortsangabe sind blass und eng geschrieben.

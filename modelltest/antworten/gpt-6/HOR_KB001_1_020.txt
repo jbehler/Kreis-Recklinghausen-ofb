@@ -1,0 +1,46 @@
+TEIL 1 – Wortgetreue Lesung
+
+1 (links). Anno 1664 den 14 / Septembris ist denn / Eltern Henrichen Ridder / und Agatha Hamphofs? / ihr dochter getauft / worden und genandt / Catharina die tauf / patten sein gewesen / Catharina ah? der / heyden und Vincent / Schmit.
+
+2 (links). Anno 1664 den 9. 9bris? / ist denn Eltern Johan / Dinglagen? ihr Sohn / getauft worden und / genandt Albert Fri- / derich taufpatten / seint gewest der / hochEdelgeboren H. / Albert Friderich / von Westrum? und / Anna Kramers?.
+
+3 (links). Anno 1664 den 30. 9bris / ist denn Eltern Vincent? / Woestkamp? ihr Sohn / getauft worden und / Vincentius? die tauf / sint Vincent Horne- / borger? und Anna / Schmit.
+
+4 (links). Anno 1664 den 17 Xbris / ist denn Eltern Heinman? / Knichmans? ihr dochter / getauft worden und ge- / nandt Anna Catharina / Taufpatten Catharina / Schlüters? und Everhard? / Huxoll?.
+
+5 (rechts). Anno 1665 den ? / Januarij ist denn / Eltern Hermann? / Huxoll? zu Maltinck- / hausen? ihr dochter / getauft worden und / genandt Catharina / die taufpatten / Catharina Knickmans? / und Johan Ouerhage? / zu Maltinckhausen?.
+
+6 (rechts). Anno 1665 den 25 Januar: / ist denn Eltern Johannen / Strathauß? ihr Sohn getauft / worden und genandt Joannes / Henricus taufpatten / Johannes Dinglage? und / Maria Catharina Henß?.
+
+7 (rechts). Anno 1665 den 15 Febr. / ist denn Eltern Hermen? / Huxoll? zu Beckem? hausen? / ihr Tochter getauft worden / und genandt Mechelt? / taufpatten Mechelt? / Huxols? und Henrich? / Mayer? auß? Hilverinck- / landt?.
+
+8 (rechts). Anno 1665 den 21 Maij / ist denn Eltern Adam / Ebert? ihr dochter getau- / ftet worden und genandt / Maria Sibilla die / Taufpatten sein ge- / wesen die wohlEdele und / Ehrnueste? Sibilla von? / und H. Wilhelmus Schuit? / Churfl. Cöllnischer Korn / schreiber.
+
+Sonstiges
+
+- Links Seitenzahl 36, rechts Seitenzahl 37. Neben der Seitenzahl und am Rand vereinzelt schwache, teils unleserliche Ziffern oder Striche.
+- Rechts unter dem letzten Eintrag ein Schlussstrich mit mehreren Querstrichen.
+
+TEIL 2 – Tabelle
+
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+1;links;Anno 1664 den 14 Septembris;1664-09-14;Catharina;w;Henrichen;Ridder;;Agatha;Hamphofs?;Catharina ah? der heyden;Vincent Schmit;;Mutter_Nachname,Pate1;
+2;links;Anno 1664 den 9. 9bris?;1664-11-09;Albert Friderich;m;Johan;Dinglagen?;;;;Albert Friderich von Westrum?;Anna Kramers?;;Datum_Quelle,Datum_ISO,Vater_Nachname,Pate1,Pate2;Pate hochEdelgeboren H.
+3;links;Anno 1664 den 30. 9bris;1664-11-30;Vincentius?;m;Vincent?;Woestkamp?;;;;Vincent Horneborger?;Anna Schmit;;Kind_Vorname,Vater_Vorname,Vater_Nachname,Pate1;
+4;links;Anno 1664 den 17 Xbris;1664-12-17;Anna Catharina;w;Heinman?;Knichmans?;;;;Catharina Schlüters?;Everhard? Huxoll?;;Vater_Vorname,Vater_Nachname,Pate1,Pate2;
+5;rechts;Anno 1665 den ? Januarij;1665-01;Catharina;w;Hermann?;Huxoll?;Maltinckhausen?;;;Catharina Knickmans?;Johan Ouerhage?;;Datum_Quelle,Datum_ISO,Vater_Vorname,Vater_Nachname,Vater_Ort_Hof,Pate1,Pate2,Bemerkung;Beim zweiten Paten zu Maltinckhausen?
+6;rechts;Anno 1665 den 25 Januar:;1665-01-25;Joannes Henricus;m;Johannen;Strathauß?;;;;Johannes Dinglage?;Maria Catharina Henß?;;Vater_Nachname,Pate1,Pate2;
+7;rechts;Anno 1665 den 15 Febr.;1665-02-15;Mechelt?;w;Hermen?;Huxoll?;Beckem? hausen?;;;Mechelt? Huxols?;Henrich? Mayer?;;Kind_Vorname,Vater_Vorname,Vater_Nachname,Vater_Ort_Hof,Pate1,Pate2,Bemerkung;Beim zweiten Paten auß? Hilverincklandt?
+8;rechts;Anno 1665 den 21 Maij;1665-05-21;Maria Sibilla;w;Adam;Ebert?;;;;Sibilla ?;Wilhelmus Schuit?;;Vater_Nachname,Pate1,Pate2,Bemerkung;Patin wohlEdele und Ehrnueste?, nach Sibilla steht von?, Pate H. und Churfl. Cöllnischer Kornschreiber
+```
+
+Anzahl der Taufen: 8.
+
+Fünf unsicherste Stellen
+
+1. Nr. 1, Hamphofs?. Die Buchstaben vor hof sind eng verbunden und die Endung liegt am rechten Rand.
+2. Nr. 5, Tag im Januar. Blasse Grundschrift und dunklere Ziffern treffen übereinander. Die Tageszahl bleibt offen.
+3. Nr. 7, Beckem? hausen?. Die Ortsangabe geht in den dunkleren Außenrand über.
+4. Nr. 7, auß? Hilverincklandt?. Flecken und schwache Tinte unterbrechen die Buchstabenfolge.
+5. Nr. 8, Sibilla von?. Der mutmaßliche Namenszusatz steht am dunklen Außenrand. Ein Familienname ist für mich nicht lesbar.
