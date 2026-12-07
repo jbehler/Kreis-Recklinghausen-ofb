@@ -1,0 +1,415 @@
+<section id="horneburg-netz" lang="de">
+  <style>
+    #horneburg-netz { display:grid; gap:1rem; color:var(--foreground); }
+    #horneburg-netz header, #horneburg-netz section { display:grid; gap:.45rem; }
+    #horneburg-netz .viz-controls { align-items:end; }
+    #horneburg-netz .form-label { min-inline-size:0; }
+    #horneburg-netz .zeichnung { width:100%; height:clamp(310px,49vw,480px); display:block;
+      background:var(--muted); touch-action:pan-y; }
+    #horneburg-netz .marke { display:inline-block; width:.65em; height:.65em; margin-inline-end:.4em;
+      background:var(--foreground); vertical-align:middle; }
+    #horneburg-netz .person { border-radius:50%; }
+    #horneburg-netz .familie { transform:rotate(45deg); }
+    #horneburg-netz .rangliste { display:grid; gap:.32rem; margin:0; padding:0; list-style:none; }
+    #horneburg-netz .rangliste li { display:grid; grid-template-columns:minmax(0, 1fr) minmax(3rem, 26%) 2rem;
+      gap:.5rem; align-items:center; }
+    #horneburg-netz .rangliste button { justify-self:start; max-width:100%; white-space:normal;
+      text-align:start; overflow-wrap:anywhere; }
+    #horneburg-netz .balken { background:var(--viz-series-1); height:.65rem; width:var(--anteil); }
+    #horneburg-netz .anteile { display:grid; gap:.3rem; }
+    #horneburg-netz .anteil { display:grid; grid-template-columns:minmax(0, 1fr) minmax(3rem, 26%) 4rem;
+      gap:.5rem; align-items:center; }
+    #horneburg-netz .zahl { text-align:end; }
+    #horneburg-netz .umfeld { display:flex; flex-wrap:wrap; gap:.35rem; padding:0; margin:0; list-style:none; }
+  </style>
+  <header>
+    <h2>Das Familiennetz von Horneburg</h2>
+    <p class="text-small text-muted" data-bilanz></p>
+  </header>
+  <section aria-labelledby="horneburg-komponenten-titel">
+    <h3 id="horneburg-komponenten-titel">Personen nach Netzgröße</h3>
+    <div class="anteile" data-anteile></div>
+  </section>
+  <form class="viz-controls" data-suche>
+    <label class="form-label">Ansicht
+      <select class="form-select" data-ansicht>
+        <option value="alle">Gesamtnetz</option>
+        <option value="haupt" selected>Größte Komponente</option>
+        <option value="umfeld" disabled>Umfeld der Auswahl</option>
+      </select>
+    </label>
+    <label class="form-label">Person oder Familie
+      <input class="form-control" data-eingabe list="horneburg-netz-treffer" autocomplete="off" placeholder="Name oder GEDCOM-ID">
+      <datalist id="horneburg-netz-treffer"></datalist>
+    </label>
+    <button class="btn btn-primary" type="submit">Umfeld zeigen</button>
+  </form>
+  <p data-fehler role="alert" class="text-small text-destructive" hidden></p>
+  <section aria-label="Netzwerkansicht">
+    <div class="viz-row text-small">
+      <span><span class="marke person" aria-hidden="true"></span>Person</span>
+      <span><span class="marke familie" aria-hidden="true"></span>Familie</span>
+      <span>Farben heben die fünf größten Cluster der Hauptkomponente hervor</span>
+    </div>
+    <canvas class="zeichnung" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder" role="img"></canvas>
+    <div class="viz-row">
+      <button class="btn" type="button" data-zoom="1.5" aria-label="Vergrößern">+</button>
+      <button class="btn" type="button" data-zoom="0.66666667" aria-label="Verkleinern">−</button>
+      <button class="btn" type="button" data-einpassen>Einpassen</button>
+      <span class="text-small text-muted" data-ausschnitt aria-live="polite"></span>
+    </div>
+    <p data-auswahl aria-live="polite"></p>
+    <ul class="umfeld" data-umfeld aria-label="Direkte Verbindungen" hidden></ul>
+  </section>
+  <section aria-labelledby="horneburg-rang-titel">
+    <h3 id="horneburg-rang-titel">Familien mit den meisten direkten Verbindungen</h3>
+    <p class="text-small text-muted">Weitere Familien, mit denen jeweils mindestens eine Person geteilt wird.</p>
+    <ol class="rangliste" data-ranking></ol>
+  </section>
+  <script type="application/json" id="horneburg-netzdaten">__NETZWERKDATEN__</script>
+  <script>
+  (() => {
+    const root = document.getElementById('horneburg-netz');
+    const {knoten, kanten, teile, ranking} = JSON.parse(document.getElementById('horneburg-netzdaten').textContent);
+    const feld = (name) => root.querySelector('[data-' + name + ']');
+    const canvas = root.querySelector('canvas');
+    const ctx = canvas.getContext('2d');
+    const ansicht = feld('ansicht');
+    const eingabe = feld('eingabe');
+    const datalist = root.querySelector('datalist');
+    const format = (n) => n.toLocaleString('de-DE');
+    const nachbarn = knoten.map(() => []);
+    const kinder = new Set();
+    kanten.forEach(([a, b]) => { nachbarn[a].push(b); nachbarn[b].push(a); });
+    kanten.forEach(([a, b]) => { if (knoten[a][4]) kinder.add(a + '/' + b); });
+    const familienzahl = teile.reduce((summe, teil) => summe + teil[1], 0);
+    const personenzahl = knoten.length - familienzahl;
+    const nameMitId = (i) => knoten[i][1] + ' · ' + knoten[i][0];
+    const suchtext = knoten.map((_, i) => nameMitId(i).toLocaleLowerCase('de-DE'));
+    const alle = knoten.map((_, i) => i);
+    const haupt = alle.filter(i => knoten[i][5] === 1);
+    const zustand = {auswahl: null, sichtbar: alle, kanten, position: null, zoom: 1, x: 0, y: 0};
+    let breite = 0, hoehe = 0, grundmassstab = 1, mitteX = 0, mitteY = 0;
+    let start = null;
+    let palette = {};
+    let bereit = false;
+    const farbtest = document.createElement('span');
+    farbtest.hidden = true;
+    root.append(farbtest);
+
+    feld('bilanz').textContent = format(personenzahl) + ' Personen · ' +
+      format(familienzahl) + ' Familien · ' + format(teile.length) + ' getrennte Komponenten';
+    const einzeln = teile.filter(([p, f]) => p === 1 && f === 0).length;
+    const kategorien = teile[0][0] === 1 && teile[0][1] === 0 ?
+      [['Ohne Familienkante', einzeln]] : [
+        ['Größte Komponente', teile[0][0]],
+        ['Andere verbundene Gruppen', personenzahl - einzeln - teile[0][0]],
+        ['Ohne Familienkante', einzeln]
+      ];
+    for (const [label, anzahl] of kategorien) {
+      const zeile = document.createElement('div');
+      zeile.className = 'anteil';
+      const name = document.createElement('span');
+      name.textContent = label;
+      const balken = document.createElement('span');
+      balken.className = 'balken';
+      balken.setAttribute('aria-hidden', 'true');
+      balken.style.setProperty('--anteil', (personenzahl ? anzahl / personenzahl * 100 : 0) + '%');
+      const zahl = document.createElement('span');
+      zahl.className = 'zahl tabular-nums';
+      zahl.textContent = format(anzahl);
+      zeile.append(name, balken, zahl);
+      feld('anteile').append(zeile);
+    }
+
+    function farbe(token) {
+      farbtest.style.color = 'var(--' + token + ')';
+      return getComputedStyle(farbtest).color;
+    }
+
+    function aktualisiereFarben() {
+      palette = {
+        schrift: farbe('foreground'), hintergrund: farbe('muted'),
+        relevant: farbe('viz-series-1'), neutral: farbe('muted-foreground'),
+        cluster: [1, 2, 3, 4, 5].map(i => farbe('viz-series-' + i))
+      };
+      zeichnen();
+    }
+
+    function koordinaten(i) {
+      return zustand.position?.get(i) ?? [knoten[i][2], knoten[i][3]];
+    }
+
+    function einpassen() {
+      let links = Infinity, rechts = -Infinity, oben = Infinity, unten = -Infinity;
+      for (const i of zustand.sichtbar) {
+        const [x, y] = koordinaten(i);
+        links = Math.min(links, x); rechts = Math.max(rechts, x);
+        oben = Math.min(oben, y); unten = Math.max(unten, y);
+      }
+      mitteX = (links + rechts) / 2;
+      mitteY = (oben + unten) / 2;
+      grundmassstab = Math.min((breite - 46) / Math.max(rechts - links, 10),
+        (hoehe - 62) / Math.max(unten - oben, 10));
+      Object.assign(zustand, {zoom: 1, x: 0, y: 0});
+      zeichnen();
+    }
+
+    function bildpunkt(i) {
+      const [x, y] = koordinaten(i);
+      const faktor = grundmassstab * zustand.zoom;
+      return [(x - mitteX) * faktor + breite / 2 + zustand.x,
+        (y - mitteY) * faktor + hoehe / 2 + zustand.y];
+    }
+
+    function zeichnen() {
+      if (!breite || !palette.cluster) return;
+      ctx.clearRect(0, 0, breite, hoehe);
+      const detail = anschauung() === 'umfeld';
+      const punkte = new Map(zustand.sichtbar.map(i => [i, bildpunkt(i)]));
+      ctx.beginPath();
+      for (const [a, b] of zustand.kanten) {
+        ctx.moveTo(...punkte.get(a));
+        ctx.lineTo(...punkte.get(b));
+      }
+      ctx.strokeStyle = palette.neutral;
+      ctx.globalAlpha = detail ? 0.62 : 0.28;
+      ctx.lineWidth = detail ? 1.15 : 0.75;
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+      const etiketten = [];
+      for (const [i, [x, y]] of punkte) {
+        if (x < -12 || y < -12 || x > breite + 12 || y > hoehe + 12) continue;
+        const familie = knoten[i][4];
+        const cluster = knoten[i][6];
+        const selektiert = i === zustand.auswahl;
+        const r = selektiert ? 7 : detail ? (familie ? 5 : 3.8) :
+          Math.min(familie ? 4.8 : 3.3, (familie ? 2 : 1.15) * Math.sqrt(zustand.zoom));
+        ctx.fillStyle = selektiert ? palette.schrift : palette.cluster[cluster - 1] ?? palette.neutral;
+        ctx.globalAlpha = cluster || detail ? 1 : 0.66;
+        ctx.beginPath();
+        if (familie) {
+          ctx.moveTo(x, y - r); ctx.lineTo(x + r, y); ctx.lineTo(x, y + r);
+          ctx.lineTo(x - r, y); ctx.closePath();
+        } else {
+          ctx.arc(x, y, r, 0, Math.PI * 2);
+        }
+        ctx.fill();
+        if (detail && (selektiert || nachbarn[zustand.auswahl].includes(i))) {
+          etiketten.push([i, x, y]);
+        }
+      }
+      ctx.globalAlpha = 1;
+      ctx.font = getComputedStyle(root).fontSize + ' ' + getComputedStyle(root).fontFamily;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.lineJoin = 'round';
+      ctx.lineWidth = 4;
+      const beschriftet = [];
+      etiketten.sort(([a], [b]) => Number(b === zustand.auswahl) - Number(a === zustand.auswahl));
+      for (const [i, x, y] of etiketten) {
+        const kurz = knoten[i][1].length > 32 ? knoten[i][1].slice(0, 30) + '…' : knoten[i][1];
+        const halb = ctx.measureText(kurz).width / 2;
+        const lx = Math.max(halb + 3, Math.min(breite - halb - 3, x));
+        const ly = Math.max(13, y - 15);
+        if (beschriftet.some(([a, b, c]) => Math.abs(ly - b) < 16 && Math.abs(lx - a) < halb + c + 6)) continue;
+        beschriftet.push([lx, ly, halb]);
+        ctx.strokeStyle = palette.hintergrund;
+        ctx.fillStyle = palette.schrift;
+        ctx.strokeText(kurz, lx, ly);
+        ctx.fillText(kurz, lx, ly);
+      }
+    }
+
+    function anschauung() { return ansicht.value; }
+
+    function umfeld(i) {
+      const direkt = [...new Set(nachbarn[i])].sort((a, b) => a - b);
+      const ring = new Set(direkt.flatMap(j => nachbarn[j]));
+      direkt.forEach(j => ring.delete(j));
+      ring.delete(i);
+      const position = new Map([[i, [0, 0]]]);
+      for (const [reihe, radius] of [[direkt, 60], [[...ring], 122]]) {
+        reihe.forEach((j, nr) => {
+          const winkel = nr / reihe.length * 2 * Math.PI - Math.PI / 2;
+          position.set(j, [radius * Math.cos(winkel), radius * Math.sin(winkel)]);
+        });
+      }
+      return position;
+    }
+
+    function aktualisieren() {
+      const detail = anschauung() === 'umfeld';
+      zustand.position = detail ? umfeld(zustand.auswahl) : null;
+      zustand.sichtbar = detail ? [...zustand.position.keys()] : anschauung() === 'haupt' ? haupt : alle;
+      const sichtbar = new Set(zustand.sichtbar);
+      zustand.kanten = anschauung() === 'alle' ? kanten : kanten.filter(([a, b]) => sichtbar.has(a) && sichtbar.has(b));
+      const f = zustand.sichtbar.filter(i => knoten[i][4]).length;
+      feld('ausschnitt').textContent = format(sichtbar.size - f) + ' Personen · ' + format(f) +
+        ' Familien · ' + format(zustand.kanten.length) + ' Kanten' + (detail ? ' · bis zu zwei Schritte' : '');
+      const liste = feld('umfeld');
+      liste.replaceChildren();
+      liste.hidden = !detail || !nachbarn[zustand.auswahl].length;
+      feld('auswahl').textContent = '';
+      if (detail) {
+        const i = zustand.auswahl;
+        feld('auswahl').textContent = nameMitId(i) + (knoten[i][4] ? ' · ' +
+          format(knoten[i][7]) + ' verbundene Familien' : '') +
+          (liste.hidden ? ' · keine direkte Verbindung im OFB' : '');
+        for (const j of [...new Set(nachbarn[i])]) {
+          const li = document.createElement('li');
+          const schaltflaeche = document.createElement('button');
+          schaltflaeche.type = 'button';
+          schaltflaeche.className = 'btn';
+          const rolle = kinder.has(i + '/' + j) ? 'Kind' : 'Elternteil/Partner';
+          schaltflaeche.textContent = knoten[i][4] ? knoten[j][1] + ' · ' + rolle : nameMitId(j);
+          schaltflaeche.addEventListener('click', () => auswaehlen(j));
+          li.append(schaltflaeche);
+          liste.append(li);
+        }
+      }
+      einpassen();
+    }
+
+    function speichern() {
+      window.openai?.setWidgetState?.({
+        modelContent: {Ansicht: ansicht.selectedOptions[0].textContent,
+          Auswahl: zustand.auswahl === null ? null : nameMitId(zustand.auswahl)},
+        privateContent: {ansicht: anschauung(), auswahl: zustand.auswahl}
+      })?.catch(() => {});
+    }
+
+    function auswaehlen(i, halten = true) {
+      zustand.auswahl = i;
+      eingabe.value = nameMitId(i);
+      feld('fehler').hidden = true;
+      ansicht.options[2].disabled = false;
+      ansicht.value = 'umfeld';
+      aktualisieren();
+      if (halten) speichern();
+    }
+
+    function zustandLaden(daten) {
+      const privat = daten?.privateContent;
+      if (!privat) return;
+      if (Number.isInteger(privat.auswahl) && knoten[privat.auswahl]) auswaehlen(privat.auswahl, false);
+      if (['alle', 'haupt'].includes(privat.ansicht)) {
+        ansicht.value = privat.ansicht;
+        aktualisieren();
+      }
+    }
+
+    function treffer() {
+      const suche = eingabe.value.trim().toLocaleLowerCase('de-DE');
+      return suche ? alle.filter(i => suchtext[i].includes(suche)) : [];
+    }
+
+    eingabe.addEventListener('input', () => {
+      feld('fehler').hidden = true;
+      datalist.replaceChildren(...treffer().slice(0, 30).map(i => {
+        const option = document.createElement('option');
+        option.value = nameMitId(i);
+        return option;
+      }));
+    });
+    feld('suche').addEventListener('submit', event => {
+      event.preventDefault();
+      const suche = eingabe.value.trim().toLocaleLowerCase('de-DE');
+      const passend = treffer();
+      const genau = passend.find(i => suchtext[i] === suche || knoten[i][0].toLowerCase() === suche);
+      if (genau !== undefined || passend.length === 1) {
+        auswaehlen(genau ?? passend[0]);
+      } else {
+        const fehler = feld('fehler');
+        fehler.textContent = passend.length ? format(passend.length) +
+          ' Treffer. Bitte einen Vorschlag oder die GEDCOM-ID auswählen.' : 'Kein Treffer für diese Eingabe.';
+        fehler.hidden = false;
+      }
+    });
+    ansicht.addEventListener('change', () => { aktualisieren(); speichern(); });
+
+    function zoomen(faktor, x = breite / 2, y = hoehe / 2) {
+      const zoom = Math.min(40, Math.max(0.65, zustand.zoom * faktor));
+      const verhaeltnis = zoom / zustand.zoom;
+      zustand.x = x - breite / 2 - (x - breite / 2 - zustand.x) * verhaeltnis;
+      zustand.y = y - hoehe / 2 - (y - hoehe / 2 - zustand.y) * verhaeltnis;
+      zustand.zoom = zoom;
+      zeichnen();
+    }
+    root.querySelectorAll('[data-zoom]').forEach(button => button.addEventListener('click',
+      () => zoomen(Number(button.dataset.zoom))));
+    feld('einpassen').addEventListener('click', einpassen);
+    canvas.addEventListener('wheel', event => {
+      if (!event.ctrlKey && !event.metaKey) return;
+      event.preventDefault();
+      zoomen(Math.exp(-event.deltaY * 0.006), event.offsetX, event.offsetY);
+    }, {passive: false});
+    canvas.addEventListener('pointerdown', event => {
+      if (!event.isPrimary || event.button !== 0) return;
+      start = [event.clientX, event.clientY, zustand.x, zustand.y];
+      canvas.setPointerCapture(event.pointerId);
+    });
+    canvas.addEventListener('pointermove', event => {
+      if (!start || !event.isPrimary) return;
+      zustand.x = start[2] + event.clientX - start[0];
+      zustand.y = start[3] + event.clientY - start[1];
+      zeichnen();
+    });
+    canvas.addEventListener('pointercancel', () => { start = null; });
+    canvas.addEventListener('pointerup', event => {
+      if (!start || !event.isPrimary) return;
+      const distanz = Math.hypot(event.clientX - start[0], event.clientY - start[1]);
+      start = null;
+      if (distanz > 5) return;
+      const rect = canvas.getBoundingClientRect();
+      const px = event.clientX - rect.left, py = event.clientY - rect.top;
+      let kandidat = null, abstand = 10;
+      for (const i of zustand.sichtbar) {
+        const [x, y] = bildpunkt(i);
+        const d = Math.hypot(x - px, y - py);
+        if (d < abstand) { abstand = d; kandidat = i; }
+      }
+      if (kandidat !== null) auswaehlen(kandidat);
+    });
+
+    const maximum = ranking.length ? knoten[ranking[0]][7] : 0;
+    for (const i of ranking) {
+      const li = document.createElement('li');
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'btn';
+      button.textContent = nameMitId(i);
+      button.addEventListener('click', () => {
+        auswaehlen(i);
+        ansicht.focus();
+        ansicht.scrollIntoView({block: 'nearest'});
+      });
+      const balken = document.createElement('span');
+      balken.className = 'balken';
+      balken.setAttribute('aria-hidden', 'true');
+      balken.style.setProperty('--anteil', (maximum ? knoten[i][7] / maximum * 100 : 0) + '%');
+      const zahl = document.createElement('span');
+      zahl.className = 'zahl tabular-nums';
+      zahl.textContent = format(knoten[i][7]);
+      li.append(button, balken, zahl);
+      feld('ranking').append(li);
+    }
+
+    new ResizeObserver(([entry]) => {
+      ({width: breite, height: hoehe} = entry.contentRect);
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = Math.round(breite * dpr);
+      canvas.height = Math.round(hoehe * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      if (breite && !bereit) { bereit = true; aktualisieren(); }
+      else if (breite) einpassen();
+    }).observe(canvas);
+    new MutationObserver(aktualisiereFarben).observe(document.documentElement,
+      {attributes: true, attributeFilter: ['class', 'data-theme', 'style']});
+    matchMedia('(prefers-color-scheme: dark)').addEventListener('change', aktualisiereFarben);
+    window.addEventListener('openai:set_globals', event => zustandLaden(event.detail?.globals?.widgetState));
+    aktualisiereFarben();
+    zustandLaden(window.openai?.widgetState);
+  })();
+  </script>
+</section>

@@ -1,22 +1,21 @@
-# Anleitung: Tabellarische Taufbücher Waltrop St. Peter (Entwurf, noch nicht begonnen)
+# Anleitung: Tabellarische Taufbücher Waltrop St. Peter
 
 Quelle: kath. Pfarrei St. Peter, Waltrop (Vest Recklinghausen), Matricula (Bistumsarchiv Münster, Bilder CC BY-NC-ND – nicht ins Repository).
 Bücherliste: waltrop/buecher.csv. Bildlisten: waltrop/scans/<SIG>/index.csv (alle Bücher, ohne Bilder).
-Scans laden: `PFARREI=waltrop-st-peter python3 horneburg/matricula_dl.py KB022_1 waltrop/scans`
+Scans paketweise laden mit `python3 waltrop/bilder_laden.py KB022_1 1 5` (erstes Paket).
 Dateiname: waltrop/scans/<SIG>/<SIG>_<NNN>_<Label>.jpg (NNN = Bildnummer = ?pg=NNN im Matricula-Link).
 
 Grundlage ist die Datteln-Anleitung (datteln/agenten/ANLEITUNG_TAB.md): Ausschnitte, „nie raten“, Fragezeichen, sonstiges-Datei, Schreiben nach jedem Bild und fortschritt.txt gelten genauso. Hier nur die Abweichungen.
 
 ## KB022_1 Taufen 1855–1874 (Matricula: „Mischbuch“)
-Bisher nur Bild 52 (1861), 62 (Aug./Sept. 1862) und 64 (Dez. 1862) angesehen:
+- Bild 1 ist das Archivdeckblatt. Es nennt Taufen 1855–1874 und Trauungen 1881–1883 in Rhade. Die Bildfolge KB022_1 enthält ab Bild 2 den Taufteil, bis zum Abschluss 1874 auf Bild 148. Grundlage ist die Stichprobe der Bilder 2, 5, 10, 20, …, 140 und 148 sowie die Bildliste. Die Trauungen sind bei Matricula separat als KB022_2 (Bilder 1–5), das Taufregister als KB022_1_RT (Bilder 1–8) abgelegt. Das Deckblatt nennt keine Firmungen oder Toten. [Deckblatt](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=1) · [Ende des Taufteils](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=148) · [Trauungen](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_2/) · [Taufregister](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1_RT/)
 - Vordruck „Geborne und Getaufte im Jahre …“ über beide Seiten, ca. 15 Zeilen je Doppelseite, Seitenzahl oben links (Bild 62 = S. 109, Bild 64 = S. 113).
 - links: Nr. | Tauf-Name | Tag und Stunde der Geburt (Buchstaben und Ziffern) | ehelich/unehelich | Vor- und Zuname des Vaters, Stand darunter
 - rechts: Mutter (Vor- und Zuname) | Wohnort der Eltern | Tag der Taufe und Name des Pfarrers | Taufpaten
 - Laufende Nummer je Jahr (1862: Nr. 85–99 auf Bild 62). Nottaufen/Totgeburten ohne Namen (sinngemäß „ein nach der Nottaufe gestorbenes Mädchen“, ohne Taufdatum, Schrägstrich) → sonstiges mit „Nr. x/Jahr“, für die Lückenprüfung mitzählen.
 - Sterbevermerke unter dem Taufnamen („+ 9.10.32“) → Bemerkung.
-- Taufende 1861/62 (Lesung noch nicht geprüft): Genderich? Capellan, Lorenz Pfarrer, Drecker vic. B.M.V.
-- Wohnorte (erste Lesung, ungeprüft): Waltrop, Lippe, Holthausen?, Brockenscheidt?, Oberwiese?, Leveringhausen?, Elmenhorst – vor Beginn an einigen Bildern prüfen.
-- „Mischbuch“: vor Beginn das ganze Buch durchblättern (Übersicht der Teile, Heiraten/Sterbefälle darin?) und hier ergänzen.
+- Auf Bild 2 stehen `Lorenz Pfarrer`, `Genderich? Capellan` und `Drecker vic. B.M.V.`. Bei der Lesung des Kaplans die Buchstabenfolge am jeweiligen Original prüfen.
+- Auf Bild 2 stehen unter anderem `Waltrop`, `Holthausen`, `Oberwiese`, `Leveringhausen` und `Elmenhorst` (teils mit `Bezirk Lünen`). Die jeweiligen Schreibweisen und Herkunftszusätze aus der Quelle übernehmen. [Matricula, Bild 2](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=2)
 
 ## Ausgabeformat
 Wie Datteln (Pipe-getrennt, 18 Felder):
@@ -25,4 +24,4 @@ ID|Bild|KB_Seite|Datum_Quelle|Datum_ISO|Kind|Geschl|Vater_VN|Vater_NN|Vater_Ort_
 - Datei: waltrop/agenten/<SIG>_<von>-<bis>.txt und …_sonstiges.txt; nach jedem Bild „<SIG> <Bild> fertig“ an waltrop/agenten/fortschritt.txt anhängen.
 
 ## Schon bekannte Einträge
-waltrop/bekannte_eintraege.csv: Einträge, die aus Horneburg schon zitiert werden. Bei der Erfassung gegenprüfen und danach die Zitate in Horneburg auf die neue ID umstellen.
+waltrop/bekannte_eintraege.csv: Einträge, die aus Horneburg schon zitiert werden. Bei der Erfassung gegenprüfen und Treffer nach `AUFTRAG_CHATGPT.md` in `querverweise.csv` festhalten.
