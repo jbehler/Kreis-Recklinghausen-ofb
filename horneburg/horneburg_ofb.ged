@@ -172,7 +172,7 @@
 1 SEX M
 1 FAMS @F00009@
 0 @I00026@ INDI
-1 NAME Wilhelmus /Klauerkamp/
+1 NAME Wilhelmus /Planckerman/
 1 SEX M
 1 CHR
 2 DATE 13 APR 1651
@@ -181,10 +181,9 @@
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 4, S. 4: Anno 1651 den 13 Aprilis
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=4 (ID HOR_KB001_1-004-03)
-1 NOTE Taufeintrag unsicher: Vater_NN
 1 FAMC @F00010@
 0 @I00027@ INDI
-1 NAME Nicolas /Klauerkamp/
+1 NAME Nicolas /Planckerman/
 1 SEX M
 1 FAMS @F00010@
 0 @I00028@ INDI
@@ -294,7 +293,7 @@
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 4, S. 5: Anno 1652 auf der heiligen drey Koenigen tag
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=4 (ID HOR_KB001_1-004-09)
-1 NOTE Taufeintrag unsicher: Mutter_NN, Pate1
+1 NOTE Taufeintrag unsicher: Pate1
 1 FAMC @F00018@
 0 @I00042@ INDI
 1 NAME Elisabeth /Richters/
@@ -3388,11 +3387,11 @@
 1 CHR
 2 DATE 14 SEP 1664
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Catharina auf der Heyden?, Vincent Schaucke?
+2 NOTE Paten: Catharina auf der Heyden?, Vincent Schenck
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 20, S. 36: Anno 1664 den 14 Septembris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=20 (ID HOR_KB001_1-020-01)
-1 NOTE Taufeintrag unsicher: Vater_NN, Mutter_NN, Pate1, Pate2
+1 NOTE Taufeintrag unsicher: Vater_NN, Mutter_NN, Pate1
 1 FAMC @F00201@
 0 @I00463@ INDI
 1 NAME Henrich /Bidder/
