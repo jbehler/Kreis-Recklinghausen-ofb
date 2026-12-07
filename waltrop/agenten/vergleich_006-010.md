@@ -33,7 +33,7 @@ die Zeit.
 - Geprüft wurden 550 Namens- und Datumsfelder (10 je Eintrag). Davon sind 71 verschieden gelesen, bei 28 weiteren
   hat nur einer ein `?` gesetzt.
 - Sonstiges: Geschlecht der Totgeburten Nr. 62, 63, 66/1855 verschieden (ChatGPT „Mädchen“, Claude „Knäbchen“).
-  Außerdem Schichtling?/Schültking? und Oberlack?/Oberhack bei Nr. 66 sowie Ripkens?/Ripphaus? bei Nr. 18/1856.
+  **Jörg: Knäbchen (Claude richtig).** Außerdem Schichtling?/Schültking? und Oberlack?/Oberhack bei Nr. 66 sowie Ripkens?/Ripphaus? bei Nr. 18/1856.
 - Querverweise: Dieselben drei Verweise bei beiden. ChatGPT hat zusätzlich die Gegenrichtung STA_H_1882-022
   (Trauzeuge Franz Dirks) eingetragen.
 
@@ -76,7 +76,7 @@ die Zeit.
 | WAL_KB022_1-009-01 | Nr. 1/1856 | Pate1 | Henrich Ligges | Henrich Tigges | |
 | WAL_KB022_1-009-02 | Nr. 2/1856 | Pate1 | Ludwig Jellkamp? | Ludwig Fellkamp? | |
 | WAL_KB022_1-009-02 | Nr. 2/1856 | Pate2 | Elisabeth Kößler? | Elisabeth Köster | |
-| WAL_KB022_1-009-03 | Nr. 3/1856 | Datum | 12ten Januar | 11ten Januar | |
+| WAL_KB022_1-009-03 | Nr. 3/1856 | Datum | 12ten Januar | 11ten Januar | **12ten** (ChatGPT richtig) |
 | WAL_KB022_1-009-03 | Nr. 3/1856 | Mutter_NN | Tenbusch? | Senbusch? | |
 | WAL_KB022_1-009-03 | Nr. 3/1856 | Pate2 | Agnes Tenbusch? | Agnes Senbusch? | |
 | WAL_KB022_1-009-04 | Nr. 4/1856 | Ort | Leveringh. | Leveringhausen | |
