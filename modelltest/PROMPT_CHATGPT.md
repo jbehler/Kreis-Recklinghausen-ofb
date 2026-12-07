@@ -5,7 +5,15 @@ Horneburger und Dattelner Kirchenbüchern liest, von 1651 bis 1885. Verglichen w
 unseren vorhandenen, zum Teil von Jörg geprüften Lesungen (`horneburg/taufen.csv`,
 `datteln/taufen_datteln.csv`).
 
-## Ablauf
+## Automatischer Ablauf (Modell arbeitet selbst im Repository)
+ChatGPT mit GitHub-Verbindung (bzw. ein Agent mit Zugriff auf dieses Repository) lädt die Bilder
+selbst und schreibt die Antworten ins Repository. Startauftrag zum Einfügen:
+
+```text
+Lies im Repository jbehler/Kreis-Recklinghausen-ofb (Branch main) zuerst AGENTS.md und dann modelltest/ANLEITUNG_AGENT.md und führe den Modelltest genau nach dieser Anleitung durch. Öffne keine der dort ausgeschlossenen Dateien mit vorhandenen Lesungen. Beginne mit den ersten zwei Testbildern und berichte danach, bevor du weitermachst.
+```
+
+## Ablauf von Hand
 1. Bild aus `testbilder.csv` öffnen. Über `Bild_URL` lädst du die ganze Doppelseite als JPG,
    über `Matricula_Link` siehst du sie im Matricula-Viewer.
    Lizenz: Die Bilder stehen unter CC BY-NC-ND (Bistumsarchiv Münster). Der Test ist privat
