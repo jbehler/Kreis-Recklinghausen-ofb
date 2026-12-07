@@ -1,46 +1,67 @@
-# Auswertung Modelltest: ChatGPT „gpt-6“, erste zwei Bilder (7.12.2026)
+# Auswertung Modelltest: ChatGPT „gpt-6“, alle 10 Testbilder (7.12.2026)
 
-ChatGPT hat selbständig im Repository gearbeitet. Es hat die Bilder mit `bilder_laden.py` geladen, Hälften
-und eigene Ausschnitte gelesen und Antworten sowie Protokoll gepusht (Commit 25bb503 auf main).
-Blindlesung laut Protokoll eingehalten.
+## Wie ChatGPT gearbeitet hat
+ChatGPT hat selbständig im Repository gearbeitet:
+- Bilder mit `bilder_laden.py` geladen, Hälften und eigene Ausschnitte gelesen;
+- je Bild Antwort und Protokoll nach `main` gepusht;
+- laut Protokoll blind gelesen, also ohne unsere vorhandenen Lesungen.
 
-| Test | Jahre | Taufen Ref./Modell | Zeit | automatische Wertung „gut“ |
-|---|---|---|---|---|
-| HOR_KB001_1_004 | 1651–1652 | 10 / 10 | 3 Min. | 92,5 % |
-| HOR_KB001_1_020 | 1664–1665 | 8 / 8 | 2 Min. | 86,5 % |
+Insgesamt 27 Minuten für 10 Doppelseiten mit 102 Taufen (ca. 16 Sekunden je Taufe), ohne Nachfragen.
 
-## Die automatische Wertung allein trägt hier nicht
-- **Die Referenz ist selbst unsicher:** 17 der 18 Referenz-Taufen haben unsichere Felder. 28 Felder wertet
-  `vergleich.py` deshalb gar nicht, darunter fast alle Paten.
-- **Gebeugte Formen:** Die Quelle schreibt „Vincenten“, „Nicolaßen“, „Malchioren“, „Henrichen“. ChatGPT übernimmt
-  das wörtlich, wie der Prompt es verlangt. Unsere Erfassung hat die Grundform (Vincent, Nicolas, Melchior).
-  Das ist kein Lesefehler. Seit 7.12. zählt `vergleich.py` gebeugte Formen und Abkürzungen (Joh.) höchstens als
-  „ähnlich“, einen falschen Tag im Datum dagegen als „falsch“ (Werte oben nach dieser Änderung).
-- **Namen aus dem Register:** Einige Familiennamen der Referenz stammen aus dem späteren Namensregister R001_RT
-  und nicht aus dem Taufeintrag selbst.
+## Ergebnis (`python3 modelltest/vergleich.py gpt-6`)
+| Test | Jahre | Art | Taufen Ref./Modell | Min. | gut % | sicher falsch* |
+|---|---|---|---|---|---|---|
+| HOR_KB001_1_004 | 1651–1652 | Fließtext dt., sehr früh | 10 / 10 | 3 | 92,9 | 2 |
+| HOR_KB001_1_020 | 1664–1665 | Fließtext dt., früh | 8 / 8 | 2 | 86,5 | 1 |
+| HOR_KB001_1_047 | 1698–1700 | Latein | 13 / 13 | 2 | 96,1 | 0 |
+| HOR_KB002_1_025 | 1748–1749 | Latein | 8 / 8 | 3 | 93,2 | 2 |
+| HOR_KB003_007 | 1781–1782 | Latein | 15 / 15 | 3 | 96,4 | 2 |
+| HOR_KB003_049 | 1824–1825 | Tabelle dt. | 9 / 9 | 3 | 95,0 | 2 |
+| HOR_KB006_1_019 | 1845 | Tabelle Kurrent | 10 / 10 | 3 | 100 | 0 |
+| HOR_KB007_041 | 1884–1885 | Tabelle Kurrent | 7 / 7 | 2 | 90,2 | 2 |
+| DAT_KB024_071 | 1861 | Tabelle Kurrent | 10 / 10 | 3 | 100 | 0 |
+| DAT_KB028_005 | 1878 | Tabelle Kurrent | 12 / 12 | 3 | 99,0 | 1 |
 
-## Strittige Stellen, am Bild nachgesehen (Claude, Lesung ebenfalls nicht abschließend)
-| Eintrag | Referenz | ChatGPT | Bild (Einschätzung Claude) |
+\* „sicher falsch“ = falsch, ohne dass ChatGPT ein ? gesetzt hat. Felder, die schon in unserer Lesung unsicher sind,
+wertet das Skript nicht. In den frühen Bildern sind das sehr viele, deshalb sind die Werte dort weniger aussagekräftig.
+
+### Was davon wirklich Lesefehler sind (am Bild nachgesehen)
+Nicht jede Abweichung ist ein Fehler. Kein Lesefehler sind:
+- **Lateinische Fallformen:** ChatGPT schreibt die Formen, wie sie dastehen („Theodoro Adolpho Wulf“, „Annā Mechtildē“,
+  „nicoli“). Unsere Erfassung hat den Nominativ.
+- **Paten:** Ortsangaben und „geborne …“ stehen bei ChatGPT in der Bemerkung statt im Patenfeld.
+- **Abkürzungen:** „Elis.“ gegenüber „Eliz“.
+- **Fehlender Wohnort:** Bei KB007 fehlt dreimal der Wohnort, der in der Tabelle nur als Wiederholungszeichen steht.
+
+Echte Fehllesungen **ohne** Fragezeichen:
+- 1651 Hermen statt Joannes, Jorgen statt Joachim
+- 1664 17. statt 14. Dezember
+- 1749 Kind „Henricus Everardus“ statt Henricus Fridericus (Vater Schlüter), Vater „Joannis Alberici?“ statt Joannis Friderici
+- 1878 Mutter „Steifeld“ statt Heitfeld (Kurrent-H als St gelesen)
+
+Echte Fehllesungen **mit** Fragezeichen: u. a. 1781 „Settler?“ statt **Behler** (im Bild deutlich), 1651 „Krabben?“
+statt Becker, Meckinghoven als „Maltinckhausen?“.
+
+### Wo ChatGPT wohl besser liest als unsere Erfassung
+| Eintrag | Erfassung | ChatGPT | Stand |
 |---|---|---|---|
-| 004-02 Vater NN | Becker | Krabben? | Anfang verdeckt, „…ecker“: eher **Referenz** |
-| 004-03 Vater NN | Klauerkamp | Planckerman? | deutlich „Planckerman“: eher **ChatGPT** |
-| 004-05 Vater VN | Joannes | Hermen (ohne ?) | eher „Joannes“: **Referenz**, ChatGPT unbemerkt falsch |
-| 004-07 Vater VN | Joachim | Jorgen (ohne ?) | „Joachim“: **Referenz**, ChatGPT unbemerkt falsch |
-| 004-08 Kind | Wessel (Sohn) | Elsabell? (Geschl. ?) | „Sohn … Wessell“: **Referenz**; ChatGPT hat den Widerspruch selbst gemeldet |
-| 004-09 Mutter | (Spalten verschoben) | Elisabeth Richters | **ChatGPT**; die Referenzzeile war um eine Spalte verschoben (Datenfehler, am 7.12. mit 26 weiteren Zeilen behoben) |
-| 020-01/03 Paten | Vincent Schaucke?, Anna Schaucke? | Vincent Schmit, Anna Schmit | eher „Schmidt“: eher **ChatGPT** |
-| 020-04 Datum | 14 Xbris | 17 Xbris (ohne ?) | „14“: **Referenz**, ChatGPT unbemerkt falsch |
-| 020-05 Ort | zu Meckinghoven | Maltinckhausen? | „Mecking-hoven“: **Referenz**; ChatGPT liest Meckinghoven mehrfach als Maltinckhausen |
-| 020-08 Vater NN | Brot (Jörg) | Ebert? | **Referenz**, ChatGPT mit ? markiert |
+| HOR_KB001_1-004-03 Vater | Klauerkamp | Planckerman | von Jörg bestätigt, übernommen |
+| HOR_KB001_1-004-09 Mutter | (Spalten verschoben) | Elisabeth Richters | von Jörg bestätigt, übernommen |
+| HOR_KB001_1-020-01 Pate | Vincent Schaucke? | Vincent Schmit | Jörg liest Schenck, übernommen |
+| HOR_KB003-007-08 Taufdatum | 2 may 1782 | 3 maij 1782 | im Bild eher „3“ – Jörg prüfen |
+| HOR_KB007-041-16 Taufdatum | 22 Mai 1885 | 23. Mai 1885 | im Bild eher „23“ – Jörg prüfen |
 
-## Zwischenfazit nach 2 Bildern
-- **Sehr schnell:** 2–3 Minuten je Doppelseite, ohne Nachfragen. Alle Einträge gefunden; bei einem (004-08)
-  hat ChatGPT Kind und Vater verwechselt.
-- **Datum, Kindername, Geschlecht** fast immer richtig: 17 von 18 Daten, 17 von 18 Kindernamen.
-- **Gefährlich:** 3 sichere Fehllesungen ohne ? (Hermen, Jorgen, 17. Dezember). Ortsnamen der Umgebung
-  (Meckinghoven) kennt das Modell offenbar nicht.
-- **Nützlich als Zweitlesung:** An mindestens drei Stellen ist ChatGPT wohl besser als unsere Ersterfassung
-  (Planckerman, Mutter Richters, Pate Schmidt). Den Spaltenfehler in 004-09 hat erst der Test sichtbar gemacht.
-- **Bildqualität:** Die Scans von KB001_1 sind nur ca. 1450 px breit (ganze Doppelseite). Das begrenzt jede Lesung.
+Den Spaltenfehler bei HOR_KB001_1-004-09 hat erst der Test sichtbar gemacht. Danach wurden 27 verschobene Zeilen behoben.
 
-Offen: 8 weitere Testbilder (1698–1885), dann Vergleich früh/spät.
+## Fazit
+- **Ab etwa 1700 sehr gut, Tabellen des 19. Jh. fast fehlerfrei:**
+  - Latein: 93–96 % gut.
+  - Kurrent-Tabellen 1845–1878 (Horneburg und Datteln): 99–100 % gut.
+  - Datum, Kindername und Geschlecht sind fast immer richtig: 97 von 100 Daten, 101 von 101 Geschlechtern.
+- **Frühe Bücher (1651–1665) deutlich schwächer,** besonders bei Familien- und Ortsnamen. Die Scans sind dort klein
+  (ca. 1450 px je Doppelseite), und auch unsere Erfassung ist dort sehr unsicher.
+- **Gefährlich sind die unbemerkten Fehler:** 5–6 echte Fehllesungen ohne ? bei 102 Taufen. Bei Namen der Gegend
+  (Meckinghoven, Behler, Heitfeld) fehlt Ortskenntnis. Eine Namenshilfe im Prompt, wie in `ANLEITUNG_TAB.md`, würde
+  wahrscheinlich helfen.
+- **Aufwand:** ca. 3 Minuten je Doppelseite. Als Erstlesung mit anschließender Prüfung oder als Zweitlesung zum
+  Gegenlesen bestehender Erfassungen gut brauchbar. Ohne Prüfung nicht übernehmen.
