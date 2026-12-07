@@ -1228,6 +1228,7 @@
 ;Taufe->Heirat;HOR_KB006_1-013-01;HOR_KB006_2-004-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-013-02;HOR_KB004-022-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-013-03;HOR_KB004-022-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-013-04;HOR_KB006_2-006-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-013-05;HOR_KB006_2-005-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-013-08;HOR_KB006_2-003-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-013-09;HOR_KB004-024-10;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1250,6 +1251,7 @@
 ;Taufe->Heirat;HOR_KB006_1-016-07;HOR_KB004-024-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-016-09;HOR_KB006_2-007-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-016-10;HOR_KB004-024-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-017-01;HOR_KB006_2-006-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-017-02;HOR_KB006_2-003-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-017-08;HOR_KB006_2-005-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-017-09;HOR_KB006_2-007-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -2524,7 +2526,7 @@
 ;Tod->Person;HOR_KB006_3-022-03;T:HOR_KB003-055-05:V;Ehemann von Anna Maria Philips
 ;Tod->Person;HOR_KB006_3-022-04;H:HOR_KB006_2-009-06:B;Ehemann von Bernadina Schnidersmann
 ;Tod->Person;HOR_KB006_3-023-01;T:HOR_KB003-033-09:M;"Ehefrau von Franciscus Beckmann; 2 Taufeltern-Einträge desselben Paares (1800–1811) zusammengeführt"
-;Tod->Person;HOR_KB006_3-023-05;T:HOR_KB006_1-014-05:M;Ehefrau von Wilhelm Schulte
+;Tod->Person;HOR_KB006_3-023-05;T:HOR_KB006_1-014-05:M;"Ehefrau von Wilhelm Schulte; 2 Taufeltern-Einträge desselben Paares (1841–1841) zusammengeführt"
 ;Tod->Person;HOR_KB006_3-024-02;T:HOR_KB003-043-05:M;Ehefrau von Henrich Wegmann
 ;Tod->Person;HOR_KB006_3-024-04;T:HOR_KB006_1-003-06:M;Ehefrau von Johann Bernard Hustert
 ;Tod->Person;HOR_KB006_3-026-03;T:HOR_KB006_1-010-07:M;Ehefrau von Carl Ferdinand Müschenborn
@@ -2871,16 +2873,16 @@
 ;Heirat->Taufe;HOR_KB006_2-017-03:F;HOR_KB006_1-010-06;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 28.01.1839"
 ;Heirat->Taufe;HOR_KB006_2-018-02:B;HOR_KB003-052-07;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB006_2-019-01:B;HOR_KB003-053-08;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
-;Heirat->Taufe;HOR_KB006_2-019-02:F;HOR_KB006_1-012-05;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB006_2-019-02:F;HOR_KB006_1-012-05;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 27.04.1840"
 ;Heirat->Taufe;HOR_KB006_2-020-01:B;HOR_KB006_1-011-02;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 26.08.1839"
-;Heirat->Taufe;HOR_KB006_2-020-03:B;HOR_KB006_1-012-07;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; als einziger alle Vornamen gleich (andere nur Teilname)"
+;Heirat->Taufe;HOR_KB006_2-020-03:B;HOR_KB006_1-012-07;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB006_2-020-03:F;HOR_KB006_1-025-03;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 22.10.1849"
 ;Heirat->Taufe;HOR_KB006_2-021-01:B;HOR_KB006_1-019-05;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 11.03.1845"
 ;Heirat->Taufe;HOR_KB006_2-021-01:F;HOR_KB006_1-020-01;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 13.08.1845"
 ;Heirat->Taufe;HOR_KB006_2-021-02:F;HOR_KB006_1-004-05;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 14.09.1834"
-;Heirat->Taufe;HOR_KB006_2-022-01:B;HOR_KB006_1-012-06;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB006_2-022-01:B;HOR_KB006_1-012-06;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 09.05.1840"
 ;Heirat->Taufe;HOR_KB006_2-022-02:F;HOR_KB006_1-015-01;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 21.05.1842"
-;Heirat->Taufe;HOR_KB006_2-022-03:F;HOR_KB006_1-013-09;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB006_2-022-03:F;HOR_KB006_1-013-09;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 14.06.1841"
 ;Heirat->Taufe;HOR_KB006_2-023-01:B;HOR_KB006_1-010-07;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 02.03.1839"
 ;Heirat->Taufe;HOR_KB006_2-023-02:F;HOR_KB006_1-023-06;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 17.11.1848"
 ;Heirat->Taufe;HOR_KB006_2-023-03:B;HOR_KB006_1-016-10;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
