@@ -1,6 +1,6 @@
 # Website zu den Ortsfamilienbüchern
 
-Öffentliche Übersicht über alle OFBs (Horneburg, Datteln, Waltrop): Ereignisse je Jahr und Monat, Familiennamen, Wortwolke, Familiennetz, Kindersterblichkeit, Vornamen, Quellen und Bearbeitungsstand.
+Öffentliche Übersicht über alle OFBs (Horneburg, Datteln, Waltrop, Ahsen): Ereignisse je Jahr und Monat, Familiennamen, Wortwolke, Familiennetz, Kindersterblichkeit, Vornamen, Quellen und Bearbeitungsstand.
 Sie ersetzt das frühere Claude-Artefakt „Ortsfamilienbuch Horneburg – Übersicht“, damit alle Agenten (Claude, ChatGPT, Gemini) sie über das Repository pflegen können.
 
 ## So entsteht die Seite
