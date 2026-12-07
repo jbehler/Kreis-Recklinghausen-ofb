@@ -33,7 +33,14 @@ Catharina Lechtenfeld steht dort nur stellvertretend („pro“), das war richti
 - **Text im Falz** (an der Bindung) nicht ergänzen. Was abgeschnitten ist, wird mit `…` oder `?` geschrieben,
   z. B. `Schulte (Bo…)`, nicht `Schulte (Bockum?)`. Auch ein Name mit `?` ist ein Vorschlag, den es im Bild nicht gibt.
 - **ß als ſʒ:** Ein langes s mit Unterlänge, an das ein z mit Schleife anschließt, ist ein ß.
-- Großbuchstaben M/H, S/L und T/F weiterhin besonders prüfen.
+- Großbuchstaben M/H und S/L weiterhin besonders prüfen.
+- **F und T:** Diese Hand schreibt großes F und T mit demselben Zeichen (vgl. Francisca, Franz und Florentine mit
+  Tellermann?, Tillmeier?, Fork?, Trottenberg?). Ein sicheres einzelnes T gibt es zum Vergleich nicht; „Th“ sieht anders aus.
+  Familiennamen mit diesem Anfangsbuchstaben bekommen deshalb immer ein `?`, außer Jörg hat den Namen bestätigt
+  (z. B. Tigges). In die Bemerkung: „Anfangsbuchstabe F oder T“.
+
+Weitere Entscheidungen von Jörg zu Paket 3: **Stöve** (nicht Stöne, Nr. 43), **Bramsel** (nicht Bramfel, Nr. 69),
+**Elfers** (Nr. 74). Nr. 37/1856 ist nicht Linke (das Zeichen ist F oder T), jetzt `Finke?`.
 
 ## Paket KB022_1 Bilder 6–10 (1855 Nr. 61–89, 1856 Nr. 1–30), geprüft am 7.12.2026
 
