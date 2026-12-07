@@ -38,7 +38,7 @@ Matricula: Bild 11 https://data.matricula-online.eu/de/deutschland/muenster/walt
 
 | ID | Nr. | Feld | ChatGPT | Claude | Gemini | Mehrheit | Jörg |
 |---|---|---|---|---|---|---|---|
-| WAL_KB022_1-011-01 | Nr. 31/1856 | Vater_NN | Bröß gen. Beßelmann | Bröß | Bröß? gen. Beßelmann | Bröß gen. Beßelmann | |
+| WAL_KB022_1-011-01 | Nr. 31/1856 | Vater_NN | Bröß gen. Beßelmann | Bröß | Bröß? gen. Beßelmann | Bröß gen. Beßelmann | Bröß gen.? Hüfner? Beßelmann |
 | WAL_KB022_1-011-03 | Nr. 33/1856 | Pate2 | Maria Sophia Tolte? | Maria Sophia Poth | Maria Sophia Poth? | Maria Sophia Poth | **Poth** |
 | WAL_KB022_1-011-04 | Nr. 34/1856 | Pate2 | Sophia Küppe | Sophia Hüppe | Sophia Hüppe? | Sophia Hüppe | **Hüppe** |
 | WAL_KB022_1-011-05 | Nr. 35/1856 | Mutter_NN | Schulte (Bockum) | Schulte (Bockum) | Schulte | Schulte (Bockum) | |
