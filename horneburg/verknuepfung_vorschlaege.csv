@@ -8,7 +8,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;STA_S_1908-010;T:HOR_KB003-055-03:K;75;"Taufe 1829, Geburtsjahr lt. Alter ≈1829; Eltern passen"
 ;Tod->Person;STA_S_1908-010;T:HOR_KB003-058-08:K;75;"Taufe 1832, Geburtsjahr lt. Alter ≈1829; Eltern passen"
 ;Tod->Person;STA_S_1919-133;T:HOR_KB007-062-02:K;95;"Taufe 1896, Geburtsjahr lt. Alter ≈1896; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
-;Tod->Person;HOR_KB002_3-012-09;T:HOR_KB002_1-016-07:K;95;"Taufe 1739, Geburtsjahr lt. Alter ≈1738; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB002_3-015-15;T:HOR_KB002_1-019-06:K;20;"Taufe 1743, Geburtsjahr lt. Alter ≈1744; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB002_3-030-12;T:HOR_KB003-005-03:K;95;"Taufe 1779, Geburtsjahr lt. Alter ≈1776; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB002_3-030-12;T:HOR_KB002_1-054-01:K;75;"Taufe 1778, Geburtsjahr lt. Alter ≈1776; Eltern passen"
