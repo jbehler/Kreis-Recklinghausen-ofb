@@ -1,0 +1,51 @@
+TEIL 1 – Wortgetreue Lesung
+
+1 (links). 1. Florenz. / obit 15 August 1861. / Vierten (4) Janu / Mittags 3 Uhr. / ehelich / Heinrich Phlips Taglöhner. / Helena Helman? / Klostern / 6sten „ „ / König Pfarrer / Florenz Möller / Anna Maria Lüthe.
+
+2 (links). 2. Carl / Fünften (5) ... / Abends 6 Uhr. / ehelich / Wilhelm Stromberg Weber. / Francisca Bleckmann / Datteln / 7ten „ „ / Carl Stromberg / Bernadina Imenkamp?.
+
+3 (links). 3. Philipp / gst. 31. Mai 1861 / Neunten (9) „ „ / Morgens 6 Uhr. / ehelich / Heinrich Schlathölter Taglöhner. / Maria Anna Heimann / Clostern / 10ten „ „ „ / Philipp Heimann / Bernadina Schlathölter.
+
+4 (links). 4. Gertrud / Zehnten (10) „ „ / Morgens 1 Uhr / ehelich / Wilhelm Neuhaus Schreiner / Elisabeth Balster / Meckinghov / 12ten „ „ / Gertrud Hoffmann / Carl Callenberg.
+
+5 (links). 5. Ernst / Zehnten (10) / mittags 12 Uhr. / unehelich / Johann Philipp Larmann Taglöhner / Per subsequens matrimonium die 26 Aprilis 1861 legitimatus. / Lisette Hövener / Tochter des Heinrich Höv. / und der Kuhlmann? / Meckinghoven / 12ten „ „ / Ernst Hövener / Josephine Pöhler.
+
+6 (links). 6. Peter / gst. 11. August 1861. / Zehnten (10) „ „ / ehelich / Johann Möcklinghoff Schreiner / Theresia Niermann / Datteln / 13ten „ „ / Peter Nathaus / Cathar. Möcklinghoff.
+
+7 (links). 7. Heinrich / gest. 2. August 1872. / Fünfzehnten (15) ... / ehelich / Hermann Neuhaus Taglöhner. / Elisabeth Linnemann / Rapen / 17ten? „ „ / Heinrich Linnemann / Maria Neuhaus.
+
+8 (links). 8. Elisabeth Josephine / Achtzehnten (18) „ „ / Morgens 4 Uhr. / ehelich / Heinrich Kehren? Leinenweber. / Francisca Spiekerbaum / Pelkum / 20sten „ „ / Ehfr. Josephina Lettmann / Johann Theod. Rensmann?.
+
+9 (links). 9 Maria Antonette / 18ten achtzehnten / Morgens 8 Uhr / ehelich / Hermann Peveling gennt / Oberhag. Ackersmann. / Anna Maria Wehlmann / Natrop / 20sten „ „ / Antonette Eickhoff geb. Schlüter / Heinrich Heinkholt.
+
+10 (links). 10 Anna Maria / Sophia / obit 22 Aug. 1861. / Ersten (1) „ „ / ehelich / Heinrich Bauckmann Ackersmann. / Elisabeth Schulte / von Ahsen. / Clostern / 3ten „ „ „ / Carolina Lensmann Ehefrau / Schulte v. Ahsen / Wilhelm Fotam?.
+
+Sonstiges
+
+Seiten 133 und 134, gemeinsamer Kopf „Geborne und Getaufte im Jahre achtzehnhundert sechszig und ein 1861“. „Januar“ oberhalb der ersten Zeile auf beiden Seiten, „Februar“ vor der letzten Zeile. Die Zeilen beginnen links und laufen rechts weiter.
+
+TEIL 2 – Tabelle
+
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+1;links;6sten „ „;1861-01-06;Florenz;m;Heinrich;Phlips;Klostern;Helena;Helman?;Florenz Möller;Anna Maria Lüthe;;Mutter_Nachname;Nr. 1, ehelich, geb. 4.1.1861 mittags drei Uhr, Vater Taglöhner, König Pfarrer, obit 15.8.1861
+2;links;7ten „ „;1861-01-07;Carl;m;Wilhelm;Stromberg;Datteln;Francisca;Bleckmann;Carl Stromberg;Bernadina Imenkamp?;;Pate2;Nr. 2, ehelich, geb. 5.1.1861 abends sechs Uhr, Vater Weber, Wiederholungszeichen in der Taufspalte
+3;links;10ten „ „ „;1861-01-10;Philipp;m;Heinrich;Schlathölter;Clostern;Maria Anna;Heimann;Philipp Heimann;Bernadina Schlathölter;;;Nr. 3, ehelich, geb. 9.1.1861 morgens sechs Uhr, Vater Taglöhner, gst. 31.5.1861
+4;links;12ten „ „;1861-01-12;Gertrud;w;Wilhelm;Neuhaus;Meckinghov;Elisabeth;Balster;Gertrud Hoffmann;Carl Callenberg;;;Nr. 4, ehelich, geb. 10.1.1861 morgens ein Uhr, Vater Schreiner
+5;links;12ten „ „;1861-01-12;Ernst;m;Johann Philipp;Larmann;Meckinghoven;Lisette;Hövener;Ernst Hövener;Josephine Pöhler;;Bemerkung;Nr. 5, unehelich, geb. 10.1.1861 mittags zwölf Uhr, Vater Taglöhner, legitimatus per subsequens matrimonium die 26 Aprilis 1861, Mutter Tochter des Heinrich Höv. und der Kuhlmann?
+6;links;13ten „ „;1861-01-13;Peter;m;Johann;Möcklinghoff;Datteln;Theresia;Niermann;Peter Nathaus;Cathar. Möcklinghoff;;;Nr. 6, ehelich, geb. 10.1.1861, Vater Schreiner, gst. 11.8.1861
+7;links;17ten? „ „;1861-01-17;Heinrich;m;Hermann;Neuhaus;Rapen;Elisabeth;Linnemann;Heinrich Linnemann;Maria Neuhaus;;Datum_Quelle,Datum_ISO;Nr. 7, ehelich, geb. 15.1.1861, Vater Taglöhner, gest. 2.8.1872
+8;links;20sten „ „;1861-01-20;Elisabeth Josephine;w;Heinrich;Kehren?;Pelkum;Francisca;Spiekerbaum;Josephina Lettmann;Johann Theod. Rensmann?;;Vater_Nachname,Pate2;Nr. 8, ehelich, geb. 18.1.1861 morgens vier Uhr, Vater Leinenweber, Patin Ehfr.
+9;links;20sten „ „;1861-01-20;Maria Antonette;w;Hermann;Peveling gennt Oberhag.;Natrop;Anna Maria;Wehlmann;Antonette Eickhoff;Heinrich Heinkholt;;;Nr. 9, ehelich, geb. 18.1.1861 morgens acht Uhr, Vater Ackersmann, Patin geb. Schlüter
+10;links;3ten „ „ „;1861-02-03;Anna Maria Sophia;w;Heinrich;Bauckmann;Clostern;Elisabeth;Schulte von Ahsen;Carolina Lensmann;Wilhelm Fotam?;;Pate2;Nr. 10, ehelich, geb. 1.2.1861, Vater Ackersmann, Patin Ehefrau Schulte v. Ahsen, obit 22.8.1861
+```
+
+Anzahl der Taufen: 10.
+
+Fünf unsicherste Stellen
+
+1. Nr. 1, Helman?. Die Buchstaben in der Mitte des Familiennamens sind eng verbunden.
+2. Nr. 2, Imenkamp?. Am Namensanfang sind mehrere kurze Aufstriche schwer zu trennen.
+3. Nr. 5, Kuhlmann?. Der Name steht sehr klein in einem Nachtrag unter dem Namen der Mutter.
+4. Nr. 7, 17ten?. Der zweite Ziffernstrich ist gekreuzt.
+5. Nr. 10, Fotam?. Beim Anfangsbuchstaben und beim Vokal nach t sind die Formen mehrdeutig.
