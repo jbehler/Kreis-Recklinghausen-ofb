@@ -22,6 +22,10 @@ Entscheidungen in `waltrop/agenten/vergleich_006-010.md`.
 | Pöpping | Pöpping | **Pepping** | e als ö gelesen, ohne `?`. |
 | Heuning? (2 Einträge) | Heuning? | **Henning** | u/n verwechselt; das `?` war richtig gesetzt. |
 
+**Dieselben Namen in Paket 1 (Bilder 1–5) ebenfalls korrigiert:** Predeck (Nr. 14), Tigges (Nr. 41),
+Köster (Nr. 48), Pepping (Nr. 12, Nottaufe). Nr. 12/1855 ist ebenfalls ein **Knäbchen**, nicht ein Mädchen. Achte auf
+wiederkehrende Namen über die Paketgrenze hinweg: Eine Korrektur gilt meist für alle Stellen.
+
 **Gut war:**
 - Nummern, Jahresabschluss 1855 (Nr. 89) und Jahresdeckblatt 1856 sind richtig erfasst.
 - Der gestrichene Zusatz bei Nr. 16/1856 steht in der Bemerkung.
