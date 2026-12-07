@@ -1,8 +1,9 @@
-# Vergleich ChatGPT / Claude: Waltrop KB022_1 Bilder 11–15 (7.12.2026)
+# Vergleich ChatGPT / Claude / Gemini: Waltrop KB022_1 Bilder 11–15 (7.12.2026)
 
-Beide Modelle haben dieselben Bilder unabhängig gelesen:
+Drei Modelle haben dieselben Bilder unabhängig gelesen:
 - ChatGPT nach `AUFTRAG_CHATGPT.md`, Ergebnis `KB022_1_011-015.txt` (Commit 21f0edf);
-- Claude blind in einer eigenen Session, Ergebnis auf Branch `claude/waltrop-zweitlesung-011-015`, Ordner `zweitlesung_claude/`.
+- Claude blind in einer eigenen Session, Ergebnis auf Branch `claude/waltrop-zweitlesung-011-015`, Ordner `zweitlesung_claude/`;
+- Gemini blind als Drittlesung nach `AUFTRAG_GEMINI.md`, Ergebnis auf Branch `antigravity/waltrop-kb022-1` (Commit 083f5f4).
 
 Gleich gelesene Felder gelten als gut abgesichert. Abweichungen entscheidet Jörg am Original; danach wird
 `KB022_1_011-015.txt` korrigiert und `RUECKMELDUNGEN.md` ergänzt.
@@ -11,77 +12,99 @@ Matricula: Bild 11 https://data.matricula-online.eu/de/deutschland/muenster/walt
 
 ## Aufwand
 
-| | ChatGPT | Claude |
-|---|---|---|
-| Zeit | noch nicht angegeben | ca. 7,5 Min. (einschließlich Containerstart) |
-| Eingabe aus dem Cache | noch nicht angegeben | 10.525.911 |
-| neue Eingabe | noch nicht angegeben | 213.478 (Cache-Schreiben) + 107 |
-| Ausgabe | noch nicht angegeben | 50.478 (Denken eingerechnet) |
-| Kosten | nicht angegeben | 4,82 $ (API-Listenpreis laut Session) |
+| | ChatGPT | Claude | Gemini |
+|---|---|---|---|
+| Zeit | noch nicht angegeben | ca. 7,5 Min. (einschließlich Containerstart) | 30:43 Min. bis zum Push |
+| Eingabe aus dem Cache | noch nicht angegeben | 10.525.911 | nicht abrufbar |
+| neue Eingabe | noch nicht angegeben | 213.478 (Cache-Schreiben) + 107 | nicht abrufbar |
+| Ausgabe | noch nicht angegeben | 50.478 (Denken eingerechnet) | nicht abrufbar |
+| Kosten | nicht angegeben | 4,82 $ (API-Listenpreis laut Session) | nicht angegeben |
+| Felder mit `?` (von 650) | 52 | 42 | 124 |
 
 ## Ergebnis
-- 65 Taufen (1856 Nr. 31–99) und 5 sonstige Einträge, bei beiden mit denselben IDs; Jahresabschluss 1856 bei beiden Nr. 99, 59 Knaben und 40 Mädchen.
-- Geprüft wurden 650 Namens- und Datumsfelder (10 je Eintrag). 52 sind verschieden gelesen, 11 weitere unterscheiden sich nur in der Schreibweise (ß/ss, Komma, ie/i), bei 21 hat nur einer ein `?` gesetzt.
+- 65 Taufen (1856 Nr. 31–99) und 5 sonstige Einträge, bei allen dreien mit denselben IDs; Jahresabschluss 1856 bei allen dreien Nr. 99, 59 Knaben und 40 Mädchen.
+- ChatGPT und Claude: Von 650 Namens- und Datumsfeldern (10 je Eintrag) sind 52 sind verschieden gelesen, 11 weitere unterscheiden sich nur in der Schreibweise (ß/ss, Komma, ie/i), bei 21 hat nur einer ein `?` gesetzt.
 - Wiederkehrende Unterschiede: Anfangsbuchstabe T/F/L (Tellermann/Fellermann, Tillmeier/Fillmeier, Tork?/Fork?, Linke/Finke), H/K und H/M (Hofstedde/Kostedde, Hollia/Mollia), Nierhaue?/Nierhauve (6 Stellen), Stöne/Stöve.
-- Sonstiges: Nr. 54/1856 Geburtstag 25.6. (ChatGPT) oder 21.6. (Claude); Nr. 83/1856 Maijkötter? oder Maykötter.
+- Sonstiges: Nr. 54/1856 Geburtstag 25.6. (ChatGPT) oder 21.6. (Claude, Gemini); Nr. 83/1856 Maijkötter? (ChatGPT), Maykötter (Claude), Pläßkötter? (Gemini).
 - Querverweise: gleich bei Wirdeier (Wanne 1909), Stöve und Koppelkamp (Horneburg) und Clemens Bergmann (STA_H_1886-011). Nur Claude: Herkunft Seppenrade? (013-04), Patin in Herten (013-03). Nur ChatGPT: Joseph Goebel (STA_H_1888-034) und 13 Verweise August Ridder → 013-05.
 
-## Verschieden gelesen
+## Drittlesung Gemini
+- Mit Gemini zusammen gelesen (Vergleich ohne `?`, ß/ss, Komma): 590 Felder bei allen drei gleich, 26 Gemini wie Claude, 9 Gemini wie ChatGPT, 8 nur Gemini anders, 17 alle drei verschieden.
+- Einige Unterschiede sind nur Format: Gemini schreibt Ortszusätze und Wohnorte von Paten jetzt in die Bemerkung (z. B. „(Bockum)“, „in Herten“, „auf? Horst“).
+- Die Spalte „Mehrheit“ zeigt die Lesung, die zwei von drei Modellen haben. Sie ist ein Hinweis, keine Entscheidung; die Abweichungen in Paket 2 haben gezeigt, dass auch zwei Modelle gleich falsch lesen können.
 
-| ID | Nr. | Feld | ChatGPT | Claude | Jörg |
-|---|---|---|---|---|---|
-| WAL_KB022_1-011-01 | Nr. 31/1856 | Vater_NN | Bröß gen. Beßelmann | Bröß | |
-| WAL_KB022_1-011-03 | Nr. 33/1856 | Pate2 | Maria Sophia Tolte? | Maria Sophia Poth | |
-| WAL_KB022_1-011-04 | Nr. 34/1856 | Pate2 | Sophia Küppe | Sophia Hüppe | |
-| WAL_KB022_1-011-06 | Nr. 36/1856 | Pate2 | Christina Scherenerde? | Christina Schevenerdel | |
-| WAL_KB022_1-011-07 | Nr. 37/1856 | Mutter_NN | Linke | Finke | |
-| WAL_KB022_1-011-09 | Nr. 39/1856 | Mutter_NN | Oepmann? | Oesmann? | |
-| WAL_KB022_1-011-09 | Nr. 39/1856 | Pate2 | Bernardina Oepmann? | Bernardina Oesmann? | |
-| WAL_KB022_1-011-12 | Nr. 42/1856 | Mutter_NN | Tellermann? | Fellermann | |
-| WAL_KB022_1-011-12 | Nr. 42/1856 | Pate2 | Gertrud Gerfe? | Gertrud Gerße? | |
-| WAL_KB022_1-011-13 | Nr. 43/1856 | Vater_NN | Stöne | Stöve | |
-| WAL_KB022_1-011-13 | Nr. 43/1856 | Pate2 | Maria Catharina Stöne | Maria Catharina Stöve | |
-| WAL_KB022_1-012-01 | Nr. 46/1856 | Pate1 | Johann Theodor Nöllbeck? | Johann Theodor Nottbeck | |
-| WAL_KB022_1-012-02 | Nr. 47/1856 | Mutter_NN | Tillmeier? | Fillmeier | |
-| WAL_KB022_1-012-04 | Nr. 49/1856 | Vater_NN | Monse? | Morse? | |
-| WAL_KB022_1-012-04 | Nr. 49/1856 | Mutter_NN | Lintrop? | Suntrop | |
-| WAL_KB022_1-012-06 | Nr. 51/1856 | Mutter_NN | Raudel? | Rautel? | |
-| WAL_KB022_1-012-06 | Nr. 51/1856 | Pate1 | Bernard Raudel? | Bernard Rautel? | |
-| WAL_KB022_1-012-06 | Nr. 51/1856 | Pate2 | Elisab. Bergmann nupta Sträterhof | Catharina Lechtenfeld | |
-| WAL_KB022_1-012-07 | Nr. 52/1856 | Vater_NN | Nierhaue? | Nierhauve | |
-| WAL_KB022_1-012-07 | Nr. 52/1856 | Pate1 | Henrich Tork? | Henrich Fork? | |
-| WAL_KB022_1-012-07 | Nr. 52/1856 | Pate2 | Antonette Nierhaue? | Antonette Nierhauve | |
-| WAL_KB022_1-012-10 | Nr. 55/1856 | Vater_Ort_Hof | Brockenscheid, Ksp.? Castrop | Brockenscheid ? Castrop | |
-| WAL_KB022_1-012-10 | Nr. 55/1856 | Pate2 | Bernardina Tork? | Bernardina Fork? | |
-| WAL_KB022_1-012-14 | Nr. 59/1856 | Pate2 | Josephina Ruschehof? | Josephina Mußhof? | |
-| WAL_KB022_1-012-15 | Nr. 60/1856 | Vater_NN | Bröß genannt Jinkhof? | Bröß genannt Finkhof? | |
-| WAL_KB022_1-013-03 | Nr. 63/1856 | Pate2 | Elisabeth Bennes? | Elisabeth Bennes? in Herten | |
-| WAL_KB022_1-013-04 | Nr. 64/1856 | Vater_Ort_Hof | bey Waltrop (auf Hunst(e)in?) | bey Waltrop (auf Hundstein) | |
-| WAL_KB022_1-013-05 | Nr. 65/1856 | Mutter_NN | Pasemann | Paßmann | |
-| WAL_KB022_1-013-08 | Nr. 68/1856 | Pate1 | Ernst Seppelmann? | Ernst Leppelmann | |
-| WAL_KB022_1-013-11 | Nr. 71/1856 | Pate2 | Elisabeth Ofsmann? | Elisabeth Olsmann? | |
-| WAL_KB022_1-013-13 | Nr. 73/1856 | Vater_VN | Ludwig (Rüttger) | Ludwig | |
-| WAL_KB022_1-013-14 | Nr. 74/1856 | Mutter_NN | Elfert? | Elfers? | |
-| WAL_KB022_1-013-14 | Nr. 74/1856 | Pate1 | Henrich Scherenerde? | Henrich Schevenerdel | |
-| WAL_KB022_1-014-02 | Nr. 77/1856 | Mutter_NN | Hollia | Mollia | |
-| WAL_KB022_1-014-02 | Nr. 77/1856 | Pate1 | Henrich Hollia | Henrich Mollia | |
-| WAL_KB022_1-014-06 | Nr. 81/1856 | Vater_NN | Störkenbaum | Storkenbaum | |
-| WAL_KB022_1-014-06 | Nr. 81/1856 | Mutter_NN | Haverkamp? | Averkamp | |
-| WAL_KB022_1-014-06 | Nr. 81/1856 | Pate1 | Johann Henrich Nierhaue? | Johann Henrich Nierhauve | |
-| WAL_KB022_1-014-07 | Nr. 82/1856 | Vater_NN | Hofstedde | Kostedde | |
-| WAL_KB022_1-014-07 | Nr. 82/1856 | Mutter_NN | Fortmann? gen. Brüggemann | Dortmann gen. Brüggemann | |
-| WAL_KB022_1-014-07 | Nr. 82/1856 | Pate1 | Everhard Hofstedde | Everhard Kostedde | |
-| WAL_KB022_1-014-09 | Nr. 84/1856 | Mutter_VN | Anna Maria | ?ina Maria | |
-| WAL_KB022_1-014-09 | Nr. 84/1856 | Pate1 | Hermann Münnich gen. Schminghof? | Hermann Münnich gen. Schmüinghof? | |
-| WAL_KB022_1-014-12 | Nr. 87/1856 | Pate2 | Agnes Boelhaus? | Agnes Boelhauve | |
-| WAL_KB022_1-014-13 | Nr. 88/1856 | Pate2 | Elisabeth Liemann? | Elisabeth Siemann? | |
-| WAL_KB022_1-015-02 | Nr. 92/1856 | Vater_NN | Schulte (Bockum?) | Schulte (Bo…) | |
-| WAL_KB022_1-015-02 | Nr. 92/1856 | Pate1 | Wilhelm Schulte | Wilhelm Schulte auf? Horst | |
-| WAL_KB022_1-015-02 | Nr. 92/1856 | Pate2 | Elisabeth Riphaus gen. Schulte | Elisabeth Riphaus gen. Schulte sive Behmer | |
-| WAL_KB022_1-015-04 | Nr. 94/1856 | Pate1 | Stephan Grottenberg? | Stephan Trottenberg | |
-| WAL_KB022_1-015-05 | Nr. 95/1856 | Mutter_NN | Nierhaue? | Nierhauve | |
-| WAL_KB022_1-015-05 | Nr. 95/1856 | Pate2 | Antonette Nierhaue? | Antonette Nierhauve | |
-| WAL_KB022_1-015-07 | Nr. 97/1856 | Pate2 | Bernardina Henning conj. Eßing? | Bernardina Henning cond.? Össing? | |
+
+## Zwei Lesungen gleich, eine anders
+
+| ID | Nr. | Feld | ChatGPT | Claude | Gemini | Mehrheit | Jörg |
+|---|---|---|---|---|---|---|---|
+| WAL_KB022_1-011-01 | Nr. 31/1856 | Vater_NN | Bröß gen. Beßelmann | Bröß | Bröß? gen. Beßelmann | Bröß gen. Beßelmann | |
+| WAL_KB022_1-011-03 | Nr. 33/1856 | Pate2 | Maria Sophia Tolte? | Maria Sophia Poth | Maria Sophia Poth? | Maria Sophia Poth | |
+| WAL_KB022_1-011-04 | Nr. 34/1856 | Pate2 | Sophia Küppe | Sophia Hüppe | Sophia Hüppe? | Sophia Hüppe | |
+| WAL_KB022_1-011-05 | Nr. 35/1856 | Mutter_NN | Schulte (Bockum) | Schulte (Bockum) | Schulte | Schulte (Bockum) | |
+| WAL_KB022_1-011-06 | Nr. 36/1856 | Mutter_NN | Schräder | Schräder | Schröder | Schräder | |
+| WAL_KB022_1-011-06 | Nr. 36/1856 | Pate2 | Christina Scherenerde? | Christina Schevenerdel | Christina Schevenerdel? | Christina Schevenerdel | |
+| WAL_KB022_1-011-07 | Nr. 37/1856 | Mutter_NN | Linke | Finke | Linke? | Linke | |
+| WAL_KB022_1-011-12 | Nr. 42/1856 | Mutter_NN | Tellermann? | Fellermann | Tellermann? | Tellermann? | |
+| WAL_KB022_1-011-13 | Nr. 43/1856 | Datum_ISO | 1856-05-17 | 1856-05-17 | 1856-05-18 | 1856-05-17 | |
+| WAL_KB022_1-011-13 | Nr. 43/1856 | Vater_NN | Stöne | Stöve | Stöve? | Stöve | |
+| WAL_KB022_1-011-13 | Nr. 43/1856 | Pate2 | Maria Catharina Stöne | Maria Catharina Stöve | Maria Catharina Stöve? | Maria Catharina Stöve | |
+| WAL_KB022_1-012-01 | Nr. 46/1856 | Pate1 | Johann Theodor Nöllbeck? | Johann Theodor Nottbeck | Johann Theodor Nottbeck? | Johann Theodor Nottbeck | |
+| WAL_KB022_1-012-02 | Nr. 47/1856 | Mutter_NN | Tillmeier? | Fillmeier | Tillmeier? | Tillmeier? | |
+| WAL_KB022_1-012-04 | Nr. 49/1856 | Vater_NN | Monse? | Morse? | Monse? | Monse? | |
+| WAL_KB022_1-012-06 | Nr. 51/1856 | Mutter_NN | Raudel? | Rautel? | Rautel? | Rautel? | |
+| WAL_KB022_1-012-06 | Nr. 51/1856 | Pate1 | Bernard Raudel? | Bernard Rautel? | Bernard Rautel? | Bernard Rautel? | |
+| WAL_KB022_1-012-06 | Nr. 51/1856 | Pate2 | Elisab. Bergmann nupta Sträterhof | Catharina Lechtenfeld | Elisab. Bergmann nupta Sträterhof? | Elisab. Bergmann nupta Sträterhof | |
+| WAL_KB022_1-012-07 | Nr. 52/1856 | Vater_NN | Nierhaue? | Nierhauve | Nierhauve | Nierhauve | |
+| WAL_KB022_1-012-07 | Nr. 52/1856 | Pate2 | Antonette Nierhaue? | Antonette Nierhauve | Antonette Nierhauve | Antonette Nierhauve | |
+| WAL_KB022_1-012-10 | Nr. 55/1856 | Vater_Ort_Hof | Brockenscheid, Ksp.? Castrop | Brockenscheid ? Castrop | Brockenscheid ? Castrop | Brockenscheid ? Castrop | |
+| WAL_KB022_1-013-03 | Nr. 63/1856 | Pate2 | Elisabeth Bennes? | Elisabeth Bennes? in Herten | Elisabeth Bennes? | Elisabeth Bennes? | |
+| WAL_KB022_1-013-04 | Nr. 64/1856 | Vater_Ort_Hof | bey Waltrop (auf Hunst(e)in?) | bey Waltrop (auf Hundstein) | bey Waltrop (auf Hundstein?) | bey Waltrop (auf Hundstein) | |
+| WAL_KB022_1-013-05 | Nr. 65/1856 | Mutter_NN | Pasemann | Paßmann | Paßmann? | Paßmann | |
+| WAL_KB022_1-013-06 | Nr. 66/1856 | Pate2 | Eva Hünewinkel geb. Mennemeier | Eva Hünewinkel geb. Mennemeier | Eva Hünewinkel geb. Pennemeier? | Eva Hünewinkel geb. Mennemeier | |
+| WAL_KB022_1-013-08 | Nr. 68/1856 | Pate1 | Ernst Seppelmann? | Ernst Leppelmann | Ernst Leppelmann | Ernst Leppelmann | |
+| WAL_KB022_1-013-09 | Nr. 69/1856 | Mutter_NN | Bramfel | Bramfel? | Bramsel | Bramfel | |
+| WAL_KB022_1-013-09 | Nr. 69/1856 | Pate1 | Wilhelm Bramfel | Wilhelm Bramfel? | Wilhelm Bramsel | Wilhelm Bramfel | |
+| WAL_KB022_1-013-14 | Nr. 74/1856 | Mutter_NN | Elfert? | Elfers? | Elfers? | Elfers? | |
+| WAL_KB022_1-013-14 | Nr. 74/1856 | Pate1 | Henrich Scherenerde? | Henrich Schevenerdel | Henrich Schevenerdel? | Henrich Schevenerdel | |
+| WAL_KB022_1-014-06 | Nr. 81/1856 | Vater_NN | Störkenbaum | Storkenbaum | Storkenbaum? | Storkenbaum | |
+| WAL_KB022_1-014-06 | Nr. 81/1856 | Pate1 | Johann Henrich Nierhaue? | Johann Henrich Nierhauve | Johann Henrich Nierhauve | Johann Henrich Nierhauve | |
+| WAL_KB022_1-014-07 | Nr. 82/1856 | Vater_NN | Hofstedde | Kostedde | Kostedde? | Kostedde | |
+| WAL_KB022_1-014-07 | Nr. 82/1856 | Pate1 | Everhard Hofstedde | Everhard Kostedde | Everhard Kostedde? | Everhard Kostedde | |
+| WAL_KB022_1-014-09 | Nr. 84/1856 | Mutter_VN | Anna Maria | ?ina Maria | Anna Maria | Anna Maria | |
+| WAL_KB022_1-014-12 | Nr. 87/1856 | Pate2 | Agnes Boelhaus? | Agnes Boelhauve | Agnes Boelhauve | Agnes Boelhauve | |
+| WAL_KB022_1-014-13 | Nr. 88/1856 | Pate2 | Elisabeth Liemann? | Elisabeth Siemann? | Elisabeth Siemann? | Elisabeth Siemann? | |
+| WAL_KB022_1-014-14 | Nr. 89/1856 | Pate2 | Elisabeth Musshof? | Elisabeth Mußhof? | Elisabeth Nußhof? | Elisabeth Musshof? | |
+| WAL_KB022_1-015-01 | Nr. 91/1856 | Pate2 | Cath. Wölting? | Cath. Wölting? | Cath. Hötting? | Cath. Wölting? | |
+| WAL_KB022_1-015-02 | Nr. 92/1856 | Pate1 | Wilhelm Schulte | Wilhelm Schulte auf? Horst | Wilhelm Schulte | Wilhelm Schulte | |
+| WAL_KB022_1-015-02 | Nr. 92/1856 | Pate2 | Elisabeth Riphaus gen. Schulte | Elisabeth Riphaus gen. Schulte sive Behmer | Elisabeth Riphaus gen. Schulte sive Behmer | Elisabeth Riphaus gen. Schulte sive Behmer | |
+| WAL_KB022_1-015-04 | Nr. 94/1856 | Pate1 | Stephan Grottenberg? | Stephan Trottenberg | Stephan Trottenberg | Stephan Trottenberg | |
+| WAL_KB022_1-015-05 | Nr. 95/1856 | Mutter_NN | Nierhaue? | Nierhauve | Nierhauve | Nierhauve | |
+| WAL_KB022_1-015-05 | Nr. 95/1856 | Pate2 | Antonette Nierhaue? | Antonette Nierhauve | Antonette Nierhauve | Antonette Nierhauve | |
+
+## Alle drei verschieden
+
+| ID | Nr. | Feld | ChatGPT | Claude | Gemini | Jörg |
+|---|---|---|---|---|---|---|
+| WAL_KB022_1-011-09 | Nr. 39/1856 | Mutter_NN | Oepmann? | Oesmann? | Oeßmann? | |
+| WAL_KB022_1-011-09 | Nr. 39/1856 | Pate2 | Bernardina Oepmann? | Bernardina Oesmann? | Bernardina Oeßmann? | |
+| WAL_KB022_1-011-12 | Nr. 42/1856 | Pate2 | Gertrud Gerfe? | Gertrud Gerße? | Gertrud Gerse? | |
+| WAL_KB022_1-012-04 | Nr. 49/1856 | Mutter_NN | Lintrop? | Suntrop | Süntrop? | |
+| WAL_KB022_1-012-07 | Nr. 52/1856 | Pate1 | Henrich Tork? | Henrich Fork? | Henrich Gork? | |
+| WAL_KB022_1-012-10 | Nr. 55/1856 | Pate2 | Bernardina Tork? | Bernardina Fork? | Bernardina Gork? | |
+| WAL_KB022_1-012-14 | Nr. 59/1856 | Pate2 | Josephina Ruschehof? | Josephina Mußhof? | Josephina Nußhof? | |
+| WAL_KB022_1-012-15 | Nr. 60/1856 | Vater_NN | Bröß genannt Jinkhof? | Bröß genannt Finkhof? | Bröß? genannt Tirkhof? | |
+| WAL_KB022_1-013-11 | Nr. 71/1856 | Pate2 | Elisabeth Ofsmann? | Elisabeth Olsmann? | Elisabeth Offmann? | |
+| WAL_KB022_1-013-13 | Nr. 73/1856 | Vater_VN | Ludwig (Rüttger) | Ludwig | Ludwig (Röttger?) | |
+| WAL_KB022_1-014-02 | Nr. 77/1856 | Mutter_NN | Hollia | Mollia | Nollia? | |
+| WAL_KB022_1-014-02 | Nr. 77/1856 | Pate1 | Henrich Hollia | Henrich Mollia | Henrich Nollia? | |
+| WAL_KB022_1-014-06 | Nr. 81/1856 | Mutter_NN | Haverkamp? | Averkamp | Auverkamp? | |
+| WAL_KB022_1-014-07 | Nr. 82/1856 | Mutter_NN | Fortmann? gen. Brüggemann | Dortmann gen. Brüggemann | Kortmann? gen. Brüggemann | |
+| WAL_KB022_1-014-09 | Nr. 84/1856 | Pate1 | Hermann Münnich gen. Schminghof? | Hermann Münnich gen. Schmüinghof? | Hermann Münnich? gen. Schmiinghof? | |
+| WAL_KB022_1-015-02 | Nr. 92/1856 | Vater_NN | Schulte (Bockum?) | Schulte (Bo…) | Schulte (Behmer?) | |
+| WAL_KB022_1-015-07 | Nr. 97/1856 | Pate2 | Bernardina Henning conj. Eßing? | Bernardina Henning cond.? Össing? | Bernardina Henning conj.? Ößing? | |
+
+Die folgenden Abschnitte vergleichen nur ChatGPT und Claude.
 
 ## Nur Schreibweise verschieden
 
