@@ -308,7 +308,7 @@ HOR_KB003_007;HOR_KB003-007-07;7;Vater_Nachname;Schulte Hubert;schulte Hubert;1.
 HOR_KB003_007;HOR_KB003-007-07;7;Mutter_Vorname;Anna Gertrudis;Annae gertrudis;0.97;ähnlich;;
 HOR_KB003_007;HOR_KB003-007-07;7;Mutter_Nachname;Döhne;Döhne;1.00;gleich;;
 HOR_KB003_007;HOR_KB003-007-07;7;Paten;"Anna Catharina Schulte Hubert; Franciscus Döhne";"Anna catharina schulte Hubert; francisco Döhne";0.97;ähnlich;;
-HOR_KB003_007;HOR_KB003-007-08;8;Datum_ISO;1782-05-02;1782-05-03;0.00;falsch;;ja
+HOR_KB003_007;HOR_KB003-007-08;8;Datum_ISO;1782-05-03;1782-05-03;1.00;gleich;;
 HOR_KB003_007;HOR_KB003-007-08;8;Kind_Vorname;Maria Sibilla Catharina Josepha;maria sibilla catharina Josepha;1.00;gleich;;
 HOR_KB003_007;HOR_KB003-007-08;8;Geschlecht;w;w;1.00;gleich;;
 HOR_KB003_007;HOR_KB003-007-08;8;Vater_Vorname;Bernardus;Bernardi;0.88;ähnlich;;
@@ -580,7 +580,7 @@ HOR_KB007_041;HOR_KB007-041-15;4;Vater_Ort_Hof;Horneburg;Horneburg;1.00;gleich;;
 HOR_KB007_041;HOR_KB007-041-15;4;Mutter_Vorname;Gertrud;Gertrud;1.00;gleich;;
 HOR_KB007_041;HOR_KB007-041-15;4;Mutter_Nachname;Hans gt. Heinkolt;Haas gt Heinkholt?;0.91;ähnlich;ja;
 HOR_KB007_041;HOR_KB007-041-15;4;Paten;"Wilh. Zimmermann; Bernd. Schneider geb. Hans";"Wilh. Zimmermann; Bernd. Schneider";0.88;ref_uns;;
-HOR_KB007_041;HOR_KB007-041-16;5;Datum_ISO;1885-05-22;1885-05-23;0.00;falsch;;ja
+HOR_KB007_041;HOR_KB007-041-16;5;Datum_ISO;1885-05-23;1885-05-23;1.00;gleich;;
 HOR_KB007_041;HOR_KB007-041-16;5;Kind_Vorname;Hermine Johanna;Hermine Johanna;1.00;gleich;;
 HOR_KB007_041;HOR_KB007-041-16;5;Geschlecht;w;w;1.00;gleich;;
 HOR_KB007_041;HOR_KB007-041-16;5;Vater_Vorname;Theodor;Theodor;1.00;gleich;;

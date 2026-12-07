@@ -27255,11 +27255,11 @@
 1 NAME Maria Sibilla Catharina Josepha /Bröß/
 1 SEX F
 1 CHR
-2 DATE 2 MAY 1782
+2 DATE 3 MAY 1782
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Paten: Maria Sibilla Overbecks, Joannes Ader
 2 SOUR @S7@
-3 PAGE KB003, Bild 7, S. 5: 2 may [1782]
+3 PAGE KB003, Bild 7, S. 5: 3 may [1782]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-08)
 1 FAMC @F01047@
 0 @I03360@ INDI
@@ -64819,18 +64819,6 @@
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Maurers August Koppelkamp und dessen Ehefrau Gertrud geb. Haus; Ehe: ledig
 1 FAMC @F01669@
 0 @I06290@ INDI
-1 NAME Hermine Johanna /Schulte/
-1 SEX F
-1 CHR
-2 DATE 22 MAY 1885
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Heinrich von der Weide, Johanna Schulte
-2 SOUR @S54@
-3 PAGE KB007, Bild 41, S. 39: 22 Mai [1885]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=41 (ID HOR_KB007-041-16)
-1 FAMC @F01665@
-1 FAMS @F02049@
-0 @I06291@ INDI
 1 NAME Anna Elisabeth Mathilde /Berning/
 1 SEX F
 1 DEAT
@@ -64856,6 +64844,18 @@
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg Nr. 40; † Horneburg Nr. 40, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Bärendorf?; Eltern: Tochter der verstorbenen Eheleute Bergmann Ferdinand Berning und Emma? geb. Horstmann; Ehe: verheiratet mit Schieferdecker Wilhelm Beste (Anzeigender)
 1 FAMS @F01692@
+0 @I06291@ INDI
+1 NAME Hermine Johanna /Schulte/
+1 SEX F
+1 CHR
+2 DATE 23 MAY 1885
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Heinrich von der Weide, Johanna Schulte
+2 SOUR @S54@
+3 PAGE KB007, Bild 41, S. 39: 23 Mai [1885]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=41 (ID HOR_KB007-041-16)
+1 FAMC @F01665@
+1 FAMS @F02049@
 0 @I06292@ INDI
 1 NAME Theodor Ludwig /Schwarzhoff/
 1 SEX M
@@ -102769,7 +102769,7 @@
 3 PAGE STA_H_2095, Bild 10, Nr. 4: Waltrop am vierten Februar 1880
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~020%2FP9-13_02095%2Fmets.xml&tx_dlf[page]=10 (ID STA_H_1880-004)
 1 CHIL @I06177@
-1 CHIL @I06290@
+1 CHIL @I06291@
 1 CHIL @I06549@
 0 @F01666@ FAM
 1 HUSB @I05478@
@@ -103045,7 +103045,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~020%2FP9-13_02099%2Fmets.xml&tx_dlf[page]=52 (ID STA_H_1884-025)
 0 @F01692@ FAM
 1 HUSB @I05822@
-1 WIFE @I06291@
+1 WIFE @I06290@
 1 MARR
 2 DATE 22 MAY 1885
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -106611,7 +106611,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=13 (ID HOR_KB009_1-013-11)
 0 @F02049@ FAM
 1 HUSB @I07768@
-1 WIFE @I06290@
+1 WIFE @I06291@
 1 MARR
 2 DATE 23 JUN 1910
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
