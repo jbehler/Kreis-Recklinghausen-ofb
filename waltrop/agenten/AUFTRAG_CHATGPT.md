@@ -2,6 +2,8 @@
 
 Stand 7.12.2026. Erst `AGENTS.md` lesen, dann diese Datei, dann `waltrop/agenten/ANLEITUNG_TAB.md`
 (Waltrop-Abweichungen) und `datteln/agenten/ANLEITUNG_TAB.md` (Grundanleitung: Ausschnitte, Ausgabeformat, Beispiele).
+**Vor jedem Paket** `waltrop/agenten/RUECKMELDUNGEN.md` lesen: Dort stehen Jörgs Korrekturen zu den bisherigen
+Paketen und was daraus für die Lesung folgt.
 
 ## Was zu tun ist
 Taufbücher von Waltrop St. Peter in dieser Reihenfolge (mit Jörg abgestimmt):
@@ -94,6 +96,7 @@ dem die Eltern in Horneburg oder Datteln wohnen, kommt eine Zeile in `querverwei
   - `waltrop/taufen_waltrop.csv` und `waltrop/taufen_waltrop_sonstiges.csv`
   - `querverweise.csv`
   - gegebenenfalls die ergänzte `waltrop/agenten/ANLEITUNG_TAB.md`
+  (`RUECKMELDUNGEN.md` nicht ändern, die pflegen Jörg und Claude)
 - Kurz berichten:
   - welche Bilder fertig sind und welche Jahrgänge und Nummern sie enthalten;
   - Lücken in den Nummern;
