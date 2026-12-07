@@ -66,7 +66,7 @@
 window.ofbOrte = ['Horneburg', 'Datteln', 'Waltrop'];
 window.ofbOrt = () => document.querySelector('#ofb')?.value || 'Horneburg';
 window.ofbF = (rows) => rows.filter((r) => (r.Ort || 'Horneburg') === window.ofbOrt());
-window.ofbAlle = ['lead', 'jahrechart', 'monatechart', 'famchart', 'wolke', 'netz', 'kinderchart', 'vornamenchart', 'quellsumme', 'quellentab', 'entschchart'];
+window.ofbAlle = ['lead', 'jahrechart', 'monatechart', 'famchart', 'wolke', 'netz', 'kinderchart', 'kindabstand', 'kindzeit', 'vornamenchart', 'quellsumme', 'quellentab', 'entschchart'];
 window.ofbZeige = () => {
   const o = window.ofbOrt();
   document.querySelectorAll('[data-ort]').forEach((e) => { e.hidden = !e.dataset.ort.split(' ').includes(o); });
@@ -459,6 +459,20 @@ window.ofbZeige = () => {
     <p class="ofb-note" data-ort="Horneburg">Anteil der Getauften mit vollständigem Taufdatum, deren Sterbeeintrag im OFB zugeordnet ist und die vor dem 1. bzw. 5. Lebensjahr starben. Es sind Mindestwerte: Kinder, deren Tod nicht verzeichnet oder nicht zugeordnet ist, zählen als überlebend. Hohle Punkte: weniger als 50 Getaufte im Jahrzehnt. In den 1650er–1670er und 1780er–1790er Jahren verzeichnen die Sterbebücher auffallend wenige Kinder; die niedrigen Werte dort sagen eher etwas über die Bücher als über die Sterblichkeit.</p>
   </section>
 
+  <section class="ofb-card" id="erstes-kind">
+    <h2>Von der Hochzeit bis zum ersten Kind</h2>
+    <div class="ofb-bar" data-ort="Horneburg">
+      <select class="dash-select" id="kindzeitraum" aria-label="Zeitraum der Hochzeit">
+        <option value="alle">alle Hochzeiten</option>
+      </select>
+    </div>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="kindabstand" data-source="erstes_kind" data-ort="Horneburg"></div>
+    <h3 class="ofb-h3" data-ort="Horneburg">Entwicklung je 50 Jahre (nach Jahr der Hochzeit)</h3>
+    <div class="ofb-chart dash-skeleton" data-draw="kindzeit" data-source="erstes_kind" data-ort="Horneburg"></div>
+    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Diese Auswertung braucht Heiraten, die mit den Taufen der Kinder zu Familien verknüpft sind. Für Datteln und Waltrop sind bisher nur Taufen erfasst.</p>
+    <p class="ofb-note" data-ort="Horneburg">Familien des OFB mit genauem Heiratsdatum und mindestens einem getauften Kind mit genauem Datum. Gezählt wird das früheste bekannte Kind: sein Geburtsdatum, wenn es im Taufeintrag vermerkt ist (meist ab etwa 1800), sonst das Taufdatum (meist 0–3 Tage nach der Geburt). Ein früheres Kind, das anderswo getauft wurde, nicht verzeichnet oder nicht zugeordnet ist, fehlt; lange Abstände sind deshalb mit Vorsicht zu lesen. Kinder vor der Hochzeit stehen in einer eigenen Gruppe und zählen nicht zum Median. Hohle Punkte: weniger als 20 Familien im Zeitraum.</p>
+  </section>
+
   <section class="ofb-card" id="vornamen">
     <h2>Vornamen-Moden: die 15 häufigsten Namen je Jahrzehnt</h2>
     <div class="ofb-bar">
@@ -806,6 +820,95 @@ dash.draw('kinderchart', (el) => {
     .on('pointerleave', () => { linie.attr('visibility', 'hidden'); tip.weg(); });
 });
 
+document.querySelectorAll('#kindzeitraum').forEach((s) => s.addEventListener('change', () => dash.draw('kindabstand')));
+window.ofbKindGruppen = [['vor der Hochzeit', -Infinity, 0], ['0–7', 0, 8], ['8–9', 8, 10], ['10–12', 10, 13],
+  ['13–18', 13, 19], ['19–24', 19, 25], ['25–36', 25, 37], ['über 36', 37, Infinity]];
+window.ofbKindDaten = () => {
+  const d = dash.data('erstes_kind');
+  if (d.status !== 'ok') return {status: d.status, rows: []};
+  return {status: 'ok', rows: window.ofbF(d.data).map((r) => ({fam: r.Familie, jahr: +r.Heirat.slice(0, 4), m: +r.Monate, art: r.Datum_Art}))};
+};
+
+dash.draw('kindabstand', (el) => {
+  const {status, rows: alle} = window.ofbKindDaten();
+  if (!window.ofbStatus(el, status)) return;
+  el.replaceChildren();
+  if (!alle.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' gibt es noch keine verknüpften Familien.'); return; }
+  const sel = document.querySelector('#kindzeitraum');
+  const perioden = Array.from(new Set(alle.map((r) => Math.floor(r.jahr / 50) * 50))).sort((a, b) => a - b);
+  if (sel && sel.options.length === 1) perioden.forEach((p) => sel.add(new Option(`Hochzeit ${p}–${p + 49}`, p)));
+  const wahl = sel ? sel.value : 'alle';
+  const rows = wahl === 'alle' ? alle : alle.filter((r) => Math.floor(r.jahr / 50) * 50 === +wahl);
+  const gruppen = window.ofbKindGruppen.map(([name, a, b], i) => ({name, i, n: rows.filter((r) => r.m >= a && r.m < b).length}));
+  const nachHochzeit = rows.filter((r) => r.m >= 0).map((r) => r.m);
+  const W = Math.max(280, el.clientWidth), H = 300, m = {t: 26, r: 14, b: W < 640 ? 78 : 40, l: 40};
+  const x = d3.scaleBand().domain(gruppen.map((g) => g.name)).range([m.l, W - m.r]).padding(0.18);
+  const y = d3.scaleLinear().domain([0, d3.max(gruppen, (g) => g.n) || 1]).nice().range([H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+    .attr('aria-label', 'Zahl der Familien nach Monaten von der Hochzeit bis zum ersten Kind');
+  svg.append('g').attr('class', 'ofb-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format('d')));
+  const achse = svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickSizeOuter(0));
+  if (x.bandwidth() < 70) achse.selectAll('text').text((t) => t === 'vor der Hochzeit' ? 'vorher' : t).attr('text-anchor', 'end').attr('dx', '-0.4em').attr('dy', '0.5em').attr('transform', 'rotate(-35)');
+  svg.append('text').attr('class', 'ofb-lbl').attr('x', (m.l + W - m.r) / 2).attr('y', H - 6).attr('text-anchor', 'middle').text('Monate von der Hochzeit bis zum ersten Kind');
+  const tip = window.ofbTip(el);
+  svg.selectAll(null).data(gruppen).join('rect')
+    .attr('x', (g) => x(g.name)).attr('width', x.bandwidth()).attr('y', (g) => y(g.n)).attr('height', (g) => y(0) - y(g.n))
+    .style('fill', (g) => dash.colors[g.i <= 1 ? 1 : 0])
+    .on('pointermove', (ev, g) => {
+      const [px, py] = d3.pointer(ev, el);
+      tip.zeige(px, py, [[g.i === 0 ? 'Erstes Kind vor der Hochzeit' : `${g.name} Monate`], ['Familien', `${window.ofbZahl(g.n)} (${window.ofbProz(rows.length ? g.n / rows.length : 0)})`]]);
+    })
+    .on('pointerleave', () => tip.weg());
+  svg.selectAll(null).data(gruppen).join('text').attr('class', 'ofb-lbl').attr('text-anchor', 'middle')
+    .attr('x', (g) => x(g.name) + x.bandwidth() / 2).attr('y', (g) => y(g.n) - 4).text((g) => g.n ? window.ofbZahl(g.n) : '');
+  const kopf = document.createElement('p');
+  kopf.className = 'ofb-note';
+  kopf.textContent = `${window.ofbZahl(rows.length)} Familien. Median ab der Hochzeit: ` +
+    (nachHochzeit.length ? window.ofbFmt.format('.1f')(d3.median(nachHochzeit)) + ' Monate' : '–') +
+    `. Erstes Kind vor der Hochzeit oder weniger als 8 Monate danach: ${window.ofbZahl(gruppen[0].n + gruppen[1].n)} (${window.ofbProz(rows.length ? (gruppen[0].n + gruppen[1].n) / rows.length : 0)}).`;
+  el.prepend(kopf);
+});
+
+dash.draw('kindzeit', (el) => {
+  const {status, rows: alle} = window.ofbKindDaten();
+  if (!window.ofbStatus(el, status)) return;
+  el.replaceChildren();
+  if (!alle.length) return;
+  const perioden = Array.from(d3.group(alle, (r) => Math.floor(r.jahr / 50) * 50), ([p, rs]) => {
+    const nach = rs.filter((r) => r.m >= 0).map((r) => r.m);
+    return {p, n: rs.length, median: nach.length ? d3.median(nach) : null, frueh: rs.filter((r) => r.m < 8).length / rs.length};
+  }).sort((a, b) => a.p - b.p);
+  const W = Math.max(280, el.clientWidth), breit = W >= 640, H = 230;
+  const panels = [['median', 'Median in Monaten (ab der Hochzeit)', (v) => window.ofbFmt.format('.1f')(v), 0],
+    ['frueh', 'Anteil vor der Hochzeit oder unter 8 Monaten', window.ofbProz, 1]];
+  const PW = breit ? (W - 24) / 2 : W;
+  const tip = window.ofbTip(el);
+  panels.forEach(([k, titel, fmt, c], i) => {
+    const ox = breit ? i * (PW + 24) : 0, oy = breit ? 0 : i * (H + 10);
+    const m = {t: 22, r: 14, b: 26, l: 44};
+    const svg = d3.select(el).append('svg').attr('width', PW).attr('height', H).attr('role', 'img').attr('aria-label', titel)
+      .style('display', breit ? 'inline-block' : 'block').style('margin-right', breit && i === 0 ? '24px' : null);
+    const daten = perioden.filter((r) => r[k] != null);
+    const x = d3.scalePoint().domain(perioden.map((r) => r.p)).range([m.l + 12, PW - m.r - 12]);
+    const y = d3.scaleLinear().domain([0, d3.max(daten, (r) => r[k]) || 1]).nice().range([H - m.b, m.t]);
+    svg.append('text').attr('class', 'ofb-lbl').attr('x', m.l).attr('y', 12).text(titel);
+    svg.append('g').attr('class', 'ofb-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(PW - m.l - m.r)).tickFormat(''));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(k === 'frueh' ? window.ofbProz : d3.format('d')));
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat((p) => PW < 480 ? String(p) : p + '–' + String(p + 49).slice(2)));
+    svg.append('path').datum(daten).attr('fill', 'none').attr('stroke-width', 1.6).style('stroke', dash.colors[c])
+      .attr('d', d3.line().x((r) => x(r.p)).y((r) => y(r[k])));
+    svg.selectAll(null).data(daten).join('circle').attr('cx', (r) => x(r.p)).attr('cy', (r) => y(r[k])).attr('r', 4)
+      .style('stroke', dash.colors[c]).attr('stroke-width', 1.5).style('fill', (r) => r.n < 20 ? 'var(--color-panel)' : dash.colors[c])
+      .on('pointermove', (ev, r) => {
+        const [px, py] = d3.pointer(ev, el);
+        tip.zeige(px, py, [[`Hochzeit ${r.p}–${r.p + 49}`], ['Familien', window.ofbZahl(r.n)],
+          ['Median', r.median == null ? '–' : window.ofbFmt.format('.1f')(r.median) + ' Monate'], ['vor der Hochzeit oder unter 8 Monaten', window.ofbProz(r.frueh)]]);
+      })
+      .on('pointerleave', () => tip.weg());
+  });
+});
+
 dash.draw('vornamenchart', (el) => {
   const d = dash.data('vornamen');
   if (!window.ofbStatus(el, d.status)) return;
@@ -928,6 +1031,8 @@ dash.draw('entschchart', (el) => {
   <p>Quellen: Kirchenbücher der Pfarreien St. Maria Magdalena Horneburg, St. Amandus Datteln und St. Peter Waltrop bei <a href="https://data.matricula-online.eu/">Matricula</a> (Bistumsarchiv Münster; Bilder dort, hier nur Links). Standesamt Waltrop: Landesarchiv NRW, Bestand P 9/13, über den <a href="https://dfg-viewer.de/">DFG-Viewer</a> (CC BY-SA 4.0). Grafiken mit <a href="https://d3js.org/">d3</a> (ISC-Lizenz).</p>
 </footer>
 <script>
+// Ortsauswahl erst anwenden, wenn alle Abschnitte im Dokument stehen
+window.ofbZeige();
 fetch('daten/stand.json').then((r) => r.json()).then((s) => {
   const d = s.erzeugt.split('-'); document.getElementById('datenstand').textContent = +d[2] + '.' + +d[1] + '.' + d[0];
 }).catch(() => {});

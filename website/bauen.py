@@ -297,6 +297,52 @@ def ds_kindersterblichkeit(ziel):
             [["Horneburg", dz, *v] for dz, v in sorted(n.items()) if v[0] >= MIN_JAHRZEHNT])
 
 
+GEB_DATUM = re.compile(r"geb(?:oren|\.)\s*(?:am\s*)?(?:(\d{4})-(\d{1,2})-(\d{1,2})|(\d{1,2})\.\s*(\d{1,2})\.(?:\s*(\d{4}))?)")
+
+
+def geburt_aus_bemerkung(bemerkung, taufe):
+    """Geburtsdatum aus der Bemerkung einer Taufe ('geb. 16.1.1833', 'geb. 1839-12-13', 'geb. 13.1.').
+    Nur übernommen, wenn eindeutig lesbar (kein '?' im Datum) und höchstens 60 Tage vor der Taufe."""
+    m = GEB_DATUM.search(bemerkung or "")
+    if not m or "?" in bemerkung[m.start():m.end() + 1]:
+        return None
+    try:
+        if m.group(1):
+            g = date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        else:
+            j = int(m.group(6)) if m.group(6) else taufe.year
+            g = date(j, int(m.group(5)), int(m.group(4)))
+            if not m.group(6) and g > taufe:          # 'geb. 30.12.' bei Taufe im Januar
+                g = date(j - 1, g.month, g.day)
+    except ValueError:
+        return None
+    return g if 0 <= (taufe - g).days <= 60 else None
+
+
+def ds_erstes_kind(ziel):
+    """Je Familie mit genauem Heiratsdatum: Abstand Hochzeit -> erstes bekanntes Kind (Geburt, sonst Taufe)."""
+    personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
+    taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
+    zeilen = []
+    for f in lies(HOR / "ofb_familien.csv"):
+        heirat = datum(f["Heirat"][:10])
+        if not heirat:
+            continue
+        kinder = []
+        for pid in f["Kinder"].split(","):
+            k = personen.get(pid.strip())
+            t = datum(k["Taufe"]) if k else None
+            if t:
+                g = geburt_aus_bemerkung(taufen.get(k["Taufe_ID"], {}).get("Bemerkung", ""), t)
+                kinder.append((g or t, "Geburt" if g else "Taufe", k["Taufe_ID"]))
+        if not kinder:
+            continue
+        tag, art, tid = min(kinder)
+        zeilen.append(["Horneburg", f["FID"], heirat.isoformat(), tag.isoformat(), art,
+                       round((tag - heirat).days / 30.4375, 1), tid])
+    schreib(ziel / "erstes_kind.csv", ["Ort", "Familie", "Heirat", "Erstes_Kind", "Datum_Art", "Monate", "Taufe_ID"], zeilen)
+
+
 def ds_entscheidungen(ziel):
     n = defaultdict(Counter)
     for datei in ("verknuepfung_vorschlaege.csv", "verknuepfungen_manuell.csv"):
@@ -398,6 +444,7 @@ def main():
     wolke = ds_familien(erg, daten, namen)
     ds_vornamen(taufen_je_ort(), daten)
     ds_kindersterblichkeit(daten)
+    ds_erstes_kind(daten)
     ds_entscheidungen(daten)
     ds_quellen(daten)
     if not a.ohne_netz:

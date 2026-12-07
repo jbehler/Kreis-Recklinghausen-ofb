@@ -73,3 +73,4 @@ a { color: inherit; }
 .dash-skeleton { color: var(--color-fg-muted); }
 .ofb-fuss { margin-top: 32px; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); max-width: 60em; }
 details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+[hidden] { display: none !important; }
