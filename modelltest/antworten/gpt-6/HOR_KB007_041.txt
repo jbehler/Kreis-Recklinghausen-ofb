@@ -1,0 +1,42 @@
+TEIL 1 – Wortgetreue Lesung
+
+1 (links). 12 Everhard / gest. 23. October 1885. / den (13) drei- / zehnten December / Abd 10 U / ehel / Fritz Spörkel Anstreicher / Helene Göddeken / Horneburg / den 18 Decembr. / Everhard Winkelmann / Eliz? Strunk.
+
+2 (links). 1 Anna Josephine / den (4) / vierten Januar / Morg 7 U / ehel / Wilhelm Jaspers Bergmann / Christine Jansen / — / 9 Januar / Johann Jaspers / Anna Rösner.
+
+3 (links). 2 Carl / den (17) sieben- / zehnten Abds 8 U / Januar / ehel / Hermann Pennekamp Bergmann / Therese Junker / — / 20 Januar / Carl Müscheborn? / Ehefrau Pennekamp / gb Schümann?.
+
+4 (links). 3 Gertrud Bernar- / dine / gest. 7. Juni 1895. / den (13) drei- / zehnten März / Morgens 8 Uhr / ehel / August Kop- / pelkamp Maurer / Gertrud Haas / gt Heinkholt? / — / 15 März / Wilh. Zimmermann / Bernd. Schneider / gb Haas.
+
+5 (links). 4 Hermine Johanna / den siebenzehnten / (17) Vormittag / Mai 3 Uhr / ehel / Theodor Schulte Kaufmann / Bernardine von der Wiede? / 23 Mai / Heinrich von der Weide / Johanna Schulte. [Rand: 23/6? 10? / mit / Joseph? / Lüning? / hier?]
+
+6 (links). 5 Maria / gest. 4. August 1885. / (3) dritten August / Morg 3 Uhr / ehel / Theodor Idelmann gt / Schönebeck. / Taglöhner / Elizabeth? Lieger? / 3 August / Theodor Hardewig?.
+
+7 (links). 6 Wilhelm Adolph / gest. 15. October 1885. / (6) sechsten / August Nachmitt / 4 Uhr / ehel / Wilh Beste Drechsler / Eliz Berning / — / 9 August / Adolph Beste / Gertrud Besselmann?.
+
+Sonstiges
+
+Beide Seiten mit Ziffer 39. Kopf „Geborne und Getaufte im Jahre 1884 u. 1885“. Jahreswechsel nach Nr. 12, links groß „1885“. Die Zeilen beginnen links und laufen rechts weiter. Rechts zwischen 23 Mai und 3 August steht quer „Geseh? Horneburg 19. Juni? 1885 / Werner? Vorsteher?“.
+
+TEIL 2 – Tabelle
+
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+1;links;den 18 Decembr.;1884-12-18;Everhard;m;Fritz;Spörkel;Horneburg;Helene;Göddeken;Everhard Winkelmann;Eliz? Strunk;;Pate2;Nr. 12, ehelich, geb. 13.12.1884 abends zehn Uhr, Vater Anstreicher, gest. 23.10.1885
+2;links;9 Januar;1885-01-09;Anna Josephine;w;Wilhelm;Jaspers;Horneburg;Christine;Jansen;Johann Jaspers;Anna Rösner;;;Nr. 1, ehelich, geb. 4.1.1885 morgens sieben Uhr, Vater Bergmann, Wohnort mit Wiederholungsstrich
+3;links;20 Januar;1885-01-20;Carl;m;Hermann;Pennekamp;Horneburg;Therese;Junker;Carl Müscheborn?;? Pennekamp;;Pate1,Pate2,Bemerkung;Nr. 2, ehelich, geb. 17.1.1885 abends acht Uhr, Vater Bergmann, Wohnort mit Wiederholungsstrich, Patin Ehefrau Pennekamp gb Schümann?, Vorname fehlt
+4;links;15 März;1885-03-15;Gertrud Bernardine;w;August;Koppelkamp;Horneburg;Gertrud;Haas gt Heinkholt?;Wilh. Zimmermann;Bernd. Schneider;;Mutter_Nachname;Nr. 3, ehelich, geb. 13.3.1885 morgens acht Uhr, Vater Maurer, Wohnort mit Wiederholungsstrich, Patin gb Haas, gest. 7.6.1895
+5;links;23 Mai;1885-05-23;Hermine Johanna;w;Theodor;Schulte;;Bernardine;von der Wiede?;Heinrich von der Weide;Johanna Schulte;;Mutter_Nachname,Bemerkung;Nr. 4, ehelich, geb. 17.5.1885 vormittags drei Uhr, Vater Kaufmann, Randnotiz 23/6? 10?, mit Joseph? Lüning? hier?
+6;links;3 August;1885-08-03;Maria;w;Theodor;Idelmann gt Schönebeck;;Elizabeth?;Lieger?;Theodor Hardewig?;;;Mutter_Vorname,Mutter_Nachname,Pate1;Nr. 5, ehelich, geb. 3.8.1885 morgens drei Uhr, Vater Taglöhner, gest. 4.8.1885
+7;links;9 August;1885-08-09;Wilhelm Adolph;m;Wilh;Beste;;Eliz;Berning;Adolph Beste;Gertrud Besselmann?;;Pate2;Nr. 6, ehelich, geb. 6.8.1885 nachmittags vier Uhr, Vater Drechsler, Wohnort mit Wiederholungsstrich nach leerem Feld, gest. 15.10.1885
+```
+
+Anzahl der Taufen: 7.
+
+Fünf unsicherste Stellen
+
+1. Nr. 3, Müscheborn?. Die kleinen Buchstaben in der Namensmitte gehen ineinander über.
+2. Nr. 3, Schümann?. Die ersten Buchstaben nach gb sind flüchtig geschrieben.
+3. Nr. 4, Heinkholt?. Das Ende des Genanntnamens liegt auf der Spaltengrenze.
+4. Nr. 5, von der Wiede?. Die Reihenfolge der kleinen Buchstaben in der Mitte ist schwer von Weide zu unterscheiden.
+5. Nr. 5, Randnotiz. Datum und Familienname sind klein geschrieben und am Blattrand zum Teil abgeschnitten.

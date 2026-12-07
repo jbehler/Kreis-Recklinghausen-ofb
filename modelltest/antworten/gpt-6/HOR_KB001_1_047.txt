@@ -1,0 +1,60 @@
+TEIL 1 – Wortgetreue Lesung
+
+1 (links). 23 augusti baptizatus est filius / legitimus jois vincentij woestkamp / et nominatus joes vincentius patri- / ni joes hempierde? et Angelina / priemers vidua klaverkamps.
+
+2 (links). 29 augusti baptizatus est filius / legitimus hermanni bornemans / et nominatus joes henricus patri- / ni fuerunt Dns joes Rheidt et / maria magdalena de clerck?.
+
+3 (links). 11. Jarij baptizatus est filius / legitimus Alberti Friderici / dincklaeke? et nominatus Con- / radus patrini Adm. Rds Dns / Conradus à dobe? vicarius in datte- / len et Elisabetha dottelbeck?.
+
+4 (links). 18 Jarij baptizatus filius legi- / timus lois? plaß et nominatus joes / franciscus patrini joes franciscus / Rheidt et sybilla winbrin?.
+
+5 (links). 29 iunij? baptizata est filia legi- / tima caspari schneiders et nomi- / nata maria Christina patrini / Anna Christina dams et / philippus schneider.
+
+6 (links). 30. 7bris baptizata est filia / legitima gysberti kamphoff / et nominata sybilla patrini / wernerus wilck? et angelina / hareolcekens?.
+
+7 (links). 8tavo 8bris baptizata est / filia legitima D.D. jois / vincentij fabritius et nomi- / nata Maria sybilla Elisabe- / tha brigitta patrini D.D. / fridericus à clerck? quaestor / supremus Frisiae orientalis / [rechts] et domina sybilla Elisabetha / uÿthoff? vidua defuncti Domini / Henrici fabritij.
+
+8 (rechts). 18. 8bris baptizata est filia legiti- / ma jois hermanni moller et nomi- / nata sybilla margareta patrini / Dns Nicolaus horst juris doctor / et sybilla margareta fabritius.
+
+9 (rechts). 6.to xbris. baptizatus est filius / legitimus jois theodori overbeck / et nominatus wilhelmus Nicolaus / patrini wilhelmus strickholt et / agnes schröder vidua overbeck.
+
+10 (rechts). 5to martij baptizata est filia / legitima wilhelmi im hove / et nominata Anna gertru- / dis patrini henricus trump? / et gertrudis im hove.
+
+11 (rechts). 8tavo iunij baptizata est / filia legitima praenobilis Dni. / Dni Petri Nicolai Horst / utriusq. iuris doctoris Collerarij? / Horneburgensis et nominata / Catharina agata gertrudis Anto- / netta patrini Adm Rds Dns / joes wernerus fabritius et / Dna Catharina agata horst.
+
+12 (rechts). 24. Augusti baptizatus est filius / legitimus caspari schneiders / et nominatus franciscus henri- / cus patrini franciscus becker / et henricus im hove et gertru- / dis branseel.
+
+13 (rechts). 19. 7bris. baptizatus est filius / legitimus Christophori woestkamp / et nominatus Albertus frideri- / cus patrini Albertus fridericus / dinelage? et Anna gertrudis strick- / holt.
+
+Sonstiges
+
+Links „Novus Annus 1699“ nach dem zweiten Eintrag. Rechts „Novus Annus 1700“ nach der Taufe vom 6. Dezember. Seitenzahlen links 90?, rechts 91.
+
+TEIL 2 – Tabelle
+
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+1;links;23 augusti;1698-08-23;joes vincentius;m;jois vincentij;woestkamp;;;;joes hempierde?;Angelina priemers;;Pate1;legitimus, Patin vidua klaverkamps, Jahr 1698 aus dem folgenden Jahreswechsel
+2;links;29 augusti;1698-08-29;joes henricus;m;hermanni;bornemans;;;;joes Rheidt;maria magdalena de clerck?;;Pate2;legitimus, Dns beim ersten Paten, Jahr 1698 aus dem folgenden Jahreswechsel
+3;links;11. Jarij;1699-01-11;Conradus;m;Alberti Friderici;dincklaeke?;;;;Conradus à dobe?;Elisabetha dottelbeck?;;Vater_Nachname,Pate1,Pate2;legitimus, Adm. Rds Dns, vicarius in dattelen beim ersten Paten
+4;links;18 Jarij;1699-01-18;joes franciscus;m;lois?;plaß;;;;joes franciscus Rheidt;sybilla winbrin?;;Vater_Vorname,Pate2;legitimus
+5;links;29 iunij?;1699-06-29;maria Christina;w;caspari;schneiders;;;;Anna Christina dams;philippus schneider;;Datum_Quelle,Datum_ISO;legitima
+6;links;30. 7bris;1699-09-30;sybilla;w;gysberti;kamphoff;;;;wernerus wilck?;angelina hareolcekens?;;Pate1,Pate2;legitima
+7;links;8tavo 8bris;1699-10-08;Maria sybilla Elisabetha brigitta;w;jois vincentij;fabritius;;;;fridericus à clerck?;sybilla Elisabetha uÿthoff?;;Pate1,Pate2;legitima, D.D. beim Vater und ersten Paten, dieser quaestor supremus Frisiae orientalis, Patin domina und vidua defuncti Domini Henrici fabritij, Fortsetzung rechts
+8;rechts;18. 8bris;1699-10-18;sybilla margareta;w;jois hermanni;moller;;;;Nicolaus horst;sybilla margareta fabritius;;;legitima, erster Pate Dns und juris doctor
+9;rechts;6.to xbris;1699-12-06;wilhelmus Nicolaus;m;jois theodori;overbeck;;;;wilhelmus strickholt;agnes schröder;;;legitimus, Patin vidua overbeck
+10;rechts;5to martij;1700-03-05;Anna gertrudis;w;wilhelmi;im hove;;;;henricus trump?;gertrudis im hove;;Pate1;legitima
+11;rechts;8tavo iunij;1700-06-08;Catharina agata gertrudis Antonetta;w;Petri Nicolai;Horst;Horneburgensis;;;joes wernerus fabritius;Catharina agata horst;;Bemerkung;legitima, Vater praenobilis Dni. Dni und utriusq. iuris doctoris Collerarij?, erster Pate Adm Rds Dns, Patin Dna
+12;rechts;24. Augusti;1700-08-24;franciscus henricus;m;caspari;schneiders;;;;franciscus becker;henricus im hove;gertrudis branseel;;legitimus
+13;rechts;19. 7bris;1700-09-19;Albertus fridericus;m;Christophori;woestkamp;;;;Albertus fridericus dinelage?;Anna gertrudis strickholt;;Pate1;legitimus
+```
+
+Anzahl der Taufen: 13.
+
+Fünf unsicherste Stellen
+
+1. Nr. 4, lois?. Vom Anfang des Vornamens sind nur wenige Striche erkennbar.
+2. Nr. 5, iunij?. Der Monatsname steht in sehr blasser Tinte.
+3. Nr. 6, hareolcekens?. Der blasse Patenname steht isoliert unter dem Vornamen.
+4. Nr. 7, uÿthoff?. Die Patin steht im blassen Übertrag am oberen Rand der rechten Seite.
+5. Nr. 11, Collerarij?. Die Buchstaben gegen den rechten Blattrand verlieren an Kontrast.

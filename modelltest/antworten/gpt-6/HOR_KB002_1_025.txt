@@ -1,0 +1,45 @@
+TEIL 1 – Wortgetreue Lesung
+
+1 (links). 20mā octobris baptizatus est / Joannes Theodorus Josephus / filius legitimus Francisci / Möllers et Annae Sophiae / Dorlemans? conjugum leva- / bant Joannes Theodorus / Lörper? et Anna Maria / Möllman condita Wisman.
+
+2 (links). 11ma Decembris baptizatus / est Joannes Wernerus Nicolaus / Josephus filius legitimus / Francisci Benke et Mariae / Elisabethae Hemerde? conjugum / patrinis Nicolao Reutman? / et Annā Elisabethā Benke.
+
+3 (links). 21ma Xbris baptizatus est / Joannes Adolphus filius / legitimus Joannis Adolphi / Planckerman et Annae Mech- / tildis Muesfeld conjugum / patrinis Theodoro Adolpho / Wulf? et Sybillā Elisabethā / Schulthom? condita planckerman.
+
+4 (links). 24ta Xbris baptizata est / Anna Maria Elisabetha / gertrudis Margaretha filia / legitima Joannis Wenceslai / Reitman? et Mariae Elisabethae / Fundt? conjugum patrinis / Mariā Elisabethā Clarā / Averbek? condita Spönkel / et Joanne philippo / Schröder.
+
+5 (rechts). 27mā martij baptizatus / est Joannes Theodorus / Adolphus filius legitimus / Joannis Theodori Röyers? / et Agnetis Lüpping conjugum / levabant Joannes Adolphus / Peveling et Maria Mues- / feld condita pevelings.
+
+6 (rechts). 17ma Aprilis baptizatus / est Henricus Everardus / filius legitimus Joannis / Alberici? Schlüter et ger- / trudis Wilms conjugum / levabant Joannes Henricus / Aremberg? et Maria Sybilla / Ortman condita Schwacke.
+
+7 (rechts). 8va Julij baptizata est / Anna Maria Mechtildis / filia legitima Joannis / Christophori Weyhoff et / Annae Catharinae Thöring? / conjugum patrinis Annā / Mechtildē Hillebrandt / condita Springmühle / pro quā utpote? absente / Anna Elisabeth Wetterkamp / gt Schulte et Adolpho / Henrico Wissman.
+
+8 (rechts). 28va Augusti baptizata / est Mechtildis Elisabetha / Adolphina Vrsula filia le- / gitima Dni Wilhelmi Nico- / lai Overbeck et Mariae / Elisabethae Hartmans / conjugum patrinis praenob. / Domicellā Mariā Mechtil- / di Fesckenbeck? et Joanne / gisberto Hartman.
+
+Sonstiges
+
+Links Seitenzahl 44 und Jahreskopf 1748, rechts Seitenzahl 45 und Jahreskopf 1749. Am linken Seitenanfang steht der Schluss eines Eintrags: Mues, et Catharinae Elisa- / bethae Budde conjugum / levabant Anna Elisabetha / Schmit condita Budde et / Everardus Schulte.
+
+TEIL 2 – Tabelle
+
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+1;links;20mā octobris;1748-10-20;Joannes Theodorus Josephus;m;Francisci;Möllers;;Annae Sophiae;Dorlemans?;Joannes Theodorus Lörper?;Anna Maria Möllman;;Mutter_Nachname,Pate1;legitimus, zweite Patin condita Wisman
+2;links;11ma Decembris;1748-12-11;Joannes Wernerus Nicolaus Josephus;m;Francisci;Benke;;Mariae Elisabethae;Hemerde?;Nicolao Reutman?;Annā Elisabethā Benke;;Mutter_Nachname,Pate1;legitimus
+3;links;21ma Xbris;1748-12-21;Joannes Adolphus;m;Joannis Adolphi;Planckerman;;Annae Mechtildis;Muesfeld;Theodoro Adolpho Wulf?;Sybillā Elisabethā Schulthom?;;Pate1,Pate2;legitimus, Patin condita planckerman
+4;links;24ta Xbris;1748-12-24;Anna Maria Elisabetha gertrudis Margaretha;w;Joannis Wenceslai;Reitman?;;Mariae Elisabethae;Fundt?;Mariā Elisabethā Clarā Averbek?;Joanne philippo Schröder;;Vater_Nachname,Mutter_Nachname,Pate1;legitima, Patin condita Spönkel
+5;rechts;27mā martij;1749-03-27;Joannes Theodorus Adolphus;m;Joannis Theodori;Röyers?;;Agnetis;Lüpping;Joannes Adolphus Peveling;Maria Muesfeld;;Vater_Nachname;legitimus, Patin condita pevelings
+6;rechts;17ma Aprilis;1749-04-17;Henricus Everardus;m;Joannis Alberici?;Schlüter;;gertrudis;Wilms;Joannes Henricus Aremberg?;Maria Sybilla Ortman;;Vater_Vorname,Pate1;legitimus, Patin condita Schwacke
+7;rechts;8va Julij;1749-07-08;Anna Maria Mechtildis;w;Joannis Christophori;Weyhoff;;Annae Catharinae;Thöring?;Annā Mechtildē Hillebrandt;Adolpho Henrico Wissman;;Mutter_Nachname,Bemerkung;legitima, erste Patin condita Springmühle und abwesend, für sie Anna Elisabeth Wetterkamp gt Schulte, Formel utpote?
+8;rechts;28va Augusti;1749-08-28;Mechtildis Elisabetha Adolphina Vrsula;w;Wilhelmi Nicolai;Overbeck;;Mariae Elisabethae;Hartmans;Mariā Mechtildi Fesckenbeck?;Joanne gisberto Hartman;;Pate1;legitima, Vater Dni, Patin praenob. Domicellā
+```
+
+Anzahl der Taufen: 8.
+
+Fünf unsicherste Stellen
+
+1. Nr. 1, Lörper?. Der erste Buchstabe ist groß geschwungen, die Mitte eng verbunden.
+2. Nr. 2, Hemerde?. Ein Schwung erschwert die Abgrenzung der letzten Buchstaben.
+3. Nr. 3, Schulthom?. Der Familienname der Patin steht unter gekreuzten Schwüngen.
+4. Nr. 6, Alberici?. Mehrere Striche des zweiten Vornamens überlagern sich.
+5. Nr. 7, Thöring?. Das Ende des Namens steht dicht am abgedunkelten rechten Rand.

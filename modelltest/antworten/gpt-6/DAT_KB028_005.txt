@@ -1,0 +1,57 @@
+TEIL 1 – Wortgetreue Lesung
+
+1 (links). 25. Johann Bernard / zwölften -12.- vier 4 Uhr / Morgens / ehelich / Weishaupt, Joseph / Uhrmacher / Elisabeth Bomert / Datteln / 16. März / Jansen? Pfr / Bernard Bomert / Ehefrau Catharina Weishaupt.
+
+2 (links). 26. Franz / zwei und zwanzigsten -22.- / elf 11 Uhr Vormittags / ehelich / Bültmann, Wilhelm / Taglöhner / Antonette Hötting / Pelkum / 24. — — / Franz Hötting / Gertrud Schlüter.
+
+3 (links). 27. Wilhelm / drei und zwanzigsten -23.- / sechs 6 Uhr Abends / ehelich / Großsteifeld, Wilhelm / Postillion / Gertrud Spieckerbaum / Datteln / 26. — — / Stephen Spieckerbaum / Lina Rommelmann.
+
+4 (links). 28. Hermann / sieben und zwanzigsten -27.- / elf 11 Uhr Abends / ehelich / Lettmann, Wilhelm / Bergmann / Louise Schulte Mecking- / hoven / Meckinghoven / 31. — — / Hermann Lettmann / Anna Maria Cords.
+
+5 (links). 29. Elisabeth Bernardine / neun und zwanzigsten -29.- / zwei 2 Uhr Nachts / ehelich / Schultz gt Tappe, Wilhelm / Taglöhner / Anna Spittker? / Meckinghoven / 1. April. — / Elisabeth Dords? / Bernard Schultz.
+
+6 (links). 30. Johanna Antonia / ein und dreißigsten -31.- / ehelich / Möcklinghoff, Johann / Mühlenbesitzer / Anna Glowskÿ / Datteln / 3. — — / Ehfr. Antonette Dathhaus? / Anton Glowskÿ.
+
+7 (links). 31. Hermann Caspar / verheiratet 2.10.12 in Datteln / mit Josephina Koik? aus Polsum / dritten -3.- zwölf 12 Uhr / Nachts / ehelich / Jöemann, Caspar / Höfner? / Francisca Hülsmann / Natrop. / 6. — — / Hermann Trümgen? / Marian(n)e? Schumacker?.
+
+8 (links). 32. Maria Wilhelmine / Antonia / vierten -4.- neun 9 Uhr / Morgens / ehelich / Schwager, Max / Weber / Maria Steifeld / Datteln / 7. — — / Wilhelmine Steifeld / Max Schwager.
+
+9 (links). 33. Johann Heinrich Wilhelm / siebenten -7.- ein 1 Uhr / Nachmittags / ehelich / Westhoff gt Beker, / Philipp, Weber / Elisabeth Beker / Klostern / 9. — — / Heinrich Göde? gt Klauger? / Ehfr. Anna Westhoff.
+
+10 (links). 34. Franz / neunten -9.- elf 11 Uhr / Abends / ehelich / Steitkamp?, Wilhelm / Weber / Elisabeth Drehtz? / Pelkum / 13. — — / Franz Ostmann / Ehfr. Gertrud Lüthe.
+
+11 (links). 35. Maria Francisca / zehnten -10.- vier 4 Uhr / Nachmittags / ehelich / Otte, Heinrich, Taglöhner / Francisca Horte / Losheide / 14. — — / Hermann Möller / Francisca Horte.
+
+12 (links). 36. Heinrich Theodor / elften -11.- drei 3 Uhr / Nachmittags / ehelich / Weishaupt, Heinrich / Uhrmacher / Elisabeth Cornelius / Datteln / 14. — — / Joseph Weishaupt / Maria Cornelius.
+
+Sonstiges
+
+Seiten 5 und 6 mit dem gemeinsamen Kopf „Geborne und Getaufte im Jahre Achtzehnhundert acht und Siebenzig = 1878“. Links Monat „März“ vor Nr. 25 und „April“ vor Nr. 31. Rechts Wechsel der Taufdaten auf April bei Nr. 29. Die Zeilen beginnen links und laufen rechts weiter.
+
+TEIL 2 – Tabelle
+
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+1;links;16. März;1878-03-16;Johann Bernard;m;Joseph;Weishaupt;Datteln;Elisabeth;Bomert;Bernard Bomert;Catharina Weishaupt;;Bemerkung;Nr. 25, ehelich, geb. 12.3.1878 morgens vier Uhr, Vater Uhrmacher, Jansen? Pfr, Patin Ehefrau
+2;links;24. —;1878-03-24;Franz;m;Wilhelm;Bültmann;Pelkum;Antonette;Hötting;Franz Hötting;Gertrud Schlüter;;Bemerkung;Nr. 26, ehelich, geb. 22.3.1878 vormittags elf Uhr, Vater Taglöhner, Jansen? Pfr wiederholt
+3;links;26. —;1878-03-26;Wilhelm;m;Wilhelm;Großsteifeld;Datteln;Gertrud;Spieckerbaum;Stephen Spieckerbaum;Lina Rommelmann;;Bemerkung;Nr. 27, ehelich, geb. 23.3.1878 abends sechs Uhr, Vater Postillion, Jansen? Pfr wiederholt
+4;links;31. —;1878-03-31;Hermann;m;Wilhelm;Lettmann;Meckinghoven;Louise;Schulte Meckinghoven;Hermann Lettmann;Anna Maria Cords;;Bemerkung;Nr. 28, ehelich, geb. 27.3.1878 abends elf Uhr, Vater Bergmann, Jansen? Pfr wiederholt
+5;links;1. April.;1878-04-01;Elisabeth Bernardine;w;Wilhelm;Schultz gt Tappe;Meckinghoven;Anna;Spittker?;Elisabeth Dords?;Bernard Schultz;;Mutter_Nachname,Pate1,Bemerkung;Nr. 29, ehelich, geb. 29.3.1878 nachts zwei Uhr, Vater Taglöhner, Jansen? Pfr wiederholt
+6;links;3. —;1878-04-03;Johanna Antonia;w;Johann;Möcklinghoff;Datteln;Anna;Glowskÿ;Antonette Dathhaus?;Anton Glowskÿ;;Pate1,Bemerkung;Nr. 30, ehelich, geb. 31.3.1878, Vater Mühlenbesitzer, Jansen? Pfr wiederholt, Patin Ehfr.
+7;links;6. —;1878-04-06;Hermann Caspar;m;Caspar;Jöemann;Natrop;Francisca;Hülsmann;Hermann Trümgen?;Marianne? Schumacker?;;Pate1,Pate2,Bemerkung;Nr. 31, ehelich, geb. 3.4.1878 nachts zwölf Uhr, Vater Höfner?, Jansen? Pfr wiederholt, verheiratet 2.10.12 in Datteln mit Josephina Koik? aus Polsum
+8;links;7. —;1878-04-07;Maria Wilhelmine Antonia;w;Max;Schwager;Datteln;Maria;Steifeld;Wilhelmine Steifeld;Max Schwager;;Bemerkung;Nr. 32, ehelich, geb. 4.4.1878 morgens neun Uhr, Vater Weber, Jansen? Pfr wiederholt
+9;links;9. —;1878-04-09;Johann Heinrich Wilhelm;m;Philipp;Westhoff gt Beker;Klostern;Elisabeth;Beker;Heinrich Göde? gt Klauger?;Anna Westhoff;;Pate1,Bemerkung;Nr. 33, ehelich, geb. 7.4.1878 nachmittags ein Uhr, Vater Weber, Jansen? Pfr wiederholt, Patin Ehfr.
+10;links;13. —;1878-04-13;Franz;m;Wilhelm;Steitkamp?;Pelkum;Elisabeth;Drehtz?;Franz Ostmann;Gertrud Lüthe;;Vater_Nachname,Mutter_Nachname,Bemerkung;Nr. 34, ehelich, geb. 9.4.1878 abends elf Uhr, Vater Weber, Jansen? Pfr wiederholt, Patin Ehfr.
+11;links;14. —;1878-04-14;Maria Francisca;w;Heinrich;Otte;Losheide;Francisca;Horte;Hermann Möller;Francisca Horte;;Bemerkung;Nr. 35, ehelich, geb. 10.4.1878 nachmittags vier Uhr, Vater Taglöhner, Jansen? Pfr wiederholt
+12;links;14. —;1878-04-14;Heinrich Theodor;m;Heinrich;Weishaupt;Datteln;Elisabeth;Cornelius;Joseph Weishaupt;Maria Cornelius;;Bemerkung;Nr. 36, ehelich, geb. 11.4.1878 nachmittags drei Uhr, Vater Uhrmacher, Jansen? Pfr wiederholt
+```
+
+Anzahl der Taufen: 12.
+
+Fünf unsicherste Stellen
+
+1. Nr. 1, Jansen?. Der Anfangsbuchstabe des Pfarrernamens ist stark verschnörkelt. In den Folgezeilen stehen Wiederholungsstriche.
+2. Nr. 5, Spittker?. Der Buchstabenanschluss in der Namensmitte ist sehr eng.
+3. Nr. 7, Trümgen?. In der Mitte des Namens folgen mehrere kurze, ähnliche Aufstriche aufeinander.
+4. Nr. 7, Koik?. Der später hinzugefügte Name ist gedrängt geschrieben.
+5. Nr. 9, Göde? gt Klauger?. Beim ersten Namen sind die Binnenstriche eng, beim zweiten reicht das Wort bis an die Spaltenlinie.

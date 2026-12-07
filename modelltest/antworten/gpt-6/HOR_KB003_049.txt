@@ -1,0 +1,48 @@
+TEIL 1 – Wortgetreue Lesung
+
+1 (links). 14. Maria Fran- / cisca / den Vierten December A- / bends Acht Uhr / ehelich / Joseph Victor Halstrick ein Ackerbauer / Clara Mid- / deldorf / Horne- / burg / d. 5ten December / Hermann Uphoff Pfarrer / Henrich Küter und Francis- / ca Halstrick gebohrene Hüser.
+
+2 (links). 15 Francisca Elisabeth / den Sechsten December Morgens zwey Uhr / ehelich / Franz Joseph Elfert ein Schmidt / Maria Sy- / billa Bröß / Horne- / burg / den 7ten December / Idem / Franz Elfert aus Oer und Elisabeth Kiep gebohrene Lugge.
+
+3 (links). 1 Anna Maria Elisabeth / den fünf und zwanzigsten Jänner Nach- / mittags Vier? Uhr / ehelich / Georg Rom- / beck ein Leinenweber / Sybilla Schürmann / Im Kirch- / berg? Hofe / Zum berge? / den 26ten Jänner / H. Uphoff / Hermann Rombeck und Anna Maria Elisabeth Schür- / mann.
+
+4 (links). 2 [gestrichen: Friederica?] Francisca Wilhelmina / den Sech- / sten Febru- / ar Abends zehn Uhr / ehelich / Clemens West- / hoff Taglöh- / ner / Angela Behler / Horne- / burg / d. 7ten Februar / Bergenthal aus Auftrag des Pfarrers Uphoff / Franz Plankermann und Wilhelmina Schulte gebohrene Fleitmann.
+
+5 (links). 3 Angela Elisabeth / den Ein und dreißigsten März / ehelich / Adolph Kiep Maurermeister / Elisabeth Lugge / Horne- / burg / den 1ten April / H. Uphoff / Adolph Kiep und Angela Bornemann gebohrene Ster- / nemann.
+
+6 (links). 4. Elisabeth / den Sech- / sten [gestrichen: ?] / April Abends Acht Uhr / ehelich / Anton Schwans- / hoff? Strumpf- / weber / Gertrud Beckmann / Horne- / burg / den 8ten April / H. Uphoff / Wilhelm Beckmann Kirchsp. Oer und Elisabeth Ensberg K. Datteln.
+
+7 (links). 5. Gertrud / den Vierzehn- / ten July Nach- / mittags fünf Uhr / ehelich / Joseph Winkel- / mann Schuh- / macher / Josepha Schulte / Horne- / burg / den 15ten July / Uphoff / Henrich Bohnenheuer? aus Recklinghausen und Gertrud Grollmann aus Horneburg.
+
+8 (links). 6 Clara Louise / den Acht- / und zwanzig- / sten July Morgens Zehn Uhr / ehelich / Nicolaus Strat- / mann Brandt- / weinsbrenner / Maria Jose- / pha Koch / Horne- / burg / d. 29ten July / Uphoff / Theodor Spörkel und Clara Middeldorff genannt Halstrick zu Horneburg.
+
+9 (links). 7 Agnes / den Acht und Zwanzigsten September Morgens ein Uhr / ehelich / Henrich Weg- / mann Lein- / weber / M. Elisa- / beth Haver- / mann / Horne- / burg / den 29ten 7ber / Uphoff / Franz Adolph Kiep und Agnes Nereling? aus Horne- / burg.
+
+Sonstiges
+
+Seiten 84 und 85. „Gebohrene und Getaufte im Jahre 1824“ und „Gebohrene und Getaufte im Jahre 1825“. Die Namen der Kinder stehen sämtlich links, die zugehörigen Taufdaten und Paten rechts. Schlussvermerk rechts „In Fidem H. Uphoff Pastor“.
+
+TEIL 2 – Tabelle
+
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+1;links;d. 5ten December;1824-12-05;Maria Francisca;w;Joseph Victor;Halstrick;Horneburg;Clara;Middeldorf;Henrich Küter;Francisca Halstrick;;;Nr. 14, ehelich, geb. 4.12.1824 abends acht Uhr, Vater Ackerbauer, Hermann Uphoff Pfarrer, Patin gebohrene Hüser
+2;links;den 7ten December;1824-12-07;Francisca Elisabeth;w;Franz Joseph;Elfert;Horneburg;Maria Sybilla;Bröß;Franz Elfert;Elisabeth Kiep;;;Nr. 15, ehelich, geb. 6.12.1824 morgens zwey Uhr, Vater Schmidt, Taufender Idem, Pate aus Oer, Patin gebohrene Lugge
+3;links;den 26ten Jänner;1825-01-26;Anna Maria Elisabeth;w;Georg;Rombeck;Im Kirchberg? Hofe Zum berge?;Sybilla;Schürmann;Hermann Rombeck;Anna Maria Elisabeth Schürmann;;Vater_Ort_Hof,Bemerkung;Nr. 1, ehelich, geb. 25.1.1825 nachmittags vier? Uhr, Vater Leinenweber, H. Uphoff
+4;links;d. 7ten Februar;1825-02-07;Francisca Wilhelmina;w;Clemens;Westhoff;Horneburg;Angela;Behler;Franz Plankermann;Wilhelmina Schulte;;Bemerkung;Nr. 2, ehelich, geb. 6.2.1825 abends zehn Uhr, Vater Taglöhner, Bergenthal aus Auftrag des Pfarrers Uphoff, Patin gebohrene Fleitmann, Friederica? gestrichen
+5;links;den 1ten April;1825-04-01;Angela Elisabeth;w;Adolph;Kiep;Horneburg;Elisabeth;Lugge;Adolph Kiep;Angela Bornemann;;;Nr. 3, ehelich, geb. 31.3.1825, Vater Maurermeister, H. Uphoff, Patin gebohrene Sternemann
+6;links;den 8ten April;1825-04-08;Elisabeth;w;Anton;Schwanshoff?;Horneburg;Gertrud;Beckmann;Wilhelm Beckmann;Elisabeth Ensberg;;Vater_Nachname,Bemerkung;Nr. 4, ehelich, geb. 6.4.1825 abends acht Uhr, Streichung vor April, Vater Strumpfweber, H. Uphoff, Pate Kirchsp. Oer, Patin K. Datteln
+7;links;den 15ten July;1825-07-15;Gertrud;w;Joseph;Winkelmann;Horneburg;Josepha;Schulte;Henrich Bohnenheuer?;Gertrud Grollmann;;Pate1;Nr. 5, ehelich, geb. 14.7.1825 nachmittags fünf Uhr, Vater Schuhmacher, Uphoff, Pate aus Recklinghausen, Patin aus Horneburg
+8;links;d. 29ten July;1825-07-29;Clara Louise;w;Nicolaus;Stratmann;Horneburg;Maria Josepha;Koch;Theodor Spörkel;Clara Middeldorff;;;Nr. 6, ehelich, geb. 28.7.1825 morgens zehn Uhr, Vater Brandtweinsbrenner, Uphoff, Patin genannt Halstrick zu Horneburg
+9;links;den 29ten 7ber;1825-09-29;Agnes;w;Henrich;Wegmann;Horneburg;M. Elisabeth;Havermann;Franz Adolph Kiep;Agnes Nereling?;;Pate2;Nr. 7, ehelich, geb. 28.9.1825 morgens ein Uhr, Vater Leinweber, Uphoff, Patin aus Horneburg
+```
+
+Anzahl der Taufen: 9.
+
+Fünf unsicherste Stellen
+
+1. Nr. 3, Kirchberg? und Zum berge?. Der Wohnort ist gedrängt über drei Zeilen geschrieben.
+2. Nr. 3, Vier?. Der Stundenangabe geht ein breiter, tiefer Abschwung voraus.
+3. Nr. 4, Friederica?. Der ursprüngliche Name ist stark durchgestrichen.
+4. Nr. 6, Schwanshoff?. Der erste Teil des Nachnamens stößt an die senkrechte Spaltenlinie.
+5. Nr. 9, Nereling?. Der Namensanfang der Patin ist deutlich blasser als der übrige Eintrag.

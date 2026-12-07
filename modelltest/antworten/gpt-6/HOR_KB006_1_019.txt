@@ -1,0 +1,51 @@
+TEIL 1 – Wortgetreue Lesung
+
+1 (links). 1 Anna Maria / Elisabeth / Louise / den dritten Jänner Morgends Vier Uhr / d. 3ten Jänner / ehelich / Johann Adolph Lindern Schenk- / wirth / Angela Elisa- / beth Meer / Horneburg / den fünften Jänner, d. 5ten Jänner / Caspar Klaucke und Elisabeth Husel? gen. Meer.
+
+2 (links). 2 Wilhelm / Franz Joseph / den Achten Jänner Morgends Sieben Uhr, d. 8en Jänner / ehelich / Johann Bessel- / mann Schreiner / Elisabeth Hülsmann / Horneburg / d. Zehnten Jänner / d. 10en Jänner / Franz Joseph Bessel- / mann und Theresia Geldsorbe?.
+
+3 (links). 3 Elisabeth / Josepha / den Sechs und Zwanzigsten Jänner Morgends Zehn Uhr, d. 26en Jänner / ehelich / Henrich Wilhelm Wem- / ber Kötter auf der Hornenburger? Heide / Sophia Schwarz- / hoff / Horneburg / den Acht und Zwanzig- / sten Jänner / d. 28en Jänner / Henrich Schwarzhoff und Sophia Josephina Schwarzhoff und Elisabeth Lüthe.
+
+4 (links). 4 Johannes / Friderich / den drei und Zwanzigsten Februar Morgends halb Neun Uhr d. 23en Februar / ehelich / Johannes Spörkel Holzschuhmacher / Elisabeth Raulf / Horneburg / den 25en Februar / Friderich Raulf und Francisca Spörkel.
+
+5 (links). 5 Joseph, Wil- / helm Julius / den Elften Märtz Mor- / gends fünf Uhr / d. 11en Märtz / ehelich / Wilhelm Möller Lehrer / Clara Buer- / baum / Horneburg / den 13ten Märtz / Joseph Buerbaum und Josephina Möller gebohrne Plagge.
+
+6 (links). 6 Anna Mari- / a / den Zweiten April Abends Sechs Uhr / den 2ten April / ehelich / Melchior Tilmann Schreinermeister / Elisabeth Mehlmann / Horneburg / den Vierten April / d. 4en April / Anton Peter Mehlmann und Anna Maria Koch.
+
+7 (links). 7 Henrich [gestrichen: Adolp?] / Adolph. / d. 8en Mai 1846 / gestorben / den Sechszehnten April Morgends halb Acht Uhr / d. 16en April / ehelich / Theodor Behler Korbbinder? / Gertrud Hubbert / Horneburg / den 17en April / Adolph Kiep, Henrich Brauckmann, Christina Westhoff und Elisabeth Pathes?.
+
+8 (links). 8 Joseph / den Ein und Zwanzigsten Mai Morgends Vier Uhr, den 21en Mai / ehelich / Wilhelm Hasselberg Schneidermeister / Gertrud Habbel / Horneburg / den 22ten May / Joseph Halstrick und Gertrud Stratmann.
+
+9 (links). 9 [Rand: sup- / plet] Bernard / Joseph / NB. ist d. 18ten Juli 1847 gestorb. / den Achten Junij? Mittags Zwölf Uhr, den 8en / Junij? H. U. / d. 8en Juni / ehelich / Nicolaus Stratmann Schenkwirth / Louise Wesener / Horneburg / den 10ten Juni / den Zehnten Juni / H. Postmeister Ber- / nard Wesener und Josepha Stratmann.
+
+10 (links). 10 Henrich / Joseph / † 28 Octo 1845 / den Zweiten Juli Abends Acht Uhr / d. 2ten Juli / ehelich / Joseph Neveling Kleidermacher / Elisabeth Kleinmann / Horneburg / den Vierten Juli / d. 4ten Juli / Henrich Stratmann und Josephina Roloff.
+
+Sonstiges
+
+Gedruckter Kopf „Geborne und Getaufte im Jahre 1845“, auf beiden Hälften Ziffer 17. Alle Zeilen beginnen links und laufen rechts weiter. Abschluss rechts „In Fidem Uphoff Parochus“.
+
+TEIL 2 – Tabelle
+
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+1;links;den fünften Jänner, d. 5ten Jänner;1845-01-05;Anna Maria Elisabeth Louise;w;Johann Adolph;Lindern;Horneburg;Angela Elisabeth;Meer;Caspar Klaucke;Elisabeth Husel?;;Pate2;Nr. 1, ehelich, geb. 3.1.1845 morgens vier Uhr, Vater Schenkwirth, Patin gen. Meer
+2;links;d. Zehnten Jänner, d. 10en Jänner;1845-01-10;Wilhelm Franz Joseph;m;Johann;Besselmann;Horneburg;Elisabeth;Hülsmann;Franz Joseph Besselmann;Theresia Geldsorbe?;;Pate2;Nr. 2, ehelich, geb. 8.1.1845 morgens sieben Uhr, Vater Schreiner
+3;links;den Acht und Zwanzigsten Jänner, d. 28en Jänner;1845-01-28;Elisabeth Josepha;w;Henrich Wilhelm;Wember;Horneburg, auf der Hornenburger? Heide;Sophia;Schwarzhoff;Henrich Schwarzhoff;Sophia Josephina Schwarzhoff;Elisabeth Lüthe;Vater_Ort_Hof;Nr. 3, ehelich, geb. 26.1.1845 morgens zehn Uhr, Vater Kötter
+4;links;den 25en Februar;1845-02-25;Johannes Friderich;m;Johannes;Spörkel;Horneburg;Elisabeth;Raulf;Friderich Raulf;Francisca Spörkel;;;Nr. 4, ehelich, geb. 23.2.1845 morgens halb neun Uhr, Vater Holzschuhmacher
+5;links;den 13ten Märtz;1845-03-13;Joseph Wilhelm Julius;m;Wilhelm;Möller;Horneburg;Clara;Buerbaum;Joseph Buerbaum;Josephina Möller;;;Nr. 5, ehelich, geb. 11.3.1845 morgens fünf Uhr, Vater Lehrer, Patin gebohrne Plagge
+6;links;den Vierten April, d. 4en April;1845-04-04;Anna Maria;w;Melchior;Tilmann;Horneburg;Elisabeth;Mehlmann;Anton Peter Mehlmann;Anna Maria Koch;;;Nr. 6, ehelich, geb. 2.4.1845 abends sechs Uhr, Vater Schreinermeister
+7;links;den 17en April;1845-04-17;Henrich Adolph;m;Theodor;Behler;Horneburg;Gertrud;Hubbert;Adolph Kiep;Henrich Brauckmann;Christina Westhoff;Bemerkung;Nr. 7, ehelich, geb. 16.4.1845 morgens halb acht Uhr, Vater Korbbinder?, vierte Patin Elisabeth Pathes?, Adolp? gestrichen, gestorben 8.5.1846
+8;links;den 22ten May;1845-05-22;Joseph;m;Wilhelm;Hasselberg;Horneburg;Gertrud;Habbel;Joseph Halstrick;Gertrud Stratmann;;;Nr. 8, ehelich, geb. 21.5.1845 morgens vier Uhr, Vater Schneidermeister
+9;links;den 10ten Juni, den Zehnten Juni;1845-06-10;Bernard Joseph;m;Nicolaus;Stratmann;Horneburg;Louise;Wesener;Bernard Wesener;Josepha Stratmann;;Bemerkung;Nr. 9, ehelich, geb. 8.6.1845 mittags zwölf Uhr, Vater Schenkwirth, Pate H. Postmeister, links sup-plet und Zusatz d. 8en Juni, Junij? überschrieben, H. U., gestorben 18.7.1847
+10;links;den Vierten Juli, d. 4ten Juli;1845-07-04;Henrich Joseph;m;Joseph;Neveling;Horneburg;Elisabeth;Kleinmann;Henrich Stratmann;Josephina Roloff;;;Nr. 10, ehelich, geb. 2.7.1845 abends acht Uhr, Vater Kleidermacher, † 28.10.1845
+```
+
+Anzahl der Taufen: 10.
+
+Fünf unsicherste Stellen
+
+1. Nr. 2, Geldsorbe?. Druckstellen und ein Fleck unterbrechen den Familiennamen.
+2. Nr. 3, Hornenburger?. Die kleinen Buchstaben in der Mitte sind eng verbunden.
+3. Nr. 7, Korbbinder?. Der Beruf ist mit einem breiten, schwer abzugrenzenden Anfangsbuchstaben geschrieben.
+4. Nr. 7, Pathes?. Der Auslaut überlagert den Schwung aus der darüberliegenden Zeile.
+5. Nr. 9, Junij?. Die Monatsangabe links ist überschrieben. Rechts steht der 10. Juni in der Taufspalte, links zusätzlich der 8. Juni.
