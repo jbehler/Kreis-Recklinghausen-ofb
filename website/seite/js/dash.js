@@ -40,7 +40,9 @@ window.dash = (() => {
     const url = QUELLEN[id];
     if (!url) return (zustand[id] = {status: 'error', data: [], message: 'unbekannter Datensatz ' + id});
     zustand[id] = {status: 'loading', data: []};
-    (url.endsWith('.json') ? d3.json(url) : d3.csv(url))
+    const v = document.documentElement.dataset.version;   // von bauen.py gesetzt, gegen alte Daten im Browser-Cache
+    const voll = v ? url + '?v=' + v : url;
+    (url.endsWith('.json') ? d3.json(voll) : d3.csv(voll))
       .then((d) => { zustand[id] = {status: 'ok', data: d, columns: d.columns}; alleNeu(); })
       .catch((e) => { zustand[id] = {status: 'error', data: [], message: String(e)}; alleNeu(); });
     return zustand[id];

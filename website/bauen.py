@@ -429,6 +429,24 @@ def wortwolken(wolke, ziel):
         wc.generate_from_frequencies(haeuf).to_file(str(ziel / f"wolke_{ort.lower()}.png"))
 
 
+def versionieren(ziel):
+    """Hängt an Skripte, CSS und Datendateien einen Versionsstempel (?v=...), damit Browser nach
+    einer Aktualisierung nicht alte, zwischengespeicherte Dateien mit der neuen Seite mischen."""
+    import hashlib
+    h = hashlib.sha256()
+    for f in sorted(ziel.rglob("*")):
+        if f.is_file():
+            h.update(f.relative_to(ziel).as_posix().encode())
+            h.update(f.read_bytes())
+    v = h.hexdigest()[:10]
+    index = ziel / "index.html"
+    s = index.read_text(encoding="utf-8")
+    s = re.sub(r'((?:src|href)="(?:js|css|lib)/[^"?]+)"', rf'\1?v={v}"', s)
+    s = s.replace("<html lang=\"de\">", f"<html lang=\"de\" data-version=\"{v}\">", 1)
+    s = s.replace("fetch('daten/stand.json')", f"fetch('daten/stand.json?v={v}')")
+    index.write_text(s, encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ziel", type=Path, default=WEB / "_site")
@@ -455,6 +473,7 @@ def main():
         familiennetz(daten)
     wortwolken(wolke, bilder)
     (daten / "stand.json").write_text(json.dumps({"erzeugt": date.today().isoformat()}), encoding="utf-8")
+    versionieren(ziel)
     for ort in ORTE:
         print(f"{ort}: {sum(1 for _ in erg[ort])} Ereignisse")
     print(f"fertig -> {ziel}")
