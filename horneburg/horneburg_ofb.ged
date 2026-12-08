@@ -65,11 +65,10 @@
 1 CHR
 2 DATE 7 FEB 1650
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Ernestus Fabritius, Anna Catharina Rhaidt
+2 NOTE Paten: Ernestus Fabritius, Anna Catharina Rheidt
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 3, S. 3: Anno 1650 den 7 Februarij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=3 (ID HOR_KB001_1-003-02)
-1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F00002@
 0 @I00011@ INDI
 1 NAME Vincentius /Fabritius/
@@ -81,7 +80,7 @@
 1 CHR
 2 DATE 10 JUL 1650
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Wilhelmus Schmidt, Margaretha Wulff
+2 NOTE Paten: Wilhelmus Rheidt, Margaretha Wulff
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 3, S. 3: Anno 1650 den 10 July
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=3 (ID HOR_KB001_1-003-03)
@@ -113,7 +112,7 @@
 1 CHR
 2 DATE 17 NOV 1650
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Theodorus Schmidt, Mechtildis Klauerkamp?
+2 NOTE Paten: Theodorus Schenck, Mechtildis Klauerkamp?
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 3, S. 3: Anno 1650 den 17 9bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=3 (ID HOR_KB001_1-003-05)
@@ -140,7 +139,7 @@
 1 SEX F
 1 FAMS @F00017@
 0 @I00022@ INDI
-1 NAME Mechtildis /Schmidt/
+1 NAME Mechtildis /Schenck/
 1 SEX F
 1 CHR
 2 DATE 25 MAR 1651
@@ -149,10 +148,10 @@
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 4, S. 4: Anno 1651 den 25 Martij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=4 (ID HOR_KB001_1-004-01)
-1 NOTE Taufeintrag unsicher: Vater_NN, Pate1
+1 NOTE Taufeintrag unsicher: Pate1
 1 FAMC @F00008@
 0 @I00023@ INDI
-1 NAME Vincent /Schmidt/
+1 NAME Vincent /Schenck/
 1 SEX M
 1 FAMS @F00008@
 0 @I00024@ INDI
@@ -201,7 +200,7 @@
 1 CHR
 2 DATE 4 JUN 1651
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Wilhelmus Schmidt, Elisabeth Schmidt
+2 NOTE Paten: Wilhelmus Rheidt, Elisabeth Schenck
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 4, S. 4: Anno 1651 den 4 Junij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=4 (ID HOR_KB001_1-004-04)
@@ -321,7 +320,7 @@
 1 CHR
 2 DATE 28 JAN 1652
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Diethericus Schmidt, Mechtildis Otto
+2 NOTE Paten: Diethericus Schenck, Mechtildis Otto
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 5, S. 6: Anno 1652 den 28 Januarij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=5 (ID HOR_KB001_1-005-01)
@@ -363,19 +362,19 @@
 1 SEX M
 1 FAMS @F00022@
 0 @I00051@ INDI
-1 NAME Wilhelmus /Schmidt/
+1 NAME Wilhelmus /Schenck/
 1 SEX M
 1 CHR
 2 DATE 18 APR 1652
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Wilhelmus Schmidt, Maria Mechtildis Fabritius
+2 NOTE Paten: Wilhelmus Rheidt, Maria Mechtildis Fabritius
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 5, S. 6: Anno 1652 den 18 Aprilis?
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=5 (ID HOR_KB001_1-005-04)
 1 NOTE Taufeintrag unsicher: Datum
 1 FAMC @F00023@
 0 @I00052@ INDI
-1 NAME Diethericus /Schmidt/
+1 NAME Diethericus /Schenck/
 1 SEX M
 1 FAMS @F00023@
 0 @I00053@ INDI
