@@ -77,6 +77,7 @@ def namensschluessel(n):
     """Grober Lautschlüssel nur für die Auswertung: fasst z. B. Behler/Behlers/Belers,
     Fleitman/Fleitmann, Schulte/Schülte, Wulf/Wulff zusammen. Nicht für die Daten selbst!"""
     s = n.lower().replace("ß", "ss")
+    s = re.sub(r"\b(?:gt|gen|genannt|zugenannt|zugen|modo|alias)\b\.?", " gen ", s)   # Beiname-Zusatz einheitlich
     for a, b in (("ä", "a"), ("ö", "o"), ("ü", "u"), ("ae", "a"), ("oe", "o"), ("ue", "u"), ("ÿ", "y"),
                  ("y", "i"), ("ck", "k"), ("c", "k"), ("th", "t"), ("dt", "t"), ("ph", "f")):
         s = s.replace(a, b)
@@ -404,12 +405,61 @@ def ds_quellen(ziel):
             ["Ort", "Signatur", "Art", "Zeitraum", "Bilder", "Eintraege", "Von", "Bis", "Stand", "Bemerkung", "Link"], zeilen)
 
 
-def familiennetz(ziel):
+NETZ_MIN_PERSONEN = 5   # kleinere getrennte Gruppen stehen nicht in der Auswahlliste (nur über die Suche)
+
+
+def familiennetz(ziel, namen):
     with tempfile.TemporaryDirectory() as tmp:
         r = subprocess.run([sys.executable, str(HOR / "netzwerk.py"), tmp], capture_output=True, text=True)
         if r.returncode:
             sys.exit("netzwerk.py fehlgeschlagen:\n" + r.stderr)
-        shutil.copy(Path(tmp) / "horneburg-familiennetz.json", ziel / "familiennetz.json")
+        daten = json.loads((Path(tmp) / "horneburg-familiennetz.json").read_text(encoding="utf-8"))
+    daten["gruppen"] = netz_gruppen(daten["knoten"], namen)
+    (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def netz_gruppen(knoten, namen):
+    """Benennt die Gruppen des Familiennetzes nach den zwei häufigsten Familiennamen (Schreibvarianten
+    zusammengefasst wie bei den Familiennamen) und dem Zeitraum der Ereignisse ihrer Personen.
+    Knoten: [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe der größten Gruppe, ...]."""
+    personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
+    schreibw = defaultdict(Counter)
+    for p in personen.values():
+        n = name_sauber(p["Familienname"])
+        if n:
+            schreibw[namen.schluessel("Horneburg", n)][n] += 1
+    anzeige = {k: namen.hauptname(k, v) for k, v in schreibw.items()}
+
+    def beschreiben(art, nr, mitglieder):
+        zaehler, jahre, fam = Counter(), [], 0
+        for k in mitglieder:
+            if k[4]:
+                fam += 1
+                continue
+            p = personen.get(k[0])
+            if not p:
+                continue
+            n = name_sauber(p["Familienname"])
+            if n:
+                zaehler[namen.schluessel("Horneburg", n)] += 1
+            for feld in (p["Taufe"], p["Tod"], *p["Heiraten"].split(",")):
+                j = jahr(feld.strip())
+                if j:
+                    jahre.append(j)
+        haeufig = [anzeige[k] for k, _ in sorted(zaehler.items(), key=lambda kv: (-kv[1], anzeige[kv[0]]))[:2]]
+        return {"id": f"{art}{nr}", "art": art, "nr": nr, "namen": haeufig,
+                "von": min(jahre) if jahre else None, "bis": max(jahre) if jahre else None,
+                "personen": len(mitglieder) - fam, "familien": fam}
+
+    teil, komp = defaultdict(list), defaultdict(list)
+    for k in knoten:
+        komp[k[5]].append(k)
+        if k[6]:
+            teil[k[6]].append(k)
+    gruppen = [beschreiben("t", nr, m) for nr, m in teil.items()]
+    gruppen += [beschreiben("g", nr, m) for nr, m in komp.items()
+                if nr == 1 or sum(not k[4] for k in m) >= NETZ_MIN_PERSONEN]
+    return sorted(gruppen, key=lambda g: (g["art"], -g["personen"], g["nr"]))
 
 
 def wortwolken(wolke, ziel):
@@ -470,7 +520,7 @@ def main():
     ds_entscheidungen(daten)
     ds_quellen(daten)
     if not a.ohne_netz:
-        familiennetz(daten)
+        familiennetz(daten, namen)
     wortwolken(wolke, bilder)
     (daten / "stand.json").write_text(json.dumps({"erzeugt": date.today().isoformat()}), encoding="utf-8")
     versionieren(ziel)
