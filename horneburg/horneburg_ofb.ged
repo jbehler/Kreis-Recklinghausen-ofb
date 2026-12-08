@@ -618,18 +618,17 @@
 1 CHR
 2 DATE 4 JAN 1654
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Vincentius Fabritius, Anna Catharina Rhaidt
+2 NOTE Paten: Vincentius Fabritius, Anna Catharina Rheidt
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 6, S. 8: Anno 1654 den 4 Januarij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=6 (ID HOR_KB001_1-006-04)
-1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F00037@
 0 @I00086@ INDI
 1 NAME Wilhelm Barthold /Rive/
 1 SEX M
 1 FAMS @F00037@
 0 @I00087@ INDI
-1 NAME Elisabeth /Schmidt/
+1 NAME Elisabeth /Schenck/
 1 SEX F
 1 CHR
 2 DATE 15 FEB 1654
@@ -641,7 +640,7 @@
 1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F00038@
 0 @I00088@ INDI
-1 NAME Diedrich /Schmidt/
+1 NAME Diedrich /Schenck/
 1 SEX M
 1 FAMS @F00038@
 0 @I00089@ INDI
@@ -774,7 +773,7 @@
 1 SEX F
 1 FAMS @F00048@
 0 @I00112@ INDI
-1 NAME Joannes /Schmidt/
+1 NAME Joannes /Schenck/
 1 SEX M
 1 CHR
 2 DATE 10 JAN 1655
@@ -786,7 +785,7 @@
 1 NOTE Taufeintrag unsicher: Paten
 1 FAMC @F00049@
 0 @I00113@ INDI
-1 NAME Johann /Schmidt/
+1 NAME Johann /Schenck/
 1 SEX M
 1 FAMS @F00049@
 0 @I00114@ INDI
@@ -936,7 +935,7 @@
 1 CHR
 2 DATE 14 NOV 1655
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Sibilla Otto, Vincentius Schmidt
+2 NOTE Paten: Sibilla Otto, Vincentius Schenck
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 7, S. 10: A° 1655 den 14 9bris?
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=7 (ID HOR_KB001_1-007-06)
@@ -1054,7 +1053,7 @@
 1 CHR
 2 DATE 22 FEB 1656
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Theodorus Middeldorp, Anna Schmidt
+2 NOTE Paten: Theodorus Middeldorp, Anna Schenck
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 7, S. 11: Anno 1656 den 22 Febru:
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=7 (ID HOR_KB001_1-007-10)
@@ -1525,7 +1524,7 @@
 1 CHR
 2 DATE 20 JAN 1658
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Engell Klauerkamp, Diedrich Schmidt
+2 NOTE Paten: Engell Klauerkamp, Diedrich Schenck
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 10, S. 16: Anno 1658 den 20 Januarij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=10 (ID HOR_KB001_1-010-01)
