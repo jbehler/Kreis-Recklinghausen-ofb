@@ -21,17 +21,19 @@ Lies diese Datei vollständig, bevor du etwas änderst.
 - Zuordnung alte → neue IDs: `id_umstellung_2026-12.csv`.
 - `horneburg/taufen.csv` wird direkt gepflegt; `erfassung2csv.py` nicht mehr ohne Not ausführen (überschreibt Lesungskorrekturen, deshalb nur mit `--erzwingen`).
 
-## Lizenzen der Quellen
-- Matricula (Bistumsarchiv Münster): Bilder **CC BY-NC-ND** – Bilder nicht ins Repository, nur Links.
-- Landesarchiv NRW / DFG-Viewer: **CC BY-SA 4.0**.
-- Deutsches Zeitungsportal (DDB): Hinweis „Powered by Deutsche Digitale Bibliothek“, Lizenz je Ausgabe prüfen.
+## Lizenzen
+Eigene Arbeit des Projekts: **CC0 1.0** (`LICENSE`, Ausnahmen im `README.md`). Nichts Fremdes einchecken, das nicht frei ist.
+- Matricula (Bistumsarchiv Münster): Bilder **CC BY-NC-ND** – Bilder nicht ins Repository, nur Links. Daten nur nach Personenstands- und Datenschutzrecht; Veröffentlichungen dem Bistumsarchiv mitteilen (Link genügt).
+- Landesarchiv NRW / DFG-Viewer: Digitalisate **CC BY-SA 4.0**, Erschließungsinformationen CC0. Zitierform „Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 9/13 Nr. …“ (kurz „LAV NRW OWL, P 9/13 …“), im Internet mit beständigem Verweis.
+- Deutsches Zeitungsportal (DDB): Hinweis „Powered by Deutsche Digitale Bibliothek“, Lizenz je Ausgabe prüfen; OCR-Auszüge sind von CC0 ausgenommen.
+- WikiTree: nur IDs und Links einchecken, keine Profilangaben (Name, Daten, Orte) – WikiTree erlaubt Kopien nur für die eigene Forschung. `wikitree.py` schreibt sie in die lokale `horneburg/wikitree_treffer_wt.csv`.
 Scans werden deshalb **nicht** eingecheckt; sie lassen sich mit den Download-Skripten neu laden (die `index.csv` je Buch enthält alle Bild-URLs).
 
 ## Aufbau
 ```
 horneburg/                 OFB Horneburg (St. Maria Magdalena) – vollständig erfasst
   taufen.csv, heiraten.csv, sterbefaelle.csv     Kirchenbücher (Matricula), eine Zeile je Eintrag
-  standesamt_heiraten.csv, standesamt_sterbefaelle.csv   Standesamt Waltrop (LAV NRW P 9/13), nur Horneburg
+  standesamt_heiraten.csv, standesamt_sterbefaelle.csv   Standesamt Waltrop (LAV NRW OWL, P 9/13), nur Horneburg
   verknuepfungen_manuell.csv   Jörgs Entscheidungen (J/N/VERBOTEN) mit Begründung  ← wichtigste Handarbeit
   verknuepfungen_auto.csv, verknuepfung_vorschlaege.csv   erzeugt von ofb_link.py
   ofb_personen.csv, ofb_familien.csv, horneburg_ofb.ged   Ergebnis (erzeugt)

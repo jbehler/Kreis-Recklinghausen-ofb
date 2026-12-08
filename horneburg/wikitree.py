@@ -3,6 +3,10 @@
 
   python wikitree.py suchen        personen.csv -> wikitree_treffer.csv (öffentliche WikiTree-API)
      -> in LibreOffice Spalte "Entscheidung": J = diese WikiTree-ID ist dieselbe Person
+     Die Profilangaben von WikiTree (Name, Geburt, Geburtsort, Tod) stehen nur in der lokalen
+     Datei wikitree_treffer_wt.csv (nicht eingecheckt): Die WikiTree-Bedingungen (§ 6) erlauben
+     Kopien nur für die eigene Forschung, nicht die Veröffentlichung. Eingecheckt werden nur
+     unsere Angaben, die WikiTree-ID und der Link.
   python wikitree.py uebernehmen   bestätigte IDs -> Spalte WikiTree_ID in personen.csv
   python wikitree.py profiltexte   Personen ohne WikiTree_ID -> wikitree_neue_profile.txt
 
@@ -19,10 +23,11 @@ from ofb import lesen, schreiben, P, PERSONEN, VORKOMMEN, TAUFEN, vorname_norm, 
 API = "https://api.wikitree.com/api.php"
 APP_ID = "OFB_Horneburg"
 TREFFER = P("wikitree_treffer.csv")
+TREFFER_WT = P("wikitree_treffer_wt.csv")  # nur lokal (.gitignore), siehe oben
 NEU = P("wikitree_neue_profile.txt")
 FELDER = "Id,Name,FirstName,MiddleName,LastNameAtBirth,BirthDate,BirthLocation,DeathDate,DeathLocation,Father,Mother"
-T_FELDER = ["Entscheidung", "PID", "Name_OFB", "Jahr_OFB", "WikiTree_ID", "Name_WT", "Geburt_WT",
-            "Geburtsort_WT", "Tod_WT", "Link_WT"]
+T_FELDER = ["Entscheidung", "PID", "Name_OFB", "Jahr_OFB", "WikiTree_ID", "Link_WT"]
+WT_FELDER = ["PID", "WikiTree_ID", "Name_WT", "Geburt_WT", "Geburtsort_WT", "Tod_WT", "Link_WT"]
 
 def api(params):
     params = dict(params, appId=APP_ID, format="json")
@@ -76,13 +81,16 @@ def cmd_suchen():
         alt_rows = lesen(TREFFER)
         neu_pids = {z["PID"] for z in out}
         out = [z for z in alt_rows if z["PID"] not in neu_pids] + out
-        felder = list(alt_rows[0].keys()) if alt_rows else T_FELDER
+        felder = [f for f in alt_rows[0].keys() if f not in WT_FELDER[2:6]] if alt_rows else T_FELDER
         for f in T_FELDER:
             if f not in felder: felder.append(f)
         schreiben(TREFFER, out, felder)
+        if os.path.exists(TREFFER_WT):
+            out = [z for z in lesen(TREFFER_WT) if z["PID"] not in neu_pids] + out
     else:
         schreiben(TREFFER, out, T_FELDER)
-    print(f"-> {TREFFER}")
+    schreiben(TREFFER_WT, out, WT_FELDER)
+    print(f"-> {TREFFER} (WikiTree-Angaben nur lokal: {TREFFER_WT})")
 
 def cmd_uebernehmen():
     ids = {z["PID"]: z["WikiTree_ID"] for z in lesen(TREFFER) if z["Entscheidung"].strip().upper() == "J"}
