@@ -3757,11 +3757,11 @@
 1 CHR
 2 DATE 9 MAR 1666
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Gertrud Schwingeler?, Joannes Rhaidt?
+2 NOTE Paten: Gertrud Schwingeler?, Joannes Rheidt
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 22, S. 40: Anno 1666 den 9. Marty
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=22 (ID HOR_KB001_1-022-02)
-1 NOTE Taufeintrag unsicher: Vater_NN, Pate1, Pate2
+1 NOTE Taufeintrag unsicher: Vater_NN, Pate1
 1 FAMC @F00217@
 0 @I00509@ INDI
 1 NAME Henrich /Bidder/
@@ -3773,7 +3773,7 @@
 1 CHR
 2 DATE 4 APR 1666
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Wilhelmus Dis?merchen?, Engell Schaucke?
+2 NOTE Paten: Wilhelmus Dis?merchen?, Engell Schencke?
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 22, S. 40: Anno 1666 den 4 Aprilis
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=22 (ID HOR_KB001_1-022-03)
@@ -3821,11 +3821,10 @@
 1 CHR
 2 DATE 12 MAY 1666
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Joannes Rhaidt?, Anna Catharina Klauerkamps
+2 NOTE Paten: Joannes Rheidt, Anna Catharina Klauerkamps
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 22, S. 41: Anno 1666 den 12 May
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=22 (ID HOR_KB001_1-022-06)
-1 NOTE Taufeintrag unsicher: Pate1
 1 FAMC @F00221@
 0 @I00517@ INDI
 1 NAME Everhart /Duxall/
@@ -3901,7 +3900,7 @@
 1 CHR
 2 DATE 10 OCT 1666
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Joannes Rhaidt?, Agnes Overbeck
+2 NOTE Paten: Joannes Rheidt, Agnes Overbeck
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 23, S. 42: Ao 1666 den 10 8bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=23 (ID HOR_KB001_1-023-01)
@@ -4090,19 +4089,19 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_3/?pg=6 (ID HOR_KB001_3-006-07)
 1 NOTE Sterbeeintrag: Tochter
 0 @I00553@ INDI
-1 NAME Gertrudis /Schmidt/
+1 NAME Gertrudis /Rheidt/
 1 SEX F
 1 CHR
 2 DATE 27 MAY 1667
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Gertrudt Hobbelings?, Franciscus Raidt?
+2 NOTE Paten: Gertrudt Hobbelings?, Franciscus Rheidt
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 24, S. 44: Anno [1667] den 27 May
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=24 (ID HOR_KB001_1-024-01)
-1 NOTE Taufeintrag unsicher: Pate1, Pate2
+1 NOTE Taufeintrag unsicher: Pate1
 1 FAMC @F00237@
 0 @I00554@ INDI
-1 NAME  /Schmidt/
+1 NAME  /Rheidt/
 1 SEX M
 1 FAMS @F00237@
 0 @I00555@ INDI
@@ -4202,7 +4201,7 @@
 1 SEX M
 1 FAMS @F00242@
 0 @I00568@ INDI
-1 NAME Eva /Schmit/
+1 NAME Eva /Deyte/
 1 SEX F
 1 CHR
 2 DATE 23 OCT 1667
@@ -4214,7 +4213,7 @@
 1 NOTE Taufeintrag unsicher: Vater_NN
 1 FAMC @F00243@
 0 @I00569@ INDI
-1 NAME Joannes /Schmit/
+1 NAME Joannes /Deyte/
 1 SEX M
 1 FAMS @F00243@
 0 @I00570@ INDI
@@ -4255,11 +4254,11 @@
 1 CHR
 2 DATE 27 NOV 1667
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Franciscus Schmidt?, Maria Barbara Strangh?
+2 NOTE Paten: Franciscus Rheidt, Maria Barbara Strangh?
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 24, S. 45: Anno 1667 den 27 9bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=24 (ID HOR_KB001_1-024-09)
-1 NOTE Taufeintrag unsicher: Vater_VN, Pate1, Pate2
+1 NOTE Taufeintrag unsicher: Vater_VN, Pate2
 1 FAMC @F00245@
 0 @I00576@ INDI
 1 NAME Henrich /Moller/
@@ -4437,19 +4436,19 @@
 3 PAGE KB001_3, Bild 6, S. 149: Anno 1668 den 29 Augusti ist Anna Catharina Möllers gestorben und alhie begraben
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_3/?pg=6 (ID HOR_KB001_3-006-13)
 0 @I00601@ INDI
-1 NAME Joannes Wilhelmus /Schmidt/
+1 NAME Joannes Wilhelmus /Rheidt/
 1 SEX M
 1 CHR
 2 DATE 2 SEP 1668
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: D. Wilhelmus Schmidt, Gertrudis Hebbeling? Wittib Fabritij
+2 NOTE Paten: Wilhelmus Rheidt, Gertrudis Hebbeling? Wittib Fabritij
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 25, S. 47: Anno 1668 den 2 Septembris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=25 (ID HOR_KB001_1-025-06)
 1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F00256@
 0 @I00602@ INDI
-1 NAME Joannes /Schmidt/
+1 NAME Joannes /Rheidt/
 1 SEX M
 1 FAMS @F00256@
 0 @I00603@ INDI
@@ -4487,7 +4486,7 @@
 1 CHR
 2 DATE 11 NOV 1668
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Vincent ?, Anna Catharina Schmidts
+2 NOTE Paten: Vincent ?, Anna Catharina Rheidt
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 25, S. 47: Anno 1668 den 11 Novembris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=25 (ID HOR_KB001_1-025-07)
