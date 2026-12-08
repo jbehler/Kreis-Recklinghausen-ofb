@@ -544,7 +544,6 @@
 ;Taufe->Heirat;HOR_KB001_1-018-07;HOR_KB001_2-003-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB001_1-021-02;HOR_KB001_2-004-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB001_1-028-05;HOR_KB001_2-004-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
-;Taufe->Heirat;HOR_KB001_1-028-06;HOR_KB001_2-008-08;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB001_1-040-08;HOR_KB001_2-012-12;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB001_1-041-08;HOR_KB001_2-012-12;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB001_1-048-09;HOR_KB001_2-015-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -2405,6 +2404,7 @@
 ;Tod->Person;HOR_KB001_3-014-25;T:HOR_KB001_1-046-11:K;"Taufe 1698, Geburtsjahr lt. Alter ≈1694; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 7 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-015-01;T:HOR_KB001_1-047-08:K;"Taufe 1699, Geburtsjahr lt. Alter ≈1696; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 43 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-015-03;T:HOR_KB001_1-047-05:K;"Taufe 1699, Geburtsjahr lt. Alter ≈1696; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 236 Tage vor dem Tod"
+;Tod->Person;HOR_KB001_3-015-07;T:HOR_KB001_1-028-06:M;Ehefrau von Herman Mollers
 ;Tod->Person;HOR_KB001_3-015-18;H:HOR_KB001_2-012-07:F;Ehefrau von Wilhelmus Schomaker
 ;Tod->Person;HOR_KB001_3-015-19;T:HOR_KB001_1-049-09:K;"Taufe 1703, Geburtsjahr lt. Alter ≈1700; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 264 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-016-02;T:HOR_KB001_1-051-09:K;"Taufe 1705, Geburtsjahr lt. Alter ≈1702; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 13 Tage vor dem Tod"
