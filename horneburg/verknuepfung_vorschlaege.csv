@@ -310,7 +310,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Heirat->Taufe;HOR_KB001_2-016-01:F;HOR_KB001_1-009-01;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB001_2-016-02:F;HOR_KB001_1-038-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
 ;Heirat->Taufe;HOR_KB001_2-016-02:F;HOR_KB001_1-036-11;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;HOR_KB001_2-016-04:F;HOR_KB001_1-012-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB001_2-016-06:F;HOR_KB001_1-040-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB001_2-016-07:B;HOR_KB001_1-017-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB001_2-016-07:B;HOR_KB001_1-028-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"

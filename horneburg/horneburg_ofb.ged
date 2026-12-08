@@ -220,7 +220,7 @@
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 4, S. 4: Anno 1651 den 3. 7bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=4 (ID HOR_KB001_1-004-05)
-1 NOTE Taufeintrag unsicher: Vater_NN, alle Paten
+1 NOTE Taufeintrag unsicher: Pate1, Pate2
 1 FAMC @F00012@
 0 @I00032@ INDI
 1 NAME Joannes /Sontag/
@@ -845,7 +845,6 @@
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 7, S. 10: Anno 1655 den 14 Aprilis
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=7 (ID HOR_KB001_1-007-01)
-1 NOTE Taufeintrag unsicher: Vater_NN
 1 FAMC @F00053@
 0 @I00121@ INDI
 1 NAME Johann /Sontag/
@@ -2015,7 +2014,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_3/?pg=3 (ID HOR_KB001_3-003-13)
 1 NOTE Sterbeeintrag: junger gesell (ledig)
 0 @I00276@ INDI
-1 NAME Maria Sibilla //
+1 NAME Maria Sibilla /Sontag/
 1 SEX F
 1 CHR
 2 DATE 3 AUG 1659
@@ -2024,10 +2023,10 @@
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 12, S. 20: Anno 1659 den 3 Augusti
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=12 (ID HOR_KB001_1-012-05)
-1 NOTE Taufeintrag unsicher: Vater_NN, Pate1
+1 NOTE Taufeintrag unsicher: Pate1
 1 FAMC @F00125@
 0 @I00277@ INDI
-1 NAME Joannes //
+1 NAME Joannes /Sontag/
 1 SEX M
 1 FAMS @F00125@
 0 @I00278@ INDI
@@ -2133,7 +2132,7 @@
 1 CHR
 2 DATE 8 DEC 1659
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Herman Lackhoven?, Anna Schmedes? zu Waltrop?
+2 NOTE Paten: Herman Lackhoven?, Anna Schmedes? zu Waltrop
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 13, S. 22: Anno 1659 den 8 decembris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=13 (ID HOR_KB001_1-013-01)
@@ -2203,7 +2202,7 @@
 1 CHR
 2 DATE 15 FEB 1660
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Margaretha Huxolle?, Amandt Schmedes? zu Waltrop?
+2 NOTE Paten: Margaretha Huxolle?, Amandt Schmedes? zu Waltrop
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 13, S. 22: Anno 1660 den 15 Februarij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=13 (ID HOR_KB001_1-013-04)
@@ -2445,7 +2444,7 @@
 1 DEAT
 2 DATE 1 NOV 1660
 2 SOUR @S2@
-3 PAGE KB001_3, Bild 4, S. 144: Anno 1660 den 1 9bris ist Johan Sontag? burgermeister gestorben und alhie begraben
+3 PAGE KB001_3, Bild 4, S. 144: Anno 1660 den 1 9bris ist Johan Sontag burgermeister gestorben und alhie begraben
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_3/?pg=4 (ID HOR_KB001_3-004-09)
 1 NOTE Sterbeeintrag: Bürgermeister (Horneburg)
 0 @I00331@ INDI
