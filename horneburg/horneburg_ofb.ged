@@ -1766,19 +1766,19 @@
 1 SEX M
 1 FAMS @F00108@
 0 @I00243@ INDI
-1 NAME Wilhelmus /Schmidt/
+1 NAME Wilhelmus /Schenck/
 1 SEX M
 1 CHR
 2 DATE 3 NOV 1658
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Wilhelmus Rhaidt?, Agatha Heyers?
+2 NOTE Paten: Wilhelmus Rheidt, Agatha Heyers?
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 11, S. 18: Anno 1658 den 3 9bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=11 (ID HOR_KB001_1-011-02)
-1 NOTE Taufeintrag unsicher: Vater_NN, Pate1, Pate2
+1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F00109@
 0 @I00244@ INDI
-1 NAME Vincentius /Schmidt/
+1 NAME Vincentius /Schenck/
 1 SEX M
 1 FAMS @F00109@
 0 @I00245@ INDI
@@ -1787,11 +1787,11 @@
 1 CHR
 2 DATE 10 NOV 1658
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Anna Catharina Rhaidts?, Ludovicus Schreiber
+2 NOTE Paten: Anna Catharina Rheidt, Ludovicus Schreiber
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 11, S. 18: Anno 1658 den 10 9bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=11 (ID HOR_KB001_1-011-03)
-1 NOTE Taufeintrag unsicher: Vater_NN, Pate1
+1 NOTE Taufeintrag unsicher: Vater_NN
 1 DEAT
 2 DATE 27 JAN 1659
 2 SOUR @S2@
@@ -1825,11 +1825,11 @@
 1 CHR
 2 DATE 15 DEC 1658
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Anna Catharina Rhaidts?, Vincentius Klauerkamp
+2 NOTE Paten: Anna Catharina Rheidt, Vincentius Klauerkamp
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 11, S. 18: Anno 1658 den 15 Xbris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=11 (ID HOR_KB001_1-011-05)
-1 NOTE Taufeintrag unsicher: Vater_NN, Pate1
+1 NOTE Taufeintrag unsicher: Vater_NN
 1 FAMC @F00112@
 0 @I00250@ INDI
 1 NAME Johan /Brackhauß/
@@ -2020,11 +2020,11 @@
 1 CHR
 2 DATE 3 AUG 1659
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Sibilla Plangh?, Wilhelmus Rhaidt?
+2 NOTE Paten: Sibilla Plangh?, Wilhelmus Rheidt
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 12, S. 20: Anno 1659 den 3 Augusti
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=12 (ID HOR_KB001_1-012-05)
-1 NOTE Taufeintrag unsicher: Vater_NN, Pate1, Pate2
+1 NOTE Taufeintrag unsicher: Vater_NN, Pate1
 1 FAMC @F00125@
 0 @I00277@ INDI
 1 NAME Joannes //
