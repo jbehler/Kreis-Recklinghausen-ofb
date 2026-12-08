@@ -2535,11 +2535,10 @@
 1 CHR
 2 DATE 4 APR 1661
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Diederich Schmidt?, Anna Schmidt?
+2 NOTE Paten: Diederich Schenck, Anna Schenck
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 14, S. 25: Anno 1661 den 4 Aprilis
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=14 (ID HOR_KB001_1-014-09)
-1 NOTE Taufeintrag unsicher: Pate1, Pate2
 1 FAMC @F00156@
 0 @I00344@ INDI
 1 NAME Christopher /Westkamp/
@@ -2793,7 +2792,7 @@
 1 CHR
 2 DATE 26 MAR 1662
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Wilhelmus Otto, Anna Schmidt
+2 NOTE Paten: Wilhelmus Otto, Anna Schenck
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 16, S. 28: Anno 1662 den 26 Martij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=16 (ID HOR_KB001_1-016-04)
@@ -2890,11 +2889,11 @@
 1 CHR
 2 DATE 4 JUL 1662
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Anna Catharina Rhaidt?, Johan Schulte zu Hupperts?
+2 NOTE Paten: Anna Catharina Rheidt, Johan Schulte zu Hupperts?
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 16, S. 29: Anno 1662 den 4 Julij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=16 (ID HOR_KB001_1-016-07)
-1 NOTE Taufeintrag unsicher: Vater_NN, Mutter_NN, Pate1, Pate2
+1 NOTE Taufeintrag unsicher: Vater_NN, Mutter_NN, Pate2
 1 FAMC @F00172@
 0 @I00392@ INDI
 1 NAME Joachim /Lotte/
@@ -3617,10 +3616,11 @@
 1 CHR
 2 DATE 23 AUG 1665
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Engell Schmit, Georgen Heydtfeldt
+2 NOTE Paten: Engell Schmit?, Georgen Heydtfeldt
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 21, S. 38: Anno 1665 den 23 Augusti
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=21 (ID HOR_KB001_1-021-03)
+1 NOTE Taufeintrag unsicher: Pate1
 1 DEAT
 2 DATE 2 JUN 1749
 2 CAUS apoplexia tacta (Schlaganfall)
