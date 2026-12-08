@@ -43,7 +43,7 @@ Stichprobe von Claude: Bilder 1, 3, 50 und 102. Alles Weitere ist ungeprüft und
   in die sonstiges-Datei und dann geht es weiter.
 
 ## Ausgabeformat
-Wie Datteln und Waltrop (Pipe-getrennt, 18 Felder):
+Wie Datteln und Waltrop (Pipe-getrennt, 18 Felder), kein `|` im Feldtext; in `querverweise.csv` kein Semikolon im Text, Prüfung `python3 pruefe_querverweise.py`):
 ID|Bild|KB_Seite|Datum_Quelle|Datum_ISO|Kind|Geschl|Vater_VN|Vater_NN|Vater_Ort_Hof|Mutter_VN|Mutter_NN|Pate1|Pate2|Pate3|Unsicher|Bemerkung|Ausschnitt
 - ID = AHS_<SIG>-<Bild dreistellig>-<laufende Nr. zweistellig im Bild>, z. B. AHS_KB015-003-01 (Ortskürzel AHS_).
 - Felder und Bemerkung wie in Datteln und Waltrop: Datum_Quelle = Taufdatum wie geschrieben, Datum_ISO = Taufdatum.

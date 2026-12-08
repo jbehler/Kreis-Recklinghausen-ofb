@@ -18,7 +18,7 @@ Grundlage ist die Datteln-Anleitung (datteln/agenten/ANLEITUNG_TAB.md): Ausschni
 - Im ersten Paket stehen unter anderem `Waltrop`, `Holthausen`, `Oberwiese`, `Leveringhausen`, `Lippe`, `Brockenscheid` und `Elmenhorst` (teils mit `Bezirk Lünen`). Die jeweiligen Schreibweisen und Herkunftszusätze aus der Quelle übernehmen. [Matricula, Bild 2](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=2) · [Bild 5](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=5)
 
 ## Ausgabeformat
-Wie Datteln (Pipe-getrennt, 18 Felder):
+Wie Datteln (Pipe-getrennt, 18 Felder), kein `|` im Feldtext; in `querverweise.csv` kein Semikolon im Text, Prüfung `python3 pruefe_querverweise.py`):
 ID|Bild|KB_Seite|Datum_Quelle|Datum_ISO|Kind|Geschl|Vater_VN|Vater_NN|Vater_Ort_Hof|Mutter_VN|Mutter_NN|Pate1|Pate2|Pate3|Unsicher|Bemerkung|Ausschnitt
 - ID = WAL_<SIG>-<Bild dreistellig>-<laufende Nr. zweistellig im Bild>, z. B. WAL_KB022_1-062-11 (Ortskürzel WAL_, festgelegt von Jörg 12/2026; Datteln DAT_, Horneburg HOR_).
 - Datei: waltrop/agenten/<SIG>_<von>-<bis>.txt und …_sonstiges.txt; nach jedem Bild „<SIG> <Bild> fertig“ an waltrop/agenten/fortschritt.txt anhängen.

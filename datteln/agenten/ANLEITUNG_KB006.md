@@ -31,4 +31,5 @@ Nach jedem Bild „KB006 <Bild> fertig“ in fortschritt.txt.
 ## Suchauftrag (Dez. 2026)
 Gesucht wird die Taufe von **Bernardus Henricus Peler/Pelers/Beler/Behler** (⚭ Horneburg 24.4.1736 [[HOR_KB002_2-009-07]], Dimissoriale
 des Bräutigams), auch Pähler/Böhler/Peeler, sowie Taufen mit Paten **im Hove / Meyer(sche) zu Meckinghoven**. Fundstellen zusätzlich in
-`querverweise.csv` eintragen (Status „vorschlag“, Entscheidung Jörg).
+`querverweise.csv` eintragen (Status „vorschlag“, Entscheidung Jörg). Dort kein Semikolon im Text (Trennzeichen), danach
+`python3 pruefe_querverweise.py`. In den Transkriptionsdateien kein `|` im Feldtext.

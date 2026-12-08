@@ -21,6 +21,7 @@ Schreibweise quellengetreu, Vornamen nicht normalisieren.
 NIE raten. Unsicheres mit „?“ direkt am Wort markieren (Schmidt?), ganz Unleserliches als „?“; die betroffenen Felder in Spalte Unsicher nennen.
 
 ## Ausgabeformat (Pipe-getrennt, eine Zeile pro Taufe, UTF-8)
+**Kein senkrechter Strich `|` im Feldtext** der Transkriptionsdateien (Trennzeichen): stattdessen `/` oder Komma.
 ID|Bild|KB_Seite|Datum_Quelle|Datum_ISO|Kind|Geschl|Vater_VN|Vater_NN|Vater_Ort_Hof|Mutter_VN|Mutter_NN|Pate1|Pate2|Pate3|Unsicher|Bemerkung|Ausschnitt
 - ID = DAT_<SIG>-<Bild dreistellig>-<laufende Nr. zweistellig im Bild>, z. B. DAT_KB028-005-01
 - KB_Seite: gedruckte/geschriebene Seitenzahl oben links (linke Seite), z. B. 5
