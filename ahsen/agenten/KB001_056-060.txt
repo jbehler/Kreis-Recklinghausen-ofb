@@ -1,0 +1,35 @@
+AHS_KB001-056-01|056|100|1754 26ta Julij|1754-07-26|Joannes Casparus|m|Joannes|Santem||Angela|Schneider|Joes Bernardus Stichoff?|Gertrudis Schneiders||Pate1|getauft von R. D. Tremblau hujate Vicario|0.01 0.02 0.52 0.34
+AHS_KB001-056-02|056|100|1754 29na Julij|1754-07-29|Maria Elisabetha|w|Joes Henricus|Davids||Gertrudis|Queckstertz vulgo Stachels?|Maria Elisabetha Höveners|||Mutter_NN||0.01 0.34 0.52 0.55
+AHS_KB001-056-03|056|100|1754 5ta Septembris|1754-09-05|Joes Henricus|m|Joannes|Mockinghoff||Anna Maria|Sedelers|Joannes Henricus König ex Ahsen|Anna Maria Webers||||0.01 0.55 0.52 0.77
+AHS_KB001-056-04|056|100|1754 22da 7bris|1754-09-22|Maria Agnes|w|Theod.|Breuckman||Elisabetha|Suling|Theodorus Cruse|Maria Agnes Möhlman||||0.01 0.77 0.52 0.96
+AHS_KB001-056-05|056|101|1754 16ta 9bris|1754-11-16|Catharina Elisabetha|w|Gerardus|Schulte nunc Drüinck||Anna Catharina|Drüincks|Josephus Schulte|Catharina Elisabetha Drüincks||||0.48 0.02 0.99 0.32
+AHS_KB001-056-06|056|101|1754 8va Xbris|1754-12-08|Anna Sybilla|w|Joannes Henricus|Schrein?||Anna Maria|Schulte|Theodorus Wilhelmus Middelman|Anna Sybilla Schulte ex Eversum||Vater_NN||0.48 0.32 0.99 0.56
+AHS_KB001-056-07|056|101|1755 12ma Januar.|1755-01-12|Anna Maria Agnes|w|Joes Henricus|Schlüter||Anna Catharina|Cruse|Theodorus Cruse|Anna Maria Klempts nata Tögemans||||0.48 0.56 0.99 0.80
+AHS_KB001-056-08|056|101|1755 21ma Januar.|1755-01-21|Maria Catharina|w|Gerardus|Gödde||Anna Angela|Bussmans|Joes Conradus Gödde|Maria Catharina Bussmans||||0.48 0.80 0.99 0.96
+AHS_KB001-057-01|057|102|1755 4ta Febr.|1755-02-04|Joannes Henricus|m|Joannes Hermannus|Rübing||Elisabetha|Schneiders|Joannes Henricus Heuer ex Halteren|Maria Catharina Sandmans||||0.01 0.02 0.52 0.35
+AHS_KB001-057-02|057|102|1755 21ma Febr.|1755-02-21|Joannes Henricus|m|Ferdinandus|Haaß||Maria Catharina|Asbeck|Joes Henricus Klempt|Maria Gertrudis Asbeck||||0.01 0.35 0.52 0.57
+AHS_KB001-057-03|057|102|1755 19na Martij|1755-03-19|Maria Elisabeth|w|Joes Henricus|Streuel||Elisabetha|Webers|Casparus Breuckman|Maria Catharina Breuckman pro Maria Elisabetha Streuels?||Pate2||0.01 0.57 0.52 0.88
+AHS_KB001-057-04|057|102|1755 10ma April.|1755-04-10|Franciscus Theodorus|m|Theodorus|Hölscher||Anna|Hauffschmidt|Franciscus Becker|Elisabetha Möhlmans||||0.01 0.88 0.52 0.98
+AHS_KB001-057-05|057|103|1755 11ma Maij|1755-05-11|Maria Agnes|w|Joes Christophorus|Klempt||Anna Maria|Tögemans|Jodocus Schulte nunc Tögeman|Maria Agnes Wortman condicta Klempt||||0.48 0.13 0.99 0.42
+AHS_KB001-057-06|057|103|1755 28va Junij|1755-06-28|Joannes Antonius|m|Franciscus|Becker||Elisabetha|Drees|Joannes Melchior Honacker|Anna Angela Bussmans condicta Gödde||||0.48 0.42 0.99 0.68
+AHS_KB001-057-07|057|103|1755 8va Augusti|1755-08-08|Joes Henricus|m|Theodorus Wilhelmus|König||Elisabetha|Cruse|Joes Henricus König vulgo Dux|Anna Catharina Cruse ex Ahsen||||0.48 0.68 0.99 0.96
+AHS_KB001-058-01|058|104|1755 19na Augusti|1755-08-19|Maria Catharina|w|Joes|Kalfhus||Anna Maria|Immekamp|Henricus Schlüter|Maria Catharina Immekamp ex Parochia Dattl.||||0.01 0.02 0.52 0.29
+AHS_KB001-058-02|058|104|1755 1ma Septembris|1755-09-01|Joanna Catharina|w|Wilhelmus|Niehaus||Catharina|Melsing|Henricus Pill vulgo Befes|Joanna Catharina Rive condicta Tremblau|||getauft von R. P. Levino Fuss Ord. Strict. Observantiae|0.01 0.29 0.52 0.64
+AHS_KB001-058-03|058|104|1755 11a 8bris|1755-10-11|Anna Sybilla|w|Christophorus|Wulffrath||Anna Catharina|Cruse|Joes Bernardus Klempt|Anna Sybilla Schulte|||getauft von R. P. Levino Fuss Ord. Strict. Observantiae|0.01 0.64 0.52 0.95
+AHS_KB001-058-04|058|105|1755 11ma 9bris|1755-11-11|Anna Elisabeth|w|Lucas|Bredeck||Anna Catharina|Webers|Joes Hermannus Bredeck|Anna Elisabetha Drüincks||||0.48 0.02 0.99 0.28
+AHS_KB001-058-05|058|105|1755 27ta 9bris|1755-11-27|Christophorus Hermannus|m|Christophorus|Welphoff||Anna Maria|Puppendahls|Joes Hermannus Hövener condictus Puppendahl|Anna Maria Stricker vidua Welphoff||||0.48 0.28 0.99 0.55
+AHS_KB001-058-06|058|105|1755 31ma Xbris|1755-12-31|Bernardus|m|Conradus|Breuckman||Anna Maria|Schulte|Bernardus Prenger|Maria Catharina Breuckmans||||0.48 0.78 0.99 0.96
+AHS_KB001-059-01|059|106|1756 8va Januar.|1756-01-08|Jodocus Edmundus|m|Stephanus|Stevermuer||Agnes|Imekamp|Jodocus Edmundus Tremblau|Maria Agnes Klempt||||0.01 0.02 0.52 0.26
+AHS_KB001-059-02|059|106|1756 8va Febr.|1756-02-08|Wilhelmus Nicolaus|m|Joes Wilhelmus|Henckholt||Anna Gertrudis|Guen?|Nicolaus Henckholt|Gertrudis Cruse||Mutter_NN||0.01 0.26 0.52 0.47
+AHS_KB001-059-03|059|106|1756 12ma Febr.|1756-02-12|Joes Bernardus Antonius|m|Joes Henricus|König||Anna Elisabetha|Sulinck|Joannes Henricus Klempt (pro filio suo Joe Bernardo Antonio Klempt)|Anna Margaretha Küpers ex Dattelen||||0.01 0.74 0.52 0.98
+AHS_KB001-059-04|059|107|1756 19na Febr.|1756-02-19|Anna Margaretha Francisca|w|Franciscus Lotharius|Schoenman|hujatis custos|Anna Catharina|Nagelschmidt|Franciscus Greveler ex Flasheimb|Anna Margaretha Küpers ex Dattelen||||0.48 0.14 0.99 0.50
+AHS_KB001-059-05|059|107|1756 6ta Martij|1756-03-06|Gerardus Henricus|m|Joannes Theodorus|Schlüter||Sybilla|Stevens|Gerardus Henricus Pill|Anna Maria Schulte||||0.48 0.50 0.99 0.69
+AHS_KB001-059-06|059|107|1756 18va Martij|1756-03-18|Joes Henricus|m|Georgius|Fogman nunc Schlüter||Elisabetha|Böhmers|Joes Henricus Schlüter|Anna Mechtildis Fogmans ex Parochia Dattel.||||0.48 0.69 0.99 0.96
+AHS_KB001-060-01|060|108|1756 30 Martij|1756-03-30|Joannes Henricus|m|Theodorus Wilhelmus|Middelman||Anna Catharina|Müllenberg|Joes Henricus Weber pro Theodoro Wilhelmo Middelman|Anna Maria Schepers|||unehelich ("spurius ... quae constanter asserit patrem esse Theodorum Wilhelmum Middelman")|0.01 0.02 0.52 0.36
+AHS_KB001-060-02|060|108|1756 22da Julij|1756-07-22|Stephanus|m|Joannes Theodorus|Otte||Anna Maria|Rademans?|Stephanus Asbeck|Elisabetha Timpeler||Mutter_NN||0.01 0.36 0.52 0.57
+AHS_KB001-060-03|060|108|1756 30ma Augusti|1756-08-30|Joes Hermannus Nicolaus|m|Fridericus|Schlüter||Elisabetha|Schotte|Joes Hermannus Klempt|Anna Maria Schulte condicta Breuckmans||||0.01 0.57 0.52 0.80
+AHS_KB001-060-04|060|108|1756 7tima 8bris|1756-10-07|Hermannus Christophorus|m|Joes Christophorus|Klempt||Anna Maria|Tögemans|Hermannus Christophorus Klempt|Joanna Catharina Elisabetha Rive conjuge D. Tremblau|||geb. 5. Okt. 1756|0.01 0.80 0.52 0.98
+AHS_KB001-060-05|060|109|1756 21ma 8bris|1756-10-21|Anna Margaretha|w|Theodorus|Böcker||Angela|Budmans|Joes Hermannus Budman|Anna Margaretha Böckers||||0.48 0.18 0.99 0.37
+AHS_KB001-060-06|060|109|1756 22da 8bris|1756-10-22|Joes Henricus|m|Hermannus|Bredeck||Catharina|Roer|Joes Henricus Möhlman|Anna Catharina Drüincks||||0.48 0.37 0.99 0.56
+AHS_KB001-060-07|060|109|1756 15ta 9bris|1756-11-15|Franciscus Theodorus|m|Franciscus Theodorus|Billicke||Maria Catharina|Breuckmans|Theodorus Billicke|Anna Gertrudis Breuckmans||||0.48 0.56 0.99 0.77
+AHS_KB001-060-08|060|109|1756 16ta 9bris|1756-11-16|Joannes Theodorus|m|Joes|Buschman||Gertrudis|Niehaus|Joes Theodorus Cruse|Anna Sybilla Hövener condicta Klempt||||0.48 0.77 0.99 0.96
