@@ -33,6 +33,7 @@
 .ofb-h300 { min-height: 300px; }
 .ofb-h460 { min-height: 460px; }
 .ofb-h820 { min-height: 820px; }
+.ofb-chart .ofb-zahl { fill-opacity: 0.7; font-variant-numeric: tabular-nums; }
 .ofb-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 2; font-variant-numeric: tabular-nums; }
 .ofb-tip b { font-weight: var(--cds-font-weight-medium); }
 .ofb-err { color: var(--color-fg-muted); padding: var(--cds-pad-md) 0; }
@@ -124,16 +125,22 @@ window.ofbZeige = () => {
   </section>
 
   <section class="ofb-card" id="familien">
-    <h2>Die 50 häufigsten Familiennamen über die Zeit</h2>
+    <h2>Die häufigsten Familiennamen über die Zeit</h2>
     <div class="ofb-bar">
+      <select class="dash-select" id="famanzahl" aria-label="Zahl der Namen">
+        <option value="25">25 Namen</option>
+        <option value="50" selected>50 Namen</option>
+        <option value="100">100 Namen</option>
+        <option value="200">200 Namen</option>
+      </select>
       <select class="dash-select" id="sortierung" aria-label="Sortierung">
         <option value="von">nach erstem Auftreten</option>
         <option value="personen">nach Zahl der Personen</option>
         <option value="name">alphabetisch</option>
       </select>
     </div>
-    <p class="ofb-note" data-ort="Horneburg">Je Jahrzehnt ein Feld; die Farbe zeigt von Hellgelb über Grün bis Dunkelblau die Zahl der Nennungen als Vater, Mutter, Brautleute oder Verstorbene. Rechts die Zahl der Personen im OFB. Schreibvarianten sind zusammengefasst (z. B. Behler/Behlers/Belers, Fleitman/Fleitmann, Bergforth/Bergfort gen. Küper); Varianten mit abweichendem Laut wie Westkamp/Woestkamp noch nicht.</p>
-    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen" hidden>Je Jahrzehnt ein Feld; die Farbe zeigt von Hellgelb über Grün bis Dunkelblau, wie oft der Name als Vater oder Mutter in den Taufen vorkommt. Rechts die Zahl dieser Nennungen insgesamt (keine Personenzahl, weil die Einträge noch nicht zu Personen verknüpft sind). Zusammengefasst sind nur gleich klingende Schreibweisen wie -mann/-man oder -hoff/-hof, nicht z. B. Pflips/Philips.</p>
+    <p class="ofb-note" data-ort="Horneburg">Je Jahrzehnt ein Feld; die Farbe zeigt von Hellgelb über Grün bis Dunkelblau die Zahl der Nennungen als Vater, Mutter, Brautleute oder Verstorbene. Neben dem Namen steht die Zahl der Nennungen, rechts die Zahl der Personen im OFB. Fährt man mit der Maus über einen Namen (oder tippt ihn an), erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl. Schreibvarianten sind zusammengefasst (z. B. Behler/Behlers/Belers, Fleitman/Fleitmann, Bergforth/Bergfort gen. Küper); Varianten mit abweichendem Laut wie Westkamp/Woestkamp noch nicht.</p>
+    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen" hidden>Je Jahrzehnt ein Feld; die Farbe zeigt von Hellgelb über Grün bis Dunkelblau, wie oft der Name als Vater oder Mutter in den Taufen vorkommt. Neben dem Namen steht die Zahl dieser Nennungen insgesamt (keine Personenzahl, weil die Einträge noch nicht zu Personen verknüpft sind). Fährt man mit der Maus über einen Namen (oder tippt ihn an), erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl. Zusammengefasst sind nur gleich klingende Schreibweisen wie -mann/-man oder -hoff/-hof, nicht z. B. Pflips/Philips.</p>
     <div class="ofb-chart ofb-h820 dash-skeleton" data-draw="famchart" data-source="familien familien_jahrzehnte"></div>
   </section>
 
@@ -975,31 +982,39 @@ dash.draw('monatechart', (el) => {
 </script>
 
 <script>
-document.querySelectorAll('#sortierung').forEach((s) => s.addEventListener('change', () => dash.draw('famchart')));
+document.querySelectorAll('#sortierung, #famanzahl').forEach((s) => s.addEventListener('change', () => dash.draw('famchart')));
 
 dash.draw('famchart', (el) => {
   const f = dash.data('familien'), j = dash.data('familien_jahrzehnte');
   const st = f.status === 'ok' && j.status === 'ok' ? 'ok' : (f.status === 'error' || j.status === 'error') ? 'error' : (f.status === 'loading' || j.status === 'loading') ? 'loading' : f.status !== 'ok' ? f.status : j.status;
   if (!window.ofbStatus(el, st)) return;
   el.replaceChildren();
-  const fam = window.ofbF(f.data).map((r) => ({name: r.Familienname, personen: +r.Personen, nennungen: +r.Nennungen, von: +r.Von, bis: +r.Bis}));
+  const anzahl = +(document.querySelector('#famanzahl')?.value || 50);
+  // familien.csv ist nach Personen (Horneburg) bzw. Nennungen absteigend sortiert; die ersten n sind die häufigsten
+  const fam = window.ofbF(f.data).slice(0, anzahl).map((r) => ({name: r.Familienname, personen: +r.Personen, nennungen: +r.Nennungen, von: +r.Von, bis: +r.Bis,
+    schreibweisen: (r.Schreibweisen || '').split('|').filter(Boolean).map((w) => { const i = w.lastIndexOf('='); return [w.slice(0, i), +w.slice(i + 1)]; })}));
   const sort = document.querySelector('#sortierung')?.value || 'von';
   if (sort === 'von') fam.sort((a, b) => a.von - b.von || b.personen - a.personen);
   else if (sort === 'personen') fam.sort((a, b) => b.personen - a.personen);
   else fam.sort((a, b) => a.name.localeCompare(b.name, 'de'));
-  const zellen = window.ofbF(j.data).map((r) => ({name: r.Familienname, dz: +r.Jahrzehnt, n: +r.Nennungen}));
+  const gewaehlt = new Set(fam.map((r) => r.name));
+  const zellen = window.ofbF(j.data).map((r) => ({name: r.Familienname, dz: +r.Jahrzehnt, n: +r.Nennungen})).filter((r) => gewaehlt.has(r.name));
   if (!fam.length || !zellen.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind noch keine Familiennamen erfasst.'); return; }
   const hb = window.ofbOrt() === 'Horneburg';
   const nach = d3.group(zellen, (r) => r.name);
   const dzMin = d3.min(zellen, (r) => r.dz), dzMax = d3.max(zellen, (r) => r.dz);
   window.ofbSkala(el, '1', window.ofbZahl(d3.max(zellen, (r) => r.n)), 'Nennungen im Jahrzehnt:');
+  el.style.minHeight = '0';   // Platzhalterhöhe nur für den Ladezustand
   const W = Math.max(280, el.clientWidth), zh = 16;
   const svg = d3.select(el).append('svg').attr('width', W).attr('role', 'img')
-    .attr('aria-label', 'Nennungen der 50 häufigsten Familiennamen je Jahrzehnt');
+    .attr('aria-label', `Nennungen der ${fam.length} häufigsten Familiennamen je Jahrzehnt`);
   const probe = svg.append('g');
   const namenBreite = d3.max(fam, (r) => probe.append('text').attr('class', 'ofb-lbl').text(r.name).node().getComputedTextLength()) || 80;
+  // eigene Spalte für die Nennungen, breit genug für vierstellige Zahlen, damit die Namen nicht springen
+  const zahlBreite = Math.ceil(probe.append('text').attr('class', 'ofb-lbl ofb-zahl').text(window.ofbZahl(8888)).node().getComputedTextLength());
   probe.remove();
-  const m = {t: 22, r: 44, b: 4, l: Math.ceil(namenBreite) + 10};
+  const m = {t: 22, r: hb ? 44 : 10, b: 4, l: Math.ceil(namenBreite) + zahlBreite + 20};
+  const xZahl = m.l - 8, xName = xZahl - zahlBreite - 8;
   const H = m.t + fam.length * zh + m.b;
   svg.attr('height', H);
   const x = d3.scaleLinear().domain([dzMin, dzMax + 10]).range([m.l, W - m.r]);
@@ -1011,10 +1026,21 @@ dash.draw('famchart', (el) => {
   const tip = window.ofbTip(el);
   const zeile = svg.selectAll('g.ofb-z').data(fam, (r) => r.name).join('g').attr('class', 'ofb-z')
     .attr('transform', (_, i) => `translate(0,${m.t + i * zh})`);
-  zeile.append('text').attr('class', 'ofb-lbl').attr('x', m.l - 8).attr('y', zh / 2 + 4).attr('text-anchor', 'end').text((r) => r.name);
+  const sw = (r) => {
+    const andere = r.schreibweisen.filter(([w]) => w !== r.name);
+    const zeilen = [[r.name], [`${window.ofbZahl(r.nennungen)} Nennungen` + (hb ? `, ${window.ofbZahl(r.personen)} Personen im OFB` : '')]];
+    if (!andere.length) return zeilen.concat([['keine weiteren Schreibweisen']]);
+    return zeilen.concat([['zusammengefasst:']], r.schreibweisen.map(([w, n]) => [w, window.ofbZahl(n)]));
+  };
+  const namenFeld = zeile.append('g').attr('class', 'ofb-name').style('cursor', 'help')
+    .on('pointermove click', (ev, r) => { const [, py] = d3.pointer(ev, el); tip.zeige(m.l - 4, py, sw(r)); })   // rechts neben die Namensspalte, damit die Namen lesbar bleiben
+    .on('pointerleave', () => tip.weg());
+  namenFeld.append('rect').attr('x', 0).attr('y', 0).attr('width', m.l - 2).attr('height', zh).attr('fill', 'transparent');
+  namenFeld.append('text').attr('class', 'ofb-lbl').attr('x', xName).attr('y', zh / 2 + 4).attr('text-anchor', 'end').text((r) => r.name);
+  namenFeld.append('text').attr('class', 'ofb-lbl ofb-zahl').attr('x', xZahl).attr('y', zh / 2 + 4).attr('text-anchor', 'end').text((r) => window.ofbZahl(r.nennungen));
   zeile.append('line').attr('x1', (r) => x(r.von)).attr('x2', (r) => x(r.bis + 1)).attr('y1', zh / 2).attr('y2', zh / 2)
     .style('stroke', 'var(--cds-chart-muted)');
-  zeile.selectAll('rect').data((r) => (nach.get(r.name) || []).map((c) => ({...c, fam: r}))).join('rect')
+  zeile.selectAll('rect.ofb-zelle').data((r) => (nach.get(r.name) || []).map((c) => ({...c, fam: r}))).join('rect').attr('class', 'ofb-zelle')
     .attr('x', (c) => x(c.dz) + 0.5).attr('y', 2).attr('width', Math.max(1, cw - 1)).attr('height', zh - 4).attr('rx', 2)
     .style('fill', (c) => window.ofbFarbe(op(c.n)))
     .on('pointermove', (ev, c) => {
@@ -1022,7 +1048,11 @@ dash.draw('famchart', (el) => {
       tip.zeige(px, py, [[`${c.name}, ${c.dz}er`], [`${window.ofbZahl(c.n)} Nennungen`], [`erstmals ${c.fam.von}er, zuletzt ${c.fam.bis - 9}er`], [hb ? `${window.ofbZahl(c.fam.personen)} Personen im OFB` : `${window.ofbZahl(c.fam.personen)} Nennungen als Vater oder Mutter`]]);
     })
     .on('pointerleave', () => tip.weg());
-  zeile.append('text').attr('class', 'ofb-lbl').attr('x', W - m.r + 6).attr('y', zh / 2 + 4).style('font-variant-numeric', 'tabular-nums').text((r) => window.ofbZahl(r.personen));
+  if (hb) {
+    zeile.append('text').attr('class', 'ofb-lbl').attr('x', W - m.r + 6).attr('y', zh / 2 + 4).style('font-variant-numeric', 'tabular-nums').text((r) => window.ofbZahl(r.personen));
+    svg.append('text').attr('class', 'ofb-lbl ofb-zahl').attr('x', W - m.r + 6).attr('y', m.t - 8).text('Pers.');
+  }
+  svg.append('text').attr('class', 'ofb-lbl ofb-zahl').attr('x', xZahl).attr('y', m.t - 8).attr('text-anchor', 'end').text('Nenn.');
 });
 </script>
 
