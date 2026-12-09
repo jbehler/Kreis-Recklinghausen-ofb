@@ -1,0 +1,36 @@
+AHS_KB001-003-01|003|1|1715 6to Jann:|1715-01-06|Maria Cathar.|w|Theod.|Erlekamp||Maria|Erlekamp|Maria Niehauses|Jorg Belger?||Pate2||0.48 0.05 0.99 0.18
+AHS_KB001-003-02|003|1|1715 20 Jann:|1715-01-20||w|Joes|von Stockum?||Elis.|Welpers?|Maria Honackers|Stephanus Müyshoff?||Vater_NN,Mutter_NN,Pate2|unehelich ("spuria"); Kind_VN nicht genannt|0.48 0.18 0.99 0.31
+AHS_KB001-003-03|003|1|1715 10 Febr:|1715-02-10|Jann Henrich|m|Joes|Kalfhaus||Marg.|Schluters? im Bocken|Joes Henr. Breuckman|Margaretha Kalfhaus||Mutter_NN||0.48 0.31 0.99 0.48
+AHS_KB001-003-04|003|1|1715 16 Febr:|1715-02-16|Anna Angela|w|Herm.|Damm||Elisab.|Schulte|Angela Huxols|Joes Schulte||||0.48 0.48 0.99 0.61
+AHS_KB001-003-05|003|1|1715 16 Martii|1715-03-16|Jann Bern.|m|Joes|Schulte v. Lammert||Cathar.|Kormans|Joes Bern. Korman|Maria Hüsol?||Pate2||0.48 0.61 0.99 0.75
+AHS_KB001-003-06|003|1|1715 5ta Maji|1715-05-05|Jan Henr.|m|Henric.|Koulde?||Anna|Bolse?|Henric. Asbeck|Cath. Balsters||Vater_NN,Mutter_NN||0.48 0.75 0.99 0.87
+AHS_KB001-003-07|003|1|1715 12 Maji|1715-05-12|Jan Dirch|m|Gerh.|Stucke||Maria|Mesters|Dirch Stucke|Anna Mesters||||0.48 0.87 0.99 0.97
+AHS_KB001-004-01|004|2|1715 2do Junii|1715-06-02|Anna Cathar.|w|Conradus|Kuhoff||Anna|Drüincks|Nicolaus Kuhoff|Elisabetha Drüincks||||0.01 0.02 0.52 0.16
+AHS_KB001-004-02|004|2|1715 27 Julii|1715-07-27|Dirich Willem|m|Conradus|Klempt||Maria|Mengelkamp|Böcker|Maria Gerbers||||0.01 0.16 0.52 0.30
+AHS_KB001-004-03|004|2|1715 7mo Aug.|1715-08-07|Jan Dirck|m|Conrad.|Klempt||Maria|Puyrs?|Dirck Böcker|Cath. Mengelkamp||Mutter_NN||0.01 0.30 0.52 0.41
+AHS_KB001-004-04|004|2|1715 25to Aug.|1715-08-25|Jann|m|Cordt|Niehaus||Cath.|Mengelkamp|Joes Drüinck|Cath. Mengelkamp||||0.01 0.41 0.52 0.52
+AHS_KB001-004-05|004|2|1715 1mo 7br.|1715-09-01|Maria|w|Wilhelmus|Reimers||Angela|Diebel?|Maria Schumachers|Joes Henr. Breuckman||Mutter_NN||0.01 0.52 0.52 0.64
+AHS_KB001-004-06|004|2|1715 2do 7br.|1715-09-02|Joes Henr.|m|Joes|Wülffinghoff||Catharina|Funnekamp?|Jod. Ulrich? Asbeck?|Gertrudis Kocks||Mutter_NN,Pate1||0.01 0.64 0.52 0.77
+AHS_KB001-004-07|004|2|1715 3tio 8br.|1715-10-03|Nicolaus Henr.|m|Nicolaus|Reuher?||Angela|Hülsemans|Nicolaus Kuhoff|Cath. Hülsemann||Vater_NN||0.01 0.77 0.52 0.90
+AHS_KB001-004-08|004|3|1715 6to 8br.|1715-10-06|Amal. Marg. Ferdinanda|w|Stephan|Wortman||Maria|Ostman|Domicella de Fincke Baronesse de Flasheim|Ferdin. Stünz?||Pate2||0.48 0.02 0.99 0.17
+AHS_KB001-004-09|004|3|1715 eodem|1715-10-06|Joes Christ.|m|Christ.|Giese||Maria|Prengers|Joes Wortman|Theodora Breuckman|||desponsis postea copulatis|0.48 0.17 0.99 0.34
+AHS_KB001-004-10|004|3|1715 26 8bris|1715-10-26|Anna Gertr.|w|Joes Wilh.|Köning||Gertrudis|Schlüter|Gertrud. Welphoff|Steph. Henr. Köning||||0.48 0.34 0.99 0.47
+AHS_KB001-004-11|004|3|1715 25 9bris|1715-11-25|Anna Mar.|w|Henr.|Stevermaur||Maria|Gerbers|Maria Niehaus|Henr. Schnieder|||Zwilling mit AHS_KB001-004-12|0.48 0.47 0.99 0.60
+AHS_KB001-004-12|004|3|1715 eodem|1715-11-25|Anna Cat.|w|Henr.|Stevermaur||Mar.|Gerbers|Cat. Breuckman|Joes Stevermaur|||Zwilling mit AHS_KB001-004-11|0.48 0.60 0.99 0.71
+AHS_KB001-004-13|004|3|1716 5to Jann.|1716-01-05|Bernardus|m|Henr.|Baumeister||Anna|Pilles|Bernd Breuckman|Marg. Pilles||||0.48 0.74 0.99 0.87
+AHS_KB001-004-14|004|3|1716 5to Jann.|1716-01-05|Cath.|w|Joes|Bußman||Maria|Bußman|Cat. Bußman|Conrad. Hungers||||0.48 0.87 0.99 0.97
+AHS_KB001-005-01|005|3a|1716 1mo Febr.|1716-02-01|Anna Cath.|w|Dirich|Kruse||Joanna|Schlüters|Cat. Uphoff|Theod. Hölshers||||0.01 0.04 0.52 0.16
+AHS_KB001-005-02|005|3a|1716 1mo Martii|1716-03-01|Anna Mar. Cat.|w|Bern.|Breuckman||Cathar.|Kuhoff|Maria Fischers|Theod. Kuhoff||||0.01 0.16 0.52 0.30
+AHS_KB001-005-03|005|3a|1716 1mo Martii|1716-03-01|Mar. Cath.|w|Joes Henr.|Breuckman||Cat.|Köning|Anna Eb. Gützlohe|Joes Köning||||0.01 0.30 0.52 0.43
+AHS_KB001-005-04|005|3a|1716 3tio Aprilis|1716-04-03||m|Franc. Theodorus|Breuckman||Elisabeth|Klempt|Theod. Conradus Broichmann|Aleta Asbeck|||unehelich ("spurius ... quae patrem nominat"); Kind_VN nicht genannt|0.01 0.43 0.52 0.56
+AHS_KB001-005-05|005|3a|1716 3tio Aprilis|1716-04-03|Anna Maria|w||||Anna Maria|Künhoff|Joes Henr. Schlüters|Anna Mar. Elis. Broichman|||unehelich ("juxta cognomen matris patre ignoto")|0.01 0.56 0.52 0.68
+AHS_KB001-005-06|005|3a|1716 5to April:|1716-04-05|Ann. Mar.|w|Wilh.|Haufschmidt||Anna Sibilla||Henr. Poll?|Anna Middelmans||Pate1||0.01 0.68 0.52 0.79
+AHS_KB001-005-07|005|3a|1716 15 April|1716-04-15|Ferd.|m|Ferd.|Vorwick?||Mar.|Hülsbusch|Ferd. Vorwick?|Elis. Hülsbusch||Vater_NN,Pate1||0.01 0.79 0.52 0.90
+AHS_KB001-005-08|005|3a/3b|1716 8va Maji|1716-05-08|Anna Cath.|w|Joes|Haufschmidt||An. Elis.|Schürens?|Anna Cath. Schürens?|Wilh. Hofschmidt||Mutter_NN,Pate1|Forts. auf rechter Seite (S. 3b oben)|0.01 0.90 0.52 0.99
+AHS_KB001-005-09|005|3b|1716 10 Maji|1716-05-10|Cathr.|w|Dirch|Immenkamp||Marta|Rauters?|Henr. Honackers|Cat. Mengelkamp||Mutter_NN||0.48 0.10 0.99 0.23
+AHS_KB001-005-10|005|3b|1716 13 Junii|1716-06-13|Engelbert|m|Jan|Schnieder||Marg.|Schnieders|Engelbert Mushoff|Mar. Honackers||||0.48 0.23 0.99 0.35
+AHS_KB001-005-11|005|3b|1716 21 Julii|1716-07-21|Anna Cat. Elis.|w|Dirch|Böcker||Cat.|Bertram|Cat. Elis. Hempelich?|Engelbert Bertram||Pate1||0.48 0.35 0.99 0.47
+AHS_KB001-005-12|005|3b|1716 19 Julii|1716-07-19|Anna Marg.|w|Jodocus|Simons||Elisab.|Reddermans|Marga. Simons|Wilh. Broichman||||0.48 0.47 0.99 0.60
+AHS_KB001-005-13|005|3b|1716 13 7br.|1716-09-13|Jan Dirch|m|Joes|Broichman||Marg.|Stüves?|Dirch Bilcke|Gert. Bußmann||Mutter_NN||0.48 0.60 0.99 0.72
+AHS_KB001-005-14|005|3b|1716 15 9br.|1716-11-15|Anna Xtina Helena|w|Stephanus|Wortman||Maria|Ortman|Berndt Broichman|Anna Maria Fischers||||0.48 0.72 0.99 0.87
+AHS_KB001-005-15|005|3b|1716 15 9br.|1716-11-15|Anna Mar.|w||||Clara|Prengers|Joes Henr. Broichman|Anna Drüing|||unehelich ("patre ignoto")|0.48 0.87 0.99 0.97

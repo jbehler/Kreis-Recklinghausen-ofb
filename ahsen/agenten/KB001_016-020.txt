@@ -1,0 +1,52 @@
+AHS_KB001-016-01|016|24|1728 d. 26 Maj.|1728-05-26|Anna Cathar.|w|Joes Bern.|Drees||Anna Cat.|Bußman|Anna Cat. Huxol|Joes Anton Drees||||0.01 0.02 0.52 0.23
+AHS_KB001-016-02|016|24|1728 d. 26ta 7bris|1728-09-26|Joes Henric.|m|Joes Bernardus|Mollman||Elisabet|Middelman|Joes Henr. Mollman sive Kuhoff|Maria Middelman||||0.01 0.23 0.52 0.42
+AHS_KB001-016-03|016|24|1728 d. 15ta 9bris|1728-11-15|An. Maria Elisabet|w|Theod.|Middelman||Gertrudis|Merman|Joes Akelman?|Elisabet Merman||Pate1||0.01 0.42 0.52 0.57
+AHS_KB001-016-04|016|24|1728 d. 19 Xbris|1728-12-19|Theod. Wilhelmus|m|Theod.|König||Gertrud|Niehaus|Theod. Wilhelmus Niehaus|Gertrud König||||0.01 0.57 0.52 0.74
+AHS_KB001-016-05|016|24|1728 d. 23 Xbr.|1728-12-23|An. Mar. Elis.|w|Theodorus|Kruse||An. Sibilla|Breuckman|Theodorus Bußman|Anna Maria Aldendorff||||0.01 0.74 0.52 0.93
+AHS_KB001-016-06|016|25|1729 d. 14ta Jan.|1729-01-14|Theodorus|m|Theod.|Welphoff||Maria|Stricker|Theodorus Hölscher|Elisab. Welphoff||||0.48 0.02 0.99 0.22
+AHS_KB001-016-07|016|25|1729 20 febr.|1729-02-20|An. Cat. Elisabet|w|Joes|Kalfhaus||An. Cat.|Bußman|Elisabet Kalfhaus|Joes Bußman||||0.48 0.22 0.99 0.39
+AHS_KB001-016-08|016|25|1729 d. 24ta febr.|1729-02-24|Joes Theod.|m|Georg.|Möllenberg||Anna|Hanneke|Theod. Middelman|An. Mar. Mentz?||Pate2||0.48 0.39 0.99 0.56
+AHS_KB001-016-09|016|25|1729 d. 11ta Martii|1729-03-11|Cath. Elis.|w|Wilhelmus|Timpeler||Cath.|Strickers|Elis. Slüters?|Hermannus Siebel||Pate1||0.48 0.56 0.99 0.74
+AHS_KB001-016-10|016|25|1729 d. 3tia April.|1729-04-03|An. Marg.|w|Joes Henr.|Breuckman||An.|Heijnckholt|Marg. Hünckholt|Wilhelmus Breuckman||||0.48 0.74 0.99 0.95
+AHS_KB001-017-01|017|26|1729 d. 7 April|1729-04-07|Theod. Wilhelmus|m|Herman.|Hover?||Anna Cat.|Pannekamp|Theod. Wilhelmus Bücker|Maria Hobbe?||Vater_NN,Pate2||0.01 0.02 0.52 0.21
+AHS_KB001-017-02|017|26|1729 d. 3tia Maj.|1729-05-03|Bernardus|m|Conradus|Prenger||Mari. Cat.|Brauckman|Bernardus Harden?|||Pate1|nur ein Pate genannt, danach "X X X"|0.01 0.21 0.52 0.43
+AHS_KB001-017-03|017|26|1729 d. 7 Augusti|1729-08-07|Catharina Elisabetha|w|Bernardus|Calfhuß||Margaretha|Costers|Elisabetha Calfhuß|Jodocus Puppendail||||0.01 0.43 0.52 0.59
+AHS_KB001-017-04|017|26|1729 d. 27ta Aug.|1729-08-27|Theodorus Wilhelmus|m|Joannes|Röher||Angela|Bilcke|Theodorus Wilhelmus Bücker|Anna Maria Wortman|||Zwilling mit AHS_KB001-017-05; "nominati sunt juxta nomina Patrinorum"|0.01 0.59 0.52 0.95
+AHS_KB001-017-05|017|26|1729 d. 27ta Aug.|1729-08-27|Agnes|w|Joannes|Röher||Angela|Bilcke|Joes Müshoff|Agnes Klempt|||Zwilling mit AHS_KB001-017-04; "nominati sunt juxta nomina Patrinorum"|0.01 0.59 0.52 0.95
+AHS_KB001-017-06|017|27|1729 22da 8bris|1729-10-22|Nicolaus|m|Gerardus|Pill||Anna|Kuhoff|Nicolaus Kuhoff|Gertrudis Pill||||0.48 0.02 0.99 0.24
+AHS_KB001-017-07|017|27|1729 d. 27 Xbr.|1729-12-27|Joes Gerhard. Herman|m|Henr.|Evers||Marg.||Gerd. Henr. Evers|Anna Maria Lohhoffs||||0.48 0.24 0.99 0.44
+AHS_KB001-017-08|017|27|1730|1730|Anna Margareta|w|Herm.|Kalfhaus||Elisabeta|Erlekamp|J. Herm. Potter?|Margar. Kruse||Pate1|kein Tagesdatum genannt|0.48 0.44 0.99 0.63
+AHS_KB001-017-09|017|27|1730 15 Januarij|1730-01-15|Nicodemus Hermannus|m|Wilhelmus|Englenkamp||Sibilla|Haufschmid|Hermannus Tremblau?|Angela Pulle?||Pate1,Pate2||0.48 0.63 0.99 0.83
+AHS_KB001-017-10|017|27|1730 d. 28 Jan.|1730-01-28|An. Marg.|w|Nicolaus|Slüter||Gertr.|Pill|Wilhelmus Freitag|An. Marg. Slüter||||0.48 0.83 0.99 0.97
+AHS_KB001-018-01|018|28|1730|1730|Joes Lucas|m|Joes|Drüinck||Maria|Niehaus|Joes Lucas Drüinck|Maria Bilckes|||kein Tagesdatum genannt|0.01 0.02 0.52 0.21
+AHS_KB001-018-02|018|28|1730 5ta Martij|1730-03-05|Joes Gerh.|m|Wilhelmus|Niehaus||Maria|Fischer|Joes Drüinck|A. M. Kuckman alias Meijsche? Eversumb||Pate2||0.01 0.21 0.52 0.37
+AHS_KB001-018-03|018|28|1730 19 Martij|1730-03-19|Conradus|m|Joes Hen.|Heimbach||Elis.|Pöll|Conradus Prenger|Mar. Wortman||||0.01 0.37 0.52 0.52
+AHS_KB001-018-04|018|28|1730 Pridie Paschatis|1730-04-08|Joes Nicolaus|m|Herm.|Haufschmid||A. Gert.|Königs|J. Nicol. Kruse|Maria Webers||||0.01 0.52 0.52 0.70
+AHS_KB001-018-05|018|28|1730 Dominica in albis|1730-04-16|Joes Theodorus|m|Joes Henr.|Breuckman||Cat.|Rüter|Theod. Bußman|Cat. Niehaus||||0.01 0.70 0.52 0.87
+AHS_KB001-018-06|018|28|1730 eadem (Dominica in albis)|1730-04-16|Anna Cat.|w|Theod.|Möllenberg||Maria|Klempt|Conradus Middelman|An. Cat. Klempt||||0.01 0.87 0.52 0.98
+AHS_KB001-018-07|018|29|1730 d. 30ma Maj.|1730-05-30|Anna Maria|w|J. Bern.|Drees||Cat.|Bußman|Joes Henr. Uphoff|Anna Maria Aldendorff||||0.48 0.13 0.99 0.35
+AHS_KB001-018-08|018|29|1730|1730|Joes Henr.|m|Joes Henr.|Asbeck||Elisabeta|Bücker|Joes Henr. Uphoff|Sibilla Bücker|||kein Tagesdatum genannt|0.48 0.35 0.99 0.54
+AHS_KB001-018-09|018|29|1730 d. 2da 9br.|1730-11-02|Maria|w|Gerardus|Pill||Anna|Kuhoff|J. B. Kuhoff|Maria Pill||||0.48 0.54 0.99 0.66
+AHS_KB001-018-10|018|29|1730 die 12 9br.|1730-11-12|Anna Mar. Cathar.|w||Breuckman||An. Mar.|Aldendorff|Joes Drüinck|Anna Maria Cat. Funcke|||Vater_VN ausgelassen ("parentibus An: Mar: Aldendorff conjug.")|0.48 0.66 0.99 0.83
+AHS_KB001-018-11|018|29|1730 d. 30 9br.|1730-11-30|An. Mar. Elis.|w|Joes Ber.|Kuhoff||Elis.|Middelman|Wilhelmus Kuhoff|An. Gert. Middelman||||0.48 0.83 0.99 0.97
+AHS_KB001-019-01|019|30|1731 d. 14 Jan.|1731-01-14|Anna Cat.|w|Adolphus|Santman||Christina|Sibel|Nicolaus Kruse|Anna Catharina Fedeler?||Pate2||0.01 0.02 0.52 0.23
+AHS_KB001-019-02|019|30|1731 10 Februarii|1731-02-10|Joes Lucas|m||Bredick||Cath.|Stevermaur|Joes Lucas Drüinck|An. Mar. Middelman|||Vater_VN nicht genannt|0.01 0.23 0.52 0.38
+AHS_KB001-019-03|019|30|1731 d. 15ta Februarii|1731-02-15|Anna Maria|w|Frantz|Schürgeter?||Clara|Hoffmans|Anna Mar. Sniders gnandt Stadenburg?|Jost Henr. Hoffman||Vater_NN,Pate1||0.01 0.38 0.52 0.61
+AHS_KB001-019-04|019|30|1731 d. 23 Feb.|1731-02-23|Joes Herm.|m|Joes Bern.|Kopper||Anna|Schefer|Joes Her. Schefer|An. Elis. Schribers?||Pate2||0.01 0.61 0.52 0.74
+AHS_KB001-019-05|019|30|1731 25 Febr.|1731-02-25|An. Mar. Gert.|w|Joes H.|Uphoff||Maria|Lute|Joes Henr. Uphoff|Anna Lute||||0.01 0.74 0.52 0.89
+AHS_KB001-019-06|019|31|1731 d. 4 Martij|1731-03-04|Anna Elisa.|w|Hen.|Slüters||Aleta|Asbeck|Bern. Slüters|Elis. Kruse||||0.48 0.02 0.99 0.21
+AHS_KB001-019-07|019|31|1731 d. 6ta Martij|1731-03-06|Anna Marg.|w|Joes|Heijnckholt||Gert.|Heijmbach|Henricus Freijtag|Marg. Heijnckholt||||0.48 0.21 0.99 0.40
+AHS_KB001-019-08|019|31|1731 d. 21 Martij|1731-03-21|Theodorus Wilhelmus|m|Conrad.|Kruse||Elisab.|Kruse|Theod. Middelman|Anna Mar. Wortman||||0.48 0.40 0.99 0.59
+AHS_KB001-019-09|019|31|1731 12 April|1731-04-12|Joes Wilhelmus|m|Wilhelmus|Heynckholtz||Maria|Kruse|Joes Santman|Margaretha Kruse||||0.48 0.59 0.99 0.69
+AHS_KB001-019-10|019|31|1731 d. 22 April|1731-04-22|Joes Bern.|m|Joes|Kalfhaus||Magd.|Kalfhaus|Joes Bern. Kalfhaus|Anna Pill||||0.48 0.69 0.99 0.83
+AHS_KB001-019-11|019|31|1731 d. 10 Maij|1731-05-10|Mar. Cat.|w|Theod.|König||Cat.|Niehaus|Joes Wil. König|Mar. Cat. Niehaus||||0.48 0.83 0.99 0.96
+AHS_KB001-020-01|020|32|1731 d. 19 Junij|1731-06-19|Anna Angela|w|Theod.|Bußman||Cat.|Huxol|Henricus Bußman|An. Angela Huxol||||0.01 0.02 0.52 0.24
+AHS_KB001-020-02|020|32|1731 d. 4 Julij|1731-07-04|Anna Angela|w|Jona?|Hüß||An. Mar.|Fedler|Nicolaus Kruse|An. Angela Fedler||Vater_VN||0.01 0.24 0.52 0.40
+AHS_KB001-020-03|020|32|1731 d. 26ta Aug.|1731-08-26|An. Marg.|w|Bern.|Kalfhaus||Madal.|Kösters|Bern. Kalfhaus|An. Marg. Kruse?||Pate2||0.01 0.40 0.52 0.57
+AHS_KB001-020-04|020|32|1731 d. 8ta 7bris|1731-09-08|Jan Bernd|m|Hermannus|||Cathar.|Pannekamp|J. Bern. Drees|Cath. Bußman|||Vater_NN freigelassen|0.01 0.57 0.52 0.77
+AHS_KB001-020-05|020|32|1731 d. 30. 7br.|1731-09-30|An. Elis.|w|Joes Hen.|Scheper||Anna|Slüter|Joes Slüter|Elis. Scheper||||0.01 0.77 0.52 0.97
+AHS_KB001-020-06|020|33|1731 d. 4. 8br.|1731-10-04|Joes Wilhelmus|m|Joes Wil.|König||Gertrudis||Wilhel. Walker?|Gertrudis Niehaus||Pate1|Zwilling mit AHS_KB001-020-07|0.48 0.02 0.99 0.39
+AHS_KB001-020-07|020|33|1731 d. 4. 8br.|1731-10-04|Anna Cathar.|w|Joes Wil.|König||Gertrudis||Hermannus Dammen|An. Cat. Bußman|||Zwilling mit AHS_KB001-020-06|0.48 0.02 0.99 0.39
+AHS_KB001-020-08|020|33|1731 d. 5 octob.|1731-10-05|Joanna Cat.|w|Joes Theod.|Kruse||Anna Sibilla|Breuckman|Joes Henr. Breuckman|Anna Cat. Hölsher||||0.48 0.39 0.99 0.62
+AHS_KB001-020-09|020|33|1731 d. 13 8br.|1731-10-13||m|Bern.|Slüter||Anna|Westrup|Gerh. Westrup|Clar. Elisabeta Honkoh?||Pate2|Kind_VN nicht genannt ("legitimus filius")|0.48 0.62 0.99 0.81
+AHS_KB001-020-10|020|33|1731 d. 11ta 9br.|1731-11-11|Joes Henr. Christophorus|m|Christophorus|Klempt||Agnes|Wortman|J. H. Klempt|Joanna Cat. Wortman||||0.48 0.81 0.99 0.97
