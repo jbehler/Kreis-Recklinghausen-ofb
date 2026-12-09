@@ -6296,7 +6296,7 @@
 1 CHR
 2 DATE 29 AUG 1677
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Anna Mechtildis Schmidt, D. Constantinus Wralings? Dr.
+2 NOTE Paten: Maria Mechtildis Rheidt, D. Constantinus Wralings? Dr.
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 34, S. 64: Anno 1677 den 29 Augusti
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=34 (ID HOR_KB001_1-034-02)
@@ -6323,7 +6323,7 @@
 1 SEX M
 1 FAMS @F00359@
 0 @I00863@ INDI
-1 NAME Engell /Schmidt/
+1 NAME Engell /Schenck/
 1 SEX F
 1 CHR
 2 DATE 5 SEP 1677
@@ -6332,10 +6332,10 @@
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 34, S. 64: Anno 1677 den 5 7bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=34 (ID HOR_KB001_1-034-04)
-1 NOTE Taufeintrag unsicher: Vater_NN, Pate1
+1 NOTE Taufeintrag unsicher: Pate1
 1 FAMC @F00360@
 0 @I00864@ INDI
-1 NAME Dietherich /Schmidt/
+1 NAME Dietherich /Schenck/
 1 SEX M
 1 FAMS @F00360@
 0 @I00865@ INDI
@@ -6770,7 +6770,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_3/?pg=10 (ID HOR_KB001_3-010-12)
 1 NOTE Sterbeeintrag: Sohn
 0 @I00920@ INDI
-1 NAME Johan Vincentz /Schmidt/
+1 NAME Johan Vincentz /Rheidt/
 1 SEX M
 1 CHR
 2 DATE 5 APR 1679
@@ -6782,7 +6782,7 @@
 1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F00381@
 0 @I00921@ INDI
-1 NAME Joann /Schmidt/
+1 NAME Joann /Rheidt/
 1 SEX M
 1 FAMS @F00381@
 0 @I00922@ INDI
@@ -6872,11 +6872,11 @@
 1 CHR
 2 DATE 24 JUL 1679
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Herr Joannes Rive, Agnes Mechtildt Rive alias Overbeck
+2 NOTE Paten: Joannes ?, Agnes Mechtildt Rive alias Overbeck
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 36, S. 68: Anno 1679 den 24 Julij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=36 (ID HOR_KB001_1-036-01)
-1 NOTE Taufeintrag unsicher: Vater_VN
+1 NOTE Taufeintrag unsicher: Vater_VN, Pate1
 1 FAMC @F00386@
 0 @I00933@ INDI
 1 NAME Wernerus /Wulff/
@@ -6901,7 +6901,7 @@
 1 CHR
 2 DATE 5 SEP 1679
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Joan Schmidt, Sybilla Fabritius
+2 NOTE Paten: Joan Rheidt, Sybilla Fabritius
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 36, S. 68: Anno 1679 den 5 Septembris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=36 (ID HOR_KB001_1-036-02)
