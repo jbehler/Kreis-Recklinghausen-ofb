@@ -104,10 +104,11 @@ def namensschluessel(n):
 
 
 class Namen:
-    """Fasst Schreibweisen je Ort zusammen. Anzeigename = häufigste Schreibweise,
-    außer namensgruppen.csv legt einen Hauptnamen fest."""
+    """Fasst Schreibweisen je Ort zusammen. Anzeigename = häufigste Schreibweise in den Nennungen
+    (Einträgen), außer namensgruppen.csv legt einen Hauptnamen fest."""
 
     def __init__(self):
+        self.anzeige = {}   # (ort, schluessel) -> Anzeigename nach Nennungen (gesetzt von ds_familien)
         self.gruppen = {}   # (ort, schluessel) -> hauptname
         for z in lies(WEB / "namensgruppen.csv"):
             for v in [z["Hauptname"], *z["Varianten"].split("|")]:
@@ -261,8 +262,10 @@ def ds_familien(erg, ziel, namen):
                     schreibw[k][n] += 1
         else:
             anzahl = nennung
-        rang = sorted(anzahl, key=lambda k: (-anzahl[k], namen.hauptname(k, schreibw[k])))
-        anzeige = {k: namen.hauptname(k, schreibw[k]) for k in rang}
+        # Anzeigename nach der häufigsten Schreibweise in den Nennungen (auch in Horneburg, nicht nach Personen)
+        anzeige = {k: namen.hauptname(k, geschrieben[k] or schreibw[k]) for k in anzahl}
+        namen.anzeige.update({(ort, k): v for k, v in anzeige.items()})
+        rang = sorted(anzahl, key=lambda k: (-anzahl[k], anzeige[k]))
         for k in rang[:FAMILIEN_MAX]:
             jj = jahre_n.get(k) or [None]
             sw = "|".join(f"{w}={c}" for w, c in sorted(geschrieben[k].items(), key=lambda kv: (-kv[1], kv[0])))
@@ -270,7 +273,7 @@ def ds_familien(erg, ziel, namen):
             for dz, v in sorted(dekaden[k].items()):
                 jz.append([ort, anzeige[k], dz, v])
         for k in rang[:250]:
-            andere = sorted(set(schreibw[k]) - {anzeige[k]})
+            andere = sorted(set(geschrieben[k] or schreibw[k]) - {anzeige[k]})
             wolke.append([ort, anzeige[k], anzahl[k], " / ".join(andere)])
     schreib(ziel / "familien.csv", ["Ort", "Familienname", "Personen", "Nennungen", "Von", "Bis", "Schreibweisen"], fam)
     schreib(ziel / "familien_jahrzehnte.csv", ["Ort", "Familienname", "Jahrzehnt", "Nennungen"], jz)
@@ -630,7 +633,7 @@ def netz_gruppen(knoten, namen):
         n = name_sauber(p["Familienname"])
         if n:
             schreibw[namen.schluessel("Horneburg", n)][n] += 1
-    anzeige = {k: namen.hauptname(k, v) for k, v in schreibw.items()}
+    anzeige = {k: namen.anzeige.get(("Horneburg", k)) or namen.hauptname(k, v) for k, v in schreibw.items()}
 
     def beschreiben(art, nr, mitglieder):
         zaehler, jahre, fam = Counter(), [], 0
