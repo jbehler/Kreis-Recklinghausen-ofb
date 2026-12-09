@@ -1,0 +1,57 @@
+AHS_KB001-021-01|021|34|1731 d. 4 Xbr.|1731-12-04|J. Bernardus|m|J. B.|Lobeck||An. Mar.|Wortman|Christoph. Klempt|Anna Mar. Böcker||||0.01 0.02 0.52 0.18
+AHS_KB001-021-02|021|34|1732 d. 16ta Jan.|1732-01-16|An. Cath.|w|Joes|Wefer||Cat.|Kiffers?|Jan Kalfhaus|Cat. Kiffer?||Mutter_NN,Pate2|Zwilling mit AHS_KB001-021-03|0.01 0.18 0.52 0.37
+AHS_KB001-021-03|021|34|1732 d. 17 Jan.|1732-01-17|An. Mar. Elis.|w|Joes|Wefer||Cat.|Kiffers?|Nicol. Kruse|Anna Mar. Niehaus||Mutter_NN|Zwilling mit AHS_KB001-021-02|0.01 0.18 0.52 0.37
+AHS_KB001-021-04|021|34|1732 d. 19 Jan.|1732-01-19|Catharina|w|Wilhelm.|Frijhoff||Margaret.|Eckers|Frantz Theod. Prenger|Catharina Breuckman|||unehelich ("patre ut eum vocat Wilhelm: Frijhoff"); Zwilling mit AHS_KB001-021-05; "proles ad patrinorum nomina sunt nominatae"|0.01 0.53 0.52 0.87
+AHS_KB001-021-05|021|34|1732 d. 19 Jan.|1732-01-19|An. Mar. Agnes|w|Wilhelm.|Frijhoff||Margaret.|Eckers|Theodorus Breuckman|An. Mar. Agnes Bücker|||unehelich ("patre ut eum vocat Wilhelm: Frijhoff"); Zwilling mit AHS_KB001-021-04; "proles ad patrinorum nomina sunt nominatae"|0.01 0.53 0.52 0.87
+AHS_KB001-021-06|021|35|1732|1732|Joes Everhardus|m|Georgius|Möllenberg||Anna|Hanneke|Joes Everh. Hanneke gnandt Timan|Anna Cat. Stimberg|||kein Tagesdatum genannt|0.48 0.02 0.99 0.23
+AHS_KB001-021-07|021|35|1732 d. 17 Febr.|1732-02-17|An. Mar.|w|Joes|Drüinck||Maria|Niehaus|Wilhelmus Kuhoff|Anna Cat. Schulte||||0.48 0.23 0.99 0.42
+AHS_KB001-021-08|021|35|1732 d. 24ta Febr.|1732-02-24|An. Angela Mar. Elis.|w|Gerardus|Pöll||Anna|Kuhoff|Henricus Kuhoff|Anna Angela Pöll||||0.48 0.42 0.99 0.62
+AHS_KB001-021-09|021|35|1732 d. 26 Febr.|1732-02-26|An. Mar. Gertrud|w|Henricus|Heidtkamp||Anna Gertrudis|Wenbers|Henr. Wenbers|Anna Prengers||||0.48 0.62 0.99 0.82
+AHS_KB001-021-10|021|35|1732 d. 9. Martij|1732-03-09|J. Hen.|m|Theod.|Bilcke||Dorothea|Breuckman|J. H. Bekelman hujate parocho|Sibilla Breuckman||||0.48 0.82 0.99 0.98
+AHS_KB001-022-01|022|36|1732 d. 9|1732|Georgius|m|Georgius|Strohm||Gertrud|Bilcke|Georg. Strohm|Agnes Klempt|||Monat nicht genannt (vorangehender Eintrag 9. Martij)|0.01 0.08 0.52 0.27
+AHS_KB001-022-02|022|36|1732|1732|An. Mar.|w|Nicolaus|Kruse||Marg.|Heinekholt|Joes Heinekholt|An. Mar. Kruse|||kein Tagesdatum genannt|0.01 0.27 0.52 0.44
+AHS_KB001-022-03|022|36|1732 d. 18va Aprilij|1732-04-18|Joes Hermannus|m|Herm.|Slüter?||Gertrudis|Asbeck|J. Henr. Kruse|An. Maria Bilcke||Vater_NN|unehelich ("matre Gertrude Asbeck persona quidem libera caeteroquin ab ante meretrice"); Kind als "Prenger" eingetragen|0.01 0.44 0.52 0.71
+AHS_KB001-022-04|022|36|1732 d. 21 Aprilis|1732-04-21|J. Henr.|m|Joes Hen.|Breuckman||Anna Mar.|Mardeman|Joes Drüinck|Angela Mardeman||||0.01 0.71 0.52 0.93
+AHS_KB001-022-05|022|37|1732|1732|Joes Hen.|m|Theod.|Welphof||Maria|Stricker|J. Hen. Breuckman|An. Mar. Bilcke|||kein Tagesdatum genannt|0.48 0.02 0.99 0.20
+AHS_KB001-022-06|022|37|1732 d. 1 Maij|1732-05-01|Joes Christoph.|m|Henr.|Evers||Marg.|Schulte|Joes Christ. Klempt|Adelheid? Schniers?||Pate2||0.48 0.20 0.99 0.41
+AHS_KB001-022-07|022|37|1732 d. 7ma Maij|1732-05-07|Joes Henr.|m|J. H.|Breuckman||Catharina|Rüter|Joes Henr. Uphoff|Maria Welphoff||||0.48 0.41 0.99 0.62
+AHS_KB001-022-08|022|37|1732 d. 8ta Junij|1732-06-08|Maria Cat.|w|Theodorus|Middelman||Gertr.|Mehrman|Joes Bern. Kuhoff|Mar. Cat. Wortman nunc Meerman||||0.48 0.62 0.99 0.90
+AHS_KB001-023-01|023|38|1732 d. 12 7br.|1732-09-12|Joes Henr.|m|Nicolaus|Schlüter||Gertrudis|Pille|Joes Henr. Pille|An. Gertr. Bücker||||0.01 0.02 0.52 0.22
+AHS_KB001-023-02|023|38|1732 d. 20ta 7bris|1732-09-20|Anna Gertr.|w|Joes Bern.|Drees||An. Cat.|Bußman|Anna Gertr. Tremblau|Theod. Middelman||||0.01 0.22 0.52 0.44
+AHS_KB001-023-03|023|38|1732 d. 8va 9br.|1732-11-08|Wilhelmus Anton.|m|J. H.|Asbeck||Elis.|Bücker|Wilh. Ant. Prenger|Maria Niehaus||||0.01 0.44 0.52 0.65
+AHS_KB001-023-04|023|38|1732 d. 11 9br.|1732-11-11|Joes Henr.|m|Theod.|Niehaus||Elis.|Niehaus|J. H. Klempt|Anna Gert. Tremblau||||0.01 0.65 0.52 0.83
+AHS_KB001-023-05|023|38|1732 12 9br.|1732-11-12|Joes Wilhelmus|m|J. Hen.|Pille||Elisabeth|Slüter|Joes Simon|An. Christina Breuckman||||0.01 0.83 0.52 0.98
+AHS_KB001-023-06|023|39|1732 d. 15 9br.|1732-11-15|Joes Theod.|m|J. Theod.|Farver||An. Sib.|Breuckman|J. Theod. Bilcke|Mar. Cat. Mengelkamp||||0.48 0.02 0.99 0.21
+AHS_KB001-023-07|023|39|1732 d. 27 9br.|1732-11-27|Theodorus Wilhelmus|m||Möllenberg||Mar.|Klempt|Theodorus Middelman|Anna Gertr. Klempt|||Vater_VN nicht genannt|0.48 0.21 0.99 0.42
+AHS_KB001-023-08|023|39|1733 26 Januarii|1733-01-26|Anna Catharina|w|Joes Theodorus|Prenger||Anna Maria|Böckers|Anna Catharina Fischer|Conradus Prenger||||0.48 0.42 0.99 0.58
+AHS_KB001-023-09|023|39|1733 17 Februarii|1733-02-17|Joannes Henricus|m|Henricus|Heitkamp||Anna Gertrudis|Wenbers|Joes Hermannus Wenber|Anna Margaretha Böcker||||0.48 0.58 0.99 0.71
+AHS_KB001-023-10|023|39|1733 d. 8 Martij|1733-03-08|Anna Angela|w|Adolphus|Santhem||Christina|Santhem|Anna Angela Pilß|Nicolaus Niehaus||||0.48 0.71 0.99 0.85
+AHS_KB001-023-11|023|39|1733 d. 4 Julij|1733-07-04|Franciscus Theodorus|m|Theodorus|Bilcke||Dorothea|Breuckman|Francisc. Bilcke|Maria Funcke||||0.48 0.85 0.99 0.98
+AHS_KB001-024-01|024|40|1733|1733|Anna Maria|w|Wilhelmus|Niehaus||An. Mar.|Fischer|Hermannus Fischer|Anna Mar. Bücker|||kein Tagesdatum genannt|0.01 0.02 0.52 0.23
+AHS_KB001-024-02|024|40|1733|1733|Joannes Theodorus|m|Theodorus|Bußman||Catharina|Huxol|Theodorus Holscher|Elisabetha Schulte|||kein Tagesdatum genannt|0.01 0.23 0.52 0.39
+AHS_KB001-024-03|024|40|1733 3 Maij|1733-05-03|Anna Maria|w|Joes Wilhelmus|König||Gertrudis||Joes Henricus Klembt|Anna Maria Lohoff||||0.01 0.39 0.52 0.53
+AHS_KB001-024-04|024|40|1733 d. 7 Maij|1733-05-07|Joes Bernardus|m|Joes Bernardus|Calfhus||Anna|Homans|Joes Bern. Calfhus|Anna Maria Niehaus|||unehelich ("illegitime natus")|0.01 0.53 0.52 0.67
+AHS_KB001-024-05|024|40|1733 2da 7bris|1733-09-02|Bernardus Georgius Caspar? Aegidius Cyprianus Antonius Josephus|m|J. Bernardus|Lobeck||Anna Maria|Wortman|Georgius de Haxhaus|Wilhelmina de Asbeck Abbatissa in Flaesheimb||Kind_VN|Stellvertreter ("Levarunt"): Joannes Korber et Sybilla Fleitman|0.01 0.67 0.52 0.96
+AHS_KB001-024-06|024|41|1733 9 7bris|1733-09-09|Anna Gertrudis|w|Albertus|Felthus||Gertrudis|Bußman|Joannes Bußman|Anna Möllenberg||||0.48 0.02 0.99 0.16
+AHS_KB001-024-07|024|41|1733 2 8bris|1733-10-02|Maria Catharina|w|Wilhelmus|Mengelkamp||Angela|Pils|Theodorus Pil|Maria Catharina Mengelkamp||||0.48 0.16 0.99 0.28
+AHS_KB001-024-08|024|41|1733 d. 9 8bris|1733-10-09|Maria|w|Theodorus Wilhelmus|Kock||Maria|Stricker|Henricus Reines?|Maria Welphof||Pate1||0.48 0.28 0.99 0.40
+AHS_KB001-024-09|024|41|1733 11 9bris|1733-11-11|Joannes Wilhelmus|m|Conradus|Breuckman||Anna Gertrudis|Hünewinckel|Wilhelmus Breuckman|Anna Margaretha Hünewinckel||||0.48 0.40 0.99 0.56
+AHS_KB001-024-10|024|41|1733|1733|Anna Elisabet|w|Johanberndt|Mollman||Elisabet|Middelman|Anna Merman|Conrad Möllman|||kein Tagesdatum genannt|0.48 0.56 0.99 0.72
+AHS_KB001-024-11|024|41|1734 d. 4 Maij|1734-05-04|Johannes Damijanus|m||||||Johannes Damijanus Drian pastor in dieser parochia|Sibilla Gutzlo|||Eltern nicht genannt|0.48 0.72 0.99 0.90
+AHS_KB001-025-01|025|42|1734 12 Maij|1734-05-12|Anna Maria|w|Johannis|Druging||Anna Maria|Niehus|Anna Möllenberg|Johanbernd Möllman||||0.01 0.02 0.52 0.18
+AHS_KB001-025-02|025|42|1734 18 Maij|1734-05-18|Elisabeth|w|Johan|Kalfhus||Elisabeth|Gustede?|Elisabeth Kalfhus|Johan Stoltenberg?||Mutter_NN,Pate2||0.01 0.18 0.52 0.30
+AHS_KB001-025-03|025|42|1734 20 Maij|1734-05-20|Johanberndt|m|Johanbernd|Boman?||Elisabeth|Varnstege?|Johanberndt Benman?|Elisabeth Midellman||Vater_NN,Mutter_NN,Pate1||0.01 0.30 0.52 0.42
+AHS_KB001-025-04|025|42|1734 24 Maij|1734-05-24|Elisabeth|w|Herman|Höfner||Catharina|Pennekamp|Elisabeth Mertens|Henrich Höfner||||0.01 0.42 0.52 0.51
+AHS_KB001-025-05|025|42|1734 2 Junij|1734-06-02|Anna Maria|w|Johanhenrich|Simon||Margaretha|Bucker|Anna Maria Simon|Dirchwillm Bucker||||0.01 0.51 0.52 0.62
+AHS_KB001-025-06|025|42|1734 14 Julij|1734-07-14|Dirich|m|Gerhart|Pill||Anna|Mollman|Dirich Pill|Christina Breuckman||||0.01 0.62 0.52 0.72
+AHS_KB001-025-07|025|42|1734 28 Aug.|1734-08-28|Anna Maria|w|Dirchwillm|Niehus||Elisabeth|Niehus|Anna Maria Niehus|Dirchwillm Niehus||||0.01 0.72 0.52 0.82
+AHS_KB001-025-08|025|42|1734 d. 8 8bris|1734-10-08|Anna Catharina|w|Conradt|Breuckman||Gerdrut|Hünewinckel|Anna Catharina Hunewinckel|Johangerhart Breuckman||||0.01 0.82 0.52 0.95
+AHS_KB001-025-09|025|43|1734 12 Novembris|1734-11-12|Anna Gerdrut|w|Nicolaus|Kruse||Margaretha|Henckholt|Anna Gerdrut Midelman|Stepha. Hußman||||0.48 0.02 0.99 0.14
+AHS_KB001-025-10|025|43|1735 3 Feb.|1735-02-03|Anna Gerdrut|w|Johanhenrich|Breuckman||Catharina|Rüters|Anna Gerdrut Breuckman|Dirich Imenkamp|||Zwilling mit AHS_KB001-025-11|0.48 0.14 0.99 0.27
+AHS_KB001-025-11|025|43|1735 3 Feb.|1735-02-03|Dirich|m|Johanhenrich|Breuckman||Catharina|Rüters|Anna Gerdrut Breuckman|Dirich Imenkamp|||Zwilling mit AHS_KB001-025-10|0.48 0.14 0.99 0.27
+AHS_KB001-025-12|025|43|1735 7 Maij|1735-05-07|Johanhenrich|m|Johandirich|Kruse||Sibila|Breuckman|Henrich Bußman|Sibila Gutzlo||||0.48 0.27 0.99 0.39
+AHS_KB001-025-13|025|43|1735 d. 12 Maij|1735-05-12|Anna Engla|w|Johannes|Pötters||Catharina|Westhus|Anna Engala Dammen|Henrich Schulte||||0.48 0.39 0.99 0.50
+AHS_KB001-025-14|025|43|1735 29 Maij|1735-05-29|Johanberndt|m|Johanberndt|Lobeck||Maria|Wortman|Johannes Druging|Sibila Ortman||||0.48 0.50 0.99 0.60
+AHS_KB001-025-15|025|43|1735 30 Maij|1735-05-30|Johanwilm|m|Albert|Velthusen||Gerdrut|Bußman|Johanwilm Hofschmit|Elisabeth Wefer||||0.48 0.60 0.99 0.70
+AHS_KB001-025-16|025|43|1735 10 Junij|1735-06-10|Anna Catharina|w|Johanwillm|Mengelkamp||Engel|Pill|Catharina Homan|Gerhart Pill||||0.48 0.70 0.99 0.80
+AHS_KB001-025-17|025|43|1735 d. 26 Junij|1735-06-26|Anna Sibila Petronela|w|Johanberndt|Dres||Catharina|Bußman|Anna Sibila Petronela Munch|Vicarius Burman||||0.48 0.80 0.99 0.91
