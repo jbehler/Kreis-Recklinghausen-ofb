@@ -2303,6 +2303,7 @@
 ;Tod->Person;STA_S_1876-022;T:HOR_KB003-054-03:M;Ehefrau von Joseph Neveling
 ;Tod->Person;STA_S_1876-071;H:HOR_KB006_2-025-03:B;Ehemann von Anna Maria Gertrud Schwarzhoff
 ;Tod->Person;STA_S_1877-010;H:HOR_KB006_2-009-09:F;Ehefrau von Wilhelm Westermann
+;Tod->Person;STA_S_1877-075;T:HOR_KB006_1-012-09:V;Ehemann von Anna Margaretha Krause
 ;Tod->Person;STA_S_1877-090;T:HOR_KB007-009-02:V;"Ehemann von Anna Catharina Rottmann; 2 Taufeltern-Einträge desselben Paares (1861–1866) zusammengeführt"
 ;Tod->Person;STA_S_1878-055;T:HOR_KB006_1-003-04:V;Ehemann von Maria Catharina Ophoff
 ;Tod->Person;STA_S_1878-069;T:HOR_KB006_1-037-05:V;Ehemann von Anna Maria Burstedde
@@ -2599,7 +2600,6 @@
 ;Tod->Person;HOR_KB008_2-025-05;T:HOR_KB007-027-06:M;Ehefrau von Wilhelm Sindern
 ;Tod->Person;HOR_KB008_2-026-05;T:HOR_KB003-057-09:M;Ehefrau von Johann Wilhelm Besselmann
 ;Tod->Person;HOR_KB008_2-026-06;T:HOR_KB006_1-012-09:M;Ehefrau von Caspar Inkmann
-;Tod->Person;HOR_KB008_2-027-02;T:HOR_KB006_1-012-09:V;Ehemann von Anna Margaretha Krause
 ;Tod->Person;HOR_KB008_2-027-04;T:HOR_KB007-012-03:M;"Ehefrau von Hermann Halstrick; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB008_2-033-03;T:HOR_KB006_1-025-02:M;Ehefrau von Antonn Elfert
 ;Tod->Person;HOR_KB008_2-035-03;T:HOR_KB007-034-05:M;Ehefrau von Wilhelm Elfert
