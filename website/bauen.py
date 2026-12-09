@@ -176,12 +176,16 @@ def ereignisse():
     for z in lies(HOR / "standesamt_sterbefaelle.csv"):
         if z["ID"] not in gleich:
             erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod_ISO"], [z["NN"]]))
-    # Datteln, Waltrop und Ahsen: bisher nur Taufen
+    # Datteln, Waltrop und Ahsen: Taufen (und vorhandene Heiraten)
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
                       ("Ahsen", AHS / "taufen_ahsen.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Taufen", z["Datum_ISO"], [z["Vater_Nachname"], z["Mutter_Nachname"]]))
+    for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),):
+        if pfad.exists():
+            for z in lies(pfad):
+                erg[ort].append(("Heiraten", z["Datum_ISO"], [z["Br_NN"], z["Braut_NN"]]))
     return erg
 
 
@@ -366,6 +370,25 @@ def ds_erstes_kind(ziel):
         tag, art, tid = min(kinder)
         zeilen.append(["Horneburg", f["FID"], heirat.isoformat(), tag.isoformat(), art,
                        round((tag - heirat).days / 30.4375, 1), tid])
+    # Ahsen: verknüpfte Familien aus ahsen/ofb_familien.csv
+    if (AHS / "ofb_familien.csv").exists() and (AHS / "taufen_ahsen.csv").exists():
+        ahs_taufen = {t["ID"]: t for t in lies(AHS / "taufen_ahsen.csv")}
+        for f in lies(AHS / "ofb_familien.csv"):
+            heirat = datum(f["Heirat"][:10])
+            if not heirat or not f.get("Kinder_Taufe_IDs"):
+                continue
+            kinder = []
+            for tid in f["Kinder_Taufe_IDs"].split(","):
+                t_row = ahs_taufen.get(tid.strip())
+                t = datum(t_row["Datum_ISO"]) if t_row else None
+                if t:
+                    g = geburt_aus_bemerkung(t_row.get("Bemerkung", ""), t)
+                    kinder.append((g or t, "Geburt" if g else "Taufe", t_row["ID"]))
+            if not kinder:
+                continue
+            tag, art, tid = min(kinder)
+            zeilen.append(["Ahsen", f["FID"], heirat.isoformat(), tag.isoformat(), art,
+                           round((tag - heirat).days / 30.4375, 1), tid])
     schreib(ziel / "erstes_kind.csv", ["Ort", "Familie", "Heirat", "Erstes_Kind", "Datum_Art", "Monate", "Taufe_ID"], zeilen)
 
 
@@ -548,28 +571,80 @@ def ds_heiratsalter(ziel):
                         alter, quelle = round(a, 2), "Heiratseintrag (Alter)"
             if alter is not None:
                 zeilen.append(["Horneburg", hid, d.isoformat(), p["PID"], p["Geschlecht"], ehe, alter, quelle])
+    # Ahsen: aus verknüpfter Taufe (ofb_familien.csv), sonst aus geb./Alter in Bemerkung
+    if (AHS / "heiraten_ahsen.csv").exists():
+        ahs_taufen = {t["ID"]: t for t in lies(AHS / "taufen_ahsen.csv")} if (AHS / "taufen_ahsen.csv").exists() else {}
+        ahs_fam = {f["Heirat_ID"]: f for f in lies(AHS / "ofb_familien.csv")} if (AHS / "ofb_familien.csv").exists() else {}
+        gesehene_taufen = set()
+        for h in sorted(lies(AHS / "heiraten_ahsen.csv"), key=lambda x: (x["Datum_ISO"], x["ID"])):
+            d = datum(h["Datum_ISO"])
+            if not d:
+                continue
+            fam = ahs_fam.get(h["ID"], {})
+            bem = h.get("Bemerkung", "")
+            witw_txt = h.get("Witwenstand", "")
+            for rolle, geschl, tfeld in (("B", "m", "Mann_Taufe_ID"), ("F", "w", "Frau_Taufe_ID")):
+                mann = rolle == "B"
+                tid = fam.get(tfeld, "").strip()
+                witw = bool(re.search(
+                    r"beide|Bräutigam|Witwer" if mann else r"beide|Braut|Witt?we", witw_txt, re.I
+                )) or (tid and tid in gesehene_taufen)
+                if tid:
+                    gesehene_taufen.add(tid)
+                ehe = "wieder" if witw else "erste"
+                alter, quelle = None, ""
+                if tid and tid in ahs_taufen:
+                    td = datum(ahs_taufen[tid]["Datum_ISO"])
+                    if td:
+                        g = geburt_aus_bemerkung(ahs_taufen[tid].get("Bemerkung", ""), td)
+                        ref = g or td
+                        if 12 <= (d - ref).days / 365.25 <= 90:
+                            alter, quelle = jahre_zwischen(ref, d), ("Geburt" if g else "Taufe")
+                if alter is None:
+                    mg = re.search(r"geb\.\s*Br:\s*(\d{4}-\d{2}-\d{2})" if mann else r"geb\.\s*(?:Br:[^;,]*,\s*)?Braut:\s*(\d{4}-\d{2}-\d{2})", bem)
+                    g = datum(mg.group(1)) if mg else None
+                    if g and 12 <= (d - g).days / 365.25 <= 90:
+                        alter, quelle = jahre_zwischen(g, d), "Heiratseintrag (Geburtstag)"
+                if alter is None:
+                    ma = re.search(r"Alter\s+Br:\s*([^,;]+)" if mann else r"Alter\s+(?:Br:[^,;]*,\s*)?Braut:\s*([^,;]+)", bem)
+                    if ma and "?" not in ma.group(1):
+                        txt = ma.group(1).strip()
+                        a = alter_aus_angabe(txt)
+                        if a is None and re.fullmatch(r"\d{2}", txt):
+                            a = float(txt)
+                        if a is not None and 12 <= a <= 90:
+                            alter, quelle = round(a, 2), "Heiratseintrag (Alter)"
+                if alter is not None:
+                    zeilen.append(["Ahsen", h["ID"], d.isoformat(), tid or f"{h['ID']}:{rolle}", geschl, ehe, alter, quelle])
     schreib(ziel / "heiratsalter.csv", ["Ort", "Heirat_ID", "Heirat", "PID", "Geschlecht", "Ehe", "Alter", "Alter_Art"], zeilen)
     print(f"Heiratsalter: {len(zeilen)} Eheschließungen mit Alter")
 
 
 def ds_entscheidungen(ziel):
-    n = defaultdict(Counter)
-    for datei in ("verknuepfung_vorschlaege.csv", "verknuepfungen_manuell.csv"):
-        for z in lies(HOR / datei):
-            e = z["Entscheidung"].strip()
-            n[z["Typ"]]["Ja" if e == "J" else "Nein" if e in ("N", "VERBOTEN") else "Offen"] += 1
-    schreib(ziel / "entscheidungen.csv", ["Ort", "Typ", "Offen", "Ja", "Nein"],
-            [["Horneburg", t, c["Offen"], c["Ja"], c["Nein"]] for t, c in sorted(n.items())])
+    zeilen = []
+    for ort, ordner in (("Horneburg", HOR), ("Ahsen", AHS)):
+        n = defaultdict(Counter)
+        for datei in ("verknuepfung_vorschlaege.csv", "verknuepfungen_manuell.csv"):
+            pfad = ordner / datei
+            if not pfad.exists():
+                continue
+            for z in lies(pfad):
+                e = z["Entscheidung"].strip()
+                n[z["Typ"]]["Ja" if e == "J" else "Nein" if e in ("N", "VERBOTEN") else "Offen"] += 1
+        for t, c in sorted(n.items()):
+            zeilen.append([ort, t, c["Offen"], c["Ja"], c["Nein"]])
+    schreib(ziel / "entscheidungen.csv", ["Ort", "Typ", "Offen", "Ja", "Nein"], zeilen)
 
 
 def fortschritt(ordner):
     fertig = defaultdict(set)
-    p = ordner / "agenten" / "fortschritt.txt"
-    if p.exists():
-        for z in p.read_text(encoding="utf-8").splitlines():
-            t = z.split()
-            if len(t) >= 3 and t[2] == "fertig" and t[1].isdigit():
-                fertig[t[0]].add(int(t[1]))
+    for rel in (Path("agenten/fortschritt.txt"), Path("agenten/heiraten/fortschritt.txt"), Path("agenten/sterbefaelle/fortschritt.txt")):
+        p = ordner / rel
+        if p.exists():
+            for z in p.read_text(encoding="utf-8").splitlines():
+                t = z.split()
+                if len(t) >= 3 and t[2] == "fertig" and t[1].isdigit():
+                    fertig[t[0]].add(int(t[1]))
     return fertig
 
 
@@ -585,7 +660,7 @@ def ds_quellen(ziel):
         for z in lies(HOR / datei):
             eintr[(ort, z["Signatur"])].append(jahr(z[dfeld]) or jahr(z.get("Datum_Begraebnis")))
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
-                      ("Ahsen", AHS / "taufen_ahsen.csv")):
+                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Ahsen", AHS / "heiraten_ahsen.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(z["Datum_ISO"]))

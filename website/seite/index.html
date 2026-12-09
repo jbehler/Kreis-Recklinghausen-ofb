@@ -104,7 +104,7 @@ window.ofbZeige = () => {
     <p class="ofb-note" data-ort="Horneburg">Taufen sind bis 1904 erfasst, Heiraten bis 1922, Sterbefälle bis 1938 (ab 1925 nur aus dem Standesamt Waltrop). Standesamtliche Sterbefälle, die einem Kirchenbucheintrag zugeordnet sind, zählen nur einmal. KB014 (Aldekerk) ist nicht enthalten.</p>
     <p class="ofb-note" data-ort="Datteln" hidden>Erfasst sind die Taufbücher KB028 (1878–1898) und KB024 (1854–1877) sowie die Anfänge von KB022 (ab 1840) und KB006 (ab 1695). Den genauen Stand zeigt die Quellenliste unten.</p>
     <p class="ofb-note" data-ort="Waltrop" hidden>Das Taufbuch KB022_1 (1855–1874) ist vollständig erfasst. Den Stand der weiteren Bücher zeigt die Quellenliste unten.</p>
-    <p class="ofb-note" data-ort="Ahsen" hidden>Die Erfassung beginnt mit dem Taufbuch KB015 (1860–1901), danach folgen die älteren Taufbücher. Solange noch keine Taufen erfasst sind, bleiben die Grafiken für Ahsen leer; den Stand zeigt die Quellenliste unten.</p>
+    <p class="ofb-note" data-ort="Ahsen" hidden>Alle 7 Taufbücher (1715–1901, Dubletten der Parallelbücher KB003/KB004/KB005_1 zusammengeführt) sowie die Heiratsbücher KB013 und KB019 (1852–1924) sind erfasst. Die älteren Heiratsbücher und die Sterbebücher folgen; den Stand zeigt die Quellenliste unten.</p>
   </section>
 
   <section class="ofb-card" id="monate">
@@ -694,33 +694,33 @@ window.ofbZeige = () => {
 
   <section class="ofb-card" id="erstes-kind">
     <h2>Von der Hochzeit bis zum ersten Kind</h2>
-    <div class="ofb-bar" data-ort="Horneburg">
+    <div class="ofb-bar" data-ort="Horneburg Ahsen">
       <select class="dash-select" id="kindzeitraum" aria-label="Zeitraum der Hochzeit">
         <option value="alle">alle Hochzeiten</option>
       </select>
     </div>
-    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="kindabstand" data-source="erstes_kind" data-ort="Horneburg"></div>
-    <h3 class="ofb-h3" data-ort="Horneburg">Entwicklung je 50 Jahre (nach Jahr der Hochzeit)</h3>
-    <div class="ofb-chart dash-skeleton" data-draw="kindzeit" data-source="erstes_kind" data-ort="Horneburg"></div>
-    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Diese Auswertung braucht Heiraten, die mit den Taufen der Kinder zu Familien verknüpft sind. Für Datteln, Waltrop und Ahsen sind bisher nur Taufen erfasst bzw. geplant.</p>
-    <p class="ofb-note" data-ort="Horneburg">Familien des OFB mit genauem Heiratsdatum und mindestens einem getauften Kind mit genauem Datum. Gezählt wird das früheste bekannte Kind: sein Geburtsdatum, wenn es im Taufeintrag vermerkt ist (meist ab etwa 1800), sonst das Taufdatum (meist 0–3 Tage nach der Geburt). Ein früheres Kind, das anderswo getauft wurde, nicht verzeichnet oder nicht zugeordnet ist, fehlt; lange Abstände sind deshalb mit Vorsicht zu lesen. Kinder vor der Hochzeit stehen in einer eigenen Gruppe und zählen nicht zum Median. Hohle Punkte: weniger als 20 Familien im Zeitraum.</p>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="kindabstand" data-source="erstes_kind" data-ort="Horneburg Ahsen"></div>
+    <h3 class="ofb-h3" data-ort="Horneburg Ahsen">Entwicklung je 50 Jahre (nach Jahr der Hochzeit)</h3>
+    <div class="ofb-chart dash-skeleton" data-draw="kindzeit" data-source="erstes_kind" data-ort="Horneburg Ahsen"></div>
+    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Diese Auswertung braucht Heiraten, die mit den Taufen der Kinder zu Familien verknüpft sind. Für Datteln und Waltrop sind bisher nur Taufen erfasst bzw. geplant.</p>
+    <p class="ofb-note" data-ort="Horneburg Ahsen">Familien des OFB mit genauem Heiratsdatum und mindestens einem getauften Kind mit genauem Datum. Gezählt wird das früheste bekannte Kind: sein Geburtsdatum, wenn es im Taufeintrag vermerkt ist (meist ab etwa 1800), sonst das Taufdatum (meist 0–3 Tage nach der Geburt). Ein früheres Kind, das anderswo getauft wurde, nicht verzeichnet oder nicht zugeordnet ist, fehlt; lange Abstände sind deshalb mit Vorsicht zu lesen. Kinder vor der Hochzeit stehen in einer eigenen Gruppe und zählen nicht zum Median. Hohle Punkte: weniger als 20 Familien im Zeitraum.</p>
   </section>
 
   <section class="ofb-card" id="heiratsalter">
     <h2>Heiratsalter nach Zeitpunkt der Hochzeit</h2>
-    <div class="ofb-bar" data-ort="Horneburg">
+    <div class="ofb-bar" data-ort="Horneburg Ahsen">
       <select class="dash-select" id="ehe" aria-label="Welche Ehen">
         <option value="erste">erste Ehe</option>
         <option value="wieder">Wiederheirat (Witwer, Witwen)</option>
       </select>
     </div>
-    <div class="ofb-legend" data-ort="Horneburg">
+    <div class="ofb-legend" data-ort="Horneburg Ahsen">
       <span><i class="ofb-sw" data-serie="0"></i>Männer</span>
       <span><i class="ofb-sw" data-serie="1"></i>Frauen</span>
     </div>
-    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="heiratchart" data-source="heiratsalter" data-ort="Horneburg"></div>
-    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Für Datteln, Waltrop und Ahsen sind bisher nur Taufen erfasst bzw. geplant. Das Heiratsalter lässt sich erst berechnen, wenn auch die Heiratsbücher erfasst sind.</p>
-    <p class="ofb-note" data-ort="Horneburg">Durchschnittsalter von Bräutigam und Braut bei Hochzeiten in Horneburg (Kirchenbuch, ab 1874 auch Standesamt). Das Alter stammt aus der Taufe, wenn sie der Person im OFB zugeordnet ist (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Alters- oder Geburtsangabe im Heiratseintrag; die meisten Heiratseinträge vor etwa 1810 nennen kein Alter. Kirchliche und standesamtliche Trauung desselben Paares zählen einmal. Wiederheirat: Der Eintrag nennt Witwer oder Witwe, oder die Person hat im OFB schon früher geheiratet. Eine frühere Ehe anderswo ist nicht immer erkennbar, einzelne Wiederheiraten können deshalb als erste Ehe zählen. Wiederheiraten sind selten und deshalb je 50 Jahre zusammengefasst. Hohle Punkte: weniger als 20 Personen, Zeiträume mit weniger als 5 fehlen. <span data-n="heiratstand"></span></p>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="heiratchart" data-source="heiratsalter" data-ort="Horneburg Ahsen"></div>
+    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Für Datteln und Waltrop sind bisher nur Taufen erfasst bzw. geplant. Das Heiratsalter lässt sich erst berechnen, wenn auch die Heiratsbücher erfasst sind.</p>
+    <p class="ofb-note" data-ort="Horneburg Ahsen">Durchschnittsalter von Bräutigam und Braut bei Hochzeiten (Kirchenbuch, in Horneburg ab 1874 auch Standesamt). Das Alter stammt aus der Taufe, wenn sie der Person im OFB zugeordnet ist (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Alters- oder Geburtsangabe im Heiratseintrag; die meisten Heiratseinträge vor etwa 1810 nennen kein Alter. Kirchliche und standesamtliche Trauung desselben Paares zählen einmal. Wiederheirat: Der Eintrag nennt Witwer oder Witwe, oder die Person hat im OFB schon früher geheiratet. Eine frühere Ehe anderswo ist nicht immer erkennbar, einzelne Wiederheiraten können deshalb als erste Ehe zählen. Wiederheiraten sind selten und deshalb je 50 Jahre zusammengefasst. Hohle Punkte: weniger als 20 Personen, Zeiträume mit weniger als 5 fehlen. <span data-n="heiratstand"></span></p>
   </section>
 
   <section class="ofb-card" id="vornamen">
@@ -753,14 +753,14 @@ window.ofbZeige = () => {
     </div>
     <p class="ofb-note">Alle Bücher der Pfarrei bei Matricula, Stand 7.12.2026, dazu die erfassten Standesamtsregister. Offen sind Tauf-, Heirats- und Sterbebücher, die noch nicht erfasst sind. Ergänzend sind Abschriften, Register, Firmungen und historische Einträge. Zeitraum laut Matricula; bei erfassten Büchern zeigt der Tooltip die Jahre der erfassten Einträge. KB014 Horneburg (Kinder-Sterbefälle, Aldekerk) ist ausgeschlossen.</p>
     <h3 class="ofb-h3">Verknüpfungsvorschläge</h3>
-    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Verknüpfungsvorschläge gibt es bisher nur für Horneburg. Für Datteln, Waltrop und Ahsen entstehen sie, sobald neben den Taufen auch Heiraten und Sterbefälle erfasst sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
-    <div class="ofb-legend" data-ort="Horneburg">
+    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Verknüpfungsvorschläge gibt es bisher für Horneburg und Ahsen. Für Datteln und Waltrop entstehen sie, sobald neben den Taufen auch Heiraten und Sterbefälle erfasst sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
+    <div class="ofb-legend" data-ort="Horneburg Ahsen">
       <span><i class="ofb-sw ofb-sw-dick" data-serie="1"></i>offen</span>
       <span><i class="ofb-sw ofb-sw-dick" data-serie="0"></i>Ja</span>
       <span><i class="ofb-sw ofb-sw-dick" data-serie="2"></i>Nein</span>
     </div>
-    <div class="ofb-chart dash-skeleton" data-draw="entschchart" data-source="entscheidungen" data-ort="Horneburg"></div>
-    <p class="ofb-note" data-ort="Horneburg">Offen sind Vorschläge aus verknuepfung_vorschlaege.csv ohne Entscheidung und Einträge mit „?“ in verknuepfungen_manuell.csv. Ja/Nein: Entscheidungen von Jörg.</p>
+    <div class="ofb-chart dash-skeleton" data-draw="entschchart" data-source="entscheidungen" data-ort="Horneburg Ahsen"></div>
+    <p class="ofb-note" data-ort="Horneburg Ahsen">Offen sind Vorschläge aus verknuepfung_vorschlaege.csv ohne Entscheidung und Einträge mit „?“ in verknuepfungen_manuell.csv. Ja/Nein: Entscheidungen von Jörg.</p>
   </section>
 
   <details id="methode">
@@ -768,7 +768,7 @@ window.ofbZeige = () => {
     <p data-ort="Horneburg">Grundlage sind die katholischen Kirchenbücher von St. Maria Magdalena Horneburg (Matricula, Bistumsarchiv Münster) und für die Sterbefälle 1874–1938 die Register des Standesamts Waltrop (Landesarchiv NRW), wie sie im Projekt transkribiert sind. Gezählt wird nach dem Datum des Eintrags (Taufe, Trauung, Tod bzw. Begräbnis). Lücken und Sprünge in den Kurven können auch an fehlenden oder schwer lesbaren Seiten liegen. Die Familiennamen sind für diese Übersicht nach Schreibvarianten zusammengefasst; in den Daten bleiben sie quellengetreu.</p>
     <p data-ort="Datteln" hidden>Grundlage sind die Taufbücher von St. Amandus Datteln (Matricula, Bistumsarchiv Münster), wie sie im Projekt transkribiert sind. Gezählt wird nach dem Taufdatum. Die Familiennamen sind für diese Übersicht nach gleich klingenden Schreibweisen zusammengefasst; in den Daten bleiben sie quellengetreu.</p>
     <p data-ort="Waltrop" hidden>Grundlage ist das Taufbuch KB022_1 von St. Peter Waltrop (Matricula, Bistumsarchiv Münster). Die Einträge werden von ChatGPT erfasst und von Claude unabhängig gegengelesen; Abweichungen entscheidet Jörg am Original. Gezählt wird nach dem Taufdatum.</p>
-    <p data-ort="Ahsen" hidden>Grundlage sind die Taufbücher von St. Marien Ahsen (Matricula, Bistumsarchiv Münster). Die Erfassung durch Gemini beginnt mit KB015 (1860–1901); Jörg prüft die unsicheren Stellen am Original. Gezählt wird nach dem Taufdatum.</p>
+    <p data-ort="Ahsen" hidden>Grundlage sind die katholischen Kirchenbücher von St. Marien Ahsen (Matricula, Bistumsarchiv Münster): alle 7 Taufbücher (1715–1901, Dubletten zusammengeführt) sowie die Heiratsbücher KB013 und KB019 (1852–1924). Gezählt wird nach dem Datum des Eintrags (Taufe bzw. Trauung); Taufen und Heiraten sind bereits automatisch verknüpft (eindeutige Fälle) bzw. als Vorschläge für Jörg aufbereitet.</p>
   </details>
 </div>
 
@@ -811,9 +811,11 @@ dash.draw('lead', (el) => {
   if (!r) { el.textContent = 'Für ' + ort + ' sind noch keine Einträge erfasst.'; return; }
   const b = (t) => { const e = document.createElement('b'); e.textContent = t; return e; };
   const satz = (...xs) => xs.forEach((x) => el.append(typeof x === 'string' ? document.createTextNode(x) : x));
-  if (r.Heiraten || r.Sterbefaelle) {
+  if (r.Heiraten && r.Sterbefaelle) {
     satz('Erfasst sind ', b(window.ofbZahl(r.Taufen)), ' Taufen, ', b(window.ofbZahl(r.Heiraten)), ' Heiraten und ', b(window.ofbZahl(r.Sterbefaelle)), ' Sterbefälle aus den Jahren ', b(String(r.Von)), ' bis ', b(String(r.Bis)), '.');
     if (r.Spitzenjahr) satz(' Die meisten Sterbefälle in einem Jahr verzeichnen die Bücher ', b(String(r.Spitzenjahr)), ' mit ', b(window.ofbZahl(r.Spitzenwert)), ' Toten.');
+  } else if (r.Heiraten) {
+    satz('Erfasst sind bisher ', b(window.ofbZahl(r.Taufen)), ' Taufen und ', b(window.ofbZahl(r.Heiraten)), ' Heiraten aus den Jahren ', b(String(r.Von)), ' bis ', b(String(r.Bis)), '. Sterbefälle von ' + ort + ' sind noch nicht erfasst; den Bearbeitungsstand zeigt die Quellenliste am Ende der Seite.');
   } else {
     satz('Erfasst sind bisher ', b(window.ofbZahl(r.Taufen)), ' Taufen aus den Jahren ', b(String(r.Von)), ' bis ', b(String(r.Bis)), '. Heiraten und Sterbefälle von ' + ort + ' sind noch nicht erfasst; die Auswertungen unten beruhen deshalb nur auf den Taufen. Den Bearbeitungsstand zeigt die Quellenliste am Ende der Seite.');
   }
