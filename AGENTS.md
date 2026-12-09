@@ -86,7 +86,7 @@ Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Pr
 
 ## Stand (Dezember 2026)
 - Horneburg: Kirchenbücher und Standesamt erfasst und verknüpft; ca. 8.480 Personen, 2.178 Familien, Prüfung 0 Unstimmigkeiten.
-- Offene Entscheidungen für Jörg: Wesener (Tod 1852 = Ehemann Füsting; Taufe 1771), Pühs/Püks gleiche Familie, Werner Bencke 1795; ca. 360 Heirat→Taufe- und 290 Tod→Person-Vorschläge.
+- Offene Entscheidungen für Jörg: Wesener (Tod 1852 = Ehemann Füsting; Taufe 1771), Pühs/Püks gleiche Familie, Werner Bencke 1795; ca. 360 Heirat→Taufe- und 290 Tod→Person-Vorschläge, 75 STA-Tod=Tod-Vorschläge (Standesamt = Kirchenbuch bei abweichender Schreibweise, z. B. Inkmann/Jackmann).
 - Datteln Taufen: KB028 (1878–1897) fertig, 2.411 Taufen, Nummern lückenlos. KB024 (1854–1877) fertig (Bilder 1–241), 2.583 Taufen, Nummern je Jahrgang lückenlos, Jahresabschlüsse in `*_sonstiges`. KB022 (1840–1853, 144 Bilder, 10 Einträge je Doppelseite): Bilder 1–10 fertig (1840 Nr. 1–79), weiter ab Bild 11. Danach KB019, KB016 …
 - Arbeitsweise ab KB022 (mit Jörg abgestimmt): Pakete zu 5 Bildern; je Doppelseite nur 4 Ausschnitte (y 0.12–0.58 und 0.54–1.0, jeweils links x 0–0.52 und rechts x 0.48–1.0, Zielbreite 900) mit `horneburg/tile.py`. Nummerierte Nottaufen/Totgeburten ohne Namen stehen in `*_sonstiges` mit „Nr. x/Jahr“ (für die Lückenprüfung mitzählen). Taufender 1840: Hackfurth Pfr., vertretungsweise Lephoff? (Horneburg).
 - Bekannte Leseunsicherheiten Datteln: Stand „Weber?“ (evtl. Maler) und „Höfner?“ (evtl. Kötter) einheitlich markiert, später gesammelt prüfen; Namensvarianten (Pflips/Philips, Joemann/Jömann, S/L/T-Anfangsbuchstaben).

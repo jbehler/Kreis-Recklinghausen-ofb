@@ -10,7 +10,7 @@
 Neu erzeugen: `python3 sta2csv.py`, `python3 sta_tod2csv.py`. Download weiterer Bände: `python3 lav_dl.py <DFG-Viewer- oder METS-URL>`.
 Verknüpfung in `ofb_link.py` (Modul `sta.py`):
 - **STA-Heirat=Heirat**: standesamtliche und kirchliche Trauung desselben Paares (Kirche −40…+120 Tage) → eine Familie, zwei MARR-Ereignisse (TYPE Standesamt / Kirche)
-- **STA-Tod=Tod**: Standesamts- und Kirchenbuch-Sterbefall derselben Person (Tod ±3 Tage bzw. Begräbnis 0–8 Tage später, Name inkl. Geburtsname)
+- **STA-Tod=Tod**: Standesamts- und Kirchenbuch-Sterbefall derselben Person (Tod ±3 Tage bzw. Begräbnis 0–8 Tage später, Name inkl. Geburtsname); Fälle mit abweichender Schreibweise (Beste/Bette, Inkmann/Jackmann: Vorname ähnlich oder Familienname zu ≥ 60 % gleich) nur als Vorschlag
 - danach normale Schritte Tod→Person / Heirat→Taufe, jetzt mit Geburtsdatum, Alter und Eltern aus dem Standesamt
 Entscheidungen wie bisher in verknuepfungen_auto.csv (N) bzw. verknuepfung_vorschlaege.csv (J).
 
