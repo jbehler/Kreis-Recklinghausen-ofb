@@ -667,6 +667,24 @@ window.ofbZeige = () => {
     <p class="ofb-note" data-ort="Horneburg">Anteil der Getauften mit vollständigem Taufdatum, deren Sterbeeintrag im OFB zugeordnet ist und die vor dem 1. bzw. 5. Lebensjahr starben. Es sind Mindestwerte: Kinder, deren Tod nicht verzeichnet oder nicht zugeordnet ist, zählen als überlebend. Hohle Punkte: weniger als 50 Getaufte im Jahrzehnt. In den 1650er–1670er und 1780er–1790er Jahren verzeichnen die Sterbebücher auffallend wenige Kinder; die niedrigen Werte dort sagen eher etwas über die Bücher als über die Sterblichkeit.</p>
   </section>
 
+  <section class="ofb-card" id="lebenserwartung">
+    <h2>Lebenserwartung nach Geburtsjahrzehnt</h2>
+    <div class="ofb-bar" data-ort="Horneburg">
+      <select class="dash-select" id="lebenab" aria-label="Wer wird gezählt">
+        <option value="0">ab Geburt (alle Verstorbenen)</option>
+        <option value="15">wer 15 Jahre alt wurde</option>
+      </select>
+    </div>
+    <div class="ofb-legend" data-ort="Horneburg">
+      <span><i class="ofb-sw" data-serie="0"></i>Männer</span>
+      <span><i class="ofb-sw" data-serie="1"></i>Frauen</span>
+      <span><i class="ofb-sw" data-serie="5"></i>alle</span>
+    </div>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="lebenchart" data-source="lebensalter" data-ort="Horneburg"></div>
+    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Für Datteln, Waltrop und Ahsen sind bisher nur Taufen erfasst bzw. geplant. Die Lebenserwartung lässt sich erst berechnen, wenn auch die Sterbebücher erfasst sind.</p>
+    <p class="ofb-note" data-ort="Horneburg">Durchschnittlich erreichtes Alter der in Horneburg Gestorbenen, nach Jahrzehnt der Geburt; Totgeburten zählen nicht. Das Alter stammt aus Taufe und Tod, wenn beide im OFB derselben Person zugeordnet sind (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Altersangabe im Sterbeeintrag; das Geburtsjahr ist dann zurückgerechnet. Altersangaben ohne Zahl („infans“, „alt“) und unsichere Lesungen zählen nicht. Ein Todesfall, der im Kirchenbuch und beim Standesamt steht, aber im OFB nicht verknüpft ist, wird nur einmal gezählt (gleiches Geschlecht, gleicher erster Vorname, höchstens 3 Tage Abstand). Gezeigt werden nur Jahrzehnte, für die das Ergebnis tragfähig ist: Vor etwa 1810 nennen die Sterbebücher meist kein Alter, und die Sterbefälle sind nur bis 1938 erfasst, wer länger lebte, fehlt. Hohle Punkte: weniger als 20 Verstorbene oder Geburtsjahrzehnt, aus dem noch Lebende 1938 fehlen können. Wer fortzog und anderswo starb, fehlt ebenfalls. <span data-n="lebenstand"></span></p>
+  </section>
+
   <section class="ofb-card" id="erstes-kind">
     <h2>Von der Hochzeit bis zum ersten Kind</h2>
     <div class="ofb-bar" data-ort="Horneburg">
@@ -679,6 +697,23 @@ window.ofbZeige = () => {
     <div class="ofb-chart dash-skeleton" data-draw="kindzeit" data-source="erstes_kind" data-ort="Horneburg"></div>
     <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Diese Auswertung braucht Heiraten, die mit den Taufen der Kinder zu Familien verknüpft sind. Für Datteln, Waltrop und Ahsen sind bisher nur Taufen erfasst bzw. geplant.</p>
     <p class="ofb-note" data-ort="Horneburg">Familien des OFB mit genauem Heiratsdatum und mindestens einem getauften Kind mit genauem Datum. Gezählt wird das früheste bekannte Kind: sein Geburtsdatum, wenn es im Taufeintrag vermerkt ist (meist ab etwa 1800), sonst das Taufdatum (meist 0–3 Tage nach der Geburt). Ein früheres Kind, das anderswo getauft wurde, nicht verzeichnet oder nicht zugeordnet ist, fehlt; lange Abstände sind deshalb mit Vorsicht zu lesen. Kinder vor der Hochzeit stehen in einer eigenen Gruppe und zählen nicht zum Median. Hohle Punkte: weniger als 20 Familien im Zeitraum.</p>
+  </section>
+
+  <section class="ofb-card" id="heiratsalter">
+    <h2>Heiratsalter nach Zeitpunkt der Hochzeit</h2>
+    <div class="ofb-bar" data-ort="Horneburg">
+      <select class="dash-select" id="ehe" aria-label="Welche Ehen">
+        <option value="erste">erste Ehe</option>
+        <option value="wieder">Wiederheirat (Witwer, Witwen)</option>
+      </select>
+    </div>
+    <div class="ofb-legend" data-ort="Horneburg">
+      <span><i class="ofb-sw" data-serie="0"></i>Männer</span>
+      <span><i class="ofb-sw" data-serie="1"></i>Frauen</span>
+    </div>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="heiratchart" data-source="heiratsalter" data-ort="Horneburg"></div>
+    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Für Datteln, Waltrop und Ahsen sind bisher nur Taufen erfasst bzw. geplant. Das Heiratsalter lässt sich erst berechnen, wenn auch die Heiratsbücher erfasst sind.</p>
+    <p class="ofb-note" data-ort="Horneburg">Durchschnittsalter von Bräutigam und Braut bei Hochzeiten in Horneburg (Kirchenbuch, ab 1874 auch Standesamt). Das Alter stammt aus der Taufe, wenn sie der Person im OFB zugeordnet ist (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Alters- oder Geburtsangabe im Heiratseintrag; die meisten Heiratseinträge vor etwa 1810 nennen kein Alter. Kirchliche und standesamtliche Trauung desselben Paares zählen einmal. Wiederheirat: Der Eintrag nennt Witwer oder Witwe, oder die Person hat im OFB schon früher geheiratet. Eine frühere Ehe anderswo ist nicht immer erkennbar, einzelne Wiederheiraten können deshalb als erste Ehe zählen. Wiederheiraten sind selten und deshalb je 50 Jahre zusammengefasst. Hohle Punkte: weniger als 20 Personen, Zeiträume mit weniger als 5 fehlen. <span data-n="heiratstand"></span></p>
   </section>
 
   <section class="ofb-card" id="vornamen">
@@ -1029,6 +1064,90 @@ dash.draw('kinderchart', (el) => {
         ['vor dem 5. Geburtstag', `${window.ofbZahl(r.u5)} (${window.ofbProz(r.p5)})`]]);
     })
     .on('pointerleave', () => { linie.attr('visibility', 'hidden'); tip.weg(); });
+});
+
+// Liniengrafik je Jahrzehnt: punkte = [{x, werte: {schluessel: {v, n}}, hohl}], serien = [[schluessel, Name, Farbindex]]
+window.ofbLinien = (el, {punkte, serien, aria, yName, kopf, einheit, schritt = 10, xText = d3.format('d')}) => {
+  const W = Math.max(280, el.clientWidth), H = 300, m = {t: 24, r: 14, b: 26, l: 40};
+  const werte = punkte.flatMap((p) => serien.map(([k]) => p.werte[k]).filter((w) => w && w.n));
+  const x = d3.scaleLinear().domain(d3.extent(punkte, (p) => p.x)).range([m.l, W - m.r]);
+  if (punkte.length === 1) x.domain([punkte[0].x - schritt, punkte[0].x + schritt]);
+  const y = d3.scaleLinear().domain([0, d3.max(werte, (w) => w.v) || 1]).nice().range([H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', aria);
+  svg.append('g').attr('class', 'ofb-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format('d')));
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(punkte.length <= Math.floor(W / 70) ? punkte.map((p) => p.x) : null).ticks(Math.max(3, Math.floor(W / 90))).tickFormat(xText));
+  svg.append('text').attr('class', 'ofb-lbl').attr('x', 4).attr('y', 12).text(yName);
+  for (const [k, , c] of serien) {
+    const reihe = punkte.filter((p) => p.werte[k] && p.werte[k].n);
+    svg.append('path').datum(reihe).attr('fill', 'none').attr('stroke-width', 1.6).style('stroke', dash.colors[c])
+      .attr('d', d3.line().defined((p, i) => i === 0 || p.x - reihe[i - 1].x === schritt).x((p) => x(p.x)).y((p) => y(p.werte[k].v)));
+    svg.selectAll(null).data(reihe).join('circle').attr('cx', (p) => x(p.x)).attr('cy', (p) => y(p.werte[k].v)).attr('r', 3.5)
+      .style('stroke', dash.colors[c]).attr('stroke-width', 1.5).style('fill', (p) => p.hohl || p.werte[k].n < 20 ? 'var(--color-panel)' : dash.colors[c]);
+  }
+  const tip = window.ofbTip(el);
+  const linie = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('visibility', 'hidden');
+  const f1 = window.ofbFmt.format('.1f');
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+    .on('pointermove', (ev) => {
+      const [px] = d3.pointer(ev);
+      const p = d3.least(punkte, (q) => Math.abs(x(q.x) - px)); if (!p) return;
+      linie.attr('x1', x(p.x)).attr('x2', x(p.x)).attr('visibility', 'visible');
+      tip.zeige(x(p.x), H / 2, [[kopf(p)], ...serien.filter(([k]) => p.werte[k] && p.werte[k].n)
+        .map(([k, name]) => [name, `${f1(p.werte[k].v)} ${einheit} (${window.ofbZahl(p.werte[k].n)})`])]);
+    })
+    .on('pointerleave', () => { linie.attr('visibility', 'hidden'); tip.weg(); });
+};
+
+document.querySelectorAll('#lebenab').forEach((s) => s.addEventListener('change', () => dash.draw('lebenchart')));
+dash.draw('lebenchart', (el) => {
+  const d = dash.data('lebensalter'), a = dash.data('sterbealter_abdeckung');
+  const status = d.status === 'ok' ? a.status : d.status;
+  if (!window.ofbStatus(el, status)) return;
+  el.replaceChildren();
+  const rows = window.ofbF(d.data).map((r) => ({jahr: +r.Geburt.slice(0, 4), g: r.Geschlecht, alter: +r.Alter, tod: +r.Tod.slice(0, 4)}));
+  if (!rows.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind bisher keine Sterbefälle erfasst.'); return; }
+  // tragfähige Geburtsjahrzehnte: Sterbefälle mit Alter in allen folgenden Jahrzehnten zu mind. 75 %;
+  // gefüllt, wenn bis zum Ende der Erfassung alle 85 Jahre alt werden konnten, hohl bei 75 Jahren
+  const abd = new Map(window.ofbF(a.data).map((r) => [+r.Jahrzehnt, +r.Mit_Alter / Math.max(1, +r.Verstorbene)]));
+  const letztes = d3.max(rows, (r) => r.tod);
+  const gedeckt = (dz) => d3.range(dz, Math.min(dz + 90, Math.floor(letztes / 10) * 10) + 1, 10).every((j) => (abd.get(j) || 0) >= 0.75);
+  const ab = +(document.querySelector('#lebenab') || {value: 0}).value;
+  const gruppen = d3.group(rows.filter((r) => r.alter >= ab), (r) => Math.floor(r.jahr / 10) * 10);
+  const punkte = Array.from(gruppen, ([dz, rs]) => {
+    const w = (f) => { const v = rs.filter(f); return {v: v.length ? d3.mean(v, (r) => r.alter) : 0, n: v.length}; };
+    return {x: dz, hohl: dz + 9 + 85 > letztes, ok: gedeckt(dz) && dz + 9 + 75 <= letztes,
+      werte: {m: w((r) => r.g === 'm'), w: w((r) => r.g === 'w'), a: w(() => true)}};
+  }).filter((p) => p.ok && p.werte.a.n >= 5).sort((p, q) => p.x - q.x);
+  const stand = document.querySelector('[data-n="lebenstand"]');
+  if (stand) stand.textContent = punkte.length ? `Gezeigt: geboren ${punkte[0].x}–${punkte[punkte.length - 1].x + 9}, ${window.ofbZahl(d3.sum(punkte, (p) => p.werte.a.n))} Verstorbene.` : '';
+  if (!punkte.length) { window.ofbLeer(el, 'Noch zu wenige Sterbefälle mit Altersangabe.'); return; }
+  window.ofbLinien(el, {punkte, serien: [['m', 'Männer', 0], ['w', 'Frauen', 1], ['a', 'alle', 5]], einheit: 'Jahre',
+    aria: 'Durchschnittlich erreichtes Alter nach Geburtsjahrzehnt, Männer, Frauen und alle',
+    yName: ab ? 'Jahre (nur wer 15 wurde)' : 'Jahre', kopf: (p) => `Geboren in den ${p.x}ern` + (p.hohl ? ' (1938 evtl. noch Lebende fehlen)' : '')});
+});
+
+document.querySelectorAll('#ehe').forEach((s) => s.addEventListener('change', () => dash.draw('heiratchart')));
+dash.draw('heiratchart', (el) => {
+  const d = dash.data('heiratsalter');
+  if (!window.ofbStatus(el, d.status)) return;
+  el.replaceChildren();
+  const alle = window.ofbF(d.data).map((r) => ({jahr: +r.Heirat.slice(0, 4), g: r.Geschlecht, ehe: r.Ehe, alter: +r.Alter}));
+  if (!alle.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind bisher keine Heiraten erfasst.'); return; }
+  const ehe = (document.querySelector('#ehe') || {value: 'erste'}).value;
+  const rows = alle.filter((r) => r.ehe === ehe);
+  const schritt = ehe === 'wieder' ? 50 : 10;   // Wiederheiraten sind selten: je 50 Jahre
+  const punkte = Array.from(d3.group(rows, (r) => Math.floor(r.jahr / schritt) * schritt), ([dz, rs]) => {
+    const w = (g) => { const v = rs.filter((r) => r.g === g); return {v: v.length >= 5 ? d3.mean(v, (r) => r.alter) : 0, n: v.length >= 5 ? v.length : 0}; };
+    return {x: dz, werte: {m: w('m'), w: w('w')}};
+  }).filter((p) => p.werte.m.n || p.werte.w.n).sort((p, q) => p.x - q.x);
+  const stand = document.querySelector('[data-n="heiratstand"]');
+  if (stand) stand.textContent = `Gezählt: ${window.ofbZahl(d3.sum(punkte, (p) => p.werte.m.n + p.werte.w.n))} Personen mit bekanntem Alter.`;
+  if (!punkte.length) { window.ofbLeer(el, 'Noch zu wenige Heiraten mit Altersangabe.'); return; }
+  window.ofbLinien(el, {punkte, serien: [['m', 'Männer', 0], ['w', 'Frauen', 1]], einheit: 'Jahre', schritt,
+    xText: schritt === 50 ? (j) => `${j}–${String(j + 49).slice(2)}` : d3.format('d'),
+    aria: 'Durchschnittliches Heiratsalter nach Zeitraum der Hochzeit, Männer und Frauen', yName: 'Jahre',
+    kopf: (p) => schritt === 50 ? `Wiederheiraten ${p.x}–${p.x + 49}` : `Erste Ehen in den ${p.x}ern`});
 });
 
 document.querySelectorAll('#kindzeitraum').forEach((s) => s.addEventListener('change', () => dash.draw('kindabstand')));
