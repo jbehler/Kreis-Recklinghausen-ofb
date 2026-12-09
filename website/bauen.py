@@ -75,18 +75,31 @@ def name_sauber(n):
 
 def namensschluessel(n):
     """Grober Lautschlüssel nur für die Auswertung: fasst z. B. Behler/Behlers/Belers,
-    Fleitman/Fleitmann, Schulte/Schülte, Wulf/Wulff zusammen. Nicht für die Daten selbst!"""
+    Fleitman/Fleitmann, Schulte/Schülte, Wulf/Wulff, Wiegmann/Wigman, Niehus/Niehaus,
+    Drüinck/Drüing, Beerenbroick/Beerenbrock zusammen. Nicht für die Daten selbst!"""
     s = n.lower().replace("ß", "ss")
-    s = re.sub(r"\b(?:gt|gen|genannt|zugenannt|zugen|modo|alias)\b\.?", " gen ", s)   # Beiname-Zusatz einheitlich
+    s = re.sub(
+        r"\b(?:gt|gen|genannt|zugenannt|zugen|modo|alias|condict[ae]?s?|cond|dict[ae]?s?|vulgo|vgo|nunc|sive|jetzt|jtz|jam)\b\.?",
+        " gen ",
+        s,
+    )   # Beiname-Zusatz einheitlich
     for a, b in (("ä", "a"), ("ö", "o"), ("ü", "u"), ("ae", "a"), ("oe", "o"), ("ue", "u"), ("ÿ", "y"),
                  ("y", "i"), ("ck", "k"), ("c", "k"), ("th", "t"), ("dt", "t"), ("ph", "f")):
         s = s.replace(a, b)
+    s = s.replace("ie", "i")                 # Dehnungs-e nach i: Wiegmann/Wigman, Pieper/Piper, Niehaus/Nihaus
     s = re.sub(r"([aeiou])h", r"\1", s)      # Dehnungs-h
     s = re.sub(r"(.)\1+", r"\1", s)          # Doppelbuchstaben
     s = re.sub(r"[^a-z ]", "", s)
     s = re.sub(r"\s+", " ", s).strip()
-    if len(s) > 4 and s.endswith("s") and not s.endswith("ss"):
+    # Westfälische Standard-Varianten (vor Genitiv-s, damit -hus/-haus erhalten bleibt)
+    s = re.sub(r"(haues|hues|hus)\b", "haus", s)
+    s = re.sub(r"(hues|hus)(man)\b", r"haus\2", s)
+    if len(s) > 4 and s.endswith("s") and not s.endswith(("ss", "haus")):
         s = s[:-1]                           # Genitiv-s: Behlers -> Behler
+    s = re.sub(r"broik\b", "brok", s)
+    s = re.sub(r"ink\b", "ing", s)
+    s = re.sub(r"kamb\b", "kamp", s)
+    s = re.sub(r"d\b", "t", s)
     return s
 
 
