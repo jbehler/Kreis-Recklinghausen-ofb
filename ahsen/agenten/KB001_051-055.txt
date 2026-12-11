@@ -1,0 +1,38 @@
+AHS_KB001-051-01|051|91|1752 1ma Junij|1752-06-01|Joannes Henricus Josephus|m|Joannes Henricus|Breucker||Gertrudis|König|Joannes Henricus Breucker|Maria König||||0.48 0.17 0.99 0.39
+AHS_KB001-051-02|051|91|1752 2da Junij|1752-06-02|Maria Catharina|w|Henricus|Ophoff||Margaretha|Schulte|Maria Catharina Midelmans|Wilhelmus Wolffinghoff||||0.48 0.39 0.99 0.58
+AHS_KB001-051-03|051|91|1752 3tia Junij|1752-06-03|Joannes Henricus|m|Stephanus|Stevermüer||Agnes|Imekamp|Joannes Henricus Imekamp|Maria Beling||||0.48 0.58 0.99 0.77
+AHS_KB001-051-04|051|91|1752 6ta Junij|1752-06-06|Joannes Christophorus|m|Franciscus|Becker||Elisabetha|Dres|Joannes Christophorus Klempt|Elisabetha Becker||||0.48 0.77 0.99 0.95
+AHS_KB001-052-01|052|92|1752 3tia 7bris|1752-09-03|Anna Elisabetha|w|Ferdinandus|Hansen||Maria Catharina|Asbeck|Christophorus Klembt|Anna Elisabeth Niehaus||||0.01 0.17 0.52 0.38
+AHS_KB001-052-02|052|92|1752 15ta 7bris|1752-09-15|Anna Gertrudis|w|Derich|Schlüters||Sybilla|Stevens|Gert Derich Hölsger|Gertrudis Drüinck||||0.01 0.38 0.52 0.54
+AHS_KB001-052-03|052|92|1752 8va 8bris|1752-10-08|Maria Agnes|w|Joannes Henricus|Schlüters||Anna Catharina|Krussen|Joannes Henricus Krusse|Maria Agnes Schlüters|||Vermerk: "Baptizati hi sunt a R. P. ex Bielefeld Ord. Strictioris Observantiae p. t. Parochiae Ahsensis administratore"|0.01 0.54 0.52 0.87
+AHS_KB001-052-04|052|92|1752 25ta Apr.|1752-04-25|Stephanus|m|Henricus|Siemen||Gertrudis|Asbeck|Stephanus Asbeck|Catharina Elisabetha Nethövel condicta Drüinck|||Nachtrag von Pastor Tremblau ("ex testimonio parentum et patrinorum quia annotari oblit.")|0.01 0.87 0.52 0.97
+AHS_KB001-052-05|052|93|1752 26ta Julij|1752-07-26|Joes Theodorus|m|Franciscus|Bücker||Anna Catharina|Dieckman|Joes Theodorus Dieckman|Anna Catharina Alans?||Pate2|Nachtrag von Pastor H. E. Tremblau ("Ex testimonio Parentum et Patrinorum duos ultimos hic annotatos baptizatos esse attestor")|0.48 0.02 0.99 0.31
+AHS_KB001-052-06|052|93|1753 18va Januar.|1753-01-18|Anna Sybilla|w|Franciscus Lotharius|Schoeman||Anna Catharina|Nagelschmidt|Hermannus Ernestus Tremblau|Anna Sybilla Klembts nata Hövener||||0.48 0.31 0.99 0.58
+AHS_KB001-052-07|052|93|1753 27ta Januar.|1753-01-27|Anna Maria Agnes|w|Joannes Henricus|Söne?||Anna Maria Elisabeth|Fromme|Conradus Breuckman|Anna Maria Tögeman||Vater_NN||0.48 0.58 0.99 0.77
+AHS_KB001-052-08|052|93|1753 10ma Aprilis|1753-04-10|Joannes Wilhelmus|m|Hermannus|Rübinck||Elisabetha|Schneider|Joes Wilhelmus Heineckholt|Gertrudis Heimbach||||0.48 0.77 0.99 0.96
+AHS_KB001-053-01|053|94|1753 3tia Aprilis|1753-04-03|Joannes Theodorus vulgo Jan Diderich|m|Gerardus|Stucke||Anna Sybilla|Egelbrings|Jan Diderich (Theodorus) Schulte|Anna Maria Heidkamps||||0.01 0.02 0.52 0.21
+AHS_KB001-053-02|053|94|1753 29na April.|1753-04-29|Bernardus|m|Joannes|Niehaus||Maria|Schneider|Bernardus Prenger|Anna Sybilla Höfener||||0.01 0.21 0.52 0.36
+AHS_KB001-053-03|053|94|1753 3tia Junij|1753-06-03|Maria Agnes|w|Theodorus|Baumeister||Angela|Dammen|Henricus Schlüter|Maria Agnes Möhlmans||||0.01 0.36 0.52 0.50
+AHS_KB001-053-04|053|94|1753 9na Junij|1753-06-09|Anna Maria|w|Christophorus|Wulffrath||Anna Catharina|Kruse|Theodorus Kruse|Anna Maria König||||0.01 0.50 0.52 0.64
+AHS_KB001-053-05|053|94|1753 15ta Junij|1753-06-15|Joannes Henricus|m|Theodorus|Holscher||Anna|Hauffschmid|Joannes Henricus Schlüter|Anna Catharina Bremers?||Pate2||0.01 0.64 0.52 0.80
+AHS_KB001-053-06|053|94|1753 12ma Julij|1753-07-12|Joannes Henricus|m|Joannes Henricus|Streil?||Elisabetha|Webers|Joannes Henricus Asbeck|Anna Margaretha Drüinck||Vater_NN||0.01 0.80 0.52 0.96
+AHS_KB001-053-07|053|95|1753 14ta Julij|1753-07-14|Maria Agnes|w|Nicolaus|Weber||Maria|Wortman|Joannes Büschman|Maria Agnes Schneiders||||0.48 0.02 0.99 0.28
+AHS_KB001-053-08|053|95|1753 21 Julij|1753-07-21|Anna Maria Catharina|w|Joannes Henricus|Röbing||Maria Catharina|Sandmans|Stephanus Meerhofen|Anna Maria Catharina Röbings||||0.48 0.28 0.99 0.48
+AHS_KB001-053-09|053|95|1753 22da Julij|1753-07-22|Theodorus Wilhelmus|m|Henricus|Timmers||Elisabetha|Bömer|Theodorus Wilhelmus Middelman|Anna Catharina Möllenberg||||0.48 0.48 0.99 0.65
+AHS_KB001-053-10|053|95|1753 19na Augusti|1753-08-19|Anna Margaretha|w|Hermannus|Rottman||Margaretha|Edelkamps|Joannes Henricus Rottman|Anna Maria Edelkamps||||0.48 0.65 0.99 0.81
+AHS_KB001-054-01|054|96|1753 1ma Septembris|1753-09-01|Joannes Henricus Josephus|m|Georgius|Fogman||Elisabetha|Schlüters|Joes Henricus Fogman|Anna Gertrudis Bömers||||0.01 0.02 0.52 0.21
+AHS_KB001-054-02|054|96|1753 9na Septembris|1753-09-09|Anna Maria Elisabeth|w|Joannes Henricus|Reiners||Catharina|Geismans|Joannes Henricus Fortmans|Anna Maria Elisabeth Tilmans||||0.01 0.21 0.52 0.40
+AHS_KB001-054-03|054|96|1753 18ta 7bris|1753-09-18|Catharina Elisabeth|w|Theodorus Wilhelmus|König||Elisabetha|Cruse|Joannes Henricus Cruse|Catharina Elisabeth Niehaus condicta Königs||||0.01 0.40 0.52 0.60
+AHS_KB001-054-04|054|96|1753 16ta 8bris|1753-10-16|Joannes Henricus|m|Theodorus|Heimbach||Anna Catharina|Geisman|Joannes Henricus Klempt|Angela Dammes||||0.01 0.60 0.52 0.90
+AHS_KB001-054-05|054|97|1753 17ma 9bris|1753-11-17|Joannes Christophorus|m|Joes Theodorus|Böcker||Anna Angela|Budmans|Joannes Christophorus Klempt|Elisabetha Middelmans||||0.48 0.02 0.99 0.30
+AHS_KB001-054-06|054|97|1753 15ta Xbris|1753-12-15|Anna Maria Catharina|w|Fridericus|Schlüter||Elisabetha|Schotten|Gerardus Pill vulgo Befes?|Anna Maria Catharina Schotten||Pate1||0.48 0.30 0.99 0.51
+AHS_KB001-054-07|054|97|1753 16ta Xbris|1753-12-16|Anna Maria Gertrudis|w|Joannes Wilhelmus|Heinekholt||Maria Gertrudis|Guen?|Joes Theodorus vulgo Jan Diderich Güen?|Anna Maria Gertrudis Cruse condicta Heinekholt||Mutter_NN,Pate1||0.48 0.51 0.99 0.77
+AHS_KB001-054-08|054|97|1754 27ma Januar.|1754-01-27|Anna Maria|w|Hermannus|Bredeck||Catharina|Bredeck|Joes Henricus Bredeck|Anna Maria Middelmans||||0.48 0.77 0.99 0.97
+AHS_KB001-055-01|055|98|1754 30ma Januar.|1754-01-30|Joannes Henricus|m|Joes Henricus|Heper?||Maria|Kettelhacke|Joes Henricus Bleij ex Parochia Hammensi|Anna Catharina Möllenberg ex Parochia Ahsensi||Vater_NN||0.01 0.02 0.52 0.29
+AHS_KB001-055-02|055|98|1754 5ta Martij|1754-03-05|Joannes Gerardus Henricus|m|Conradus|Breuckman||Anna Maria|Schulte|Joannes Gerardus Schulte|Gertrudis Breuckman|||getauft von R. D. Tremblau|0.01 0.29 0.52 0.58
+AHS_KB001-055-03|055|98|1754 14ta Aprilis|1754-04-14|Anna Dorothea|w|Conradus David|Sudmüller||Maria Catharina|Breuckman|Conradus Breuckman|Anna Dorothea Breuckman|||posthuma|0.01 0.58 0.52 0.78
+AHS_KB001-055-04|055|98|1754 28va April.|1754-04-28|Catharina Elisabetha|w|Josephus|Schulte||Gertrudis|Drüinck|Henricus Drüinck|Catharina Elisabetha Drüincks||||0.01 0.78 0.52 0.97
+AHS_KB001-055-05|055|99|1754 19na Maij|1754-05-19|Joes Christophorus|m|Franciscus Lotharius|Schoeman||Anna Catharina|Nagelschmidt|Joes Christophorus Klempt|Maria Theresia Settegast||||0.48 0.02 0.99 0.30
+AHS_KB001-055-06|055|99|1754 20ma Junij|1754-06-20|Anna Maria Agnes|w|Joes Wilhelmus|Niehaus||Elisabetha|Middelmans|Joes Bernardus Niehaus nunc Fischer ex Welhop|Gertrudis Matmans? condicta Middelmans||Pate2||0.48 0.30 0.99 0.50
+AHS_KB001-055-07|055|99|1754 14ta Julij|1754-07-14|Anna Elisabeth|w|Henricus|Schlüter||Elisabetha|Hauffschmid|Henricus Niehaus|Anna Elisabetha Hauffschmid||||0.48 0.50 0.99 0.72
+AHS_KB001-055-08|055|99|1754 20ma Julij|1754-07-20|Joes Wilhelmus|m|Bernardus|Baumeister||Gertrudis|Cruse|Joes Wilhelmus Cruse|Anna Maria Freytag ex Parochia Dattl.||||0.48 0.72 0.99 0.97

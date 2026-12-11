@@ -67,7 +67,7 @@ def datum(d):
 
 # ---------------------------------------------------------------- Familiennamen
 def name_sauber(n):
-    n = re.sub(r"\s+", " ", (n or "").replace("?", "")).strip(" ,;")
+    n = re.sub(r"\s+", " ", (n or "").replace("?", "").replace("()", "")).strip(" ,;")   # „Muller(?)“ -> Muller
     if not n or n in {"N.N.", "NN", "-", "–"} or not re.search(r"[A-Za-zÄÖÜäöüß]", n):
         return ""
     return n
@@ -75,26 +75,40 @@ def name_sauber(n):
 
 def namensschluessel(n):
     """Grober Lautschlüssel nur für die Auswertung: fasst z. B. Behler/Behlers/Belers,
-    Fleitman/Fleitmann, Schulte/Schülte, Wulf/Wulff zusammen. Nicht für die Daten selbst!"""
+    Fleitman/Fleitmann, Schulte/Schülte, Wulf/Wulff, Wiegmann/Wigman, Niehus/Niehaus,
+    Drüinck/Drüing, Beerenbroick/Beerenbrock zusammen. Nicht für die Daten selbst!"""
     s = n.lower().replace("ß", "ss")
-    s = re.sub(r"\b(?:gt|gen|genannt|zugenannt|zugen|modo|alias)\b\.?", " gen ", s)   # Beiname-Zusatz einheitlich
+    s = re.sub(
+        r"\b(?:gt|gen|genannt|zugenannt|zugen|modo|alias|condict[ae]?s?|cond|dict[ae]?s?|vulgo|vgo|nunc|sive|jetzt|jtz|jam)\b\.?",
+        " gen ",
+        s,
+    )   # Beiname-Zusatz einheitlich
     for a, b in (("ä", "a"), ("ö", "o"), ("ü", "u"), ("ae", "a"), ("oe", "o"), ("ue", "u"), ("ÿ", "y"),
                  ("y", "i"), ("ck", "k"), ("c", "k"), ("th", "t"), ("dt", "t"), ("ph", "f")):
         s = s.replace(a, b)
+    s = s.replace("ie", "i")                 # Dehnungs-e nach i: Wiegmann/Wigman, Pieper/Piper, Niehaus/Nihaus
     s = re.sub(r"([aeiou])h", r"\1", s)      # Dehnungs-h
     s = re.sub(r"(.)\1+", r"\1", s)          # Doppelbuchstaben
     s = re.sub(r"[^a-z ]", "", s)
     s = re.sub(r"\s+", " ", s).strip()
-    if len(s) > 4 and s.endswith("s") and not s.endswith("ss"):
+    # Westfälische Standard-Varianten (vor Genitiv-s, damit -hus/-haus erhalten bleibt)
+    s = re.sub(r"(haues|hues|hus)\b", "haus", s)
+    s = re.sub(r"(hues|hus)(man)\b", r"haus\2", s)
+    if len(s) > 4 and s.endswith("s") and not s.endswith(("ss", "haus")):
         s = s[:-1]                           # Genitiv-s: Behlers -> Behler
+    s = re.sub(r"broik\b", "brok", s)
+    s = re.sub(r"ink\b", "ing", s)
+    s = re.sub(r"kamb\b", "kamp", s)
+    s = re.sub(r"d\b", "t", s)
     return s
 
 
 class Namen:
-    """Fasst Schreibweisen je Ort zusammen. Anzeigename = häufigste Schreibweise,
-    außer namensgruppen.csv legt einen Hauptnamen fest."""
+    """Fasst Schreibweisen je Ort zusammen. Anzeigename = häufigste Schreibweise in den Nennungen
+    (Einträgen), außer namensgruppen.csv legt einen Hauptnamen fest."""
 
     def __init__(self):
+        self.anzeige = {}   # (ort, schluessel) -> Anzeigename nach Nennungen (gesetzt von ds_familien)
         self.gruppen = {}   # (ort, schluessel) -> hauptname
         for z in lies(WEB / "namensgruppen.csv"):
             for v in [z["Hauptname"], *z["Varianten"].split("|")]:
@@ -162,12 +176,16 @@ def ereignisse():
     for z in lies(HOR / "standesamt_sterbefaelle.csv"):
         if z["ID"] not in gleich:
             erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod_ISO"], [z["NN"]]))
-    # Datteln, Waltrop und Ahsen: bisher nur Taufen
+    # Datteln, Waltrop und Ahsen: Taufen (und vorhandene Heiraten)
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
                       ("Ahsen", AHS / "taufen_ahsen.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Taufen", z["Datum_ISO"], [z["Vater_Nachname"], z["Mutter_Nachname"]]))
+    for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),):
+        if pfad.exists():
+            for z in lies(pfad):
+                erg[ort].append(("Heiraten", z["Datum_ISO"], [z["Br_NN"], z["Braut_NN"]]))
     return erg
 
 
@@ -212,11 +230,15 @@ def ds_monate(erg, ziel):
             [[*k, v] for k, v in sorted(n.items()) if summe[k[:3]] >= MIN_JAHRZEHNT])
 
 
+FAMILIEN_MAX = 200   # so viele Namen je Ort stehen in familien.csv (Auswahl auf der Seite: 25 bis 200)
+
+
 def ds_familien(erg, ziel, namen):
     personen = lies(HOR / "ofb_personen.csv")
     fam, jz, wolke = [], [], []
     for ort in ORTE:
         schreibw = defaultdict(Counter)    # schluessel -> Schreibweise -> Anzahl
+        geschrieben = defaultdict(Counter)  # schluessel -> Schreibweise -> Nennungen (für den Tooltip)
         nennung = Counter()
         jahre_n = defaultdict(list)
         dekaden = defaultdict(Counter)
@@ -228,6 +250,7 @@ def ds_familien(erg, ziel, namen):
                     continue
                 k = namen.schluessel(ort, n)
                 nennung[k] += 1
+                geschrieben[k][n] += 1
                 if ort != "Horneburg":
                     schreibw[k][n] += 1
                 if j:
@@ -243,17 +266,20 @@ def ds_familien(erg, ziel, namen):
                     schreibw[k][n] += 1
         else:
             anzahl = nennung
-        rang = sorted(anzahl, key=lambda k: (-anzahl[k], namen.hauptname(k, schreibw[k])))
-        anzeige = {k: namen.hauptname(k, schreibw[k]) for k in rang}
-        for k in rang[:50]:
+        # Anzeigename nach der häufigsten Schreibweise in den Nennungen (auch in Horneburg, nicht nach Personen)
+        anzeige = {k: namen.hauptname(k, geschrieben[k] or schreibw[k]) for k in anzahl}
+        namen.anzeige.update({(ort, k): v for k, v in anzeige.items()})
+        rang = sorted(anzahl, key=lambda k: (-anzahl[k], anzeige[k]))
+        for k in rang[:FAMILIEN_MAX]:
             jj = jahre_n.get(k) or [None]
-            fam.append([ort, anzeige[k], anzahl[k], nennung[k], min(jj) if jj[0] else "", max(jj) if jj[0] else ""])
+            sw = "|".join(f"{w}={c}" for w, c in sorted(geschrieben[k].items(), key=lambda kv: (-kv[1], kv[0])))
+            fam.append([ort, anzeige[k], anzahl[k], nennung[k], min(jj) if jj[0] else "", max(jj) if jj[0] else "", sw])
             for dz, v in sorted(dekaden[k].items()):
                 jz.append([ort, anzeige[k], dz, v])
         for k in rang[:250]:
-            andere = sorted(set(schreibw[k]) - {anzeige[k]})
+            andere = sorted(set(geschrieben[k] or schreibw[k]) - {anzeige[k]})
             wolke.append([ort, anzeige[k], anzahl[k], " / ".join(andere)])
-    schreib(ziel / "familien.csv", ["Ort", "Familienname", "Personen", "Nennungen", "Von", "Bis"], fam)
+    schreib(ziel / "familien.csv", ["Ort", "Familienname", "Personen", "Nennungen", "Von", "Bis", "Schreibweisen"], fam)
     schreib(ziel / "familien_jahrzehnte.csv", ["Ort", "Familienname", "Jahrzehnt", "Nennungen"], jz)
     schreib(ziel / "nachnamen.csv", ["Ort", "Familienname", "Personen", "Schreibweisen"], wolke)
     return wolke
@@ -344,27 +370,281 @@ def ds_erstes_kind(ziel):
         tag, art, tid = min(kinder)
         zeilen.append(["Horneburg", f["FID"], heirat.isoformat(), tag.isoformat(), art,
                        round((tag - heirat).days / 30.4375, 1), tid])
+    # Ahsen: verknüpfte Familien aus ahsen/ofb_familien.csv
+    if (AHS / "ofb_familien.csv").exists() and (AHS / "taufen_ahsen.csv").exists():
+        ahs_taufen = {t["ID"]: t for t in lies(AHS / "taufen_ahsen.csv")}
+        for f in lies(AHS / "ofb_familien.csv"):
+            heirat = datum(f["Heirat"][:10])
+            if not heirat or not f.get("Kinder_Taufe_IDs"):
+                continue
+            kinder = []
+            for tid in f["Kinder_Taufe_IDs"].split(","):
+                t_row = ahs_taufen.get(tid.strip())
+                t = datum(t_row["Datum_ISO"]) if t_row else None
+                if t:
+                    g = geburt_aus_bemerkung(t_row.get("Bemerkung", ""), t)
+                    kinder.append((g or t, "Geburt" if g else "Taufe", t_row["ID"]))
+            if not kinder:
+                continue
+            tag, art, tid = min(kinder)
+            zeilen.append(["Ahsen", f["FID"], heirat.isoformat(), tag.isoformat(), art,
+                           round((tag - heirat).days / 30.4375, 1), tid])
     schreib(ziel / "erstes_kind.csv", ["Ort", "Familie", "Heirat", "Erstes_Kind", "Datum_Art", "Monate", "Taufe_ID"], zeilen)
 
 
+# ---------------------------------------------------------------- Lebensalter und Heiratsalter (Horneburg)
+ALTER_EINHEIT = [(r"J(?:ahre?n?)?\b\.?|ann", 1.0), (r"Mon(?:ate?)?\b\.?|M\b\.?", 1 / 12), (r"Woch(?:en?)?\b|W\b\.?", 7 / 365.25),
+                 (r"Tag(?:e|en)?\b|T\b\.?", 1 / 365.25), (r"Stund(?:en?)?\b", 1 / 8766), (r"Minut(?:en?)?\b", 1 / 525960)]
+BRUCH = {"½": 0.5, "¼": 0.25, "¾": 0.75}
+TEIL = re.compile(r"(\d+)?\s*(?:(\d)/(\d)|([½¼¾]))?\s*(" + "|".join(f"(?:{e})" for e, _ in ALTER_EINHEIT) + ")")
+GEB_IN_ANGABE = re.compile(r"geb\.\s*(\d{1,2})\.(\d{1,2})\.(\d{4})")
+
+
+def alter_aus_angabe(text):
+    """Altersangabe einer Quelle in Jahren: '75 J. 3 M.', '8 Monate', '23½ J.', '1/2 Stunde', 'ca. 70 J.'.
+    Keine Zahl ('infans', 'alt'), unsichere Lesung ('?'), Spannen ('bis 60 J.'), 'Lebensjahr' und
+    Totgeburten ergeben None. 'Neugeborenes' zählt als 0."""
+    t = (text or "").strip()
+    if not t or "?" in t or re.search(r"totgeb|bis\s+\d|Lebensjahr|bei der Geburt", t, re.I):
+        return None
+    if re.search(r"Neugeboren", t, re.I):
+        return 0.0
+    summe, gefunden = 0.0, False
+    for m in TEIL.finditer(t):
+        zahl = float(m.group(1)) if m.group(1) else 0.0
+        if m.group(2):
+            zahl += int(m.group(2)) / int(m.group(3))
+        elif m.group(4):
+            zahl += BRUCH[m.group(4)]
+        if not (m.group(1) or m.group(2) or m.group(4)):
+            continue
+        faktor = next(f for e, f in ALTER_EINHEIT if re.fullmatch(e, m.group(5)))
+        summe += zahl * faktor
+        gefunden = True
+        if faktor == 1.0 and "(" in t[m.end():]:      # '87 J. (aetatis 87)': Klammer nicht doppelt zählen
+            break
+    return round(summe, 3) if gefunden else None
+
+
+def geburt_in_angabe(text):
+    m = GEB_IN_ANGABE.search(text or "")
+    if not m or "?" in text[m.start():m.end() + 1]:
+        return None
+    try:
+        return date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+    except ValueError:
+        return None
+
+
+def jahre_zwischen(a, b):
+    return round((b - a).days / 365.25, 2)
+
+
+def geburt_der_person(p, taufen):
+    t = datum(p["Taufe"])
+    if not t:
+        return None, None
+    g = geburt_aus_bemerkung(taufen.get(p["Taufe_ID"], {}).get("Bemerkung", ""), t)
+    return (g, "Geburt") if g else (t, "Taufe")
+
+
+def alter_aus_eintrag(p, saetze, tod, geschlecht, zeilen):
+    """Ohne Taufe: Geburtstag oder Alter aus dem Sterbeeintrag (Standesamt vor Kirchenbuch)."""
+    for s in saetze:
+        g = geburt_in_angabe(s.get("Alter", "")) or geburt_in_angabe(s.get("Geburtsdatum_Geburtsort", ""))
+        if g and g <= tod:
+            zeilen.append(["Horneburg", p["PID"], geschlecht, g.isoformat(), "Sterbeeintrag (Geburtstag)",
+                           tod.isoformat(), jahre_zwischen(g, tod), s["ID"]])
+            return
+        a = alter_aus_angabe(s.get("Alter", ""))
+        if a is not None:
+            geb = date.fromordinal(tod.toordinal() - round(a * 365.25))   # zurückgerechnet, nur für das Jahrzehnt
+            zeilen.append(["Horneburg", p["PID"], geschlecht, geb.isoformat(), "Sterbeeintrag (Alter)",
+                           tod.isoformat(), round(a, 2), s["ID"]])
+            return
+
+
+def ds_lebensalter(ziel):
+    """Erreichtes Alter je verstorbener Person (Horneburg). Geburt aus der Taufe (bzw. dem dort vermerkten
+    Geburtstag), sonst aus der Altersangabe im Sterbeeintrag zurückgerechnet. Standesamt- und Kirchenbuch-
+    eintrag desselben Todesfalls, die im OFB nicht verknüpft sind, werden nur einmal gezählt."""
+    taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
+    kb = {s["ID"]: s for s in lies(HOR / "sterbefaelle.csv")}
+    sta = {s["ID"]: s for s in lies(HOR / "standesamt_sterbefaelle.csv")}
+    personen = [p for p in lies(HOR / "ofb_personen.csv") if p["Tod_ID"]]
+
+    def erster_vorname(p):
+        return (p["Vorname"].split() or [""])[0].lower()
+
+    # gleicher Todesfall doppelt (nur Standesamt / nur Kirchenbuch, beide unverknüpft)
+    nur_sta = [p for p in personen if "HOR_" not in p["Tod_ID"]]
+    nur_kb = [p for p in personen if "STA_" not in p["Tod_ID"] and datum(p["Tod"]) and datum(p["Tod"]).year >= 1874]
+    weg = set()
+    for s in nur_sta:
+        ds = datum(s["Tod"])
+        if not ds:
+            continue
+        for k in nur_kb:
+            if k["PID"] in weg or k["Geschlecht"] != s["Geschlecht"] or erster_vorname(k) != erster_vorname(s):
+                continue
+            if abs((datum(k["Tod"]) - ds).days) <= 3:
+                weg.add(k["PID"] if not k["Taufe"] or s["Taufe"] else s["PID"])
+                break
+
+    zeilen, ohne = [], 0
+    abdeckung = defaultdict(lambda: [0, 0])
+    for p in personen:
+        if p["PID"] in weg:
+            continue
+        vorher = len(zeilen)
+        ids = [i.strip() for i in p["Tod_ID"].split(",")]
+        saetze = [sta[i] for i in ids if i in sta] + [kb[i] for i in ids if i in kb]
+        if any(re.search(r"totgeb", s.get("Alter", ""), re.I) for s in saetze):
+            continue
+        geschlecht = p["Geschlecht"] if p["Geschlecht"] in ("m", "w") else next(
+            (s["Geschl"] for s in saetze if s.get("Geschl") in ("m", "w")), "")
+        tod = datum(p["Tod"])
+        geburt, art = geburt_der_person(p, taufen)
+        if not tod:
+            ohne += 1
+            continue
+        if geburt and tod >= geburt:
+            zeilen.append(["Horneburg", p["PID"], geschlecht, geburt.isoformat(), art, tod.isoformat(),
+                           jahre_zwischen(geburt, tod), ids[0]])
+        else:
+            alter_aus_eintrag(p, saetze, tod, geschlecht, zeilen)
+        z = abdeckung[tod.year // 10 * 10]
+        z[0] += 1
+        z[1] += len(zeilen) > vorher
+        ohne += len(zeilen) == vorher
+    schreib(ziel / "sterbealter_abdeckung.csv", ["Ort", "Jahrzehnt", "Verstorbene", "Mit_Alter"],
+            [["Horneburg", dz, *v] for dz, v in sorted(abdeckung.items())])
+    schreib(ziel / "lebensalter.csv", ["Ort", "PID", "Geschlecht", "Geburt", "Geburt_Art", "Tod", "Alter", "Quelle_ID"], zeilen)
+    print(f"Lebensalter: {len(zeilen)} Verstorbene, {ohne} ohne verwertbares Alter, {len(weg)} doppelte Todesfälle zusammengefasst")
+
+
+def ds_heiratsalter(ziel):
+    """Alter bei der Heirat (Horneburg): aus der Taufe, sonst aus der Angabe im Heiratseintrag.
+    Ehe = 'wieder', wenn der Eintrag Witwer/Witwe nennt oder die Person im OFB schon früher geheiratet hat."""
+    taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
+    kb = {h["ID"]: h for h in lies(HOR / "heiraten.csv")}
+    sta = {h["ID"]: h for h in lies(HOR / "standesamt_heiraten.csv")}
+    zeilen = []
+    for p in lies(HOR / "ofb_personen.csv"):
+        if p["Geschlecht"] not in ("m", "w"):
+            continue
+        ehen = []
+        for hid in re.findall(r"\(([^)]+)\)", p["Heiraten"]):
+            h = kb.get(hid) or sta.get(hid)
+            d = datum(h["Datum_ISO"]) if h else None
+            if d:
+                ehen.append((d, hid, h))
+        ehen.sort(key=lambda e: (e[0], e[1] not in sta))      # bei gleicher Hochzeit zuerst das Standesamt
+        einmal = []
+        for e in ehen:                                          # kirchliche und standesamtliche Trauung = eine Ehe
+            if not einmal or (e[0] - einmal[-1][0]).days > 60:
+                einmal.append(e)
+        ehen = einmal
+        geburt, art = geburt_der_person(p, taufen)
+        for n, (d, hid, h) in enumerate(ehen):
+            mann = p["Geschlecht"] == "m"
+            if hid in sta:
+                angabe = h["Br_Alter_Geb" if mann else "Braut_Alter_Geb"]
+                stand = h["Br_Stand" if mann else "Braut_Stand"]
+            else:
+                angabe = h["Br_Herkunft_Stand" if mann else "Braut_Herkunft_Stand"]
+                stand = angabe + "; " + "; ".join(x for x in h["Witwenstand"].split(";")
+                                                  if x.strip().startswith("Br " if mann else "Braut "))
+            witw = re.search(r"Witwer|schon verheiratet gewesen \(ja\)|vidu" if mann else r"Witwe(?!r)|vidu", stand, re.I)
+            ehe = "wieder" if n > 0 or witw else "erste"
+            alter, quelle = None, ""
+            if geburt and 12 <= (d - geburt).days / 365.25 <= 90:
+                alter, quelle = jahre_zwischen(geburt, d), art
+            else:
+                g = geburt_in_angabe(angabe)
+                if g and 12 <= (d - g).days / 365.25 <= 90:
+                    alter, quelle = jahre_zwischen(g, d), "Heiratseintrag (Geburtstag)"
+                else:
+                    teil = angabe.split(";")[-1]
+                    a = alter_aus_angabe(teil) if re.search(r"\d", teil) and not re.search(r"seit|vor\s+\d", teil) else None
+                    if a is not None and 12 <= a <= 90:
+                        alter, quelle = round(a, 2), "Heiratseintrag (Alter)"
+            if alter is not None:
+                zeilen.append(["Horneburg", hid, d.isoformat(), p["PID"], p["Geschlecht"], ehe, alter, quelle])
+    # Ahsen: aus verknüpfter Taufe (ofb_familien.csv), sonst aus geb./Alter in Bemerkung
+    if (AHS / "heiraten_ahsen.csv").exists():
+        ahs_taufen = {t["ID"]: t for t in lies(AHS / "taufen_ahsen.csv")} if (AHS / "taufen_ahsen.csv").exists() else {}
+        ahs_fam = {f["Heirat_ID"]: f for f in lies(AHS / "ofb_familien.csv")} if (AHS / "ofb_familien.csv").exists() else {}
+        gesehene_taufen = set()
+        for h in sorted(lies(AHS / "heiraten_ahsen.csv"), key=lambda x: (x["Datum_ISO"], x["ID"])):
+            d = datum(h["Datum_ISO"])
+            if not d:
+                continue
+            fam = ahs_fam.get(h["ID"], {})
+            bem = h.get("Bemerkung", "")
+            witw_txt = h.get("Witwenstand", "")
+            for rolle, geschl, tfeld in (("B", "m", "Mann_Taufe_ID"), ("F", "w", "Frau_Taufe_ID")):
+                mann = rolle == "B"
+                tid = fam.get(tfeld, "").strip()
+                witw = bool(re.search(
+                    r"beide|Bräutigam|Witwer" if mann else r"beide|Braut|Witt?we", witw_txt, re.I
+                )) or (tid and tid in gesehene_taufen)
+                if tid:
+                    gesehene_taufen.add(tid)
+                ehe = "wieder" if witw else "erste"
+                alter, quelle = None, ""
+                if tid and tid in ahs_taufen:
+                    td = datum(ahs_taufen[tid]["Datum_ISO"])
+                    if td:
+                        g = geburt_aus_bemerkung(ahs_taufen[tid].get("Bemerkung", ""), td)
+                        ref = g or td
+                        if 12 <= (d - ref).days / 365.25 <= 90:
+                            alter, quelle = jahre_zwischen(ref, d), ("Geburt" if g else "Taufe")
+                if alter is None:
+                    mg = re.search(r"geb\.\s*Br:\s*(\d{4}-\d{2}-\d{2})" if mann else r"geb\.\s*(?:Br:[^;,]*,\s*)?Braut:\s*(\d{4}-\d{2}-\d{2})", bem)
+                    g = datum(mg.group(1)) if mg else None
+                    if g and 12 <= (d - g).days / 365.25 <= 90:
+                        alter, quelle = jahre_zwischen(g, d), "Heiratseintrag (Geburtstag)"
+                if alter is None:
+                    ma = re.search(r"Alter\s+Br:\s*([^,;]+)" if mann else r"Alter\s+(?:Br:[^,;]*,\s*)?Braut:\s*([^,;]+)", bem)
+                    if ma and "?" not in ma.group(1):
+                        txt = ma.group(1).strip()
+                        a = alter_aus_angabe(txt)
+                        if a is None and re.fullmatch(r"\d{2}", txt):
+                            a = float(txt)
+                        if a is not None and 12 <= a <= 90:
+                            alter, quelle = round(a, 2), "Heiratseintrag (Alter)"
+                if alter is not None:
+                    zeilen.append(["Ahsen", h["ID"], d.isoformat(), tid or f"{h['ID']}:{rolle}", geschl, ehe, alter, quelle])
+    schreib(ziel / "heiratsalter.csv", ["Ort", "Heirat_ID", "Heirat", "PID", "Geschlecht", "Ehe", "Alter", "Alter_Art"], zeilen)
+    print(f"Heiratsalter: {len(zeilen)} Eheschließungen mit Alter")
+
+
 def ds_entscheidungen(ziel):
-    n = defaultdict(Counter)
-    for datei in ("verknuepfung_vorschlaege.csv", "verknuepfungen_manuell.csv"):
-        for z in lies(HOR / datei):
-            e = z["Entscheidung"].strip()
-            n[z["Typ"]]["Ja" if e == "J" else "Nein" if e in ("N", "VERBOTEN") else "Offen"] += 1
-    schreib(ziel / "entscheidungen.csv", ["Ort", "Typ", "Offen", "Ja", "Nein"],
-            [["Horneburg", t, c["Offen"], c["Ja"], c["Nein"]] for t, c in sorted(n.items())])
+    zeilen = []
+    for ort, ordner in (("Horneburg", HOR), ("Ahsen", AHS)):
+        n = defaultdict(Counter)
+        for datei in ("verknuepfung_vorschlaege.csv", "verknuepfungen_manuell.csv"):
+            pfad = ordner / datei
+            if not pfad.exists():
+                continue
+            for z in lies(pfad):
+                e = z["Entscheidung"].strip()
+                n[z["Typ"]]["Ja" if e == "J" else "Nein" if e in ("N", "VERBOTEN") else "Offen"] += 1
+        for t, c in sorted(n.items()):
+            zeilen.append([ort, t, c["Offen"], c["Ja"], c["Nein"]])
+    schreib(ziel / "entscheidungen.csv", ["Ort", "Typ", "Offen", "Ja", "Nein"], zeilen)
 
 
 def fortschritt(ordner):
     fertig = defaultdict(set)
-    p = ordner / "agenten" / "fortschritt.txt"
-    if p.exists():
-        for z in p.read_text(encoding="utf-8").splitlines():
-            t = z.split()
-            if len(t) >= 3 and t[2] == "fertig" and t[1].isdigit():
-                fertig[t[0]].add(int(t[1]))
+    for rel in (Path("agenten/fortschritt.txt"), Path("agenten/heiraten/fortschritt.txt"), Path("agenten/sterbefaelle/fortschritt.txt")):
+        p = ordner / rel
+        if p.exists():
+            for z in p.read_text(encoding="utf-8").splitlines():
+                t = z.split()
+                if len(t) >= 3 and t[2] == "fertig" and t[1].isdigit():
+                    fertig[t[0]].add(int(t[1]))
     return fertig
 
 
@@ -380,7 +660,7 @@ def ds_quellen(ziel):
         for z in lies(HOR / datei):
             eintr[(ort, z["Signatur"])].append(jahr(z[dfeld]) or jahr(z.get("Datum_Begraebnis")))
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
-                      ("Ahsen", AHS / "taufen_ahsen.csv")):
+                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Ahsen", AHS / "heiraten_ahsen.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(z["Datum_ISO"]))
@@ -428,7 +708,7 @@ def netz_gruppen(knoten, namen):
         n = name_sauber(p["Familienname"])
         if n:
             schreibw[namen.schluessel("Horneburg", n)][n] += 1
-    anzeige = {k: namen.hauptname(k, v) for k, v in schreibw.items()}
+    anzeige = {k: namen.anzeige.get(("Horneburg", k)) or namen.hauptname(k, v) for k, v in schreibw.items()}
 
     def beschreiben(art, nr, mitglieder):
         zaehler, jahre, fam = Counter(), [], 0
@@ -517,6 +797,8 @@ def main():
     ds_vornamen(taufen_je_ort(), daten)
     ds_kindersterblichkeit(daten)
     ds_erstes_kind(daten)
+    ds_lebensalter(daten)
+    ds_heiratsalter(daten)
     ds_entscheidungen(daten)
     ds_quellen(daten)
     if not a.ohne_netz:

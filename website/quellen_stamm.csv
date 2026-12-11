@@ -133,28 +133,28 @@ Waltrop;R002;Register Taufen;1784 - 1819;;ergänzend;handschriftlich;https://dat
 Waltrop;R003;Register Taufen;1820 - 1835;;ergänzend;maschinenschriftlich;https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/R003/
 Waltrop;R004;Register Taufen;1820 - 1835;;ergänzend;handschriftlich;https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/R004/
 Waltrop;KB004_HE;Historischer Eintrag;ohne Datum;;ergänzend;? möglicherweise Abkehr vom lutherischen Bekenntnis;https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB004_HE/
-Ahsen;KB001;Taufen;1715 - 1781;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB001/
+Ahsen;KB001;Taufen;1715 - 1781;;erfasst;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB001/
 Ahsen;KB002_1;Heiraten;1746 - 1780;;offen;Mischbuch;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB002_1/
 Ahsen;KB002_2;Erstkommunionen;1753 - 1834;;ergänzend;Mischbuch;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB002_2/
 Ahsen;KB002_3;Firmungen;1754 und 1816;;ergänzend;Mischbuch;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB002_3/
 Ahsen;KB002_4;Sterbefälle;1739 - 1781;;offen;Mischbuch;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB002_4/
 Ahsen;KB002_5;Historische Eintragung;ohne Datum;;ergänzend;Mitgliederliste der Confraternitas doctrinae Christianae (1748);https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB002_5/
-Ahsen;KB003;Taufen;1779 - 1828;;offen;Taufbücher KB003, KB004 und KB005_1 überschneiden sich zeitlich, Verhältnis noch nicht geprüft;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB003/
-Ahsen;KB004;Taufen;1784 - 1833;;offen;Taufbücher KB003, KB004 und KB005_1 überschneiden sich zeitlich, Verhältnis noch nicht geprüft;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB004/
-Ahsen;KB005_1;Taufen;1796 - 1842;;offen;Mischbuch, Taufbücher KB003, KB004 und KB005_1 überschneiden sich zeitlich, Verhältnis noch nicht geprüft;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB005_1/
+Ahsen;KB003;Taufen;1779 - 1828;;erfasst;Lateinisches Haupt-Taufbuch, überschneidet sich mit KB001 (1779–1781), KB004 (1784–1828, 100 % parallel) und KB005_1 (1796–1828), Dubletten zusammengeführt;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB003/
+Ahsen;KB004;Taufen;1784 - 1833;;erfasst;Lateinisches Parallelbuch/Zweitschrift zu KB003 (1784–06/1828), eigenständig 06/1828–02/1833, überschneidet sich mit KB005_1 und KB009 (02/1833), Dubletten zusammengeführt;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB004/
+Ahsen;KB005_1;Taufen;1796 - 1842;;erfasst;Mischbuch, deutschsprachiges Parallel-/Küsterbuch zu KB003/KB004 (1796–1833) und KB009 (1833–04/1842), alle 1.016 Einträge als Dubletten zusammengeführt;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB005_1/
 Ahsen;KB005_2;Sterbefälle;1836 - 1842;;offen;Mischbuch;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB005_2/
 Ahsen;KB006;Heiraten;1779 - 1828;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB006/
 Ahsen;KB007;Heiraten;1784 - 1833;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB007/
 Ahsen;KB008;Sterbefälle;1779 - 1828;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB008/
-Ahsen;KB009;Taufen;1833 - 1845;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB009/
+Ahsen;KB009;Taufen;1833 - 1845;;erfasst;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB009/
 Ahsen;KB010;Heiraten;1833 - 1852;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB010/
 Ahsen;KB011;Sterbefälle;1833 - 1845;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB011/
 Ahsen;KB012;Taufen;1846 - 1859;;erfasst;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB012/
-Ahsen;KB013;Heiraten;1852 - 1879;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB013/
+Ahsen;KB013;Heiraten;1852 - 1879;;erfasst;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB013/
 Ahsen;KB014;Sterbefälle;1846 - 1861;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB014/
 Ahsen;KB015;Taufen;1860 - 1901;;erfasst;Teile des Buches unterliegen der Schutzfrist.;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB015/
 Ahsen;KB016;Sterbefälle;1862 - 1883;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB016/
 Ahsen;KB017;Sterbefälle;1884 - 1918;;offen;Teile des Buches unterliegen der Schutzfrist.;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB017/
-Ahsen;KB019;Heiraten;1880 - 1948;;offen;Teile des Buches unterliegen der Schutzfrist.;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
+Ahsen;KB019;Heiraten;1880 - 1948;;erfasst;Bilder 1–36 (1880–1924) erfasst, Bilder 37–64 (1925–1948) unterliegen der Schutzfrist;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
 Ahsen;R003_RS;Register Sterbefälle;1779 - 1828;;ergänzend;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/R003_RS/
 Ahsen;R004_RS;Register Sterbefälle;1739 - 1919;;ergänzend;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/R004_RS/

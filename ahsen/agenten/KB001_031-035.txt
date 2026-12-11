@@ -1,0 +1,67 @@
+AHS_KB001-031-01|031|54|1740 3 Januarii|1740-01-03|Joannes Henricus|m|Frans|Böcker||Anna Catharina|Dickmans|Johanhenrich Uphoff|Margaretha Böcker||||0.01 0.02 0.52 0.20
+AHS_KB001-031-02|031|54|1740 9no Februarii|1740-02-09|Maria Elisabetha|w|Johan Theod.|Busman||Anna Margareth.|Bömers|Elisabeth Bömers|Johan Elbert Busman|||unehelich ("ex legitimo thoro" gestr., dafür "filia naturalis")|0.01 0.20 0.52 0.37
+AHS_KB001-031-03|031|54|1740 15 Februar.|1740-02-15|Anna Maria Margaretha|w|Joes Wilhelmus|Uphoff||Margaretha|Dickerhoff|Anna Schulte|Joes Bernardo Mölman||||0.01 0.37 0.52 0.51
+AHS_KB001-031-04|031|54|1740 21 Februar.|1740-02-21|Anna Angela|w|Joannes|Kalfhus||Maria|Immenkamp|Anna Angela Dammen|Johan Berndt Timpler||||0.01 0.51 0.52 0.61
+AHS_KB001-031-05|031|54|1740 7 Mart.|1740-03-07|Joes Bernardus|m|Joes|Buschman||Gertrudis|Niehuß|Joes Bernardus Drees|||||0.01 0.61 0.52 0.70
+AHS_KB001-031-06|031|54|1740 8 Martij|1740-03-08|Maria Agnes|w|Joes Henricus|Klempt||Maria Anna Sibilla|Hövener|Maria Agnes Wortman|Joes Hermannus Timman||||0.01 0.70 0.52 0.84
+AHS_KB001-031-07|031|54|1740 3 Aprilis|1740-04-03|Anna Catharina|w|Jonas|Hüß||Maria|Sedler|Anna Catharina Hoffstadt|Joes Henricus Klempt (nunc Jois Xtophori Klempt)||||0.01 0.84 0.52 0.96
+AHS_KB001-031-08|031|55|1740 8 Aprilis|1740-04-08|Anna Sibilla Catharina|w|Theodorus|Koning||Anna Catharina|Niehuß|Anna Sibilla Hövener|Theodorus Buschman||||0.48 0.02 0.99 0.16
+AHS_KB001-031-09|031|55|1740 28 April.|1740-04-28|Gerardus Henricus|m|Joes Bernardus|Moelman||Elisabetha|Mitman|Henricus Sibel|Gertrudis Drüinck||||0.48 0.16 0.99 0.28
+AHS_KB001-031-10|031|55|1740 9 Maij|1740-05-09|Conradus|m|Willhelmus|Prenger||Anna|Lüth|Conradus Prenger|Maria Agnes Wortman||||0.48 0.28 0.99 0.42
+AHS_KB001-031-11|031|55|1740 9 Maij|1740-05-09|Anna Elisabeth|w|Joes Henricus|Cruse||Gertrudis|Koning|Elisabeth Kruse|Joes Willhelmus Schlüter||||0.48 0.42 0.99 0.54
+AHS_KB001-031-12|031|55|1740 25 May|1740-05-25|Anna Gertrud|w|Willhelmus|Niehuß||Anna Catharina|Hölpers|Gertrudis Niehuß|Nicolaus Kruse||||0.48 0.54 0.99 0.67
+AHS_KB001-031-13|031|55|1740 26 May|1740-05-26|Maria Agnes|w|Joes|Drüinck||Maria Elisabetha|Nethövel|Maria Agnes Wortman|Theodorus Pill||||0.48 0.67 0.99 0.80
+AHS_KB001-031-14|031|55|1740 7 Aug.|1740-08-07|Joes Christophorus|m|Joes Bernardus|Isbroick||Anna Maria|Schmitz|Joes Christophorus Klembt|Anna Maria Willhelmina Tremblau||||0.48 0.80 0.99 0.95
+AHS_KB001-032-01|032|56|1740 24 Septembr.|1740-09-24|Joes Henricus Josephus|m|Henricus|Simons||Anna|Homans|Joes Henricus Homans|Anna Margaretha Schulten||||0.01 0.02 0.52 0.17
+AHS_KB001-032-02|032|56|1740 8 Novembr.|1740-11-08|Joannes Henricus|m|Joes Willhelmus|Hauffschmit||Anna|Webers|Joes Henricus Hauffschmit|Anna Maria Sondrups||||0.01 0.17 0.52 0.31
+AHS_KB001-032-03|032|56|1740 25 9bris|1740-11-25|Anna Maria Catharina|w|Joannes Theodorus|Stucke||Anna Gertrudis|Queckstert|Anna Maria Cath. Stucke|Georgius Queckstert|||Überschrift: "25 9bris incepi ego J. W. Schröder qua pastor sequentes baptizare"|0.01 0.31 0.52 0.46
+AHS_KB001-032-04|032|56|1741 25 Jan.|1741-01-25|Anna Maria|w|Henricus|Schepers||Anna Maria|Breuckmans|Theodorus Uphoff|Anna Maria Schulte||||0.01 0.46 0.52 0.61
+AHS_KB001-032-05|032|56|1741 12 Febr.|1741-02-12|Theodorus Wilhelmus|m|Gerhard|Pill||Anna|Pill|Theod. Wilh. Mengelkamb|Elisabetha Mitman||||0.01 0.61 0.52 0.74
+AHS_KB001-032-06|032|56|1741 19 Febr.|1741-02-19|Theodorus Wilhelmus|m|Joan. Wilhelm|Breuckman||Agnes|Widdenbruck|Theod. Bilcke|Anna Maria Stevermeuer||||0.01 0.74 0.52 0.96
+AHS_KB001-032-07|032|57|1741 15 Martii|1741-03-15|Theodorus Henricus|m|Albertus|Feldthusen||Gertrud|Busman|Theodorus Körber?|Elysabeth Middelman||Pate1||0.48 0.02 0.99 0.17
+AHS_KB001-032-08|032|57|1741 20 Martii|1741-03-20|Anna Sibilla|w|Theod.|Bilcke||Theodora|Breuckman|Cord Breuckman|Anna Sybilla Hövener||||0.48 0.17 0.99 0.31
+AHS_KB001-032-09|032|57|1741 11 April|1741-04-11|Maria Anna Gertrudis|w|Theodorus Wilh.|Niehaus||Elisabeth|Niehaus|Joan. Bernard Niehaus|Anna Cath. Schedding||||0.48 0.31 0.99 0.45
+AHS_KB001-032-10|032|57|1741 14 April|1741-04-14|Joan. Bernardus|m|Conrad.|Breuckman||Gert.|Hünewinck.|Joan. Bern. Hünewinck.|Anna Sibilla Hovener||||0.48 0.45 0.99 0.59
+AHS_KB001-032-11|032|57|1741 26 Aprilis|1741-04-26|Joan. Wilhelmus|m|Christoph.|Klembt||Agnes|Wortman|Jod. Wilh. Schroeder pastore|Maria Wortman||||0.48 0.59 0.99 0.72
+AHS_KB001-032-12|032|57|1741 19 Maji|1741-05-19|Maria Sibilla|w|Theodorus|Welphoff||Anna|Stricker|Maria Sibilla Hovener||||zweiter Pate bricht nach "et" ab|0.48 0.72 0.99 0.85
+AHS_KB001-032-13|032|57|1741 5 Juni|1741-06-05|Maria Catharina|w|Joan. Henr.|Simon||Margarita|Böcker|Maria Simon|Joan. Wilhelm Niehaus||||0.48 0.85 0.99 0.96
+AHS_KB001-033-01|033|58|1741 10 Junii|1741-06-10|Joan. Henricus|m|Wilhelm|Mengelkamb||Angela|Pill|Joan. Henricus Uphoff|Anna Nethöfel||||0.01 0.02 0.52 0.19
+AHS_KB001-033-02|033|58|1741 15 Junii|1741-06-15|Joan. Theod.|m|Wilhelm|Heynckholt||Anna Maria|Kruse|Theod. Midelman|Gertrud. Heynckholt||||0.01 0.19 0.52 0.32
+AHS_KB001-033-03|033|58|1741 24 August|1741-08-24|Joannes Cristophorus|m|Jan. Theod.|Prenger||Anna Maria|Böckers|Joan. Christophorus Klempt|Anna Catharina Prenger||||0.01 0.32 0.52 0.45
+AHS_KB001-033-04|033|58|1741 19 7bris|1741-09-19|Theodorus|m|Henricus|Uphoff||Anna Catharina|Mengelkamp|Theod. Busman|Angela Pill||||0.01 0.45 0.52 0.58
+AHS_KB001-033-05|033|58|1741 29 7bris|1741-09-29|Anna Maria Catharina|w|Joes|Busman||Gertrudis|Niehuß|Anna Maria Niehuß|Nicolaus Weber||||0.01 0.58 0.52 0.74
+AHS_KB001-033-06|033|58|1741 2 8bris|1741-10-02|Anna Gertrudis|w|Joan. Theod.|Cruse||Anna Sibilla|Breuckman|Gertrudis Cruse|Herm. Breuckman||||0.01 0.74 0.52 0.91
+AHS_KB001-033-07|033|59|1741 5 9bris|1741-11-05|Maria Sibilla|w|Theod. Wilhelmus|Stricker||Sibilla|Egelerink|Maria Stricker|Joan. Henricus Heidkamb||||0.48 0.02 0.99 0.17
+AHS_KB001-033-08|033|59|1741 10 9bris|1741-11-10|Nicolaus|m|Wilhel.|Engelskamb||Sybilla|Hofschmidt|Nicol. Kuhoff|Agnes Wortman||||0.48 0.17 0.99 0.30
+AHS_KB001-033-09|033|59|1741 19 9bris|1741-11-19|Anna Christina|w|Joan.|Drüinck||Elysabeth|Nethöfel|Anna Christina Nethöfel|Theodorus Wilhelmus Midelman||||0.48 0.30 0.99 0.44
+AHS_KB001-033-10|033|59|1741 22 9bris|1741-11-22|Anna Maria|w|Johan. Henric.|Cruse||Maria|Beckers|Anna Maria Schulte|Joan. Bernard. Becker||||0.48 0.44 0.99 0.56
+AHS_KB001-033-11|033|59|1741 29 9bris|1741-11-29|Anna Maria|w|Joan. Bernardus|Schulte||Anna|Simon|Anna Maria Simon|Joan. Bernard. Becker||||0.48 0.56 0.99 0.67
+AHS_KB001-033-12|033|59|1741 2 Xbris|1741-12-02|Henricus|m|Joan. Theod.|Voweijer||Anna Maria|Wefers|Henricus Wefers|Anna Hauffschmidt||||0.48 0.67 0.99 0.80
+AHS_KB001-033-13|033|59|1741 14 Xbris|1741-12-14|Hermannus Ernestus|m|Wilhelmus|Nihaus||Gertrudis|Holpers|Wilhelmus Kettelhacke|Maria Klembt||||0.48 0.80 0.99 0.90
+AHS_KB001-033-14|033|59|1741 24 Xbris|1741-12-24|Gerhardus Henricus|m|Joan. Henricus|Hauffschmidt||Anna|Breuckmans|Gerhardus Henricus Breuckman|Anna Maria Hauffschmidt||||0.48 0.90 0.99 0.98
+AHS_KB001-034-01|034|60|1741 23 Xbris|1741-12-23|Bernardus Henricus|m|Bernardus Theod.|Baumeister||Angela|Dammen|Bernardus Baumeister|Elisabeth Dammen||||0.01 0.14 0.52 0.29
+AHS_KB001-034-02|034|60|1741 24 Xbris|1741-12-24|Anna Angela Margareta|w|Joan.|Offer||Elisab.|Böcker|Wilhelmus Immenkamb|Angela Henning||||0.01 0.29 0.52 0.43
+AHS_KB001-034-03|034|60|1741 27 Xbris|1741-12-27|Joanna Catharina|w|Henricus|Heydkamb||Gertrudis|Wenber|Joan. Henricus Timpeler|Joan. Catharina Klembt||||0.01 0.43 0.52 0.59
+AHS_KB001-034-04|034|60|1742 6ta Febr.|1742-02-06|Joannes Henricus|m|Joan. Henricus|Homan||Margareta|Schmedtkers|Johannes Drüinck|Gertrudis Middelman||||0.01 0.59 0.52 0.74
+AHS_KB001-034-05|034|60|1742 11 Febr.|1742-02-11|Joan. Theodorus Josephus|m|Joannes Bernardus|Lobeck||Maria|Wortman|Theodorus Middelman|Anna Maria Schulte||||0.01 0.74 0.52 0.86
+AHS_KB001-034-06|034|60|1742 11 Febr.|1742-02-11|Maria Catharina|w|Joan. Theod.|Puth||Elisabeth|Wenber|Maria Lohman?|Theodorus Pill||Pate1||0.01 0.86 0.52 0.98
+AHS_KB001-034-07|034|61|1742 18 Aprilis|1742-04-18|Joannes Bernardus|m|Joannes Henricus|Kruse||Gertrud.|Koning|Joan. Bernardus Schulte|Elisabetha Kruse||||0.48 0.02 0.99 0.21
+AHS_KB001-034-08|034|61|1742 19 Aprilis|1742-04-19|Anna Maria Catharina Elisabetha|w|Nicolaus|Kruse||Margareta|Heijnckholt|Wilh. Nihaus|Catharina et Elisab. Heynckholt||||0.48 0.21 0.99 0.37
+AHS_KB001-034-09|034|61|1742 19 Maji|1742-05-19|Maria Agnes|w|Joannes Henricus|Niehaus||Maria|Nihaus|Maria Agnes Wortman|Joannes Busman||||0.48 0.37 0.99 0.52
+AHS_KB001-034-10|034|61|1742 25 Maji|1742-05-25|Gertrudis|w|Joannes|Bickmen||Catharina|Kifers|Joan. Theodorus Schulte|Gertrudis Breuckman||||0.48 0.52 0.99 0.63
+AHS_KB001-034-11|034|61|1742 28 Maji|1742-05-28|Maria Elysabetha|w|Albertus|Velthusen||Gertrudis|Busman|Joan. Theodorus Kruse|Maria Strickers||||0.48 0.63 0.99 0.74
+AHS_KB001-034-12|034|61|1742 10 Junii|1742-06-10|Anna Angela|w|Joan.|Timpeler||Anna|Bilcke|Anna Angela Timpeler|Joan. Heinckholt||||0.48 0.74 0.99 0.87
+AHS_KB001-034-13|034|61|1742 20 Junii|1742-06-20|Joan. Christophorus|m|Joan. Henricus|Breuckman||Catharina|Rüter|Joannes Cristophorus Klempt|Anna Maria Mölman||||0.48 0.87 0.99 0.98
+AHS_KB001-035-01|035|62|1742 10 Aug.|1742-08-10|Maria Elisabetha|w|Theodorus|Mollenberg||Maria|Klembt|Fridericus Schulte|Elisabetha Timmers||||0.01 0.06 0.52 0.21
+AHS_KB001-035-02|035|62|1742 24 Aug.|1742-08-24|Joannes Hermannus|m|Hermannus|Kalfhaus||Maria|Edelkamb|Joannes Edelkamb|Anna Angela Moshoff||||0.01 0.21 0.52 0.39
+AHS_KB001-035-03|035|62|1742 24 Aug.|1742-08-24|Anna Gertrudis|w|Joann. Henricus|Kock||Gertrudis|Gertener?|Gertrudis Jäckenkros?|Theodorus Baumeister||Mutter_NN,Pate1||0.01 0.39 0.52 0.56
+AHS_KB001-035-04|035|62|1742 26 Aug.|1742-08-26|Anna Maria|w|Joes Wilhelmus|Prenger||Anna|Lüth|Conradus Breuckman|Maria Heimbach||||0.01 0.56 0.52 0.70
+AHS_KB001-035-05|035|62|1742 29 7bris|1742-09-29|Anna Gertrudis|w|Joan. Theodorus|Otte||Catharina|Schulte|Gertrudis Asbeck|Hermannus Wortman||||0.01 0.70 0.52 0.83
+AHS_KB001-035-06|035|62|1742 29 7bris|1742-09-29|Anna Maria|w|Joan. Henricus|Kemman||Angela|Breuckman|Joan. Henricus Simons|Anna Maria Niehaus||||0.01 0.83 0.52 0.96
+AHS_KB001-035-07|035|63|1742 1 9bris|1742-11-01|Hermannus Ernestus|m|Joan. Henricus|Klempt||Anna Sibilla|Pennekamb|Hermannus Ernestus Tremblau|Elisabeth Althauß||||0.48 0.02 0.99 0.22
+AHS_KB001-035-08|035|63|1742 1 9bris|1742-11-01|Maria Elisabetha|w|Joan. Bernardus|Isbrock||Elisabeth|Breuckman|Elisabetha Breuckman|Henricus Honacker||||0.48 0.22 0.99 0.36
+AHS_KB001-035-09|035|63|1742 2 9bris|1742-11-02|Theodorus Wilhelmus|m|Hermannus|Niehoff||Gertrudis|Asbeck|Theodorus Wilhelmus Middelman|Maria Asbeck||||0.48 0.36 0.99 0.51
+AHS_KB001-035-10|035|63|1742 23 9bris|1742-11-23|Franciscus Theodorus|m|Franciscus Theodorus|Bücker||Anna Catharina|Michols sive Dipers?|Theodorus Bücker|Elisabetha Middelman||Mutter_NN||0.48 0.51 0.99 0.64
+AHS_KB001-035-11|035|63|1743 19 Febr.|1743-02-19|Bernardus Henricus|m|Bernardus|Baumeister||Gertrudis|Kruse|Bernardus Henricus Pill|Joanna Catharina Kruse||||0.48 0.64 0.99 0.78
+AHS_KB001-035-12|035|63|1743 1 Martii|1743-03-01|Agnes|w|Joan. Henricus|Asbeck||Elisabetha|Bücker|Joannes Henricus Hauffschmidt|Agnes Wortman|||Zwilling mit AHS_KB001-035-13|0.48 0.78 0.99 0.87
+AHS_KB001-035-13|035|63|1743 1 Martii|1743-03-01|Anna Cath.|w|Joan. Henricus|Asbeck||Elisabetha|Bücker|Theodorus Breuckman|Anna Catharina Scotter?||Pate2|Zwilling mit AHS_KB001-035-12 ("gemina hujus soror")|0.48 0.87 0.99 0.96
