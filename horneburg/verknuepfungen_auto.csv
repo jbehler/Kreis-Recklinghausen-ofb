@@ -2420,6 +2420,7 @@
 ;Tod->Person;HOR_KB001_3-014-25;T:HOR_KB001_1-046-11:K;"Taufe 1698, Geburtsjahr lt. Alter ≈1694; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 7 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-015-01;T:HOR_KB001_1-047-08:K;"Taufe 1699, Geburtsjahr lt. Alter ≈1696; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 43 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-015-03;T:HOR_KB001_1-047-05:K;"Taufe 1699, Geburtsjahr lt. Alter ≈1696; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 236 Tage vor dem Tod"
+;Tod->Person;HOR_KB001_3-015-07;T:HOR_KB001_1-028-06:M;Ehefrau von Herman Mollers
 ;Tod->Person;HOR_KB001_3-015-18;H:HOR_KB001_2-012-07:F;Ehefrau von Wilhelmus Schomaker
 ;Tod->Person;HOR_KB001_3-015-19;T:HOR_KB001_1-049-09:K;"Taufe 1703, Geburtsjahr lt. Alter ≈1700; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 264 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-016-02;T:HOR_KB001_1-051-09:K;"Taufe 1705, Geburtsjahr lt. Alter ≈1702; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 13 Tage vor dem Tod"
@@ -2687,6 +2688,7 @@
 ;Tod->Person;HOR_KB002_3-010-16;T:HOR_KB002_1-012-03:K;"Taufe 1734, Geburtsjahr lt. Alter ≈1732; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;HOR_KB002_3-015-11;T:HOR_KB001_1-007-04:K;"Taufe 1655, Geburtsjahr lt. Alter ≈1655; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;HOR_KB002_3-017-05;T:HOR_KB001_1-021-03:K;"Taufe 1665, Geburtsjahr lt. Alter ≈1665; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
+;Tod->Person;HOR_KB002_3-020-11;T:HOR_KB001_1-032-08:K;"Taufe 1676, Geburtsjahr lt. Alter ≈1674; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;HOR_KB002_3-021-04;T:HOR_KB001_1-038-07:K;"Taufe 1683, Geburtsjahr lt. Alter ≈1683; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;HOR_KB005-009-11;T:HOR_KB003-018-19:K;"Taufe 1793, Geburtsjahr lt. Alter ≈1790; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;HOR_KB005-009-31;T:HOR_KB003-020-11:K;"Taufe 1796, Geburtsjahr lt. Alter ≈1794; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
