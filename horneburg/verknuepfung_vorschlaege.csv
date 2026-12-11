@@ -126,7 +126,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB006_3-047-08;H:HOR_KB006_2-011-05:F;80;Ehefrau von Theodor Spörckel
 ;Tod->Person;HOR_KB006_3-047-08;T:HOR_KB003-049-01:K;65;"Taufe 1824, Geburtsjahr lt. Alter ≈1825; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;HOR_KB006_3-047-08;T:HOR_KB003-050-04:K;45;Taufe 1825, Geburtsjahr lt. Alter ≈1825
-;Tod->Person;HOR_KB008_2-003-01;T:HOR_KB006_1-003-04:M;80;Ehefrau von Nicolaus Behler
 ;Tod->Person;HOR_KB008_2-003-05;T:HOR_KB006_1-015-03:V;80;Ehemann von Maria Elisabeth Wilhelmina Brüggemann
 ;Tod->Person;HOR_KB008_2-003-05;T:HOR_KB003-033-09:K;60;"Taufe 1811, Geburtsjahr lt. Alter ≈1812; alle Vornamen / Rufname gleich"
 ;Tod->Person;HOR_KB008_2-008-02;T:HOR_KB003-038-04:V;80;Ehemann von Gertrud Stein

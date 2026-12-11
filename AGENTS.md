@@ -41,6 +41,7 @@ horneburg/                 OFB Horneburg (St. Maria Magdalena) – vollständig 
   ofb_personen.csv, ofb_familien.csv, horneburg_ofb.ged   Ergebnis (erzeugt)
   ofb_unstimmigkeiten.csv, ofb_konflikte.csv              Prüfergebnis (erzeugt, Ziel: leer)
   wikitree_*.csv/.txt          WikiTree-Abgleich und Begründungstexte
+  wikitree_ids_manuell.csv     WikiTree-ID von Hand je Erwähnung (z. B. `H:<Heirat-ID>:F` für eine Braut ohne Taufe), wird von ofb_link.py übernommen
   zeitung/                     Ergebnisse der Zeitungssuche (DDB)
   agenten/                     Transkriptions-Anleitungen und Rohdateien der Agenten
   scans/<Buch>/index.csv       Bildliste mit Matricula-/LAV-URLs (Bilder selbst nicht im Repo)

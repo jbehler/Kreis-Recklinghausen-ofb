@@ -967,6 +967,11 @@ if os.path.exists(P("personen.csv")) and os.path.exists(P("wikitree_treffer.csv"
             for v in alt_pers[z["PID"]]["Vorkommen"].split(","):
                 if v.endswith("-Kind"):
                     wt[v[:-5]] = z["WikiTree_ID"]
+# WikiTree-IDs von Hand über eine beliebige Erwähnung (z. B. Braut ohne Taufe): wikitree_ids_manuell.csv
+wt_manuell = {}
+if os.path.exists(P("wikitree_ids_manuell.csv")):
+    for z in L("wikitree_ids_manuell.csv"):
+        wt_manuell[z["Erwaehnung"]] = z["WikiTree_ID"]
 
 def sortkey(k):
     q = info[k]["q"]
@@ -1009,6 +1014,7 @@ for k, p in pid.items():
                                 "ehe_fam": set(), "wt": set()})
     q = info[k]["q"]; typ, eid, rolle = k.split(":")
     d["vn"].append(info[k]["vn"]); d["nn"].append(info[k]["nn"])
+    if k in wt_manuell: d["wt"].add(wt_manuell[k])
     if info[k]["g"] in ("m", "w"): d["g"].add(info[k]["g"])
     if rolle == "K":
         d["taufe"].append(q)
