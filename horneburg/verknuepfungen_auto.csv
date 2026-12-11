@@ -2018,6 +2018,7 @@
 ;Tod->Person;HOR_KB006_3-034-02;T:HOR_KB006_1-040-09:K;"Taufe 1858, Geburtsjahr lt. Alter ≈1857; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB006_3-035-01;T:HOR_KB006_1-036-04:K;"Taufe 1857, Geburtsjahr lt. Alter ≈1858; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB006_3-036-01;T:HOR_KB006_1-042-03:K;"Taufe 1859, Geburtsjahr lt. Alter ≈1859; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;HOR_KB006_3-036-02;T:HOR_KB006_1-040-16:K;"Taufe 1858, Geburtsjahr lt. Alter ≈1858; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB006_3-036-03;T:HOR_KB006_1-041-22:K;"Taufe 1858, Geburtsjahr lt. Alter ≈1858; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB006_3-036-05;T:HOR_KB006_1-039-05:K;"Taufe 1858, Geburtsjahr lt. Alter ≈1858; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB006_3-037-03;T:HOR_KB006_1-035-03:K;"Taufe 1856, Geburtsjahr lt. Alter ≈1857; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
@@ -2260,7 +2261,6 @@
 ;Tod->Person;HOR_KB006_3-028-04;T:HOR_KB006_1-032-02:K;"Taufe 1854, Geburtsjahr lt. Alter ≈1855; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;HOR_KB006_3-028-07;T:HOR_KB006_1-006-03:K;"Taufe 1835, Geburtsjahr lt. Alter ≈1836; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB006_3-035-07;T:HOR_KB006_1-042-08:K;"Taufe 1859, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;HOR_KB006_3-036-02;T:HOR_KB006_1-040-16:K;"Taufe 1858, Geburtsjahr lt. Alter ≈1858; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;HOR_KB006_3-037-05;T:HOR_KB006_1-040-15:K;"Taufe 1858, Geburtsjahr lt. Alter ≈1859; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;HOR_KB006_3-040-01;T:HOR_KB006_1-044-02:K;"Taufe 1860, Geburtsjahr lt. Alter ≈1860; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;HOR_KB006_3-042-08;T:HOR_KB006_1-015-09:K;"Taufe 1842, Geburtsjahr lt. Alter ≈1843; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
@@ -2563,6 +2563,7 @@
 ;Tod->Person;HOR_KB006_3-033-02;H:HOR_KB004-015-01:F;Ehefrau von Bernhard Wesener
 ;Tod->Person;HOR_KB006_3-033-03;T:HOR_KB003-053-09:M;Ehefrau von Wilhelm Wessels
 ;Tod->Person;HOR_KB006_3-034-03;H:HOR_KB004-018-04:F;Ehefrau von Heinrich Wilhelm Stöve
+;Tod->Person;HOR_KB006_3-035-03;T:HOR_KB006_1-022-07:M;Ehefrau von Wilhelm Bernard Stoltenbur
 ;Tod->Person;HOR_KB006_3-035-05;T:HOR_KB003-064-08:M;Ehefrau von Hermann Schulte Meckinghoven
 ;Tod->Person;HOR_KB006_3-037-01;T:HOR_KB003-055-03:V;Ehemann von Anna Maria Buerstedde
 ;Tod->Person;HOR_KB006_3-037-02;H:HOR_KB004-018-02:F;Ehefrau von Johann Gisbert Markfeld

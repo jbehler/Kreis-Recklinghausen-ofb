@@ -225,6 +225,11 @@ for s in tode + tode_sta:
     g = gq if gq in ("m", "w") else ofb.geschlecht_aus_vorname(s["VN"]) if sauber(s["VN"]) else ""
     m(f"S:{s['ID']}:D", s["VN"], s["NN"], g, s)
 
+# Manuell: dieselbe Person in zwei Heiratseinträgen (z. B. Witwer ohne Horneburger Taufe), Quelle/Ziel "<Heirat-ID>:B" oder ":F"
+for (t_, q_, z_) in ERZWUNGEN:
+    if t_ == "Heirat=Heirat" and f"H:{q_}" in info and f"H:{z_}" in info:
+        uf.u(f"H:{q_}", f"H:{z_}")
+
 # ------------------------------------------------------------ 0. Standesamt <-> Kirchenbuch (gleiches Ereignis)
 import datetime
 def isod(x):

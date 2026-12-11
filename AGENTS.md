@@ -84,6 +84,7 @@ website/                   öffentliche Übersicht über alle OFBs (GitHub Pages
 1. `python3 ofb_link.py` (erzeugt Personen, Familien, GEDCOM, Vorschläge)
 2. `python3 pruefe.py` → muss `0 -> ofb_unstimmigkeiten.csv` melden
 3. Vorschläge ansehen: `python3 vorschlag.py next`; Entscheidungen speichern mit `entscheidung_add.py` (immer mit Begründung)
+   Typ `Heirat=Heirat` (Quelle/Ziel `<Heirat-ID>:B` bzw. `:F`) führt dieselbe Person in zwei Heiratseinträgen zusammen, z. B. Witwer ohne Horneburger Taufe.
 4. `python3 begruendung.py` → `wikitree_begruendungen.txt`
 Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Prüfung).
 
