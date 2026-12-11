@@ -63679,10 +63679,29 @@
 3 PAGE KB007, Bild 37, S. 35: 28 März [1882]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=37 (ID HOR_KB007-037-01)
 1 NOTE Taufeintrag unsicher: Pate2, Monat
+1 DEAT
+2 DATE 4 OCT 1918
+2 CAUS gefallen (Infanterieschuss in den Rücken)
+2 SOUR @S23@
+3 PAGE KB009_2, Bild 41, S. 62b: Gefallenenliste Nr. 13: gefallen am 4. Oktober 1918 durch Infanterieschuss in den Rücken bei Sommerance in den Argonnen
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=41 (ID HOR_KB009_2-041-07)
+1 NOTE Sterbeeintrag: Vizefeldwebel; verheiratet; aus Horneburg
+1 DEAT
+2 DATE 4 OCT 1918
+2 AGE 30? Jahre
+2 SOUR @S48@
+3 PAGE STA_S_2197, Bild 231, Nr. 227: am vierten Oktober 1918 (genaue Zeit nicht mitgeteilt)
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02197%2Fmets.xml&tx_dlf[page]=231 (ID STA_S_1918-227)
+1 NOTE Sterbeeintrag Standesamt: Vizefeldwebel der Pionierkompagnie 103, Maurerpolier; Horneburg, Schulstraße 7; † Frankreich, östlich Fléville in den Argonnen (Kriegssterbefall)
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Böttchers Gottfried Behler, wohnhaft in Horneburg, und seiner verstorbenen Ehefrau Dina geb. Fleitmann, zuletzt wohnhaft in Horneburg; Ehe: verheiratet mit Antonia geb. Gellenbeck, wohnhaft in Horneburg
 1 NOTE Identifizierung: Gottfried Behler, Faßbinder in Horneburg, getauft am 23.6.1847 (HOR_KB006_1-021-09), heiratete am 13.1.1874 Francisca Bernardine Fleitmann (HOR_KB006_2-025-01). In den Taufbüchern hei
 2 CONC ßt er auch Friedrich oder Fritz, seine Frau auch Dina. Das Paar ließ 1874–1892 acht Kinder taufen (HOR_KB007-024-06) (HOR_KB007-027-08) (HOR_KB007-032-01) (HOR_KB007-037-01) (HOR_KB007-040-06) (HOR_KB
 2 CONC 007-045-02) (HOR_KB007-049-06) (HOR_KB007-054-11), der Vater stets Faßbinder in Horneburg. Eine andere Ehe eines Behler mit einer Fleitmann gibt es in dieser Zeit in Horneburg nicht. Bernardine starb 
 2 CONC 1916 als Ehefrau des Gottfried Behler (STA_S_1916-109), Gottfried 1927 als Böttcher, 80 Jahre alt (STA_S_1927-124).
+1 NOTE Identifizierung: Wilhelm Behler, getauft am 28.3.1882 in Horneburg als Sohn des Faßbinders Gottfried Behler und der Bernardine Fleitmann (HOR_KB007-037-01), heiratete am 14.5.1912 Antonette Gellenbeck
+2 CONC , damals 30 Jahre 1 Monat 20 Tage alt, genau passend zur Geburt am 24.3.1882 (HOR_KB009_1-016-03). Als Vizefeldwebel einer Pionierkompanie fiel er am 4.10.1918 östlich Fléville in den Argonnen. Der St
+2 CONC erbeeintrag nennt ihn verheiratet mit Antonia Gellenbeck und Sohn des Böttchers Gottfried Behler und der Dina Fleitmann, die Altersangabe ist undeutlich (30 oder 36) (STA_S_1918-227) (HOR_KB009_2-041-
+2 CONC 07). Sein jüngerer Bruder Wilhelm Gustav, getauft 1889 (HOR_KB007-049-06), lebte 1916 als Fabrikbeamter Gustav Behler in Bochum (STA_S_1916-109).
 1 FAMC @F01628@
 1 FAMS @F02064@
 0 @I06180@ INDI
@@ -66666,25 +66685,14 @@
 2 SOUR @S54@
 3 PAGE KB007, Bild 49, S. 47: 31 Juli [1889]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=49 (ID HOR_KB007-049-06)
-1 DEAT
-2 DATE 4 OCT 1918
-2 CAUS gefallen (Infanterieschuss in den Rücken)
-2 SOUR @S23@
-3 PAGE KB009_2, Bild 41, S. 62b: Gefallenenliste Nr. 13: gefallen am 4. Oktober 1918 durch Infanterieschuss in den Rücken bei Sommerance in den Argonnen
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=41 (ID HOR_KB009_2-041-07)
-1 NOTE Sterbeeintrag: Vizefeldwebel; verheiratet; aus Horneburg
-1 DEAT
-2 DATE 4 OCT 1918
-2 AGE 30 Jahre
-2 SOUR @S48@
-3 PAGE STA_S_2197, Bild 231, Nr. 227: am vierten Oktober 1918 (genaue Zeit nicht mitgeteilt)
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02197%2Fmets.xml&tx_dlf[page]=231 (ID STA_S_1918-227)
-1 NOTE Sterbeeintrag Standesamt: Vizefeldwebel der Pionierkompagnie 103, Maurerpolier; Horneburg, Schulstraße 7; † Frankreich, östlich Fléville in den Argonnen (Kriegssterbefall)
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Rottmeisters? Gottfried Behler, wohnhaft in Horneburg, und seiner verstorbenen Ehefrau Lina? geb. Fleitmann, zuletzt wohnhaft in Horneburg; Ehe: verheiratet mit Antonia geb. Gellenbeck, wohnhaft in Horneburg
 1 NOTE Identifizierung: Gottfried Behler, Faßbinder in Horneburg, getauft am 23.6.1847 (HOR_KB006_1-021-09), heiratete am 13.1.1874 Francisca Bernardine Fleitmann (HOR_KB006_2-025-01). In den Taufbüchern hei
 2 CONC ßt er auch Friedrich oder Fritz, seine Frau auch Dina. Das Paar ließ 1874–1892 acht Kinder taufen (HOR_KB007-024-06) (HOR_KB007-027-08) (HOR_KB007-032-01) (HOR_KB007-037-01) (HOR_KB007-040-06) (HOR_KB
 2 CONC 007-045-02) (HOR_KB007-049-06) (HOR_KB007-054-11), der Vater stets Faßbinder in Horneburg. Eine andere Ehe eines Behler mit einer Fleitmann gibt es in dieser Zeit in Horneburg nicht. Bernardine starb 
 2 CONC 1916 als Ehefrau des Gottfried Behler (STA_S_1916-109), Gottfried 1927 als Böttcher, 80 Jahre alt (STA_S_1927-124).
+1 NOTE Identifizierung: Wilhelm Behler, getauft am 28.3.1882 in Horneburg als Sohn des Faßbinders Gottfried Behler und der Bernardine Fleitmann (HOR_KB007-037-01), heiratete am 14.5.1912 Antonette Gellenbeck
+2 CONC , damals 30 Jahre 1 Monat 20 Tage alt, genau passend zur Geburt am 24.3.1882 (HOR_KB009_1-016-03). Als Vizefeldwebel einer Pionierkompanie fiel er am 4.10.1918 östlich Fléville in den Argonnen. Der St
+2 CONC erbeeintrag nennt ihn verheiratet mit Antonia Gellenbeck und Sohn des Böttchers Gottfried Behler und der Dina Fleitmann, die Altersangabe ist undeutlich (30 oder 36) (STA_S_1918-227) (HOR_KB009_2-041-
+2 CONC 07). Sein jüngerer Bruder Wilhelm Gustav, getauft 1889 (HOR_KB007-049-06), lebte 1916 als Fabrikbeamter Gustav Behler in Bochum (STA_S_1916-109).
 1 FAMC @F01628@
 0 @I06400@ INDI
 1 NAME Bernardine /Breuckmann/
