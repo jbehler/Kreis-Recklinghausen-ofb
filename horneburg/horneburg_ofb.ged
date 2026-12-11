@@ -5592,6 +5592,9 @@
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 30, S. 57: Anno 1674 den 19 Augusti
 3 NOTE ~0.48 0.18 0.98 0.45 (ID HOR_KB001_1-030-06)
+1 NOTE Identifizierung: Theodorus Schencke heiratete am 13.11.1690 Gertrudis Schepper (HOR_KB001_2-013-10). Der am 19.8.1674 getaufte Theodorus, Sohn von Theodor Schencke (HOR_KB001_1-030-06), wäre damals er
+2 CONC st 16 Jahre alt gewesen und kommt deshalb nicht in Frage. Ob der Bräutigam der 1655 getaufte Sohn von Vincent Schenck (HOR_KB001_1-006-10) oder der Witwer des Diethrich Schencke ⚭ 1673 (HOR_KB001_2-00
+2 CONC 9-07) ist, bleibt offen.
 1 FAMC @F00313@
 0 @I00756@ INDI
 1 NAME Theodor /Schencke/
@@ -8881,6 +8884,9 @@
 0 @I01196@ INDI
 1 NAME Theodorus /Schencke/
 1 SEX M
+1 NOTE Identifizierung: Theodorus Schencke heiratete am 13.11.1690 Gertrudis Schepper (HOR_KB001_2-013-10). Der am 19.8.1674 getaufte Theodorus, Sohn von Theodor Schencke (HOR_KB001_1-030-06), wäre damals er
+2 CONC st 16 Jahre alt gewesen und kommt deshalb nicht in Frage. Ob der Bräutigam der 1655 getaufte Sohn von Vincent Schenck (HOR_KB001_1-006-10) oder der Witwer des Diethrich Schencke ⚭ 1673 (HOR_KB001_2-00
+2 CONC 9-07) ist, bleibt offen.
 1 FAMS @F00492@
 0 @I01197@ INDI
 1 NAME Gertrudis /Schepper/
@@ -92573,7 +92579,7 @@
 2 DATE 8 OCT 1684
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilhelmus Schoman? (Schomaker?), Joannes Bencke
-2 NOTE praeviis tribus proclamationibus
+2 NOTE praeviis tribus proclamationibus; 12/2026: Bräutigam wohl der 1655 getaufte Sohn von Vincent Schenck [[HOR_KB001_1-006-10]], nicht sicher, da 1673–1690 zwei Theodor Schencke denkbar (vgl. Diethrich ⚭ 1673 [[HOR_KB001_2-009-07]], Theodorus ⚭
 2 SOUR @S77@
 3 PAGE KB001_2, Bild 12, S. 131: Anno 1684 octavo 8bris copulati sunt
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_2/?pg=12 (ID HOR_KB001_2-012-13)
@@ -92842,7 +92848,7 @@
 2 DATE 13 NOV 1690
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Antonius Schencke, Hermannus Moller
-2 NOTE praeviis tribus proclamationibus
+2 NOTE praeviis tribus proclamationibus; 12/2026: Bräutigam evtl. Witwer des Diethrich Schencke ⚭ 1673 (Margareta Schencke † 8.5.1690 [[HOR_KB001_3-012-18]]) oder der Theodorus ⚭ 1684 [[HOR_KB001_2-012-13]]; Zuordnung offen, nach Abschluss der übr
 2 SOUR @S77@
 3 PAGE KB001_2, Bild 13, S. 133: 1690 13 9bris copulati sunt
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_2/?pg=13 (ID HOR_KB001_2-013-10)
