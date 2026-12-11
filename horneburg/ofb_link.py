@@ -177,12 +177,14 @@ def lade_entscheidungen(datei, wert):
     return s
 VERBOTEN = lade_entscheidungen("verknuepfungen_auto.csv", "N")
 ERZWUNGEN = lade_entscheidungen("verknuepfung_vorschlaege.csv", "J") | lade_entscheidungen("verknuepfungen_manuell.csv", "J")
-ABGELEHNT = lade_entscheidungen("verknuepfung_vorschlaege.csv", "N") | VERBOTEN
+# manuelle Ablehnungen mit konkretem Ziel (Ziel "*" = gar kein Ziel, siehe KEIN_ZIEL)
+MANUELL_N = {(t, q, z) for (t, q, z) in lade_entscheidungen("verknuepfungen_manuell.csv", "N") if z != "*"}
+ABGELEHNT = lade_entscheidungen("verknuepfung_vorschlaege.csv", "N") | VERBOTEN | MANUELL_N
 
 KEIN_ZIEL = {(t, q) for (t, q, z) in lade_entscheidungen("verknuepfungen_manuell.csv", "N") if z == "*"}
 AUTO, VORSCHLAG = [], []
 def auto(typ, quelle, ziel, grund):
-    if (typ, quelle, ziel) in VERBOTEN or (typ, quelle) in KEIN_ZIEL:
+    if (typ, quelle, ziel) in VERBOTEN or (typ, quelle, ziel) in MANUELL_N or (typ, quelle) in KEIN_ZIEL:
         return False
     AUTO.append({"Entscheidung": "", "Typ": typ, "Quelle": quelle, "Ziel": ziel, "Grund": grund})
     return True
@@ -324,6 +326,33 @@ for ss in tode_sta:
         uf.u(f"S:{ss['ID']}:D", f"S:{ziel}:D"); tod_partner[ss["ID"]] = ziel; tod_partner[ziel] = ss["ID"]; tod_kb_genutzt.add(ziel)
     elif len(kand) > 1:
         vorschlag("STA-Tod=Tod", ss["ID"], kand)
+# 0c. Übrige Standesamts-Sterbefälle ohne Kirchenbuch-Partner: abweichende Schreibweise (Beste/Bette,
+#     Inkmann/Jackmann) nur als Vorschlag, nie automatisch. Gleiche Zeitbedingung, Geschlecht passend,
+#     Vorname ähnlich und/oder Familienname zu >= 60 % gleich geschrieben.
+for ss in tode_sta:
+    if ss["ID"] in tod_partner or erzwungen("STA-Tod=Tod", ss["ID"]) or any(v["Quelle"] == ss["ID"] for v in VORSCHLAG):
+        continue
+    j = jahr(ss["Datum_Tod"])
+    kand = []
+    for s in (kb_s_idx.get(j, []) + kb_s_idx.get(j + 1, []) if j else []):
+        if s["ID"] in tod_kb_genutzt:
+            continue
+        d1, d2 = tage(ss["Datum_Tod"], s["Datum_Tod"]), tage(ss["Datum_Tod"], s["Datum_Begraebnis"])
+        if not ((d1 is not None and abs(d1) <= 3) or (d2 is not None and 0 <= d2 <= 8)):
+            continue
+        g1, g2 = info[f"S:{s['ID']}:D"]["g"], info[f"S:{ss['ID']}:D"]["g"]
+        if g1 in ("m", "w") and g2 in ("m", "w") and g1 != g2:
+            continue
+        vn_ok = vn_aehnlich(s["VN"], ss["VN"])
+        nn_q = max((difflib.SequenceMatcher(None, a, b).ratio() for a in namensteile(s["NN"]) for b in namensteile(ss["NN"])), default=0)
+        if not (vn_ok or nn_q >= 0.6):
+            continue
+        pkt = 70 if vn_ok and nn_q >= 0.6 else 60 if vn_ok else 50
+        abst = f"Tod {d1} Tage" if d1 is not None and abs(d1) <= 3 else f"Begräbnis {d2} Tage danach"
+        kand.append((s["ID"], pkt, f"Schreibweise abweichend: Standesamt {ss['VN']} {ss['NN']} ({ss['Alter'] or 'Alter ?'}), "
+                                   f"Kirchenbuch {s['VN']} {s['NN']} ({s['Alter'] or 'Alter ?'}); {abst}"))
+    if kand:
+        vorschlag("STA-Tod=Tod", ss["ID"], kand)
 
 # ------------------------------------------------------------ 1. Familien: Taufeltern <-> Heirat
 fam_uf = UF()     # Familien-Knoten: "H:<id>" oder "TC:<taufe-id>"
@@ -440,6 +469,8 @@ def tod_vermerk_jahr(t):
     return None
 def kinder_kand(nn, vn):
     """Täuflinge mit gleichem Familiennamen, deren Rufnamen zum Namen passen (dedupliziert)"""
+    if not fam(nn):
+        return []  # Familienname leer oder unleserlich („?“): „?“ = „?“ ist keine Übereinstimmung
     seen, out = set(), []
     for r in rufnamen(vn) | {vn1(vn)}:
         for t in kinder_idx.get((fam(nn), r), []):

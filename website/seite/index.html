@@ -33,6 +33,7 @@
 .ofb-h300 { min-height: 300px; }
 .ofb-h460 { min-height: 460px; }
 .ofb-h820 { min-height: 820px; }
+.ofb-chart .ofb-zahl { fill-opacity: 0.7; font-variant-numeric: tabular-nums; }
 .ofb-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 2; font-variant-numeric: tabular-nums; }
 .ofb-tip b { font-weight: var(--cds-font-weight-medium); }
 .ofb-err { color: var(--color-fg-muted); padding: var(--cds-pad-md) 0; }
@@ -75,7 +76,7 @@ window.ofbZeige = () => {
 (() => {
   const sel = document.querySelector('#ofb');
   if (!sel) return;
-  const h = decodeURIComponent(location.hash.slice(1));
+  const h = decodeURIComponent(location.hash.slice(1)).split('/')[0];
   if (window.ofbOrte.includes(h)) sel.value = h;
   window.ofbZeige();
   sel.addEventListener('change', () => {
@@ -102,8 +103,8 @@ window.ofbZeige = () => {
     <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="jahrechart" data-source="jahre"></div>
     <p class="ofb-note" data-ort="Horneburg">Taufen sind bis 1904 erfasst, Heiraten bis 1922, Sterbefälle bis 1938 (ab 1925 nur aus dem Standesamt Waltrop). Standesamtliche Sterbefälle, die einem Kirchenbucheintrag zugeordnet sind, zählen nur einmal. KB014 (Aldekerk) ist nicht enthalten.</p>
     <p class="ofb-note" data-ort="Datteln" hidden>Erfasst sind die Taufbücher KB028 (1878–1898) und KB024 (1854–1877) sowie die Anfänge von KB022 (ab 1840) und KB006 (ab 1695). Den genauen Stand zeigt die Quellenliste unten.</p>
-    <p class="ofb-note" data-ort="Waltrop" hidden>Erfasst wird zurzeit das Taufbuch KB022_1 (1855–1874), in Paketen zu fünf Bildern. Den genauen Stand zeigt die Quellenliste unten.</p>
-    <p class="ofb-note" data-ort="Ahsen" hidden>Die Erfassung beginnt mit dem Taufbuch KB015 (1860–1901), danach folgen die älteren Taufbücher. Solange noch keine Taufen erfasst sind, bleiben die Grafiken für Ahsen leer; den Stand zeigt die Quellenliste unten.</p>
+    <p class="ofb-note" data-ort="Waltrop" hidden>Das Taufbuch KB022_1 (1855–1874) ist vollständig erfasst. Den Stand der weiteren Bücher zeigt die Quellenliste unten.</p>
+    <p class="ofb-note" data-ort="Ahsen" hidden>Alle 7 Taufbücher (1715–1901, Dubletten der Parallelbücher KB003/KB004/KB005_1 zusammengeführt) sowie die Heiratsbücher KB013 und KB019 (1852–1924) sind erfasst. Die älteren Heiratsbücher und die Sterbebücher folgen; den Stand zeigt die Quellenliste unten.</p>
   </section>
 
   <section class="ofb-card" id="monate">
@@ -124,16 +125,22 @@ window.ofbZeige = () => {
   </section>
 
   <section class="ofb-card" id="familien">
-    <h2>Die 50 häufigsten Familiennamen über die Zeit</h2>
+    <h2>Die häufigsten Familiennamen über die Zeit</h2>
     <div class="ofb-bar">
+      <select class="dash-select" id="famanzahl" aria-label="Zahl der Namen">
+        <option value="25">25 Namen</option>
+        <option value="50" selected>50 Namen</option>
+        <option value="100">100 Namen</option>
+        <option value="200">200 Namen</option>
+      </select>
       <select class="dash-select" id="sortierung" aria-label="Sortierung">
         <option value="von">nach erstem Auftreten</option>
         <option value="personen">nach Zahl der Personen</option>
         <option value="name">alphabetisch</option>
       </select>
     </div>
-    <p class="ofb-note" data-ort="Horneburg">Je Jahrzehnt ein Feld; die Farbe zeigt von Hellgelb über Grün bis Dunkelblau die Zahl der Nennungen als Vater, Mutter, Brautleute oder Verstorbene. Rechts die Zahl der Personen im OFB. Schreibvarianten sind zusammengefasst (z. B. Behler/Behlers/Belers, Fleitman/Fleitmann, Bergforth/Bergfort gen. Küper); Varianten mit abweichendem Laut wie Westkamp/Woestkamp noch nicht.</p>
-    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen" hidden>Je Jahrzehnt ein Feld; die Farbe zeigt von Hellgelb über Grün bis Dunkelblau, wie oft der Name als Vater oder Mutter in den Taufen vorkommt. Rechts die Zahl dieser Nennungen insgesamt (keine Personenzahl, weil die Einträge noch nicht zu Personen verknüpft sind). Zusammengefasst sind nur gleich klingende Schreibweisen wie -mann/-man oder -hoff/-hof, nicht z. B. Pflips/Philips.</p>
+    <p class="ofb-note" data-ort="Horneburg">Je Jahrzehnt ein Feld; die Farbe zeigt von Hellgelb über Grün bis Dunkelblau die Zahl der Nennungen als Vater, Mutter, Brautleute oder Verstorbene. Neben dem Namen steht die Zahl der Nennungen, rechts die Zahl der Personen im OFB. Fährt man mit der Maus über einen Namen (oder tippt ihn an), erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl. Schreibvarianten sind zusammengefasst (z. B. Behler/Behlers/Belers, Fleitman/Fleitmann, Bergforth/Bergfort gen. Küper); Varianten mit abweichendem Laut wie Westkamp/Woestkamp noch nicht.</p>
+    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen" hidden>Je Jahrzehnt ein Feld; die Farbe zeigt von Hellgelb über Grün bis Dunkelblau, wie oft der Name als Vater oder Mutter in den Taufen vorkommt. Neben dem Namen steht die Zahl dieser Nennungen insgesamt (keine Personenzahl, weil die Einträge noch nicht zu Personen verknüpft sind). Fährt man mit der Maus über einen Namen (oder tippt ihn an), erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl. Zusammengefasst sind nur gleich klingende Schreibweisen wie -mann/-man oder -hoff/-hof, nicht z. B. Pflips/Philips.</p>
     <div class="ofb-chart ofb-h820 dash-skeleton" data-draw="famchart" data-source="familien familien_jahrzehnte"></div>
   </section>
 
@@ -146,7 +153,7 @@ window.ofbZeige = () => {
 
   <section class="ofb-card" id="netz">
     <h2>Das Familiennetz</h2>
-    <p class="ofb-note">Personen (Kreise) und Familien (Rauten) aus dem OFB, verbunden über Eltern, Partner und Kinder. Gesucht werden kann nach Name oder GEDCOM-ID; ein Klick auf einen Punkt zeigt sein Umfeld. Ziehen verschiebt, Strg/⌘ + Mausrad zoomt. Entwurf und Berechnung: ChatGPT (horneburg/netzwerk.py).</p>
+    <p class="ofb-note">Personen (Kreise) und Familien (Rauten) aus dem OFB, verbunden über Eltern, Partner und Kinder. Die Gruppen sind nach ihren zwei häufigsten Familiennamen und dem Zeitraum ihrer Einträge benannt; über die Auswahl „Gruppe“ oder einen Klick auf einen Gruppennamen springt man hinein. Gesucht werden kann nach Name oder GEDCOM-ID; ein Klick auf einen Punkt zeigt sein Umfeld. „← Zurück“ und die Pfadzeile führen wieder hinaus; die Adresse merkt sich die Ansicht, sie lässt sich als Link weitergeben. Ziehen verschiebt, Strg/⌘ + Mausrad oder zwei Finger zoomen. Entwurf und Berechnung: ChatGPT (horneburg/netzwerk.py).</p>
     <p class="ofb-note" data-ort="Datteln Waltrop Ahsen" hidden>Das Familiennetz gibt es bisher nur für Horneburg. Es entsteht aus den verknüpften Personen und Familien des OFB; für Datteln, Waltrop und Ahsen sind die Taufen noch nicht zu Familien verknüpft.</p>
     <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg">—</div>
   </section>
@@ -170,31 +177,45 @@ window.ofbZeige = () => {
 .ofb-netz .n-zahl { text-align: end; font-variant-numeric: tabular-nums; }
 .ofb-netz .n-umfeld { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; list-style: none; }
 .ofb-netz .n-fehler { color: var(--color-bad); font-size: var(--cds-font-size-caption); margin: 0; }
+.ofb-netz .n-wahl { flex: 0 1 30em; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.ofb-netz .n-gruppe { width: 100%; min-width: 0; text-overflow: ellipsis; }
+.ofb-netz .n-pfad { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); }
+.ofb-netz .n-pfad ol { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 0; list-style: none; color: var(--color-fg-muted); }
+.ofb-netz .n-pfad li + li::before { content: "›"; margin-inline-end: 4px; }
+.ofb-netz .n-pfad li[aria-current] { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.ofb-netz .n-link { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
+.ofb-netz .n-btn:disabled { opacity: .45; cursor: default; }
 </style>
 <script>
 (() => {
+  // Familiennetz Horneburg. Daten: daten/familiennetz.json (horneburg/netzwerk.py, Gruppennamen von website/bauen.py).
+  // knoten[i] = [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe der größten Gruppe, verbundene Familien]
+  // Ansichten: gesamt | haupt (größte Gruppe) | gruppe (t<n> Teilgruppe, g<n> getrennte Gruppe) | person (Umfeld).
+  // Die Adresse merkt sich die Ansicht: #Horneburg/netz/haupt, …/netz/t3, …/netz/g12, …/netz/I00123.
   const MARKUP = `
     <p class="ofb-note" data-n="bilanz"></p>
     <div class="n-block"><h3>Personen nach Netzgröße</h3><div data-n="anteile"></div></div>
-    <form class="n-ctrl" data-n="suche">
-      <label>Ansicht
-        <select class="dash-select" data-n="ansicht">
-          <option value="alle">Gesamtnetz</option>
-          <option value="haupt" selected>Größte zusammenhängende Gruppe</option>
-          <option value="umfeld" disabled>Umfeld der Auswahl</option>
-        </select>
+    <div class="n-ctrl">
+      <label class="n-wahl">Gruppe
+        <select class="dash-select n-gruppe" data-n="gruppe"></select>
       </label>
-      <label>Person oder Familie
-        <input data-n="eingabe" list="ofb-netz-treffer" autocomplete="off" placeholder="Name oder GEDCOM-ID">
-        <datalist id="ofb-netz-treffer"></datalist>
-      </label>
-      <button class="n-btn" type="submit">Umfeld zeigen</button>
-    </form>
+      <form class="n-ctrl" data-n="suche">
+        <label>Person oder Familie
+          <input data-n="eingabe" list="ofb-netz-treffer" autocomplete="off" placeholder="Name oder GEDCOM-ID">
+          <datalist id="ofb-netz-treffer"></datalist>
+        </label>
+        <button class="n-btn" type="submit">Umfeld zeigen</button>
+      </form>
+    </div>
     <p class="n-fehler" data-n="fehler" role="alert" hidden></p>
+    <nav class="n-pfad" aria-label="Ansicht im Familiennetz">
+      <button class="n-btn" type="button" data-n="zurueck">← Zurück</button>
+      <ol data-n="pfad"></ol>
+    </nav>
     <div class="n-row">
       <span><span class="n-mark n-person" aria-hidden="true"></span>Person</span>
       <span><span class="n-mark n-familie" aria-hidden="true"></span>Familie</span>
-      <span>Farben heben die fünf größten Teilgruppen der größten Gruppe hervor</span>
+      <span data-n="legende"></span>
     </div>
     <canvas role="img" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder"></canvas>
     <div class="n-row">
@@ -211,11 +232,12 @@ window.ofbZeige = () => {
 
   function starte(root, daten) {
     const {knoten, kanten, teile, ranking} = daten;
+    const gruppen = daten.gruppen || [];
     root.innerHTML = MARKUP;
     const feld = (n) => root.querySelector('[data-n="' + n + '"]');
     const canvas = root.querySelector('canvas');
     const ctx = canvas.getContext('2d');
-    const ansicht = feld('ansicht');
+    const auswahlListe = feld('gruppe');
     const eingabe = feld('eingabe');
     const datalist = root.querySelector('datalist');
     const format = (n) => n.toLocaleString('de-DE');
@@ -227,15 +249,23 @@ window.ofbZeige = () => {
     const personenzahl = knoten.length - familienzahl;
     const nameMitId = (i) => knoten[i][1] + ' · ' + knoten[i][0];
     const suchtext = knoten.map((_, i) => nameMitId(i).toLocaleLowerCase('de-DE'));
+    const nachId = new Map(knoten.map((k, i) => [k[0], i]));
     const alle = knoten.map((_, i) => i);
-    const haupt = alle.filter(i => knoten[i][5] === 1);
-    const zustand = {auswahl: null, sichtbar: alle, kanten, position: null, zoom: 1, x: 0, y: 0};
-    let breite = 0, hoehe = 0, grundmassstab = 1, mitteX = 0, mitteY = 0, start = null, palette = {}, bereit = false;
+    const gruppeNachId = new Map(gruppen.map((g) => [g.id, g]));
+    const mitglieder = new Map(gruppen.map((g) => [g.id, alle.filter((i) => g.art === 't' ? knoten[i][6] === g.nr : knoten[i][5] === g.nr)]));
+    const haupt = mitglieder.get('g1') || alle.filter((i) => knoten[i][5] === 1);
+    const titel = (g) => (g.namen.join('/') || 'ohne Namen') + (g.von ? ' ' + g.von + (g.bis !== g.von ? '–' + g.bis : '') : '');
+    const gruppeVon = (i) => knoten[i][5] === 1 && knoten[i][6] ? 't' + knoten[i][6] : 'g' + knoten[i][5];
+
+    const zustand = {ansicht: {art: 'haupt'}, auswahl: null, sichtbar: haupt, hervor: null, kanten, position: null, zoom: 1, x: 0, y: 0, etiketten: []};
+    let breite = 0, hoehe = 0, grundmassstab = 1, mitteX = 0, mitteY = 0, start = null, palette = {}, bereit = false, eigeneSchritte = 0;
     const farbtest = document.createElement('span');
     farbtest.hidden = true;
     root.append(farbtest);
     const serie = (k) => dash.colors[k % dash.colors.length];
+    const TEILFARBEN = d3.schemeTableau10;
 
+    // ---- Übersicht oben
     feld('bilanz').textContent = format(personenzahl) + ' Personen · ' + format(familienzahl) +
       ' Familien · ' + format(teile.length) + ' getrennte Gruppen (Personen ohne Familie einzeln gezählt)';
     const einzeln = teile.filter(([p, f]) => p === 1 && f === 0).length;
@@ -254,18 +284,42 @@ window.ofbZeige = () => {
       feld('anteile').append(zeile);
     }
 
+    // ---- Auswahlliste der Gruppen (absteigend nach Personen)
+    const option = (wert, text) => { const o = document.createElement('option'); o.value = wert; o.textContent = text; return o; };
+    const g1 = gruppeNachId.get('g1');
+    auswahlListe.append(option('gesamt', 'Gesamtnetz (alle ' + format(teile.length) + ' Gruppen)'));
+    auswahlListe.append(option('haupt', 'Größte Gruppe: ' + (g1 ? titel(g1) + ' · ' : '') + format(teile[0][0]) + ' Personen'));
+    const teilListe = gruppen.filter((g) => g.art === 't');
+    const weitere = gruppen.filter((g) => g.art === 'g' && g.nr !== 1);
+    if (teilListe.length) {
+      const og = document.createElement('optgroup'); og.label = 'Teilgruppen der größten Gruppe';
+      teilListe.forEach((g) => og.append(option(g.id, titel(g) + ' · ' + format(g.personen) + ' Personen')));
+      auswahlListe.append(og);
+    }
+    if (weitere.length) {
+      const og = document.createElement('optgroup'); og.label = 'Weitere Gruppen ab 5 Personen';
+      weitere.forEach((g) => og.append(option(g.id, titel(g) + ' · ' + format(g.personen) + ' Personen')));
+      auswahlListe.append(og);
+    }
+    const ohneListe = option('', '– Person außerhalb der Liste –'); ohneListe.disabled = true; ohneListe.hidden = true;
+    auswahlListe.append(ohneListe);
+
+    // ---- Farben und Zeichnen
     function farbe(wert) { farbtest.style.color = wert; return getComputedStyle(farbtest).color; }
     function aktualisiereFarben() {
       palette = {schrift: farbe('var(--color-fg)'), hintergrund: farbe('var(--color-bg)'),
-        neutral: farbe('var(--color-fg-muted)'), cluster: [0, 1, 2, 3, 4].map(k => farbe(serie(k)))};
+        neutral: farbe('var(--color-fg-muted)'), serie: farbe(serie(0)), teil: TEILFARBEN.map(farbe)};
       zeichnen();
     }
+    const teilFarbe = (nr) => palette.teil[(nr - 1) % palette.teil.length];
     const koordinaten = (i) => zustand.position?.get(i) ?? [knoten[i][2], knoten[i][3]];
     function einpassen() {
+      const ziel = zustand.hervor && zustand.hervor.size ? [...zustand.hervor] : zustand.sichtbar;
       let l = Infinity, r = -Infinity, o = Infinity, u = -Infinity;
-      for (const i of zustand.sichtbar) { const [x, y] = koordinaten(i); l = Math.min(l, x); r = Math.max(r, x); o = Math.min(o, y); u = Math.max(u, y); }
+      for (const i of ziel) { const [x, y] = koordinaten(i); l = Math.min(l, x); r = Math.max(r, x); o = Math.min(o, y); u = Math.max(u, y); }
       mitteX = (l + r) / 2; mitteY = (o + u) / 2;
       grundmassstab = Math.min((breite - 46) / Math.max(r - l, 10), (hoehe - 62) / Math.max(u - o, 10));
+      if (zustand.ansicht.art === 'gruppe') grundmassstab = Math.min(grundmassstab, 9);
       Object.assign(zustand, {zoom: 1, x: 0, y: 0});
       zeichnen();
     }
@@ -273,40 +327,90 @@ window.ofbZeige = () => {
       const [x, y] = koordinaten(i), f = grundmassstab * zustand.zoom;
       return [(x - mitteX) * f + breite / 2 + zustand.x, (y - mitteY) * f + hoehe / 2 + zustand.y];
     }
+    function knotenFarbe(i) {
+      const a = zustand.ansicht.art, t = knoten[i][6];
+      if (i === zustand.auswahl) return palette.schrift;
+      if (t) return teilFarbe(t);
+      if (a === 'gruppe' || a === 'person') return palette.serie;
+      return palette.neutral;
+    }
+    function gruppenEtiketten() {
+      // Etiketten am Schwerpunkt: Teilgruppen in der größten Gruppe, große getrennte Gruppen im Gesamtnetz
+      const a = zustand.ansicht.art;
+      let liste = [];
+      if (a === 'haupt' || (a === 'gruppe' && zustand.ansicht.gruppe.startsWith('t'))) liste = teilListe;
+      else if (a === 'gesamt') liste = gruppen.filter((g) => g.art === 'g' && g.personen >= 50);
+      else if (a === 'gruppe') liste = [gruppeNachId.get(zustand.ansicht.gruppe)].filter(Boolean);
+      return liste.map((g) => {
+        const pkte = mitglieder.get(g.id).map(bildpunkt);
+        return {g, x: d3.mean(pkte, (p) => p[0]), y: d3.min(pkte, (p) => p[1]) - 10,
+          aktiv: !zustand.hervor || zustand.ansicht.gruppe === g.id};
+      });
+    }
     function zeichnen() {
-      if (!breite || !palette.cluster) return;
+      if (!breite || !palette.teil) return;
       ctx.clearRect(0, 0, breite, hoehe);
-      const detail = ansicht.value === 'umfeld';
+      const detail = zustand.ansicht.art === 'person';
+      const hervor = zustand.hervor;
       const punkte = new Map(zustand.sichtbar.map(i => [i, bildpunkt(i)]));
-      ctx.beginPath();
-      for (const [a, b] of zustand.kanten) { ctx.moveTo(...punkte.get(a)); ctx.lineTo(...punkte.get(b)); }
-      ctx.strokeStyle = palette.neutral; ctx.globalAlpha = detail ? 0.62 : 0.28; ctx.lineWidth = detail ? 1.15 : 0.75;
-      ctx.stroke(); ctx.globalAlpha = 1;
-      const etiketten = [];
+      for (const stark of [false, true]) {
+        ctx.beginPath();
+        for (const [a, b] of zustand.kanten) {
+          const drin = !hervor || (hervor.has(a) && hervor.has(b));
+          if (drin !== stark) continue;
+          ctx.moveTo(...punkte.get(a)); ctx.lineTo(...punkte.get(b));
+        }
+        ctx.strokeStyle = palette.neutral;
+        ctx.globalAlpha = stark ? (detail ? 0.62 : hervor ? 0.5 : 0.28) : 0.1;
+        ctx.lineWidth = detail ? 1.15 : hervor && stark ? 1 : 0.75;
+        ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+      const namen = [];
       for (const [i, [x, y]] of punkte) {
         if (x < -12 || y < -12 || x > breite + 12 || y > hoehe + 12) continue;
-        const familie = knoten[i][4], cluster = knoten[i][6], sel = i === zustand.auswahl;
-        const r = sel ? 7 : detail ? (familie ? 5 : 3.8) : Math.min(familie ? 4.8 : 3.3, (familie ? 2 : 1.15) * Math.sqrt(zustand.zoom));
-        ctx.fillStyle = sel ? palette.schrift : palette.cluster[cluster - 1] ?? palette.neutral;
-        ctx.globalAlpha = cluster || detail ? 1 : 0.66;
+        const familie = knoten[i][4], sel = i === zustand.auswahl;
+        const gross = detail || hervor;
+        const r = sel ? 7 : gross ? (familie ? 5 : 3.8) : Math.min(familie ? 4.8 : 3.3, (familie ? 2 : 1.15) * Math.sqrt(zustand.zoom));
+        ctx.fillStyle = knotenFarbe(i);
+        ctx.globalAlpha = hervor && !hervor.has(i) ? 0.15 : knoten[i][6] || detail || hervor ? 1 : 0.66;
         ctx.beginPath();
         if (familie) { ctx.moveTo(x, y - r); ctx.lineTo(x + r, y); ctx.lineTo(x, y + r); ctx.lineTo(x - r, y); ctx.closePath(); }
         else ctx.arc(x, y, r, 0, Math.PI * 2);
         ctx.fill();
-        if (detail && (sel || nachbarn[zustand.auswahl].includes(i))) etiketten.push([i, x, y]);
+        if (detail && (sel || nachbarn[zustand.auswahl].includes(i))) namen.push([i, x, y]);
       }
       ctx.globalAlpha = 1;
       const cs = getComputedStyle(root);
-      ctx.font = cs.fontSize + ' ' + cs.fontFamily;
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = 4;
-      const fertig = [];
-      etiketten.sort(([a], [b]) => Number(b === zustand.auswahl) - Number(a === zustand.auswahl));
-      for (const [i, x, y] of etiketten) {
+      const belegt = [];
+      const frei = (x, y, halb) => !belegt.some(([a, b, c]) => Math.abs(y - b) < 16 && Math.abs(x - a) < halb + c + 6);
+      // Gruppennamen (größere Gruppen zuerst; überdeckte fallen weg und erscheinen beim Zoomen)
+      zustand.etiketten = [];
+      ctx.font = '600 ' + cs.fontSize + ' ' + cs.fontFamily;
+      for (const e of gruppenEtiketten()) {
+        const text = titel(e.g);
+        const halb = ctx.measureText(text).width / 2;
+        if (e.x < -halb / 2 || e.x > breite + halb / 2 || e.y < 0 || e.y > hoehe) continue; // Gruppe außerhalb des Bildes
+        const lx = Math.max(halb + 3, Math.min(breite - halb - 3, e.x)), ly = Math.max(13, Math.min(hoehe - 13, e.y));
+        if (!frei(lx, ly, halb)) continue;
+        belegt.push([lx, ly, halb]);
+        zustand.etiketten.push({id: e.g.id, l: lx - halb, r: lx + halb, o: ly - 9, u: ly + 9});
+        ctx.globalAlpha = e.aktiv ? 1 : 0.45;
+        ctx.strokeStyle = palette.hintergrund;
+        ctx.fillStyle = e.g.art === 't' ? teilFarbe(e.g.nr) : palette.schrift;
+        ctx.strokeText(text, lx, ly); ctx.fillText(text, lx, ly);
+      }
+      ctx.globalAlpha = 1;
+      // Personennamen im Umfeld
+      ctx.font = cs.fontSize + ' ' + cs.fontFamily;
+      namen.sort(([a], [b]) => Number(b === zustand.auswahl) - Number(a === zustand.auswahl));
+      for (const [i, x, y] of namen) {
         const kurz = knoten[i][1].length > 32 ? knoten[i][1].slice(0, 30) + '…' : knoten[i][1];
         const halb = ctx.measureText(kurz).width / 2;
         const lx = Math.max(halb + 3, Math.min(breite - halb - 3, x)), ly = Math.max(13, y - 15);
-        if (fertig.some(([a, b, c]) => Math.abs(ly - b) < 16 && Math.abs(lx - a) < halb + c + 6)) continue;
-        fertig.push([lx, ly, halb]);
+        if (!frei(lx, ly, halb)) continue;
+        belegt.push([lx, ly, halb]);
         ctx.strokeStyle = palette.hintergrund; ctx.fillStyle = palette.schrift;
         ctx.strokeText(kurz, lx, ly); ctx.fillText(kurz, lx, ly);
       }
@@ -321,21 +425,84 @@ window.ofbZeige = () => {
       }
       return pos;
     }
-    function aktualisieren() {
-      const detail = ansicht.value === 'umfeld';
-      zustand.position = detail ? umfeld(zustand.auswahl) : null;
-      zustand.sichtbar = detail ? [...zustand.position.keys()] : ansicht.value === 'haupt' ? haupt : alle;
+
+    // ---- Ansicht wechseln, Pfad, Adresse
+    const ansichtText = (v) => v.art === 'gesamt' ? 'gesamt' : v.art === 'haupt' ? 'haupt' : v.art === 'gruppe' ? v.gruppe : knoten[v.person][0];
+    function ausText(text) {
+      const teile = (text || '').split('/');
+      if (teile[0] === 'gesamt') return {art: 'gesamt'};
+      if (teile[0] === 'haupt' || teile[0] === 'g1') return {art: 'haupt'};
+      if (gruppeNachId.has(teile[0])) return {art: 'gruppe', gruppe: teile[0]};
+      if (nachId.has(teile[0])) return {art: 'person', person: nachId.get(teile[0])};
+      return null;
+    }
+    function pfadVon(v) {
+      const p = [{text: 'Gesamtnetz', ziel: {art: 'gesamt'}}];
+      const gruppeId = v.art === 'gruppe' ? v.gruppe : v.art === 'person' ? gruppeVon(v.person) : null;
+      const inHaupt = v.art === 'haupt' || (gruppeId && (gruppeId.startsWith('t') || gruppeId === 'g1'));
+      if (inHaupt) p.push({text: 'Größte Gruppe', ziel: {art: 'haupt'}});
+      if (gruppeId && gruppeId !== 'g1' && gruppeNachId.has(gruppeId)) p.push({text: titel(gruppeNachId.get(gruppeId)), ziel: {art: 'gruppe', gruppe: gruppeId}});
+      else if (v.art === 'person' && !inHaupt) p.push({text: 'kleine Gruppe', ziel: null});
+      if (v.art === 'person') p.push({text: knoten[v.person][1], ziel: null});
+      return p;
+    }
+    function zeigePfad() {
+      const ol = feld('pfad');
+      ol.replaceChildren();
+      const p = pfadVon(zustand.ansicht);
+      p.forEach((s, nr) => {
+        const li = document.createElement('li');
+        if (s.ziel && nr < p.length - 1) {
+          const b = document.createElement('button'); b.type = 'button'; b.className = 'n-link'; b.textContent = s.text;
+          b.addEventListener('click', () => gehe(s.ziel));
+          li.append(b);
+        } else { li.textContent = s.text; if (nr === p.length - 1) li.setAttribute('aria-current', 'page'); }
+        ol.append(li);
+      });
+      feld('zurueck').disabled = zustand.ansicht.art === 'gesamt' && !eigeneSchritte;
+    }
+    function oben(v) {
+      const p = pfadVon(v).filter((s) => s.ziel);
+      return p.length > 1 ? p[p.length - (v.art === 'person' ? 1 : 2)].ziel : {art: 'gesamt'};
+    }
+    function adresseSchreiben(push) {
+      const ort = decodeURIComponent(location.hash.slice(1)).split('/')[0] || 'Horneburg';
+      const neu = '#' + ort + '/netz/' + ansichtText(zustand.ansicht);
+      if (location.hash === neu) return;
+      try { if (push) { history.pushState({netz: true}, '', neu); eigeneSchritte++; } else history.replaceState(history.state, '', neu); } catch (e) {}
+    }
+    function anwenden(v) {
+      zustand.ansicht = v;
+      const a = v.art;
+      zustand.auswahl = a === 'person' ? v.person : null;
+      zustand.position = a === 'person' ? umfeld(v.person) : null;
+      if (a === 'person') zustand.sichtbar = [...zustand.position.keys()];
+      else if (a === 'gesamt') zustand.sichtbar = alle;
+      else if (a === 'haupt') zustand.sichtbar = haupt;
+      else zustand.sichtbar = v.gruppe.startsWith('t') ? haupt : mitglieder.get(v.gruppe);
+      zustand.hervor = a === 'gruppe' && v.gruppe.startsWith('t') ? new Set(mitglieder.get(v.gruppe)) : null;
       const sichtbar = new Set(zustand.sichtbar);
-      zustand.kanten = ansicht.value === 'alle' ? kanten : kanten.filter(([a, b]) => sichtbar.has(a) && sichtbar.has(b));
-      const f = zustand.sichtbar.filter(i => knoten[i][4]).length;
-      feld('ausschnitt').textContent = format(sichtbar.size - f) + ' Personen · ' + format(f) + ' Familien · ' +
-        format(zustand.kanten.length) + ' Verbindungen' + (detail ? ' · bis zu zwei Schritte' : '');
+      zustand.kanten = a === 'gesamt' ? kanten : kanten.filter(([x, y]) => sichtbar.has(x) && sichtbar.has(y));
+      // Auswahlliste mitführen
+      const gid = a === 'gruppe' ? v.gruppe : a === 'person' ? gruppeVon(v.person) : a;
+      auswahlListe.value = gid === 'g1' ? 'haupt' : [...auswahlListe.options].some((o) => o.value === gid) ? gid : '';
+      ohneListe.hidden = auswahlListe.value !== '';
+      // Legende und Zahlen
+      feld('legende').textContent = a === 'gesamt' ? 'Farben: Teilgruppen der größten Gruppe · Namen: Gruppen ab 50 Personen'
+        : a === 'person' ? 'Umfeld: direkte Verbindungen und ein Schritt weiter'
+        : 'Farben und Namen: Teilgruppen (die zwei häufigsten Familiennamen und Zeitraum)';
+      const menge = zustand.hervor ? [...zustand.hervor] : zustand.sichtbar;
+      const f = menge.filter(i => knoten[i][4]).length;
+      const kz = zustand.hervor ? zustand.kanten.filter(([x, y]) => zustand.hervor.has(x) && zustand.hervor.has(y)).length : zustand.kanten.length;
+      feld('ausschnitt').textContent = format(menge.length - f) + ' Personen · ' + format(f) + ' Familien · ' +
+        format(kz) + ' Verbindungen' + (a === 'person' ? ' · bis zu zwei Schritte' : '');
       const liste = feld('umfeld');
       liste.replaceChildren();
-      liste.hidden = !detail || !nachbarn[zustand.auswahl].length;
+      liste.hidden = a !== 'person' || !nachbarn[v.person].length;
       feld('auswahl').textContent = '';
-      if (detail) {
-        const i = zustand.auswahl;
+      if (a === 'person') {
+        const i = v.person;
+        eingabe.value = nameMitId(i);
         feld('auswahl').textContent = nameMitId(i) + (knoten[i][4] ? ' · ' + format(knoten[i][7]) + ' verbundene Familien' : '') +
           (liste.hidden ? ' · keine direkte Verbindung im OFB' : '');
         for (const j of [...new Set(nachbarn[i])]) {
@@ -343,20 +510,35 @@ window.ofbZeige = () => {
           const b = document.createElement('button');
           b.type = 'button'; b.className = 'n-btn';
           b.textContent = knoten[i][4] ? knoten[j][1] + ' · ' + (kinder.has(i + '/' + j) ? 'Kind' : 'Elternteil/Partner') : nameMitId(j);
-          b.addEventListener('click', () => auswaehlen(j));
+          b.addEventListener('click', () => gehe({art: 'person', person: j}));
           li.append(b); liste.append(li);
         }
       }
+      feld('fehler').hidden = true;
+      zeigePfad();
       einpassen();
     }
-    function auswaehlen(i) {
-      zustand.auswahl = i;
-      eingabe.value = nameMitId(i);
-      feld('fehler').hidden = true;
-      ansicht.options[2].disabled = false;
-      ansicht.value = 'umfeld';
-      aktualisieren();
+    function gehe(v, push = true) {
+      if (ansichtText(v) === ansichtText(zustand.ansicht) && bereit) return;
+      anwenden(v);
+      adresseSchreiben(push);
     }
+    auswahlListe.addEventListener('change', () => {
+      const w = auswahlListe.value;
+      if (w) gehe(w === 'gesamt' ? {art: 'gesamt'} : w === 'haupt' ? {art: 'haupt'} : {art: 'gruppe', gruppe: w});
+    });
+    feld('zurueck').addEventListener('click', () => {
+      if (eigeneSchritte > 0) history.back();
+      else gehe(oben(zustand.ansicht), false);
+    });
+    const ausAdresse = () => ausText(decodeURIComponent(location.hash.slice(1)).split('/netz/')[1]);
+    const beiZurueck = () => {
+      if (eigeneSchritte > 0) eigeneSchritte--;
+      anwenden(ausAdresse() || {art: 'haupt'});
+    };
+    window.addEventListener('popstate', beiZurueck);
+
+    // ---- Suche
     const treffer = () => { const s = eingabe.value.trim().toLocaleLowerCase('de-DE'); return s ? alle.filter(i => suchtext[i].includes(s)) : []; };
     eingabe.addEventListener('input', () => {
       feld('fehler').hidden = true;
@@ -367,14 +549,15 @@ window.ofbZeige = () => {
       const s = eingabe.value.trim().toLocaleLowerCase('de-DE');
       const passend = treffer();
       const genau = passend.find(i => suchtext[i] === s || knoten[i][0].toLowerCase() === s);
-      if (genau !== undefined || passend.length === 1) auswaehlen(genau ?? passend[0]);
+      if (genau !== undefined || passend.length === 1) gehe({art: 'person', person: genau ?? passend[0]});
       else {
         const fe = feld('fehler');
         fe.textContent = passend.length ? format(passend.length) + ' Treffer. Bitte einen Vorschlag oder die GEDCOM-ID auswählen.' : 'Kein Treffer für diese Eingabe.';
         fe.hidden = false;
       }
     });
-    ansicht.addEventListener('change', aktualisieren);
+
+    // ---- Zoomen und Verschieben (Maus, Strg/⌘ + Rad, zwei Finger)
     function zoomen(faktor, x = breite / 2, y = hoehe / 2) {
       const zoom = Math.min(40, Math.max(0.65, zustand.zoom * faktor)), v = zoom / zustand.zoom;
       zustand.x = x - breite / 2 - (x - breite / 2 - zustand.x) * v;
@@ -387,42 +570,72 @@ window.ofbZeige = () => {
       if (!ev.ctrlKey && !ev.metaKey) return;
       ev.preventDefault(); zoomen(Math.exp(-ev.deltaY * 0.006), ev.offsetX, ev.offsetY);
     }, {passive: false});
+    const finger = new Map();
+    let pinch = null;
+    const lokal = (ev) => { const r = canvas.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; };
     canvas.addEventListener('pointerdown', (ev) => {
+      finger.set(ev.pointerId, lokal(ev));
+      canvas.setPointerCapture(ev.pointerId);
+      if (finger.size === 2) {
+        const [a, b] = [...finger.values()];
+        pinch = {abstand: Math.hypot(a[0] - b[0], a[1] - b[1])}; start = null;
+        return;
+      }
       if (!ev.isPrimary || ev.button !== 0) return;
-      start = [ev.clientX, ev.clientY, zustand.x, zustand.y]; canvas.setPointerCapture(ev.pointerId);
+      start = [ev.clientX, ev.clientY, zustand.x, zustand.y];
     });
     canvas.addEventListener('pointermove', (ev) => {
+      if (finger.has(ev.pointerId)) finger.set(ev.pointerId, lokal(ev));
+      if (pinch && finger.size === 2) {
+        const [a, b] = [...finger.values()];
+        const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+        if (pinch.abstand > 10) zoomen(d / pinch.abstand, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2);
+        pinch.abstand = d;
+        return;
+      }
       if (!start || !ev.isPrimary) return;
       zustand.x = start[2] + ev.clientX - start[0]; zustand.y = start[3] + ev.clientY - start[1]; zeichnen();
     });
-    canvas.addEventListener('pointercancel', () => { start = null; });
+    const loslassen = (ev) => { finger.delete(ev.pointerId); if (finger.size < 2) pinch = null; };
+    canvas.addEventListener('pointercancel', (ev) => { loslassen(ev); start = null; });
     canvas.addEventListener('pointerup', (ev) => {
+      loslassen(ev);
       if (!start || !ev.isPrimary) return;
       const dist = Math.hypot(ev.clientX - start[0], ev.clientY - start[1]); start = null;
       if (dist > 5) return;
-      const rect = canvas.getBoundingClientRect(), px = ev.clientX - rect.left, py = ev.clientY - rect.top;
+      const [px, py] = lokal(ev);
+      const etikett = zustand.etiketten.find((e) => px >= e.l && px <= e.r && py >= e.o && py <= e.u);
+      if (etikett) { gehe(etikett.id === 'g1' ? {art: 'haupt'} : {art: 'gruppe', gruppe: etikett.id}); return; }
       let kand = null, ab = 10;
       for (const i of zustand.sichtbar) { const [x, y] = bildpunkt(i); const d = Math.hypot(x - px, y - py); if (d < ab) { ab = d; kand = i; } }
-      if (kand !== null) auswaehlen(kand);
+      if (kand !== null) gehe({art: 'person', person: kand});
     });
+
+    // ---- Rangliste
     const maximum = ranking.length ? knoten[ranking[0]][7] : 0;
     for (const i of ranking) {
       const li = document.createElement('li');
       const b = document.createElement('button');
       b.type = 'button'; b.className = 'n-btn'; b.textContent = nameMitId(i);
-      b.addEventListener('click', () => { auswaehlen(i); canvas.scrollIntoView({block: 'nearest'}); });
+      b.addEventListener('click', () => { gehe({art: 'person', person: i}); canvas.scrollIntoView({block: 'nearest'}); });
       const balken = document.createElement('span'); balken.className = 'n-balken'; balken.setAttribute('aria-hidden', 'true');
       balken.style.backgroundColor = serie(0);
       balken.style.setProperty('--anteil', (maximum ? knoten[i][7] / maximum * 100 : 0) + '%');
       const zahl = document.createElement('span'); zahl.className = 'n-zahl'; zahl.textContent = format(knoten[i][7]);
       li.append(b, balken, zahl); feld('ranking').append(li);
     }
+
     const ro = new ResizeObserver(([e]) => {
       ({width: breite, height: hoehe} = e.contentRect);
       const dpr = window.devicePixelRatio || 1;
       canvas.width = Math.round(breite * dpr); canvas.height = Math.round(hoehe * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      if (breite && !bereit) { bereit = true; aktualisieren(); } else if (breite) einpassen();
+      if (breite && !bereit) {
+        const ausLink = ausAdresse();
+        anwenden(ausLink || {art: 'haupt'});
+        bereit = true;
+        if (ausLink) root.closest('section')?.scrollIntoView({block: 'start'});
+      } else if (breite) einpassen();
     });
     ro.observe(canvas);
     const mo = new MutationObserver(aktualisiereFarben);
@@ -430,7 +643,7 @@ window.ofbZeige = () => {
     const mq = matchMedia('(prefers-color-scheme: dark)');
     mq.addEventListener('change', aktualisiereFarben);
     aktualisiereFarben();
-    return () => { ro.disconnect(); mo.disconnect(); mq.removeEventListener('change', aktualisiereFarben); };
+    return () => { ro.disconnect(); mo.disconnect(); mq.removeEventListener('change', aktualisiereFarben); window.removeEventListener('popstate', beiZurueck); };
   }
 
   dash.draw('netz', {
@@ -461,18 +674,53 @@ window.ofbZeige = () => {
     <p class="ofb-note" data-ort="Horneburg">Anteil der Getauften mit vollständigem Taufdatum, deren Sterbeeintrag im OFB zugeordnet ist und die vor dem 1. bzw. 5. Lebensjahr starben. Es sind Mindestwerte: Kinder, deren Tod nicht verzeichnet oder nicht zugeordnet ist, zählen als überlebend. Hohle Punkte: weniger als 50 Getaufte im Jahrzehnt. In den 1650er–1670er und 1780er–1790er Jahren verzeichnen die Sterbebücher auffallend wenige Kinder; die niedrigen Werte dort sagen eher etwas über die Bücher als über die Sterblichkeit.</p>
   </section>
 
+  <section class="ofb-card" id="lebenserwartung">
+    <h2>Lebenserwartung nach Geburtsjahrzehnt</h2>
+    <div class="ofb-bar" data-ort="Horneburg">
+      <select class="dash-select" id="lebenab" aria-label="Wer wird gezählt">
+        <option value="0">ab Geburt (alle Verstorbenen)</option>
+        <option value="15">wer 15 Jahre alt wurde</option>
+      </select>
+    </div>
+    <div class="ofb-legend" data-ort="Horneburg">
+      <span><i class="ofb-sw" data-serie="0"></i>Männer</span>
+      <span><i class="ofb-sw" data-serie="1"></i>Frauen</span>
+      <span><i class="ofb-sw" data-serie="5"></i>alle</span>
+    </div>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="lebenchart" data-source="lebensalter" data-ort="Horneburg"></div>
+    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Für Datteln, Waltrop und Ahsen sind bisher nur Taufen erfasst bzw. geplant. Die Lebenserwartung lässt sich erst berechnen, wenn auch die Sterbebücher erfasst sind.</p>
+    <p class="ofb-note" data-ort="Horneburg">Durchschnittlich erreichtes Alter der in Horneburg Gestorbenen, nach Jahrzehnt der Geburt; Totgeburten zählen nicht. Das Alter stammt aus Taufe und Tod, wenn beide im OFB derselben Person zugeordnet sind (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Altersangabe im Sterbeeintrag; das Geburtsjahr ist dann zurückgerechnet. Altersangaben ohne Zahl („infans“, „alt“) und unsichere Lesungen zählen nicht. Ein Todesfall, der im Kirchenbuch und beim Standesamt steht, aber im OFB nicht verknüpft ist, wird nur einmal gezählt (gleiches Geschlecht, gleicher erster Vorname, höchstens 3 Tage Abstand). Gezeigt werden nur Jahrzehnte, für die das Ergebnis tragfähig ist: Vor etwa 1810 nennen die Sterbebücher meist kein Alter, und die Sterbefälle sind nur bis 1938 erfasst, wer länger lebte, fehlt. Hohle Punkte: weniger als 20 Verstorbene oder Geburtsjahrzehnt, aus dem noch Lebende 1938 fehlen können. Wer fortzog und anderswo starb, fehlt ebenfalls. <span data-n="lebenstand"></span></p>
+  </section>
+
   <section class="ofb-card" id="erstes-kind">
     <h2>Von der Hochzeit bis zum ersten Kind</h2>
-    <div class="ofb-bar" data-ort="Horneburg">
+    <div class="ofb-bar" data-ort="Horneburg Ahsen">
       <select class="dash-select" id="kindzeitraum" aria-label="Zeitraum der Hochzeit">
         <option value="alle">alle Hochzeiten</option>
       </select>
     </div>
-    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="kindabstand" data-source="erstes_kind" data-ort="Horneburg"></div>
-    <h3 class="ofb-h3" data-ort="Horneburg">Entwicklung je 50 Jahre (nach Jahr der Hochzeit)</h3>
-    <div class="ofb-chart dash-skeleton" data-draw="kindzeit" data-source="erstes_kind" data-ort="Horneburg"></div>
-    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Diese Auswertung braucht Heiraten, die mit den Taufen der Kinder zu Familien verknüpft sind. Für Datteln, Waltrop und Ahsen sind bisher nur Taufen erfasst bzw. geplant.</p>
-    <p class="ofb-note" data-ort="Horneburg">Familien des OFB mit genauem Heiratsdatum und mindestens einem getauften Kind mit genauem Datum. Gezählt wird das früheste bekannte Kind: sein Geburtsdatum, wenn es im Taufeintrag vermerkt ist (meist ab etwa 1800), sonst das Taufdatum (meist 0–3 Tage nach der Geburt). Ein früheres Kind, das anderswo getauft wurde, nicht verzeichnet oder nicht zugeordnet ist, fehlt; lange Abstände sind deshalb mit Vorsicht zu lesen. Kinder vor der Hochzeit stehen in einer eigenen Gruppe und zählen nicht zum Median. Hohle Punkte: weniger als 20 Familien im Zeitraum.</p>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="kindabstand" data-source="erstes_kind" data-ort="Horneburg Ahsen"></div>
+    <h3 class="ofb-h3" data-ort="Horneburg Ahsen">Entwicklung je 50 Jahre (nach Jahr der Hochzeit)</h3>
+    <div class="ofb-chart dash-skeleton" data-draw="kindzeit" data-source="erstes_kind" data-ort="Horneburg Ahsen"></div>
+    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Diese Auswertung braucht Heiraten, die mit den Taufen der Kinder zu Familien verknüpft sind. Für Datteln und Waltrop sind bisher nur Taufen erfasst bzw. geplant.</p>
+    <p class="ofb-note" data-ort="Horneburg Ahsen">Familien des OFB mit genauem Heiratsdatum und mindestens einem getauften Kind mit genauem Datum. Gezählt wird das früheste bekannte Kind: sein Geburtsdatum, wenn es im Taufeintrag vermerkt ist (meist ab etwa 1800), sonst das Taufdatum (meist 0–3 Tage nach der Geburt). Ein früheres Kind, das anderswo getauft wurde, nicht verzeichnet oder nicht zugeordnet ist, fehlt; lange Abstände sind deshalb mit Vorsicht zu lesen. Kinder vor der Hochzeit stehen in einer eigenen Gruppe und zählen nicht zum Median. Hohle Punkte: weniger als 20 Familien im Zeitraum.</p>
+  </section>
+
+  <section class="ofb-card" id="heiratsalter">
+    <h2>Heiratsalter nach Zeitpunkt der Hochzeit</h2>
+    <div class="ofb-bar" data-ort="Horneburg Ahsen">
+      <select class="dash-select" id="ehe" aria-label="Welche Ehen">
+        <option value="erste">erste Ehe</option>
+        <option value="wieder">Wiederheirat (Witwer, Witwen)</option>
+      </select>
+    </div>
+    <div class="ofb-legend" data-ort="Horneburg Ahsen">
+      <span><i class="ofb-sw" data-serie="0"></i>Männer</span>
+      <span><i class="ofb-sw" data-serie="1"></i>Frauen</span>
+    </div>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="heiratchart" data-source="heiratsalter" data-ort="Horneburg Ahsen"></div>
+    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Für Datteln und Waltrop sind bisher nur Taufen erfasst bzw. geplant. Das Heiratsalter lässt sich erst berechnen, wenn auch die Heiratsbücher erfasst sind.</p>
+    <p class="ofb-note" data-ort="Horneburg Ahsen">Durchschnittsalter von Bräutigam und Braut bei Hochzeiten (Kirchenbuch, in Horneburg ab 1874 auch Standesamt). Das Alter stammt aus der Taufe, wenn sie der Person im OFB zugeordnet ist (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Alters- oder Geburtsangabe im Heiratseintrag; die meisten Heiratseinträge vor etwa 1810 nennen kein Alter. Kirchliche und standesamtliche Trauung desselben Paares zählen einmal. Wiederheirat: Der Eintrag nennt Witwer oder Witwe, oder die Person hat im OFB schon früher geheiratet. Eine frühere Ehe anderswo ist nicht immer erkennbar, einzelne Wiederheiraten können deshalb als erste Ehe zählen. Wiederheiraten sind selten und deshalb je 50 Jahre zusammengefasst. Hohle Punkte: weniger als 20 Personen, Zeiträume mit weniger als 5 fehlen. <span data-n="heiratstand"></span></p>
   </section>
 
   <section class="ofb-card" id="vornamen">
@@ -505,14 +753,14 @@ window.ofbZeige = () => {
     </div>
     <p class="ofb-note">Alle Bücher der Pfarrei bei Matricula, Stand 7.12.2026, dazu die erfassten Standesamtsregister. Offen sind Tauf-, Heirats- und Sterbebücher, die noch nicht erfasst sind. Ergänzend sind Abschriften, Register, Firmungen und historische Einträge. Zeitraum laut Matricula; bei erfassten Büchern zeigt der Tooltip die Jahre der erfassten Einträge. KB014 Horneburg (Kinder-Sterbefälle, Aldekerk) ist ausgeschlossen.</p>
     <h3 class="ofb-h3">Verknüpfungsvorschläge</h3>
-    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Verknüpfungsvorschläge gibt es bisher nur für Horneburg. Für Datteln, Waltrop und Ahsen entstehen sie, sobald neben den Taufen auch Heiraten und Sterbefälle erfasst sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
-    <div class="ofb-legend" data-ort="Horneburg">
+    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Verknüpfungsvorschläge gibt es bisher für Horneburg und Ahsen. Für Datteln und Waltrop entstehen sie, sobald neben den Taufen auch Heiraten und Sterbefälle erfasst sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
+    <div class="ofb-legend" data-ort="Horneburg Ahsen">
       <span><i class="ofb-sw ofb-sw-dick" data-serie="1"></i>offen</span>
       <span><i class="ofb-sw ofb-sw-dick" data-serie="0"></i>Ja</span>
       <span><i class="ofb-sw ofb-sw-dick" data-serie="2"></i>Nein</span>
     </div>
-    <div class="ofb-chart dash-skeleton" data-draw="entschchart" data-source="entscheidungen" data-ort="Horneburg"></div>
-    <p class="ofb-note" data-ort="Horneburg">Offen sind Vorschläge aus verknuepfung_vorschlaege.csv ohne Entscheidung und Einträge mit „?“ in verknuepfungen_manuell.csv. Ja/Nein: Entscheidungen von Jörg.</p>
+    <div class="ofb-chart dash-skeleton" data-draw="entschchart" data-source="entscheidungen" data-ort="Horneburg Ahsen"></div>
+    <p class="ofb-note" data-ort="Horneburg Ahsen">Offen sind Vorschläge aus verknuepfung_vorschlaege.csv ohne Entscheidung und Einträge mit „?“ in verknuepfungen_manuell.csv. Ja/Nein: Entscheidungen von Jörg.</p>
   </section>
 
   <details id="methode">
@@ -520,7 +768,7 @@ window.ofbZeige = () => {
     <p data-ort="Horneburg">Grundlage sind die katholischen Kirchenbücher von St. Maria Magdalena Horneburg (Matricula, Bistumsarchiv Münster) und für die Sterbefälle 1874–1938 die Register des Standesamts Waltrop (Landesarchiv NRW), wie sie im Projekt transkribiert sind. Gezählt wird nach dem Datum des Eintrags (Taufe, Trauung, Tod bzw. Begräbnis). Lücken und Sprünge in den Kurven können auch an fehlenden oder schwer lesbaren Seiten liegen. Die Familiennamen sind für diese Übersicht nach Schreibvarianten zusammengefasst; in den Daten bleiben sie quellengetreu.</p>
     <p data-ort="Datteln" hidden>Grundlage sind die Taufbücher von St. Amandus Datteln (Matricula, Bistumsarchiv Münster), wie sie im Projekt transkribiert sind. Gezählt wird nach dem Taufdatum. Die Familiennamen sind für diese Übersicht nach gleich klingenden Schreibweisen zusammengefasst; in den Daten bleiben sie quellengetreu.</p>
     <p data-ort="Waltrop" hidden>Grundlage ist das Taufbuch KB022_1 von St. Peter Waltrop (Matricula, Bistumsarchiv Münster). Die Einträge werden von ChatGPT erfasst und von Claude unabhängig gegengelesen; Abweichungen entscheidet Jörg am Original. Gezählt wird nach dem Taufdatum.</p>
-    <p data-ort="Ahsen" hidden>Grundlage sind die Taufbücher von St. Marien Ahsen (Matricula, Bistumsarchiv Münster). Die Erfassung durch Gemini beginnt mit KB015 (1860–1901); Jörg prüft die unsicheren Stellen am Original. Gezählt wird nach dem Taufdatum.</p>
+    <p data-ort="Ahsen" hidden>Grundlage sind die katholischen Kirchenbücher von St. Marien Ahsen (Matricula, Bistumsarchiv Münster): alle 7 Taufbücher (1715–1901, Dubletten zusammengeführt) sowie die Heiratsbücher KB013 und KB019 (1852–1924). Gezählt wird nach dem Datum des Eintrags (Taufe bzw. Trauung); Taufen und Heiraten sind bereits automatisch verknüpft (eindeutige Fälle) bzw. als Vorschläge für Jörg aufbereitet.</p>
   </details>
 </div>
 
@@ -563,9 +811,11 @@ dash.draw('lead', (el) => {
   if (!r) { el.textContent = 'Für ' + ort + ' sind noch keine Einträge erfasst.'; return; }
   const b = (t) => { const e = document.createElement('b'); e.textContent = t; return e; };
   const satz = (...xs) => xs.forEach((x) => el.append(typeof x === 'string' ? document.createTextNode(x) : x));
-  if (r.Heiraten || r.Sterbefaelle) {
+  if (r.Heiraten && r.Sterbefaelle) {
     satz('Erfasst sind ', b(window.ofbZahl(r.Taufen)), ' Taufen, ', b(window.ofbZahl(r.Heiraten)), ' Heiraten und ', b(window.ofbZahl(r.Sterbefaelle)), ' Sterbefälle aus den Jahren ', b(String(r.Von)), ' bis ', b(String(r.Bis)), '.');
     if (r.Spitzenjahr) satz(' Die meisten Sterbefälle in einem Jahr verzeichnen die Bücher ', b(String(r.Spitzenjahr)), ' mit ', b(window.ofbZahl(r.Spitzenwert)), ' Toten.');
+  } else if (r.Heiraten) {
+    satz('Erfasst sind bisher ', b(window.ofbZahl(r.Taufen)), ' Taufen und ', b(window.ofbZahl(r.Heiraten)), ' Heiraten aus den Jahren ', b(String(r.Von)), ' bis ', b(String(r.Bis)), '. Sterbefälle von ' + ort + ' sind noch nicht erfasst; den Bearbeitungsstand zeigt die Quellenliste am Ende der Seite.');
   } else {
     satz('Erfasst sind bisher ', b(window.ofbZahl(r.Taufen)), ' Taufen aus den Jahren ', b(String(r.Von)), ' bis ', b(String(r.Bis)), '. Heiraten und Sterbefälle von ' + ort + ' sind noch nicht erfasst; die Auswertungen unten beruhen deshalb nur auf den Taufen. Den Bearbeitungsstand zeigt die Quellenliste am Ende der Seite.');
   }
@@ -734,31 +984,39 @@ dash.draw('monatechart', (el) => {
 </script>
 
 <script>
-document.querySelectorAll('#sortierung').forEach((s) => s.addEventListener('change', () => dash.draw('famchart')));
+document.querySelectorAll('#sortierung, #famanzahl').forEach((s) => s.addEventListener('change', () => dash.draw('famchart')));
 
 dash.draw('famchart', (el) => {
   const f = dash.data('familien'), j = dash.data('familien_jahrzehnte');
   const st = f.status === 'ok' && j.status === 'ok' ? 'ok' : (f.status === 'error' || j.status === 'error') ? 'error' : (f.status === 'loading' || j.status === 'loading') ? 'loading' : f.status !== 'ok' ? f.status : j.status;
   if (!window.ofbStatus(el, st)) return;
   el.replaceChildren();
-  const fam = window.ofbF(f.data).map((r) => ({name: r.Familienname, personen: +r.Personen, nennungen: +r.Nennungen, von: +r.Von, bis: +r.Bis}));
+  const anzahl = +(document.querySelector('#famanzahl')?.value || 50);
+  // familien.csv ist nach Personen (Horneburg) bzw. Nennungen absteigend sortiert; die ersten n sind die häufigsten
+  const fam = window.ofbF(f.data).slice(0, anzahl).map((r) => ({name: r.Familienname, personen: +r.Personen, nennungen: +r.Nennungen, von: +r.Von, bis: +r.Bis,
+    schreibweisen: (r.Schreibweisen || '').split('|').filter(Boolean).map((w) => { const i = w.lastIndexOf('='); return [w.slice(0, i), +w.slice(i + 1)]; })}));
   const sort = document.querySelector('#sortierung')?.value || 'von';
   if (sort === 'von') fam.sort((a, b) => a.von - b.von || b.personen - a.personen);
   else if (sort === 'personen') fam.sort((a, b) => b.personen - a.personen);
   else fam.sort((a, b) => a.name.localeCompare(b.name, 'de'));
-  const zellen = window.ofbF(j.data).map((r) => ({name: r.Familienname, dz: +r.Jahrzehnt, n: +r.Nennungen}));
+  const gewaehlt = new Set(fam.map((r) => r.name));
+  const zellen = window.ofbF(j.data).map((r) => ({name: r.Familienname, dz: +r.Jahrzehnt, n: +r.Nennungen})).filter((r) => gewaehlt.has(r.name));
   if (!fam.length || !zellen.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind noch keine Familiennamen erfasst.'); return; }
   const hb = window.ofbOrt() === 'Horneburg';
   const nach = d3.group(zellen, (r) => r.name);
   const dzMin = d3.min(zellen, (r) => r.dz), dzMax = d3.max(zellen, (r) => r.dz);
   window.ofbSkala(el, '1', window.ofbZahl(d3.max(zellen, (r) => r.n)), 'Nennungen im Jahrzehnt:');
+  el.style.minHeight = '0';   // Platzhalterhöhe nur für den Ladezustand
   const W = Math.max(280, el.clientWidth), zh = 16;
   const svg = d3.select(el).append('svg').attr('width', W).attr('role', 'img')
-    .attr('aria-label', 'Nennungen der 50 häufigsten Familiennamen je Jahrzehnt');
+    .attr('aria-label', `Nennungen der ${fam.length} häufigsten Familiennamen je Jahrzehnt`);
   const probe = svg.append('g');
   const namenBreite = d3.max(fam, (r) => probe.append('text').attr('class', 'ofb-lbl').text(r.name).node().getComputedTextLength()) || 80;
+  // eigene Spalte für die Nennungen, breit genug für vierstellige Zahlen, damit die Namen nicht springen
+  const zahlBreite = Math.ceil(probe.append('text').attr('class', 'ofb-lbl ofb-zahl').text(window.ofbZahl(8888)).node().getComputedTextLength());
   probe.remove();
-  const m = {t: 22, r: 44, b: 4, l: Math.ceil(namenBreite) + 10};
+  const m = {t: 22, r: hb ? 44 : 10, b: 4, l: Math.ceil(namenBreite) + zahlBreite + 20};
+  const xZahl = m.l - 8, xName = xZahl - zahlBreite - 8;
   const H = m.t + fam.length * zh + m.b;
   svg.attr('height', H);
   const x = d3.scaleLinear().domain([dzMin, dzMax + 10]).range([m.l, W - m.r]);
@@ -770,10 +1028,21 @@ dash.draw('famchart', (el) => {
   const tip = window.ofbTip(el);
   const zeile = svg.selectAll('g.ofb-z').data(fam, (r) => r.name).join('g').attr('class', 'ofb-z')
     .attr('transform', (_, i) => `translate(0,${m.t + i * zh})`);
-  zeile.append('text').attr('class', 'ofb-lbl').attr('x', m.l - 8).attr('y', zh / 2 + 4).attr('text-anchor', 'end').text((r) => r.name);
+  const sw = (r) => {
+    const andere = r.schreibweisen.filter(([w]) => w !== r.name);
+    const zeilen = [[r.name], [`${window.ofbZahl(r.nennungen)} Nennungen` + (hb ? `, ${window.ofbZahl(r.personen)} Personen im OFB` : '')]];
+    if (!andere.length) return zeilen.concat([['keine weiteren Schreibweisen']]);
+    return zeilen.concat([['zusammengefasst:']], r.schreibweisen.map(([w, n]) => [w, window.ofbZahl(n)]));
+  };
+  const namenFeld = zeile.append('g').attr('class', 'ofb-name').style('cursor', 'help')
+    .on('pointermove click', (ev, r) => { const [, py] = d3.pointer(ev, el); tip.zeige(m.l - 4, py, sw(r)); })   // rechts neben die Namensspalte, damit die Namen lesbar bleiben
+    .on('pointerleave', () => tip.weg());
+  namenFeld.append('rect').attr('x', 0).attr('y', 0).attr('width', m.l - 2).attr('height', zh).attr('fill', 'transparent');
+  namenFeld.append('text').attr('class', 'ofb-lbl').attr('x', xName).attr('y', zh / 2 + 4).attr('text-anchor', 'end').text((r) => r.name);
+  namenFeld.append('text').attr('class', 'ofb-lbl ofb-zahl').attr('x', xZahl).attr('y', zh / 2 + 4).attr('text-anchor', 'end').text((r) => window.ofbZahl(r.nennungen));
   zeile.append('line').attr('x1', (r) => x(r.von)).attr('x2', (r) => x(r.bis + 1)).attr('y1', zh / 2).attr('y2', zh / 2)
     .style('stroke', 'var(--cds-chart-muted)');
-  zeile.selectAll('rect').data((r) => (nach.get(r.name) || []).map((c) => ({...c, fam: r}))).join('rect')
+  zeile.selectAll('rect.ofb-zelle').data((r) => (nach.get(r.name) || []).map((c) => ({...c, fam: r}))).join('rect').attr('class', 'ofb-zelle')
     .attr('x', (c) => x(c.dz) + 0.5).attr('y', 2).attr('width', Math.max(1, cw - 1)).attr('height', zh - 4).attr('rx', 2)
     .style('fill', (c) => window.ofbFarbe(op(c.n)))
     .on('pointermove', (ev, c) => {
@@ -781,7 +1050,11 @@ dash.draw('famchart', (el) => {
       tip.zeige(px, py, [[`${c.name}, ${c.dz}er`], [`${window.ofbZahl(c.n)} Nennungen`], [`erstmals ${c.fam.von}er, zuletzt ${c.fam.bis - 9}er`], [hb ? `${window.ofbZahl(c.fam.personen)} Personen im OFB` : `${window.ofbZahl(c.fam.personen)} Nennungen als Vater oder Mutter`]]);
     })
     .on('pointerleave', () => tip.weg());
-  zeile.append('text').attr('class', 'ofb-lbl').attr('x', W - m.r + 6).attr('y', zh / 2 + 4).style('font-variant-numeric', 'tabular-nums').text((r) => window.ofbZahl(r.personen));
+  if (hb) {
+    zeile.append('text').attr('class', 'ofb-lbl').attr('x', W - m.r + 6).attr('y', zh / 2 + 4).style('font-variant-numeric', 'tabular-nums').text((r) => window.ofbZahl(r.personen));
+    svg.append('text').attr('class', 'ofb-lbl ofb-zahl').attr('x', W - m.r + 6).attr('y', m.t - 8).text('Pers.');
+  }
+  svg.append('text').attr('class', 'ofb-lbl ofb-zahl').attr('x', xZahl).attr('y', m.t - 8).attr('text-anchor', 'end').text('Nenn.');
 });
 </script>
 
@@ -823,6 +1096,90 @@ dash.draw('kinderchart', (el) => {
         ['vor dem 5. Geburtstag', `${window.ofbZahl(r.u5)} (${window.ofbProz(r.p5)})`]]);
     })
     .on('pointerleave', () => { linie.attr('visibility', 'hidden'); tip.weg(); });
+});
+
+// Liniengrafik je Jahrzehnt: punkte = [{x, werte: {schluessel: {v, n}}, hohl}], serien = [[schluessel, Name, Farbindex]]
+window.ofbLinien = (el, {punkte, serien, aria, yName, kopf, einheit, schritt = 10, xText = d3.format('d')}) => {
+  const W = Math.max(280, el.clientWidth), H = 300, m = {t: 24, r: 14, b: 26, l: 40};
+  const werte = punkte.flatMap((p) => serien.map(([k]) => p.werte[k]).filter((w) => w && w.n));
+  const x = d3.scaleLinear().domain(d3.extent(punkte, (p) => p.x)).range([m.l, W - m.r]);
+  if (punkte.length === 1) x.domain([punkte[0].x - schritt, punkte[0].x + schritt]);
+  const y = d3.scaleLinear().domain([0, d3.max(werte, (w) => w.v) || 1]).nice().range([H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', aria);
+  svg.append('g').attr('class', 'ofb-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format('d')));
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(punkte.length <= Math.floor(W / 70) ? punkte.map((p) => p.x) : null).ticks(Math.max(3, Math.floor(W / 90))).tickFormat(xText));
+  svg.append('text').attr('class', 'ofb-lbl').attr('x', 4).attr('y', 12).text(yName);
+  for (const [k, , c] of serien) {
+    const reihe = punkte.filter((p) => p.werte[k] && p.werte[k].n);
+    svg.append('path').datum(reihe).attr('fill', 'none').attr('stroke-width', 1.6).style('stroke', dash.colors[c])
+      .attr('d', d3.line().defined((p, i) => i === 0 || p.x - reihe[i - 1].x === schritt).x((p) => x(p.x)).y((p) => y(p.werte[k].v)));
+    svg.selectAll(null).data(reihe).join('circle').attr('cx', (p) => x(p.x)).attr('cy', (p) => y(p.werte[k].v)).attr('r', 3.5)
+      .style('stroke', dash.colors[c]).attr('stroke-width', 1.5).style('fill', (p) => p.hohl || p.werte[k].n < 20 ? 'var(--color-panel)' : dash.colors[c]);
+  }
+  const tip = window.ofbTip(el);
+  const linie = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('visibility', 'hidden');
+  const f1 = window.ofbFmt.format('.1f');
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+    .on('pointermove', (ev) => {
+      const [px] = d3.pointer(ev);
+      const p = d3.least(punkte, (q) => Math.abs(x(q.x) - px)); if (!p) return;
+      linie.attr('x1', x(p.x)).attr('x2', x(p.x)).attr('visibility', 'visible');
+      tip.zeige(x(p.x), H / 2, [[kopf(p)], ...serien.filter(([k]) => p.werte[k] && p.werte[k].n)
+        .map(([k, name]) => [name, `${f1(p.werte[k].v)} ${einheit} (${window.ofbZahl(p.werte[k].n)})`])]);
+    })
+    .on('pointerleave', () => { linie.attr('visibility', 'hidden'); tip.weg(); });
+};
+
+document.querySelectorAll('#lebenab').forEach((s) => s.addEventListener('change', () => dash.draw('lebenchart')));
+dash.draw('lebenchart', (el) => {
+  const d = dash.data('lebensalter'), a = dash.data('sterbealter_abdeckung');
+  const status = d.status === 'ok' ? a.status : d.status;
+  if (!window.ofbStatus(el, status)) return;
+  el.replaceChildren();
+  const rows = window.ofbF(d.data).map((r) => ({jahr: +r.Geburt.slice(0, 4), g: r.Geschlecht, alter: +r.Alter, tod: +r.Tod.slice(0, 4)}));
+  if (!rows.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind bisher keine Sterbefälle erfasst.'); return; }
+  // tragfähige Geburtsjahrzehnte: Sterbefälle mit Alter in allen folgenden Jahrzehnten zu mind. 75 %;
+  // gefüllt, wenn bis zum Ende der Erfassung alle 85 Jahre alt werden konnten, hohl bei 75 Jahren
+  const abd = new Map(window.ofbF(a.data).map((r) => [+r.Jahrzehnt, +r.Mit_Alter / Math.max(1, +r.Verstorbene)]));
+  const letztes = d3.max(rows, (r) => r.tod);
+  const gedeckt = (dz) => d3.range(dz, Math.min(dz + 90, Math.floor(letztes / 10) * 10) + 1, 10).every((j) => (abd.get(j) || 0) >= 0.75);
+  const ab = +(document.querySelector('#lebenab') || {value: 0}).value;
+  const gruppen = d3.group(rows.filter((r) => r.alter >= ab), (r) => Math.floor(r.jahr / 10) * 10);
+  const punkte = Array.from(gruppen, ([dz, rs]) => {
+    const w = (f) => { const v = rs.filter(f); return {v: v.length ? d3.mean(v, (r) => r.alter) : 0, n: v.length}; };
+    return {x: dz, hohl: dz + 9 + 85 > letztes, ok: gedeckt(dz) && dz + 9 + 75 <= letztes,
+      werte: {m: w((r) => r.g === 'm'), w: w((r) => r.g === 'w'), a: w(() => true)}};
+  }).filter((p) => p.ok && p.werte.a.n >= 5).sort((p, q) => p.x - q.x);
+  const stand = document.querySelector('[data-n="lebenstand"]');
+  if (stand) stand.textContent = punkte.length ? `Gezeigt: geboren ${punkte[0].x}–${punkte[punkte.length - 1].x + 9}, ${window.ofbZahl(d3.sum(punkte, (p) => p.werte.a.n))} Verstorbene.` : '';
+  if (!punkte.length) { window.ofbLeer(el, 'Noch zu wenige Sterbefälle mit Altersangabe.'); return; }
+  window.ofbLinien(el, {punkte, serien: [['m', 'Männer', 0], ['w', 'Frauen', 1], ['a', 'alle', 5]], einheit: 'Jahre',
+    aria: 'Durchschnittlich erreichtes Alter nach Geburtsjahrzehnt, Männer, Frauen und alle',
+    yName: ab ? 'Jahre (nur wer 15 wurde)' : 'Jahre', kopf: (p) => `Geboren in den ${p.x}ern` + (p.hohl ? ' (1938 evtl. noch Lebende fehlen)' : '')});
+});
+
+document.querySelectorAll('#ehe').forEach((s) => s.addEventListener('change', () => dash.draw('heiratchart')));
+dash.draw('heiratchart', (el) => {
+  const d = dash.data('heiratsalter');
+  if (!window.ofbStatus(el, d.status)) return;
+  el.replaceChildren();
+  const alle = window.ofbF(d.data).map((r) => ({jahr: +r.Heirat.slice(0, 4), g: r.Geschlecht, ehe: r.Ehe, alter: +r.Alter}));
+  if (!alle.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind bisher keine Heiraten erfasst.'); return; }
+  const ehe = (document.querySelector('#ehe') || {value: 'erste'}).value;
+  const rows = alle.filter((r) => r.ehe === ehe);
+  const schritt = ehe === 'wieder' ? 50 : 10;   // Wiederheiraten sind selten: je 50 Jahre
+  const punkte = Array.from(d3.group(rows, (r) => Math.floor(r.jahr / schritt) * schritt), ([dz, rs]) => {
+    const w = (g) => { const v = rs.filter((r) => r.g === g); return {v: v.length >= 5 ? d3.mean(v, (r) => r.alter) : 0, n: v.length >= 5 ? v.length : 0}; };
+    return {x: dz, werte: {m: w('m'), w: w('w')}};
+  }).filter((p) => p.werte.m.n || p.werte.w.n).sort((p, q) => p.x - q.x);
+  const stand = document.querySelector('[data-n="heiratstand"]');
+  if (stand) stand.textContent = `Gezählt: ${window.ofbZahl(d3.sum(punkte, (p) => p.werte.m.n + p.werte.w.n))} Personen mit bekanntem Alter.`;
+  if (!punkte.length) { window.ofbLeer(el, 'Noch zu wenige Heiraten mit Altersangabe.'); return; }
+  window.ofbLinien(el, {punkte, serien: [['m', 'Männer', 0], ['w', 'Frauen', 1]], einheit: 'Jahre', schritt,
+    xText: schritt === 50 ? (j) => `${j}–${String(j + 49).slice(2)}` : d3.format('d'),
+    aria: 'Durchschnittliches Heiratsalter nach Zeitraum der Hochzeit, Männer und Frauen', yName: 'Jahre',
+    kopf: (p) => schritt === 50 ? `Wiederheiraten ${p.x}–${p.x + 49}` : `Erste Ehen in den ${p.x}ern`});
 });
 
 document.querySelectorAll('#kindzeitraum').forEach((s) => s.addEventListener('change', () => dash.draw('kindabstand')));
@@ -1033,7 +1390,8 @@ dash.draw('entschchart', (el) => {
 
 <footer class="ofb-fuss">
   <p>Projekt „Ortsfamilienbücher im Kreis Recklinghausen“ von Jörg Behler (WikiTree: Behler-24). Datenstand: <span id="datenstand">–</span>. Quelltext und Daten: <a href="https://github.com/jbehler/kreis-recklinghausen-ofb">GitHub</a>.</p>
-  <p>Quellen: Kirchenbücher der Pfarreien St. Maria Magdalena Horneburg, St. Amandus Datteln, St. Peter Waltrop und St. Marien Ahsen bei <a href="https://data.matricula-online.eu/">Matricula</a> (Bistumsarchiv Münster; Bilder dort, hier nur Links). Standesamt Waltrop: Landesarchiv NRW, Bestand P 9/13, über den <a href="https://dfg-viewer.de/">DFG-Viewer</a> (CC BY-SA 4.0). Grafiken mit <a href="https://d3js.org/">d3</a> (ISC-Lizenz).</p>
+  <p>Quellen: Kirchenbücher der Pfarreien St. Maria Magdalena Horneburg, St. Amandus Datteln, St. Peter Waltrop und St. Marien Ahsen bei <a href="https://data.matricula-online.eu/">Matricula</a> (Bistumsarchiv Münster; Bilder dort, hier nur Links). Standesamt Waltrop: Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 9/13, über den <a href="https://dfg-viewer.de/">DFG-Viewer</a> (Digitalisate CC BY-SA 4.0). Grafiken mit <a href="https://d3js.org/">d3</a> (ISC-Lizenz).</p>
+  <p>Abschriften, Daten und Auswertungen dieses Projekts: <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.de">CC0 1.0</a> – frei nutzbar ohne Bedingungen, eine Quellenangabe ist willkommen. Ausnahmen (Zeitungsauszüge, WikiTree) im <a href="https://github.com/jbehler/kreis-recklinghausen-ofb#lizenz">README</a>.</p>
 </footer>
 <script>
 // Ortsauswahl erst anwenden, wenn alle Abschnitte im Dokument stehen

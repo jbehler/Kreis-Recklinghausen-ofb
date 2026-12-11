@@ -20,6 +20,9 @@ window.dash = (() => {
     familiennetz: 'daten/familiennetz.json',
     kindersterblichkeit: 'daten/kindersterblichkeit.csv',
     erstes_kind: 'daten/erstes_kind.csv',
+    lebensalter: 'daten/lebensalter.csv',
+    sterbealter_abdeckung: 'daten/sterbealter_abdeckung.csv',
+    heiratsalter: 'daten/heiratsalter.csv',
     vornamen: 'daten/vornamen.csv',
     quellen: 'daten/quellen.csv',
     entscheidungen: 'daten/entscheidungen.csv'

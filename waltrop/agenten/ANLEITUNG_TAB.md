@@ -17,6 +17,11 @@ Grundlage ist die Datteln-Anleitung (datteln/agenten/ANLEITUNG_TAB.md): Ausschni
 - Auf Bild 2 stehen `Lorenz Pfarrer`, `Genderich? Capellan` und `Drecker vic. B.M.V.`. Bei der Lesung des Kaplans die Buchstabenfolge am jeweiligen Original prüfen.
 - Im ersten Paket stehen unter anderem `Waltrop`, `Holthausen`, `Oberwiese`, `Leveringhausen`, `Lippe`, `Brockenscheid` und `Elmenhorst` (teils mit `Bezirk Lünen`). Die jeweiligen Schreibweisen und Herkunftszusätze aus der Quelle übernehmen. [Matricula, Bild 2](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=2) · [Bild 5](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB022_1/?pg=5)
 
+## KB026 Taufen 1874–1905
+- Bild 1 ist das Archivdeckblatt. Das Titelblatt auf Bild 2 nennt den Zeitraum vom 1. Oktober 1874 bis zum 30. August 1905. Die Taufen beginnen auf Bild 3 (Seiten 1–2) mit Nr. 83/1874. KB022_1 endet mit Nr. 82/1874. Für den Jahrgang 1874 beide Bücher gemeinsam auf Lücken prüfen. [Titelblatt](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB026/?pg=2) · [Erste Taufen](https://data.matricula-online.eu/de/deutschland/muenster/waltrop-st-peter/KB026/?pg=3)
+- Gleicher Vordruck wie KB022_1. Die handschriftliche linke Seitenzahl ist für `KB_Seite` maßgeblich. Auf den ersten Doppelseiten stehen bis zu 13 Zeilen.
+- Taufende auf Bildern 3–5: Vicar Drecker, Pfarrcaplan Koch und Pfarrer Lorenz. `Ders.` verweist auf den zuletzt ausdrücklich genannten Geistlichen. Wohnorte stehen teils abgekürzt (z. B. `Holth.`, `Lever.`, `Elmenh.`).
+
 ## Ausgabeformat
 Wie Datteln (Pipe-getrennt, 18 Felder), kein `|` im Feldtext; in `querverweise.csv` kein Semikolon im Text, Prüfung `python3 pruefe_querverweise.py`):
 ID|Bild|KB_Seite|Datum_Quelle|Datum_ISO|Kind|Geschl|Vater_VN|Vater_NN|Vater_Ort_Hof|Mutter_VN|Mutter_NN|Pate1|Pate2|Pate3|Unsicher|Bemerkung|Ausschnitt

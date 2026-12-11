@@ -1,0 +1,46 @@
+AHS_KB001-046-01|046|84|1749 10 Febr.|1749-02-10|Maria Agnes|w|Joan. Henr.|Kruse||Maria|Beckers|Maria Agnes Prenger|Franciscus Becker||||0.01 0.02 0.52 0.18
+AHS_KB001-046-02|046|84|1749 18 Febr.|1749-02-18|Theodorus Wilhelmus|m|Joan. Bernardus|Mölman||Elisabetha|Middelman|Wilhelmus Niehaus|Anna Sibilla Breuckman||||0.01 0.18 0.52 0.34
+AHS_KB001-046-03|046|84|1749 26 (Febr.)|1749-02-26|Gerhardus Henricus|m|Wilhelmus|Niehaus||Christina|Melschede|Wilhelmus Meerman|Anna Maria Pellinck||||0.01 0.34 0.52 0.46
+AHS_KB001-046-04|046|84|1749 28 Martii|1749-03-28|Gerhardus Henricus|m|Gerhardus|Stucke||Gertrud.|Queckstert|Joan. Henricus Pill|Anna Gertrud Mesters||||0.01 0.46 0.52 0.57
+AHS_KB001-046-05|046|84|1749 30 Martii|1749-03-30|Joan. Theod.|m|Theodorus|Baumeister||Angela|Dammen|Joan. Theodorus Schulte|Anna Maria König||||0.01 0.57 0.52 0.75
+AHS_KB001-046-06|046|84|1749 13 Aprilis|1749-04-13|Cristina Elisabetha|w|Joan. Henr.|Fortman||Maria Catharina|Sandman|Elisabetha Bömer|Joan. Sandman||||0.01 0.75 0.52 0.87
+AHS_KB001-046-07|046|84|1749 15 Aprilis|1749-04-15|Joanna Catharina|w|Joan. Henricus|König||Anna Catharina|Suling|Joanna Catharina Rive|Joan. Henric. Klempt||||0.01 0.87 0.52 0.98
+AHS_KB001-046-08|046|85|1749 18 Aprilis|1749-04-18|Franciscus Theodorus|m|Wilhelmus|Prenger||Anna|Lüthe|Franciscus Becker|Maria Catharina Rüters||||0.48 0.02 0.99 0.16
+AHS_KB001-046-09|046|85|1749 8 Junii|1749-06-08|Joannes Henricus|m|Gerhardus Henricus|Breuckman||Anna|Stricker|Elisabetha Schmitz|Joan. Henricus Simons|||unehelich ("natus persona soluta Anna Stricker affirmante ejusdem esse patrem Gerhardum Henricum Breuckman quoque personam solutam")|0.48 0.16 0.99 0.36
+AHS_KB001-046-10|046|85|1749 17 Julii|1749-07-17|Maria Gertrudis|w|Joan.|Busman||Gertrudis|Klempt|Henricus Niehus|Maria Wortman||||0.48 0.36 0.99 0.51
+AHS_KB001-046-11|046|85|1749 28 7bris|1749-09-28|Joan. Christophorus|m|Christophorus|Wulfrath||Elisabeth|Breuckman|Joan. Bernardus Breuckman|Maria Catharina Schotten||||0.48 0.51 0.99 0.66
+AHS_KB001-046-12|046|85|1749 29 8bris|1749-10-29|Joannes Henricus|m|Joan. Henricus|Timmers||Elisabeth|Beilers|Henricus Timmers|Elisabeth Beilers||||0.48 0.66 0.99 0.77
+AHS_KB001-046-13|046|85|1750 6ta Jan.|1750-01-06|Joan. Wilhelmus|m|Joannes Wilhelmus|Stricker||Anna Sibilla|Egelbrinck|Joan. Wilhelmus Breuckman|Catharina Schotten||||0.48 0.77 0.99 0.87
+AHS_KB001-046-14|046|85|1750 14 Jan.|1750-01-14|Anna Catharina|w|Franciscus|Böcker||Anna Catharina|Heckmans|Gerhardus Gödde|Catharina Heckmans||||0.48 0.87 0.99 0.96
+AHS_KB001-047-01|047|86|1750 20 Jan.|1750-01-20|Anna Christina Elisabetha|w|Jan. Henricus|Klempt||Sibilla|Hövener|Anna Cristina Margareta Bramsel|Joan. Henricus Stodbrock?||Pate2||0.01 0.02 0.52 0.21
+AHS_KB001-047-02|047|86|1750 6ta Martii|1750-03-06|Maria Catharina|w|Joan.|Kalfhaus||Anna Maria|Mengelkamp|Maria Catharina Breuckman|Joan. Melchior Mußhoff||||0.01 0.21 0.52 0.37
+AHS_KB001-047-03|047|86|1750 7ma Martii|1750-03-07|Maria Catharina|w|Conradus|Breuckman||Margareta|Gutzlo|Anna Maria Belling|Theodorus Cruse||||0.01 0.37 0.52 0.53
+AHS_KB001-047-04|047|86|1750 24 Martii|1750-03-24|Anna Gertrudis|w|Conradus|Breuckman||Anna Gertrudis|Hünewinckel|Wilhelmus Hünewinckel|Anna Gertrudis Drüinck||||0.01 0.53 0.52 0.69
+AHS_KB001-047-05|047|86|1750 2 April|1750-04-02|Joannes Wilhelmus|m|Joannes|Offer||Elisabeth|Böhmer|Joan. Schneider|Anna Maria Prengers||||0.01 0.69 0.52 0.82
+AHS_KB001-047-06|047|86|1750 d. 18 April|1750-04-18|Joannes Henricus|m|Stephanus|Asbeck||Angela|Pill|Joannes Henricus Mölman|Maria Catharina Asbeck||||0.01 0.82 0.52 0.96
+AHS_KB001-047-07|047|87|1750 1mo Maji|1750-05-01|Joannes Henricus Josephus|m|Joannes Conradus Josephus|Breuckman||Anna Maria|Schulte|Joannes Josephus Schulte|Anna Maria Breuckman||||0.48 0.02 0.99 0.23
+AHS_KB001-047-08|047|87|1750 16 Junii|1750-06-16|Anna Maria|w|Franciscus|Becker||Elisabetha|Dres|Anna Maria Dres|Cristophorus Dres||||0.48 0.23 0.99 0.35
+AHS_KB001-047-09|047|87|1750 5 7bris|1750-09-05|Joannes Nicolaus|m|Theodorus|Feuweijer||Anna Maria|Webers|Joannes Nicolaus Haufschmidt|Anna Catharina Geisman||||0.48 0.35 0.99 0.52
+AHS_KB001-047-10|047|87|1750 21 8bris|1750-10-21|Anna Maria|w|Wilhelmus|Niehaus||Anna Maria|Holpers|Conradus Breuckman|Anna Maria Cruse||||0.48 0.52 0.99 0.65
+AHS_KB001-047-11|047|87|1750 23 9bris|1750-11-23|Angela Margaretha|w|Joannes|Henckholt||Anna Angela|Schneiders|Wilhelmus Henckholt|Margaretha Henckholt||||0.48 0.65 0.99 0.77
+AHS_KB001-047-12|047|87|1750 11 Xbris|1750-12-11|Theodorus Wilhelmus|m|Joannes|Sandman||Anna Catharina|Bick|Theodorus Wilhelmus Middelman|Maria Catharina Möllenberg||||0.48 0.77 0.99 0.93
+AHS_KB001-048-01|048|88|1751 9na Febr.|1751-02-09|Anna Catharina Elisabetha|w|Theod.|Heijnbach||Anna Cath.|Geisman|Anna Geisman|Joan. Henckholt||||0.01 0.02 0.52 0.19
+AHS_KB001-048-02|048|88|1751 7ma Martii|1751-03-07|Anna Maria Elisabetha|w|Theodorus|Holscher||Anna|Ikman?|Anna Elisabetha Haufschmid|Theod. Pill||Mutter_NN||0.01 0.19 0.52 0.34
+AHS_KB001-048-03|048|88|1751 14 Martii|1751-03-14|Anna Maria Angela|w|Theodorus|Böcker||Angela|Buthman|Angela Mushoff|Adolphus Buthman||||0.01 0.34 0.52 0.45
+AHS_KB001-048-04|048|88|1751 17 Martii|1751-03-17|Joannes Hermannus|m|Joan.|Rupinck||Anna Elisabeth|Schneiders|Joan. Schneiders|Anna Maria Rupinck||||0.01 0.45 0.52 0.58
+AHS_KB001-048-05|048|88|1751 18 Martii|1751-03-18|Hermannus Nicolaus|m|Nicolaus|Webers||Maria|Wortman|Elisabeth Nethöfer|Hermannus Wortman||||0.01 0.58 0.52 0.70
+AHS_KB001-048-06|048|88|1751 21ma (Martii)|1751-03-21|Joannes Theodorus|m|Joannes Henricus|Feuweijer||Anna Catharina|Geisman|Joan. Bernardus Engelskamp|Anna Catharina Rövers|||Zwilling mit AHS_KB001-048-07|0.01 0.70 0.52 0.85
+AHS_KB001-048-07|048|88|1751 eodem die (21. Martii)|1751-03-21|Maria|w|Joan. Henricus|Feuweijer||Anna Catharina|Geisman|Maria Wefers|Christophorus König|||Zwilling mit AHS_KB001-048-06 ("gemina ejusdem")|0.01 0.85 0.52 0.98
+AHS_KB001-048-08|048|89|1751 10 Junii|1751-06-10|Anna Catharina Elisabetha|w|Jacobus|Kinckel||Anna Catharina|Renners|Anna Catharina Elisabetha Kinckel|Georgius Henricus Nicolaus Witte||||0.48 0.06 0.99 0.22
+AHS_KB001-048-09|048|89|1751 6ta Julii|1751-07-06|Joan. Wilhelmus|m|Joannes|Niehaus||Maria||Wilhelmus Niehaus|Maria Agnes Prenger||||0.48 0.22 0.99 0.34
+AHS_KB001-048-10|048|89|1751 18 Aug.|1751-08-18|Anna Catharina Elisabetha|w||||Maria|Haufschmid|||||unehelich ("nata ex illicito concubitu Maria Haufschmid persona soluta nolentis manifestare patrem"); Paten nicht eingetragen|0.48 0.34 0.99 0.52
+AHS_KB001-048-11|048|89|1751 24 8bris|1751-10-24|Jodocus Wilhelmus Franciscus|m|Franciscus Lotarius|Scheman||Anna Catharina|Nagelschmid|Jod. Wilh. Schroeder|uxor N.N. Tremblau||||0.48 0.52 0.99 0.70
+AHS_KB001-048-12|048|89|1751 18 9bris|1751-11-18|Anna Maria|w|David|Sudmöller||Maria Catharina|Breuckman|Maria Breuckman|Hermannus Klempt||||0.48 0.70 0.99 0.85
+AHS_KB001-048-13|048|89|1751 25 8bris|1751-10-25|Joannes Wilhelmus|m|Joan. Henr.|Haufschmid||Elisabeth|Breuckman|Wilh. Middelman|Maria Middelman||||0.48 0.85 0.99 0.98
+AHS_KB001-049-01|049|90|1751 17 Martii|1751-03-17|Anna Margareta Elisabetha|w|Fridericus|Schlüter||Elisabetha|Schotten|Anna Margaretha Schlüter|Hermannus Schotten||||0.01 0.02 0.52 0.21
+AHS_KB001-049-02|049|90|1751 12 Xbris|1751-12-12|Wilh.|m|Wilh.|Niehaus||Maria Christina|Melsing|Wilhelmus Prenger|Anna Maria Friday||||0.01 0.21 0.52 0.36
+AHS_KB001-049-03|049|90|1752 d. 4ta Jan.|1752-01-04|Anna Catharina|w|Joan. Henr.|Kruse||Maria|Becker|Christoph. Klempt|Anna Cath. Kruse||||0.01 0.36 0.52 0.53
+AHS_KB001-049-04|049|90|1751 d. 21 Xbris|1751-12-21|Anna Elisabetha|w|Theod.|Breuckman||Maria Anna Elisab.|Suerings|Joan. Henr. Mölman|Anna Elisabeta Keßing||||0.01 0.53 0.52 0.72
+AHS_KB001-049-05|049|90|1752 30 Jan.|1752-01-30|Anna Gertrudis|w|Conradus|Breuckman||Maria|Schulte|Gertrudis Drüinck|David Sudmöller||||0.01 0.72 0.52 0.86
+AHS_KB001-049-06|049|90|1752 29na Maij|1752-05-29|Joannes Christophorus|m|Joannes|Bussman||Gertrudis|Neihaus|Christophorus Klembt|Anna Catharina Drüinck||||0.01 0.86 0.52 0.98
+AHS_KB001-050-01|050|90a|1752 (Nachtrag 12.10.1783)|1752|Joes Henricus|m|Joes Theodorus|Püte||Elisabetha|Belers|Joannes Henricus Müllman ex Ahsen|Anna Maria Middelman condicta Stimberg|||Eingelegter Zettel 90a, eidesstattliche Bestätigung Ahsen 12.10.1783 (Pastor H. E. Tremblau): Taufe im Buch vergessen, da Pastor Schroeder zur Zeit der Geburt gestorben sei|0.01 0.29 0.52 0.62

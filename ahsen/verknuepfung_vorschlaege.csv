@@ -1,0 +1,86 @@
+﻿Entscheidung;Typ;Quelle;Ziel;Punkte;Grund
+;Heirat->Taufe;AHS_KB013-005-01:B;AHS_KB003-105-02;50;"Johannes Franciscus (1826-04-22); Alter passt (27.0 J. vs. 27.0 J.)"
+;Heirat->Taufe;AHS_KB013-010-03:B;AHS_KB003-093-04;60;"Johannes Bernardus (1822-11-01); Alter exakt (33.2 J. vs. 33.2 J.)"
+;Heirat->Taufe;AHS_KB019-008-04:B;AHS_KB012-033-04;60;"Johann Franz Theodor (1853-10-13); Alter ~29.9 J. vs. 28.7 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-012-02:B;AHS_KB012-036-03;92;"Franz Engelbert (1854-04-24); Alter exakt (31.5 J. vs. 31.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-012-02:B;AHS_KB012-043-06;75;"Franz (1856-10-09); Alter ~29.1 J. vs. 31.5 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-012-05:B;AHS_KB012-041-09;62;"Anton Wilhelm (1856-02-09); Alter bei Heirat 31.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-021-05:F;AHS_KB015-057-05;70;"Agnes Elisabeth Josephina (1879-02-19); Alter passt (26.3 J. vs. 26.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-021-05:F;AHS_KB015-049-01;47;"Maria Elisabeth (1877-06-25); Alter ~28.0 J. vs. 26.0 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-022-03:B;AHS_KB015-053-04;70;"Theodor Bernard (1878-02-16); Alter passt (27.7 J. vs. 27.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-022-03:B;AHS_KB015-065-07;47;"Johann Theodor Wilhelm (1881-06-29); Alter ~24.4 J. vs. 27.0 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-022-04:B;AHS_KB015-065-09;70;"Wilhelm Heinrich (1881-10-02); Alter passt (24.3 J. vs. 24.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-022-04:B;AHS_KB015-071-06;47;"Heinrich Theodor (1884-03-30); Alter ~21.8 J. vs. 24.0 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-023-02:F;AHS_KB015-050-07;55;"Anna Maria Gertrud (1877-10-16); Alter ~29.1 J. vs. 27.2 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-023-04:B;AHS_KB015-040-11;70;"Franz Henrich (1874-11-25); Alter passt (32.6 J. vs. 32.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-023-04:B;AHS_KB015-042-10;62;"Henrich August (1875-04-06); Alter passt (32.2 J. vs. 32.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-023-04:B;AHS_KB015-050-05;47;"Franz Joseph (1877-09-18); Alter ~29.8 J. vs. 32.0 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-024-01:F;AHS_KB015-071-03;62;"Franciska Bernardina (1884-02-17); Alter passt (23.6 J. vs. 23.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-025-02:F;AHS_KB015-075-10;55;"Maria Elisabeth (1887-01-09); Alter ~22.3 J. vs. 21.0 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-026-01:B;AHS_KB015-070-02;80;"Hermann Stefan (1883-07-08); Alter exakt (27.2 J. vs. 27.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-026-01:B;AHS_KB015-074-13;47;"Stephan (1886-03-14); Alter ~24.6 J. vs. 27.2 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-026-02:B;AHS_KB015-074-01;80;"Heinrich Joseph (1885-11-29); Alter exakt (25.0 J. vs. 24.9 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-026-02:B;AHS_KB015-071-06;47;"Heinrich Theodor (1884-03-30); Alter ~26.6 J. vs. 24.9 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-026-07:B;AHS_KB015-074-12;70;"Franz Johann (1886-03-13); Alter passt (25.2 J. vs. 25.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-026-07:B;AHS_KB015-077-04;55;"Franz (1887-10-05); Alter ~23.7 J. vs. 25.0 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-027-01:F;AHS_KB015-073-18;80;"Franzisca Elisabeth (1885-11-26); Alter exakt (25.6 J. vs. 25.6 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-027-01:F;AHS_KB015-079-04;47;"Maria Elisab. (1888-10-02); Alter ~22.7 J. vs. 25.6 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-028-07:F;AHS_KB015-072-10;50;"Bernardina Theresia (1885-02-22); Alter bei Heirat 28.2 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-029-04:B;AHS_KB015-079-09;80;"Heinrich Wilhelm (1889-01-01); Alter exakt (25.3 J. vs. 25.3 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-029-04:B;AHS_KB015-077-10;62;"Johann Heinrich (1887-12-27); Alter passt (26.3 J. vs. 25.3 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-029-07:B;AHS_KB015-074-06;55;"Wilhelm Ludwig (1886-01-10); Alter ~29.1 J. vs. 27.1 J.; Vater passt"
+;Heirat->Taufe;AHS_KB019-032-02:B;AHS_KB015-069-13;55;"Joseph (1883-06-02); Abstand zu geb. 1882-05-31: 365 T.; Vater passt"
+;Heirat->Taufe;AHS_KB019-032-08:F;AHS_KB015-093-09;47;"Anna Maria (1896-07-28); Abstand zu geb. 1896-12-26: 153 T.; Vater passt"
+;Heirat->Taufe;AHS_KB019-033-08:B;AHS_KB015-069-11;55;"Johann August (1883-04-07); Geburtsdatum stimmt (1 T.)"
+;Heirat->Taufe;AHS_KB019-034-02:B;AHS_KB015-088-07;55;"Heinrich (1893-11-04); Abstand zu geb. 1893-10-20: 10 T.; Vater passt"
+;Heirat->Taufe;AHS_KB019-034-03:B;AHS_KB015-044-08;62;"Wilhelm August (1875-10-23); Geburtsdatum stimmt (0 T.)"
+;Heirat->Taufe;AHS_KB019-035-01:F;AHS_KB015-101-14;47;"Theresia Hedwig (1901-06-23); Abstand zu geb. 1901-07-10: 23 T.; Vater passt"
+;Heirat->Taufe;AHS_KB019-035-05:F;AHS_KB015-087-05;55;"Maria Paula (1893-03-10); Abstand zu geb. 1893-08-07: 153 T.; Vater passt"
+;Heirat->Taufe;AHS_KB019-035-07:F;AHS_KB015-090-11;47;"Paula Wilhelmine (1895-02-14); Abstand zu geb. 1895-09-11: 213 T.; Vater passt"
+;Heirat->Taufe;AHS_KB019-036-02:F;AHS_KB015-098-11;47;"Anna Maria (1899-06-18); Abstand zu geb. 1899-07-14: 30 T.; Vater passt"
+;Taufe->Heirat;AHS_KB012-038-09;AHS_KB013-011-03;65;Brautpaar Johann Caspar Henrich Huseman ⚭ Anna Maria Catharina Wege 1856-09-27 (Taufe 525 T. vor Heirat)
+;Taufe->Heirat;AHS_KB012-043-11;AHS_KB013-010-01;70;Brautpaar Bernard Anton Schulte-Eversum ⚭ Anna Maria Catharina Schäfer 1856-01-12
+;Taufe->Heirat;AHS_KB015-049-05;AHS_KB013-032-04;70;Brautpaar Franz Carl Prenger ⚭ Maria Catharina Mutz 1871-09-05
+;Taufe->Heirat;AHS_KB015-060-02;AHS_KB013-032-04;70;Brautpaar Franz Carl Prenger ⚭ Maria Catharina Mutz 1871-09-05
+;Taufe->Heirat;AHS_KB015-060-05;AHS_KB019-004-03;70;Brautpaar Johann Stephan Feldhaus ⚭ Helene Dortmann 1881-02-26 (Taufe 376 T. vor Heirat)
+;Taufe->Heirat;AHS_KB015-062-07;AHS_KB013-033-04;70;Brautpaar Johann Henrich Bernard Weber ⚭ Josephina Francisca Fryhoff 1872-04-11
+;Taufe->Heirat;AHS_KB015-065-09;AHS_KB019-003-04;70;Brautpaar Johann Theodor Franz Schmülling ⚭ Maria Theodora Grothuesmann 1880-11-04
+;Taufe->Heirat;AHS_KB015-067-13;AHS_KB013-032-04;70;Brautpaar Franz Carl Prenger ⚭ Maria Catharina Mutz 1871-09-05
+;Taufe->Heirat;AHS_KB015-069-03;AHS_KB019-006-01;70;Brautpaar Johann Heinrich Joseph David ⚭ Maria Catharina Cornelius gt. Rittner 1882-04-29
+;Taufe->Heirat;AHS_KB015-071-06;AHS_KB019-003-04;70;Brautpaar Johann Theodor Franz Schmülling ⚭ Maria Theodora Grothuesmann 1880-11-04
+;Taufe->Heirat;AHS_KB015-071-09;AHS_KB013-032-04;70;Brautpaar Franz Carl Prenger ⚭ Maria Catharina Mutz 1871-09-05
+;Taufe->Heirat;AHS_KB015-071-15;AHS_KB019-008-06;70;Brautpaar Friedrich Theodor Spörkel ⚭ Anna Catharina Gertrud Brüning gt. Zeller Honrath 1883-11-03
+;Taufe->Heirat;AHS_KB015-072-04;AHS_KB019-006-01;70;Brautpaar Johann Heinrich Joseph David ⚭ Maria Catharina Cornelius gt. Rittner 1882-04-29
+;Taufe->Heirat;AHS_KB015-073-08;AHS_KB013-033-04;70;Brautpaar Johann Henrich Bernard Weber ⚭ Josephina Francisca Fryhoff 1872-04-11
+;Taufe->Heirat;AHS_KB015-073-13;AHS_KB019-008-06;70;Brautpaar Friedrich Theodor Spörkel ⚭ Anna Catharina Gertrud Brüning gt. Zeller Honrath 1883-11-03
+;Taufe->Heirat;AHS_KB015-073-14;AHS_KB019-011-11;90;Brautpaar Hermann Wiegmann ⚭ Maria Baukmann 1885-08-06 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-073-14;AHS_KB013-035-03;70;Brautpaar Herman Carl Joseph Wiegman ⚭ Anna Maria Elisabeth Baukman 1873-10-21 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-074-01;AHS_KB019-003-04;70;Brautpaar Johann Theodor Franz Schmülling ⚭ Maria Theodora Grothuesmann 1880-11-04
+;Taufe->Heirat;AHS_KB015-075-14;AHS_KB019-008-06;70;Brautpaar Friedrich Theodor Spörkel ⚭ Anna Catharina Gertrud Brüning gt. Zeller Honrath 1883-11-03
+;Taufe->Heirat;AHS_KB015-076-02;AHS_KB019-006-01;70;Brautpaar Johann Heinrich Joseph David ⚭ Maria Catharina Cornelius gt. Rittner 1882-04-29
+;Taufe->Heirat;AHS_KB015-077-01;AHS_KB013-032-04;70;Brautpaar Franz Carl Prenger ⚭ Maria Catharina Mutz 1871-09-05
+;Taufe->Heirat;AHS_KB015-077-03;AHS_KB013-033-04;70;Brautpaar Johann Henrich Bernard Weber ⚭ Josephina Francisca Fryhoff 1872-04-11
+;Taufe->Heirat;AHS_KB015-077-05;AHS_KB019-011-11;90;Brautpaar Hermann Wiegmann ⚭ Maria Baukmann 1885-08-06 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-077-05;AHS_KB013-035-03;70;Brautpaar Herman Carl Joseph Wiegman ⚭ Anna Maria Elisabeth Baukman 1873-10-21 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-079-07;AHS_KB019-008-06;70;Brautpaar Friedrich Theodor Spörkel ⚭ Anna Catharina Gertrud Brüning gt. Zeller Honrath 1883-11-03
+;Taufe->Heirat;AHS_KB015-080-12;AHS_KB013-032-04;70;Brautpaar Franz Carl Prenger ⚭ Maria Catharina Mutz 1871-09-05
+;Taufe->Heirat;AHS_KB015-080-14;AHS_KB019-003-04;70;Brautpaar Johann Theodor Franz Schmülling ⚭ Maria Theodora Grothuesmann 1880-11-04
+;Taufe->Heirat;AHS_KB015-081-02;AHS_KB013-033-04;70;Brautpaar Johann Henrich Bernard Weber ⚭ Josephina Francisca Fryhoff 1872-04-11
+;Taufe->Heirat;AHS_KB015-081-05;AHS_KB019-006-01;70;Brautpaar Johann Heinrich Joseph David ⚭ Maria Catharina Cornelius gt. Rittner 1882-04-29
+;Taufe->Heirat;AHS_KB015-083-01;AHS_KB019-008-06;70;Brautpaar Friedrich Theodor Spörkel ⚭ Anna Catharina Gertrud Brüning gt. Zeller Honrath 1883-11-03
+;Taufe->Heirat;AHS_KB015-083-02;AHS_KB019-011-11;90;Brautpaar Hermann Wiegmann ⚭ Maria Baukmann 1885-08-06 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-083-02;AHS_KB013-035-03;70;Brautpaar Herman Carl Joseph Wiegman ⚭ Anna Maria Elisabeth Baukman 1873-10-21 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-085-05;AHS_KB019-014-08;70;Brautpaar Heinrich Schneider ⚭ Mathilde Wiegmann 1892-01-16 (Taufe 23 T. vor Heirat)
+;Taufe->Heirat;AHS_KB015-085-07;AHS_KB019-003-04;70;Brautpaar Johann Theodor Franz Schmülling ⚭ Maria Theodora Grothuesmann 1880-11-04
+;Taufe->Heirat;AHS_KB015-085-11;AHS_KB013-033-04;70;Brautpaar Johann Henrich Bernard Weber ⚭ Josephina Francisca Fryhoff 1872-04-11
+;Taufe->Heirat;AHS_KB015-086-03;AHS_KB019-015-05;70;Brautpaar Josef Berkenhoff ⚭ Franzisca Thier 1894-04-12 (Taufe 674 T. vor Heirat)
+;Taufe->Heirat;AHS_KB015-086-12;AHS_KB019-011-11;90;Brautpaar Hermann Wiegmann ⚭ Maria Baukmann 1885-08-06 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-086-12;AHS_KB013-035-03;70;Brautpaar Herman Carl Joseph Wiegman ⚭ Anna Maria Elisabeth Baukman 1873-10-21 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-088-04;AHS_KB013-032-04;70;Brautpaar Franz Carl Prenger ⚭ Maria Catharina Mutz 1871-09-05
+;Taufe->Heirat;AHS_KB015-089-11;AHS_KB019-011-11;90;Brautpaar Hermann Wiegmann ⚭ Maria Baukmann 1885-08-06 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-089-11;AHS_KB013-035-03;70;Brautpaar Herman Carl Joseph Wiegman ⚭ Anna Maria Elisabeth Baukman 1873-10-21 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-093-06;AHS_KB019-003-04;70;Brautpaar Johann Theodor Franz Schmülling ⚭ Maria Theodora Grothuesmann 1880-11-04
+;Taufe->Heirat;AHS_KB015-093-07;AHS_KB019-011-11;90;Brautpaar Hermann Wiegmann ⚭ Maria Baukmann 1885-08-06 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-093-07;AHS_KB013-035-03;70;Brautpaar Herman Carl Joseph Wiegman ⚭ Anna Maria Elisabeth Baukman 1873-10-21 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-094-12;AHS_KB013-033-04;70;Brautpaar Johann Henrich Bernard Weber ⚭ Josephina Francisca Fryhoff 1872-04-11
+;Taufe->Heirat;AHS_KB015-096-08;AHS_KB019-003-04;70;Brautpaar Johann Theodor Franz Schmülling ⚭ Maria Theodora Grothuesmann 1880-11-04

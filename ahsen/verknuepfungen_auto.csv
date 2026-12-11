@@ -1,0 +1,751 @@
+﻿Entscheidung;Typ;Quelle;Ziel;Grund
+;Heirat->Taufe;AHS_KB013-003-02:F;AHS_KB003-059-02;"Anna Maria Catharina (1811-10-21); Alter passt (40.5 J. vs. 40.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-005-03:B;AHS_KB003-101-04;"Henricus (1825-05-23); Alter passt (28.2 J. vs. 28.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-005-04:B;AHS_KB004-118-02;"Joes Theodor (1832-06-07); Alter passt (21.1 J. vs. 21.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-006-03:B;AHS_KB004-112-01;"Hermannus (1830-11-21); Alter passt (22.9 J. vs. 23.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-007-02:B;AHS_KB004-118-02;"Joes Theodor (1832-06-07); Alter exakt (22.0 J. vs. 22.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-007-02:F;AHS_KB004-106-04;"Bernardina Catharina Henrice (1828-11-27); Alter exakt (25.5 J. vs. 25.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-008-03:F;AHS_KB004-119-02;"Elisabetha (1832-08-24); Alter exakt (22.5 J. vs. 22.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-008-06:F;AHS_KB003-086-04;"Anna Gertrudis Elisabetha (1821-01-16); Alter exakt (34.4 J. vs. 34.4 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-008-07:B;AHS_KB003-087-07;"Henricus (1821-05-14); Alter ~34.3 J. vs. 33.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-009-01:B;AHS_KB003-102-01;"Henricus (1825-06-28); Alter exakt (30.3 J. vs. 30.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-009-03:F;AHS_KB003-112-05;"Bernardina (1828-03-29); Alter exakt (27.7 J. vs. 27.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-010-05:B;AHS_KB004-110-03;"Joes Henricus Bernardus (1830-04-01); Alter exakt (26.2 J. vs. 26.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-011-05:F;AHS_KB004-108-01;"Anna Catharina Elisabetha (1829-01-21); Alter exakt (27.8 J. vs. 27.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-012-01:B;AHS_KB004-118-03;"Wilhelmus (1832-07-07); Alter exakt (24.4 J. vs. 24.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-013-01:B;AHS_KB004-113-02;"Theodorus Henricus (1831-03-07); Alter exakt (26.2 J. vs. 26.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-013-03:B;AHS_KB004-105-01;"Christophorus (1828-09-19); Alter exakt (28.8 J. vs. 28.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-014-05:B;AHS_KB003-110-05;"Ludowicus Adolphus Robertus (1827-11-07); Alter exakt (30.5 J. vs. 30.6 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-015-02:B;AHS_KB004-116-01;"Joes Bernardus (1831-11-12); Alter passt (27.0 J. vs. 27.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-016-01:F;AHS_KB009-004-03;"Anna Maria Francisca (1833-09-28); Alter exakt (25.4 J. vs. 25.4 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-017-02:F;AHS_KB009-015-02;"Lisetta (1838-02-09); Alter exakt (22.3 J. vs. 22.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-017-07:B;AHS_KB009-003-01;"Johann Heinrich Wilhelm (1833-02-16); Alter exakt (27.8 J. vs. 27.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-018-01:B;AHS_KB009-008-03;"Florentius Josephus (1835-01-26); Alter exakt (25.8 J. vs. 25.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-018-03:B;AHS_KB003-110-03;"Bernardus Henricus (1827-09-17); Alter exakt (33.4 J. vs. 33.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-018-04:F;AHS_KB009-007-01;"Catharina Josephina (1834-07-26); Alter passt (26.5 J. vs. 26.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-019-01:B;AHS_KB003-055-08;"Joannes Wilhelmus (1810-10-28); Alter passt (51.2 J. vs. 52.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-019-02:B;AHS_KB003-088-05;"Joannes Henricus (1821-09-23); Alter passt (40.6 J. vs. 40.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-019-03:B;AHS_KB009-011-02;"Johann Christopher (1836-02-01); Alter exakt (26.3 J. vs. 26.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-019-03:F;AHS_KB009-023-02;"Gertrud (1840-05-27); Alter ~22.0 J. vs. 24.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-020-01:F;AHS_KB009-011-04;"Anna Maria Carolina (1836-02-19); Alter exakt (26.9 J. vs. 26.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-020-02:F;AHS_KB004-109-05;"Anna Maria Theresia (1829-12-26); Alter exakt (33.5 J. vs. 33.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-020-04:F;AHS_KB009-031-01;"Anna Maria Elisabeth (1842-04-30); Alter exakt (21.5 J. vs. 21.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-020-05:B;AHS_KB004-119-06;"Johannes Wilhelmus (1832-11-26); Alter exakt (30.9 J. vs. 30.9 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-022-04:B;AHS_KB009-015-10;"Johann Wilhelm (1838-03-29); Alter exakt (26.6 J. vs. 26.7 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-022-06:B;AHS_KB009-022-01;"Franciscus Bernardus (1840-02-03); Alter passt (24.8 J. vs. 24.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-024-03:B;AHS_KB009-029-04;"Herman (1842-02-08); Alter passt (23.8 J. vs. 22.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-025-02:B;AHS_KB009-009-10;"Henricus Wilhelmus (1835-10-10); Alter exakt (30.3 J. vs. 30.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-025-03:B;AHS_KB009-016-03;"Johannes Theodorus (1838-04-27); Alter exakt (28.0 J. vs. 28.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-025-04:B;AHS_KB009-024-02;"Theodor Christopher (1840-10-14); Alter exakt (26.1 J. vs. 26.1 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-026-02:F;AHS_KB009-040-01;"Elisabeth (1843-10-23); Alter passt (23.4 J. vs. 22.4 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-026-03:B;AHS_KB003-057-02;"Joannes Franciscus (1811-02-25); Alter ~56.3 J. vs. 54.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-026-06:B;AHS_KB004-118-02;"Joes Theodor (1832-06-07); Alter passt (35.4 J. vs. 35.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-028-02:B;AHS_KB004-112-01;"Hermannus (1830-11-21); Alter passt (37.2 J. vs. 37.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-028-04:F;AHS_KB012-017-01;"Maria Agnes (1850-01-22); Alter exakt (18.1 J. vs. 18.1 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-028-06:F;AHS_KB009-034-03;"Angelina Elisabeth (1842-09-29); Alter exakt (25.7 J. vs. 25.7 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-029-02:F;AHS_KB012-018-02;"Elisabeth (1850-04-11); Alter exakt (18.6 J. vs. 18.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-030-01:B;AHS_KB009-027-09;"Christopher (1841-11-08); Alter exakt (27.2 J. vs. 27.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-030-01:F;AHS_KB004-119-02;"Elisabetha (1832-08-24); Alter exakt (36.4 J. vs. 36.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-031-02:F;AHS_KB012-011-02;"Angelina Friderica (1848-07-19); Alter ~21.6 J. vs. 19.6 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-032-02:F;AHS_KB012-018-04;"Angelina Christina (1850-06-09); Alter exakt (21.0 J. vs. 21.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-032-03:F;AHS_KB012-008-09;"Maria Wilhelmina (1847-10-17); Alter exakt (23.7 J. vs. 23.7 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-032-04:B;AHS_KB009-043-04;"Franz Carl (1844-03-25); Alter exakt (27.5 J. vs. 27.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-034-05:F;AHS_KB009-049-09;"Maria Elisabeth (1845-04-21); Alter exakt (27.5 J. vs. 27.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-035-02:B;AHS_KB003-110-03;"Bernardus Henricus (1827-09-17); Alter exakt (45.9 J. vs. 45.9 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-035-03:B;AHS_KB009-025-04;"Hermann Karl Joseph (1841-02-14); Alter exakt (32.7 J. vs. 32.6 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-036-02:B;AHS_KB009-024-02;"Theodor Christopher (1840-10-14); Alter exakt (33.6 J. vs. 33.6 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-036-03:B;AHS_KB009-046-04;"Johan Theodor (1844-09-14); Alter exakt (29.8 J. vs. 29.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-036-04:B;AHS_KB012-012-04;"Johan Henrich (1848-11-06); Alter exakt (25.9 J. vs. 25.9 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-036-04:F;AHS_KB012-027-03;"Maria Wilhelmina (1852-03-15); Alter exakt (22.5 J. vs. 22.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-036-05:B;AHS_KB009-051-06;"Philipp Wilhelm (1845-10-29); Alter passt (28.9 J. vs. 29.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-037-02:B;AHS_KB012-022-02;"Stephanus Florentinus (1851-01-25); Alter exakt (24.3 J. vs. 24.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-037-02:F;AHS_KB012-015-08;"Maria Theresia (1849-09-15); Alter ~25.6 J. vs. 22.6 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-037-03:F;AHS_KB012-013-02;"Bernardina (1849-01-14); Alter exakt (26.3 J. vs. 26.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-037-04:B;AHS_KB009-043-02;"Franz August (1844-03-03); Alter exakt (31.3 J. vs. 31.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-037-05:B;AHS_KB012-018-03;"Franz (1850-06-05); Alter exakt (25.1 J. vs. 25.1 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-037-05:F;AHS_KB012-027-05;"Elisabeth (1852-03-30); Alter exakt (23.3 J. vs. 23.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-039-02:F;AHS_KB012-019-10;"Anna Maria Gertrud (1850-10-06); Alter exakt (25.6 J. vs. 25.6 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-039-05:B;AHS_KB012-005-07;"Theodor (1846-10-19); Alter exakt (29.7 J. vs. 29.6 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-040-01:B;AHS_KB009-051-05;"Joseph (1845-10-24); Alter exakt (30.8 J. vs. 30.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-040-02:B;AHS_KB012-016-01;"Johan Joseph (1849-10-28); Alter passt (27.0 J. vs. 27.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-040-04:F;AHS_KB012-045-07;"Maria Catharina (1857-04-24); Alter exakt (19.6 J. vs. 19.4 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-041-02:B;AHS_KB009-046-03;"Johan Theodor (1844-09-05); Alter exakt (32.7 J. vs. 32.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-041-04:B;AHS_KB009-020-04;"Johann Bernhard (1839-09-29); Alter passt (38.0 J. vs. 38.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-042-01:B;AHS_KB012-004-04;"Bernard (1846-05-04); Alter passt (31.5 J. vs. 30.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-042-01:F;AHS_KB012-028-01;"Maria Gertrud (1852-05-05); Alter passt (25.5 J. vs. 24.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-042-02:B;AHS_KB012-017-10;"Bernard (1850-03-19); Alter exakt (27.8 J. vs. 27.9 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-042-03:B;AHS_KB012-022-01;"Johan Henrich Joseph (1851-01-06); Alter exakt (27.4 J. vs. 27.4 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-043-02:B;AHS_KB012-017-07;"Henrich Wilhelm (1850-03-13); Alter exakt (28.6 J. vs. 28.6 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-043-06:B;AHS_KB012-040-07;"Johann Franz (1855-11-24); Alter ~23.7 J. vs. 25.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB013-043-07:F;AHS_KB012-039-10;"Christina Francisca (1855-09-23); Alter exakt (24.1 J. vs. 24.1 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-003-03:B;AHS_KB012-038-02;"Johann Ludwig Godfried (1855-03-03); Alter exakt (25.6 J. vs. 25.6 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-003-04:B;AHS_KB012-033-04;"Johann Franz Theodor (1853-10-13); Alter exakt (27.1 J. vs. 27.1 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-003-06:F;AHS_KB015-004-06;"Maria Gertrud (1860-11-19); Alter bei Heirat 20.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-004-03:B;AHS_KB012-012-08;"Johan Stephan (1848-12-04); Alter exakt (32.2 J. vs. 32.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-004-03:F;AHS_KB012-047-05;"Helena (1857-08-30); Alter exakt (23.5 J. vs. 23.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-004-04:F;AHS_KB012-024-01;"Maria Johanna (1851-07-13); Alter exakt (29.8 J. vs. 29.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-005-01:B;AHS_KB012-012-02;"Christoph Wilhelm (1848-10-28); Alter exakt (32.5 J. vs. 32.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-005-02:B;AHS_KB012-004-01;"Franz Wilhelm (1846-03-21); Alter passt (35.1 J. vs. 34.1 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-005-04:F;AHS_KB012-041-05;"Anna Maria Catharina (1856-01-19); Alter exakt (25.7 J. vs. 25.7 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-006-02:B;AHS_KB012-013-09;"Herman Joseph (1849-02-05); Alter exakt (33.3 J. vs. 33.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-006-03:B;AHS_KB012-028-05;"Henrich August (1852-08-18); Alter exakt (29.8 J. vs. 29.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-006-04:F;AHS_KB012-046-07;"Henrica Francisca Gertrud (1857-06-13); Alter exakt (25.0 J. vs. 25.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-007-03:F;AHS_KB012-053-09;"Anna Maria Catharina (1859-11-09); Alter exakt (23.0 J. vs. 23.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-008-01:F;AHS_KB015-006-11;"Anna Maria (1861-10-01); Alter exakt (21.5 J. vs. 21.6 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-008-02:B;AHS_KB012-044-04;"Caspar August (1856-12-18); Alter exakt (26.3 J. vs. 26.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-008-05:B;AHS_KB012-048-05;"Johann Henrich (1857-12-07); Alter exakt (25.8 J. vs. 25.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-009-02:F;AHS_KB015-004-03;"Elisabeth (1860-10-07); Alter exakt (23.1 J. vs. 23.1 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-010-02:B;AHS_KB009-051-06;"Philipp Wilhelm (1845-10-29); Alter exakt (38.6 J. vs. 38.6 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-010-04:B;AHS_KB012-045-06;"Bernard Anton (1857-02-21); Alter exakt (27.7 J. vs. 27.7 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-010-05:F;AHS_KB012-032-08;"Maria Anna (1853-09-16); Alter exakt (31.2 J. vs. 31.1 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-011-02:B;AHS_KB009-031-03;"Joseph (1842-05-10); Alter passt (42.8 J. vs. 43.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-011-02:F;AHS_KB012-037-07;"Agnes (1854-11-27); Alter exakt (30.2 J. vs. 30.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-011-04:B;AHS_KB012-052-07;"Johann Bernard (1859-05-22); Alter exakt (25.7 J. vs. 25.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-011-05:B;AHS_KB015-004-05;"Johann Herman (1860-11-08); Alter exakt (24.4 J. vs. 24.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-011-06:B;AHS_KB009-042-04;"Franz Henrich (1844-01-25); Alter exakt (41.2 J. vs. 41.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-011-07:B;AHS_KB015-007-02;"Franz Johann (1861-10-22); Alter passt (23.6 J. vs. 24.4 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-011-09:B;AHS_KB012-045-08;"Henrich Wilhelm (1857-04-28); Alter exakt (28.2 J. vs. 28.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-011-11:F;AHS_KB012-035-03;"Maria Agnes (1854-02-14); Alter exakt (31.5 J. vs. 31.6 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-012-01:F;AHS_KB015-021-12;"Maria Wilhelmina (1866-11-13); Alter passt (18.8 J. vs. 19.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-012-03:B;AHS_KB009-029-04;"Herman (1842-02-08); Alter exakt (44.0 J. vs. 44.1 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-012-03:F;AHS_KB015-011-07;"Rosina Josepha (1863-04-18); Alter exakt (22.9 J. vs. 22.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-012-05:F;AHS_KB012-051-09;"Maria Catharina Antonia (1859-02-10); Alter passt (28.0 J. vs. 27.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-012-07:B;AHS_KB015-005-08;"Johann Henrich (1861-03-25); Alter exakt (26.2 J. vs. 26.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-013-02:F;AHS_KB015-023-04;"Maria Bernardina Antonia (1867-07-07); Alter exakt (21.6 J. vs. 21.6 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-013-04:F;AHS_KB015-021-10;"Elisabeth Gertrud (1866-10-25); Alter exakt (22.8 J. vs. 22.7 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-013-07:B;AHS_KB015-017-13;"Johann Wilhelm (1865-05-27); Alter exakt (24.4 J. vs. 24.4 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-014-02:B;AHS_KB012-041-07;"Henrich Joseph (1856-01-21); Alter exakt (34.2 J. vs. 34.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-014-04:B;AHS_KB015-021-08;"Friedrich Wilhelm (1866-10-13); Alter passt (24.1 J. vs. 24.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-014-05:F;AHS_KB015-012-12;"Francisca Elisabeth (1863-10-20); Alter exakt (27.5 J. vs. 27.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-014-06:F;AHS_KB015-028-09;"Maria Josepha (1869-07-22); Alter exakt (21.7 J. vs. 21.7 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-014-10:B;AHS_KB015-029-03;"Johann Henrich (1869-09-29); Alter exakt (23.1 J. vs. 23.1 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-015-03:F;AHS_KB012-051-12;"Anna Maria Elisabeth (1859-03-12); Alter passt (34.3 J. vs. 34.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-015-06:B;AHS_KB015-035-12;"Franz (1872-07-07); Alter exakt (21.9 J. vs. 21.9 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-015-07:B;AHS_KB012-047-04;"Henrich Engelbert (1857-08-29); Alter ~36.9 J. vs. 34.2 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-015-11:F;AHS_KB015-036-03;"Elisabeth Antonia (1872-08-04); Alter exakt (23.3 J. vs. 23.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-016-03:B;AHS_KB015-028-03;"Franz Henrich (1869-05-10); Alter ~27.5 J. vs. 29.5 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-016-06:B;AHS_KB015-028-05;"Henrich Wilhelm (1869-05-18); Alter passt (28.0 J. vs. 28.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-016-07:B;AHS_KB015-034-03;"Johann Wilhelm (1871-11-14); Alter passt (25.6 J. vs. 26.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-016-08:B;AHS_KB015-033-10;"Hugo (1871-10-10); Alter passt (26.0 J. vs. 26.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-017-02:B;AHS_KB015-038-01;"Bernard August (1873-04-24); Alter exakt (25.1 J. vs. 25.1 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-017-03:F;AHS_KB015-045-03;"Anna Maria Francisca (1876-02-08); Alter exakt (22.4 J. vs. 22.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-017-04:B;AHS_KB015-037-06;"Theodor (1873-02-27); Alter exakt (25.5 J. vs. 25.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-017-04:F;AHS_KB015-044-04;"Anna Maria Bernardina (1875-09-13); Alter exakt (22.9 J. vs. 22.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-017-08:B;AHS_KB015-021-07;"Herman (1866-09-26); Alter exakt (32.2 J. vs. 32.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-017-08:F;AHS_KB015-035-10;"Anna Maria Elisabeth (1872-05-21); Alter exakt (26.5 J. vs. 26.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-017-09:F;AHS_KB009-029-05;"Maria Bernardina (1842-02-16); Alter exakt (56.8 J. vs. 56.8 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-018-03:B;AHS_KB015-038-13;"Johann Wilhelm (1873-10-11); Alter exakt (25.6 J. vs. 25.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-018-04:B;AHS_KB015-018-06;"Franz Henrich (1865-09-24); Alter passt (34.0 J. vs. 34.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-018-05:B;AHS_KB015-038-11;"Theodor Henrich (1873-08-31); Alter passt (26.2 J. vs. 26.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-018-06:F;AHS_KB015-048-02;"Anna Maria Augusta Petronella (1877-01-25); Alter passt (22.8 J. vs. 22.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-018-07:F;AHS_KB015-036-06;"Ludovica Maria (1872-09-07); Alter passt (27.2 J. vs. 27.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-018-10:F;AHS_KB015-044-07;"Carolina (1875-09-20); Alter passt (24.9 J. vs. 25.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-019-01:F;AHS_KB015-050-03;"Maria Louise (1877-09-17); Alter passt (23.0 J. vs. 23.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-019-06:B;AHS_KB009-051-06;"Philipp Wilhelm (1845-10-29); Alter passt (56.7 J. vs. 56.3 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-019-07:F;AHS_KB015-049-02;"Anna Maria Gertrud (1877-06-26); Alter exakt (25.6 J. vs. 25.5 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-019-08:B;AHS_KB015-046-07;"Wilhelm Theodor (1876-07-21); Alter ~26.8 J. vs. 25.5 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-020-01:B;AHS_KB015-032-06;"Franz Wilhelm (1871-03-11); Alter exakt (32.7 J. vs. 32.7 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-020-01:F;AHS_KB015-062-07;"Ida Maria Wilhelmine (1880-08-25); Alter exakt (23.2 J. vs. 23.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-020-04:B;AHS_KB015-058-06;"Bernard (1879-07-11); Alter exakt (24.9 J. vs. 24.9 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-020-04:F;AHS_KB015-053-07;"Augusta (1878-03-03); Alter exakt (26.2 J. vs. 26.2 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-020-05:F;AHS_KB015-072-01;"Anna Johanna (1884-09-15); Alter exakt (20.0 J. vs. 20.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-020-06:B;AHS_KB015-053-03;"Heinrich Wilhelm (1878-02-03); Alter exakt (26.6 J. vs. 26.7 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-020-06:F;AHS_KB015-068-07;"Anna Maria Elisabeth (1882-11-20); Alter exakt (21.9 J. vs. 21.9 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-021-04:B;AHS_KB015-007-02;"Franz Johann (1861-10-22); Alter passt (43.6 J. vs. 43.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-021-05:B;AHS_KB015-042-05;"Henrich (1875-03-10); Alter passt (30.3 J. vs. 30.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-022-01:B;AHS_KB015-068-06;"Heinrich Wilhelm Carl (1882-11-13); Alter passt (22.8 J. vs. 22.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-022-01:F;AHS_KB015-069-06;"Anna Maria (1883-03-05); Alter passt (22.5 J. vs. 23.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-022-02:F;AHS_KB015-067-11;"Maria (1882-03-16); Alter passt (23.6 J. vs. 23.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-023-03:B;AHS_KB015-048-09;"Heinrich August (1877-05-31); Alter passt (29.9 J. vs. 30.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-023-03:F;AHS_KB015-069-14;"Maria Theresia (1883-06-05); Alter passt (23.9 J. vs. 24.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-024-01:B;AHS_KB015-066-02;"Johann (1881-12-13); Alter passt (25.8 J. vs. 26.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-024-02:B;AHS_KB015-071-08;"Hermann (1884-05-07); Alter exakt (23.6 J. vs. 23.7 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-024-02:F;AHS_KB015-071-15;"Anna Maria Bernardina (1884-08-23); Alter exakt (23.3 J. vs. 23.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-024-03:B;AHS_KB015-063-04;"Johann (1880-11-09); Alter exakt (27.5 J. vs. 27.4 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-024-04:F;AHS_KB015-071-02;"Maria Gertrudis (1884-01-13); Alter exakt (24.4 J. vs. 24.4 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-024-06:B;AHS_KB015-065-04;"Eduard Philipp (1881-05-22); Alter exakt (27.5 J. vs. 27.5 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-025-05:B;AHS_KB015-072-11;"Joseph Wilhelm (1885-03-05); Alter exakt (25.2 J. vs. 25.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-025-05:F;AHS_KB015-074-19;"Maria Margaretha (1886-07-18); Alter passt (23.8 J. vs. 23.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-025-06:F;AHS_KB015-074-11;"Maria Josephina (1886-03-02); Alter exakt (24.2 J. vs. 24.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-025-07:B;AHS_KB015-052-03;"Franz Hugo (1877-12-23); Alter exakt (32.4 J. vs. 32.3 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-025-07:F;AHS_KB015-068-05;"Maria Wilhelmina (1882-08-28); Alter passt (27.7 J. vs. 27.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-026-02:F;AHS_KB015-073-06;"Anna Franzisca (1885-07-07); Alter exakt (25.4 J. vs. 25.3 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-026-04:B;AHS_KB015-073-17;"Heinrich (1885-11-16); Alter exakt (25.3 J. vs. 25.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-026-04:F;AHS_KB015-080-06;"Maria (1889-09-14); Alter exakt (21.4 J. vs. 21.4 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-026-08:B;AHS_KB015-065-06;"Johann Wilhelm (1881-06-25); Alter passt (30.0 J. vs. 30.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-027-02:B;AHS_KB015-037-03;"Herman Wilhelm (1873-01-13); Alter exakt (38.5 J. vs. 38.4 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-027-04:B;AHS_KB015-067-03;"Johann Heinrich (1882-01-18); Alter exakt (29.7 J. vs. 29.7 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-027-05:F;AHS_KB015-082-09;"Maria Gertrud (1890-07-22); Alter exakt (21.2 J. vs. 21.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-027-07:B;AHS_KB015-049-05;"Johann Franz (1877-08-09); Alter exakt (34.3 J. vs. 34.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-027-08:B;AHS_KB015-074-02;"Franz Bernard (1885-12-23); Alter exakt (26.1 J. vs. 26.1 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-027-08:F;AHS_KB015-075-08;"Bertha Maria (1887-01-01); Alter exakt (25.1 J. vs. 25.1 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-028-02:F;AHS_KB015-074-10;"Gertrud Hermine (1886-02-28); Alter exakt (26.3 J. vs. 26.3 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-028-03:F;AHS_KB015-082-08;"Maria Alwine (1890-05-27); Alter exakt (22.3 J. vs. 22.3 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-028-04:F;AHS_KB015-076-06;"Anna Gertrud (1887-05-14); Alter exakt (25.4 J. vs. 25.4 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-028-05:F;AHS_KB015-084-08;"Maria Johanna (1891-08-02); Alter exakt (21.3 J. vs. 21.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-028-06:F;AHS_KB015-084-15;"Anna Antonia (1891-10-25); Alter exakt (21.3 J. vs. 21.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-028-07:B;AHS_KB015-031-08;"Anton Henrich (1870-10-09); Alter exakt (42.6 J. vs. 42.4 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-029-01:F;AHS_KB015-087-04;"Anna Franzisca (1893-03-10); Alter exakt (20.5 J. vs. 20.5 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-029-02:F;AHS_KB015-078-01;"Maria Catharina (1888-03-08); Alter exakt (25.6 J. vs. 25.6 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-029-03:B;AHS_KB015-080-14;"Johann Heinr. (1889-12-08); Alter exakt (23.9 J. vs. 24.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-029-03:F;AHS_KB015-080-04;"Johanna Antonia (1889-08-02); Alter passt (24.2 J. vs. 25.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-029-04:F;AHS_KB015-085-07;"Maria Karolina (1892-02-21); Alter exakt (22.2 J. vs. 22.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-029-05:B;AHS_KB015-073-02;"Johann Bernard (1885-03-31); Alter exakt (29.2 J. vs. 29.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-029-05:F;AHS_KB015-082-03;"Bernardina Alwine (1890-03-25); Alter exakt (24.2 J. vs. 24.2 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-029-06:F;AHS_KB015-083-13;"Wilhelmine (1891-03-19); Alter exakt (23.3 J. vs. 23.3 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-029-07:F;AHS_KB015-085-05;"Johanna Henrica (1891-12-29); Alter exakt (23.1 J. vs. 23.1 J.); Vater passt"
+;Heirat->Taufe;AHS_KB019-030-01:F;AHS_KB015-090-03;"Maria Elisabeth (1894-09-30); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-030-02:B;AHS_KB015-080-15;"Joh. Heinrich (1889-12-09); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-030-02:F;AHS_KB015-096-08;"Franzisca Paulina (1898-04-09); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-030-03:F;AHS_KB015-088-01;"Johanna Bernardina (1893-09-24); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-030-04:F;AHS_KB015-086-17;"Theresia (1893-01-22); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-030-05:F;AHS_KB015-090-07;"Elisabeth (1894-11-22); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-030-06:B;AHS_KB015-082-16;"Heinrich Wilhelm (1890-10-29); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-030-06:F;AHS_KB015-090-08;"Elisabeth (1895-01-13); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-030-07:B;AHS_KB015-081-08;"Johann (1890-02-23); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-030-07:F;AHS_KB015-089-15;"Carolina Christina (1894-08-30); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-030-08:B;AHS_KB015-081-06;"Heinrich (1890-02-20); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-031-01:B;AHS_KB015-082-11;"Joseph (1890-08-04); Geburtsdatum stimmt (0 T.)"
+;Heirat->Taufe;AHS_KB019-031-01:F;AHS_KB015-089-10;"Maria Auguste (1894-06-29); Geburtsdatum stimmt (0 T.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-031-02:B;AHS_KB015-076-09;"Joseph (1887-06-18); Geburtsdatum stimmt (0 T.)"
+;Heirat->Taufe;AHS_KB019-031-02:F;AHS_KB015-093-16;"Johanna Pauline (1896-10-04); Geburtsdatum stimmt (0 T.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-031-03:F;AHS_KB015-088-15;"Henrica Theresia (1893-12-26); Geburtsdatum stimmt (0 T.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-031-05:B;AHS_KB015-093-06;"Franz (1896-06-28); Geburtsdatum stimmt (0 T.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-031-05:F;AHS_KB015-097-13;"Johanna (1898-12-21); Geburtsdatum stimmt (0 T.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-031-06:F;AHS_KB015-076-12;"Alwine (1887-07-16); Geburtsdatum stimmt (0 T.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-031-07:B;AHS_KB015-084-14;"Hermann Heinrich (1891-10-15); Geburtsdatum stimmt (0 T.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-031-08:B;AHS_KB015-082-02;"Fritz Joseph (1890-03-20); Abstand zu geb. 1890-03-26: 10 T.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-031-09:B;AHS_KB015-088-09;"Heinrich (1893-11-26); Geburtsdatum stimmt (0 T.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-032-01:B;AHS_KB015-076-01;"Franz Theodor (1887-03-20); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-032-01:F;AHS_KB015-081-02;"Gertr. Pauline (1889-12-15); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-032-02:F;AHS_KB015-085-07;"Maria Karolina (1892-02-21); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-032-03:F;AHS_KB015-087-02;"Maria Franzisca (1893-02-14); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-032-04:B;AHS_KB015-086-07;"Johann Hermann (1892-07-03); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-032-04:F;AHS_KB015-083-14;"Maria Elisabeth (1891-03-22); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-032-05:B;AHS_KB015-092-09;"Josef (1895-12-07); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-032-06:F;AHS_KB015-083-04;"Maria Catharina (1890-12-18); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-032-07:B;AHS_KB015-091-14;"Ludwig Franz (1895-08-04); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-032-09:B;AHS_KB015-082-13;"Franz (1890-09-28); Geburtsdatum stimmt (0 T.)"
+;Heirat->Taufe;AHS_KB019-032-10:B;AHS_KB015-076-04;"Joseph (1887-04-19); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-032-11:B;AHS_KB015-078-09;"Bernard Heinrich (1888-06-03); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-032-11:F;AHS_KB015-090-04;"Theresia (1894-10-21); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-033-01:F;AHS_KB015-082-05;"Antonia Franzisca (1890-04-12); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-033-02:B;AHS_KB015-042-06;"Johann Henrich (1875-03-10); Geburtsdatum stimmt (5 T.)"
+;Heirat->Taufe;AHS_KB019-033-02:F;AHS_KB015-074-10;"Gertrud Hermine (1886-02-28); Geburtsdatum stimmt (1 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-033-03:F;AHS_KB015-089-04;"Helena (1894-02-18); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-033-04:B;AHS_KB015-081-10;"Heinrich (1890-03-02); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-033-05:F;AHS_KB015-098-09;"Johanna Antonia (1899-05-07); Geburtsdatum stimmt (0 T.)"
+;Heirat->Taufe;AHS_KB019-033-06:B;AHS_KB015-074-12;"Franz Johann (1886-03-13); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-033-07:B;AHS_KB015-092-12;"Franz Theodor (1896-01-05); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-033-07:F;AHS_KB015-097-11;"Johanna Bernardina (1898-12-01); Geburtsdatum stimmt (5 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-033-09:B;AHS_KB015-053-03;"Heinrich Wilhelm (1878-02-03); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-033-09:F;AHS_KB015-091-09;"Theresia (1895-06-11); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-034-01:B;AHS_KB015-087-11;"Wilhelm (1893-06-19); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-034-04:F;AHS_KB015-096-04;"Maria Johanna (1898-01-20); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-034-05:B;AHS_KB015-085-02;"Franz Josef (1891-12-20); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-034-05:F;AHS_KB015-089-02;"Antonia (1894-01-28); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-034-06:F;AHS_KB015-091-03;"Anna Josefa (1895-03-14); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-034-08:B;AHS_KB015-086-02;"Johann Ludwig (1892-05-30); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-034-08:F;AHS_KB015-092-07;"Gertrud (1895-10-20); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-034-09:B;AHS_KB015-088-13;"Franz August (1893-12-24); Geburtsdatum stimmt (1 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-035-02:B;AHS_KB015-090-05;"Theodor Carl (1894-10-30); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-035-02:F;AHS_KB015-096-05;"Auguste (1898-02-02); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-035-04:B;AHS_KB015-096-11;"Karl (1898-05-25); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-035-04:F;AHS_KB015-099-04;"Hedwig (1899-11-08); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-035-05:B;AHS_KB015-086-01;"Wilhelm Johann (1892-05-26); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-035-06:B;AHS_KB015-080-02;"Anton Heinrich (1889-05-23); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-035-07:B;AHS_KB015-083-07;"Stephan (1891-02-09); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-035-08:B;AHS_KB015-078-02;"Heinrich (1888-03-11); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-035-09:B;AHS_KB015-078-07;"Heinr. Bernard (1888-04-25); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-036-01:B;AHS_KB015-097-02;"Theodor (1898-08-14); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-036-02:B;AHS_KB015-095-16;"Theodor Georg (1897-11-07); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-036-04:B;AHS_KB015-095-13;"Josef (1897-09-26); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-036-04:F;AHS_KB015-099-07;"Gertrud Martha (1899-12-27); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-036-05:F;AHS_KB015-094-05;"Anna Ludowica (1896-12-13); Geburtsdatum stimmt (0 T.)"
+;Heirat->Taufe;AHS_KB019-036-06:F;AHS_KB015-101-01;"Maria (1901-02-17); Geburtsdatum stimmt (0 T.); Vater passt"
+;Heirat->Taufe;AHS_KB019-036-07:B;AHS_KB015-095-17;"Johann Heinrich (1897-11-22); Geburtsdatum stimmt (3 T.)"
+;Heirat->Taufe;AHS_KB019-036-08:B;AHS_KB015-100-14;"Emil Franz (1900-11-18); Geburtsdatum stimmt (1 T.); Vater passt"
+;Taufe->Heirat;AHS_KB012-032-09;AHS_KB013-005-04;Elternpaar = Brautpaar (Johan Theodor Otte gt. Kruse ⚭ Maria Catharina Kalfhaus 1853-07-23), 0.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-033-04;AHS_KB013-006-02;Elternpaar = Brautpaar (Wilhelm Henrich Schmülling ⚭ A. Maria Catharina Althoff 1853-08-27), 0.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-035-07;AHS_KB013-005-02;Elternpaar = Brautpaar (Johan Wilhelm Maas ⚭ Sophia Dorothea Buddenbohm 1853-04-05), 1.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-035-08;AHS_KB013-007-01;Elternpaar = Brautpaar (Johann Herman Althoff gt. Timpeler ⚭ Gertrud Streil 1854-01-10), 0.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-036-01;AHS_KB013-006-03;Elternpaar = Brautpaar (Herman Althoff ⚭ Maria Elisabeth Otte gt. Kruse 1853-10-06), 0.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-036-07;AHS_KB013-005-05;Elternpaar = Brautpaar (Anton Christoph Schröder ⚭ Maria Gertrud Breukman 1853-07-26), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-037-03;AHS_KB013-005-03;Elternpaar = Brautpaar (Johan Henrich Schlüter ⚭ Maria Anna Schulte Eversum 1853-07-19), 1.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-038-05;AHS_KB013-007-03;Elternpaar = Brautpaar (Henrich Rump ⚭ Anna Maria Sybilla Schulz 1854-07-25), 0.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-038-06;AHS_KB013-007-02;Elternpaar = Brautpaar (Johann Theodor Otte gt. Kruse ⚭ Henrica Catharina Bernardina Wigman 1854-05-23), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-039-09;AHS_KB013-008-03;Elternpaar = Brautpaar (Bernard Henrich Weber ⚭ Elisabeth Winterberg 1855-02-20), 0.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-041-04;AHS_KB013-008-01;Elternpaar = Brautpaar (Johann Joseph Schmülling ⚭ Maria Agnes Dortman 1855-02-13), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-041-07;AHS_KB013-006-02;Elternpaar = Brautpaar (Wilhelm Henrich Schmülling ⚭ A. Maria Catharina Althoff 1853-08-27), 2.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-041-08;AHS_KB013-005-02;Elternpaar = Brautpaar (Johan Wilhelm Maas ⚭ Sophia Dorothea Buddenbohm 1853-04-05), 2.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-041-11;AHS_KB013-008-06;Elternpaar = Brautpaar (Herman Franz Bellendorff ⚭ Anna Gertrud Elisabeth Hülken 1855-06-26), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-042-02;AHS_KB013-010-03;Elternpaar = Brautpaar (Johann Bernard Fischer ⚭ Anna Gertrud Engelskamp 1856-01-31), 0.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-042-03;AHS_KB013-008-07;Elternpaar = Brautpaar (Henrich Schneider ⚭ Anna Maria Gertrud Breuker 1855-08-21), 0.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-043-09;AHS_KB013-008-04;Elternpaar = Brautpaar (Johann Henrich Hölscher ⚭ Anna Maria Catharina Görtz gt. Nierhoff 1855-05-19), 1.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-044-01;AHS_KB013-008-05;Elternpaar = Brautpaar (Johann Henrich Kuhlman ⚭ Anna Maria Thielemeier 1855-06-09), 1.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-044-03;AHS_KB013-009-03;Elternpaar = Brautpaar (Johan Henrich Kemman ⚭ Bernardina Gödde 1855-11-24), 1.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-046-02;AHS_KB013-010-05;Elternpaar = Brautpaar (Johann Henrich Bernard Schlüter ⚭ Maria Anna Westhoff 1856-06-14), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-046-05;AHS_KB013-006-03;Elternpaar = Brautpaar (Herman Althoff ⚭ Maria Elisabeth Otte gt. Kruse 1853-10-06), 3.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-046-07;AHS_KB013-011-01;Elternpaar = Brautpaar (Franz Henrich Wigman ⚭ Anna Gertrud Baumeister 1856-07-22), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-047-01;AHS_KB013-007-03;Elternpaar = Brautpaar (Henrich Rump ⚭ Anna Maria Sybilla Schulz 1854-07-25), 3.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-047-05;AHS_KB013-013-03;Elternpaar = Brautpaar (Johann Christoph Dortman ⚭ Anna Maria Gertrud Schlüter 1857-07-07), 0.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-048-04;AHS_KB013-010-03;Elternpaar = Brautpaar (Johann Bernard Fischer ⚭ Anna Gertrud Engelskamp 1856-01-31), 1.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-048-05;AHS_KB013-005-02;Elternpaar = Brautpaar (Johan Wilhelm Maas ⚭ Sophia Dorothea Buddenbohm 1853-04-05), 4.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-049-01;AHS_KB013-008-01;Elternpaar = Brautpaar (Johann Joseph Schmülling ⚭ Maria Agnes Dortman 1855-02-13), 2.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-049-06;AHS_KB013-013-04;Elternpaar = Brautpaar (Johann Bernard Conrad Püth ⚭ Maria Antonia Fatum 1857-09-22), 0.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-049-07;AHS_KB013-008-04;Elternpaar = Brautpaar (Johann Henrich Hölscher ⚭ Anna Maria Catharina Görtz gt. Nierhoff 1855-05-19), 3.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-050-06;AHS_KB013-007-04;Elternpaar = Brautpaar (Wilhelm Schulz ⚭ Anna Maria Catharina Leifer 1854-11-21), 3.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-050-08;AHS_KB013-009-01;Elternpaar = Brautpaar (Henrich Dortman ⚭ Anna Maria Catharina Nethövel 1855-10-20), 3.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-051-12;AHS_KB013-009-03;Elternpaar = Brautpaar (Johan Henrich Kemman ⚭ Bernardina Gödde 1855-11-24), 3.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-052-01;AHS_KB013-006-02;Elternpaar = Brautpaar (Wilhelm Henrich Schmülling ⚭ A. Maria Catharina Althoff 1853-08-27), 5.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-052-08;AHS_KB013-008-06;Elternpaar = Brautpaar (Herman Franz Bellendorff ⚭ Anna Gertrud Elisabeth Hülken 1855-06-26), 3.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-052-10;AHS_KB013-008-07;Elternpaar = Brautpaar (Henrich Schneider ⚭ Anna Maria Gertrud Breuker 1855-08-21), 3.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-052-11;AHS_KB013-015-01;Elternpaar = Brautpaar (Johann Philipp Schulte zu Ahsen ⚭ Carolina Lenzman 1858-10-05), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-052-12;AHS_KB013-007-03;Elternpaar = Brautpaar (Henrich Rump ⚭ Anna Maria Sybilla Schulz 1854-07-25), 5.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-052-13;AHS_KB013-013-03;Elternpaar = Brautpaar (Johann Christoph Dortman ⚭ Anna Maria Gertrud Schlüter 1857-07-07), 2.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-053-05;AHS_KB013-014-04;Elternpaar = Brautpaar (Wilhelm Ernst Mutz ⚭ Ludovica Dirks 1858-04-22), 1.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-053-06;AHS_KB013-010-05;Elternpaar = Brautpaar (Johann Henrich Bernard Schlüter ⚭ Maria Anna Westhoff 1856-06-14), 3.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-053-07;AHS_KB013-014-05;Elternpaar = Brautpaar (Ludwig Adolph Robert Schlüter ⚭ Anna Maria Elisabeth Ketteler 1858-04-27), 1.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-054-01;AHS_KB013-011-03;Elternpaar = Brautpaar (Johann Caspar Henrich Huseman ⚭ Anna Maria Catharina Wege 1856-09-27), 3.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-003-01;AHS_KB013-008-05;Elternpaar = Brautpaar (Johann Henrich Kuhlman ⚭ Anna Maria Thielemeier 1855-06-09), 4.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-003-02;AHS_KB013-006-03;Elternpaar = Brautpaar (Herman Althoff ⚭ Maria Elisabeth Otte gt. Kruse 1853-10-06), 6.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-003-08;AHS_KB013-011-01;Elternpaar = Brautpaar (Franz Henrich Wigman ⚭ Anna Gertrud Baumeister 1856-07-22), 3.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-004-01;AHS_KB013-013-01;Elternpaar = Brautpaar (Theodor Henrich Strohm ⚭ Maria Louise Wessels 1857-05-12), 3.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-004-03;AHS_KB013-008-04;Elternpaar = Brautpaar (Johann Henrich Hölscher ⚭ Anna Maria Catharina Görtz gt. Nierhoff 1855-05-19), 5.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-004-04;AHS_KB013-016-01;Elternpaar = Brautpaar (Johann Bernard Schulz ⚭ Anna Maria Francisca Begibing 1859-02-10), 1.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-004-05;AHS_KB013-013-03;Elternpaar = Brautpaar (Johann Christoph Dortman ⚭ Anna Maria Gertrud Schlüter 1857-07-07), 3.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-005-08;AHS_KB013-016-05;Elternpaar = Brautpaar (Johann Henrich Schäfer ⚭ Elisabeth Weber 1859-11-22), 1.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-006-06;AHS_KB013-008-01;Elternpaar = Brautpaar (Johann Joseph Schmülling ⚭ Maria Agnes Dortman 1855-02-13), 6.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-006-10;AHS_KB013-011-01;Elternpaar = Brautpaar (Franz Henrich Wigman ⚭ Anna Gertrud Baumeister 1856-07-22), 5.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-006-11;AHS_KB013-016-04;Elternpaar = Brautpaar (Johann Theodor Böcker ⚭ Gertrud Breukman 1859-08-09), 2.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-006-12;AHS_KB013-014-05;Elternpaar = Brautpaar (Ludwig Adolph Robert Schlüter ⚭ Anna Maria Elisabeth Ketteler 1858-04-27), 3.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-007-09;AHS_KB013-009-01;Elternpaar = Brautpaar (Henrich Dortman ⚭ Anna Maria Catharina Nethövel 1855-10-20), 6.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-008-01;AHS_KB013-017-02;Elternpaar = Brautpaar (Johann Engelbert Peters ⚭ Lisette Mengelkamp 1860-05-10), 1.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-008-06;AHS_KB013-010-05;Elternpaar = Brautpaar (Johann Henrich Bernard Schlüter ⚭ Maria Anna Westhoff 1856-06-14), 5.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-008-07;AHS_KB013-014-01;Elternpaar = Brautpaar (Johann Herman Althoff ⚭ Catharina Dorothea Stork 1858-02-09), 4.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-009-08;AHS_KB013-017-06;Elternpaar = Brautpaar (Ludwig Buhle ⚭ Anna Sybilla Schlüter 1860-10-16), 1.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-009-12;AHS_KB013-019-01;Elternpaar = Brautpaar (Johann Wilhelm Weber ⚭ Maria Catharina Hütting 1862-01-21), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-010-03;AHS_KB013-006-02;Elternpaar = Brautpaar (Wilhelm Henrich Schmülling ⚭ A. Maria Catharina Althoff 1853-08-27), 9.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-010-04;AHS_KB013-016-01;Elternpaar = Brautpaar (Johann Bernard Schulz ⚭ Anna Maria Francisca Begibing 1859-02-10), 3.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-011-01;AHS_KB013-013-01;Elternpaar = Brautpaar (Theodor Henrich Strohm ⚭ Maria Louise Wessels 1857-05-12), 5.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-011-04;AHS_KB013-006-03;Elternpaar = Brautpaar (Herman Althoff ⚭ Maria Elisabeth Otte gt. Kruse 1853-10-06), 9.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-011-07;AHS_KB013-019-02;Elternpaar = Brautpaar (Johann Henrich Bellendorff ⚭ Maria Catharina Francisca Wilming 1862-05-10), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-012-01;AHS_KB013-011-01;Elternpaar = Brautpaar (Franz Henrich Wigman ⚭ Anna Gertrud Baumeister 1856-07-22), 7.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-012-04;AHS_KB013-016-05;Elternpaar = Brautpaar (Johann Henrich Schäfer ⚭ Elisabeth Weber 1859-11-22), 3.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-012-06;AHS_KB013-013-03;Elternpaar = Brautpaar (Johann Christoph Dortman ⚭ Anna Maria Gertrud Schlüter 1857-07-07), 6.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-012-08;AHS_KB013-008-04;Elternpaar = Brautpaar (Johann Henrich Hölscher ⚭ Anna Maria Catharina Görtz gt. Nierhoff 1855-05-19), 8.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-012-10;AHS_KB013-008-07;Elternpaar = Brautpaar (Henrich Schneider ⚭ Anna Maria Gertrud Breuker 1855-08-21), 8.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-012-11;AHS_KB013-014-05;Elternpaar = Brautpaar (Ludwig Adolph Robert Schlüter ⚭ Anna Maria Elisabeth Ketteler 1858-04-27), 5.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-013-02;AHS_KB013-009-01;Elternpaar = Brautpaar (Henrich Dortman ⚭ Anna Maria Catharina Nethövel 1855-10-20), 8.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-014-01;AHS_KB013-010-03;Elternpaar = Brautpaar (Johann Bernard Fischer ⚭ Anna Gertrud Engelskamp 1856-01-31), 8.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-014-02;AHS_KB013-016-04;Elternpaar = Brautpaar (Johann Theodor Böcker ⚭ Gertrud Breukman 1859-08-09), 4.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-014-04;AHS_KB013-017-02;Elternpaar = Brautpaar (Johann Engelbert Peters ⚭ Lisette Mengelkamp 1860-05-10), 3.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-014-09;AHS_KB013-008-05;Elternpaar = Brautpaar (Johann Henrich Kuhlman ⚭ Anna Maria Thielemeier 1855-06-09), 8.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-015-06;AHS_KB013-020-05;Elternpaar = Brautpaar (Johann Wilhelm Schäfer ⚭ Maria Elisabeth Breukman 1863-11-03), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-015-11;AHS_KB013-016-05;Elternpaar = Brautpaar (Johann Henrich Schäfer ⚭ Elisabeth Weber 1859-11-22), 4.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-016-02;AHS_KB013-013-03;Elternpaar = Brautpaar (Johann Christoph Dortman ⚭ Anna Maria Gertrud Schlüter 1857-07-07), 7.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-016-03;AHS_KB013-012-01;Elternpaar = Brautpaar (Wilhelm Breukman ⚭ Ludovica Christina Deiterman 1856-11-18), 8.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-017-09;AHS_KB013-010-05;Elternpaar = Brautpaar (Johann Henrich Bernard Schlüter ⚭ Maria Anna Westhoff 1856-06-14), 8.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-017-11;AHS_KB013-021-05;Elternpaar = Brautpaar (Everhard Engbert ⚭ Angelina Wigman 1864-07-26), 0.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-018-09;AHS_KB013-016-04;Elternpaar = Brautpaar (Johann Theodor Böcker ⚭ Gertrud Breukman 1859-08-09), 6.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-018-12;AHS_KB013-023-03;Elternpaar = Brautpaar (Johann Henrich Weber ⚭ Maria Lahme 1865-07-01), 0.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-019-01;AHS_KB013-020-05;Elternpaar = Brautpaar (Johann Wilhelm Schäfer ⚭ Maria Elisabeth Breukman 1863-11-03), 2.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-019-02;AHS_KB013-013-01;Elternpaar = Brautpaar (Theodor Henrich Strohm ⚭ Maria Louise Wessels 1857-05-12), 8.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-019-03;AHS_KB013-010-03;Elternpaar = Brautpaar (Johann Bernard Fischer ⚭ Anna Gertrud Engelskamp 1856-01-31), 9.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-019-05;AHS_KB013-016-05;Elternpaar = Brautpaar (Johann Henrich Schäfer ⚭ Elisabeth Weber 1859-11-22), 6.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-019-06;AHS_KB013-023-07;Elternpaar = Brautpaar (Johann Heinrich Ebmeyer ⚭ Emilia Mengelkamp 1865-10-14), 0.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-020-01;AHS_KB013-018-01;Elternpaar = Brautpaar (Florenz Joseph Uphoff ⚭ Maria Elisabeth Wilhelmman 1860-11-29), 5.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-020-06;AHS_KB013-006-02;Elternpaar = Brautpaar (Wilhelm Henrich Schmülling ⚭ A. Maria Catharina Althoff 1853-08-27), 12.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-020-07;AHS_KB013-009-01;Elternpaar = Brautpaar (Henrich Dortman ⚭ Anna Maria Catharina Nethövel 1855-10-20), 10.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-020-08;AHS_KB013-008-07;Elternpaar = Brautpaar (Henrich Schneider ⚭ Anna Maria Gertrud Breuker 1855-08-21), 10.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-020-09;AHS_KB013-006-03;Elternpaar = Brautpaar (Herman Althoff ⚭ Maria Elisabeth Otte gt. Kruse 1853-10-06), 12.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-020-12;AHS_KB013-019-02;Elternpaar = Brautpaar (Johann Henrich Bellendorff ⚭ Maria Catharina Francisca Wilming 1862-05-10), 4.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-021-02;AHS_KB013-008-04;Elternpaar = Brautpaar (Johann Henrich Hölscher ⚭ Anna Maria Catharina Görtz gt. Nierhoff 1855-05-19), 11.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-021-07;AHS_KB013-021-05;Elternpaar = Brautpaar (Everhard Engbert ⚭ Angelina Wigman 1864-07-26), 2.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-021-08;AHS_KB013-022-04;Elternpaar = Brautpaar (Johann Wilhelm Winterberg ⚭ Maria Sophia Brune 1864-11-03), 1.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-021-12;AHS_KB013-017-02;Elternpaar = Brautpaar (Johann Engelbert Peters ⚭ Lisette Mengelkamp 1860-05-10), 6.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-021-13;AHS_KB013-012-01;Elternpaar = Brautpaar (Wilhelm Breukman ⚭ Ludovica Christina Deiterman 1856-11-18), 10.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-021-14;AHS_KB013-016-04;Elternpaar = Brautpaar (Johann Theodor Böcker ⚭ Gertrud Breukman 1859-08-09), 7.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-021-15;AHS_KB013-007-04;Elternpaar = Brautpaar (Wilhelm Schulz ⚭ Anna Maria Catharina Leifer 1854-11-21), 12.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-022-03;AHS_KB013-020-05;Elternpaar = Brautpaar (Johann Wilhelm Schäfer ⚭ Maria Elisabeth Breukman 1863-11-03), 3.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-022-04;AHS_KB013-014-05;Elternpaar = Brautpaar (Ludwig Adolph Robert Schlüter ⚭ Anna Maria Elisabeth Ketteler 1858-04-27), 8.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-023-07;AHS_KB013-013-03;Elternpaar = Brautpaar (Johann Christoph Dortman ⚭ Anna Maria Gertrud Schlüter 1857-07-07), 10.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-023-08;AHS_KB013-025-03;Elternpaar = Brautpaar (Johann Theodor Dortman ⚭ Sophia Josephina Gehrman 1866-04-10), 1.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-023-10;AHS_KB013-023-03;Elternpaar = Brautpaar (Johann Henrich Weber ⚭ Maria Lahme 1865-07-01), 2.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-024-02;AHS_KB013-024-02;Elternpaar = Brautpaar (Johann Henrich Schlüter ⚭ Anna Maria Bernardina Breukman 1865-10-31), 2.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-024-06;AHS_KB013-010-05;Elternpaar = Brautpaar (Johann Henrich Bernard Schlüter ⚭ Maria Anna Westhoff 1856-06-14), 11.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-025-02;AHS_KB013-026-03;Elternpaar = Brautpaar (Johann Franz Feldhaus ⚭ Elisabeth Rump 1867-06-25), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-025-07;AHS_KB013-006-02;Elternpaar = Brautpaar (Wilhelm Henrich Schmülling ⚭ A. Maria Catharina Althoff 1853-08-27), 14.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-025-09;AHS_KB013-027-01;Elternpaar = Brautpaar (Johann Bernard Scheman ⚭ Josepha Artman 1867-11-26), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-025-10;AHS_KB013-016-04;Elternpaar = Brautpaar (Johann Theodor Böcker ⚭ Gertrud Breukman 1859-08-09), 9.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-026-03;AHS_KB013-018-01;Elternpaar = Brautpaar (Florenz Joseph Uphoff ⚭ Maria Elisabeth Wilhelmman 1860-11-29), 8.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-026-04;AHS_KB013-028-07;Elternpaar = Brautpaar (Wilhelm Bastian ⚭ Maria Helena Feldhaus 1868-07-11), 0.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-026-05;AHS_KB013-022-05;Elternpaar = Brautpaar (Wilhelm Hamer? gt. Feldman ⚭ Clementine Theodora Schulte 1864-11-22), 4.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-027-01;AHS_KB013-009-01;Elternpaar = Brautpaar (Henrich Dortman ⚭ Anna Maria Catharina Nethövel 1855-10-20), 13.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-027-03;AHS_KB013-021-05;Elternpaar = Brautpaar (Everhard Engbert ⚭ Angelina Wigman 1864-07-26), 4.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-027-08;AHS_KB013-016-05;Elternpaar = Brautpaar (Johann Henrich Schäfer ⚭ Elisabeth Weber 1859-11-22), 9.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-027-13;AHS_KB013-008-05;Elternpaar = Brautpaar (Johann Henrich Kuhlman ⚭ Anna Maria Thielemeier 1855-06-09), 13.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-028-03;AHS_KB013-022-04;Elternpaar = Brautpaar (Johann Wilhelm Winterberg ⚭ Maria Sophia Brune 1864-11-03), 4.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-028-04;AHS_KB013-028-06;Elternpaar = Brautpaar (Christoph Wigman ⚭ Angelina Elisabeth Wilhelmman 1868-05-28), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-028-05;AHS_KB013-027-02;Elternpaar = Brautpaar (Wilhelm Möllman gt. Sill ⚭ Anna Maria Bernardina Breukman 1867-11-28), 1.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-028-10;AHS_KB013-030-01;Elternpaar = Brautpaar (Christoph Düllman ⚭ Elisabeth Winterberg Wittwe Weber 1869-01-12), 0.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-029-02;AHS_KB013-017-02;Elternpaar = Brautpaar (Johann Engelbert Peters ⚭ Lisette Mengelkamp 1860-05-10), 9.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-030-01;AHS_KB013-019-02;Elternpaar = Brautpaar (Johann Henrich Bellendorff ⚭ Maria Catharina Francisca Wilming 1862-05-10), 7.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-030-03;AHS_KB013-013-03;Elternpaar = Brautpaar (Johann Christoph Dortman ⚭ Anna Maria Gertrud Schlüter 1857-07-07), 12.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-030-04;AHS_KB013-023-03;Elternpaar = Brautpaar (Johann Henrich Weber ⚭ Maria Lahme 1865-07-01), 4.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-030-05;AHS_KB013-026-03;Elternpaar = Brautpaar (Johann Franz Feldhaus ⚭ Elisabeth Rump 1867-06-25), 2.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-030-10;AHS_KB013-010-05;Elternpaar = Brautpaar (Johann Henrich Bernard Schlüter ⚭ Maria Anna Westhoff 1856-06-14), 13.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-030-11;AHS_KB013-028-06;Elternpaar = Brautpaar (Christoph Wigman ⚭ Angelina Elisabeth Wilhelmman 1868-05-28), 2.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-031-02;AHS_KB013-024-02;Elternpaar = Brautpaar (Johann Henrich Schlüter ⚭ Anna Maria Bernardina Breukman 1865-10-31), 4.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-031-08;AHS_KB013-008-04;Elternpaar = Brautpaar (Johann Henrich Hölscher ⚭ Anna Maria Catharina Görtz gt. Nierhoff 1855-05-19), 15.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-031-09;AHS_KB013-030-02;Elternpaar = Brautpaar (Franz Greve ⚭ Maria Catharina Josephina Asbeck 1869-01-30), 1.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-031-13;AHS_KB013-027-02;Elternpaar = Brautpaar (Wilhelm Möllman gt. Sill ⚭ Anna Maria Bernardina Breukman 1867-11-28), 3.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-031-14;AHS_KB013-028-07;Elternpaar = Brautpaar (Wilhelm Bastian ⚭ Maria Helena Feldhaus 1868-07-11), 2.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-032-02;AHS_KB013-030-03;Elternpaar = Brautpaar (Lambert van Dijk ⚭ Adelheid Bote 1869-06-08), 1.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-032-04;AHS_KB013-027-01;Elternpaar = Brautpaar (Johann Bernard Scheman ⚭ Josepha Artman 1867-11-26), 3.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-032-06;AHS_KB013-009-01;Elternpaar = Brautpaar (Henrich Dortman ⚭ Anna Maria Catharina Nethövel 1855-10-20), 15.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-032-09;AHS_KB013-021-05;Elternpaar = Brautpaar (Everhard Engbert ⚭ Angelina Wigman 1864-07-26), 6.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-032-10;AHS_KB013-026-03;Elternpaar = Brautpaar (Johann Franz Feldhaus ⚭ Elisabeth Rump 1867-06-25), 3.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-033-03;AHS_KB013-013-03;Elternpaar = Brautpaar (Johann Christoph Dortman ⚭ Anna Maria Gertrud Schlüter 1857-07-07), 13.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-033-06;AHS_KB013-019-02;Elternpaar = Brautpaar (Johann Henrich Bellendorff ⚭ Maria Catharina Francisca Wilming 1862-05-10), 9.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-033-08;AHS_KB013-025-03;Elternpaar = Brautpaar (Johann Theodor Dortman ⚭ Sophia Josephina Gehrman 1866-04-10), 5.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-034-05;AHS_KB013-016-04;Elternpaar = Brautpaar (Johann Theodor Böcker ⚭ Gertrud Breukman 1859-08-09), 12.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-034-06;AHS_KB013-032-03;Elternpaar = Brautpaar (Johann Christoph Niehues gt. Kürth? ⚭ Maria Wilhelmina Bomholt 1871-06-20), 0.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-035-02;AHS_KB013-028-06;Elternpaar = Brautpaar (Christoph Wigman ⚭ Angelina Elisabeth Wilhelmman 1868-05-28), 3.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-035-07;AHS_KB013-032-01;Elternpaar = Brautpaar (Joseph Claus ⚭ Carolina Breukman 1871-04-25), 1.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-035-10;AHS_KB013-026-05;Elternpaar = Brautpaar (Johann Henrich Beerenbrock gt. Molenberg ⚭ Maria Francisca Hentrup gt. Bierman 1867-10-19), 4.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-036-01;AHS_KB013-022-04;Elternpaar = Brautpaar (Johann Wilhelm Winterberg ⚭ Maria Sophia Brune 1864-11-03), 7.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-036-04;AHS_KB013-027-02;Elternpaar = Brautpaar (Wilhelm Möllman gt. Sill ⚭ Anna Maria Bernardina Breukman 1867-11-28), 4.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-036-07;AHS_KB013-016-05;Elternpaar = Brautpaar (Johann Henrich Schäfer ⚭ Elisabeth Weber 1859-11-22), 12.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-036-08;AHS_KB013-023-03;Elternpaar = Brautpaar (Johann Henrich Weber ⚭ Maria Lahme 1865-07-01), 7.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-036-10;AHS_KB013-018-01;Elternpaar = Brautpaar (Florenz Joseph Uphoff ⚭ Maria Elisabeth Wilhelmman 1860-11-29), 11.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-037-01;AHS_KB013-030-02;Elternpaar = Brautpaar (Franz Greve ⚭ Maria Catharina Josephina Asbeck 1869-01-30), 3.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-037-02;AHS_KB013-013-03;Elternpaar = Brautpaar (Johann Christoph Dortman ⚭ Anna Maria Gertrud Schlüter 1857-07-07), 15.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-037-03;AHS_KB013-033-01;Elternpaar = Brautpaar (Friedrich Wilhelm Weber ⚭ Anna Maria Sondling? gt. Hötting 1871-11-21), 1.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-037-06;AHS_KB013-026-03;Elternpaar = Brautpaar (Johann Franz Feldhaus ⚭ Elisabeth Rump 1867-06-25), 5.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-037-07;AHS_KB013-028-07;Elternpaar = Brautpaar (Wilhelm Bastian ⚭ Maria Helena Feldhaus 1868-07-11), 4.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-037-09;AHS_KB013-009-01;Elternpaar = Brautpaar (Henrich Dortman ⚭ Anna Maria Catharina Nethövel 1855-10-20), 17.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-038-01;AHS_KB013-024-02;Elternpaar = Brautpaar (Johann Henrich Schlüter ⚭ Anna Maria Bernardina Breukman 1865-10-31), 7.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-038-04;AHS_KB013-025-03;Elternpaar = Brautpaar (Johann Theodor Dortman ⚭ Sophia Josephina Gehrman 1866-04-10), 7.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-038-05;AHS_KB013-012-01;Elternpaar = Brautpaar (Wilhelm Breukman ⚭ Ludovica Christina Deiterman 1856-11-18), 16.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-038-06;AHS_KB013-032-03;Elternpaar = Brautpaar (Johann Christoph Niehues gt. Kürth? ⚭ Maria Wilhelmina Bomholt 1871-06-20), 1.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-038-07;AHS_KB013-016-02;Elternpaar = Brautpaar (Johann Wilhelm Maas ⚭ Gertrud Grashuerman gt. Gertzjürgen 1859-02-17), 14.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-038-13;AHS_KB013-006-02;Elternpaar = Brautpaar (Wilhelm Henrich Schmülling ⚭ A. Maria Catharina Althoff 1853-08-27), 20.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-038-14;AHS_KB013-021-05;Elternpaar = Brautpaar (Everhard Engbert ⚭ Angelina Wigman 1864-07-26), 9.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-039-01;AHS_KB013-027-01;Elternpaar = Brautpaar (Johann Bernard Scheman ⚭ Josepha Artman 1867-11-26), 6.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-039-02;AHS_KB013-017-02;Elternpaar = Brautpaar (Johann Engelbert Peters ⚭ Lisette Mengelkamp 1860-05-10), 13.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-039-03;AHS_KB013-034-05;Elternpaar = Brautpaar (Henrich Joseph Beckman ⚭ Maria Elisabeth Hölscher 1872-10-29), 1.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-039-04;AHS_KB013-016-04;Elternpaar = Brautpaar (Johann Theodor Böcker ⚭ Gertrud Breukman 1859-08-09), 14.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-039-10;AHS_KB013-028-06;Elternpaar = Brautpaar (Christoph Wigman ⚭ Angelina Elisabeth Wilhelmman 1868-05-28), 5.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-040-01;AHS_KB013-033-01;Elternpaar = Brautpaar (Friedrich Wilhelm Weber ⚭ Anna Maria Sondling? gt. Hötting 1871-11-21), 2.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-040-07;AHS_KB013-027-02;Elternpaar = Brautpaar (Wilhelm Möllman gt. Sill ⚭ Anna Maria Bernardina Breukman 1867-11-28), 6.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-041-04;AHS_KB013-017-05;Elternpaar = Brautpaar (Johann Bernard Schlüter ⚭ Maria Gertrud Scheman 1860-10-09), 14.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-042-01;AHS_KB013-032-03;Elternpaar = Brautpaar (Johann Christoph Niehues gt. Kürth? ⚭ Maria Wilhelmina Bomholt 1871-06-20), 3.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-042-02;AHS_KB013-034-05;Elternpaar = Brautpaar (Henrich Joseph Beckman ⚭ Maria Elisabeth Hölscher 1872-10-29), 2.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-042-05;AHS_KB013-036-02;Elternpaar = Brautpaar (Theodor Christoph Böcker ⚭ Maria Catharina Beerman 1874-05-21), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-042-07;AHS_KB013-036-01;Elternpaar = Brautpaar (Theodor Heinrich Schumacher ⚭ Angelina Friderica Weber 1874-01-24), 1.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-042-09;AHS_KB013-010-05;Elternpaar = Brautpaar (Johann Henrich Bernard Schlüter ⚭ Maria Anna Westhoff 1856-06-14), 18.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-043-01;AHS_KB013-023-03;Elternpaar = Brautpaar (Johann Henrich Weber ⚭ Maria Lahme 1865-07-01), 9.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-043-06;AHS_KB013-026-05;Elternpaar = Brautpaar (Johann Henrich Beerenbrock gt. Molenberg ⚭ Maria Francisca Hentrup gt. Bierman 1867-10-19), 7.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-044-01;AHS_KB013-025-03;Elternpaar = Brautpaar (Johann Theodor Dortman ⚭ Sophia Josephina Gehrman 1866-04-10), 9.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-044-03;AHS_KB013-016-05;Elternpaar = Brautpaar (Johann Henrich Schäfer ⚭ Elisabeth Weber 1859-11-22), 15.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-044-04;AHS_KB013-024-02;Elternpaar = Brautpaar (Johann Henrich Schlüter ⚭ Anna Maria Bernardina Breukman 1865-10-31), 9.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-044-05;AHS_KB013-026-03;Elternpaar = Brautpaar (Johann Franz Feldhaus ⚭ Elisabeth Rump 1867-06-25), 8.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-044-07;AHS_KB013-030-02;Elternpaar = Brautpaar (Franz Greve ⚭ Maria Catharina Josephina Asbeck 1869-01-30), 6.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-045-01;AHS_KB013-021-05;Elternpaar = Brautpaar (Everhard Engbert ⚭ Angelina Wigman 1864-07-26), 11.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-045-02;AHS_KB013-032-03;Elternpaar = Brautpaar (Johann Christoph Niehues gt. Kürth? ⚭ Maria Wilhelmina Bomholt 1871-06-20), 4.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-045-04;AHS_KB013-037-04;Elternpaar = Brautpaar (Franz August Bomholt ⚭ Anna Maria Limberg 1875-06-26), 0.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-045-06;AHS_KB013-028-06;Elternpaar = Brautpaar (Christoph Wigman ⚭ Angelina Elisabeth Wilhelmman 1868-05-28), 7.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-045-08;AHS_KB013-033-01;Elternpaar = Brautpaar (Friedrich Wilhelm Weber ⚭ Anna Maria Sondling? gt. Hötting 1871-11-21), 4.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-045-10;AHS_KB013-027-01;Elternpaar = Brautpaar (Johann Bernard Scheman ⚭ Josepha Artman 1867-11-26), 8.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-046-01;AHS_KB013-016-04;Elternpaar = Brautpaar (Johann Theodor Böcker ⚭ Gertrud Breukman 1859-08-09), 16.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-046-04;AHS_KB013-039-03;Elternpaar = Brautpaar (Wilhelm Breukman ⚭ Lisette Angelina Finke 1876-05-03), 0.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-046-07;AHS_KB013-036-02;Elternpaar = Brautpaar (Theodor Christoph Böcker ⚭ Maria Catharina Beerman 1874-05-21), 2.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-047-10;AHS_KB013-034-05;Elternpaar = Brautpaar (Henrich Joseph Beckman ⚭ Maria Elisabeth Hölscher 1872-10-29), 4.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-048-02;AHS_KB013-038-03;Elternpaar = Brautpaar (Johann Bernard Hölscher ⚭ Louise Auguste Niewöhner 1875-11-23), 1.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-048-09;AHS_KB013-009-01;Elternpaar = Brautpaar (Henrich Dortman ⚭ Anna Maria Catharina Nethövel 1855-10-20), 21.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-049-09;AHS_KB013-025-03;Elternpaar = Brautpaar (Johann Theodor Dortman ⚭ Sophia Josephina Gehrman 1866-04-10), 11.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-050-01;AHS_KB013-025-03;Elternpaar = Brautpaar (Johann Theodor Dortman ⚭ Sophia Josephina Gehrman 1866-04-10), 11.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-050-02;AHS_KB013-035-03;Elternpaar = Brautpaar (Herman Carl Joseph Wiegman ⚭ Anna Maria Elisabeth Baukman 1873-10-21), 3.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-050-04;AHS_KB013-037-04;Elternpaar = Brautpaar (Franz August Bomholt ⚭ Anna Maria Limberg 1875-06-26), 2.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-050-10;AHS_KB013-028-06;Elternpaar = Brautpaar (Christoph Wigman ⚭ Angelina Elisabeth Wilhelmman 1868-05-28), 9.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-052-04;AHS_KB013-041-01;Elternpaar = Brautpaar (Johann Franz Beerenbrock gt. Moelenberg ⚭ Johanna Christina Pricking 1877-04-10), 0.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-053-04;AHS_KB013-039-05;Elternpaar = Brautpaar (Theodor Bellendorff ⚭ Anna Maria Schneider 1876-07-04), 1.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-053-05;AHS_KB013-016-05;Elternpaar = Brautpaar (Johann Henrich Schäfer ⚭ Elisabeth Weber 1859-11-22), 18.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-053-06;AHS_KB013-016-05;Elternpaar = Brautpaar (Johann Henrich Schäfer ⚭ Elisabeth Weber 1859-11-22), 18.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-054-03;AHS_KB013-027-01;Elternpaar = Brautpaar (Johann Bernard Scheman ⚭ Josepha Artman 1867-11-26), 10.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-055-04;AHS_KB013-034-06;Elternpaar = Brautpaar (Johann Wilhelm Schürman ⚭ Theresia Bomholt 1872-11-26), 5.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-055-05;AHS_KB013-035-03;Elternpaar = Brautpaar (Herman Carl Joseph Wiegman ⚭ Anna Maria Elisabeth Baukman 1873-10-21), 4.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-056-05;AHS_KB013-016-04;Elternpaar = Brautpaar (Johann Theodor Böcker ⚭ Gertrud Breukman 1859-08-09), 19.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-057-07;AHS_KB013-023-03;Elternpaar = Brautpaar (Johann Henrich Weber ⚭ Maria Lahme 1865-07-01), 13.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-058-05;AHS_KB013-026-02;Elternpaar = Brautpaar (Joseph Weber ⚭ Elisabeth Paschen 1867-03-02), 12.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-058-06;AHS_KB013-041-03;Elternpaar = Brautpaar (Johann Bernard Hans ⚭ Anna Maria Beckman 1877-05-15), 2.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-058-10;AHS_KB013-028-06;Elternpaar = Brautpaar (Christoph Wigman ⚭ Angelina Elisabeth Wilhelmman 1868-05-28), 11.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-059-03;AHS_KB013-039-05;Elternpaar = Brautpaar (Theodor Bellendorff ⚭ Anna Maria Schneider 1876-07-04), 3.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-059-02;AHS_KB013-043-04;Elternpaar = Brautpaar (Heinrich Friehoff ⚭ Maria Luisa Ida Bomholt 1879-07-01), 0.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-059-04;AHS_KB013-034-05;Elternpaar = Brautpaar (Henrich Joseph Beckman ⚭ Maria Elisabeth Hölscher 1872-10-29), 6.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-060-06;AHS_KB013-035-03;Elternpaar = Brautpaar (Herman Carl Joseph Wiegman ⚭ Anna Maria Elisabeth Baukman 1873-10-21), 6.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-061-05;AHS_KB013-017-03;Elternpaar = Brautpaar (Peter Joseph Götz gt. Nierhoff ⚭ Anna Maria Lisette Sill 1860-06-19), 19.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-062-01;AHS_KB013-034-06;Elternpaar = Brautpaar (Johann Wilhelm Schürman ⚭ Theresia Bomholt 1872-11-26), 7.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-062-02;AHS_KB013-033-01;Elternpaar = Brautpaar (Friedrich Wilhelm Weber ⚭ Anna Maria Sondling? gt. Hötting 1871-11-21), 8.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-064-06;AHS_KB013-024-02;Elternpaar = Brautpaar (Johann Henrich Schlüter ⚭ Anna Maria Bernardina Breukman 1865-10-31), 15.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-065-03;AHS_KB013-028-06;Elternpaar = Brautpaar (Christoph Wigman ⚭ Angelina Elisabeth Wilhelmman 1868-05-28), 12.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-065-07;AHS_KB013-039-05;Elternpaar = Brautpaar (Theodor Bellendorff ⚭ Anna Maria Schneider 1876-07-04), 5.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-065-08;AHS_KB013-034-06;Elternpaar = Brautpaar (Johann Wilhelm Schürman ⚭ Theresia Bomholt 1872-11-26), 8.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-065-10;AHS_KB019-003-03;Elternpaar = Brautpaar (Johann Ludwig Gottfried Weber ⚭ Maria Elisabeth Lammerkamp 1880-10-06), 1.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-066-02;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 0.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-067-01;AHS_KB013-035-03;Elternpaar = Brautpaar (Herman Carl Joseph Wiegman ⚭ Anna Maria Elisabeth Baukman 1873-10-21), 8.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-067-04;AHS_KB013-042-01;Elternpaar = Brautpaar (Bernard Weber ⚭ Maria Gertrud Rüping 1877-11-05), 4.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-067-08;AHS_KB013-042-04;Elternpaar = Brautpaar (Theodor Spörkel ⚭ Anna Maria Schrage 1878-08-13), 3.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-067-09;AHS_KB019-004-03;Elternpaar = Brautpaar (Johann Stephan Feldhaus ⚭ Helene Dortmann 1881-02-26), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-067-10;AHS_KB019-005-02;Elternpaar = Brautpaar (Franz Wilhelm Schlüter ⚭ Maria Elisabeth Püet 1881-05-03), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-067-11;AHS_KB013-041-03;Elternpaar = Brautpaar (Johann Bernard Hans ⚭ Anna Maria Beckman 1877-05-15), 4.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-067-14;AHS_KB013-043-07;Elternpaar = Brautpaar (Wilhelm Stücke ⚭ Christina Franziska Beckmann 1879-10-18), 2.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-068-07;AHS_KB019-004-01;Elternpaar = Brautpaar (Johann Joseph Sonntag ⚭ Maria Henrike Drüing Wittwe Rüping 1881-01-22), 1.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-069-01;AHS_KB013-034-05;Elternpaar = Brautpaar (Henrich Joseph Beckman ⚭ Maria Elisabeth Hölscher 1872-10-29), 10.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-069-07;AHS_KB013-035-03;Elternpaar = Brautpaar (Herman Carl Joseph Wiegman ⚭ Anna Maria Elisabeth Baukman 1873-10-21), 9.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-069-08;AHS_KB013-041-01;Elternpaar = Brautpaar (Johann Franz Beerenbrock gt. Moelenberg ⚭ Johanna Christina Pricking 1877-04-10), 5.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-069-11;AHS_KB019-006-03;Elternpaar = Brautpaar (August Heinrich Hans ⚭ Maria Theresia Schneider 1882-06-06), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-069-13;AHS_KB013-038-03;Elternpaar = Brautpaar (Johann Bernard Hölscher ⚭ Louise Auguste Niewöhner 1875-11-23), 7.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-070-01;AHS_KB019-007-01;Elternpaar = Brautpaar (Bernard Louis Eduard Wiegmann ⚭ Franciska Hans 1882-09-26), 0.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-070-06;AHS_KB019-005-02;Elternpaar = Brautpaar (Franz Wilhelm Schlüter ⚭ Maria Elisabeth Püet 1881-05-03), 2.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-070-07;AHS_KB013-039-05;Elternpaar = Brautpaar (Theodor Bellendorff ⚭ Anna Maria Schneider 1876-07-04), 7.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-070-08;AHS_KB013-035-01;Elternpaar = Brautpaar (Friedrich Welphoff gt. Gärt? ⚭ Anna Maria Wilhelmina Thier gt. Bussendahl? 1873-04-29), 10.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-071-01;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 2.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-071-07;AHS_KB019-007-02;Elternpaar = Brautpaar (Hermann Schötteldreier ⚭ Gertrud Vennemann 1882-10-17), 1.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-071-08;AHS_KB019-004-03;Elternpaar = Brautpaar (Johann Stephan Feldhaus ⚭ Helene Dortmann 1881-02-26), 3.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-072-03;AHS_KB019-010-03;Elternpaar = Brautpaar (Johann Hermann Hölter ⚭ Gertrud Stoffer 1884-07-22), 0.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-072-09;AHS_KB019-011-01;Elternpaar = Brautpaar (Franz Althoff ⚭ Mar. Cath. Engelke 1885-01-13), 0.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-072-10;AHS_KB019-006-03;Elternpaar = Brautpaar (August Heinrich Hans ⚭ Maria Theresia Schneider 1882-06-06), 2.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-072-11;AHS_KB019-004-01;Elternpaar = Brautpaar (Johann Joseph Sonntag ⚭ Maria Henrike Drüing Wittwe Rüping 1881-01-22), 4.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-072-12;AHS_KB013-036-01;Elternpaar = Brautpaar (Theodor Heinrich Schumacher ⚭ Angelina Friderica Weber 1874-01-24), 11.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-073-02;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 3.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-073-04;AHS_KB013-041-03;Elternpaar = Brautpaar (Johann Bernard Hans ⚭ Anna Maria Beckman 1877-05-15), 7.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-073-10;AHS_KB019-010-04;Elternpaar = Brautpaar (Anton Wilhelmann ⚭ An. Mar. Schneider 1884-11-11), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-073-12;AHS_KB019-005-02;Elternpaar = Brautpaar (Franz Wilhelm Schlüter ⚭ Maria Elisabeth Püet 1881-05-03), 4.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-074-06;AHS_KB013-043-07;Elternpaar = Brautpaar (Wilhelm Stücke ⚭ Christina Franziska Beckmann 1879-10-18), 6.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-074-08;AHS_KB013-041-01;Elternpaar = Brautpaar (Johann Franz Beerenbrock gt. Moelenberg ⚭ Johanna Christina Pricking 1877-04-10), 8.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-074-07;AHS_KB013-039-05;Elternpaar = Brautpaar (Theodor Bellendorff ⚭ Anna Maria Schneider 1876-07-04), 9.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-074-09;AHS_KB019-011-04;Elternpaar = Brautpaar (Bernard Beerenbrock ⚭ Caecilia Meer 1885-02-14), 1.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-074-10;AHS_KB019-011-08;Elternpaar = Brautpaar (Bernard Fischer ⚭ Wilhelmine Prenger 1885-05-21), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-074-12;AHS_KB019-011-07;Elternpaar = Brautpaar (Franz Rüping ⚭ Maria Rehr 1885-05-16), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-074-14;AHS_KB019-011-02;Elternpaar = Brautpaar (Joseph Weber ⚭ Agnes Beerenbroik 1885-02-07), 1.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-074-17;AHS_KB019-011-10;Elternpaar = Brautpaar (Joseph Friederich Schmülling ⚭ Maria Mußenbrock 1885-07-25), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-075-01;AHS_KB019-004-03;Elternpaar = Brautpaar (Johann Stephan Feldhaus ⚭ Helene Dortmann 1881-02-26), 5.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-075-07;AHS_KB019-011-01;Elternpaar = Brautpaar (Franz Althoff ⚭ Mar. Cath. Engelke 1885-01-13), 1.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-075-09;AHS_KB013-036-01;Elternpaar = Brautpaar (Theodor Heinrich Schumacher ⚭ Angelina Friderica Weber 1874-01-24), 12.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-075-13;AHS_KB019-005-02;Elternpaar = Brautpaar (Franz Wilhelm Schlüter ⚭ Maria Elisabeth Püet 1881-05-03), 5.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-076-01;AHS_KB013-041-01;Elternpaar = Brautpaar (Johann Franz Beerenbrock gt. Moelenberg ⚭ Johanna Christina Pricking 1877-04-10), 9.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-076-03;AHS_KB019-012-04;Elternpaar = Brautpaar (Johann Ritter ⚭ Maria Seidel 1886-05-25), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-076-04;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 5.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-076-10;AHS_KB019-004-01;Elternpaar = Brautpaar (Johann Joseph Sonntag ⚭ Maria Henrike Drüing Wittwe Rüping 1881-01-22), 6.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-076-13;AHS_KB019-006-03;Elternpaar = Brautpaar (August Heinrich Hans ⚭ Maria Theresia Schneider 1882-06-06), 5.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-077-07;AHS_KB019-011-03;Elternpaar = Brautpaar (Heinrich Joemann ⚭ Margaretha Diekmeier 1885-02-14), 2.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-077-10;AHS_KB019-011-05;Elternpaar = Brautpaar (Hermann Dortmann ⚭ Antoinette Bültmann 1885-04-14), 2.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-077-12;AHS_KB019-012-05;Elternpaar = Brautpaar (Anton Schröer ⚭ Antonia Weber 1887-02-17), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-077-13;AHS_KB013-043-07;Elternpaar = Brautpaar (Wilhelm Stücke ⚭ Christina Franziska Beckmann 1879-10-18), 8.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-078-01;AHS_KB013-034-05;Elternpaar = Brautpaar (Henrich Joseph Beckman ⚭ Maria Elisabeth Hölscher 1872-10-29), 15.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-078-08;AHS_KB013-041-03;Elternpaar = Brautpaar (Johann Bernard Hans ⚭ Anna Maria Beckman 1877-05-15), 11.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-079-01;AHS_KB019-004-03;Elternpaar = Brautpaar (Johann Stephan Feldhaus ⚭ Helene Dortmann 1881-02-26), 7.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-079-06;AHS_KB019-011-02;Elternpaar = Brautpaar (Joseph Weber ⚭ Agnes Beerenbroik 1885-02-07), 3.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-079-11;AHS_KB019-012-04;Elternpaar = Brautpaar (Johann Ritter ⚭ Maria Seidel 1886-05-25), 2.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-079-14;AHS_KB019-011-07;Elternpaar = Brautpaar (Franz Rüping ⚭ Maria Rehr 1885-05-16), 4.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-080-02;AHS_KB019-012-05;Elternpaar = Brautpaar (Anton Schröer ⚭ Antonia Weber 1887-02-17), 2.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-080-04;AHS_KB019-013-02;Elternpaar = Brautpaar (Johann Wilh. Schneider ⚭ Antonia Bohle 1889-02-12), 0.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-080-05;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 8.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-080-06;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 8.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-080-07;AHS_KB013-041-01;Elternpaar = Brautpaar (Johann Franz Beerenbrock gt. Moelenberg ⚭ Johanna Christina Pricking 1877-04-10), 12.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-080-08;AHS_KB019-005-02;Elternpaar = Brautpaar (Franz Wilhelm Schlüter ⚭ Maria Elisabeth Püet 1881-05-03), 8.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-080-10;AHS_KB019-006-03;Elternpaar = Brautpaar (August Heinrich Hans ⚭ Maria Theresia Schneider 1882-06-06), 7.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-080-15;AHS_KB019-011-03;Elternpaar = Brautpaar (Heinrich Joemann ⚭ Margaretha Diekmeier 1885-02-14), 4.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-081-04;AHS_KB019-004-01;Elternpaar = Brautpaar (Johann Joseph Sonntag ⚭ Maria Henrike Drüing Wittwe Rüping 1881-01-22), 9.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-081-06;AHS_KB019-012-07;Elternpaar = Brautpaar (Johann Schäfer gnt. Timpler ⚭ Elis. Schulte gnt. Brost 1887-06-07), 2.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-081-08;AHS_KB013-039-05;Elternpaar = Brautpaar (Theodor Bellendorff ⚭ Anna Maria Schneider 1876-07-04), 13.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-081-09;AHS_KB019-013-01;Elternpaar = Brautpaar (Wilhelm Berenbrock ⚭ Theresia Henning 1888-04-21), 1.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-082-03;AHS_KB013-043-07;Elternpaar = Brautpaar (Wilhelm Stücke ⚭ Christina Franziska Beckmann 1879-10-18), 10.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-082-04;AHS_KB019-011-05;Elternpaar = Brautpaar (Hermann Dortmann ⚭ Antoinette Bültmann 1885-04-14), 5.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-082-05;AHS_KB019-013-05;Elternpaar = Brautpaar (Christian Bomholt ⚭ Mar. Louise Vieth 1889-08-20), 0.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-082-08;AHS_KB019-013-03;Elternpaar = Brautpaar (Louis Bohle ⚭ Alwine Rehr 1889-05-14), 1.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-082-12;AHS_KB019-010-04;Elternpaar = Brautpaar (Anton Wilhelmann ⚭ An. Mar. Schneider 1884-11-11), 5.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-082-13;AHS_KB019-013-04;Elternpaar = Brautpaar (Franz Heinr. Beerenbrock ⚭ Elisabeth Bertels 1889-08-03), 1.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-082-16;AHS_KB019-014-02;Elternpaar = Brautpaar (Heinrich Schmülling ⚭ Franzisca König 1890-04-17), 0.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-083-04;AHS_KB019-013-07;Elternpaar = Brautpaar (Wilhelm Meer ⚭ Anna Cath. Sonntag 1889-10-29), 1.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-083-06;AHS_KB019-011-04;Elternpaar = Brautpaar (Bernard Beerenbrock ⚭ Caecilia Meer 1885-02-14), 5.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-083-07;AHS_KB019-004-03;Elternpaar = Brautpaar (Johann Stephan Feldhaus ⚭ Helene Dortmann 1881-02-26), 9.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-083-09;AHS_KB019-013-05;Elternpaar = Brautpaar (Christian Bomholt ⚭ Mar. Louise Vieth 1889-08-20), 1.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-083-10;AHS_KB019-012-07;Elternpaar = Brautpaar (Johann Schäfer gnt. Timpler ⚭ Elis. Schulte gnt. Brost 1887-06-07), 3.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-083-11;AHS_KB019-014-01;Elternpaar = Brautpaar (Theodor Farwick ⚭ Maria Weber 1890-04-15), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-083-13;AHS_KB019-011-01;Elternpaar = Brautpaar (Franz Althoff ⚭ Mar. Cath. Engelke 1885-01-13), 6.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-084-03;AHS_KB019-014-03;Elternpaar = Brautpaar (Wilhelm Breuckmann ⚭ Johanna Vieth 1890-07-22), 0.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-084-05;AHS_KB019-013-02;Elternpaar = Brautpaar (Johann Wilh. Schneider ⚭ Antonia Bohle 1889-02-12), 2.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-084-07;AHS_KB019-011-10;Elternpaar = Brautpaar (Joseph Friederich Schmülling ⚭ Maria Mußenbrock 1885-07-25), 6.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-084-09;AHS_KB019-011-02;Elternpaar = Brautpaar (Joseph Weber ⚭ Agnes Beerenbroik 1885-02-07), 6.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-084-10;AHS_KB019-005-02;Elternpaar = Brautpaar (Franz Wilhelm Schlüter ⚭ Maria Elisabeth Püet 1881-05-03), 10.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-084-12;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 10.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-084-15;AHS_KB019-011-05;Elternpaar = Brautpaar (Hermann Dortmann ⚭ Antoinette Bültmann 1885-04-14), 6.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-085-04;AHS_KB013-038-03;Elternpaar = Brautpaar (Johann Bernard Hölscher ⚭ Louise Auguste Niewöhner 1875-11-23), 16.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-085-06;AHS_KB019-012-05;Elternpaar = Brautpaar (Anton Schröer ⚭ Antonia Weber 1887-02-17), 4.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-085-09;AHS_KB019-014-06;Elternpaar = Brautpaar (Wilhelm Berenbrock ⚭ Maria Böcker 1891-04-16), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-085-10;AHS_KB019-012-04;Elternpaar = Brautpaar (Johann Ritter ⚭ Maria Seidel 1886-05-25), 5.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-085-12;AHS_KB013-043-07;Elternpaar = Brautpaar (Wilhelm Stücke ⚭ Christina Franziska Beckmann 1879-10-18), 12.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-085-13;AHS_KB019-014-07;Elternpaar = Brautpaar (Johann Rehr ⚭ Mar. Kornmüller gnt. Wiermuth 1891-05-09), 1.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-085-15;AHS_KB019-012-07;Elternpaar = Brautpaar (Johann Schäfer gnt. Timpler ⚭ Elis. Schulte gnt. Brost 1887-06-07), 4.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-085-16;AHS_KB019-013-04;Elternpaar = Brautpaar (Franz Heinr. Beerenbrock ⚭ Elisabeth Bertels 1889-08-03), 2.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-086-01;AHS_KB019-013-07;Elternpaar = Brautpaar (Wilhelm Meer ⚭ Anna Cath. Sonntag 1889-10-29), 2.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-086-02;AHS_KB019-013-02;Elternpaar = Brautpaar (Johann Wilh. Schneider ⚭ Antonia Bohle 1889-02-12), 3.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-086-04;AHS_KB019-013-05;Elternpaar = Brautpaar (Christian Bomholt ⚭ Mar. Louise Vieth 1889-08-20), 2.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-086-10;AHS_KB019-014-01;Elternpaar = Brautpaar (Theodor Farwick ⚭ Maria Weber 1890-04-15), 2.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-086-13;AHS_KB019-014-03;Elternpaar = Brautpaar (Wilhelm Breuckmann ⚭ Johanna Vieth 1890-07-22), 2.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-086-15;AHS_KB019-004-03;Elternpaar = Brautpaar (Johann Stephan Feldhaus ⚭ Helene Dortmann 1881-02-26), 11.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-086-16;AHS_KB019-004-03;Elternpaar = Brautpaar (Johann Stephan Feldhaus ⚭ Helene Dortmann 1881-02-26), 11.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-087-01;AHS_KB019-014-05;Elternpaar = Brautpaar (Heinrich Möller ⚭ Franzisca Drüing 1891-04-07), 1.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-087-04;AHS_KB019-014-06;Elternpaar = Brautpaar (Wilhelm Berenbrock ⚭ Maria Böcker 1891-04-16), 1.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-087-05;AHS_KB019-011-07;Elternpaar = Brautpaar (Franz Rüping ⚭ Maria Rehr 1885-05-16), 7.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-087-06;AHS_KB013-041-03;Elternpaar = Brautpaar (Johann Bernard Hans ⚭ Anna Maria Beckman 1877-05-15), 15.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-087-08;AHS_KB019-014-09;Elternpaar = Brautpaar (Heinrich Mutz ⚭ Josefina Gerling 1892-08-24), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-087-11;AHS_KB013-041-01;Elternpaar = Brautpaar (Johann Franz Beerenbrock gt. Moelenberg ⚭ Johanna Christina Pricking 1877-04-10), 16.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-087-13;AHS_KB019-015-02;Elternpaar = Brautpaar (Wilhelm Bilke ⚭ Louise Born 1893-05-13), 0.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-087-15;AHS_KB019-014-02;Elternpaar = Brautpaar (Heinrich Schmülling ⚭ Franzisca König 1890-04-17), 3.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-087-17;AHS_KB019-014-10;Elternpaar = Brautpaar (Heinrich Bohle ⚭ Maria Feldhaus 1892-11-03), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-088-01;AHS_KB019-013-05;Elternpaar = Brautpaar (Christian Bomholt ⚭ Mar. Louise Vieth 1889-08-20), 4.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-088-05;AHS_KB019-012-07;Elternpaar = Brautpaar (Johann Schäfer gnt. Timpler ⚭ Elis. Schulte gnt. Brost 1887-06-07), 6.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-088-06;AHS_KB019-013-02;Elternpaar = Brautpaar (Johann Wilh. Schneider ⚭ Antonia Bohle 1889-02-12), 4.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-088-07;AHS_KB019-004-01;Elternpaar = Brautpaar (Johann Joseph Sonntag ⚭ Maria Henrike Drüing Wittwe Rüping 1881-01-22), 12.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-088-08;AHS_KB019-012-04;Elternpaar = Brautpaar (Johann Ritter ⚭ Maria Seidel 1886-05-25), 7.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-088-09;AHS_KB019-013-04;Elternpaar = Brautpaar (Franz Heinr. Beerenbrock ⚭ Elisabeth Bertels 1889-08-03), 4.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-088-12;AHS_KB019-013-06;Elternpaar = Brautpaar (August Reher ⚭ Dina Bockmann geb. Kloppenburg 1889-08-31), 4.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-088-13;AHS_KB019-010-04;Elternpaar = Brautpaar (Anton Wilhelmann ⚭ An. Mar. Schneider 1884-11-11), 9.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-088-14;AHS_KB019-011-05;Elternpaar = Brautpaar (Hermann Dortmann ⚭ Antoinette Bültmann 1885-04-14), 8.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-088-15;AHS_KB019-006-03;Elternpaar = Brautpaar (August Heinrich Hans ⚭ Maria Theresia Schneider 1882-06-06), 11.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-089-02;AHS_KB019-013-07;Elternpaar = Brautpaar (Wilhelm Meer ⚭ Anna Cath. Sonntag 1889-10-29), 4.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-089-03;AHS_KB019-011-03;Elternpaar = Brautpaar (Heinrich Joemann ⚭ Margaretha Diekmeier 1885-02-14), 9.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-089-05;AHS_KB019-015-01;Elternpaar = Brautpaar (Heinrich Sonntag ⚭ Anna Mar. Kemmann 1893-05-02), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-089-08;AHS_KB019-011-02;Elternpaar = Brautpaar (Joseph Weber ⚭ Agnes Beerenbroik 1885-02-07), 9.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-089-09;AHS_KB019-011-02;Elternpaar = Brautpaar (Joseph Weber ⚭ Agnes Beerenbroik 1885-02-07), 9.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-089-10;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 12.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-089-13;AHS_KB019-015-04;Elternpaar = Brautpaar (Ludwig Bohle ⚭ Anna Mar. Kolb 1893-10-28), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-089-15;AHS_KB019-014-03;Elternpaar = Brautpaar (Wilhelm Breuckmann ⚭ Johanna Vieth 1890-07-22), 4.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-090-01;AHS_KB019-014-07;Elternpaar = Brautpaar (Johann Rehr ⚭ Mar. Kornmüller gnt. Wiermuth 1891-05-09), 3.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-090-06;AHS_KB019-014-08;Elternpaar = Brautpaar (Heinrich Schneider ⚭ Mathilde Wiegmann 1892-01-16), 2.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-090-07;AHS_KB019-015-02;Elternpaar = Brautpaar (Wilhelm Bilke ⚭ Louise Born 1893-05-13), 1.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-090-08;AHS_KB019-015-05;Elternpaar = Brautpaar (Josef Berkenhoff ⚭ Franzisca Thier 1894-04-12), 0.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-090-09;AHS_KB019-011-01;Elternpaar = Brautpaar (Franz Althoff ⚭ Mar. Cath. Engelke 1885-01-13), 10.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-090-11;AHS_KB019-013-05;Elternpaar = Brautpaar (Christian Bomholt ⚭ Mar. Louise Vieth 1889-08-20), 5.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-091-01;AHS_KB019-012-05;Elternpaar = Brautpaar (Anton Schröer ⚭ Antonia Weber 1887-02-17), 8.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-091-04;AHS_KB019-012-04;Elternpaar = Brautpaar (Johann Ritter ⚭ Maria Seidel 1886-05-25), 8.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-091-08;AHS_KB019-014-06;Elternpaar = Brautpaar (Wilhelm Berenbrock ⚭ Maria Böcker 1891-04-16), 4.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-091-09;AHS_KB019-013-02;Elternpaar = Brautpaar (Johann Wilh. Schneider ⚭ Antonia Bohle 1889-02-12), 6.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-091-10;AHS_KB013-043-07;Elternpaar = Brautpaar (Wilhelm Stücke ⚭ Christina Franziska Beckmann 1879-10-18), 15.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-091-11;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 13.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-091-12;AHS_KB019-013-07;Elternpaar = Brautpaar (Wilhelm Meer ⚭ Anna Cath. Sonntag 1889-10-29), 5.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-091-13;AHS_KB019-004-03;Elternpaar = Brautpaar (Johann Stephan Feldhaus ⚭ Helene Dortmann 1881-02-26), 14.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-091-14;AHS_KB019-015-06;Elternpaar = Brautpaar (Franz Bohle ⚭ Bertha Koch 1894-06-09), 1.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-092-01;AHS_KB019-015-01;Elternpaar = Brautpaar (Heinrich Sonntag ⚭ Anna Mar. Kemmann 1893-05-02), 2.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-092-05;AHS_KB019-014-02;Elternpaar = Brautpaar (Heinrich Schmülling ⚭ Franzisca König 1890-04-17), 5.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-092-06;AHS_KB019-011-05;Elternpaar = Brautpaar (Hermann Dortmann ⚭ Antoinette Bültmann 1885-04-14), 10.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-092-07;AHS_KB019-014-01;Elternpaar = Brautpaar (Theodor Farwick ⚭ Maria Weber 1890-04-15), 5.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-092-08;AHS_KB019-011-04;Elternpaar = Brautpaar (Bernard Beerenbrock ⚭ Caecilia Meer 1885-02-14), 10.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-092-09;AHS_KB019-013-04;Elternpaar = Brautpaar (Franz Heinr. Beerenbrock ⚭ Elisabeth Bertels 1889-08-03), 6.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-092-10;AHS_KB019-012-07;Elternpaar = Brautpaar (Johann Schäfer gnt. Timpler ⚭ Elis. Schulte gnt. Brost 1887-06-07), 8.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-092-12;AHS_KB019-011-07;Elternpaar = Brautpaar (Franz Rüping ⚭ Maria Rehr 1885-05-16), 10.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-092-14;AHS_KB019-015-09;Elternpaar = Brautpaar (Wilhelm Schneider ⚭ Theresia Dortmann 1895-04-27), 0.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-092-15;AHS_KB019-015-10;Elternpaar = Brautpaar (Josef Joemann ⚭ Maria Wieland 1895-05-25), 0.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-093-01;AHS_KB019-014-05;Elternpaar = Brautpaar (Heinrich Möller ⚭ Franzisca Drüing 1891-04-07), 4.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-093-02;AHS_KB019-014-10;Elternpaar = Brautpaar (Heinrich Bohle ⚭ Maria Feldhaus 1892-11-03), 3.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-093-03;AHS_KB019-013-05;Elternpaar = Brautpaar (Christian Bomholt ⚭ Mar. Louise Vieth 1889-08-20), 6.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-093-04;AHS_KB019-014-09;Elternpaar = Brautpaar (Heinrich Mutz ⚭ Josefina Gerling 1892-08-24), 3.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-093-05;AHS_KB013-038-03;Elternpaar = Brautpaar (Johann Bernard Hölscher ⚭ Louise Auguste Niewöhner 1875-11-23), 20.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-093-08;AHS_KB019-014-03;Elternpaar = Brautpaar (Wilhelm Breuckmann ⚭ Johanna Vieth 1890-07-22), 5.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-093-11;AHS_KB019-015-04;Elternpaar = Brautpaar (Ludwig Bohle ⚭ Anna Mar. Kolb 1893-10-28), 2.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-093-12;AHS_KB019-004-03;Elternpaar = Brautpaar (Johann Stephan Feldhaus ⚭ Helene Dortmann 1881-02-26), 15.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-093-14;AHS_KB013-041-03;Elternpaar = Brautpaar (Johann Bernard Hans ⚭ Anna Maria Beckman 1877-05-15), 19.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-093-16;AHS_KB019-014-02;Elternpaar = Brautpaar (Heinrich Schmülling ⚭ Franzisca König 1890-04-17), 6.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-094-01;AHS_KB019-016-02;Elternpaar = Brautpaar (Wilhelm Kemmann ⚭ Bernardina Begibing 1896-07-25), 0.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-094-03;AHS_KB019-012-04;Elternpaar = Brautpaar (Johann Ritter ⚭ Maria Seidel 1886-05-25), 10.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-094-04;AHS_KB019-015-02;Elternpaar = Brautpaar (Wilhelm Bilke ⚭ Louise Born 1893-05-13), 3.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-094-05;AHS_KB019-006-03;Elternpaar = Brautpaar (August Heinrich Hans ⚭ Maria Theresia Schneider 1882-06-06), 14.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-094-06;AHS_KB019-014-08;Elternpaar = Brautpaar (Heinrich Schneider ⚭ Mathilde Wiegmann 1892-01-16), 5.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-094-07;AHS_KB019-015-06;Elternpaar = Brautpaar (Franz Bohle ⚭ Bertha Koch 1894-06-09), 2.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-094-08;AHS_KB019-015-05;Elternpaar = Brautpaar (Josef Berkenhoff ⚭ Franzisca Thier 1894-04-12), 2.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-094-11;AHS_KB019-012-05;Elternpaar = Brautpaar (Anton Schröer ⚭ Antonia Weber 1887-02-17), 10.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-094-13;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 15.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-095-01;AHS_KB019-014-07;Elternpaar = Brautpaar (Johann Rehr ⚭ Mar. Kornmüller gnt. Wiermuth 1891-05-09), 6.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-095-03;AHS_KB019-016-07;Elternpaar = Brautpaar (Johann Althoff ⚭ Elisabeth Hölter 1897-06-10), 0.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-095-05;AHS_KB019-015-09;Elternpaar = Brautpaar (Wilhelm Schneider ⚭ Theresia Dortmann 1895-04-27), 2.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-095-06;AHS_KB019-014-06;Elternpaar = Brautpaar (Wilhelm Berenbrock ⚭ Maria Böcker 1891-04-16), 6.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-095-09;AHS_KB019-013-05;Elternpaar = Brautpaar (Christian Bomholt ⚭ Mar. Louise Vieth 1889-08-20), 8.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-095-11;AHS_KB019-016-04;Elternpaar = Brautpaar (Heinrich Meer ⚭ Josefa Stucke geb. Bellendorf 1896-11-17), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-095-12;AHS_KB019-015-10;Elternpaar = Brautpaar (Josef Joemann ⚭ Maria Wieland 1895-05-25), 2.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-095-13;AHS_KB019-011-05;Elternpaar = Brautpaar (Hermann Dortmann ⚭ Antoinette Bültmann 1885-04-14), 12.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-095-14;AHS_KB019-015-01;Elternpaar = Brautpaar (Heinrich Sonntag ⚭ Anna Mar. Kemmann 1893-05-02), 4.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-095-15;AHS_KB019-013-07;Elternpaar = Brautpaar (Wilhelm Meer ⚭ Anna Cath. Sonntag 1889-10-29), 8.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-095-16;AHS_KB019-013-04;Elternpaar = Brautpaar (Franz Heinr. Beerenbrock ⚭ Elisabeth Bertels 1889-08-03), 8.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-096-03;AHS_KB019-011-04;Elternpaar = Brautpaar (Bernard Beerenbrock ⚭ Caecilia Meer 1885-02-14), 12.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-096-04;AHS_KB019-008-04;Elternpaar = Brautpaar (Johann Schmülling ⚭ Maria Theresia Zart 1883-09-15), 14.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-096-05;AHS_KB019-014-01;Elternpaar = Brautpaar (Theodor Farwick ⚭ Maria Weber 1890-04-15), 7.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-096-06;AHS_KB019-016-06;Elternpaar = Brautpaar (Heinrich Möllmann gnt. Pill ⚭ Antoinette Schneider gnt. Wiermuth 1897-05-25), 0.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-096-07;AHS_KB019-010-04;Elternpaar = Brautpaar (Anton Wilhelmann ⚭ An. Mar. Schneider 1884-11-11), 13.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-096-10;AHS_KB019-016-05;Elternpaar = Brautpaar (August Schneider ⚭ Gertrud Weber 1897-05-18), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-096-11;AHS_KB019-014-03;Elternpaar = Brautpaar (Wilhelm Breuckmann ⚭ Johanna Vieth 1890-07-22), 7.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-096-12;AHS_KB019-014-10;Elternpaar = Brautpaar (Heinrich Bohle ⚭ Maria Feldhaus 1892-11-03), 5.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-096-13;AHS_KB019-016-07;Elternpaar = Brautpaar (Johann Althoff ⚭ Elisabeth Hölter 1897-06-10), 1.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-096-14;AHS_KB019-016-02;Elternpaar = Brautpaar (Wilhelm Kemmann ⚭ Bernardina Begibing 1896-07-25), 2.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-097-01;AHS_KB019-006-03;Elternpaar = Brautpaar (August Heinrich Hans ⚭ Maria Theresia Schneider 1882-06-06), 16.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-097-03;AHS_KB019-011-07;Elternpaar = Brautpaar (Franz Rüping ⚭ Maria Rehr 1885-05-16), 13.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-097-05;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 17.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-097-08;AHS_KB019-014-05;Elternpaar = Brautpaar (Heinrich Möller ⚭ Franzisca Drüing 1891-04-07), 7.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-097-09;AHS_KB019-017-04;Elternpaar = Brautpaar (Theodor Feldhaus ⚭ Anna Schlüter 1898-08-23), 0.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-097-10;AHS_KB019-017-01;Elternpaar = Brautpaar (Anton Erpenbeck ⚭ Maria Schulte-Nichtering 1898-04-21), 0.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-097-11;AHS_KB019-013-02;Elternpaar = Brautpaar (Johann Wilh. Schneider ⚭ Antonia Bohle 1889-02-12), 9.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-097-13;AHS_KB019-015-02;Elternpaar = Brautpaar (Wilhelm Bilke ⚭ Louise Born 1893-05-13), 5.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-097-14;AHS_KB019-014-02;Elternpaar = Brautpaar (Heinrich Schmülling ⚭ Franzisca König 1890-04-17), 8.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-097-15;AHS_KB019-015-06;Elternpaar = Brautpaar (Franz Bohle ⚭ Bertha Koch 1894-06-09), 4.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-098-04;AHS_KB019-013-05;Elternpaar = Brautpaar (Christian Bomholt ⚭ Mar. Louise Vieth 1889-08-20), 9.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-098-06;AHS_KB019-014-06;Elternpaar = Brautpaar (Wilhelm Berenbrock ⚭ Maria Böcker 1891-04-16), 7.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-098-07;AHS_KB019-012-05;Elternpaar = Brautpaar (Anton Schröer ⚭ Antonia Weber 1887-02-17), 12.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-098-08;AHS_KB019-017-02;Elternpaar = Brautpaar (August Schlüter ⚭ Rica Engbert 1898-05-31), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-098-12;AHS_KB019-014-07;Elternpaar = Brautpaar (Johann Rehr ⚭ Mar. Kornmüller gnt. Wiermuth 1891-05-09), 8.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-098-13;AHS_KB019-017-05;Elternpaar = Brautpaar (Franz Beerenbrock gnt. Möllenberg ⚭ Sibilla Lohkamp 1898-10-04), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-098-14;AHS_KB019-011-01;Elternpaar = Brautpaar (Franz Althoff ⚭ Mar. Cath. Engelke 1885-01-13), 14.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-02;AHS_KB019-015-01;Elternpaar = Brautpaar (Heinrich Sonntag ⚭ Anna Mar. Kemmann 1893-05-02), 6.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-03;AHS_KB019-015-05;Elternpaar = Brautpaar (Josef Berkenhoff ⚭ Franzisca Thier 1894-04-12), 5.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-04;AHS_KB019-016-07;Elternpaar = Brautpaar (Johann Althoff ⚭ Elisabeth Hölter 1897-06-10), 2.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-05;AHS_KB019-013-04;Elternpaar = Brautpaar (Franz Heinr. Beerenbrock ⚭ Elisabeth Bertels 1889-08-03), 10.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-06;AHS_KB019-016-04;Elternpaar = Brautpaar (Heinrich Meer ⚭ Josefa Stucke geb. Bellendorf 1896-11-17), 3.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-09;AHS_KB019-011-04;Elternpaar = Brautpaar (Bernard Beerenbrock ⚭ Caecilia Meer 1885-02-14), 15.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-11;AHS_KB019-014-02;Elternpaar = Brautpaar (Heinrich Schmülling ⚭ Franzisca König 1890-04-17), 10.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-12;AHS_KB019-014-10;Elternpaar = Brautpaar (Heinrich Bohle ⚭ Maria Feldhaus 1892-11-03), 7.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-13;AHS_KB019-006-03;Elternpaar = Brautpaar (August Heinrich Hans ⚭ Maria Theresia Schneider 1882-06-06), 17.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-14;AHS_KB019-014-01;Elternpaar = Brautpaar (Theodor Farwick ⚭ Maria Weber 1890-04-15), 10.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-15;AHS_KB019-018-01;Elternpaar = Brautpaar (Louis Hans ⚭ Theresia Schmülling geb. Zart 1899-02-07), 1.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-099-16;AHS_KB019-017-08;Elternpaar = Brautpaar (Hermann Engbert ⚭ Maria Beerenbrock gnt. Möllenberg 1898-11-22), 1.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-100-02;AHS_KB019-005-03;Elternpaar = Brautpaar (Johann Joemann ⚭ Maria Elisabeth Hölter 1881-09-03), 18.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-100-03;AHS_KB019-014-03;Elternpaar = Brautpaar (Wilhelm Breuckmann ⚭ Johanna Vieth 1890-07-22), 10.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-100-05;AHS_KB019-013-05;Elternpaar = Brautpaar (Christian Bomholt ⚭ Mar. Louise Vieth 1889-08-20), 11.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-100-06;AHS_KB019-013-07;Elternpaar = Brautpaar (Wilhelm Meer ⚭ Anna Cath. Sonntag 1889-10-29), 10.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-100-07;AHS_KB019-018-05;Elternpaar = Brautpaar (Theodor Bültmann ⚭ Johanna Hölter 1899-10-24), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-100-09;AHS_KB019-018-06;Elternpaar = Brautpaar (Hermann Schaemann ⚭ Petronella Hölscher 1899-10-26), 0.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-100-10;AHS_KB019-015-02;Elternpaar = Brautpaar (Wilhelm Bilke ⚭ Louise Born 1893-05-13), 7.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-100-11;AHS_KB019-017-04;Elternpaar = Brautpaar (Theodor Feldhaus ⚭ Anna Schlüter 1898-08-23), 2.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-100-14;AHS_KB019-011-01;Elternpaar = Brautpaar (Franz Althoff ⚭ Mar. Cath. Engelke 1885-01-13), 15.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-100-15;AHS_KB019-014-09;Elternpaar = Brautpaar (Heinrich Mutz ⚭ Josefina Gerling 1892-08-24), 8.2 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-100-16;AHS_KB019-017-03;Elternpaar = Brautpaar (Jacob Peter Leiting ⚭ Franzisca Drüing 1898-07-19), 2.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-01;AHS_KB019-017-05;Elternpaar = Brautpaar (Franz Beerenbrock gnt. Möllenberg ⚭ Sibilla Lohkamp 1898-10-04), 2.4 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-02;AHS_KB019-011-05;Elternpaar = Brautpaar (Hermann Dortmann ⚭ Antoinette Bültmann 1885-04-14), 15.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-03;AHS_KB019-011-05;Elternpaar = Brautpaar (Hermann Dortmann ⚭ Antoinette Bültmann 1885-04-14), 15.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-04;AHS_KB019-017-01;Elternpaar = Brautpaar (Anton Erpenbeck ⚭ Maria Schulte-Nichtering 1898-04-21), 2.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-05;AHS_KB019-017-02;Elternpaar = Brautpaar (August Schlüter ⚭ Rica Engbert 1898-05-31), 2.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-06;AHS_KB019-011-04;Elternpaar = Brautpaar (Bernard Beerenbrock ⚭ Caecilia Meer 1885-02-14), 16.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-08;AHS_KB019-014-05;Elternpaar = Brautpaar (Heinrich Möller ⚭ Franzisca Drüing 1891-04-07), 10.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-10;AHS_KB019-016-04;Elternpaar = Brautpaar (Heinrich Meer ⚭ Josefa Stucke geb. Bellendorf 1896-11-17), 4.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-13;AHS_KB019-016-07;Elternpaar = Brautpaar (Johann Althoff ⚭ Elisabeth Hölter 1897-06-10), 4.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-15;AHS_KB019-013-06;Elternpaar = Brautpaar (August Reher ⚭ Dina Bockmann geb. Kloppenburg 1889-08-31), 11.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-16;AHS_KB019-015-06;Elternpaar = Brautpaar (Franz Bohle ⚭ Bertha Koch 1894-06-09), 7.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-101-17;AHS_KB019-015-04;Elternpaar = Brautpaar (Ludwig Bohle ⚭ Anna Mar. Kolb 1893-10-28), 7.9 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-102-02;AHS_KB019-015-05;Elternpaar = Brautpaar (Josef Berkenhoff ⚭ Franzisca Thier 1894-04-12), 7.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-102-03;AHS_KB019-018-06;Elternpaar = Brautpaar (Hermann Schaemann ⚭ Petronella Hölscher 1899-10-26), 2.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-102-04;AHS_KB019-015-01;Elternpaar = Brautpaar (Heinrich Sonntag ⚭ Anna Mar. Kemmann 1893-05-02), 8.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-102-06;AHS_KB019-014-06;Elternpaar = Brautpaar (Wilhelm Berenbrock ⚭ Maria Böcker 1891-04-16), 10.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-102-07;AHS_KB019-017-08;Elternpaar = Brautpaar (Hermann Engbert ⚭ Maria Beerenbrock gnt. Möllenberg 1898-11-22), 3.0 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-102-08;AHS_KB019-018-08;Elternpaar = Brautpaar (Josef Rusche ⚭ Gertrud Schötteldreier 1900-07-10), 1.5 J. nach Heirat
+;Taufe->Heirat;AHS_KB015-102-10;AHS_KB019-014-02;Elternpaar = Brautpaar (Heinrich Schmülling ⚭ Franzisca König 1890-04-17), 11.7 J. nach Heirat

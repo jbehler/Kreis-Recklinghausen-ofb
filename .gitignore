@@ -13,5 +13,8 @@ __pycache__/
 .env
 *token*
 
+# WikiTree-Profilangaben: nur für die eigene Forschung (WikiTree-Bedingungen § 6), nicht veröffentlichen
+horneburg/wikitree_treffer*_wt.csv
+
 # Website: wird von website/bauen.py erzeugt (GitHub Actions), nicht einchecken
 website/_site/

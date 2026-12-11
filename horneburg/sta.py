@@ -1,4 +1,4 @@
-"""Standesamt Waltrop (LAV NRW P 9/13): Datensätze in das Format der Kirchenbuch-Tabellen bringen.
+"""Standesamt Waltrop (LAV NRW OWL, P 9/13): Datensätze in das Format der Kirchenbuch-Tabellen bringen.
 Wird von ofb_link.py, zeige.py und vorschlag.py benutzt."""
 import csv, os, re
 D = os.path.dirname(os.path.abspath(__file__))

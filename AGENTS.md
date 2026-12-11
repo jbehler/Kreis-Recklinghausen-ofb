@@ -22,10 +22,12 @@ Lies diese Datei vollständig, bevor du etwas änderst.
 - Zuordnung alte → neue IDs: `id_umstellung_2026-12.csv`.
 - `horneburg/taufen.csv` wird direkt gepflegt; `erfassung2csv.py` nicht mehr ohne Not ausführen (überschreibt Lesungskorrekturen, deshalb nur mit `--erzwingen`).
 
-## Lizenzen der Quellen
-- Matricula (Bistumsarchiv Münster): Bilder **CC BY-NC-ND** – Bilder nicht ins Repository, nur Links.
-- Landesarchiv NRW / DFG-Viewer: **CC BY-SA 4.0**.
-- Deutsches Zeitungsportal (DDB): Hinweis „Powered by Deutsche Digitale Bibliothek“, Lizenz je Ausgabe prüfen.
+## Lizenzen
+Eigene Arbeit des Projekts: **CC0 1.0** (`LICENSE`, Ausnahmen im `README.md`). Nichts Fremdes einchecken, das nicht frei ist.
+- Matricula (Bistumsarchiv Münster): Bilder **CC BY-NC-ND** – Bilder nicht ins Repository, nur Links. Daten nur nach Personenstands- und Datenschutzrecht; Veröffentlichungen dem Bistumsarchiv mitteilen (Link genügt).
+- Landesarchiv NRW / DFG-Viewer: Digitalisate **CC BY-SA 4.0**, Erschließungsinformationen CC0. Zitierform „Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 9/13 Nr. …“ (kurz „LAV NRW OWL, P 9/13 …“), im Internet mit beständigem Verweis.
+- Deutsches Zeitungsportal (DDB): Hinweis „Powered by Deutsche Digitale Bibliothek“, Lizenz je Ausgabe prüfen; OCR-Auszüge sind von CC0 ausgenommen.
+- WikiTree: nur IDs und Links einchecken, keine Profilangaben (Name, Daten, Orte) – WikiTree erlaubt Kopien nur für die eigene Forschung. `wikitree.py` schreibt sie in die lokale `horneburg/wikitree_treffer_wt.csv`.
 Scans werden deshalb **nicht** eingecheckt; sie lassen sich mit den Download-Skripten neu laden (die `index.csv` je Buch enthält alle Bild-URLs).
 
 ## Aufbau
@@ -33,7 +35,7 @@ Scans werden deshalb **nicht** eingecheckt; sie lassen sich mit den Download-Skr
 querverweise.csv           Verweise zwischen den Büchern/Pfarreien (Semikolon-getrennt, 10 Spalten), Prüfung: pruefe_querverweise.py
 horneburg/                 OFB Horneburg (St. Maria Magdalena) – vollständig erfasst
   taufen.csv, heiraten.csv, sterbefaelle.csv     Kirchenbücher (Matricula), eine Zeile je Eintrag
-  standesamt_heiraten.csv, standesamt_sterbefaelle.csv   Standesamt Waltrop (LAV NRW P 9/13), nur Horneburg
+  standesamt_heiraten.csv, standesamt_sterbefaelle.csv   Standesamt Waltrop (LAV NRW OWL, P 9/13), nur Horneburg
   verknuepfungen_manuell.csv   Jörgs Entscheidungen (J/N/VERBOTEN) mit Begründung  ← wichtigste Handarbeit
   verknuepfungen_auto.csv, verknuepfung_vorschlaege.csv   erzeugt von ofb_link.py
   ofb_personen.csv, ofb_familien.csv, horneburg_ofb.ged   Ergebnis (erzeugt)
@@ -86,7 +88,9 @@ Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Pr
 
 ## Stand (Dezember 2026)
 - Horneburg: Kirchenbücher und Standesamt erfasst und verknüpft; ca. 8.480 Personen, 2.178 Familien, Prüfung 0 Unstimmigkeiten.
-- Offene Entscheidungen für Jörg: Wesener (Tod 1852 = Ehemann Füsting; Taufe 1771), Pühs/Püks gleiche Familie, Werner Bencke 1795; ca. 360 Heirat→Taufe- und 290 Tod→Person-Vorschläge.
+- Offene Entscheidungen für Jörg: Wesener (Tod 1852 = Ehemann Füsting; Taufe 1771), Pühs/Püks gleiche Familie, Werner Bencke 1795; ca. 360 Heirat→Taufe- und 290 Tod→Person-Vorschläge, 75 STA-Tod=Tod-Vorschläge (Standesamt = Kirchenbuch bei abweichender Schreibweise, z. B. Inkmann/Jackmann).
+- Heirat→Taufe (Dez. 2026): die 255 offenen Fälle sind in 14 Musterfälle gruppiert (`horneburg/heirat_taufe_musterfaelle.md`, Zuordnung je Fall in `horneburg/heirat_taufe_gruppen.csv`). Jörgs Grundsatzentscheidungen M1–M14 stehen noch aus; danach Regeln in `ofb_link.py` bzw. `verknuepfungen_manuell.csv` übernehmen.
+- Horneburg 1640–1700 (Dez. 2026): Fehllesung „Schmidt/Schmedt/Rhaidt“ mit Jörg Bild für Bild korrigiert → Familien **Schenck(e)** und **Rheidt** (Churf. Kornschreiber), dazu Sontag; bewusst geblieben: „Rhaidt“ 1642 (lat.), „Schmedes?“ zu Waltrop (evtl. Schmehrs), „Schmidt“ [[HOR_KB001_1-035-04]] (unlesbar). Schencke-Heiraten entschieden (drei Witwen mit zweiter Ehe: Wetterkamp/Mues, Schulte/Kötter, Schulte/Trottenberg). **Offen, nach den übrigen Prüfungen erneut ansehen:** Theodorus ⚭ 1684 [[HOR_KB001_2-012-13]] und ⚭ 1690 [[HOR_KB001_2-013-10]] (zwei Theodor Schencke gleichzeitig? Taufe 1655 oder unbekannt), Wilhelmus ⚭ 1690 Hockenbrink [[HOR_KB001_2-013-09]] (Taufe 1652 oder 1658), Familie Wilhelmus Schencke ⚭ Anna Catharina Gerlings (Kinder 1706–1716, Heirat nicht in Horneburg; Vater evtl. Taufe 1682).
 - Datteln Taufen: KB028 (1878–1897) fertig, 2.411 Taufen, Nummern lückenlos. KB024 (1854–1877) fertig (Bilder 1–241), 2.583 Taufen, Nummern je Jahrgang lückenlos, Jahresabschlüsse in `*_sonstiges`. KB022 (1840–1853, 144 Bilder, 10 Einträge je Doppelseite): Bilder 1–10 fertig (1840 Nr. 1–79), weiter ab Bild 11. Danach KB019, KB016 …
 - Arbeitsweise ab KB022 (mit Jörg abgestimmt): Pakete zu 5 Bildern; je Doppelseite nur 4 Ausschnitte (y 0.12–0.58 und 0.54–1.0, jeweils links x 0–0.52 und rechts x 0.48–1.0, Zielbreite 900) mit `horneburg/tile.py`. Nummerierte Nottaufen/Totgeburten ohne Namen stehen in `*_sonstiges` mit „Nr. x/Jahr“ (für die Lückenprüfung mitzählen). Taufender 1840: Hackfurth Pfr., vertretungsweise Lephoff? (Horneburg).
 - Bekannte Leseunsicherheiten Datteln: Stand „Weber?“ (evtl. Maler) und „Höfner?“ (evtl. Kötter) einheitlich markiert, später gesammelt prüfen; Namensvarianten (Pflips/Philips, Joemann/Jömann, S/L/T-Anfangsbuchstaben).
