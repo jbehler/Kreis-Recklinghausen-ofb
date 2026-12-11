@@ -442,6 +442,8 @@ def tod_vermerk_jahr(t):
     return None
 def kinder_kand(nn, vn):
     """Täuflinge mit gleichem Familiennamen, deren Rufnamen zum Namen passen (dedupliziert)"""
+    if not fam(nn):
+        return []  # Familienname leer oder unleserlich („?“): „?“ = „?“ ist keine Übereinstimmung
     seen, out = set(), []
     for r in rufnamen(vn) | {vn1(vn)}:
         for t in kinder_idx.get((fam(nn), r), []):

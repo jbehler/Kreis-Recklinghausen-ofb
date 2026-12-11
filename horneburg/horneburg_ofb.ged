@@ -3661,6 +3661,9 @@
 3 PAGE KB001_1, Bild 21, S. 39: Anno 1665 den 19 8bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=21 (ID HOR_KB001_1-021-05)
 1 NOTE Taufeintrag unsicher: Pate2
+1 NOTE Identifizierung: Johan Deithe? heiratete am 23.9.1680 Catharina ? (HOR_KB001_2-012-04). Der am 19.10.1665 getaufte Joannes, Sohn von Joannes Deyte (HOR_KB001_1-021-05), wäre damals erst 15 Jahre alt g
+2 CONC ewesen; zudem ließen die Eltern 1666 und 1673 erneut einen Johannes taufen (HOR_KB001_1-023-01) (HOR_KB001_1-029-05), das Kind von 1665 ist also wohl früh gestorben. Der Bräutigam von 1680 ist eher de
+2 CONC r Vater Joannes Deyte selbst (Kinder 1664–1673 (HOR_KB001_1-019-03)), als Witwer – nicht belegt.
 1 FAMC @F00212@
 0 @I00496@ INDI
 1 NAME Joannes /Deyte/
@@ -7109,6 +7112,9 @@
 0 @I00961@ INDI
 1 NAME Johan /Deithe/
 1 SEX M
+1 NOTE Identifizierung: Johan Deithe? heiratete am 23.9.1680 Catharina ? (HOR_KB001_2-012-04). Der am 19.10.1665 getaufte Joannes, Sohn von Joannes Deyte (HOR_KB001_1-021-05), wäre damals erst 15 Jahre alt g
+2 CONC ewesen; zudem ließen die Eltern 1666 und 1673 erneut einen Johannes taufen (HOR_KB001_1-023-01) (HOR_KB001_1-029-05), das Kind von 1665 ist also wohl früh gestorben. Der Bräutigam von 1680 ist eher de
+2 CONC r Vater Joannes Deyte selbst (Kinder 1664–1673 (HOR_KB001_1-019-03)), als Witwer – nicht belegt.
 1 FAMS @F00396@
 0 @I00962@ INDI
 1 NAME Catharina //
