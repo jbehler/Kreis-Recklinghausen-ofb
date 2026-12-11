@@ -177,12 +177,14 @@ def lade_entscheidungen(datei, wert):
     return s
 VERBOTEN = lade_entscheidungen("verknuepfungen_auto.csv", "N")
 ERZWUNGEN = lade_entscheidungen("verknuepfung_vorschlaege.csv", "J") | lade_entscheidungen("verknuepfungen_manuell.csv", "J")
-ABGELEHNT = lade_entscheidungen("verknuepfung_vorschlaege.csv", "N") | VERBOTEN
+# manuelle Ablehnungen mit konkretem Ziel (Ziel "*" = gar kein Ziel, siehe KEIN_ZIEL)
+MANUELL_N = {(t, q, z) for (t, q, z) in lade_entscheidungen("verknuepfungen_manuell.csv", "N") if z != "*"}
+ABGELEHNT = lade_entscheidungen("verknuepfung_vorschlaege.csv", "N") | VERBOTEN | MANUELL_N
 
 KEIN_ZIEL = {(t, q) for (t, q, z) in lade_entscheidungen("verknuepfungen_manuell.csv", "N") if z == "*"}
 AUTO, VORSCHLAG = [], []
 def auto(typ, quelle, ziel, grund):
-    if (typ, quelle, ziel) in VERBOTEN or (typ, quelle) in KEIN_ZIEL:
+    if (typ, quelle, ziel) in VERBOTEN or (typ, quelle, ziel) in MANUELL_N or (typ, quelle) in KEIN_ZIEL:
         return False
     AUTO.append({"Entscheidung": "", "Typ": typ, "Quelle": quelle, "Ziel": ziel, "Grund": grund})
     return True
