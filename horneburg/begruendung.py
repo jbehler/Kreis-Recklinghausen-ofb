@@ -12,6 +12,12 @@ for h in L("heiraten.csv"): h["_art"] = "H"; Q[h["ID"]] = h
 for s in L("sterbefaelle.csv"): s["_art"] = "S"; Q[s["ID"]] = s
 for h in sta.heiraten(): h["_art"] = "H"; Q[h["ID"]] = h
 for s in sta.tode(): s["_art"] = "S"; Q[s["ID"]] = s
+# Taufen anderer Pfarreien (Querverweise), sofern erfasst
+PFARREI = {"DAT_": ("St. Amandus Datteln", "../datteln/taufen_datteln.csv"), "WAL_": ("St. Peter Waltrop", "../waltrop/taufen_waltrop.csv"),
+           "AHS_": ("St. Marien Ahsen", "../ahsen/taufen_ahsen.csv")}
+for kz, (_, f) in PFARREI.items():
+    if os.path.exists(os.path.join(D, f)):
+        for t in L(f): t["_art"] = "T"; Q.setdefault(t["ID"], t)
 MON = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
 def dat(iso):
     m = re.match(r"(\d{4})-(\d{2})-(\d{2})", iso or "")
@@ -31,7 +37,8 @@ def zitat(i):
         return (f"Standesamt Waltrop, {art} {jahr} Nr. {r['Nr']} (Nebenregister), Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 9/13 Nr. {band}: "
                 f"{inhalt(r)}. Digitalisat: [{r['Link']} DFG-Viewer, Bild {sta.bildnr(r['Bild'])}] (CC BY-SA 4.0)")
     bild = r.get("Matricula_Bild") or r.get("Bild")
-    return (f"Katholische Kirchengemeinde St. Maria Magdalena Horneburg, Kirchenbuch {r['Signatur']}, S. {r['KB_Seite']}: {inhalt(r)}. "
+    gemeinde = PFARREI.get(i[:4], ("St. Maria Magdalena Horneburg",))[0]
+    return (f"Katholische Kirchengemeinde {gemeinde}, Kirchenbuch {r['Signatur']}, S. {r['KB_Seite']}: {inhalt(r)}. "
             f"Digitalisat: [{r['Link']} Matricula, Bild {int(bild)}]")
 def wikitext(txt):
     gesehen = set()
