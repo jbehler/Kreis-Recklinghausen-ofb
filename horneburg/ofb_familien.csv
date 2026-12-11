@@ -1668,7 +1668,7 @@ F01666;I06186;Wilhelm Jaspers;I06187;Christine Jansen;;I06185, I06243;2
 F01667;I06189;Wilhelm Peveling;I06190;Dina Spörkel;;I06188, I06191, I06275, I06367;4
 F01668;I06170;Hermann Ruspieper;I06171;Clara Baumeister;1882-04-26 (STA_H_1882-005);;0
 F01669;I05509;Johann Henrich Huster;I06182;Friederika Gräwe;1882-09-04 (STA_H_1882-022);;0
-F01670;I05389;Franz Fleitmann;I06204;Elisabeth Elfert;1883-07-10 (HOR_KB008_1-007-01), 1883-07-09 (STA_H_1883-007);I06228, I06308, I06426, I08372;4
+F01670;I05389;Franz Fleitmann;I06204;Elisabeth Elfert;1883-07-10 (HOR_KB008_1-007-01), 1883-07-09 (STA_H_1883-007);I06228, I06308, I06426, I08371;4
 F01671;I06201;Wilh. Beckmann;I06202;Billa Seer;;I06200;1
 F01672;I06206;Heinrich Lettmann;I06207;Billa Lakmann;;I06205;1
 F01673;I06210;Fritz Spörkel;I06211;Lena Göddeke;;I06209;1
@@ -1968,189 +1968,189 @@ F01966;I07441;Mathias Marquart;I07442;Elisabeth Materna;1906-10-30 (HOR_KB009_1-
 F01967;I07450;Ernst Joseph von der Locht;I07451;Bernardine Lötte;1907-01-08 (HOR_KB009_1-007-05);;0
 F01968;I07452;Johann Dobrzynski;I07453;Elisabeth Zimmermann;1907-01-08 (HOR_KB009_1-007-06);;0
 F01969;I07454;David Kasna;I07455;Agnes Kleinbenschädl;1907-01-08 (HOR_KB009_1-007-07);;0
-F01970;I07456;Friedrich Behler;I07457;Bernardine Auguste Feldkämper;1907-01-15 (HOR_KB009_1-007-08);;0
-F01971;I07458;Emil Friedrich Goldammer;I07459;Anna Gertrud Ickerrodt;1907-01-24 (HOR_KB009_1-007-09);;0
-F01972;I07460;Leo Rützel;I07461;Anna Mathilde Gies;1907-01-27 (HOR_KB009_1-008-01);;0
-F01973;I07462;Johann Theodor Otte;I07463;Maria Gertrud Hörsgen;1907-01-29 (HOR_KB009_1-007-10);;0
-F01974;I07466;Aloys Block;I07467;Louise Gertrud Lötte;1907-02-06 (HOR_KB009_1-008-02);;0
-F01975;I07468;Ferdinand Tillmann;I07469;Maria Helena Bergfort;1907-02-07 (HOR_KB009_1-008-03);;0
-F01976;I07473;August Schulte-Ladbeck;I07474;Caroline Tömann;1907-04-28 (HOR_KB009_1-008-06);;0
-F01977;I07475;Johann van den Boogaart;I07476;Veronika Schreiner;1907-04-30 (HOR_KB009_1-008-04);;0
-F01978;I07478;Johann Kodat;I07479;Josephine Lukanc;1907-05-18 (HOR_KB009_1-008-05);;0
-F01979;I07481;Johann August Koschyk;I07482;Maria Anna Dittrich;1907-05-25 (HOR_KB009_1-008-07);;0
-F01980;I07486;Theodor Ludwig Sprenger;I07487;Maria Josephine Hölscher;1907-07-17 (HOR_KB009_1-008-08);;0
-F01981;I07489;Laurenz Gallistl;I07490;Maria Wagner;1907-07-27 (HOR_KB009_1-008-09);;0
-F01982;I07491;Franz Harlinghausen;I07492;Hedwig Enning;1907-07-28 (HOR_KB009_1-008-10);;0
-F01983;I07493;Heinrich Bergstermann;I07494;Mathilde Woytaschek;1907-08-11 (HOR_KB009_1-009-01);;0
-F01984;I07496;Nicolaus Salden;I07497;Josina van Bergen;1907-08-25 (HOR_KB009_1-009-02);;0
-F01985;I07501;Heinrich John;I07502;Theodora Gertrud Kleine Asbrock;1907-09-04 (HOR_KB009_1-009-03);;0
-F01986;I07504;Hermann Koppelkamp;I07505;Franziska Frentrop;1907-09-08 (HOR_KB009_1-009-04);;0
-F01987;I07509;Johann Fister;I07510;Louise Maria Tappe gen. Gödeken;1907-09-17 (HOR_KB009_1-009-05);;0
-F01988;I07512;Johann Müller;I07513;Maria Ginsky;1907-09-22 (HOR_KB009_1-009-06);;0
-F01989;I07514;Richard Zimmermann;I06373;Johanna Saarmann;1907-09-25 (HOR_KB009_1-009-07);;0
-F01990;I07517;Viktor Riedel;I07518;Anna Krüger;1907-10-20 (HOR_KB009_1-009-08);;0
-F01991;I07521;Joseph Makowiak;I07522;Rosa Schattka;1907-11-18 (HOR_KB009_1-009-10);;0
-F01992;I07523;Theodor Neuhaus;I07524;Antonia Chmielewski;1907-11-20 (HOR_KB009_1-009-09);;0
-F01993;I07525;Wilhelm Köster;I07526;Bernardine Beckmann;1907-11-24 (HOR_KB009_1-009-11);;0
-F01994;I07531;Ignatius Pawlak;I07532;Hedwig Kauch;1908 (HOR_KB009_1-010-01);;0
-F01995;I07533;Franz Pindara;I07534;Marianna Petzold;1908 (HOR_KB009_1-010-02);;0
-F01996;I07535;Ignaz Kodat;I07536;Friederike Buschmann;1908 (HOR_KB009_1-011-02);;0
-F01997;I07537;Heinrich Elfert;I07538;Maria Tigges;1908 (HOR_KB009_1-011-03);;0
-F01998;I07539;Joseph Perdec;I07540;Johanna Plaker;1908 (HOR_KB009_1-011-04);;0
-F01999;I07541;Albert Ostowicz;I07542;Jadwiga Gogol;1908 (HOR_KB009_1-011-05);;0
-F02000;I07543;Thomas Kopec;I07544;Catharina Paszkosiak;1908 (HOR_KB009_1-011-06);;0
-F02001;I07549;Franz August Bomholt;I07550;Clara Nowak verw. Mollmann;1908-02-11 (HOR_KB009_1-010-03);;0
-F02002;I07553;Stanislaus Pilarski;I07554;Catharina Cukiernik;1908-02-27 (HOR_KB009_1-010-04);;0
-F02003;I07556;Adalbert Taterka;I07557;Boleslawa Lubiejewski;1908-03-03 (HOR_KB009_1-010-05);;0
-F02004;I07570;Wilhelm Pieper;I07571;Anna Frentrup;1908-05-05 (HOR_KB009_1-010-06);;0
-F02005;I06223;Wilhelm Sinder;I07574;Friederike Rothe;1908-05-19 (HOR_KB009_1-010-07);;0
-F02006;I06198;Joseph Hubert Stratmann;I07576;Emma Stratmann geb. Leupold;1908-05-27 (HOR_KB009_1-010-08);;0
-F02007;I07580;Michael Michalak;I07581;Maria Catharina Saarmann;1908-06-11 (HOR_KB009_1-010-09);;0
-F02008;I07583;August Klären;I06191;Francisca Peveling;1908-06-23 (HOR_KB009_1-010-10);;0
-F02009;I07584;Franz Kotzbach;I07585;Marianna Sobaszek;1908-06-23 (HOR_KB009_1-010-11);;0
-F02010;I07592;Johann Tuchshofer;I07593;Anna Krottmeyer;1908-07-28 (HOR_KB009_1-011-01);;0
-F02011;I07606;Matthäus Smrekar;I07607;Anna Lukanc;1908-09-28 (HOR_KB009_1-011-07);;0
-F02012;I07613;Heinrich Wilhelm Julius Brenzel;I06040;Francisca Johanna Wieland;1908-11-10 (HOR_KB009_1-011-08);;0
-F02013;I07615;Adalbert Kempinski;I07616;Constantia Łakowska;1908-12-19 (HOR_KB009_1-011-09);;0
-F02014;I07619;Franz Klarzynski;I07620;Johanna Makrutzki;1908-12-22 (HOR_KB009_1-011-10);;0
-F02015;I05892;Carl Philip Müschenborn;I07628;Theresia Heisterkamp;1909-02-16 (HOR_KB009_1-012-01);;0
-F02016;I07629;Anton Maniak;I07630;Cornelia Kalinowska;1909-02-16 (HOR_KB009_1-012-02);;0
-F02017;I07632;Joseph Filipiak;I07633;Franziska Wielinska;1909-03-02 (HOR_KB009_1-012-03);;0
-F02018;I07640;Heinrich Gottfried Elfert;I07641;Auguste Michels;1909-04-27 (HOR_KB009_1-012-04);;0
-F02019;I07644;Heinrich Goos;I07645;Maria Bernardine Schröder;1909-05-11 (HOR_KB009_1-012-05);;0
-F02020;I07649;Heinrich Wilhelm Zigger;I06312;Gertrud Josephine Rombeck;1909-06-16 (HOR_KB009_1-012-06);;0
-F02021;I07657;Johannes Tönnes;I06303;Elisabeth Bencke;1909-09-09 (HOR_KB009_1-012-07);;0
-F02022;I07658;Paul Stiller;I07659;Anna Steppling;1909-09-12 (HOR_KB009_1-012-08);;0
-F02023;I07660;Johannes Schnettger;I07661;Johanna Schulte-Havermann;1909-09-19 (HOR_KB009_1-012-09);;0
-F02024;I07666;Carl Schwarzhoff;I07667;Carolina Tullius;1909-10-10 (HOR_KB009_1-012-10);;0
-F02025;I07669;Gustav Wiesmann;I07670;Anna Peveling gen. Schlüter;1909-10-26 (HOR_KB009_1-013-01);;0
-F02026;I07675;Friedrich Karl Berens;I06160;Lucia Wieland;1909-11-24 (HOR_KB009_1-013-02);;0
-F02027;I07681;Anton Michalak;I07682;Stanislawa Kosik;1910 (HOR_KB009_1-013-08);;0
-F02028;I07683;Joseph Taczkiewicz;I07684;Antonia Kolanczyk;1910 (HOR_KB009_1-013-10);;0
-F02029;I07685;Joseph Michalak;I07686;Marianna Konieczna;1910 (HOR_KB009_1-014-02);;0
-F02030;I07687;Heinrich Brüggemann;I07688;Eugenie Haesel;1910 (HOR_KB009_1-014-03);;0
-F02031;I07689;Adalbert Kowala;I07690;Josepha Dankowska;1910-01-16 (HOR_KB009_1-013-03);;0
-F02032;I06117;Joseph Anton Lettmann;I07693;Anna Strotmann;1910-01-25 (HOR_KB009_1-013-04);;0
-F02033;I07694;Johann Wieczorek;I07695;Josepha Szczepaniak;1910-02-05 (HOR_KB009_1-013-05);;0
-F02034;I07704;Carl Wilhelm Klauke;I06200;Elis. Sibilla Beckmann;1910-04-12 (HOR_KB009_1-013-06);;0
-F02035;I06236;Johannes Hermann Breukmann;I07707;Anna Mertens;1910-04-20 (HOR_KB009_1-013-07);;0
-F02036;I07711;Johann Giezek;I07712;Marianna Psikus;1910-05-24 (HOR_KB009_1-013-09);;0
+F01970;I05997;Friederich Behler;I07456;Bernardine Auguste Feldkämper;1907-01-15 (HOR_KB009_1-007-08);;0
+F01971;I07457;Emil Friedrich Goldammer;I07458;Anna Gertrud Ickerrodt;1907-01-24 (HOR_KB009_1-007-09);;0
+F01972;I07459;Leo Rützel;I07460;Anna Mathilde Gies;1907-01-27 (HOR_KB009_1-008-01);;0
+F01973;I07461;Johann Theodor Otte;I07462;Maria Gertrud Hörsgen;1907-01-29 (HOR_KB009_1-007-10);;0
+F01974;I07465;Aloys Block;I07466;Louise Gertrud Lötte;1907-02-06 (HOR_KB009_1-008-02);;0
+F01975;I07467;Ferdinand Tillmann;I07468;Maria Helena Bergfort;1907-02-07 (HOR_KB009_1-008-03);;0
+F01976;I07472;August Schulte-Ladbeck;I07473;Caroline Tömann;1907-04-28 (HOR_KB009_1-008-06);;0
+F01977;I07474;Johann van den Boogaart;I07475;Veronika Schreiner;1907-04-30 (HOR_KB009_1-008-04);;0
+F01978;I07477;Johann Kodat;I07478;Josephine Lukanc;1907-05-18 (HOR_KB009_1-008-05);;0
+F01979;I07480;Johann August Koschyk;I07481;Maria Anna Dittrich;1907-05-25 (HOR_KB009_1-008-07);;0
+F01980;I07485;Theodor Ludwig Sprenger;I07486;Maria Josephine Hölscher;1907-07-17 (HOR_KB009_1-008-08);;0
+F01981;I07488;Laurenz Gallistl;I07489;Maria Wagner;1907-07-27 (HOR_KB009_1-008-09);;0
+F01982;I07490;Franz Harlinghausen;I07491;Hedwig Enning;1907-07-28 (HOR_KB009_1-008-10);;0
+F01983;I07492;Heinrich Bergstermann;I07493;Mathilde Woytaschek;1907-08-11 (HOR_KB009_1-009-01);;0
+F01984;I07495;Nicolaus Salden;I07496;Josina van Bergen;1907-08-25 (HOR_KB009_1-009-02);;0
+F01985;I07500;Heinrich John;I07501;Theodora Gertrud Kleine Asbrock;1907-09-04 (HOR_KB009_1-009-03);;0
+F01986;I07503;Hermann Koppelkamp;I07504;Franziska Frentrop;1907-09-08 (HOR_KB009_1-009-04);;0
+F01987;I07508;Johann Fister;I07509;Louise Maria Tappe gen. Gödeken;1907-09-17 (HOR_KB009_1-009-05);;0
+F01988;I07511;Johann Müller;I07512;Maria Ginsky;1907-09-22 (HOR_KB009_1-009-06);;0
+F01989;I07513;Richard Zimmermann;I06373;Johanna Saarmann;1907-09-25 (HOR_KB009_1-009-07);;0
+F01990;I07516;Viktor Riedel;I07517;Anna Krüger;1907-10-20 (HOR_KB009_1-009-08);;0
+F01991;I07520;Joseph Makowiak;I07521;Rosa Schattka;1907-11-18 (HOR_KB009_1-009-10);;0
+F01992;I07522;Theodor Neuhaus;I07523;Antonia Chmielewski;1907-11-20 (HOR_KB009_1-009-09);;0
+F01993;I07524;Wilhelm Köster;I07525;Bernardine Beckmann;1907-11-24 (HOR_KB009_1-009-11);;0
+F01994;I07530;Ignatius Pawlak;I07531;Hedwig Kauch;1908 (HOR_KB009_1-010-01);;0
+F01995;I07532;Franz Pindara;I07533;Marianna Petzold;1908 (HOR_KB009_1-010-02);;0
+F01996;I07534;Ignaz Kodat;I07535;Friederike Buschmann;1908 (HOR_KB009_1-011-02);;0
+F01997;I07536;Heinrich Elfert;I07537;Maria Tigges;1908 (HOR_KB009_1-011-03);;0
+F01998;I07538;Joseph Perdec;I07539;Johanna Plaker;1908 (HOR_KB009_1-011-04);;0
+F01999;I07540;Albert Ostowicz;I07541;Jadwiga Gogol;1908 (HOR_KB009_1-011-05);;0
+F02000;I07542;Thomas Kopec;I07543;Catharina Paszkosiak;1908 (HOR_KB009_1-011-06);;0
+F02001;I07548;Franz August Bomholt;I07549;Clara Nowak verw. Mollmann;1908-02-11 (HOR_KB009_1-010-03);;0
+F02002;I07552;Stanislaus Pilarski;I07553;Catharina Cukiernik;1908-02-27 (HOR_KB009_1-010-04);;0
+F02003;I07555;Adalbert Taterka;I07556;Boleslawa Lubiejewski;1908-03-03 (HOR_KB009_1-010-05);;0
+F02004;I07569;Wilhelm Pieper;I07570;Anna Frentrup;1908-05-05 (HOR_KB009_1-010-06);;0
+F02005;I06223;Wilhelm Sinder;I07573;Friederike Rothe;1908-05-19 (HOR_KB009_1-010-07);;0
+F02006;I06198;Joseph Hubert Stratmann;I07575;Emma Stratmann geb. Leupold;1908-05-27 (HOR_KB009_1-010-08);;0
+F02007;I07579;Michael Michalak;I07580;Maria Catharina Saarmann;1908-06-11 (HOR_KB009_1-010-09);;0
+F02008;I07582;August Klären;I06191;Francisca Peveling;1908-06-23 (HOR_KB009_1-010-10);;0
+F02009;I07583;Franz Kotzbach;I07584;Marianna Sobaszek;1908-06-23 (HOR_KB009_1-010-11);;0
+F02010;I07591;Johann Tuchshofer;I07592;Anna Krottmeyer;1908-07-28 (HOR_KB009_1-011-01);;0
+F02011;I07605;Matthäus Smrekar;I07606;Anna Lukanc;1908-09-28 (HOR_KB009_1-011-07);;0
+F02012;I07612;Heinrich Wilhelm Julius Brenzel;I06040;Francisca Johanna Wieland;1908-11-10 (HOR_KB009_1-011-08);;0
+F02013;I07614;Adalbert Kempinski;I07615;Constantia Łakowska;1908-12-19 (HOR_KB009_1-011-09);;0
+F02014;I07618;Franz Klarzynski;I07619;Johanna Makrutzki;1908-12-22 (HOR_KB009_1-011-10);;0
+F02015;I05892;Carl Philip Müschenborn;I07627;Theresia Heisterkamp;1909-02-16 (HOR_KB009_1-012-01);;0
+F02016;I07628;Anton Maniak;I07629;Cornelia Kalinowska;1909-02-16 (HOR_KB009_1-012-02);;0
+F02017;I07631;Joseph Filipiak;I07632;Franziska Wielinska;1909-03-02 (HOR_KB009_1-012-03);;0
+F02018;I07639;Heinrich Gottfried Elfert;I07640;Auguste Michels;1909-04-27 (HOR_KB009_1-012-04);;0
+F02019;I07643;Heinrich Goos;I07644;Maria Bernardine Schröder;1909-05-11 (HOR_KB009_1-012-05);;0
+F02020;I07648;Heinrich Wilhelm Zigger;I06312;Gertrud Josephine Rombeck;1909-06-16 (HOR_KB009_1-012-06);;0
+F02021;I07656;Johannes Tönnes;I06303;Elisabeth Bencke;1909-09-09 (HOR_KB009_1-012-07);;0
+F02022;I07657;Paul Stiller;I07658;Anna Steppling;1909-09-12 (HOR_KB009_1-012-08);;0
+F02023;I07659;Johannes Schnettger;I07660;Johanna Schulte-Havermann;1909-09-19 (HOR_KB009_1-012-09);;0
+F02024;I07665;Carl Schwarzhoff;I07666;Carolina Tullius;1909-10-10 (HOR_KB009_1-012-10);;0
+F02025;I07668;Gustav Wiesmann;I07669;Anna Peveling gen. Schlüter;1909-10-26 (HOR_KB009_1-013-01);;0
+F02026;I07674;Friedrich Karl Berens;I06160;Lucia Wieland;1909-11-24 (HOR_KB009_1-013-02);;0
+F02027;I07680;Anton Michalak;I07681;Stanislawa Kosik;1910 (HOR_KB009_1-013-08);;0
+F02028;I07682;Joseph Taczkiewicz;I07683;Antonia Kolanczyk;1910 (HOR_KB009_1-013-10);;0
+F02029;I07684;Joseph Michalak;I07685;Marianna Konieczna;1910 (HOR_KB009_1-014-02);;0
+F02030;I07686;Heinrich Brüggemann;I07687;Eugenie Haesel;1910 (HOR_KB009_1-014-03);;0
+F02031;I07688;Adalbert Kowala;I07689;Josepha Dankowska;1910-01-16 (HOR_KB009_1-013-03);;0
+F02032;I06117;Joseph Anton Lettmann;I07692;Anna Strotmann;1910-01-25 (HOR_KB009_1-013-04);;0
+F02033;I07693;Johann Wieczorek;I07694;Josepha Szczepaniak;1910-02-05 (HOR_KB009_1-013-05);;0
+F02034;I07703;Carl Wilhelm Klauke;I06200;Elis. Sibilla Beckmann;1910-04-12 (HOR_KB009_1-013-06);;0
+F02035;I06236;Johannes Hermann Breukmann;I07706;Anna Mertens;1910-04-20 (HOR_KB009_1-013-07);;0
+F02036;I07710;Johann Giezek;I07711;Marianna Psikus;1910-05-24 (HOR_KB009_1-013-09);;0
 F02037;I05801;Franz Schwalvenberg;I05747;Elisabeth Cäcilia Schulte;1910-06-07 (HOR_KB009_1-013-11);;0
-F02038;I07716;Joseph Lüning;I06248;Hermine Johanna Schulte;1910-06-23 (HOR_KB009_1-014-01);;0
-F02039;I07719;Franz Tennemann;I07720;Maria Hölscher;1910-07-10 (HOR_KB009_1-014-04);;0
-F02040;I07726;Joseph Hölscher;I07727;Anna Schulte-Havermann;1910-08-07 (HOR_KB009_1-014-05);;0
-F02041;I07734;Hermann Bomas;I07735;Anna Kaufmanns-Ännken;1910-08-21 (HOR_KB009_1-014-06);;0
-F02042;I07736;Anton Rennefeld;I07737;Carolina Tönnies gen. Lötte;1910-09-01 (HOR_KB009_1-014-08);;0
-F02043;I07738;Heinrich Trachternach;I06338;Anna Maria Elisabeth Mehr;1910-09-06 (HOR_KB009_1-014-07);;0
-F02044;I07744;Albert Fimpler;I07745;Maria Stroth;1910-10-09 (HOR_KB009_1-014-09);;0
-F02045;I07746;Wilhelm Weitkamp-Neuhaus;I07747;Luise Steller;1910-10-16 (HOR_KB009_1-014-10);;0
-F02046;I07750;Stanislaus Grobelny;I07751;Gertrud Ader;1910-10-25 (HOR_KB009_1-014-11);;0
-F02047;I07755;Laurentius Pindara;I07756;Maria Kajorowska;1910-11-20 (HOR_KB009_1-015-01);;0
-F02048;I07763;Stanislaus Jerusel;I07764;Veronika Makowiak;1911-01-29 (HOR_KB009_1-015-02);;0
-F02049;I07770;Theodor Wilhelm Lukas;I07771;Maria Liebing;1911-02-22 (HOR_KB009_1-015-03);;0
-F02050;I06293;Wilhelm Kalb;I07776;Maria Waterkotte;1911-04-27 (HOR_KB009_1-015-04);;0
-F02051;I07782;Emil Wiesmann;I07783;Elisabeth Schlingermann;1911-05-28 (HOR_KB009_1-015-05);;0
-F02052;I07784;Casimir Gaszka;I07785;Marianna Surdyk;1911-05-28 (HOR_KB009_1-015-06);;0
-F02053;I07809;Johannes Dzienny;I07810;Victoria Wezek;1911-10-15 (HOR_KB009_1-015-07);;0
-F02054;I07812;Wilhelm Elfert;I07813;Auguste Brockmann;1911-11-15 (HOR_KB009_1-015-08);;0
-F02055;I07819;Johann Schulte-Havermann;I07820;Wilhelmine Teismann;1912-01-14 (HOR_KB009_1-015-09);;0
-F02056;I07823;Joseph Kazmierczak;I07824;Anna Petzold;1912-01-21 (HOR_KB009_1-015-10);;0
-F02057;I07834;Joseph Adolf Triffterer;I06306;Antonia Hedwig Behler;1912-04-16 (HOR_KB009_1-016-01);;0
-F02058;I07837;Heinrich Kettler;I07838;Lisette Kalb;1912-05-05 (HOR_KB009_1-016-02);;0
+F02038;I07715;Joseph Lüning;I06248;Hermine Johanna Schulte;1910-06-23 (HOR_KB009_1-014-01);;0
+F02039;I07718;Franz Tennemann;I07719;Maria Hölscher;1910-07-10 (HOR_KB009_1-014-04);;0
+F02040;I07725;Joseph Hölscher;I07726;Anna Schulte-Havermann;1910-08-07 (HOR_KB009_1-014-05);;0
+F02041;I07733;Hermann Bomas;I07734;Anna Kaufmanns-Ännken;1910-08-21 (HOR_KB009_1-014-06);;0
+F02042;I07735;Anton Rennefeld;I07736;Carolina Tönnies gen. Lötte;1910-09-01 (HOR_KB009_1-014-08);;0
+F02043;I07737;Heinrich Trachternach;I06338;Anna Maria Elisabeth Mehr;1910-09-06 (HOR_KB009_1-014-07);;0
+F02044;I07743;Albert Fimpler;I07744;Maria Stroth;1910-10-09 (HOR_KB009_1-014-09);;0
+F02045;I07745;Wilhelm Weitkamp-Neuhaus;I07746;Luise Steller;1910-10-16 (HOR_KB009_1-014-10);;0
+F02046;I07749;Stanislaus Grobelny;I07750;Gertrud Ader;1910-10-25 (HOR_KB009_1-014-11);;0
+F02047;I07754;Laurentius Pindara;I07755;Maria Kajorowska;1910-11-20 (HOR_KB009_1-015-01);;0
+F02048;I07762;Stanislaus Jerusel;I07763;Veronika Makowiak;1911-01-29 (HOR_KB009_1-015-02);;0
+F02049;I07769;Theodor Wilhelm Lukas;I07770;Maria Liebing;1911-02-22 (HOR_KB009_1-015-03);;0
+F02050;I06293;Wilhelm Kalb;I07775;Maria Waterkotte;1911-04-27 (HOR_KB009_1-015-04);;0
+F02051;I07781;Emil Wiesmann;I07782;Elisabeth Schlingermann;1911-05-28 (HOR_KB009_1-015-05);;0
+F02052;I07783;Casimir Gaszka;I07784;Marianna Surdyk;1911-05-28 (HOR_KB009_1-015-06);;0
+F02053;I07808;Johannes Dzienny;I07809;Victoria Wezek;1911-10-15 (HOR_KB009_1-015-07);;0
+F02054;I07811;Wilhelm Elfert;I07812;Auguste Brockmann;1911-11-15 (HOR_KB009_1-015-08);;0
+F02055;I07818;Johann Schulte-Havermann;I07819;Wilhelmine Teismann;1912-01-14 (HOR_KB009_1-015-09);;0
+F02056;I07822;Joseph Kazmierczak;I07823;Anna Petzold;1912-01-21 (HOR_KB009_1-015-10);;0
+F02057;I07833;Joseph Adolf Triffterer;I06306;Antonia Hedwig Behler;1912-04-16 (HOR_KB009_1-016-01);;0
+F02058;I07836;Heinrich Kettler;I07837;Lisette Kalb;1912-05-05 (HOR_KB009_1-016-02);;0
 F02059;I06168;Wilhelm Behler;I06311;Antonette Gellenbeck;1912-05-14 (HOR_KB009_1-016-03);;0
-F02060;I07842;Eugen Gustav Gies;I06362;Maria Anna Benke;1912-05-21 (HOR_KB009_1-016-04);;0
-F02061;I07855;Anton Brinkmöller;I07856;Elisabeth Beckmann;1912-08-25 (HOR_KB009_1-016-05);;0
-F02062;I07862;Emil Gebauer;I07863;Helene Wlazik;1912-10-13 (HOR_KB009_1-016-06);;0
-F02063;I07867;Heinrich Brinkmöller;I07868;Maria Buermann;1912-10-27 (HOR_KB009_1-016-07);;0
-F02064;I07869;Hermann Teismann;I07870;Anna Lissmann;1912-10-27 (HOR_KB009_1-016-08);;0
-F02065;I07874;Valentin Kmieczak;I07875;Veronika Barowiak;1912-11-10 (HOR_KB009_1-016-09);;0
-F02066;I06181;Franz Clemens Rombeck;I07878;Maria Dierkes;1912-11-28 (HOR_KB009_1-016-10);;0
-F02067;I07885;Ignatz Tomaszewski;I07886;Marianna Patalas;1913 (HOR_KB009_1-017-08);;0
-F02068;I06339;Ludwig Karl Schwarzhoff;I07889;Frieda Witteborg;1913-01-15 (HOR_KB009_1-017-01);;0
-F02069;I07901;Michael Kuzlan;I07902;Josepha Kuzlan geb. Jankowiak;1913-04-24 (HOR_KB009_1-017-02);;0
-F02070;I07903;Franz Giezek;I07904;Marianna Bawolska;1913-04-29 (HOR_KB009_1-017-03);;0
-F02071;I07906;Theodor Tömann;I07907;Maria Kötter gen. Hülshoff;1913-06-10 (HOR_KB009_1-017-04);;0
-F02072;I07908;Adolf Peveling;I07909;Anna Böster;1913-06-17 (HOR_KB009_1-017-05);;0
-F02073;I07910;Albert Piehs;I07911;Johanna Dreber;1913-06-18 (HOR_KB009_1-017-06);;0
-F02074;I06289;Johann Hermann Fischer;I07912;Ludovica Siepe;1913-06-25 (HOR_KB009_1-017-07);;0
-F02075;I07929;Heinrich Johann Wessinghagen;I07930;Carolina Fischer;1913-10-23 (HOR_KB009_1-017-09);;0
-F02076;I07937;Paul Schulz;I07938;Valeria Ziolkowski;1914-01-13 (HOR_KB009_1-018-01);;0
-F02077;I05856;Heinrich Schulte;I07941;Franziska Baumeister;1914-01-21 (HOR_KB009_1-018-02);;0
-F02078;I07950;Ignatz Kaczmarek (jetzt Kreczman);I06517;Elisabeth Bussmann;1914-04-25 (HOR_KB009_1-018-03);;0
-F02079;I06188;Hermann Wilhelm Peveling;I07954;Josephine Aufderkamp;1914-05-12 (HOR_KB009_1-018-04);;0
-F02080;I07956;Anton Kaczmarek;I07957;Gertrud Riemann;1914-05-14 (HOR_KB009_1-018-05);;0
-F02081;I07958;Friedrich Hüning;I07959;Johanna Sinder;1914-05-19 (HOR_KB009_1-018-06);;0
-F02082;I07960;Paul Neugebauer;I07961;Pauline Geissler;1914-05-22 (HOR_KB009_1-018-07);;0
+F02060;I07841;Eugen Gustav Gies;I06362;Maria Anna Benke;1912-05-21 (HOR_KB009_1-016-04);;0
+F02061;I07854;Anton Brinkmöller;I07855;Elisabeth Beckmann;1912-08-25 (HOR_KB009_1-016-05);;0
+F02062;I07861;Emil Gebauer;I07862;Helene Wlazik;1912-10-13 (HOR_KB009_1-016-06);;0
+F02063;I07866;Heinrich Brinkmöller;I07867;Maria Buermann;1912-10-27 (HOR_KB009_1-016-07);;0
+F02064;I07868;Hermann Teismann;I07869;Anna Lissmann;1912-10-27 (HOR_KB009_1-016-08);;0
+F02065;I07873;Valentin Kmieczak;I07874;Veronika Barowiak;1912-11-10 (HOR_KB009_1-016-09);;0
+F02066;I06181;Franz Clemens Rombeck;I07877;Maria Dierkes;1912-11-28 (HOR_KB009_1-016-10);;0
+F02067;I07884;Ignatz Tomaszewski;I07885;Marianna Patalas;1913 (HOR_KB009_1-017-08);;0
+F02068;I06339;Ludwig Karl Schwarzhoff;I07888;Frieda Witteborg;1913-01-15 (HOR_KB009_1-017-01);;0
+F02069;I07900;Michael Kuzlan;I07901;Josepha Kuzlan geb. Jankowiak;1913-04-24 (HOR_KB009_1-017-02);;0
+F02070;I07902;Franz Giezek;I07903;Marianna Bawolska;1913-04-29 (HOR_KB009_1-017-03);;0
+F02071;I07905;Theodor Tömann;I07906;Maria Kötter gen. Hülshoff;1913-06-10 (HOR_KB009_1-017-04);;0
+F02072;I07907;Adolf Peveling;I07908;Anna Böster;1913-06-17 (HOR_KB009_1-017-05);;0
+F02073;I07909;Albert Piehs;I07910;Johanna Dreber;1913-06-18 (HOR_KB009_1-017-06);;0
+F02074;I06289;Johann Hermann Fischer;I07911;Ludovica Siepe;1913-06-25 (HOR_KB009_1-017-07);;0
+F02075;I07928;Heinrich Johann Wessinghagen;I07929;Carolina Fischer;1913-10-23 (HOR_KB009_1-017-09);;0
+F02076;I07936;Paul Schulz;I07937;Valeria Ziolkowski;1914-01-13 (HOR_KB009_1-018-01);;0
+F02077;I05856;Heinrich Schulte;I07940;Franziska Baumeister;1914-01-21 (HOR_KB009_1-018-02);;0
+F02078;I07949;Ignatz Kaczmarek (jetzt Kreczman);I06517;Elisabeth Bussmann;1914-04-25 (HOR_KB009_1-018-03);;0
+F02079;I06188;Hermann Wilhelm Peveling;I07953;Josephine Aufderkamp;1914-05-12 (HOR_KB009_1-018-04);;0
+F02080;I07955;Anton Kaczmarek;I07956;Gertrud Riemann;1914-05-14 (HOR_KB009_1-018-05);;0
+F02081;I07957;Friedrich Hüning;I07958;Johanna Sinder;1914-05-19 (HOR_KB009_1-018-06);;0
+F02082;I07959;Paul Neugebauer;I07960;Pauline Geissler;1914-05-22 (HOR_KB009_1-018-07);;0
 F02083;I06297;Johannes Brockmann (Breukmann);I06310;Antonia Bernardine Wieland;1914-07-08 (HOR_KB009_1-018-08);;0
-F02084;I07966;Hugo Schippmann;I06444;Elisabeth Stratmann;1914-07-08 (HOR_KB009_1-018-09);;0
-F02085;I07970;Johannes Gores;I07971;Agnes Brinckmöller;1914-08-02 (HOR_KB009_1-018-10);;0
-F02086;I07972;Valentin Kaluzni;I07973;Auguste Schulte;1914-08-02 (HOR_KB009_1-018-11);;0
-F02087;I07992;Heinrich Wiebringhaus;I07993;Emilie Benke;1915-01-20 (HOR_KB009_1-019-01);;0
-F02088;I08015;Bernard Saarmann;I08016;Agnes Elisabeth Bauernfeind;1915-06-26 (HOR_KB009_1-019-02);;0
-F02089;I08055;Maximilian Krause;I08056;Auguste Lukas;1916-05-09 (HOR_KB009_1-019-03);;0
-F02090;I08062;Johann Kott;I08063;Stanislawa Stutzki;1916-06-19 (HOR_KB009_1-019-04);;0
-F02091;I08065;Wilhelm Anton Hubert Hölsker;I08066;Anna Antonette Neissen;1916-08-26 (HOR_KB009_1-019-05);;0
-F02092;I06547;Johann Otto Wach;I08077;Anna Maria Nocker;1917-01-30 (HOR_KB009_1-019-06);;0
-F02093;I08081;August Lukas;I08082;Adelheid Catharina van Hüth;1917-03-02 (HOR_KB009_1-019-07);;0
-F02094;I06366;Hermann Koppelkamp;I08086;Maria Aufderheide;1917-05-16 (HOR_KB009_1-020-01);;0
-F02095;I08089;Stanislaus Paul;I08090;Catharina Paul geb. Janas;1917-06-14 (HOR_KB009_1-020-02);;0
-F02096;I06462;Wilhelm Schulte;I08094;Elisabeth Waterkotte;1917-10-16 (HOR_KB009_1-020-03);;0
-F02097;I08099;Hermann Rupieper;I08100;Maria Wach;1917-11-25 (HOR_KB009_1-020-04);;0
-F02098;I08111;Theodor Heinrich Vierhaus;I08112;Hedwig Hermine Dirks;1918-05-11 (HOR_KB009_1-020-05);;0
-F02099;I08114;Joseph Koppelkamp;I08115;Maria Hulda Send;1918-06-23 (HOR_KB009_1-020-06);;0
-F02100;I08117;Gustav Dirks;I08118;Elisabeth Dingemann;1918-09-01 (HOR_KB009_1-020-07);;0
-F02101;I08130;Joseph Grewe;I06750;Theresia Fischer;1919-01-28 (HOR_KB009_1-020-08);;0
-F02102;I06438;Johannes Kalb;I08132;Gertrud Spelbrink;1919-02-18 (HOR_KB009_1-020-09);;0
-F02103;I08136;Heinrich Hubbert;I06699;Francisca Wilhelmina Koppelkamp;1919-02-27 (HOR_KB009_1-020-10);;0
-F02104;I08137;Wilhelm Joseph Queren;I08138;Stanislawa Osiecka;1919-03-18 (HOR_KB009_1-021-01);;0
-F02105;I06620;Heinrich Kalb;I08147;Luise Müller;1919-10-28 (HOR_KB009_1-021-02);;0
-F02106;I08148;Friedrich Joszt;I08149;Franziska Barczak;1919-11-04 (HOR_KB009_1-021-03);;0
-F02107;I08151;Wilhelm Heinrich Trachternach;I08152;Maria Meer;1919-11-12 (HOR_KB009_1-021-04);;0
-F02108;I08155;Franz Kostedde;I06284;Bernardine Catharina Sinder;1919-11-25 (HOR_KB009_1-021-05);;0
-F02109;I08156;Hermann Spellbrink;I08157;Dorothea Zobel;1919-11-27 (HOR_KB009_1-021-06);;0
-F02110;I08158;Wilhelm Teismann;I08159;Antonia Lissmann;1920 (HOR_KB009_1-022-01);;0
-F02111;I08161;Friedrich Bergfort;I08162;Anna Wehlmann;1920-02-04 (HOR_KB009_1-021-07);;0
-F02112;I06610;Julius Rombeck;I08164;Antonia Hartmann;1920-02-11 (HOR_KB009_1-021-08);;0
-F02113;I08172;Franz Joseph Kraus;I08173;Maria Bernardine Pohlmann gen. Schürmann;1920-04-14 (HOR_KB009_1-021-09);;0
-F02114;I08174;Gerhard Stimberg;I08175;Johanna Brüske;1920-04-25 (HOR_KB009_1-021-11);;0
-F02115;I08176;Theodor Neisen;I06879;Bernardina Lucas;1920-04-29 (HOR_KB009_1-021-10);;0
-F02116;I08177;Johannes Wieland;I06587;Anna Stratmann;1920-05-16 (HOR_KB009_1-022-04);;0
-F02117;I06153;Heinrich Joseph Sindern;I08178;Theresia Schlinger;1920-05-19 (HOR_KB009_1-022-02);;0
-F02118;I08179;August Sindern;I08180;Anna Bilke;1920-05-19 (HOR_KB009_1-022-03);;0
-F02119;I08181;August Schaepe;I08182;Johanna Voogd;1920-05-24 (HOR_KB009_1-022-05);;0
-F02120;I08184;Theodor Tüllmann;I08185;Bernardine Jansen;1920-06-06 (HOR_KB009_1-022-06);;0
-F02121;I08187;Johannes Krandiek;I08188;Emma Elfert;1920-06-27 (HOR_KB009_1-022-07);;0
-F02122;I08189;Heinrich Elfert;I08190;Elisabeth Krandiek;1920-06-29 (HOR_KB009_1-022-08);;0
-F02123;I08191;Wilhelm Schneider;I08192;Maria Küper;1920-07-11 (HOR_KB009_1-022-09);;0
-F02124;I08195;Paul Löbbert;I08196;Elisabeth Notarp;1920-09-09 (HOR_KB009_1-022-10);;0
-F02125;I08197;Franz Rensmann;I08198;Maria Buerstedde;1920-09-19 (HOR_KB009_1-023-01);;0
-F02126;I08199;Georg Neisen;I06811;Antonia Gertrud Schwarzhoff;1920-09-30 (HOR_KB009_1-023-02);;0
-F02127;I08200;Wilhelm August Schnettger;I08201;Antonia Cäcilia Berenbrock;1920-10-07 (HOR_KB009_1-023-03);;0
-F02128;I08202;Heinrich Heimeyer;I08203;Anna Leinweber;1920-10-10 (HOR_KB009_1-023-04);;0
-F02129;I08207;Karl Haffkemeyer;I08208;Emma Stratmann;1920-12-05 (HOR_KB009_1-023-05);;0
-F02130;I08212;Wilhelm Heinrich;I08213;Katharina Lüning;1921 (HOR_KB009_1-025-07);;0
-F02131;I08214;Heinrich Rerker;I08215;Elisabeth Sophia Schürmann verw. Stegemann;1921-01-11 (HOR_KB009_1-023-06);;0
-F02132;I08222;Joseph Neumann;I08223;Antonia Piehs;1921-01-29 (HOR_KB009_1-023-07);;0
-F02133;I08224;Heinrich Koch;I08225;Helene Saarmann;1921-02-02 (HOR_KB009_1-023-08);;0
-F02134;I08227;Vinzent Lyskawka;I08228;Stanislawa Sobaszek;1921-04-13 (HOR_KB009_1-023-09);;0
+F02084;I07965;Hugo Schippmann;I06444;Elisabeth Stratmann;1914-07-08 (HOR_KB009_1-018-09);;0
+F02085;I07969;Johannes Gores;I07970;Agnes Brinckmöller;1914-08-02 (HOR_KB009_1-018-10);;0
+F02086;I07971;Valentin Kaluzni;I07972;Auguste Schulte;1914-08-02 (HOR_KB009_1-018-11);;0
+F02087;I07991;Heinrich Wiebringhaus;I07992;Emilie Benke;1915-01-20 (HOR_KB009_1-019-01);;0
+F02088;I08014;Bernard Saarmann;I08015;Agnes Elisabeth Bauernfeind;1915-06-26 (HOR_KB009_1-019-02);;0
+F02089;I08054;Maximilian Krause;I08055;Auguste Lukas;1916-05-09 (HOR_KB009_1-019-03);;0
+F02090;I08061;Johann Kott;I08062;Stanislawa Stutzki;1916-06-19 (HOR_KB009_1-019-04);;0
+F02091;I08064;Wilhelm Anton Hubert Hölsker;I08065;Anna Antonette Neissen;1916-08-26 (HOR_KB009_1-019-05);;0
+F02092;I06547;Johann Otto Wach;I08076;Anna Maria Nocker;1917-01-30 (HOR_KB009_1-019-06);;0
+F02093;I08080;August Lukas;I08081;Adelheid Catharina van Hüth;1917-03-02 (HOR_KB009_1-019-07);;0
+F02094;I06366;Hermann Koppelkamp;I08085;Maria Aufderheide;1917-05-16 (HOR_KB009_1-020-01);;0
+F02095;I08088;Stanislaus Paul;I08089;Catharina Paul geb. Janas;1917-06-14 (HOR_KB009_1-020-02);;0
+F02096;I06462;Wilhelm Schulte;I08093;Elisabeth Waterkotte;1917-10-16 (HOR_KB009_1-020-03);;0
+F02097;I08098;Hermann Rupieper;I08099;Maria Wach;1917-11-25 (HOR_KB009_1-020-04);;0
+F02098;I08110;Theodor Heinrich Vierhaus;I08111;Hedwig Hermine Dirks;1918-05-11 (HOR_KB009_1-020-05);;0
+F02099;I08113;Joseph Koppelkamp;I08114;Maria Hulda Send;1918-06-23 (HOR_KB009_1-020-06);;0
+F02100;I08116;Gustav Dirks;I08117;Elisabeth Dingemann;1918-09-01 (HOR_KB009_1-020-07);;0
+F02101;I08129;Joseph Grewe;I06750;Theresia Fischer;1919-01-28 (HOR_KB009_1-020-08);;0
+F02102;I06438;Johannes Kalb;I08131;Gertrud Spelbrink;1919-02-18 (HOR_KB009_1-020-09);;0
+F02103;I08135;Heinrich Hubbert;I06699;Francisca Wilhelmina Koppelkamp;1919-02-27 (HOR_KB009_1-020-10);;0
+F02104;I08136;Wilhelm Joseph Queren;I08137;Stanislawa Osiecka;1919-03-18 (HOR_KB009_1-021-01);;0
+F02105;I06620;Heinrich Kalb;I08146;Luise Müller;1919-10-28 (HOR_KB009_1-021-02);;0
+F02106;I08147;Friedrich Joszt;I08148;Franziska Barczak;1919-11-04 (HOR_KB009_1-021-03);;0
+F02107;I08150;Wilhelm Heinrich Trachternach;I08151;Maria Meer;1919-11-12 (HOR_KB009_1-021-04);;0
+F02108;I08154;Franz Kostedde;I06284;Bernardine Catharina Sinder;1919-11-25 (HOR_KB009_1-021-05);;0
+F02109;I08155;Hermann Spellbrink;I08156;Dorothea Zobel;1919-11-27 (HOR_KB009_1-021-06);;0
+F02110;I08157;Wilhelm Teismann;I08158;Antonia Lissmann;1920 (HOR_KB009_1-022-01);;0
+F02111;I08160;Friedrich Bergfort;I08161;Anna Wehlmann;1920-02-04 (HOR_KB009_1-021-07);;0
+F02112;I06610;Julius Rombeck;I08163;Antonia Hartmann;1920-02-11 (HOR_KB009_1-021-08);;0
+F02113;I08171;Franz Joseph Kraus;I08172;Maria Bernardine Pohlmann gen. Schürmann;1920-04-14 (HOR_KB009_1-021-09);;0
+F02114;I08173;Gerhard Stimberg;I08174;Johanna Brüske;1920-04-25 (HOR_KB009_1-021-11);;0
+F02115;I08175;Theodor Neisen;I06879;Bernardina Lucas;1920-04-29 (HOR_KB009_1-021-10);;0
+F02116;I08176;Johannes Wieland;I06587;Anna Stratmann;1920-05-16 (HOR_KB009_1-022-04);;0
+F02117;I06153;Heinrich Joseph Sindern;I08177;Theresia Schlinger;1920-05-19 (HOR_KB009_1-022-02);;0
+F02118;I08178;August Sindern;I08179;Anna Bilke;1920-05-19 (HOR_KB009_1-022-03);;0
+F02119;I08180;August Schaepe;I08181;Johanna Voogd;1920-05-24 (HOR_KB009_1-022-05);;0
+F02120;I08183;Theodor Tüllmann;I08184;Bernardine Jansen;1920-06-06 (HOR_KB009_1-022-06);;0
+F02121;I08186;Johannes Krandiek;I08187;Emma Elfert;1920-06-27 (HOR_KB009_1-022-07);;0
+F02122;I08188;Heinrich Elfert;I08189;Elisabeth Krandiek;1920-06-29 (HOR_KB009_1-022-08);;0
+F02123;I08190;Wilhelm Schneider;I08191;Maria Küper;1920-07-11 (HOR_KB009_1-022-09);;0
+F02124;I08194;Paul Löbbert;I08195;Elisabeth Notarp;1920-09-09 (HOR_KB009_1-022-10);;0
+F02125;I08196;Franz Rensmann;I08197;Maria Buerstedde;1920-09-19 (HOR_KB009_1-023-01);;0
+F02126;I08198;Georg Neisen;I06811;Antonia Gertrud Schwarzhoff;1920-09-30 (HOR_KB009_1-023-02);;0
+F02127;I08199;Wilhelm August Schnettger;I08200;Antonia Cäcilia Berenbrock;1920-10-07 (HOR_KB009_1-023-03);;0
+F02128;I08201;Heinrich Heimeyer;I08202;Anna Leinweber;1920-10-10 (HOR_KB009_1-023-04);;0
+F02129;I08206;Karl Haffkemeyer;I08207;Emma Stratmann;1920-12-05 (HOR_KB009_1-023-05);;0
+F02130;I08211;Wilhelm Heinrich;I08212;Katharina Lüning;1921 (HOR_KB009_1-025-07);;0
+F02131;I08213;Heinrich Rerker;I08214;Elisabeth Sophia Schürmann verw. Stegemann;1921-01-11 (HOR_KB009_1-023-06);;0
+F02132;I08221;Joseph Neumann;I08222;Antonia Piehs;1921-01-29 (HOR_KB009_1-023-07);;0
+F02133;I08223;Heinrich Koch;I08224;Helene Saarmann;1921-02-02 (HOR_KB009_1-023-08);;0
+F02134;I08226;Vinzent Lyskawka;I08227;Stanislawa Sobaszek;1921-04-13 (HOR_KB009_1-023-09);;0
 F02135;I06712;Theodor Saarmann;I06789;Antonia Michalak;1921-04-13 (HOR_KB009_1-024-01);;0
-F02136;I06513;Thomas Michalek;I08229;Antonia Möller;1921-06-15 (HOR_KB009_1-024-02);;0
-F02137;I08232;Emil Weichler;I08233;Johanna Barczak;1921-06-30 (HOR_KB009_1-024-03);;0
-F02138;I08234;Theodor Scheidtmann;I08235;Antonia Pohlmann gen. Schürmann;1921-06-30 (HOR_KB009_1-024-04);;0
-F02139;I08236;Gustav Schwarze;I08237;Gertrud Meyer;1921-07-21 (HOR_KB009_1-024-05);;0
-F02140;I08240;Heinrich Frie;I08241;Maria Hoppe;1921-07-31 (HOR_KB009_1-024-08);;0
-F02141;I08242;Gottfried Josef Heinrich Haarkötter;I06771;Elisabeth Auguste Elfert;1921-08-05 (HOR_KB009_1-024-06);;0
-F02142;I08243;Anton Stowasser;I08244;Franziska Prochaszka;1921-08-07 (HOR_KB009_1-024-07);;0
-F02143;I08247;Johann Schneider;I08248;Maria Bilke;1921-09-28 (HOR_KB009_1-024-09);;0
+F02136;I06513;Thomas Michalek;I08228;Antonia Möller;1921-06-15 (HOR_KB009_1-024-02);;0
+F02137;I08231;Emil Weichler;I08232;Johanna Barczak;1921-06-30 (HOR_KB009_1-024-03);;0
+F02138;I08233;Theodor Scheidtmann;I08234;Antonia Pohlmann gen. Schürmann;1921-06-30 (HOR_KB009_1-024-04);;0
+F02139;I08235;Gustav Schwarze;I08236;Gertrud Meyer;1921-07-21 (HOR_KB009_1-024-05);;0
+F02140;I08239;Heinrich Frie;I08240;Maria Hoppe;1921-07-31 (HOR_KB009_1-024-08);;0
+F02141;I08241;Gottfried Josef Heinrich Haarkötter;I06771;Elisabeth Auguste Elfert;1921-08-05 (HOR_KB009_1-024-06);;0
+F02142;I08242;Anton Stowasser;I08243;Franziska Prochaszka;1921-08-07 (HOR_KB009_1-024-07);;0
+F02143;I08246;Johann Schneider;I08247;Maria Bilke;1921-09-28 (HOR_KB009_1-024-09);;0
 F02144;I06732;Franz Schwalvenberg;I06650;Anna Maria Wegmann;1921-10-05 (HOR_KB009_1-024-10);;0
-F02145;I08249;Wilhelm Predeck;I08250;Auguste Hoppmann;1921-10-12 (HOR_KB009_1-025-01);;0
-F02146;I08251;Wilhelm Schröder;I08252;Lucia Schneider;1921-10-12 (HOR_KB009_1-025-02);;0
-F02147;I08253;Anton Kulisch;I08254;Wilhelmine Kranz;1921-10-18 (HOR_KB009_1-025-03);;0
-F02148;I08255;Franz Sträterhoff;I08256;Theresia Röling;1921-11-08 (HOR_KB009_1-025-04);;0
-F02149;I08257;Heinrich Wilhelm Kölker;I08258;Elisabeth Berens;1921-11-22 (HOR_KB009_1-025-05);;0
-F02150;I08259;Arnold Fischbeck;I08260;Sybilla Sinder;1921-11-26 (HOR_KB009_1-025-06);;0
-F02151;I08267;Valentin Bätz;I08268;Mathilde Nürenberg;1922-02-05 (HOR_KB009_1-025-08);;0
-F02152;I08269;Jakob Kalb;I08270;Hermine Bauernfeind;1922-02-22 (HOR_KB009_1-025-09);;0
-F02153;I08374;Johann Hegemann;I08375;Maria Dirks;;I08373;1
-F02154;I08377;Germitsch;;;;I08376;1
-F02155;I08382;Bencke;I08383;Elisabeth Hamphoff;;I08381;1
+F02145;I08248;Wilhelm Predeck;I08249;Auguste Hoppmann;1921-10-12 (HOR_KB009_1-025-01);;0
+F02146;I08250;Wilhelm Schröder;I08251;Lucia Schneider;1921-10-12 (HOR_KB009_1-025-02);;0
+F02147;I08252;Anton Kulisch;I08253;Wilhelmine Kranz;1921-10-18 (HOR_KB009_1-025-03);;0
+F02148;I08254;Franz Sträterhoff;I08255;Theresia Röling;1921-11-08 (HOR_KB009_1-025-04);;0
+F02149;I08256;Heinrich Wilhelm Kölker;I08257;Elisabeth Berens;1921-11-22 (HOR_KB009_1-025-05);;0
+F02150;I08258;Arnold Fischbeck;I08259;Sybilla Sinder;1921-11-26 (HOR_KB009_1-025-06);;0
+F02151;I08266;Valentin Bätz;I08267;Mathilde Nürenberg;1922-02-05 (HOR_KB009_1-025-08);;0
+F02152;I08268;Jakob Kalb;I08269;Hermine Bauernfeind;1922-02-22 (HOR_KB009_1-025-09);;0
+F02153;I08373;Johann Hegemann;I08374;Maria Dirks;;I08372;1
+F02154;I08376;Germitsch;;;;I08375;1
+F02155;I08381;Bencke;I08382;Elisabeth Hamphoff;;I08380;1
