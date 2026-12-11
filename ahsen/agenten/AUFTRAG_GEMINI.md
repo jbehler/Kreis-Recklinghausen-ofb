@@ -28,7 +28,7 @@ Heiraten und Sterbefälle gehören **nicht** zu diesem Auftrag.
    Bilder **nie einchecken** (CC BY-NC-ND, `*.jpg` steht in `.gitignore`).
 4. **Pakete zu 5 Bildern**, nacheinander. Ausschnitte mit `horneburg/tile.py` wie in der Datteln-Anleitung
    (je Doppelseite links und rechts mit gleichen y-Bereichen, für schwierige Wörter enger und breiter).
-5. Ausgabe: `ahsen/agenten/<SIG>_<von>-<bis>.txt` (18 Felder, Pipe-getrennt) und `…_sonstiges.txt`.
+5. Ausgabe: `ahsen/agenten/<SIG>_<von>-<bis>.txt` (18 Felder, Pipe-getrennt, kein `|` im Feldtext) und `…_sonstiges.txt`.
    IDs `AHS_<SIG>-<Bild dreistellig>-<Nr. zweistellig>`, z. B. `AHS_KB015-003-01`.
 6. **Nach jedem Bild** die Datei speichern und `KB015 <Bild> fertig` an `ahsen/agenten/fortschritt.txt` anhängen.
 7. Nach jedem Paket `python3 ahsen/ahsen2csv.py`. Das Skript prüft Feldanzahl und doppelte IDs. Kontrolle:
@@ -69,6 +69,7 @@ Horneburg, Datteln oder Waltrop wohnen, kommt eine Zeile in `querverweise.csv`. 
 - Datteln hat Taufen 1840–1897 (`datteln/taufen_datteln.csv`);
 - Waltrop hat Taufen ab 1855 (`waltrop/taufen_waltrop.csv`).
 Nichts in Horneburg, Datteln oder Waltrop ändern.
+**Kein Semikolon im Text von `querverweise.csv`** (Trennzeichen ist `;`, ein Semikolon in Hinweis oder Begründung verschiebt die Spalten): stattdessen Komma oder Gedankenstrich. Nach jeder Änderung `python3 pruefe_querverweise.py` (muss „0 fehlerhaft“ melden).
 
 ## Abschluss jedes Pakets
 - Commit nur mit `ahsen/agenten/*.txt`, `ahsen/agenten/fortschritt.txt`, `ahsen/taufen_ahsen*.csv`,

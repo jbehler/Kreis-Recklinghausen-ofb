@@ -31,4 +31,8 @@ Nach jedem Bild „KB006 <Bild> fertig“ in fortschritt.txt.
 ## Suchauftrag (Dez. 2026)
 Gesucht wird die Taufe von **Bernardus Henricus Peler/Pelers/Beler/Behler** (⚭ Horneburg 24.4.1736 [[HOR_KB002_2-009-07]], Dimissoriale
 des Bräutigams), auch Pähler/Böhler/Peeler, sowie Taufen mit Paten **im Hove / Meyer(sche) zu Meckinghoven**. Fundstellen zusätzlich in
-`querverweise.csv` eintragen (Status „vorschlag“, Entscheidung Jörg).
+`querverweise.csv` eintragen (Status „vorschlag“, Entscheidung Jörg). Dort kein Semikolon im Text (Trennzeichen), danach
+`python3 pruefe_querverweise.py`. In den Transkriptionsdateien kein `|` im Feldtext.
+
+## Abschrift AS001 (Dez. 2026)
+AS001 ist eine maschinenschriftliche Abschrift der Datteln-Taufen 1643–1712 (KB006 = AS001 Bilder 155–214, je Eintrag Datum, Kind, E. = Eltern, P. = Paten, mit Seitenverweis auf das Original). Zum Gegenlesen unsicherer Stellen nutzen, aber nicht ungeprüft übernehmen (der Abschreiber hat sich auch verlesen). Abweichungen in der Bemerkung vermerken („Abschrift AS001 Bild NNN: …“). Bilder laden: Bildliste `datteln/scans/AS001/index.csv`, Texterkennung z. B. `tesseract <bild> <aus> -l deu --psm 6`.

@@ -28,7 +28,7 @@ Heiraten und Sterbefälle von Waltrop gehören **nicht** zu diesem Auftrag.
 ## Arbeitsweise
 - **Pakete zu 5 Bildern**, nacheinander, nicht parallel.
 - Ausschnitte wie in der Datteln-Anleitung (linke und rechte Seite mit gleichen y-Bereichen), mit `horneburg/tile.py`.
-- Ausgabe: `waltrop/agenten/<SIG>_<von>-<bis>.txt` (18 Felder, Pipe-getrennt) und `…_sonstiges.txt`.
+- Ausgabe: `waltrop/agenten/<SIG>_<von>-<bis>.txt` (18 Felder, Pipe-getrennt, kein `|` im Feldtext) und `…_sonstiges.txt`.
   IDs `WAL_<SIG>-<Bild dreistellig>-<Nr. zweistellig>`, z. B. `WAL_KB022_1-062-11`.
 - **Nach jedem Bild** die Datei speichern und eine Zeile `<SIG> <Bild> fertig` an `waltrop/agenten/fortschritt.txt` anhängen.
 - Nach jedem Paket `python3 waltrop/waltrop2csv.py` (prüft Feldanzahl und doppelte IDs, schreibt
@@ -61,6 +61,8 @@ dem die Eltern in Horneburg oder Datteln wohnen, kommt eine Zeile in `querverwei
 | Status | siehe unten |
 | Begruendung | warum Ziel_ID passt, mit Verweisen `[[ID]]` |
 | Entscheidung | leer lassen, hier trägt Jörg J oder N ein |
+
+**Kein Semikolon im Text von `querverweise.csv`** (Trennzeichen ist `;`, ein Semikolon in Hinweis oder Begründung verschiebt die Spalten): stattdessen Komma oder Gedankenstrich. Nach jeder Änderung `python3 pruefe_querverweise.py` (muss „0 fehlerhaft“ melden).
 
 **2. Im anderen Buch suchen.**
 - **Horneburg** ist vollständig erfasst: `horneburg/taufen.csv`, `heiraten.csv`, `sterbefaelle.csv`,
