@@ -24,7 +24,6 @@
 ;STA-Tod=Tod;STA_S_1891-023;HOR_KB008_2-044-04;60;"Schreibweise abweichend: Standesamt Joseph Benke (4 Monate 23 Tage), Kirchenbuch Joseph Beste? (4 M. 25 T.); Tod 0 Tage"
 ;STA-Tod=Tod;STA_S_1891-066;HOR_KB008_2-045-02;50;"Schreibweise abweichend: Standesamt (ohne Vornamen) Kimpler? (1/2 Stunde), Kirchenbuch  Fimpler (Kind); Tod 0 Tage"
 ;STA-Tod=Tod;STA_S_1892-086;HOR_KB008_2-046-09;50;"Schreibweise abweichend: Standesamt Maria Catharina Bußmann (11 Monate 1 Tag), Kirchenbuch Maria Agnes Bußmann (11 M.); Tod 0 Tage"
-;STA-Tod=Tod;STA_S_1892-093;HOR_KB008_2-047-02;60;"Schreibweise abweichend: Standesamt Maria Staab (28 Tage), Kirchenbuch Maria Haab? (28 T.); Tod 0 Tage"
 ;STA-Tod=Tod;STA_S_1893-072;HOR_KB008_2-048-03;70;"Schreibweise abweichend: Standesamt Otto Joseph Wach (2 Jahre), Kirchenbuch Joseph Otto Weeh? (2 J. 2 M. 18 T.); Tod 0 Tage"
 ;STA-Tod=Tod;STA_S_1893-074;HOR_KB008_2-048-04;60;"Schreibweise abweichend: Standesamt Lina Therese Strätehoff (1 Monat), Kirchenbuch Theresia Hermine Caroline Kräuterhoff? (1 M. 7 T.); Tod 0 Tage"
 ;STA-Tod=Tod;STA_S_1893-098;HOR_KB008_2-048-09;70;"Schreibweise abweichend: Standesamt Heinrich Gustav Hoffmann? (4 Jahre), Kirchenbuch Heinrich Gustav Hoppmann (4 J. 8 M.); Tod 0 Tage"
@@ -667,7 +666,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB009_1-022-08:B;HOR_KB007-024-05;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
 ;Heirat->Taufe;HOR_KB009_1-022-08:B;HOR_KB007-034-05;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB009_1-023-05:F;HOR_KB007-067-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;HOR_KB009_1-024-08:F;HOR_KB007-066-12;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB009_1-025-04:B;HOR_KB007-012-02;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB009_1-025-04:B;HOR_KB007-063-09;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB009_1-025-04:F;HOR_KB007-074-12;40;Vorname+Familienname, Alter passt
