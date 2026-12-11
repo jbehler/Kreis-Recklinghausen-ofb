@@ -8839,7 +8839,7 @@
 1 SEX M
 1 FAMS @F00491@
 0 @I01190@ INDI
-1 NAME Angelina /Hockerbinck/
+1 NAME Angelina /Hockenbrink/
 1 SEX F
 1 FAMS @F00491@
 0 @I01191@ INDI
@@ -11959,7 +11959,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_3/?pg=16 (ID HOR_KB001_3-016-09)
 1 NOTE Sterbeeintrag: Herr, Doktor der Rechte
 0 @I01598@ INDI
-1 NAME Ernestus Wilhelmus /Schepcke/
+1 NAME Ernestus Wilhelmus /Schencke/
 1 SEX M
 1 CHR
 2 DATE 31 AUG 1706
@@ -11968,10 +11968,10 @@
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 52, S. 100: 31 augusti
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=52 (ID HOR_KB001_1-052-06)
-1 NOTE Taufeintrag unsicher: Vater_NN, Pate1, Pate2
+1 NOTE Taufeintrag unsicher: Pate1, Pate2
 1 FAMC @F00656@
 0 @I01599@ INDI
-1 NAME Wilhelmus /Schepcke/
+1 NAME Wilhelmus /Schencke/
 1 SEX M
 1 FAMS @F00656@
 0 @I01600@ INDI
@@ -92837,7 +92837,7 @@
 2 DATE 26 OCT 1690
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilhelmus Schomans, Theodorus Schencke
-2 NOTE praeviis tribus proclamationibus
+2 NOTE praeviis tribus proclamationibus; Braut im Text „Hocken-|brink“ (Zeilenumbruch), 12/2026 von Jörg gelesen (vorher Hockerbinck?); Taufe des Bräutigams offen: 1652 (Sohn von Diethericus) [[HOR_KB001_1-005-04]] oder 1658 (Sohn von Vincentius) 
 2 SOUR @S77@
 3 PAGE KB001_2, Bild 13, S. 133: 1690 26 8bris copulati sunt
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_2/?pg=13 (ID HOR_KB001_2-013-09)
