@@ -8150,19 +8150,19 @@
 1 SEX F
 1 FAMS @F00452@
 0 @I01099@ INDI
-1 NAME Anna Elisabeth /Schneider/
+1 NAME Anna Elisabeth /Schencke/
 1 SEX F
 1 CHR
 2 DATE 14 OCT 1686
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Wilhelm Schneider?, Anna Wemmers
+2 NOTE Paten: Wilhelm Schencke, Anna Wemmers
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 39, S. 75: Den 14 8bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=39 (ID HOR_KB001_1-039-13)
-1 NOTE Taufeintrag unsicher: Mutter_NN, Pate1
+1 NOTE Taufeintrag unsicher: Bemerkung
 1 FAMC @F00448@
 0 @I01100@ INDI
-1 NAME Elisabeth /Schneider/
+1 NAME Elisabeth /Schencke/
 1 SEX F
 1 FAMS @F00448@
 0 @I01101@ INDI
