@@ -311,7 +311,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB009_2-005-07;T:HOR_KB003-040-07:K;0;"Taufe 1818, kein Alter; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;HOR_KB009_2-005-07;T:HOR_KB007-013-02:K;0;"Taufe 1868, kein Alter; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;HOR_KB002_3-008-08;T:HOR_KB002_1-004-07:K;0;"Taufe 1715, kein Alter; Sterbeeintrag nennt andere Eltern?"
-;Tod->Person;HOR_KB005-015-04;T:HOR_KB003-007-09:K;-40;"Taufe 1782, kein Alter; Sterbeeintrag nennt andere Eltern?; Geburtsdatum passt nicht"
 ;Heirat->Taufe;HOR_KB001_2-011-03:F;HOR_KB001_1-015-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB001_2-011-04:F;HOR_KB001_1-007-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB001_2-011-08:F;HOR_KB001_1-008-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
