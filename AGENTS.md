@@ -38,9 +38,11 @@ horneburg/                 OFB Horneburg (St. Maria Magdalena) – vollständig 
   standesamt_heiraten.csv, standesamt_sterbefaelle.csv   Standesamt Waltrop (LAV NRW OWL, P 9/13), nur Horneburg
   verknuepfungen_manuell.csv   Jörgs Entscheidungen (J/N/VERBOTEN) mit Begründung  ← wichtigste Handarbeit
   verknuepfungen_auto.csv, verknuepfung_vorschlaege.csv   erzeugt von ofb_link.py
+  offene_faelle.md             ungeklärte Zuordnungen mit Quellen und Einschätzung (z. B. Fall 17 Schwarzhof 1815)
   ofb_personen.csv, ofb_familien.csv, horneburg_ofb.ged   Ergebnis (erzeugt)
   ofb_unstimmigkeiten.csv, ofb_konflikte.csv              Prüfergebnis (erzeugt, Ziel: leer)
   wikitree_*.csv/.txt          WikiTree-Abgleich und Begründungstexte
+  wikitree_ids_manuell.csv     WikiTree-ID von Hand je Erwähnung (z. B. `H:<Heirat-ID>:F` für eine Braut ohne Taufe), wird von ofb_link.py übernommen
   zeitung/                     Ergebnisse der Zeitungssuche (DDB)
   agenten/                     Transkriptions-Anleitungen und Rohdateien der Agenten
   scans/<Buch>/index.csv       Bildliste mit Matricula-/LAV-URLs (Bilder selbst nicht im Repo)
@@ -83,11 +85,14 @@ website/                   öffentliche Übersicht über alle OFBs (GitHub Pages
 1. `python3 ofb_link.py` (erzeugt Personen, Familien, GEDCOM, Vorschläge)
 2. `python3 pruefe.py` → muss `0 -> ofb_unstimmigkeiten.csv` melden
 3. Vorschläge ansehen: `python3 vorschlag.py next`; Entscheidungen speichern mit `entscheidung_add.py` (immer mit Begründung)
+   Typ `Heirat=Heirat` (Quelle/Ziel `<Heirat-ID>:B` bzw. `:F`) führt dieselbe Person in zwei Heiratseinträgen zusammen, z. B. Witwer ohne Horneburger Taufe.
+   Typ `Person=Person` (Quelle/Ziel als Erwähnung `T:<Taufe>:K/V/M`, `H:<Heirat>:B/F`, `S:<Tod>:D`) führt zwei beliebige Erwähnungen zusammen, z. B. Vater einer Taufe = Täufling, wenn die Heirat fehlt.
 4. `python3 begruendung.py` → `wikitree_begruendungen.txt`
 Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Prüfung).
 
 ## Stand (Dezember 2026)
 - Horneburg: Kirchenbücher und Standesamt erfasst und verknüpft; ca. 8.480 Personen, 2.178 Familien, Prüfung 0 Unstimmigkeiten.
+- Offene Fälle mit konkurrierenden Zuordnungen stehen in `horneburg/offene_faelle.md` (Fall 17: Taufe Anna Maria Franziska Schwarzhof 1815 = Ehefrau Ketteler † 1893 oder Ehefrau Veidt † 1899 Hörde?).
 - Offene Entscheidungen für Jörg: Wesener (Tod 1852 = Ehemann Füsting; Taufe 1771), Pühs/Püks gleiche Familie, Werner Bencke 1795; ca. 360 Heirat→Taufe- und 290 Tod→Person-Vorschläge, 75 STA-Tod=Tod-Vorschläge (Standesamt = Kirchenbuch bei abweichender Schreibweise, z. B. Inkmann/Jackmann).
 - Heirat→Taufe (Dez. 2026): die 255 offenen Fälle sind in 14 Musterfälle gruppiert (`horneburg/heirat_taufe_musterfaelle.md`, Zuordnung je Fall in `horneburg/heirat_taufe_gruppen.csv`). Jörgs Grundsatzentscheidungen M1–M14 stehen noch aus; danach Regeln in `ofb_link.py` bzw. `verknuepfungen_manuell.csv` übernehmen.
 - Horneburg 1640–1700 (Dez. 2026): Fehllesung „Schmidt/Schmedt/Rhaidt“ mit Jörg Bild für Bild korrigiert → Familien **Schenck(e)** und **Rheidt** (Churf. Kornschreiber), dazu Sontag; bewusst geblieben: „Rhaidt“ 1642 (lat.), „Schmedes?“ zu Waltrop (evtl. Schmehrs), „Schmidt“ [[HOR_KB001_1-035-04]] (unlesbar). Schencke-Heiraten entschieden (drei Witwen mit zweiter Ehe: Wetterkamp/Mues, Schulte/Kötter, Schulte/Trottenberg). **Offen, nach den übrigen Prüfungen erneut ansehen:** Theodorus ⚭ 1684 [[HOR_KB001_2-012-13]] und ⚭ 1690 [[HOR_KB001_2-013-10]] (zwei Theodor Schencke gleichzeitig? Taufe 1655 oder unbekannt), Wilhelmus ⚭ 1690 Hockenbrink [[HOR_KB001_2-013-09]] (Taufe 1652 oder 1658), Familie Wilhelmus Schencke ⚭ Anna Catharina Gerlings (Kinder 1706–1716, Heirat nicht in Horneburg; Vater evtl. Taufe 1682).
