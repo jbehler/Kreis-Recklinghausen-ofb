@@ -2307,6 +2307,7 @@
 ;Tod->Person;HOR_KB008_2-045-03;T:HOR_KB007-052-09:K;"Taufe 1891, Geburtsjahr lt. Alter ≈1891; alle Vornamen / Rufname gleich; Eltern passen"
 ;Tod->Person;STA_S_1874-006;T:HOR_KB006_1-029-05:M;Ehefrau von Joseph Koppelkamp
 ;Tod->Person;STA_S_1875-094;T:HOR_KB006_1-034-09:V;Ehemann von Lisette Voss
+;Tod->Person;STA_S_1875-102;T:HOR_KB003-053-08:M;Ehefrau von Joseph Halstrick
 ;Tod->Person;STA_S_1876-022;T:HOR_KB003-054-03:M;Ehefrau von Joseph Neveling
 ;Tod->Person;STA_S_1876-071;H:HOR_KB006_2-025-03:B;Ehemann von Anna Maria Gertrud Schwarzhoff
 ;Tod->Person;STA_S_1877-010;H:HOR_KB006_2-009-09:F;Ehefrau von Wilhelm Westermann
@@ -2605,7 +2606,6 @@
 ;Tod->Person;HOR_KB008_2-019-05;H:HOR_KB006_2-017-03:F;Ehefrau von Ernst Heinrich August Wiesinger
 ;Tod->Person;HOR_KB008_2-020-01;T:HOR_KB007-009-01:M;"Ehefrau von Heinrich Stratmann; 2 Taufeltern-Einträge desselben Paares (1852–1866) zusammengeführt"
 ;Tod->Person;HOR_KB008_2-020-03;T:HOR_KB007-023-05:M;Ehefrau von Hermann Söndern
-;Tod->Person;HOR_KB008_2-023-02;T:HOR_KB003-053-08:M;Ehefrau von Joseph Halstrick
 ;Tod->Person;HOR_KB008_2-024-03;T:HOR_KB006_1-010-01:M;"Ehefrau von Theodor Henrich Auverkamp; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB008_2-025-05;T:HOR_KB007-027-06:M;Ehefrau von Wilhelm Sindern
 ;Tod->Person;HOR_KB008_2-026-05;T:HOR_KB003-057-09:M;Ehefrau von Johann Wilhelm Besselmann
