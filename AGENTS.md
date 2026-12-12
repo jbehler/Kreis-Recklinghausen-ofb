@@ -86,6 +86,7 @@ website/                   öffentliche Übersicht über alle OFBs (GitHub Pages
 2. `python3 pruefe.py` → muss `0 -> ofb_unstimmigkeiten.csv` melden
 3. Vorschläge ansehen: `python3 vorschlag.py next`; Entscheidungen speichern mit `entscheidung_add.py` (immer mit Begründung)
    Typ `Heirat=Heirat` (Quelle/Ziel `<Heirat-ID>:B` bzw. `:F`) führt dieselbe Person in zwei Heiratseinträgen zusammen, z. B. Witwer ohne Horneburger Taufe.
+   Typ `Person=Person` (Quelle/Ziel als Erwähnung `T:<Taufe>:K/V/M`, `H:<Heirat>:B/F`, `S:<Tod>:D`) führt zwei beliebige Erwähnungen zusammen, z. B. Vater einer Taufe = Täufling, wenn die Heirat fehlt.
 4. `python3 begruendung.py` → `wikitree_begruendungen.txt`
 Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Prüfung).
 

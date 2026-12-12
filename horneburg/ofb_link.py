@@ -229,6 +229,11 @@ for s in tode + tode_sta:
 for (t_, q_, z_) in ERZWUNGEN:
     if t_ == "Heirat=Heirat" and f"H:{q_}" in info and f"H:{z_}" in info:
         uf.u(f"H:{q_}", f"H:{z_}")
+# Manuell: zwei Erwähnungen derselben Person ohne verbindende Heirat, z. B. Vater einer Taufe = Täufling,
+# Quelle/Ziel als Erwähnung "T:<Taufe-ID>:K/V/M", "H:<Heirat-ID>:B/F" oder "S:<Tod-ID>:D"
+for (t_, q_, z_) in ERZWUNGEN:
+    if t_ == "Person=Person" and q_ in info and z_ in info:
+        uf.u(q_, z_)
 
 # ------------------------------------------------------------ 0. Standesamt <-> Kirchenbuch (gleiches Ereignis)
 import datetime

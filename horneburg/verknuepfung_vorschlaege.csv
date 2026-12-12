@@ -605,9 +605,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB006_2-006-05:B;HOR_KB003-044-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Wiederheirat möglich (Ehepartner der Ehe 1841 vor 1856 gestorben)"
 ;Heirat->Taufe;HOR_KB006_2-006-05:B;HOR_KB003-015-01;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB006_2-007-08:B;HOR_KB003-012-10;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;HOR_KB006_2-009-03:F;HOR_KB003-017-07;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;HOR_KB006_2-009-03:F;HOR_KB003-048-07;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;HOR_KB006_2-009-03:F;HOR_KB006_1-003-03;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
 ;Heirat->Taufe;HOR_KB006_2-009-07:B;HOR_KB003-044-09;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
 ;Heirat->Taufe;HOR_KB006_2-009-07:B;HOR_KB003-055-08;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB006_2-009-09:F;HOR_KB003-047-01;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
