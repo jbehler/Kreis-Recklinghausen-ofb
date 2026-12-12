@@ -643,8 +643,7 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB009_1-014-09:B;HOR_KB007-035-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB009_1-015-08:B;HOR_KB007-030-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
 ;Heirat->Taufe;HOR_KB009_1-015-08:B;HOR_KB007-029-01;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;HOR_KB009_1-016-02:F;HOR_KB007-047-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
+N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB009_1-016-05:F;HOR_KB006_1-028-05;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB009_1-016-05:F;HOR_KB007-039-03;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB009_1-020-06:B;HOR_KB007-046-07;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
