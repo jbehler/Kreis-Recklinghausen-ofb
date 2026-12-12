@@ -38,7 +38,7 @@
 ;STA-Heirat=Heirat;STA_H_1893-005;HOR_KB008_1-013-05;Bräutigam und Braut-Familienname gleich, Braut-Vorname abweichend (Anna Crescentia), 1 Tage Abstand
 ;STA-Heirat=Heirat;STA_H_1893-019;HOR_KB008_1-013-08;Brautpaar gleich, Kirche 1 Tage nach Standesamt
 ;STA-Heirat=Heirat;STA_H_1894-008;HOR_KB008_1-014-01;Brautpaar gleich, Kirche 1 Tage nach Standesamt
-;STA-Heirat=Heirat;STA_H_1894-017;HOR_KB008_1-014-02;Brautpaar gleich (Braut-NN abweichend), Kirche 1 Tage nach Standesamt
+;STA-Heirat=Heirat;STA_H_1894-017;HOR_KB008_1-014-02;Brautpaar gleich, Kirche 1 Tage nach Standesamt
 ;STA-Heirat=Heirat;STA_H_1894-044;HOR_KB008_1-014-07;Brautpaar gleich, Kirche 3 Tage nach Standesamt
 ;STA-Heirat=Heirat;STA_H_1895-007;HOR_KB008_1-014-08;Brautpaar gleich (Braut-NN abweichend), Kirche 1 Tage nach Standesamt
 ;STA-Heirat=Heirat;STA_H_1895-018;HOR_KB008_1-014-10;Brautpaar gleich, Kirche 1 Tage nach Standesamt
@@ -2163,8 +2163,9 @@
 ;Tod->Person;STA_S_1904-009;T:HOR_KB007-081-04:K;"Taufe 1904, Geburtsjahr lt. Alter ≈1904; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1904-053;T:HOR_KB007-024-07:K;"Taufe 1874, Geburtsjahr lt. Alter ≈1875; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1904-101;T:HOR_KB007-081-06:K;"Taufe 1904, Geburtsjahr lt. Alter ≈1904; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;STA_S_1904-173;T:HOR_KB007-065-11:K;"Taufe 1898, Geburtsjahr lt. Alter ≈1897; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1905-143;T:HOR_KB006_1-048-02:K;"Taufe 1862, Geburtsjahr lt. Alter ≈1862; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Maria Brinkert (Heirat/Kinder 1887–1887)"
-;Tod->Person;STA_S_1907-018;T:HOR_KB006_1-010-09:K;"Taufe 1839, Geburtsjahr lt. Alter ≈1840; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Josephine Stratmann (Heirat/Kinder 1874–1882)"
+;Tod->Person;STA_S_1907-018;T:HOR_KB006_1-010-09:K;"Taufe 1839, Geburtsjahr lt. Alter ≈1840; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Josephine Stratmann (Heirat/Kinder 1882–1882)"
 ;Tod->Person;STA_S_1907-068;T:HOR_KB006_1-032-07:K;"Taufe 1855, Geburtsjahr lt. Alter ≈1855; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1910-039;T:HOR_KB006_1-032-01:K;"Taufe 1854, Geburtsjahr lt. Alter ≈1855; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;STA_S_1913-045;T:HOR_KB007-055-01:K;"Taufe 1892, Geburtsjahr lt. Alter ≈1892; Eltern passen; Mutter-Familienname passt"
@@ -2310,7 +2311,7 @@
 ;Tod->Person;STA_S_1876-071;H:HOR_KB006_2-025-03:B;Ehemann von Anna Maria Gertrud Schwarzhoff
 ;Tod->Person;STA_S_1877-010;H:HOR_KB006_2-009-09:F;Ehefrau von Wilhelm Westermann
 ;Tod->Person;STA_S_1877-075;T:HOR_KB006_1-012-09:V;Ehemann von Anna Margaretha Krause
-;Tod->Person;STA_S_1877-090;T:HOR_KB007-009-02:V;"Ehemann von Anna Catharina Rottmann; 2 Taufeltern-Einträge desselben Paares (1861–1866) zusammengeführt"
+;Tod->Person;STA_S_1877-090;T:HOR_KB007-013-06:V;Ehemann von Anna Maria Rottmann
 ;Tod->Person;STA_S_1878-055;T:HOR_KB006_1-003-04:V;Ehemann von Maria Catharina Ophoff
 ;Tod->Person;STA_S_1878-069;T:HOR_KB006_1-037-05:V;Ehemann von Anna Maria Burstedde
 ;Tod->Person;STA_S_1878-074;H:HOR_KB006_2-026-02:F;Ehefrau von Hubert Stratmann
@@ -2556,7 +2557,7 @@
 ;Tod->Person;HOR_KB006_3-028-03;T:HOR_KB003-047-02:M;Ehefrau von Franz Tellmann
 ;Tod->Person;HOR_KB006_3-029-01;T:HOR_KB003-050-04:V;Ehemann von Francisca Hüser
 ;Tod->Person;HOR_KB006_3-029-02;T:HOR_KB006_1-015-05:M;"Ehefrau von Nicolaus Stratmann; 2 Taufeltern-Einträge desselben Paares (1842–1845) zusammengeführt"
-;Tod->Person;HOR_KB006_3-029-06;T:HOR_KB006_1-024-10:M;Ehefrau von Joseph Albert Beckmann
+;Tod->Person;HOR_KB006_3-029-06;T:HOR_KB006_1-031-07:M;Ehefrau von Joseph Beckmann
 ;Tod->Person;HOR_KB006_3-031-05;T:HOR_KB006_1-003-09:M;Ehefrau von Wilhelm Bröss
 ;Tod->Person;HOR_KB006_3-032-01;T:HOR_KB003-029-09:M;Ehefrau von Theodorus Averkamp
 ;Tod->Person;HOR_KB006_3-033-01;H:HOR_KB004-015-10:F;"Ehefrau von Bernhard Schulte; 2 Taufeltern-Einträge desselben Paares (1807–1819) zusammengeführt"
@@ -2631,7 +2632,6 @@
 ;Tod->Person;STA_S_1895-066;T:HOR_KB007-041-15:K;"Taufe 1885, Geburtsjahr lt. Alter ≈1885; Eltern passen"
 ;Tod->Person;STA_S_1898-076;T:HOR_KB007-035-01:K;"Taufe 1880, Geburtsjahr lt. Alter ≈1881; Eltern passen"
 ;Tod->Person;STA_S_1898-083;T:HOR_KB007-066-05:K;"Taufe 1898, kein Alter; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1904-173;T:HOR_KB007-065-11:K;"Taufe 1898, Geburtsjahr lt. Alter ≈1897; Eltern passen"
 ;Tod->Person;STA_S_1905-099;T:HOR_KB007-085-09:K;"Taufe 1904, Geburtsjahr lt. Alter ≈1904; Eltern passen"
 ;Tod->Person;STA_S_1905-130;T:HOR_KB007-079-06:K;"Taufe 1903, Geburtsjahr lt. Alter ≈1904; Eltern passen"
 ;Tod->Person;HOR_KB001_3-003-11;T:HOR_KB001_1-011-03:K;"Taufe 1658, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"

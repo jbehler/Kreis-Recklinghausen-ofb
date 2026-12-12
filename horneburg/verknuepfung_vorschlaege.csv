@@ -187,7 +187,7 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB005-014-02;T:HOR_KB002_1-024-05:M;50;"Ehefrau von Joannes Melchior Schürman; Geburtsname abweichend (Halms / Hoffzumberge)"
 ;Tod->Person;HOR_KB005-015-13;T:HOR_KB003-008-06:M;50;"Ehefrau von Adolphus Kiepe; Geburtsname abweichend (Linweber / Bockums)"
 ;Tod->Person;HOR_KB005-023-07;H:HOR_KB004-012-04:F;50;"Ehefrau von Wilhelm Ellinghaus; Geburtsname abweichend (Wiggerhaus / Wiebringhaus sive Baumeister)"
-;Tod->Person;HOR_KB006_3-040-05;T:HOR_KB006_1-024-10:V;50;"Ehemann von Elisabeth Bröß; Geburtsname abweichend (Fellinghoff / Bröß)"
+;Tod->Person;HOR_KB006_3-040-05;T:HOR_KB006_1-031-07:V;50;"Ehemann von Elisabeth Bröss; Geburtsname abweichend (Fellinghoff / Bröss)"
 ;Tod->Person;HOR_KB006_3-043-05;H:HOR_KB006_2-007-08:F;50;"Ehefrau von Joseph Buse; Geburtsname abweichend (Falweiher? / Scheimann genannt Jochem)"
 ;Tod->Person;HOR_KB008_2-006-03;H:HOR_KB006_2-007-08:B;50;"Ehemann von Gertrud Scheimann genannt Jochem; Geburtsname abweichend (Falwecher / Scheimann genannt Jochem)"
 ;Tod->Person;HOR_KB008_2-006-03;T:HOR_KB003-012-10:K;45;Taufe 1787, Geburtsjahr lt. Alter ≈1786
