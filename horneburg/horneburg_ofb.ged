@@ -17141,6 +17141,7 @@
 0 @I02250@ INDI
 1 NAME Bernardus Henricus /Behlers/
 1 SEX M
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Behler-122
 1 NOTE Identifizierung: Bernardus Henricus Peler heiratete am 24.4.1736 in Horneburg Anna Margaretha Gysenberg; er legte ein Entlassungsschreiben seiner Heimatpfarrei vor, die nicht genannt wird (HOR_KB002_2
 2 CONC -009-07). Das Paar ließ in Horneburg Kinder taufen, zuletzt am 17.6.1745 Catharina Elisabetha, Tochter von Joannes Bernardus Belers und Anna Margaretha Gysenberg (HOR_KB002_1-021-05). Die Mutter starb
 2 CONC  am 14.7.1745 als „Anna Margaretha Gysenbergs conducta Belers“ (HOR_KB002_3-014-06). Am 14.3.1747 heiratete Joannes Bernardus Behler in Horneburg Maria Catharina Schulte (HOR_KB002_2-013-04). Dass es 
@@ -17155,6 +17156,7 @@
 2 SOUR @S3@
 3 PAGE KB002_3, Bild 14, S. 88 li: 14ta? Julii [1745]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_3/?pg=14 (ID HOR_KB002_3-014-06)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Gysenberg-2
 1 NOTE Identifizierung: Anna Margaretha Gysenberg heiratete am 24.4.1736 in Horneburg Bernardus Henricus Peler (später Behler) (HOR_KB002_2-009-07). Sie starb am 14.7.1745 als „Anna Margaretha Gysenbergs con
 2 CONC ducta Belers“ (HOR_KB002_3-014-06), einen Monat nach der Taufe ihrer Tochter Catharina Elisabetha (HOR_KB002_1-021-05). (von Jörg bestätigt 12/2026)
 1 FAMS @F00821@
@@ -17267,6 +17269,7 @@
 2 SOUR @S3@
 3 PAGE KB002_3, Bild 12, S. 86 li: 5ta? Maji [1741]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_3/?pg=12 (ID HOR_KB002_3-012-09)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Behler-161
 1 FAMC @F00821@
 0 @I02265@ INDI
 1 NAME Christianus Adolphus Joannes Josephus /Borneman/
@@ -17943,6 +17946,7 @@
 2 SOUR @S3@
 3 PAGE KB002_3, Bild 13, S. 87 li: 12ma Febr. [1743]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_3/?pg=13 (ID HOR_KB002_3-013-04)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Behler-160
 1 FAMC @F00821@
 0 @I02336@ INDI
 1 NAME Christophorus /Kemer/
@@ -18540,6 +18544,7 @@
 3 PAGE KB002_1, Bild 18, S. 31: 23tia Septemb. [1742]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=18 (ID HOR_KB002_1-018-11)
 1 NOTE Taufeintrag unsicher: Pate1, Pate2
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Behler-159
 1 NOTE Identifizierung: Anna Maria Margaretha, Tochter von Bernardus Belers und Anna Margaretha Gysenbergs, wurde am 23.9.1742 in Horneburg getauft (HOR_KB002_1-018-11). Als Anna Maria Behlers wurde sie am 1
 2 CONC .6.1761 in Horneburg mit Johann Peter Niehaus aufgeboten und nach Waltrop entlassen (HOR_KB002_2-021-02); dort wurden sie am 2.6.1761 getraut (Waltrop St. Peter KB006_1 S. 81). Sie ist die einzige Ann
 2 CONC a Maria unter den Horneburger Behler-Taufen dieser Zeit; ihre Schwestern Gertrudis Margaretha und Catharina Elisabetha starben als Kinder (HOR_KB002_3-013-04) (HOR_KB002_3-015-09). (von Jörg bestätigt
@@ -19203,6 +19208,7 @@
 2 SOUR @S3@
 3 PAGE KB002_3, Bild 15, S. 89 li: 16ta Septembris [1747]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_3/?pg=15 (ID HOR_KB002_3-015-09)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Behler-158
 1 FAMC @F00821@
 0 @I02475@ INDI
 1 NAME Franciscus Joannes /Erlenkirchen/
@@ -19746,6 +19752,7 @@
 0 @I02525@ INDI
 1 NAME Maria Catharina /Schülte/
 1 SEX F
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Schulte-1577
 1 FAMS @F00880@
 0 @I02526@ INDI
 1 NAME Maria Catharina /Schlüters/
