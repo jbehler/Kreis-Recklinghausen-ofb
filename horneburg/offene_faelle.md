@@ -38,3 +38,18 @@ Für B gibt es keine Taufe einer anderen Anna Maria Schwarzhoff um 1814/15 in Ho
 - Bemerkung zur Mutter bei [[STA_S_1893-001]].
 
 **Was helfen würde:** die Heirat Veidt × Schwarzhoff (Ort und Datum unbekannt, vielleicht Datteln, Hörde oder Essen) mit Angaben zu den Eltern der Braut.
+
+## Fall 25 – Wer ist Adolph Behler, Vater der unehelichen Tochter 1807? (offen, 12/2026)
+
+**Quellen**
+- Taufe 15.7.1807 Maria Wilhelmina Josepha, „filia illegitima per propriam confessionem Adolphi Behler et Josephae Holtfort“, Patin Wilhelmina Fleitman für Isabella Holtfort, Pate Xtoph. Behler [[HOR_KB003-028-01]].
+- Tod der Tochter 13.4.1812, Haus Nr. 3, gleiche Eltern [[HOR_KB005-015-04]].
+- Die Mutter ist (J, 12/2026) die 1782 getaufte Maria Josepha Holtfort, ⚭ 1818 Sträterhof, † 1825.
+
+**Kandidaten für den Vater**
+1. Joannes Adolphus, getauft 6.11.1751 [[HOR_KB002_1-028-04]], Sohn von Joannes Bernardus Behler und Maria Catharina Schulte, 1807 also 55 J. Wohl der Pate „Adolphus Behler“ 1783 bei seiner Nichte [[HOR_KB003-008-09]].
+2. Joannes Adolphus Christophorus, getauft 29.10.1787 [[HOR_KB003-012-11]], Sohn von Christoph Behler (Faßbinder, † 1817 [[HOR_KB005-020-04]]) und Catharina Elisabeth Stirmans, 1807 also 19 J. Für ihn könnte der Pate „Xtoph. Behler“ 1807 sprechen (Vater oder Bruder).
+
+**Einschätzung:** nicht entscheidbar. Von keinem der beiden gibt es in Horneburg eine Heirat oder einen Tod, nach 1807 kommt kein Adolph Behler mehr vor. Die Familie bleibt deshalb vom übrigen Behler-Netz getrennt.
+
+**Was helfen würde:** Heirat oder Tod eines Adolph Behler nach 1807 in den Nachbarpfarreien (Datteln, Recklinghausen, Waltrop, Oer) oder ein Hinweis in Akten zur Vaterschaft.
