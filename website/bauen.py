@@ -799,13 +799,36 @@ def familiennetz(ziel, namen):
             sys.exit("netzwerk.py fehlgeschlagen:\n" + r.stderr)
         daten = json.loads((Path(tmp) / "horneburg-familiennetz.json").read_text(encoding="utf-8"))
     daten["gruppen"] = netz_gruppen(daten["knoten"], namen)
+    daten["kurz"] = netz_kurznamen(daten["knoten"])
     (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def netz_kurznamen(knoten):
+    """Kurzbeschriftung im Familiennetz für die mittleren Zoomstufen, quellengetreu wie im OFB:
+    Familien mit den Familiennamen beider Partner, Personen mit erstem Vornamen und Familiennamen.
+    Liste parallel zu knoten, leer, wenn nichts Kürzeres vorliegt."""
+    personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
+    familien = {f["FID"]: f for f in lies(HOR / "ofb_familien.csv")}
+    kurz = []
+    for k in knoten:
+        f = familien.get(k[0]) if k[4] else None
+        if not f:
+            p = personen.get(k[0]) if not k[4] else None
+            vor = (p["Vorname"].split() or [""])[0] if p else ""
+            nach = name_sauber(p["Familienname"]) if p else ""
+            text = " ".join(t for t in (vor, nach) if t)
+            kurz.append(text if text and text != k[1] else "")
+            continue
+        teile = [name_sauber(personen[pid]["Familienname"]) or "?" for pid in (f["Mann"], f["Frau"]) if pid in personen]
+        kurz.append(" × ".join(teile))
+    return kurz
 
 
 def netz_gruppen(knoten, namen):
     """Benennt die Gruppen des Familiennetzes nach den zwei häufigsten Familiennamen (Schreibvarianten
     zusammengefasst wie bei den Familiennamen) und dem Zeitraum der Ereignisse ihrer Personen.
-    Knoten: [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe der größten Gruppe, ...]."""
+    Knoten: [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe (größere Gruppen), ...].
+    Teilgruppen (art "t") tragen in "in" die Gruppe, zu der sie gehören."""
     personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
     schreibw = defaultdict(Counter)
     for p in personen.values():
@@ -840,7 +863,7 @@ def netz_gruppen(knoten, namen):
         komp[k[5]].append(k)
         if k[6]:
             teil[k[6]].append(k)
-    gruppen = [beschreiben("t", nr, m) for nr, m in teil.items()]
+    gruppen = [dict(beschreiben("t", nr, m), **{"in": f"g{m[0][5]}"}) for nr, m in teil.items()]
     gruppen += [beschreiben("g", nr, m) for nr, m in komp.items()
                 if nr == 1 or sum(not k[4] for k in m) >= NETZ_MIN_PERSONEN]
     return sorted(gruppen, key=lambda g: (g["art"], -g["personen"], g["nr"]))
