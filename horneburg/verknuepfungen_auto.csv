@@ -1334,6 +1334,7 @@
 ;Taufe->Heirat;HOR_KB006_1-027-04;HOR_KB006_2-005-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-027-05;HOR_KB006_2-009-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-027-06;HOR_KB006_2-010-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-027-07;HOR_KB006_2-006-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-027-08;HOR_KB006_2-007-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-028-01;HOR_KB006_2-010-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-028-02;HOR_KB006_2-005-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -2337,6 +2338,7 @@
 ;Tod->Person;STA_S_1877-010;H:HOR_KB006_2-009-09:F;Ehefrau von Wilhelm Westermann
 ;Tod->Person;STA_S_1877-075;T:HOR_KB006_1-012-09:V;Ehemann von Anna Margaretha Krause
 ;Tod->Person;STA_S_1877-090;T:HOR_KB007-013-06:V;Ehemann von Anna Maria Rottmann
+;Tod->Person;STA_S_1878-031;T:HOR_KB006_1-030-11:M;Ehefrau von Adolph Stratmann
 ;Tod->Person;STA_S_1878-055;T:HOR_KB006_1-003-04:V;Ehemann von Maria Catharina Ophoff
 ;Tod->Person;STA_S_1878-069;T:HOR_KB006_1-037-05:V;Ehemann von Anna Maria Burstedde
 ;Tod->Person;STA_S_1878-074;H:HOR_KB006_2-026-02:F;Ehefrau von Hubert Stratmann
@@ -2622,6 +2624,7 @@
 ;Tod->Person;HOR_KB008_2-012-06;T:HOR_KB006_1-015-08:M;Ehefrau von Johann Adolph Sindern
 ;Tod->Person;HOR_KB008_2-013-04;T:HOR_KB006_1-004-04:V;Ehemann von Anna Maria Holtermann
 ;Tod->Person;HOR_KB008_2-014-04;T:HOR_KB003-055-03:M;"Ehefrau von Wilhelm Schulte; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB008_2-015-01;T:HOR_KB003-030-14:K;"Taufe 1811, Geburtsjahr lt. Alter ≈1810; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Luise Schulte Meckinghofen (Heirat/Kinder 1853–1853)"
 ;Tod->Person;HOR_KB008_2-016-01;T:HOR_KB006_1-015-03:M;Ehefrau von Wilhelm Beckmann
 ;Tod->Person;HOR_KB008_2-016-03;T:HOR_KB006_1-015-08:V;Ehemann von Angela Elisabeth Meer
 ;Tod->Person;HOR_KB008_2-016-05;T:HOR_KB007-005-08:V;Ehemann von Anna Maria Huster
@@ -3066,6 +3069,8 @@
 ;Tod->Familie;HOR_KB006_3-010-05;HOR_KB004-024-04;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-024-04 (1827–1843)"
 ;Tod->Familie;HOR_KB006_3-022-06;HOR_KB006_2-005-03;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-005-03 (1838–1851)"
 ;Tod->Familie;HOR_KB006_3-030-01;HOR_KB006_1-034-03;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_1-034-03 (1856–1862)"
+;Tod->Familie;HOR_KB006_3-032-03;HOR_KB006_2-006-04;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-006-04 (1841–1862)"
+;Tod->Familie;HOR_KB006_3-035-04;HOR_KB006_2-006-04;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-006-04 (1841–1862)"
 ;Tod->Familie;HOR_KB008_2-036-04;HOR_KB003-035-02;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB003-035-02 (1814–1814)"
 ;Tod->Familie;HOR_KB008_2-022-03;HOR_KB006_2-009-07;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-009-07 (1849–1868)"
 ;Tod->Familie;HOR_KB008_2-024-05;HOR_KB006_2-024-04;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-024-04 (1873–1899)"
