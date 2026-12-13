@@ -71120,6 +71120,20 @@
 0 @I06590@ INDI
 1 NAME Anna Augusta /Finster/
 1 SEX F
+1 DEAT
+2 DATE 29 JUN 1934
+2 AGE 66 Jahre
+2 SOUR @S57@
+3 PAGE STA_S_2213, Bild 84, Nr. 61: am neunundzwanzigsten Juni 1934 vormittags um sechs Uhr im Bett tot aufgefunden
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02213%2Fmets.xml&tx_dlf[page]=84 (ID STA_S_1934-061)
+1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Hauptstraße 32; † Horneburg, Hauptstraße 32 (im Bett tot aufgefunden)
+1 NOTE Standesamt: geb. zu Medebach; Eltern: -; Ehe: verwitwet
+1 NOTE Identifizierung: Anna Auguste Finster wurde am 18.12.1869 in Medebach geboren, Tochter des Landwirts Franz Finster und der Josephine Clement. Als Haushälterin in Horneburg heiratete sie am 20.2.1897 v
+2 CONC or dem Standesamt Waltrop (STA_H_1897-003) und am 23.2.1897 in Horneburg (HOR_KB008_1-015-08) den verwitweten Schmiedemeister Nicolaus Wilhelm Elfert. Er starb am 31.3.1915 als Gemeindevorsteher, verh
+2 CONC eiratet mit Anna Auguste geb. Finster, Hauptstraße 34 (STA_S_1915-061). Ihre Tochter Elisabeth Auguste heiratete 1921 den Lehrer Heinrich Haerkötter (HOR_KB009_1-024-06). Am 29.6.1934 zeigte Lehrer He
+2 CONC inrich Haerkötter an, dass die Witwe Auguste Elfert geborene Finster, geboren zu Medebach, Hauptstraße 32, im Bett tot aufgefunden worden war (STA_S_1934-061). Name, Geburtsort Medebach, Witwenstand u
+2 CONC nd der Schwiegersohn als Anzeigender passen nur zu ihr. Das Alter ist im Sterberegister mit 66 Jahren angegeben, nach dem Heiratsregister und dem Alter bei der kirchlichen Trauung (27 J. 2 M. 5 T.) wa
+2 CONC r sie 64. Bilder geprüft, Entscheidung Jörg 12/2026.
 1 FAMS @F01747@
 0 @I06591@ INDI
 1 NAME Gerhard /Heineken/
@@ -90141,18 +90155,6 @@
 1 NOTE Sterbeeintrag Standesamt: Landwirt; Horneburg, Kreuzstraße 4; † Horneburg, Kreuzstraße 4
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: ledig
 0 @I08186@ INDI
-1 NAME Auguste /Elfert/
-2 NICK Elfert geb. Finster
-1 SEX F
-1 DEAT
-2 DATE 29 JUN 1934
-2 AGE 66 Jahre
-2 SOUR @S57@
-3 PAGE STA_S_2213, Bild 84, Nr. 61: am neunundzwanzigsten Juni 1934 vormittags um sechs Uhr im Bett tot aufgefunden
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02213%2Fmets.xml&tx_dlf[page]=84 (ID STA_S_1934-061)
-1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Hauptstraße 32; † Horneburg, Hauptstraße 32 (im Bett tot aufgefunden)
-1 NOTE Standesamt: geb. zu Medebach; Eltern: -; Ehe: verwitwet
-0 @I08187@ INDI
 1 NAME Anna Josefina /Schänzer/
 2 NICK Schänzer geb. Fischer
 1 SEX F
@@ -90164,7 +90166,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02213%2Fmets.xml&tx_dlf[page]=89 (ID STA_S_1934-066)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Waltrop, Leveringhausen 49; † Waltrop, im Krankenhause
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: Ehefrau des Milchhändlers Franz Heinrich Schänzer
-0 @I08188@ INDI
+0 @I08187@ INDI
 1 NAME Sibilla Auguste /Schulte/
 1 SEX F
 1 DEAT
@@ -90175,7 +90177,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02213%2Fmets.xml&tx_dlf[page]=108 (ID STA_S_1934-085)
 1 NOTE Sterbeeintrag Standesamt: ledig; Horneburg, Kreuzstraße 5; † Horneburg, Kreuzstraße 5
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: ledig
-0 @I08189@ INDI
+0 @I08188@ INDI
 1 NAME Franz Wilhelm /Weichler/
 1 SEX M
 1 DEAT
@@ -90186,7 +90188,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02213%2Fmets.xml&tx_dlf[page]=131 (ID STA_S_1934-108)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 23; † Horneburg, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: -
-0 @I08190@ INDI
+0 @I08189@ INDI
 1 NAME Josefa /Wegmann/
 2 NICK Wegmann geb. Inkmann
 1 SEX F
@@ -90198,7 +90200,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02214%2Fmets.xml&tx_dlf[page]=17 (ID STA_S_1935-004)
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Kreuzstraße 35; † Horneburg, Kreuzstraße 35
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: Witwe (Ehemann nicht genannt)
-0 @I08191@ INDI
+0 @I08190@ INDI
 1 NAME Heinrich /Bergmann/
 1 SEX M
 1 DEAT
@@ -90209,7 +90211,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02214%2Fmets.xml&tx_dlf[page]=33 (ID STA_S_1935-020)
 1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Kreuzstraße 3; † Horneburg, Kreuzstraße 3
 1 NOTE Standesamt: geb. zu Rapen jetzt Oer-Erkenschwick; Eltern: -; Ehe: ledig
-0 @I08192@ INDI
+0 @I08191@ INDI
 1 NAME Maria /Jaschk/
 2 NICK Jaschk geb. Kucharczak
 1 SEX F
@@ -90221,7 +90223,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02214%2Fmets.xml&tx_dlf[page]=37 (ID STA_S_1935-024)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Oer-Erkenschwick, Brinkmannstraße 7; † Waltrop, im Krankenhause
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: verheiratet mit Bergmann Wilhelm Josef Jaschk
-0 @I08193@ INDI
+0 @I08192@ INDI
 1 NAME Heinrich /Schulte/
 1 SEX M
 1 DEAT
@@ -90232,7 +90234,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02214%2Fmets.xml&tx_dlf[page]=84 (ID STA_S_1935-071)
 1 NOTE Sterbeeintrag Standesamt: Bergmannsinvalide; Horneburg, Kreuzstraße 34; † Horneburg, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: Ehemann der Franziska Schulte geb. Baumeister
-0 @I08194@ INDI
+0 @I08193@ INDI
 1 NAME Klara Henrike /Sendker/
 1 SEX F
 1 DEAT
@@ -90243,7 +90245,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02214%2Fmets.xml&tx_dlf[page]=125 (ID STA_S_1935-111)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 23; † Horneburg, Hauptstraße 23
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: -
-0 @I08195@ INDI
+0 @I08194@ INDI
 1 NAME Heinrich /Dirks/
 1 SEX M
 1 DEAT
@@ -90254,7 +90256,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02215%2Fmets.xml&tx_dlf[page]=81 (ID STA_S_1936-068)
 1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Am breiten Teich 60; † Horneburg, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Beckinghausen, jetzt Lünen; Eltern: -; Ehe: Ehemann der Josefine Dirks geb. Hugendick
-0 @I08196@ INDI
+0 @I08195@ INDI
 1 NAME Theodor /Jücker/
 1 SEX M
 1 DEAT
@@ -90265,7 +90267,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02215%2Fmets.xml&tx_dlf[page]=87 (ID STA_S_1936-074)
 1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Kreuzstraße 36; † Horneburg, Kreuzstraße 36
 1 NOTE Standesamt: geb. zu Waltrop; Eltern: -; Ehe: Ehemann der Lina Jücker geb. Schwarze
-0 @I08197@ INDI
+0 @I08196@ INDI
 1 NAME Elisabeth Bernardine /Sendker/
 2 NICK Sendker geb. Möllmann
 1 SEX F
@@ -90277,7 +90279,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02215%2Fmets.xml&tx_dlf[page]=118 (ID STA_S_1936-105)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg, Hauptstraße 23; † Horneburg, Hauptstraße 23
 1 NOTE Standesamt: geb. zu Datteln; Eltern: -; Ehe: Ehefrau des Anstreichermeisters Adolf Sendker
-0 @I08198@ INDI
+0 @I08197@ INDI
 1 NAME  /Nottenkemper/
 1 SEX F
 1 DEAT
@@ -90288,7 +90290,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02216%2Fmets.xml&tx_dlf[page]=100 (ID STA_S_1937-089)
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg, Kreuzstraße 36 (bei den Eltern); † Horneburg, in seiner (des Vaters) Wohnung
 1 NOTE Standesamt: ; Eltern: Eltern: Bergmann Josef Anton Nottenkemper und Bernardine geb. Kostedde, Horneburg, Kreuzstraße 36; Ehe: -
-0 @I08199@ INDI
+0 @I08198@ INDI
 1 NAME Anna Maria Elisabeth /Kalfhaus/
 2 NICK Kalfhaus geb. Westhoff
 1 SEX F
@@ -90300,7 +90302,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02216%2Fmets.xml&tx_dlf[page]=128 (ID STA_S_1937-117)
 1 NOTE Sterbeeintrag Standesamt: ohne Beruf, Ehefrau; Horneburg, Hagemerweg 6; † Horneburg, Hagemerweg 6
 1 NOTE Standesamt: geb. zu Datteln; Eltern: nicht angegeben; Ehe: Ehefrau des Invaliden Franz Josef Kalfhaus
-0 @I08200@ INDI
+0 @I08199@ INDI
 1 NAME Elisabeth Josefina /Meer/
 2 NICK Meer geb. Schülken
 1 SEX F
@@ -90312,7 +90314,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02217%2Fmets.xml&tx_dlf[page]=78 (ID STA_S_1938-064)
 1 NOTE Sterbeeintrag Standesamt: ohne Beruf; Horneburg, Südwesterstraße? 60; † Horneburg, Südwesterstraße? 60
 1 NOTE Standesamt: geb. zu Henrichenburg; Eltern: -; Ehe: verwitwet
-0 @I08201@ INDI
+0 @I08200@ INDI
 1 NAME Emma /Fleitmann/
 1 SEX F
 1 CHR
@@ -90324,7 +90326,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=45 (ID HOR_KB007-045-05)
 1 NOTE Taufeintrag unsicher: Datum
 1 FAMC @F01644@
-0 @I08202@ INDI
+0 @I08201@ INDI
 1 NAME Theodor /Hegemann/
 1 SEX M
 1 CHR
@@ -90335,15 +90337,15 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=70 (ID HOR_KB007-070-13)
 1 NOTE Taufeintrag unsicher: Datum
 1 FAMC @F02103@
-0 @I08203@ INDI
+0 @I08202@ INDI
 1 NAME Johann /Hegemann/
 1 SEX M
 1 FAMS @F02103@
-0 @I08204@ INDI
+0 @I08203@ INDI
 1 NAME Maria /Dirks/
 1 SEX F
 1 FAMS @F02103@
-0 @I08205@ INDI
+0 @I08204@ INDI
 1 NAME Franz /Germitsch/
 1 SEX M
 1 CHR
@@ -90354,22 +90356,22 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=82 (ID HOR_KB007-082-07)
 1 NOTE Taufeintrag unsicher: Vater_NN, Datum
 1 FAMC @F02104@
-0 @I08206@ INDI
+0 @I08205@ INDI
 1 NAME  /Germitsch/
 1 SEX M
 1 FAMS @F02104@
-0 @I08207@ INDI
+0 @I08206@ INDI
 1 NAME Fritz /Hüning/
 1 SEX M
 1 NOTE Sterbeeintrag: Invalide in Horneburg
-0 @I08208@ INDI
+0 @I08207@ INDI
 1 NAME Herman /Berse/
 1 SEX M
-0 @I08209@ INDI
+0 @I08208@ INDI
 1 NAME Michaël /Debbe/
 1 SEX M
 1 NOTE Sterbeeintrag: Bürger zu Horneburg, kurkölnischer Dienstreiter?
-0 @I08210@ INDI
+0 @I08209@ INDI
 1 NAME  /Bencke/
 1 CHR
 2 DATE 
@@ -90380,11 +90382,11 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=6 (ID HOR_KB002_1-006-04)
 1 NOTE Taufeintrag unsicher: Datum, Kind, Geschl, Vater_VN
 1 FAMC @F02105@
-0 @I08211@ INDI
+0 @I08210@ INDI
 1 NAME  /Bencke/
 1 SEX M
 1 FAMS @F02105@
-0 @I08212@ INDI
+0 @I08211@ INDI
 1 NAME Elisabeth /Hamphoff/
 1 SEX F
 1 FAMS @F02105@
@@ -102763,7 +102765,7 @@
 1 CHIL @I06142@
 1 CHIL @I06217@
 1 CHIL @I06325@
-1 CHIL @I08201@
+1 CHIL @I08200@
 0 @F01645@ FAM
 1 HUSB @I06119@
 1 WIFE @I06120@
@@ -104162,7 +104164,7 @@
 2 DATE 20 FEB 1897
 2 PLAC Waltrop, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Franz Rökinghausen (Küster, 30 J., Horneburg); Anton Overtheil (Amtssekretair, 28 J., Waltrop)
-2 NOTE Vorname der Mutter des Br. unsicher (Leonardina/Bernardina?)
+2 NOTE Vorname der Mutter des Br. unsicher (Anfang schwer lesbar, …dina). Am Bild geprüft 12/2026: Geburtsjahr „vierzig und sechs“ = 1846 (vorher 1866 gelesen), Geburtsname „Strat-mann“ mit Zeilenumbruch (vorher Kratmann), passend zu HOR_KB006_1-0
 2 SOUR @S103@
 3 PAGE STA_H_2112, Bild 8, Nr. 3: Waltrop am zwanzigsten Februar 1897
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02112%2Fmets.xml&tx_dlf[page]=8 (ID STA_H_1897-003)
@@ -107598,16 +107600,16 @@
 3 PAGE KB009_1, Bild 25, S. 23: 22. Februar 1922
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=25 (ID HOR_KB009_1-025-09)
 0 @F02103@ FAM
-1 HUSB @I08203@
-1 WIFE @I08204@
-1 CHIL @I08202@
+1 HUSB @I08202@
+1 WIFE @I08203@
+1 CHIL @I08201@
 0 @F02104@ FAM
-1 HUSB @I08206@
-1 CHIL @I08205@
+1 HUSB @I08205@
+1 CHIL @I08204@
 0 @F02105@ FAM
-1 HUSB @I08211@
-1 WIFE @I08212@
-1 CHIL @I08210@
+1 HUSB @I08210@
+1 WIFE @I08211@
+1 CHIL @I08209@
 0 @S1@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB001_1
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/

@@ -138,7 +138,7 @@ Stand 13.12.2026. Ergänzt `ereignisse_weihnachten.md` (Weihnachten und Jahreswe
 **V4 – Tod→Familie: Heinrich Lucas († 1894) gehört zur Familie Johannes Luckas × Anna Maria Albert (F01616).** `S:HOR_KB008_2-049-03:D` → Familie der Taufe [[HOR_KB007-024-01]]
 Begründungsentwurf: Heinrich Lucas, Bergmann in Becklem (Henrichenburg), Witwer, wurde am 25.2.1894 tot auf der Horneburger Heide gefunden, 33 Jahre alt [[HOR_KB008_2-049-03]]. Laut Standesamt war er Sohn der Eheleute Tagelöhner Johann Lucas und Anna Maria geb. Albert zu Henrichenburg [[STA_S_1894-025]]. In Horneburg ließen Johannes Luckas und Anna Maria Albert 1874 den Wilhelm taufen [[HOR_KB007-024-01]], 1877 starb ihr Sohn Ferdinand [[HOR_KB008_2-027-06]]. Andere Eltern dieses Namens gibt es im OFB nicht. Bedenken: Heinrich wäre um 1860/61 geboren, 13 Jahre vor dem ersten Horneburger Kind. Die Familie lebte wohl in Henrichenburg, die Heirat ist nicht erfasst.
 
-**V5 – Person=Person: Auguste Elfert geb. Finster († 1934) = Anna Augusta Finster, Ehefrau von N. W. Elfert.** `S:STA_S_1934-061:D` = `H:HOR_KB008_1-015-08:F` (nebenbei gefunden)
+**V5 – Person=Person: Auguste Elfert geb. Finster († 1934) = Anna Augusta Finster, Ehefrau von N. W. Elfert.** `S:STA_S_1934-061:D` = `H:HOR_KB008_1-015-08:F` (nebenbei gefunden) – **J (Jörg, 13.12.2026), in `verknuepfungen_manuell.csv` übernommen.** Bilder geprüft: Die Geburt am 18.12.1869 steht so im Heiratsregister und passt zum Alter bei der kirchlichen Trauung.
 Witwe Auguste Elfert geb. Finster, geb. in Medebach, † 29.6.1934, Hauptstraße 32, Anzeigender Lehrer Heinrich Haerkötter (Schwiegersohn) [[STA_S_1934-061]]. Anna Auguste Finster aus Medebach heiratete 1897 Nikolaus Wilhelm Elfert [[STA_H_1897-003]] [[HOR_KB008_1-015-08]], Witwe seit 1915 [[STA_S_1915-061]]. Abweichung: Alter 66 J. im Sterbeeintrag, aus dem Heiratsregister (geb. 18.12.1869) ergäben sich 64.
 
 **V6 – zur offenen Frage F3 (Pühs oder Püks): beide OFB-Familien sind dieselbe Ehe.** F01690 Anton Pühs × Theresia Schütte und F01731 Anton Püks × Theresia Schütte
@@ -146,7 +146,7 @@ Die Zeitung von 1941 nennt eine einzige Ehe Anton Puß × Johanna Theresia Schul
 
 ## 4. Nebenbefunde im OFB
 
-- **Lesefehler** [[STA_H_1897-003]] (LAV NRW OWL, P 9/13 Nr. 2112, Bild 8): Im Original steht beim Bräutigam „geboren den elften Juni des Jahres tausend acht hundert vierzig und sechs“, also 1846 (erfasst ist „1866“). Die Mutter heißt dort „…dina geborenen Strat-mann“ mit Zeilenumbruch (erfasst: „Leonardina? geb. Kratmann“). Das passt zur Taufe [[HOR_KB006_1-020-09]] (Mutter Bernadina Stratmann) und zu [[STA_S_1915-061]]. Korrektur in `standesamt_heiraten.csv` steht noch aus (Jörg).
+- **Lesefehler** [[STA_H_1897-003]] (LAV NRW OWL, P 9/13 Nr. 2112, Bild 8): Im Original steht beim Bräutigam „geboren den elften Juni des Jahres tausend acht hundert vierzig und sechs“, also 1846 (erfasst ist „1866“). Die Mutter heißt dort „…dina geborenen Strat-mann“ mit Zeilenumbruch (erfasst: „Leonardina? geb. Kratmann“). Das passt zur Taufe [[HOR_KB006_1-020-09]] (Mutter Bernadina Stratmann) und zu [[STA_S_1915-061]]. In `standesamt_heiraten.csv` korrigiert (Jörg J, 13.12.2026).
 - Pfarrer Carl Meyer: Amtsbeginn 21.10.1853 (in `ereignisse_weihnachten.md` P2 ergänzt).
 
 ## 5. Offene Punkte
