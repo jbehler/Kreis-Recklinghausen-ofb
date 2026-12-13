@@ -26,6 +26,7 @@ window.dash = (() => {
     todesursachen: 'daten/todesursachen.csv',
     todesursachen_abdeckung: 'daten/todesursachen_abdeckung.csv',
     mutter_kind: 'daten/mutter_kind.csv',
+    berufe: 'daten/berufe.csv',
     vornamen: 'daten/vornamen.csv',
     quellen: 'daten/quellen.csv',
     entscheidungen: 'daten/entscheidungen.csv'

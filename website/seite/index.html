@@ -710,6 +710,23 @@ window.ofbZeige = () => {
     <p class="ofb-note" data-ort="Horneburg">Anteil an den Sterbeeinträgen mit Todesursache im Jahrzehnt (und in der gewählten Altersklasse); rechts die Zahl der Fälle 1810–1909. Grundlage sind die Kirchenbücher der ganzen Pfarrei Horneburg (mit Rapen, Erkenschwick, Stenden usw.), das Standesamt nennt keine Ursache. Die Pfarrer schrieben auf, was Angehörige oder Arzt angaben, keine ärztlich gesicherte Diagnose. Die Begriffe sind deshalb die der Quelle und nicht in heutige Krankheiten übersetzt: „Auszehrung“ und „Schwindsucht“ bleiben getrennt, „Schwäche“ ist nach dem Alter geteilt (unter 1 Jahr Lebensschwäche, ab 50 Altersschwäche). Nennt ein Eintrag mehrere Ursachen, zählt die erste. Die Zuordnung der Schreibweisen steht in website/todesursachen_gruppen.csv (Vorschlag, noch nicht von Jörg geprüft). Totgeburten zählen nicht. Vor 1810 und ab 1910 nennen die Bücher kaum eine Ursache. Die letzte Zeile „Mutter starb um eine Geburt“ kommt zusätzlich hinzu und überschneidet sich mit den Ursachen darüber: Gezählt werden Frauen, die höchstens 42 Tage vor oder nach dem Tod ihres Kindes unter einem Jahr oder höchstens 42 Tage nach einer Geburt starben, und alle mit der Ursache Kindbett. Mutter und Kind müssen im OFB verknüpft sein, oder der Name der Frau steht bei den Eltern im Sterbeeintrag des Kindes, oder Jörg hat den Fall bestätigt (horneburg/mutter_kind_tod_pruefung.csv). Die Zahl ändert sich deshalb mit jeder neuen Verknüpfung. <span data-n="tustand"></span></p>
   </section>
 
+  <section class="ofb-card" id="berufe">
+    <h2>Berufe nach Jahrzehnt</h2>
+    <div class="ofb-bar" data-ort="Horneburg">
+      <select class="dash-select" id="bgeschl" aria-label="Geschlecht">
+        <option value="m">Männer</option>
+        <option value="w">Frauen</option>
+      </select>
+      <select class="dash-select" id="bebene" aria-label="Gliederung">
+        <option value="feld">Berufsfelder</option>
+        <option value="beruf">einzelne Berufe</option>
+      </select>
+    </div>
+    <div class="ofb-chart dash-skeleton" data-draw="berufchart" data-source="berufe" data-ort="Horneburg"></div>
+    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Für Datteln, Waltrop und Ahsen sind die Berufe noch nicht ausgewertet.</p>
+    <p class="ofb-note" data-ort="Horneburg">Anteil an den Personen mit Berufsangabe im Jahrzehnt; die Zahl im Kästchen und rechts ist die Zahl der Personen. Jede Person zählt je Jahrzehnt einmal, mit dem dort am häufigsten genannten Beruf, auch wenn sie bei mehreren Taufen oder Sterbefällen genannt ist. Berufe stehen nur im Freitext: beim Vater in den Taufen (meist 1810–1910), beim Brautpaar und dessen Vätern in den Heiraten, beim Verstorbenen sowie bei Vater oder Ehemann in den Sterbefällen (Kirchenbücher der ganzen Pfarrei und Standesamt Waltrop für Horneburg). Gezählt wird ein Wort nur dort, wo ein Beruf steht, so dass Familiennamen wie Bergmann oder Schneider nicht mitzählen. Berufe verstorbener Eltern oder Ehemänner zählen im Jahrzehnt ihres Todes, wenn es bekannt ist, sonst nicht. Bei Frauen zählen nur eigene Berufe (Magd, Näherin, Haushälterin, Hebamme usw.), nicht „Ehefrau“, „Witwe“ oder „ohne Gewerbe“; Frauenberufe sind deshalb selten verzeichnet. Die Zuordnung der Schreibweisen zu Beruf und Berufsfeld steht in website/berufe_gruppen.csv (Vorschlag, noch nicht von Jörg geprüft). <span data-n="bstand"></span></p>
+  </section>
+
   <section class="ofb-card" id="erstes-kind">
     <h2>Von der Hochzeit bis zum ersten Kind</h2>
     <div class="ofb-bar" data-ort="Horneburg Ahsen">
@@ -872,7 +889,8 @@ window.ofbStatus = (el, st) => {
   return false;
 };
 
-window.ofbFarbe = (t) => d3.interpolateYlGnBu(0.12 + 0.88 * Math.max(0, Math.min(1, t)));
+// Farbskala rot (wenig) → gelb → grün (viel), Wunsch Jörg 12/2026
+window.ofbFarbe = (t) => d3.interpolateRdYlGn(0.04 + 0.92 * Math.max(0, Math.min(1, t)));
 window.ofbSkala = (el, links, rechts, titel) => {
   const box = document.createElement('div'); box.className = 'ofb-skala';
   const t = document.createElement('span'); t.textContent = titel;
@@ -1405,6 +1423,78 @@ dash.draw('tuchart', (el) => {
         ug.map(([g, n]) => `${g} ${window.ofbZahl(n)}`).join(', ') + '.';
     }
     st.textContent = text;
+  }
+});
+
+document.querySelectorAll('#bgeschl, #bebene').forEach((s) => s.addEventListener('change', () => dash.draw('berufchart')));
+dash.draw('berufchart', (el) => {
+  const d = dash.data('berufe');
+  if (!window.ofbStatus(el, d.status)) return;
+  el.replaceChildren();
+  const gs = document.querySelector('#bgeschl')?.value || 'm', eb = document.querySelector('#bebene')?.value || 'feld';
+  const alle = window.ofbF(d.data).map((r) => ({dz: +r.Jahrzehnt, s: r.Geschlecht, f: r.Berufsfeld, b: r.Beruf, n: +r.Personen}));
+  if (!alle.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind die Berufe noch nicht ausgewertet.'); return; }
+  // Jahrzehnte mit genug Angaben (mindestens 20 Personen insgesamt), für Männer und Frauen gleich
+  const jeDz = d3.rollup(alle, (v) => d3.sum(v, (r) => r.n), (r) => r.dz);
+  const dek = Array.from(jeDz).filter(([, n]) => n >= 20).map(([dz]) => dz).sort((a, b) => a - b);
+  const wahl = alle.filter((r) => r.s === gs && dek.includes(r.dz));
+  const key = (r) => eb === 'feld' ? r.f : r.b;
+  const proDz = d3.rollup(wahl, (v) => d3.sum(v, (r) => r.n), (r) => r.dz);
+  const summe = d3.rollup(wahl, (v) => d3.sum(v, (r) => r.n), key);
+  let zeilen = Array.from(summe).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([g]) => g);
+  const MAXZ = 25, UEB = 'übrige Berufe';
+  const zuZeile = new Map(zeilen.map((g, i) => [g, eb === 'beruf' && i >= MAXZ ? UEB : g]));
+  if (eb === 'beruf' && zeilen.length > MAXZ) zeilen = zeilen.slice(0, MAXZ).concat([UEB]);
+  const feldVon = new Map(wahl.map((r) => [r.b, r.f]));
+  const zsum = d3.rollup(wahl, (v) => d3.sum(v, (r) => r.n), (r) => zuZeile.get(key(r)));
+  const zellen = Array.from(d3.rollup(wahl, (v) => d3.sum(v, (r) => r.n), (r) => zuZeile.get(key(r)), (r) => r.dz))
+    .flatMap(([g, mp]) => Array.from(mp, ([dz, n]) => ({g, dz, n, t: proDz.get(dz), a: n / proDz.get(dz)})));
+  if (!zellen.length) { window.ofbLeer(el, 'Keine Berufsangaben in dieser Auswahl.'); return; }
+  const maxA = d3.max(zellen, (r) => r.a) || 1;
+  window.ofbSkala(el, '0 %', window.ofbProz(maxA), 'Anteil im Jahrzehnt:');
+  const W = Math.max(280, el.clientWidth), zh = 18;
+  const svg = d3.select(el).append('svg').attr('width', W).attr('role', 'img')
+    .attr('aria-label', `Berufe je Jahrzehnt, ${gs === 'm' ? 'Männer' : 'Frauen'}, ${eb === 'feld' ? 'Berufsfelder' : 'einzelne Berufe'}`);
+  const schmal = W < 560;
+  const m = {t: 22, r: 66, b: 4, l: 0};
+  const probe = svg.append('g');
+  const breite = (s) => probe.append('text').attr('class', 'ofb-lbl').text(s).node().getComputedTextLength();
+  m.l = Math.min(Math.ceil(d3.max(zeilen, breite) || 70) + 10, schmal ? Math.round(W * 0.42) : 320);
+  const kurz = (g) => { if (breite(g) <= m.l - 10) return g; let s = g; while (s.length > 4 && breite(s + '…') > m.l - 10) s = s.slice(0, -1); return s.trimEnd() + '…'; };
+  const texte = new Map(zeilen.map((g) => [g, kurz(g)]));
+  probe.remove();
+  const yZ = (g) => m.t + zeilen.indexOf(g) * zh;
+  svg.attr('height', m.t + zeilen.length * zh + m.b);
+  const x = d3.scaleBand().domain(dek).range([m.l, W - m.r]);
+  const schritt = Math.ceil(dek.length / Math.max(2, Math.floor((W - m.l - m.r) / 46)));
+  svg.selectAll('text.ofb-dk').data(dek.filter((_, i) => i % schritt === 0)).join('text').attr('class', 'ofb-lbl ofb-dk')
+    .attr('x', (dz) => x(dz) + x.bandwidth() / 2).attr('y', m.t - 8).attr('text-anchor', 'middle').text((dz) => dz);
+  svg.append('text').attr('class', 'ofb-lbl ofb-zahl').attr('x', W - 4).attr('y', m.t - 8).attr('text-anchor', 'end').text('Personen');
+  const nm = svg.selectAll('g.ofb-nm').data(zeilen).join('g').attr('class', 'ofb-nm').attr('transform', (g) => `translate(0,${yZ(g)})`);
+  nm.append('title').text((g) => eb === 'beruf' && feldVon.get(g) ? `${g} (${feldVon.get(g)})` : g);
+  nm.append('text').attr('class', 'ofb-lbl').attr('x', m.l - 8).attr('y', zh / 2 + 4).attr('text-anchor', 'end')
+    .style('font-style', (g) => g === UEB ? 'italic' : null).text((g) => texte.get(g));
+  nm.append('text').attr('class', 'ofb-lbl ofb-zahl').attr('x', W - 4).attr('y', zh / 2 + 4).attr('text-anchor', 'end')
+    .style('font-variant-numeric', 'tabular-nums').text((g) => window.ofbZahl(zsum.get(g)));
+  const tip = window.ofbTip(el);
+  const zg = svg.selectAll('g.ofb-zelle').data(zellen).join('g').attr('class', 'ofb-zelle');
+  zg.append('rect').attr('x', (r) => x(r.dz) + 0.5).attr('y', (r) => yZ(r.g) + 1)
+    .attr('width', Math.max(1, x.bandwidth() - 1)).attr('height', zh - 2).attr('rx', 2)
+    .style('fill', (r) => window.ofbFarbe(Math.sqrt(r.a / maxA)));
+  if (x.bandwidth() >= 22) zg.append('text').attr('class', 'ofb-lbl').attr('x', (r) => x(r.dz) + x.bandwidth() / 2).attr('y', (r) => yZ(r.g) + zh / 2 + 4)
+    .attr('text-anchor', 'middle').style('font-size', '10px').style('pointer-events', 'none')
+    .style('fill', (r) => d3.lab(window.ofbFarbe(Math.sqrt(r.a / maxA))).l > 62 ? '#1b1b1b' : '#fff').text((r) => r.n);
+  zg.on('pointermove', (ev, r) => {
+      const [px, py] = d3.pointer(ev, el);
+      const wer = gs === 'm' ? 'Männern' : 'Frauen';
+      tip.zeige(px, py, [[`${r.g}, ${r.dz}er`], [`${window.ofbZahl(r.n)} von ${window.ofbZahl(r.t)} ${wer} mit Beruf`], [`Anteil ${window.ofbProz(r.a)}`]]);
+    })
+    .on('pointerleave', () => tip.weg());
+  const st = document.querySelector('[data-n="bstand"]');
+  if (st) {
+    const sm = (f) => d3.sum(alle.filter(f), (r) => r.n);
+    const vor = sm((r) => r.dz < dek[0]), m_ = sm((r) => r.s === 'm' && dek.includes(r.dz)), w_ = sm((r) => r.s === 'w' && dek.includes(r.dz));
+    st.textContent = `Gezeigt sind die Jahrzehnte ${dek[0]}–${dek[dek.length - 1] + 9} mit ${window.ofbZahl(m_)} Berufsangaben von Männern und ${window.ofbZahl(w_)} von Frauen (Person je Jahrzehnt); aus der Zeit davor gibt es nur ${window.ofbZahl(vor)}.`;
   }
 });
 
