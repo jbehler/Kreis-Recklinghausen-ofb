@@ -78,6 +78,28 @@ def vorname_token(t):
             return VORNAMEN[t[: -len(end)]]
     return t.capitalize()
 
+_KURZ = None
+def kurzformen():
+    """Kurzformen aus vornamen_kurzformen.csv: normierter Name -> Menge normierter Vollformen (in beide Richtungen),
+    z. B. Dina -> {Bernhardine, Gerhardina, ...}. Mehrdeutige Kurzformen (Lena = Helena oder Magdalena) gelten nur als
+    vereinbar; ob eine Verknüpfung eindeutig ist, entscheidet weiter die Kandidatenprüfung."""
+    global _KURZ
+    if _KURZ is None:
+        _KURZ = defaultdict(set)
+        pfad = P("vornamen_kurzformen.csv")
+        if os.path.exists(pfad):
+            for z in lesen(pfad):
+                k = vorname_token(z["Kurzform"].strip())
+                for v in z["Vollformen"].split("|"):
+                    v = vorname_token(v.strip())
+                    if v and v != k:
+                        _KURZ[k].add(v); _KURZ[v].add(k)
+    return _KURZ
+
+def vornamen_vereinbar(x, y):
+    """zwei normierte Einzelnamen gleich oder als Kurz-/Vollform bekannt"""
+    return x == y or y in kurzformen().get(x, ())
+
 def vorname_norm(v):
     """alle Vornamen normiert, z.B. 'Joes Theodorus' -> 'Johann Dietrich'"""
     return " ".join(vorname_token(t) for t in re.split(r"\s+", sauber(v)) if t)
