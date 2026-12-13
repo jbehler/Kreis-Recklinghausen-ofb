@@ -29,7 +29,7 @@ ofb.VORNAMEN.update({"elis": "Elisabeth", "elisab": "Elisabeth", "lisette": "Eli
     "adolf": "Adolph", "adolph": "Adolph", "hermannus": "Hermann", "gottfried": "Gottfried", "godfrid": "Gottfried",
     "gottfrid": "Gottfried", "godefridus": "Gottfried", "nicolaus": "Nikolaus", "nikolaus": "Nikolaus", "clara": "Klara",
     "bernardina": "Bernhardine", "bernadina": "Bernhardine", "bernardine": "Bernhardine", "sybilla": "Sibilla", "sibylla": "Sibilla",
-    "wilhelmina": "Wilhelmine", "wilhelmine": "Wilhelmine", "theresia": "Theresia", "agnes": "Agnes", "mechtild": "Mechthild"})
+    "wilhelmina": "Wilhelmine", "wilhelmine": "Wilhelmine", "vinzenz": "Vincenz", "vincenz": "Vincenz", "theresia": "Theresia", "agnes": "Agnes", "mechtild": "Mechthild"})
 P = lambda n: os.path.join(D, n)
 L = lambda f: list(csv.DictReader(open(P(f), encoding="utf-8-sig"), delimiter=";"))
 
@@ -74,6 +74,9 @@ def vn_passt(a, b):
         return False
     gem = A & B
     if gem - {"Maria"}:
+        return True
+    # bekannte Kurzformen (vornamen_kurzformen.csv): Dina = Bernardina, Billa = Sibilla, Fritz = Friedrich
+    if any(ofb.vornamen_vereinbar(x, y) for x in A - TAUFNAMEN_OHNE_RUF for y in B - TAUFNAMEN_OHNE_RUF):
         return True
     return "Maria" in gem and (A == {"Maria"} or B == {"Maria"})
 
@@ -167,6 +170,12 @@ for e in taufen:  # bekannte Vornamen für name_aus_text
 for h in heiraten:
     for f in ("Br_VN", "Braut_VN"):
         ofb.BEKANNTE_VORNAMEN.update(x.lower().strip(".,;:?") for x in (h.get(f) or "").split())
+
+# Entscheidungen aus beruf_dubletten_vorschlaege.csv (J/N) zuerst nach verknuepfungen_manuell.csv übernehmen
+import beruf_dubletten
+_ueb = beruf_dubletten.uebernehmen()
+if _ueb:
+    print(_ueb, "Entscheidung(en) aus beruf_dubletten_vorschlaege.csv übernommen")
 
 def lade_entscheidungen(datei, wert):
     s = set()
@@ -440,6 +449,17 @@ for k, lst in gruppen.items():
                     fam_uf.u(a, b)
                 else:
                     fam_uf.u(b, a)
+
+# Manuell (Person=Person für Vater UND Mutter zweier Taufen): gleiches Elternpaar -> eine Familie
+_pp = {(q_, z_) for (t_, q_, z_) in ERZWUNGEN if t_ == "Person=Person"}
+for (q_, z_) in sorted(_pp):
+    mq, mz = re.match(r"T:(.+):V$", q_), re.match(r"T:(.+):V$", z_)
+    if mq and mz and ((f"T:{mq.group(1)}:M", f"T:{mz.group(1)}:M") in _pp or (f"T:{mz.group(1)}:M", f"T:{mq.group(1)}:M") in _pp):
+        a, b = f"TC:{mq.group(1)}", f"TC:{mz.group(1)}"
+        if a in tc_key and b in tc_key:
+            ra, rb = fam_uf.f(a), fam_uf.f(b)
+            if not (ra.startswith("H:") and rb.startswith("H:") and ra != rb):
+                fam_uf.u(a, b) if rb.startswith("H:") else fam_uf.u(b, a)
 
 # Personen der Familie vereinen: alle Väter/Bräutigame bzw. Mütter/Bräute einer Familie
 fam_mitgl = defaultdict(list)
@@ -1287,3 +1307,6 @@ print("Auto:", Counter(a['Typ'] for a in AUTO), "Vorschläge:", Counter(v['Typ']
 print("Personen mit Taufe+Tod:", sum(1 for d in personen.values() if d['taufe'] and d['tod']),
       "| Taufe+Heirat:", sum(1 for d in personen.values() if d['taufe'] and d['heirat']),
       "| Konflikte:", len(konflikte))
+
+# Doppelpersonen über gleichen Namen und Beruf (Vorschläge für Jörg) neu suchen
+beruf_dubletten.main()
