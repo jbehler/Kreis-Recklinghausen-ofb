@@ -5,7 +5,9 @@ Sucht in den Sterbebüchern (Kirchenbuch ohne KB014, Standesamt) zu jedem Tod ei
 (auch Totgeburten) den Tod einer Frau im Abstand von höchstens FRIST Tagen, deren Name zum Kind passt:
   verknüpft   im OFB ist sie die Mutter des Kindes (Familie, nur bei getauften Kindern möglich)
   eindeutig   Vor- und Nachname der Frau stehen bei den Eltern im Sterbeeintrag des Kindes
+  eindeutig   auch: die Bemerkungen der beiden Einträge verweisen aufeinander („vgl. Kind 004-06“)
   Vorschlag   nur der Nachname passt (Kind = Frau, Ehemann der Frau oder Elternangabe des Kindes)
+  Geschwister die Frau ist laut eigenem Eintrag Tochter derselben Eltern (wird nicht gezählt)
 Dazu kommen aus dem OFB Mütter, die höchstens FRIST Tage nach der Geburt (Taufe) eines Kindes starben,
 auch wenn das Kind überlebte (Art „Geburt“), und alle Frauen mit der Todesursache Kindbett (laut
 website/todesursachen_gruppen.csv, Art „Ursache“), auch ohne gefundenes Kind.
@@ -64,11 +66,11 @@ def ereignisse():
         roh.append({"ID": s["ID"], "Tod": datum(s["Datum_Tod"]) or datum(s["Datum_Begraebnis"]), "VN": s["VN"],
                     "NN": s["NN"], "Geschl": s["Geschl"], "Alter": s["Alter"], "Eltern": s["Eltern"],
                     "Ehepartner": s["Ehepartner"], "Stand": s["Stand_Beruf_Ort"], "Ursache": s["Todesursache"].strip(),
-                    "Link": s["Link"]})
+                    "Bemerkung": s["Bemerkung"], "Link": s["Link"]})
     for s in lies(HOR / "standesamt_sterbefaelle.csv"):
         roh.append({"ID": s["ID"], "Tod": datum(s["Datum_Tod_ISO"]), "VN": s["VN"], "NN": s["NN"],
                     "Geschl": s["Geschl"], "Alter": s["Alter"], "Eltern": s["Eltern"], "Ehepartner": s["Ehepartner"],
-                    "Stand": s["Stand_Beruf"], "Ursache": "", "Link": s["Link"]})
+                    "Stand": s["Stand_Beruf"], "Ursache": "", "Bemerkung": s["Bemerkung"], "Link": s["Link"]})
     ev = {}
     for r in roh:
         if not r["Tod"]:
@@ -78,7 +80,7 @@ def ereignisse():
             e = ev[k]
             e["IDs"].append(r["ID"])
             e["Links"].append(r["Link"])
-            for f in ("Eltern", "Ehepartner", "Ursache", "Alter", "Stand"):
+            for f in ("Eltern", "Ehepartner", "Ursache", "Alter", "Stand", "Bemerkung"):
                 if r[f] and r[f] not in e[f]:
                     e[f] = (e[f] + " / " + r[f]).strip(" /")
             continue
@@ -103,8 +105,34 @@ def ist_frau(e):
     return bool(e["Ehepartner"]) or bool(re.search(r"Ehefrau|uxor|Witwe|vidua", e["Stand"], re.I))
 
 
+def kurz_id(i):
+    """HOR_KB009_2-004-05 -> 004-05 (so verweisen die Bemerkungen auf den Nachbareintrag)."""
+    m = re.search(r"-(\d{3}-\d{2})$", i)
+    return m.group(1) if m else None
+
+
+def querverweis(kind, frau):
+    """Die Einträge verweisen in der Bemerkung aufeinander (z. B. „vgl. Kind 004-06“, „im Arm der Mutter
+    (Rosa Jansen, 004-05)“). Nur Kirchenbuch-IDs desselben Buchs."""
+    for a, b in ((kind, frau), (frau, kind)):
+        for i in b["IDs"]:
+            k = kurz_id(i)
+            if k and i.startswith("HOR_") and any(j.rsplit("-", 2)[0] == i.rsplit("-", 2)[0] for j in a["IDs"]) \
+                    and re.search(r"(?<![\d-])" + re.escape(k) + r"(?![\d-])", a.get("Bemerkung", "")):
+                return True
+    return False
+
+
+def geschwister(kind, frau):
+    """Die Frau ist laut ihrem eigenen Eintrag Tochter derselben Eltern (z. B. Saarmann 1909)."""
+    gemeinsam = woerter(kind["Eltern"]) & woerter(frau["Eltern"])
+    return bool(gemeinsam & woerter(kind["NN"])) and len(gemeinsam) >= 3
+
+
 def passt(kind, frau):
     """(Stufe, Text): 2 = Vor- und Nachname der Frau bei den Eltern des Kindes, 1 = nur Nachname, 0 = nichts."""
+    if querverweis(kind, frau):
+        return 2, "Einträge verweisen aufeinander"
     eltern = woerter(kind["Eltern"])
     nn_frau = woerter(frau["NN"])
     vn_frau = woerter(frau["VN"])
@@ -161,6 +189,9 @@ def faelle():
                 zeile("verknüpft", "Kindstod", k, f, d, "Mutter laut OFB")
                 continue
             stufe, text = passt(k, f)
+            if stufe and stufe < 2 and geschwister(k, f):
+                zeile("Geschwister", "Kindstod", k, f, d, "Frau ist laut ihrem Eintrag Tochter derselben Eltern")
+                continue
             if stufe:
                 zeile("eindeutig" if stufe == 2 else "Vorschlag", "Kindstod", k, f, d, text)
 
