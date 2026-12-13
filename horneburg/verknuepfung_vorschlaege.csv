@@ -99,7 +99,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB006_3-015-06;H:HOR_KB004-019-06:B;50;"Ehemann von Anna Maria Elisabeth Langen; Geburtsname abweichend (Kemper / Langen)"
 ;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-043-05:V;80;Ehemann von Maria Elisabeth Havermann
 ;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-017-09:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
-;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-019-07:K;45;Taufe 1794, Geburtsjahr lt. Alter ≈1792
 ;Tod->Person;HOR_KB006_3-025-05;H:HOR_KB006_2-004-02:F;80;Ehefrau von Theodor Spörckel
 ;Tod->Person;HOR_KB006_3-025-05;T:HOR_KB003-030-09:M;80;Ehefrau von Theodorus Sporkel
 ;Tod->Person;HOR_KB006_3-025-05;T:HOR_KB003-033-15:K;45;Taufe 1812, Geburtsjahr lt. Alter ≈1810
@@ -590,7 +589,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB008_1-007-01:F;HOR_KB006_1-032-01;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
 ;Heirat->Taufe;HOR_KB008_1-008-05:F;HOR_KB006_1-035-06;0;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Heirat nennt andere Eltern; Geburtsdatum aus Heiratsalter passt nicht"
 ;Heirat->Taufe;HOR_KB008_1-009-01:F;HOR_KB006_1-031-07;0;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Heirat nennt andere Eltern; Geburtsdatum aus Heiratsalter passt nicht"
-;Heirat->Taufe;HOR_KB008_1-009-04:B;HOR_KB007-003-03;40;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
 ;Heirat->Taufe;HOR_KB008_1-010-01:B;HOR_KB003-065-08;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
 ;Heirat->Taufe;HOR_KB008_1-012-03:B;HOR_KB007-006-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
 ;Heirat->Taufe;HOR_KB008_1-013-04:B;HOR_KB006_1-025-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter passt nicht"
