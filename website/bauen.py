@@ -620,6 +620,98 @@ def ds_heiratsalter(ziel):
     print(f"Heiratsalter: {len(zeilen)} Eheschließungen mit Alter")
 
 
+# ---------------------------------------------------------------- Todesursachen (Horneburg)
+ALTERSKLASSEN = [(1, "unter 1 Jahr"), (5, "1–4 Jahre"), (15, "5–14 Jahre"), (50, "15–49 Jahre"), (70, "50–69 Jahre"),
+                 (999, "70 Jahre und älter")]
+MIN_URSACHEN = 40   # Jahrzehnte mit weniger Einträgen mit Todesursache fehlen (vor 1810 und ab 1910 kaum Angaben)
+
+
+def altersklasse(a):
+    if a is None:
+        return "Alter unbekannt"
+    return next(n for g, n in ALTERSKLASSEN if a < g)
+
+
+def ds_todesursachen(ziel):
+    """Todesursachen aus den Horneburger Sterbebüchern (ganze Pfarrei, ohne KB014 Aldekerk), zusammengefasst
+    nach website/todesursachen_gruppen.csv. Das Standesamt nennt keine Ursache. Alter aus dem Eintrag, sonst
+    aus der zugeordneten Taufe, sonst aus dem Standesamtseintrag desselben Todesfalls. „Schwäche“ wird nach
+    dem Alter geteilt (unter 1 Jahr: Lebensschwäche, ab 50: Altersschwäche). Totgeburten zählen nicht."""
+    gruppen = {z["Ursache"]: z["Gruppe"] for z in lies(WEB / "todesursachen_gruppen.csv")}
+    taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
+    sta = {s["ID"]: s for s in lies(HOR / "standesamt_sterbefaelle.csv")}
+    person = {}
+    for p in lies(HOR / "ofb_personen.csv"):
+        for i in p["Tod_ID"].split(","):
+            if i.strip():
+                person[i.strip()] = p
+    zaehl, abdeckung, gesehen, fehlt = Counter(), defaultdict(lambda: [0, 0]), set(), Counter()
+    for s in lies(HOR / "sterbefaelle.csv"):
+        if s["Signatur"].startswith("KB014") or re.search(r"totgeb", s["Alter"], re.I):
+            continue
+        d = s["Datum_Tod"] or s["Datum_Begraebnis"]
+        j = jahr(d)
+        schluessel = (d, s["NN"].lower(), s["VN"].lower())
+        if not j or schluessel in gesehen:      # 1.2.1866 steht in KB006_3 und KB008_2
+            continue
+        gesehen.add(schluessel)
+        dz = j // 10 * 10
+        ursache = s["Todesursache"].strip()
+        abdeckung[dz][0] += 1
+        if not ursache:
+            continue
+        abdeckung[dz][1] += 1
+        gruppe = gruppen.get(ursache)
+        if not gruppe:
+            fehlt[ursache] += 1
+            gruppe = "noch nicht zugeordnet"
+        if gruppe == "Totgeburt":
+            continue
+        alter = alter_aus_angabe(s["Alter"])
+        tod = datum(d)
+        if alter is None and tod:
+            g = geburt_in_angabe(s["Alter"])
+            p = person.get(s["ID"])
+            if not g and p:
+                g, _ = geburt_der_person(p, taufen)
+            if g and g <= tod:
+                alter = jahre_zwischen(g, tod)
+            elif p:
+                alter = next((a for i in p["Tod_ID"].split(",") if i.strip() in sta
+                              for a in [alter_aus_angabe(sta[i.strip()]["Alter"])] if a is not None), None)
+        if gruppe == "Schwäche":
+            gruppe = ("Lebensschwäche (unter 1 Jahr)" if alter is not None and alter < 1 else
+                      "Altersschwäche, Alter" if alter is not None and alter >= 50 else "Schwäche (übrige)")
+        zaehl[(dz, altersklasse(alter), gruppe)] += 1
+    gut = {dz for dz, (_, n) in abdeckung.items() if n >= MIN_URSACHEN}
+    schreib(ziel / "todesursachen.csv", ["Ort", "Jahrzehnt", "Altersklasse", "Gruppe", "Anzahl"],
+            [["Horneburg", dz, k, g, n] for (dz, k, g), n in sorted(zaehl.items()) if dz in gut])
+    schreib(ziel / "todesursachen_abdeckung.csv", ["Ort", "Jahrzehnt", "Sterbeeintraege", "Mit_Ursache"],
+            [["Horneburg", dz, *v] for dz, v in sorted(abdeckung.items())])
+    for u, n in fehlt.most_common():
+        print(f"  Todesursache ohne Gruppe in todesursachen_gruppen.csv: {u} ({n}x)")
+    print(f"Todesursachen: {sum(n for (dz, _, _), n in zaehl.items() if dz in gut)} Einträge, "
+          f"Jahrzehnte {min(gut)}–{max(gut)}, {sum(fehlt.values())} ohne Gruppe")
+
+
+def ds_mutter_kind(ziel):
+    """Mütter, die kurz vor oder nach ihrem neugeborenen Kind starben (horneburg/mutter_kind_tod.py, jedes Mal
+    neu aus den aktuellen Verknüpfungen und Jörgs Entscheidungen berechnet). Überschneidet sich mit den
+    Todesursachen (Kindbett, Schwindsucht usw.) und wird dort als eigene Zeile gezeigt."""
+    sys.path.insert(0, str(HOR))
+    import mutter_kind_tod as mk
+    gruppen = {z["Ursache"]: z["Gruppe"] for z in lies(WEB / "todesursachen_gruppen.csv")}
+    zaehl = Counter()
+    for z in mk.muetter(mk.faelle()):
+        ursache = z["Frau_Ursache"].split(" / ")[0].strip()
+        gruppe = gruppen.get(ursache, "ohne Angabe") if ursache else "ohne Angabe"
+        alter = alter_aus_angabe(z["Frau_Alter"].split(" / ")[0])
+        zaehl[(int(z["Frau_Tod"][:4]) // 10 * 10, altersklasse(alter), gruppe, z["Status"])] += 1
+    schreib(ziel / "mutter_kind.csv", ["Ort", "Jahrzehnt", "Altersklasse", "Gruppe", "Status", "Anzahl"],
+            [["Horneburg", *k, n] for k, n in sorted(zaehl.items())])
+    print(f"Mütter um eine Geburt gestorben: {sum(zaehl.values())}")
+
+
 def ds_entscheidungen(ziel):
     zeilen = []
     for ort, ordner in (("Horneburg", HOR), ("Ahsen", AHS)):
@@ -799,6 +891,8 @@ def main():
     ds_erstes_kind(daten)
     ds_lebensalter(daten)
     ds_heiratsalter(daten)
+    ds_todesursachen(daten)
+    ds_mutter_kind(daten)
     ds_entscheidungen(daten)
     ds_quellen(daten)
     if not a.ohne_netz:

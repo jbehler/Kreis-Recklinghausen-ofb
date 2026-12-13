@@ -692,6 +692,24 @@ window.ofbZeige = () => {
     <p class="ofb-note" data-ort="Horneburg">Durchschnittlich erreichtes Alter der in Horneburg Gestorbenen, nach Jahrzehnt der Geburt; Totgeburten zählen nicht. Das Alter stammt aus Taufe und Tod, wenn beide im OFB derselben Person zugeordnet sind (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Altersangabe im Sterbeeintrag; das Geburtsjahr ist dann zurückgerechnet. Altersangaben ohne Zahl („infans“, „alt“) und unsichere Lesungen zählen nicht. Ein Todesfall, der im Kirchenbuch und beim Standesamt steht, aber im OFB nicht verknüpft ist, wird nur einmal gezählt (gleiches Geschlecht, gleicher erster Vorname, höchstens 3 Tage Abstand). Gezeigt werden nur Jahrzehnte, für die das Ergebnis tragfähig ist: Vor etwa 1810 nennen die Sterbebücher meist kein Alter, und die Sterbefälle sind nur bis 1938 erfasst, wer länger lebte, fehlt. Hohle Punkte: weniger als 20 Verstorbene oder Geburtsjahrzehnt, aus dem noch Lebende 1938 fehlen können. Wer fortzog und anderswo starb, fehlt ebenfalls. <span data-n="lebenstand"></span></p>
   </section>
 
+  <section class="ofb-card" id="todesursachen">
+    <h2>Todesursachen nach Jahrzehnt und Alter</h2>
+    <div class="ofb-bar" data-ort="Horneburg">
+      <select class="dash-select" id="tualter" aria-label="Altersklasse">
+        <option value="alle">alle Altersklassen</option>
+        <option>unter 1 Jahr</option>
+        <option>1–4 Jahre</option>
+        <option>5–14 Jahre</option>
+        <option>15–49 Jahre</option>
+        <option>50–69 Jahre</option>
+        <option>70 Jahre und älter</option>
+      </select>
+    </div>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="tuchart" data-source="todesursachen" data-ort="Horneburg"></div>
+    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Für Datteln, Waltrop und Ahsen sind die Sterbebücher noch nicht erfasst.</p>
+    <p class="ofb-note" data-ort="Horneburg">Anteil an den Sterbeeinträgen mit Todesursache im Jahrzehnt (und in der gewählten Altersklasse); rechts die Zahl der Fälle 1810–1909. Grundlage sind die Kirchenbücher der ganzen Pfarrei Horneburg (mit Rapen, Erkenschwick, Stenden usw.), das Standesamt nennt keine Ursache. Die Pfarrer schrieben auf, was Angehörige oder Arzt angaben, keine ärztlich gesicherte Diagnose. Die Begriffe sind deshalb die der Quelle und nicht in heutige Krankheiten übersetzt: „Auszehrung“ und „Schwindsucht“ bleiben getrennt, „Schwäche“ ist nach dem Alter geteilt (unter 1 Jahr Lebensschwäche, ab 50 Altersschwäche). Nennt ein Eintrag mehrere Ursachen, zählt die erste. Die Zuordnung der Schreibweisen steht in website/todesursachen_gruppen.csv (Vorschlag, noch nicht von Jörg geprüft). Totgeburten zählen nicht. Vor 1810 und ab 1910 nennen die Bücher kaum eine Ursache. Die letzte Zeile „Mutter starb um eine Geburt“ kommt zusätzlich hinzu und überschneidet sich mit den Ursachen darüber: Gezählt werden Frauen, die höchstens 42 Tage vor oder nach dem Tod ihres Kindes unter einem Jahr oder höchstens 42 Tage nach einer Geburt starben, und alle mit der Ursache Kindbett. Mutter und Kind müssen im OFB verknüpft sein, oder der Name der Frau steht bei den Eltern im Sterbeeintrag des Kindes, oder Jörg hat den Fall bestätigt (horneburg/mutter_kind_tod_pruefung.csv). Die Zahl ändert sich deshalb mit jeder neuen Verknüpfung. <span data-n="tustand"></span></p>
+  </section>
+
   <section class="ofb-card" id="erstes-kind">
     <h2>Von der Hochzeit bis zum ersten Kind</h2>
     <div class="ofb-bar" data-ort="Horneburg Ahsen">
@@ -1306,6 +1324,88 @@ dash.draw('vornamenchart', (el) => {
       tip.zeige(px, py, [[`${r.name}, ${r.dz}er`], [`${window.ofbZahl(r.n)} von ${window.ofbZahl(r.t)} getauften ${g}`], [`Anteil ${window.ofbProz(r.a)}`]]);
     })
     .on('pointerleave', () => tip.weg());
+});
+
+document.querySelectorAll('#tualter').forEach((s) => s.addEventListener('change', () => dash.draw('tuchart')));
+dash.draw('tuchart', (el) => {
+  const d = dash.data('todesursachen'), ab = dash.data('todesursachen_abdeckung'), mk = dash.data('mutter_kind');
+  if (!window.ofbStatus(el, d.status)) return;
+  el.replaceChildren();
+  const kl = document.querySelector('#tualter')?.value || 'alle';
+  const alle = window.ofbF(d.data).map((r) => ({dz: +r.Jahrzehnt, k: r.Altersklasse, g: r.Gruppe, n: +r.Anzahl}));
+  if (!alle.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind die Sterbebücher noch nicht erfasst.'); return; }
+  const dek = Array.from(new Set(alle.map((r) => r.dz))).sort((a, b) => a - b);
+  const wahl = alle.filter((r) => kl === 'alle' || r.k === kl);
+  const proDz = d3.rollup(wahl, (v) => d3.sum(v, (r) => r.n), (r) => r.dz);
+  const zellen = Array.from(d3.rollup(wahl, (v) => d3.sum(v, (r) => r.n), (r) => r.g, (r) => r.dz))
+    .flatMap(([g, m]) => Array.from(m, ([dz, n]) => ({g, dz, n, t: proDz.get(dz), a: n / proDz.get(dz)})));
+  const summe = d3.rollup(wahl, (v) => d3.sum(v, (r) => r.n), (r) => r.g);
+  const gruppen = Array.from(summe).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([g]) => g);
+  // zusätzliche Zeile: Mütter, die um eine Geburt starben (überschneidet sich mit den Ursachen)
+  const MZ = 'Mutter starb um eine Geburt';
+  const mAlle = mk.status === 'ok' ? window.ofbF(mk.data).map((r) => ({dz: +r.Jahrzehnt, k: r.Altersklasse, g: r.Gruppe, n: +r.Anzahl})) : [];
+  const mWahl = mAlle.filter((r) => kl === 'alle' || r.k === kl);
+  const mDz = d3.rollup(mWahl.filter((r) => dek.includes(r.dz)), (v) => d3.sum(v, (r) => r.n), (r) => r.dz);
+  const mZellen = Array.from(mDz, ([dz, n]) => ({g: MZ, dz, n, t: proDz.get(dz) || 0, a: proDz.get(dz) ? n / proDz.get(dz) : 0, extra: true,
+    u: d3.rollups(mWahl.filter((r) => r.dz === dz), (v) => d3.sum(v, (r) => r.n), (r) => r.g).sort((a, b) => b[1] - a[1])}));
+  const mitMutter = mZellen.length > 0;
+  const zeilen = mitMutter ? gruppen.concat([MZ]) : gruppen;
+  const maxA = d3.max(zellen.concat(mZellen), (r) => r.a) || 1;
+  window.ofbSkala(el, '0 %', window.ofbProz(maxA), 'Anteil im Jahrzehnt:');
+  const W = Math.max(280, el.clientWidth), zh = 18, luecke = mitMutter ? 10 : 0;
+  const svg = d3.select(el).append('svg').attr('width', W).attr('role', 'img')
+    .attr('aria-label', `Todesursachen je Jahrzehnt, ${kl === 'alle' ? 'alle Altersklassen' : kl}`);
+  const schmal = W < 560;
+  const m = {t: 22, r: 40, b: 4, l: 0};
+  const probe = svg.append('g');
+  const breite = (s) => probe.append('text').attr('class', 'ofb-lbl').text(s).node().getComputedTextLength();
+  const nb = d3.max(zeilen, breite) || 70;
+  m.l = Math.min(Math.ceil(nb) + 10, schmal ? Math.round(W * 0.45) : 400);
+  const kurz = (g) => { if (breite(g) <= m.l - 10) return g; let s = g; while (s.length > 4 && breite(s + '…') > m.l - 10) s = s.slice(0, -1); return s.trimEnd() + '…'; };
+  const texte = new Map(zeilen.map((g) => [g, kurz(g)]));
+  probe.remove();
+  const yZ = (g) => m.t + zeilen.indexOf(g) * zh + (g === MZ ? luecke : 0);
+  const H = m.t + zeilen.length * zh + luecke + m.b; svg.attr('height', H);
+  const x = d3.scaleBand().domain(dek).range([m.l, W - m.r]);
+  const schritt = Math.ceil(dek.length / Math.max(2, Math.floor((W - m.l - m.r) / 46)));
+  svg.selectAll('text.ofb-dk').data(dek.filter((_, i) => i % schritt === 0)).join('text').attr('class', 'ofb-lbl ofb-dk')
+    .attr('x', (dz) => x(dz) + x.bandwidth() / 2).attr('y', m.t - 8).attr('text-anchor', 'middle').text((dz) => dz);
+  svg.append('text').attr('class', 'ofb-lbl ofb-zahl').attr('x', W - 4).attr('y', m.t - 8).attr('text-anchor', 'end').text('Fälle');
+  if (mitMutter) svg.append('line').attr('x1', 0).attr('x2', W).attr('y1', yZ(MZ) - luecke / 2).attr('y2', yZ(MZ) - luecke / 2)
+    .style('stroke', 'var(--cds-chart-muted)').attr('stroke-dasharray', '3 3');
+  const mSumme = d3.sum(mZellen, (r) => r.n);
+  const nm = svg.selectAll('g.ofb-nm').data(zeilen).join('g').attr('class', 'ofb-nm').attr('transform', (g) => `translate(0,${yZ(g)})`);
+  nm.append('title').text((g) => g === MZ ? MZ + ' (zusätzlich, überschneidet sich mit den Ursachen oben)' : g);
+  nm.append('text').attr('class', 'ofb-lbl').attr('x', m.l - 8).attr('y', zh / 2 + 4).attr('text-anchor', 'end')
+    .style('font-style', (g) => g === MZ ? 'italic' : null).text((g) => texte.get(g));
+  nm.append('text').attr('class', 'ofb-lbl ofb-zahl').attr('x', W - 4).attr('y', zh / 2 + 4).attr('text-anchor', 'end')
+    .style('font-variant-numeric', 'tabular-nums').text((g) => window.ofbZahl(g === MZ ? mSumme : summe.get(g)));
+  const tip = window.ofbTip(el);
+  svg.selectAll('rect').data(zellen.concat(mZellen)).join('rect')
+    .attr('x', (r) => x(r.dz) + 0.5).attr('y', (r) => yZ(r.g) + 1)
+    .attr('width', Math.max(1, x.bandwidth() - 1)).attr('height', zh - 2).attr('rx', 2)
+    .style('fill', (r) => window.ofbFarbe(Math.sqrt(r.a / maxA)))
+    .on('pointermove', (ev, r) => {
+      const [px, py] = d3.pointer(ev, el);
+      const kopf = [`${r.g}, ${r.dz}er`];
+      const zl = r.extra
+        ? [kopf, [`${window.ofbZahl(r.n)} ${r.n === 1 ? 'Mutter' : 'Mütter'}${kl === 'alle' ? '' : ' (' + kl + ')'}`], ...r.u.map(([g, n]) => [g, window.ofbZahl(n)])]
+        : [kopf, [`${window.ofbZahl(r.n)} von ${window.ofbZahl(r.t)} Sterbefällen mit Ursache${kl === 'alle' ? '' : ' (' + kl + ')'}`], [`Anteil ${window.ofbProz(r.a)}`]];
+      tip.zeige(px, py, zl);
+    })
+    .on('pointerleave', () => tip.weg());
+  const st = document.querySelector('[data-n="tustand"]');
+  if (st && ab.status === 'ok') {
+    const z = window.ofbF(ab.data).filter((r) => dek.includes(+r.Jahrzehnt));
+    const s = d3.sum(z, (r) => +r.Sterbeeintraege), u = d3.sum(z, (r) => +r.Mit_Ursache);
+    let text = `${dek[0]}–${dek[dek.length - 1] + 9} nennen ${window.ofbZahl(u)} von ${window.ofbZahl(s)} Sterbeeinträgen eine Ursache (${window.ofbProz(u / s)}).`;
+    if (mAlle.length) {
+      const ug = d3.rollups(mAlle, (v) => d3.sum(v, (r) => r.n), (r) => r.g).sort((a, b) => b[1] - a[1]);
+      text += ` Mütter, die um eine Geburt starben, insgesamt (alle Jahre): ${window.ofbZahl(d3.sum(mAlle, (r) => r.n))}; als Ursache steht bei ihnen ` +
+        ug.map(([g, n]) => `${g} ${window.ofbZahl(n)}`).join(', ') + '.';
+    }
+    st.textContent = text;
+  }
 });
 
 document.querySelectorAll('#qfilter').forEach((s) => s.addEventListener('change', () => dash.draw('quellentab')));

@@ -1040,6 +1040,113 @@ for r, f in familien.items():
         if f[x]:
             personen[f[x]]["ehe_fam"].add(f["id"])
 
+# ------------------------------------------------------------ 4. Tod -> Familie (Verstorbene ohne Taufe)
+# Ein Sterbefall ohne Taufe im OFB wird der Familie seiner Eltern zugeordnet, wenn der Sterbeeintrag
+# (Kirchenbuch und Standesamt zusammen) den Vater mit Vor- und Familiennamen und die Mutter mit ihrem
+# Geburtsnamen nennt, das Geburtsjahr (aus dem Alter) in die Zeit der Familie fällt und genau eine Familie
+# passt. Nur der Vater genannt, kein Alter oder ein ungebundenes Taufkind mit ähnlichem Vornamen in der
+# Familie (dann eher Tod->Person) -> Vorschlag. Ziel = ID einer Heirat oder Taufe der Familie (bleibt stabil).
+for f in familien.values():
+    f["tod_kinder"] = set()
+fam_von_id = {}
+for f in familien.values():
+    for h in f["heirat"]: fam_von_id[h["ID"]] = f
+    for t in f["taufen"]: fam_von_id[t["ID"]] = f
+
+def fam_ziel(f):
+    return f["heirat"][0]["ID"] if f["heirat"] else sorted(f["taufen"], key=lambda t: t["Datum_ISO"])[0]["ID"]
+
+def fam_jahre(f):
+    return [j for j in [jahr(h["Datum_ISO"]) for h in f["heirat"]] + [jahr(t["Datum_ISO"]) for t in f["taufen"]] if j]
+
+def tod_datum(d):
+    ds = [isod(s_["Datum_Tod"] or s_["Datum_Begraebnis"]) for s_ in d["tod"]]
+    return min((x for x in ds if x), default=None)
+
+fam_nach_nn = defaultdict(list)
+for f in familien.values():
+    if f["mann"] and f["frau"]:
+        for c in {fam(n) for n in personen[f["mann"]]["nn"] if fam(n)}:
+            fam_nach_nn[c].append(f)
+tod_familie_n = 0
+for p, d in sorted(personen.items()):
+    if d["taufe"] or d["eltern_fam"] or not d["tod"]:
+        continue
+    text = " / ".join(s_["Eltern"] for s_ in d["tod"] if (s_.get("Eltern") or "").strip())
+    if not text:
+        continue
+    quelle = sorted((s_["ID"] for s_ in d["tod"]), key=lambda i: (not i.startswith("HOR_"), i))[0]
+    tod = tod_datum(d)
+    alter = next((a for s_ in d["tod"] for a in [alter_jahre(s_.get("Alter"))] if a is not None), None)
+    geb = tod.year + (tod.timetuple().tm_yday / 365.25) - alter if tod and alter is not None else None
+    codes = {fam(n) for n in d["nn"] if fam(n)} | {fam(x) for x in re.split(r"[\s,&;()/]+", sauber(text)) if x[:1].isupper() and fam(x)}
+    kand, gesehen = [], set()
+    for c in codes:
+        for f in fam_nach_nn.get(c, []):
+            if f["id"] in gesehen:
+                continue
+            gesehen.add(f["id"])
+            mann, frau = personen[f["mann"]], personen[f["frau"]]
+            v_vn = any(text_hat_elternname(text, v) for v in mann["vn"] if v)
+            v_nn = any(text_hat_familie(text, n) for n in mann["nn"] if n)
+            mann_codes = {fam(n) for n in mann["nn"] if fam(n)}
+            m_nn = any(text_hat_familie(text, n) for n in frau["nn"] if n and fam(n) not in mann_codes)
+            m_vn = any(text_hat_elternname(text, v) for v in frau["vn"] if v)
+            if not (v_nn and (v_vn or (m_nn and m_vn))):
+                continue
+            js = fam_jahre(f)
+            if geb is not None and js:
+                lo = min(js) - (1 if f["heirat"] else 15)
+                hi = max(js) + 15
+                if not lo <= geb <= hi:
+                    continue
+                for elt in (frau, mann):
+                    te = tod_datum(elt) if elt["tod"] else None
+                    if te and te.year + te.timetuple().tm_yday / 365.25 < geb - (1 if elt is mann else 0.05):
+                        break
+                else:
+                    elt = None
+                if elt is not None:
+                    continue
+            stark = v_vn and m_nn and m_vn
+            # ungebundenes Taufkind mit ähnlichem Vornamen und Geburtsjahr -> eher derselbe Mensch (Tod->Person)
+            # oder Taufe ±4 Monate um die errechnete Geburt (Name anders geschrieben, z. B. Ludowica/Louise 1896)
+            def taufjahr(t_):
+                x = isod(t_["Datum_ISO"])
+                return x.year + x.timetuple().tm_yday / 365.25 if x else None
+            gleich = [t_ for t_ in f["taufen"] if not personen[pid[f"T:{t_['ID']}:K"]]["tod"] and taufjahr(t_) is not None
+                      and ((any(vn_passt(v, t_["Kind_Vorname"]) for v in d["vn"] if v) and (geb is None or abs(taufjahr(t_) - geb) <= 2))
+                           or (geb is not None and abs(taufjahr(t_) - geb) <= 0.34))]
+            # derselbe Todesfall schon in der Familie (Kirchenbuch und Standesamt nicht verknüpft)
+            if tod:
+                gleich += [s_ for k_ in f["tod_kinder"] | {pid[f"T:{t_['ID']}:K"] for t_ in f["taufen"]}
+                           for td in [tod_datum(personen[k_])] if td and abs((td - tod).days) <= 3 for s_ in personen[k_]["tod"][:1]]
+            grund = ("Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname" if stark else
+                     "Vater mit Vor- und Familienname" if v_vn and not m_nn else "Vater und Mutter, Mutter ohne Vorname"
+                     if v_vn else "Familienname des Vaters, Mutter mit Vor- und Geburtsname")
+            grund += f" im Sterbeeintrag; Familie {fam_ziel(f)} ({min(js) if js else '?'}–{max(js) if js else '?'})"
+            if geb is None:
+                grund += "; kein Alter"
+            if gleich:
+                grund += "; evtl. = Taufe " + ", ".join(t["ID"] for t in gleich)
+            kand.append((f, 80 if stark and not gleich and geb is not None else 50, grund))
+    ez = erzwungen("Tod->Familie", quelle)
+    ziel_f = None
+    if ez:
+        ziel_f = fam_von_id.get(ez[0])
+    elif len(kand) == 1 and kand[0][1] >= 80:
+        if auto("Tod->Familie", quelle, fam_ziel(kand[0][0]), kand[0][2]):
+            ziel_f = kand[0][0]
+    elif kand:   # nur eine Kandidatenfamilie oder starke Kandidaten (mit Jörg abgestimmt, sonst zu viele schwache Vorschläge)
+        stark_k = [k_ for k_ in kand if k_[2].startswith("Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname")]
+        if len(kand) == 1 or stark_k:
+            vorschlag("Tod->Familie", quelle, [(fam_ziel(f), pk, g) for f, pk, g in (stark_k or kand)])
+    if ziel_f:
+        d["eltern_fam"].add(ziel_f["id"])
+        ziel_f["tod_kinder"].add(p)
+        tod_familie_n += 1
+print(f"Tod->Familie: {tod_familie_n} Verstorbene ohne Taufe einer Familie zugeordnet")
+
 def bester_name(d):
     # Taufname bevorzugen, sonst längster
     vn = d["taufe"][0]["Kind_Vorname"] if d["taufe"] else max(d["vn"], key=len)
@@ -1075,7 +1182,7 @@ schreiben("ofb_personen.csv", prow, list(prow[0].keys()))
 pname = {r["PID"]: f"{r['Vorname']} {r['Familienname']}".strip() for r in prow}
 frow = []
 for r, f in sorted(familien.items(), key=lambda kv: kv[1]["id"]):
-    kinder = sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]})
+    kinder = sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]} | f["tod_kinder"])
     frow.append({"FID": f["id"], "Mann": f["mann"], "Mann_Name": pname.get(f["mann"], ""), "Frau": f["frau"],
                  "Frau_Name": pname.get(f["frau"], ""), "Heirat": ", ".join(f"{h['Datum_ISO']} ({h['ID']})" for h in f["heirat"]),
                  "Kinder": ", ".join(kinder), "Anzahl_Kinder": len(kinder)})
@@ -1161,7 +1268,7 @@ for r, f in sorted(familien.items(), key=lambda kv: kv[1]["id"]):
         if z: G.append(f"2 NOTE Zeugen: {cl(z)}")
         if h["Bemerkung"]: G.append(f"2 NOTE {cl(h['Bemerkung'])[:240]}")
         G += sour(h, "H")
-    for k in sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]}):
+    for k in sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]} | f["tod_kinder"]):
         G.append(f"1 CHIL @{k}@")
 for sig, sid in QUELLEN.items():
     if sig.startswith("STA_"):
