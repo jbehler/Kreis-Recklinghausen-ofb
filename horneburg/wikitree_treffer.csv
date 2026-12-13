@@ -145,7 +145,7 @@
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13302;Elisabeth Bernardina Schlüter;1897;Schlüter-423;https://www.wikitree.com/wiki/Schlüter-423
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13337;Heinrich Müschenborn;1898;Müschenborn-10;https://www.wikitree.com/wiki/Müschenborn-10
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13372;Elisabeth Auguste Elfert;1898;Elfert-14;https://www.wikitree.com/wiki/Elfert-14
-;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13392;Maria Margaretha Saarmann;1899;Saarmann-30;https://www.wikitree.com/wiki/Saarmann-30
+J;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13392;Maria Margaretha Saarmann;1899;Saarmann-30;https://www.wikitree.com/wiki/Saarmann-30
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13402;Wilhelm Wegmann;1899;Wegmann-102;https://www.wikitree.com/wiki/Wegmann-102
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13417;Antonia Michalak;1899;Michalak-183;https://www.wikitree.com/wiki/Michalak-183
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13437;Franz Müschenborn;1899;Müschenborn-11;https://www.wikitree.com/wiki/Müschenborn-11
@@ -155,7 +155,7 @@
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13477;Antonia Gertrud Schwarzhoff;1899;Schwarzhoff-27;https://www.wikitree.com/wiki/Schwarzhoff-27
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13492;Joseph Havermann;1899;Havermann-6;https://www.wikitree.com/wiki/Havermann-6
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13512;Sybilla Henriette Abenath;1899;Abenath-9;https://www.wikitree.com/wiki/Abenath-9
-;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13537;Maria Louise Saarmann;1900;Saarmann-32;https://www.wikitree.com/wiki/Saarmann-32
+J;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13537;Maria Louise Saarmann;1900;Saarmann-32;https://www.wikitree.com/wiki/Saarmann-32
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13542;Franz Elfert;1900;Elfert-21;https://www.wikitree.com/wiki/Elfert-21
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13562;Joseph Heinrich Teigeler;1900;Teigeler-12;https://www.wikitree.com/wiki/Teigeler-12
 ;STARK: Geburtsdatum passt zur Taufe, Ort passt;P13577;Maria Louise Schulte;1900;Schulte-1800;https://www.wikitree.com/wiki/Schulte-1800
@@ -294,10 +294,10 @@ J;STARK: Geburtsdatum passt zur Taufe, Ort passt;P7849;Gertrud Winkelmann;1825;W
 ;Jahr passt, Ort passt;P13037;Joseph Carl Sträterhoff;1895;Sträterhoff-1;https://www.wikitree.com/wiki/Sträterhoff-1
 ;Jahr passt, Ort passt;P13137;Anna Johanna Staab;1896;Staab-273;https://www.wikitree.com/wiki/Staab-273
 ;Jahr passt, Ort passt;P13262;Franz Schwalvenberg;1897;Schwalvenberg-1;https://www.wikitree.com/wiki/Schwalvenberg-1
-;Jahr passt, Ort passt;P13392;Maria Margaretha Saarmann;1899;Saarmann-32;https://www.wikitree.com/wiki/Saarmann-32
+N;Jahr passt, Ort passt;P13392;Maria Margaretha Saarmann;1899;Saarmann-32;https://www.wikitree.com/wiki/Saarmann-32
 ;Jahr passt, Ort passt;P13402;Wilhelm Wegmann;1899;Wegmann-142;https://www.wikitree.com/wiki/Wegmann-142
 ;Jahr passt, Ort passt;P13472;Hermann Bergforth gt Küper;1899;Bergforth-9;https://www.wikitree.com/wiki/Bergforth-9
-;Jahr passt, Ort passt;P13537;Maria Louise Saarmann;1900;Saarmann-30;https://www.wikitree.com/wiki/Saarmann-30
+N;Jahr passt, Ort passt;P13537;Maria Louise Saarmann;1900;Saarmann-30;https://www.wikitree.com/wiki/Saarmann-30
 ;Jahr passt, Ort passt;P13577;Maria Louise Schulte;1900;Schulte-1910;https://www.wikitree.com/wiki/Schulte-1910
 ;Jahr passt, Ort passt;P13667;Hermann Joseph Bergforth gt Küper;1900;Bergforth-13;https://www.wikitree.com/wiki/Bergforth-13
 ;Jahr passt, Ort passt;P14420;Anton Joseph Hölter;1904;Hölter-403;https://www.wikitree.com/wiki/Hölter-403
