@@ -15,6 +15,7 @@ website/
   quellen_stamm.csv   Bücherliste je Ort (Art, Zeitraum, Stand, Bemerkung, Link) – von Hand gepflegt
   namensgruppen.csv   Familiennamen, die zusätzlich zusammengefasst werden (z. B. Berse/Besse/Berz)
   vornamen_formen.csv lateinische/abgekürzte Vornamen -> eine Form (Henricus -> Heinrich)
+  todesursachen_gruppen.csv  Todesursache im Wortlaut der Quelle -> Gruppe (Auszehrung, Schwindsucht …), mit Hinweis; Vorschlag, von Jörg noch zu prüfen
 ```
 `website/_site/` wird **nicht** eingecheckt. Bei jedem Push auf `main` baut GitHub Actions (`.github/workflows/website.yml`) die Seite neu und veröffentlicht sie mit GitHub Pages.
 
@@ -27,7 +28,7 @@ cd website/_site && python3 -m http.server 8000   # dann http://localhost:8000
 
 ## Regeln für Änderungen (alle Agenten)
 1. **Zahlen nie von Hand in die Seite schreiben.** Neue Auswertungen gehören als Funktion `ds_…` in `bauen.py`. Die Datei kommt in `dash.js` unter `QUELLEN`, gezeichnet wird in `index.html` mit `dash.draw('name', (el) => …)` und einem Element `data-draw="name"`.
-2. **Quelldaten bleiben unverändert.** Zusammenfassen von Schreibweisen gibt es nur in `bauen.py` und den beiden Zuordnungsdateien. Jede neue Zeile in `namensgruppen.csv` braucht eine Begründung. Was Jörg nicht geprüft hat, ist als Vorschlag zu kennzeichnen.
+2. **Quelldaten bleiben unverändert.** Zusammenfassen von Schreibweisen gibt es nur in `bauen.py` und den Zuordnungsdateien. Eine neue Todesursache ohne Zeile in `todesursachen_gruppen.csv` meldet `bauen.py` beim Lauf, sie wird dann von Hand einer Gruppe zugeordnet. Jede neue Zeile in `namensgruppen.csv` braucht eine Begründung. Was Jörg nicht geprüft hat, ist als Vorschlag zu kennzeichnen.
 3. **Stand eines Buchs** (`offen`/`erfasst`/`ergänzend`/`ausgeschlossen`) steht in `quellen_stamm.csv`. „in Arbeit (x von y Bildern)“ ergibt sich automatisch aus `agenten/fortschritt.txt`. Ist ein Buch fertig, setzt man `Stand` auf `erfasst`.
 4. **Keine Bilder von Matricula** auf der Seite (CC BY-NC-ND), nur Links. Bei Material aus dem Landesarchiv NRW gehört der Lizenzhinweis CC BY-SA 4.0 dazu.
 5. Vor dem Commit `python3 website/bauen.py` laufen lassen (muss ohne Fehler durchlaufen) und die Seite einmal im Browser öffnen: Die Konsole muss ohne Fehler bleiben.
