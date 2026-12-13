@@ -220,10 +220,10 @@ def main():
             if z["Quelle_ID"] and z["Ziel_ID"]:
                 entschieden.add((z["Quelle_ID"], z["Ziel_ID"]))
                 entschieden.add((z["Ziel_ID"], z["Quelle_ID"]))
-            if z["Ziel_Art"] == "Taufe" and z["Quelle_ID"].startswith(("HOR_", "STA_")):
-                qv_taufe[z["Quelle_ID"]].append((z["Status"], z["Ziel_ID"] or z["Ziel_Ort"]))
-            elif z["Quelle_ID"].startswith(("DAT_", "WAL_", "AHS_")) and z["Ziel_ID"].startswith(("HOR_", "STA_")):
-                qv_taufe[z["Ziel_ID"]].append((z["Status"] + " (Gegenrichtung)", z["Quelle_ID"]))
+            # nur Verweise über Braut/Bräutigam selbst (nicht Trauzeugen, Paten, Eltern)
+            rolle = "m" if "(Bräutigam)" in z["Person"] else "w" if "(Braut)" in z["Person"] else ""
+            if rolle and z["Ziel_Art"] == "Taufe" and z["Quelle_ID"].startswith(("HOR_", "STA_")):
+                qv_taufe[z["Quelle_ID"]].append((rolle, z["Status"], z["Ziel_ID"] or z["Ziel_Ort"]))
     alt = {(r["Quelle"], r["Ziel"]): r["Entscheidung"] for r in L("netz_luecken_vorschlaege.csv")}
     vorschlag_ofb = {}
     for z in L("verknuepfung_vorschlaege.csv"):
@@ -283,8 +283,8 @@ def main():
             quelle = (f"T:{k0['Taufe_ID']}:{'V' if mann else 'M'}", k0["Taufe_ID"], f"Elternteil {jahr(k0['Taufe'])}")
         # Taufe auswärts schon als Querverweis bekannt?
         eigene_ids = {i for f in fams for i in heirat_ids(f)} | {quelle[1]}
-        qv = [x for i in eigene_ids for x in qv_taufe.get(i, [])]
-        if any(st == "eindeutig" for st, _ in qv):   # nur Taufe-Verweise, Gegenrichtung zählt nicht
+        qv = [(st, z) for i in eigene_ids for r_, st, z in qv_taufe.get(i, []) if r_ == p["Geschlecht"]]
+        if any(st == "eindeutig" for st, _ in qv):
             continue
         qv_hinweis = ", ".join(f"Querverweis {st}: Taufe {z}" for st, z in qv)
 
