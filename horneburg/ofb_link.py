@@ -450,6 +450,17 @@ for k, lst in gruppen.items():
                 else:
                     fam_uf.u(b, a)
 
+# Manuell (Person=Person für Vater UND Mutter zweier Taufen): gleiches Elternpaar -> eine Familie
+_pp = {(q_, z_) for (t_, q_, z_) in ERZWUNGEN if t_ == "Person=Person"}
+for (q_, z_) in sorted(_pp):
+    mq, mz = re.match(r"T:(.+):V$", q_), re.match(r"T:(.+):V$", z_)
+    if mq and mz and ((f"T:{mq.group(1)}:M", f"T:{mz.group(1)}:M") in _pp or (f"T:{mz.group(1)}:M", f"T:{mq.group(1)}:M") in _pp):
+        a, b = f"TC:{mq.group(1)}", f"TC:{mz.group(1)}"
+        if a in tc_key and b in tc_key:
+            ra, rb = fam_uf.f(a), fam_uf.f(b)
+            if not (ra.startswith("H:") and rb.startswith("H:") and ra != rb):
+                fam_uf.u(a, b) if rb.startswith("H:") else fam_uf.u(b, a)
+
 # Personen der Familie vereinen: alle Väter/Bräutigame bzw. Mütter/Bräute einer Familie
 fam_mitgl = defaultdict(list)
 for h in heiraten_sta:   # zuerst Standesamt = Kirche vereinen, sonst landen Taufen unter einer veralteten Wurzel
