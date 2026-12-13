@@ -1121,8 +1121,10 @@ for p, d in sorted(personen.items()):
     elif len(kand) == 1 and kand[0][1] >= 80:
         if auto("Tod->Familie", quelle, fam_ziel(kand[0][0]), kand[0][2]):
             ziel_f = kand[0][0]
-    elif kand:
-        vorschlag("Tod->Familie", quelle, [(fam_ziel(f), pk, g) for f, pk, g in kand])
+    elif kand:   # nur eine Kandidatenfamilie oder starke Kandidaten (mit Jörg abgestimmt, sonst zu viele schwache Vorschläge)
+        stark_k = [k_ for k_ in kand if k_[2].startswith("Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname")]
+        if len(kand) == 1 or stark_k:
+            vorschlag("Tod->Familie", quelle, [(fam_ziel(f), pk, g) for f, pk, g in (stark_k or kand)])
     if ziel_f:
         d["eltern_fam"].add(ziel_f["id"])
         ziel_f["tod_kinder"].add(p)
