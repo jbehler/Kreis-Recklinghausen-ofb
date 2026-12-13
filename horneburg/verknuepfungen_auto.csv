@@ -15,7 +15,7 @@
 ;STA-Heirat=Heirat;STA_H_1883-025;HOR_KB008_1-007-02;Brautpaar gleich, Kirche 1 Tage nach Standesamt
 ;STA-Heirat=Heirat;STA_H_1884-034;HOR_KB008_1-007-03;Brautpaar gleich, Kirche 1 Tage nach Standesamt
 ;STA-Heirat=Heirat;STA_H_1885-007;HOR_KB008_1-007-04;Brautpaar gleich, Kirche 0 Tage nach Standesamt
-;STA-Heirat=Heirat;STA_H_1885-008;HOR_KB008_1-008-01;Bräutigam und Braut-Familienname gleich, Braut-Vorname abweichend (Elise), 1 Tage Abstand
+;STA-Heirat=Heirat;STA_H_1885-008;HOR_KB008_1-008-01;Brautpaar gleich, Kirche 1 Tage nach Standesamt
 ;STA-Heirat=Heirat;STA_H_1885-024;HOR_KB008_1-008-02;Brautpaar gleich, Kirche 1 Tage nach Standesamt
 ;STA-Heirat=Heirat;STA_H_1885-031;HOR_KB008_1-008-03;Brautpaar gleich, Kirche 3 Tage nach Standesamt
 ;STA-Heirat=Heirat;STA_H_1885-033;HOR_KB008_1-008-04;Brautpaar gleich, Kirche 2 Tage nach Standesamt
@@ -120,6 +120,7 @@
 ;STA-Tod=Tod;STA_S_1882-033;HOR_KB008_2-034-05;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1882-034;HOR_KB008_2-034-06;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1882-043;HOR_KB008_2-035-01;gleicher Name, Tod/Begräbnis 0 Tage Abstand
+;STA-Tod=Tod;STA_S_1882-058;HOR_KB008_2-035-02;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1883-026;HOR_KB008_2-035-04;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1883-063;HOR_KB008_2-035-05;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1883-064;HOR_KB008_2-035-06;gleicher Name, Tod/Begräbnis 0 Tage Abstand
@@ -235,6 +236,7 @@
 ;STA-Tod=Tod;STA_S_1895-132;HOR_KB008_2-050-12;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1896-010;HOR_KB008_2-051-01;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1896-021;HOR_KB008_2-051-02;gleicher Name, Tod/Begräbnis 0 Tage Abstand
+;STA-Tod=Tod;STA_S_1896-029;HOR_KB008_2-051-03;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1896-053;HOR_KB008_2-051-04;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1896-068;HOR_KB008_2-051-05;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1896-093;HOR_KB008_2-051-06;gleicher Name, Tod/Begräbnis 0 Tage Abstand
@@ -265,6 +267,7 @@
 ;STA-Tod=Tod;STA_S_1899-048;HOR_KB008_2-053-08;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1899-051;HOR_KB008_2-053-09;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1899-061;HOR_KB008_2-053-10;gleicher Name, Tod/Begräbnis 0 Tage Abstand
+;STA-Tod=Tod;STA_S_1899-094;HOR_KB008_2-054-02;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1899-105;HOR_KB008_2-054-04;gleicher Name, Tod/Begräbnis -1 Tage Abstand
 ;STA-Tod=Tod;STA_S_1899-134;HOR_KB008_2-054-05;gleicher Name, Tod/Begräbnis 0 Tage Abstand
 ;STA-Tod=Tod;STA_S_1900-015;HOR_KB008_2-054-07;gleicher Name, Tod/Begräbnis 0 Tage Abstand
@@ -1241,12 +1244,14 @@
 ;Taufe->Heirat;HOR_KB006_1-013-09;HOR_KB004-024-10;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-014-02;HOR_KB004-024-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-014-03;HOR_KB006_2-004-08;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-014-04;HOR_KB006_2-006-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-014-07;HOR_KB004-025-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-014-08;HOR_KB006_2-006-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-014-09;HOR_KB006_2-004-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-014-10;HOR_KB004-025-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-015-01;HOR_KB006_2-005-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-015-03;HOR_KB006_2-006-08;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-015-05;HOR_KB006_2-007-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-015-07;HOR_KB006_2-005-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-015-08;HOR_KB006_2-003-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-015-09;HOR_KB006_2-007-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1285,6 +1290,7 @@
 ;Taufe->Heirat;HOR_KB006_1-021-01;HOR_KB004-024-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-021-02;HOR_KB006_2-008-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-021-03;HOR_KB006_2-005-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-021-04;HOR_KB006_2-006-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-021-07;HOR_KB006_2-005-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-021-08;HOR_KB006_2-007-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-021-09;HOR_KB006_2-004-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1303,6 +1309,7 @@
 ;Taufe->Heirat;HOR_KB006_1-023-07;HOR_KB006_2-007-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-024-01;HOR_KB006_2-009-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-024-02;HOR_KB006_2-005-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-024-05;HOR_KB006_2-006-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-024-06;HOR_KB004-024-10;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-024-07;HOR_KB006_2-004-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-024-08;HOR_KB006_2-005-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1334,15 +1341,18 @@
 ;Taufe->Heirat;HOR_KB006_1-029-08;HOR_KB006_2-009-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-030-01;HOR_KB006_2-009-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-030-03;HOR_KB006_2-005-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-030-04;HOR_KB006_2-008-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-030-06;HOR_KB006_2-009-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-030-07;HOR_KB006_2-009-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-030-09;HOR_KB006_2-011-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-031-01;HOR_KB006_2-006-08;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-030-11;HOR_KB006_2-006-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-031-02;HOR_KB006_2-008-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-031-06;HOR_KB006_2-011-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-031-08;HOR_KB006_2-010-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-032-03;HOR_KB006_2-011-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-032-04;HOR_KB006_2-011-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-032-05;HOR_KB006_2-006-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-032-07;HOR_KB006_2-010-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-033-01;HOR_KB006_2-011-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-033-02;HOR_KB006_2-010-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1389,6 +1399,7 @@
 ;Taufe->Heirat;HOR_KB006_1-044-02;HOR_KB006_2-014-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-044-03;HOR_KB006_2-010-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-044-05;HOR_KB006_2-008-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-044-08;HOR_KB006_2-009-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-044-11;HOR_KB006_2-013-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-045-01;HOR_KB006_2-012-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-045-02;HOR_KB006_2-011-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1408,6 +1419,7 @@
 ;Taufe->Heirat;HOR_KB006_1-048-08;HOR_KB006_2-013-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-049-01;HOR_KB006_2-012-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-049-03;HOR_KB006_2-005-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-049-06;HOR_KB006_2-006-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-049-08;HOR_KB006_2-012-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-003-01;HOR_KB006_2-010-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-003-02;HOR_KB006_2-016-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1535,12 +1547,14 @@
 ;Taufe->Heirat;HOR_KB007-038-17;HOR_KB006_2-021-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-038-18;HOR_KB008_1-006-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-039-01;HOR_KB008_1-006-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB007-039-05;HOR_KB006_2-025-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-040-02;HOR_KB006_2-024-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-040-03;HOR_KB008_1-007-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-040-07;HOR_KB008_1-006-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-040-08;HOR_KB006_2-026-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-040-09;HOR_KB006_2-026-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-040-10;HOR_KB008_1-007-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB007-041-12;HOR_KB006_2-025-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-041-15;HOR_KB008_1-006-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-041-16;HOR_KB008_1-006-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-041-17;HOR_KB008_1-006-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1548,6 +1562,7 @@
 ;Taufe->Heirat;HOR_KB007-042-07;HOR_KB008_1-007-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-043-01;HOR_KB008_1-004-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-043-05;HOR_KB008_1-006-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB007-043-06;HOR_KB006_2-025-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-043-09;HOR_KB008_1-008-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-044-10;HOR_KB008_1-008-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-044-11;HOR_KB008_1-008-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1560,6 +1575,7 @@
 ;Taufe->Heirat;HOR_KB007-045-06;HOR_KB006_2-024-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-045-07;HOR_KB006_2-026-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-045-09;STA_H_1882-013;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB007-046-01;HOR_KB008_1-009-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-046-03;HOR_KB008_1-009-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-046-05;HOR_KB008_1-009-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-046-06;HOR_KB008_1-007-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1575,6 +1591,7 @@
 ;Taufe->Heirat;HOR_KB007-048-06;HOR_KB008_1-007-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-048-07;HOR_KB008_1-008-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-048-08;HOR_KB008_1-009-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB007-049-02;HOR_KB008_1-009-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-049-03;HOR_KB006_2-024-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-049-04;HOR_KB008_1-010-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-049-05;HOR_KB008_1-004-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1591,6 +1608,7 @@
 ;Taufe->Heirat;HOR_KB007-051-04;HOR_KB008_1-006-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-052-01;HOR_KB008_1-006-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-052-02;HOR_KB008_1-007-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB007-052-04;HOR_KB008_1-009-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-052-06;HOR_KB008_1-011-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-052-09;HOR_KB008_1-011-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-052-10;HOR_KB008_1-008-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1709,6 +1727,7 @@
 ;Taufe->Heirat;HOR_KB007-071-12;HOR_KB008_1-011-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-072-06;HOR_KB008_1-008-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-072-10;HOR_KB008_1-016-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB007-073-04;HOR_KB008_1-016-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-073-06;HOR_KB008_1-011-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-073-09;HOR_KB008_1-015-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-074-03;HOR_KB008_1-014-10;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -2124,7 +2143,7 @@
 ;Tod->Person;HOR_KB005-007-02;T:HOR_KB003-009-06:K;"Taufe 1784, Geburtsjahr lt. Alter ≈1780; alle Vornamen / Rufname gleich; Taufe 66 Tage vor dem Tod; Eltern passen"
 ;Tod->Person;STA_S_1878-059;T:HOR_KB006_1-022-09:K;"Taufe 1848, Geburtsjahr lt. Alter ≈1848; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1879-029;T:HOR_KB007-028-05:K;"Taufe 1877, Geburtsjahr lt. Alter ≈1877; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
-;Tod->Person;STA_S_1879-067;T:HOR_KB003-029-03:K;"Taufe 1809, Geburtsjahr lt. Alter ≈1808; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Loise Wesener (Heirat/Kinder 1842–1845)"
+;Tod->Person;STA_S_1879-067;T:HOR_KB003-029-03:K;"Taufe 1809, Geburtsjahr lt. Alter ≈1808; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Loise Wesener (Heirat/Kinder 1842–1842)"
 ;Tod->Person;STA_S_1880-027;T:HOR_KB006_1-018-01:K;"Taufe 1844, Geburtsjahr lt. Alter ≈1844; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1881-017;T:HOR_KB003-045-04:K;"Taufe 1821, Geburtsjahr lt. Alter ≈1822; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Elisabeth Schültchen (Heirat/Kinder 1853–1853)"
 ;Tod->Person;STA_S_1881-023;T:HOR_KB003-038-03:K;"Taufe 1816, Geburtsjahr lt. Alter ≈1816; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
@@ -2135,7 +2154,7 @@
 ;Tod->Person;STA_S_1884-075;T:HOR_KB007-040-05:K;"Taufe 1884, Geburtsjahr lt. Alter ≈1884; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;STA_S_1886-057;T:HOR_KB003-042-07:K;"Taufe 1819, Geburtsjahr lt. Alter ≈1819; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; als einziger exakt gleiche Vornamen"
 ;Tod->Person;STA_S_1886-067;T:HOR_KB007-040-03:K;"Taufe 1884, Geburtsjahr lt. Alter ≈1884; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1886-087;T:HOR_KB003-027-12:K;"Taufe 1807, Geburtsjahr lt. Alter ≈1807; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;STA_S_1886-087;T:HOR_KB003-027-12:K;"Taufe 1807, Geburtsjahr lt. Alter ≈1807; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Maria Elisabeth Mersmann genannt Mangels (Heirat/Kinder 1862–1862)"
 ;Tod->Person;STA_S_1887-087;T:HOR_KB007-046-04:K;"Taufe 1887, Geburtsjahr lt. Alter ≈1887; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;STA_S_1887-110;T:HOR_KB007-044-13:K;"Taufe 1886, Geburtsjahr lt. Alter ≈1886; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1888-012;T:HOR_KB006_1-022-08:K;"Taufe 1848, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; zugleich Ehefrau von Heinrich Teigeler (Heirat/Kinder 1876–1876)"
@@ -2374,7 +2393,7 @@
 ;Tod->Person;STA_S_1915-204;T:HOR_KB007-056-10:V;Ehemann von Sybilla Sinder
 ;Tod->Person;STA_S_1916-035;T:HOR_KB006_1-023-03:K;"Taufe 1848, Geburtsjahr lt. Alter ≈1849; Eltern passen; zugleich Ehemann von Anna Maria Elis. Wesener (Heirat/Kinder 1873–1873)"
 ;Tod->Person;STA_S_1916-058;T:HOR_KB007-031-01:V;Ehemann von Josephine Ketteler
-;Tod->Person;STA_S_1916-109;H:HOR_KB006_2-025-01:F;"Ehefrau von Gottfrid Behler; 2 Taufeltern-Einträge desselben Paares (1874–1876) zusammengeführt"
+;Tod->Person;STA_S_1916-109;T:HOR_KB007-032-01:M;"Ehefrau von Gottfried Behler; 2 Taufeltern-Einträge desselben Paares (1876–1879) zusammengeführt"
 ;Tod->Person;STA_S_1917-018;T:HOR_KB007-040-01:V;Ehemann von Maria Cath. Droste
 ;Tod->Person;STA_S_1918-040;T:HOR_KB007-046-02:V;"Ehemann von Theresia Schütte; 2 Taufeltern-Einträge desselben Paares (1887–1901) zusammengeführt"
 ;Tod->Person;STA_S_1918-145;T:HOR_KB006_1-037-02:K;"Taufe 1857, Geburtsjahr lt. Alter ≈1857; Eltern passen; zugleich Ehemann von Elisabeth Halstrick (Heirat/Kinder 1891–1891)"
@@ -2557,7 +2576,7 @@
 ;Tod->Person;HOR_KB006_3-028-01;T:HOR_KB003-047-06:M;Ehefrau von Georg Rombeck
 ;Tod->Person;HOR_KB006_3-028-03;T:HOR_KB003-047-02:M;Ehefrau von Franz Tellmann
 ;Tod->Person;HOR_KB006_3-029-01;T:HOR_KB003-050-04:V;Ehemann von Francisca Hüser
-;Tod->Person;HOR_KB006_3-029-02;T:HOR_KB006_1-015-05:M;"Ehefrau von Nicolaus Stratmann; 2 Taufeltern-Einträge desselben Paares (1842–1845) zusammengeführt"
+;Tod->Person;HOR_KB006_3-029-02;T:HOR_KB006_1-015-05:M;Ehefrau von Nicolaus Stratmann
 ;Tod->Person;HOR_KB006_3-029-06;T:HOR_KB006_1-031-07:M;Ehefrau von Joseph Beckmann
 ;Tod->Person;HOR_KB006_3-031-05;T:HOR_KB006_1-003-09:M;Ehefrau von Wilhelm Bröss
 ;Tod->Person;HOR_KB006_3-032-01;T:HOR_KB003-029-09:M;Ehefrau von Theodorus Averkamp
@@ -2598,12 +2617,11 @@
 ;Tod->Person;HOR_KB008_2-012-06;T:HOR_KB006_1-015-08:M;Ehefrau von Johann Adolph Sindern
 ;Tod->Person;HOR_KB008_2-013-04;T:HOR_KB006_1-004-04:V;Ehemann von Anna Maria Holtermann
 ;Tod->Person;HOR_KB008_2-014-04;T:HOR_KB003-055-03:M;"Ehefrau von Wilhelm Schulte; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;HOR_KB008_2-015-01;T:HOR_KB006_1-014-04:V;"Ehemann von Louise Schulte Meckinghoven; 2 Taufeltern-Einträge desselben Paares (1841–1855) zusammengeführt"
 ;Tod->Person;HOR_KB008_2-016-01;T:HOR_KB006_1-015-03:M;Ehefrau von Wilhelm Beckmann
 ;Tod->Person;HOR_KB008_2-016-03;T:HOR_KB006_1-015-08:V;Ehemann von Angela Elisabeth Meer
 ;Tod->Person;HOR_KB008_2-016-05;T:HOR_KB007-005-08:V;Ehemann von Anna Maria Huster
 ;Tod->Person;HOR_KB008_2-018-02;T:HOR_KB003-047-10:M;Ehefrau von Joseph Koppelkamp
-;Tod->Person;HOR_KB008_2-019-01;T:HOR_KB006_1-035-04:M;"Ehefrau von Friedrich Fleitmann; 2 Taufeltern-Einträge desselben Paares (1848–1856) zusammengeführt"
+;Tod->Person;HOR_KB008_2-019-01;T:HOR_KB006_1-023-05:M;Ehefrau von Friderich Fleitmann
 ;Tod->Person;HOR_KB008_2-019-05;H:HOR_KB006_2-017-03:F;Ehefrau von Ernst Heinrich August Wiesinger
 ;Tod->Person;HOR_KB008_2-020-01;T:HOR_KB007-009-01:M;"Ehefrau von Heinrich Stratmann; 2 Taufeltern-Einträge desselben Paares (1852–1866) zusammengeführt"
 ;Tod->Person;HOR_KB008_2-020-03;T:HOR_KB007-023-05:M;Ehefrau von Hermann Söndern
@@ -3041,7 +3059,6 @@
 ;Tod->Familie;HOR_KB006_3-010-05;HOR_KB004-024-04;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-024-04 (1827–1843)"
 ;Tod->Familie;HOR_KB006_3-022-06;HOR_KB006_2-005-03;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-005-03 (1838–1851)"
 ;Tod->Familie;HOR_KB006_3-030-01;HOR_KB006_1-034-03;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_1-034-03 (1856–1862)"
-;Tod->Familie;HOR_KB006_3-031-01;HOR_KB006_2-008-06;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-008-06 (1847–1854)"
 ;Tod->Familie;HOR_KB008_2-036-04;HOR_KB003-035-02;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB003-035-02 (1814–1814)"
 ;Tod->Familie;HOR_KB008_2-022-03;HOR_KB006_2-009-07;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-009-07 (1849–1868)"
 ;Tod->Familie;HOR_KB008_2-024-05;HOR_KB006_2-024-04;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-024-04 (1873–1899)"

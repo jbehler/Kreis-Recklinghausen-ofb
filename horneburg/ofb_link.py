@@ -75,6 +75,9 @@ def vn_passt(a, b):
     gem = A & B
     if gem - {"Maria"}:
         return True
+    # bekannte Kurzformen (vornamen_kurzformen.csv): Dina = Bernardina, Billa = Sibilla, Fritz = Friedrich
+    if any(ofb.vornamen_vereinbar(x, y) for x in A - TAUFNAMEN_OHNE_RUF for y in B - TAUFNAMEN_OHNE_RUF):
+        return True
     return "Maria" in gem and (A == {"Maria"} or B == {"Maria"})
 
 def jahr(d):
@@ -167,6 +170,12 @@ for e in taufen:  # bekannte Vornamen für name_aus_text
 for h in heiraten:
     for f in ("Br_VN", "Braut_VN"):
         ofb.BEKANNTE_VORNAMEN.update(x.lower().strip(".,;:?") for x in (h.get(f) or "").split())
+
+# Entscheidungen aus beruf_dubletten_vorschlaege.csv (J/N) zuerst nach verknuepfungen_manuell.csv übernehmen
+import beruf_dubletten
+_ueb = beruf_dubletten.uebernehmen()
+if _ueb:
+    print(_ueb, "Entscheidung(en) aus beruf_dubletten_vorschlaege.csv übernommen")
 
 def lade_entscheidungen(datei, wert):
     s = set()
@@ -1287,3 +1296,6 @@ print("Auto:", Counter(a['Typ'] for a in AUTO), "Vorschläge:", Counter(v['Typ']
 print("Personen mit Taufe+Tod:", sum(1 for d in personen.values() if d['taufe'] and d['tod']),
       "| Taufe+Heirat:", sum(1 for d in personen.values() if d['taufe'] and d['heirat']),
       "| Konflikte:", len(konflikte))
+
+# Doppelpersonen über gleichen Namen und Beruf (Vorschläge für Jörg) neu suchen
+beruf_dubletten.main()
