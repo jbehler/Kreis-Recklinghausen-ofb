@@ -178,6 +178,11 @@ import beruf_dubletten
 _ueb = beruf_dubletten.uebernehmen()
 if _ueb:
     print(_ueb, "Entscheidung(en) aus beruf_dubletten_vorschlaege.csv übernommen")
+# ebenso aus netz_luecken_vorschlaege.csv (getrennte Teilbäume, J/N -> Person=Person bzw. querverweise.csv)
+import netz_luecken
+_ueb = netz_luecken.uebernehmen()
+if _ueb:
+    print(_ueb, "Entscheidung(en) aus netz_luecken_vorschlaege.csv übernommen")
 
 def lade_entscheidungen(datei, wert):
     s = set()
@@ -1312,3 +1317,5 @@ print("Personen mit Taufe+Tod:", sum(1 for d in personen.values() if d['taufe'] 
 
 # Doppelpersonen über gleichen Namen und Beruf (Vorschläge für Jörg) neu suchen
 beruf_dubletten.main()
+# getrennte Teilbäume mit gleichem Familiennamen (Vorschläge für Jörg) neu suchen
+netz_luecken.main()
