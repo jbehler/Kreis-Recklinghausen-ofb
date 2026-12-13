@@ -2969,6 +2969,7 @@
 ;Heirat->Taufe;HOR_KB008_1-008-03:B;HOR_KB006_1-027-02;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 10.02.1851"
 ;Heirat->Taufe;HOR_KB008_1-008-05:B;HOR_KB006_1-038-04;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB008_1-009-03:B;HOR_KB006_1-048-02;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 16.03.1862"
+;Heirat->Taufe;HOR_KB008_1-009-04:B;HOR_KB007-003-03;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 04.05.1863"
 ;Heirat->Taufe;HOR_KB008_1-010-02:B;HOR_KB006_1-035-01;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 19.04.1856"
 ;Heirat->Taufe;HOR_KB008_1-010-03:B;HOR_KB006_1-037-02;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 13.07.1857"
 ;Heirat->Taufe;HOR_KB008_1-010-03:F;HOR_KB007-010-04;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 01.12.1866"
