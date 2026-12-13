@@ -74,8 +74,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB002_3-030-12;T:HOR_KB002_1-054-01:K;75;"Taufe 1778, Geburtsjahr lt. Alter ≈1776; Eltern passen"
 ;Tod->Person;HOR_KB005-013-11;T:HOR_KB003-026-11:K;95;"Taufe 1805, Geburtsjahr lt. Alter ≈1804; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB005-013-11;T:HOR_KB003-027-07:K;95;"Taufe 1806, Geburtsjahr lt. Alter ≈1804; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;HOR_KB006_3-017-07;T:HOR_KB003-023-02:K;95;"Taufe 1799, Geburtsjahr lt. Alter ≈1801; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;HOR_KB006_3-017-07;T:HOR_KB003-025-06:K;95;"Taufe 1802, Geburtsjahr lt. Alter ≈1801; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1878-031;T:HOR_KB006_1-014-04:M;80;Ehefrau von Adolph Stratmann
 ;Tod->Person;STA_S_1878-031;T:HOR_KB006_1-032-05:M;80;Ehefrau von Adolph Stratmann
 ;Tod->Person;STA_S_1878-031;T:HOR_KB006_1-017-07:M;80;Ehefrau von Adolph Stratmann
@@ -216,8 +214,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB005-010-19;T:HOR_KB003-022-15:K;45;Taufe 1799, Geburtsjahr lt. Alter ≈1796
 ;Tod->Person;HOR_KB005-011-02;T:HOR_KB003-024-12:K;45;Taufe 1801, Geburtsjahr lt. Alter ≈1798
 ;Tod->Person;HOR_KB005-011-06;T:HOR_KB003-023-14:K;45;Taufe 1800, Geburtsjahr lt. Alter ≈1800
-;Tod->Person;HOR_KB005-011-07;T:HOR_KB003-023-02:K;45;Taufe 1799, Geburtsjahr lt. Alter ≈1800
-;Tod->Person;HOR_KB005-011-07;T:HOR_KB003-025-06:K;45;Taufe 1802, Geburtsjahr lt. Alter ≈1800
 ;Tod->Person;HOR_KB005-011-13;T:HOR_KB003-025-09:K;45;Taufe 1803, Geburtsjahr lt. Alter ≈1800
 ;Tod->Person;HOR_KB005-011-21;T:HOR_KB003-024-15:K;45;"Taufe 1802, Geburtsjahr lt. Alter ≈1802; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB005-011-32;T:HOR_KB003-024-07:K;45;Taufe 1801, Geburtsjahr lt. Alter ≈1802
@@ -706,7 +702,6 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;HOR_KB006_3-004-05;HOR_KB003-055-05;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB003-055-05 (1829–1829)"
 ;Tod->Familie;HOR_KB006_3-013-04;HOR_KB006_2-004-01;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-004-01 (1836–1851); kein Alter"
 ;Tod->Familie;HOR_KB006_3-014-07;HOR_KB006_2-005-04;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-005-04 (1838–1862); evtl. = Taufe HOR_KB006_1-010-04"
-;Tod->Familie;HOR_KB006_3-017-07;HOR_KB004-011-02;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-011-02 (1792–1804); evtl. = Taufe HOR_KB003-023-02, HOR_KB003-025-06"
 ;Tod->Familie;HOR_KB006_3-019-04;HOR_KB004-024-04;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB004-024-04 (1827–1843)"
 ;Tod->Familie;HOR_KB008_2-049-12;HOR_KB004-016-08;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB004-016-08 (1811–1818); evtl. = Taufe HOR_KB003-034-03"
 ;Tod->Familie;HOR_KB006_3-021-05;HOR_KB006_2-007-07;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB006_2-007-07 (1843–1843)"
@@ -750,7 +745,6 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;STA_S_1885-053;HOR_KB006_2-023-03;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB006_2-023-03 (1869–1877)"
 ;Tod->Familie;HOR_KB009_2-006-10;HOR_KB006_2-012-06;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB006_2-012-06 (1855–1876); evtl. = Taufe HOR_KB006_1-049-01"
 ;Tod->Familie;HOR_KB008_2-038-05;HOR_KB006_2-015-05;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB006_2-015-05 (1861–1871)"
-;Tod->Familie;HOR_KB008_2-039-05;HOR_KB007-024-02;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-024-02 (1874–1885); evtl. = Taufe HOR_KB007-039-02"
 ;Tod->Familie;STA_S_1886-059;HOR_KB007-032-08;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-032-08 (1879–1891)"
 ;Tod->Familie;STA_S_1888-049;HOR_KB008_1-004-02;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB008_1-004-02 (1877–1895)"
 ;Tod->Familie;STA_S_1888-081;HOR_KB007-032-08;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-032-08 (1879–1891)"
@@ -806,7 +800,6 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;STA_S_1903-172;STA_H_1898-005;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie STA_H_1898-005 (1898–1898)"
 ;Tod->Familie;HOR_KB009_2-003-04;HOR_KB004-024-05;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-024-05 (1827–1847); evtl. = Taufe HOR_KB006_1-004-08, HOR_KB006_1-008-06"
 ;Tod->Familie;HOR_KB009_2-003-10;HOR_KB007-081-02;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB007-081-02 (1904–1904); evtl. = Taufe HOR_KB007-081-02"
-;Tod->Familie;HOR_KB009_2-004-02;HOR_KB007-057-11;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-057-11 (1893–1904); evtl. = Taufe HOR_KB007-069-03"
 ;Tod->Familie;STA_S_1904-172;HOR_KB007-079-09;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-079-09 (1903–1903)"
 ;Tod->Familie;HOR_KB009_2-005-07;HOR_KB008_1-015-04;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB008_1-015-04 (1896–1902)"
 ;Tod->Familie;HOR_KB009_2-007-03;HOR_KB009_1-003-08;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB009_1-003-08 (1904–1904)"
@@ -863,7 +856,6 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;HOR_KB009_2-050-05;HOR_KB009_1-009-07;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB009_1-009-07 (1907–1907)"
 ;Tod->Familie;HOR_KB009_2-052-06;HOR_KB006_2-025-02;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB006_2-025-02 (1874–1875)"
 ;Tod->Familie;HOR_KB009_2-052-07;HOR_KB008_1-020-05;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB008_1-020-05 (1903–1903)"
-;Tod->Familie;HOR_KB009_2-052-09;HOR_KB006_2-012-03;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-012-03 (1854–1858)"
 ;Tod->Familie;HOR_KB009_2-053-03;HOR_KB006_2-011-04;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-011-04 (1852–1866); evtl. = Taufe HOR_KB006_1-030-10"
 ;Tod->Familie;HOR_KB009_2-054-05;HOR_KB007-040-11;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB007-040-11 (1884–1898)"
 ;Tod->Familie;HOR_KB009_2-056-08;HOR_KB008_1-010-03;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB008_1-010-03 (1888–1904)"
