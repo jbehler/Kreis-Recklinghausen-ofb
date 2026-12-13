@@ -64,7 +64,7 @@ def main():
     fam=[]
     for f in F.values():
         if not f['Mann']: continue
-        kinder=[k for k in f['Kinder'].split(',') if k and k in P]
+        kinder=[k.strip() for k in f['Kinder'].split(',') if k.strip() in P]   # Liste ist „I1, I2“ (mit Leerzeichen)
         js=[jahr(P[k]['Taufe']) for k in kinder if jahr(P[k]['Taufe'])]
         hj=jahr(f['Heirat'])
         if hj: js.append(hj)
@@ -82,6 +82,9 @@ def main():
             for j in range(i+1,len(v)):
                 a,b=v[i],v[j]
                 if a['mann']==b['mann']: continue
+                if P[b['mann']]['Eltern_Familie']==a['fid'] or P[a['mann']]['Eltern_Familie']==b['fid']: continue   # Vater und Sohn
+                ta=jahr(P[a['mann']]['Tod'])
+                if ta and ta<b['von']: continue   # Mann A war schon tot
                 if b['von']-a['bis']>15: continue
                 gb=a['beruf']&b['beruf']
                 if not gb: continue
@@ -104,7 +107,9 @@ def main():
         for i in hids(f):
             h=H.get(i) or SH.get(i)
             if not h: continue
-            txt=' '.join(v for k,v in h.items() if k.startswith('Br') or k in('Witwenstand','Bemerkung'))
+            # nur Stand des Bräutigams und Spalte Witwenstand; Bemerkungen enthalten oft Vermutungen/Verneinungen
+            # („nicht identisch mit dem Witwer …“, „Witwerstand nicht genannt“)
+            txt=' '.join(v for k,v in h.items() if k and (k.startswith('Br') or k=='Witwenstand'))
             if re.search(r'Witwer|Wittwer|viduus|verheiratet gewesen|verehelicht gewesen|verwitwet',txt): return i
         return None
     def aehnlich(a,b):
@@ -150,9 +155,12 @@ def main():
     for art,a,b,gb in paare:
         va,na=nn_frau(a['fid']); vb,nb=nn_frau(b['fid'])
         w=witwer(b)
+        gleichz=any((jahr(P[k]['Taufe']) or 0)>b['von'] for k in a['kinder'])   # Familie A hat noch Kinder nach Beginn von B
         if frau_gleich(va,na,vb,nb): kat='K1 gleiches Paar (Schreibvariante)'
         elif a['frau_tod'] and a['frau_tod']>b['von']+1: continue   # erste Frau lebte noch: zwei verschiedene Männer
+        elif gleichz and na and nb and not nn_gleich(na, nb) and not vn_gleich(va, vb): continue   # gleichzeitige Familien mit ganz verschiedenen Frauen: zwei Männer
         elif (a['frau_tod'] and a['frau_tod']<=b['von']) or w: kat='K2 Witwer, zweite Ehe'
+        elif gleichz: kat='K3 unklar (gleichzeitige Familien, Frau evtl. Lesevariante)'
         else: kat='K3 unklar (andere Ehefrau, Witwerschaft nicht belegt)'
         # vorgeschlagene Entscheidungszeilen
         ka=[k for k in a['kinder'] if P[k]['Taufe_ID']]; kb=[k for k in b['kinder'] if P[k]['Taufe_ID']]
