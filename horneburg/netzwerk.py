@@ -143,17 +143,18 @@ def kraftlayout(anzahl, verbindungen, seed):
     return koordinaten - koordinaten.mean(axis=0)
 
 
-def layout(teile, nachbarn):
-    # Die größte Komponente erhält ein eigenes Layout. Kleine Komponenten
-    # stehen daneben in getrennten Feldern, sortiert nach Knotenzahl.
-    hauptteil = teile[0]
-    gruppen = sorted(modularitaet(hauptteil, nachbarn), key=lambda g: (-len(g), min(g)))
+TEILGRUPPEN_AB = 30   # Komponenten ab so vielen Knoten (Personen und Familien) erhalten Teilgruppen
+
+
+def gruppenlayout(teil, nachbarn, seed):
+    """Layout einer Komponente: Teilgruppen (Modularität) als Cluster, Cluster per Kraftlayout angeordnet."""
+    gruppen = sorted(modularitaet(teil, nachbarn), key=lambda g: (-len(g), min(g)))
     gruppen_id = {k: i for i, g in enumerate(gruppen) for k in g}
     verbindungen = Counter(
         (gruppen_id[k], gruppen_id[n])
-        for k in hauptteil for n in nachbarn[k] if gruppen_id[k] < gruppen_id[n]
+        for k in teil for n in nachbarn[k] if gruppen_id[k] < gruppen_id[n]
     )
-    zentren = kraftlayout(len(gruppen), [(a, b, w) for (a, b), w in verbindungen.items()], 42)
+    zentren = kraftlayout(len(gruppen), [(a, b, w) for (a, b), w in verbindungen.items()], seed)
     position = {}
     for i, gruppe in enumerate(gruppen):
         nummer = {k: j for j, k in enumerate(gruppe)}
@@ -163,19 +164,42 @@ def layout(teile, nachbarn):
         ], i)
         radius = max(np.linalg.norm(lokal, axis=1).max(), 1)
         position.update(zip(gruppe, lokal / radius * sqrt(len(gruppe)) * 3 + zentren[i] * 44))
-    rand = max(x for x, _ in position.values()) + 40
-    oben = min(y for _, y in position.values())
-    spalten = max(1, ceil(sqrt(len(teile) - 1) * 0.75))
-    for i, teil in enumerate(teile[1:]):
+    return position, gruppen
+
+
+def layout(teile, nachbarn):
+    # Größere Komponenten (ab TEILGRUPPEN_AB Knoten) erhalten ein eigenes Layout mit Teilgruppen und
+    # stehen oben in Reihen, die größte zuerst. Kleine Komponenten folgen darunter in einem Raster.
+    spalten = max(1, ceil(sqrt(len(teile) - 1) * 1.5))   # eher breit als hoch, passend zum Bildausschnitt
+    breite_max = spalten * 27
+    position, teilgruppe = {}, {}
+    x0 = y0 = zeilenhoehe = 0
+    gross = [t for t in teile if len(t) >= TEILGRUPPEN_AB] or teile[:1]
+    for nr, teil in enumerate(gross):
+        lokal, gruppen = gruppenlayout(teil, nachbarn, 42 if nr == 0 else 1000 + nr)
+        if len(gruppen) > 1:
+            erste = len(set(teilgruppe.values()))
+            teilgruppe.update({k: erste + i for i, g in enumerate(gruppen) for k in g})
+        xs = [x for x, _ in lokal.values()]
+        ys = [y for _, y in lokal.values()]
+        b, h = max(xs) - min(xs), max(ys) - min(ys)
+        if x0 and x0 + b > breite_max:
+            x0, y0, zeilenhoehe = 0, y0 + zeilenhoehe + 50, 0
+        verschiebung = np.array([x0 - min(xs), y0 - min(ys)])
+        position.update({k: np.asarray(p) + verschiebung for k, p in lokal.items()})
+        x0 += b + 50
+        zeilenhoehe = max(zeilenhoehe, h)
+    oben = y0 + zeilenhoehe + 50
+    for i, teil in enumerate(teile[len(gross):]):
         nummer = {k: j for j, k in enumerate(teil)}
         lokal = kraftlayout(len(teil), [
             (j, nummer[n], 1) for k, j in nummer.items()
             for n in sorted(nachbarn[k]) if j < nummer[n]
         ], i)
         radius = max(np.linalg.norm(lokal, axis=1).max(), 1)
-        mitte = np.array([rand + i % spalten * 27, oben + i // spalten * 27])
+        mitte = np.array([i % spalten * 27, oben + i // spalten * 27])
         position.update(zip(teil, lokal / radius * min(11, sqrt(len(teil)) * 2.2) + mitte))
-    return position, gruppen_id
+    return position, teilgruppe
 
 
 def gexf_schreiben(pfad, knoten, kanten, statistik):
@@ -185,7 +209,7 @@ def gexf_schreiben(pfad, knoten, kanten, statistik):
     graph = ET.SubElement(root, "graph", mode="static", defaultedgetype="directed")
     schluessel = [
         ("typ", "Knotentyp", "string"), ("komponente", "Komponente", "integer"),
-        ("cluster", "Cluster der Hauptkomponente", "integer"),
+        ("cluster", "Teilgruppe (Cluster) der Komponente", "integer"),
         ("nachbarfamilien", "Verbundene Familien", "integer"),
     ]
     for klasse, attribute in (("node", schluessel), ("edge", [("rolle", "Rolle", "string")])):
