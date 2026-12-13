@@ -2000,7 +2000,7 @@ STA_H_1888-029;Vater (Bräutigam);I04462;m;1882;Bäcker;Bäcker;Nahrung, Brauen,
 STA_S_1882-002;Verstorbene(r);I04462;m;1882;Bäcker;Bäcker;Nahrung, Brauen, Brennen;Bäcker
 STA_S_1882-017;Vater (Sterbefall);N:jose:tons;m;1882;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Sohn des Tagelöhners Joseph Töns und der Gertrud geb. Schäfers, zu Ho
 STA_S_1882-025;Vater (Sterbefall);I04461;m;1882;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tochter des Tagelöhners Joseph Halstrick und dessen bereits verstorbener
-STA_S_1882-025;Verstorbene(r);I05708;w;1882;Kleidermacherin;Schneider;Bekleidung, Schuhe, Leder;Kleidermacherin
+STA_S_1882-025;Verstorbene(r);I05708;w;1882;Kleidermacherin;Näherin, Schneiderin;Bekleidung, Schuhe, Leder;Kleidermacherin
 STA_S_1882-030;Vater (Sterbefall);N:hein:letman;m;1882;Schneidermeisters;Schneider;Bekleidung, Schuhe, Leder;Sohn des Schneidermeisters Heinrich Lettmann und der Sibilla geb. Ink
 STA_S_1882-033;Vater (Sterbefall);N:joha:sporkel;m;1882;Anstreichers;Anstreicher, Maler;Bauhandwerk;Tochter des Anstreichers Johann Friedrich Spörkel und dessen Ehefrau Lin
 STA_S_1882-034;Vater (Sterbefall);I06103;m;1882;Anstreichers;Anstreicher, Maler;Bauhandwerk;Sohn des Anstreichers Johann Friedrich Spörkel und dessen Ehefrau Lin
@@ -2281,7 +2281,7 @@ HOR_KB008_2-041-08;Vater (Sterbefall);I05911;m;1888;Schneider;Schneider;Bekleidu
 STA_H_1888-021;Bräutigam;I06301;m;1888;Bergmann;Bergmann;Bergbau;Bergmann
 STA_H_1888-021;Vater (Braut);N:hein:winkelman;m;1888;Ackerer;Ackerer, Landwirt;Landwirtschaft;Ackerer? Heinrich Winkelmann & Bernardine geb. Sträterhoff, 
 STA_H_1888-021;Vater (Bräutigam);N:herm:fischer;m;1888;Stuhlmacher;Korb- und Bürstenmacher;Holzhandwerk;Stuhlmacher Hermann Fischer & Caroline geb. Hillebrand, wohn
-STA_H_1888-025;Braut;I06303;w;1888;Näherin;Näherin;Bekleidung, Schuhe, Leder;Näherin
+STA_H_1888-025;Braut;I06303;w;1888;Näherin;Näherin, Schneiderin;Bekleidung, Schuhe, Leder;Näherin
 STA_H_1888-025;Bräutigam;I05517;m;1888;Weber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Weber
 STA_H_1888-025;Vater (Braut);N:bern:grem;m;1888;Ackersmann;Ackerer, Landwirt;Landwirtschaft;Ackersmann? Bernard Gremm? & Anna Maria geb. Lötte?, wohnh. 
 STA_H_1888-025;Vater (Bräutigam);I05467;m;1888;Leineweber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Leineweber Wilhelm Koch & † Theresia geb. Sträterhoff, wohnh
@@ -3034,7 +3034,7 @@ HOR_KB008_1-017-12;Vater (Braut);N:kl:erkenschwick;m;1901;Kötter;Kötter;Landwi
 HOR_KB008_1-017-12;Vater (Bräutigam);I05317;m;1901;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Vater Joseph Behler, Arbeiter in Horneburg
 HOR_KB008_1-017-13;Vater (Braut);M:HOR_KB008_1-017-13:Vater (Braut);m;1901;Landwirt;Ackerer, Landwirt;Landwirtschaft;Vater Landwirt in Rapen
 HOR_KB008_1-017-13;Vater (Bräutigam);M:HOR_KB008_1-017-13:Vater (Bräutigam);m;1901;Ackerer;Ackerer, Landwirt;Landwirtschaft;Vater Ackerer zu Essel?
-HOR_KB008_1-018-01;Braut;I06894;w;1901;Näherin;Näherin;Bekleidung, Schuhe, Leder;Näherin
+HOR_KB008_1-018-01;Braut;I06894;w;1901;Näherin;Näherin, Schneiderin;Bekleidung, Schuhe, Leder;Näherin
 HOR_KB008_1-018-01;Bräutigam;I05517;m;1901;Weber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Weber in Horneburg
 HOR_KB008_1-018-01;Vater (Braut);M:HOR_KB008_1-018-01:Vater (Braut);m;1901;Kötter;Kötter;Landwirtschaft;Vater Adolf Sinder, Kötter in Oberwiese (Waltrop)
 HOR_KB008_1-018-02;Bräutigam;I06897;m;1901;Bergmann;Bergmann;Bergbau;Bergmann in Hamme (bei Bochum)
@@ -3208,7 +3208,7 @@ HOR_KB008_1-021-01;Vater (Braut);M:HOR_KB008_1-021-01:Vater (Braut);m;1903;Hofbe
 HOR_KB008_1-021-02;Bräutigam;I07091;m;1903;Bergmann;Bergmann;Bergbau;Bergmann
 HOR_KB008_1-021-02;Vater (Braut);M:HOR_KB008_1-021-02:Vater (Braut);m;1903;Bergmann;Bergmann;Bergbau;Vater Georg Haffner, Bergmann in Wattenscheid
 HOR_KB008_1-021-02;Vater (Bräutigam);M:HOR_KB008_1-021-02:Vater (Bräutigam);m;1903;Steiger;Steiger;Bergbau;Vater Franz Leushacke, Steiger in Schalke
-HOR_KB008_2-059-01;Verstorbene(r);I06263;w;1903;Näherin;Näherin;Bekleidung, Schuhe, Leder;Näherin in Horneburg
+HOR_KB008_2-059-01;Verstorbene(r);I06263;w;1903;Näherin;Näherin, Schneiderin;Bekleidung, Schuhe, Leder;Näherin in Horneburg
 HOR_KB008_2-059-03;Verstorbene(r);I07021;m;1903;Landwirt;Ackerer, Landwirt;Landwirtschaft;Landwirt in Rapen
 HOR_KB008_2-059-04;Vater (Sterbefall);M:HOR_KB008_2-059-04:Vater (Sterbefall);m;1903;Bergmann;Bergmann;Bergbau;… Pelizaro, Bergmann, Rapen
 HOR_KB008_2-059-05;Verstorbene(r);I05937;m;1903;Anstreicher;Anstreicher, Maler;Bauhandwerk;Anstreicher in Horneburg
@@ -3233,7 +3233,7 @@ HOR_KB008_2-061-05;Ehepartner (Sterbefall);M:HOR_KB008_2-061-05:Ehepartner (Ster
 HOR_KB008_2-061-06;Vater (Sterbefall);M:HOR_KB008_2-061-06:Vater (Sterbefall);m;1903;Wirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wilh. Sinder, Wirth, Horneburg
 HOR_KB008_2-061-07;Verstorbene(r);I05841;m;1903;Wirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirth in Horneburg
 HOR_KB008_2-061-09;Vater (Sterbefall);M:HOR_KB008_2-061-09:Vater (Sterbefall);m;1903;Hauer;Bergmann;Bergbau;… Styzza (Styza), Hauer?, Rapen
-STA_S_1903-018;Verstorbene(r);I06263;w;1903;Näherin;Näherin;Bekleidung, Schuhe, Leder;Näherin
+STA_S_1903-018;Verstorbene(r);I06263;w;1903;Näherin;Näherin, Schneiderin;Bekleidung, Schuhe, Leder;Näherin
 STA_S_1903-036;Verstorbene(r);I07019;w;1903;Invalidenrentnerin;Invalide, Rentner;Rentner, Invalide;Invalidenrentnerin
 STA_S_1903-055;Verstorbene(r);I05937;m;1903;Anstreicher;Anstreicher, Maler;Bauhandwerk;Anstreicher
 STA_S_1903-061;Ehepartner (Sterbefall);I06071;m;1903;Bergmann;Bergmann;Bergbau;tet mit dem Anzeigenden, Bergmann Josef Klaus
@@ -3378,7 +3378,7 @@ STA_S_1905-011;Vater (Sterbefall);N:adol:sindern;m;1905;Kötter;Kötter;Landwirt
 STA_S_1905-062;Verstorbene(r);I06227;m;1905;Bergmann;Bergmann;Bergbau;Bergmann
 STA_S_1905-143;Verstorbene(r);I05699;m;1905;Dachdecker;Dachdecker;Bauhandwerk;Dachdecker
 STA_S_1905-153;Ehepartner (Sterbefall);N:teod:ote;m;1905;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;tet mit dem Anzeigenden, Wirt Theodor Otte
-HOR_KB009_1-006-02;Braut;I07304;w;1906;Näherin;Näherin;Bekleidung, Schuhe, Leder;Näherin
+HOR_KB009_1-006-02;Braut;I07304;w;1906;Näherin;Näherin, Schneiderin;Bekleidung, Schuhe, Leder;Näherin
 HOR_KB009_1-006-02;Bräutigam;I07303;m;1906;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Arbeiter in Rapen
 HOR_KB009_1-006-03;Bräutigam;I07305;m;1906;Kaufmann;Kaufmann, Händler;Handel, Gastwirtschaft, Verkehr;Kaufmann
 HOR_KB009_1-006-03;Vater (Braut);M:HOR_KB009_1-006-03:Vater (Braut);m;1906;Metzger;Metzger;Nahrung, Brauen, Brennen;Simon Kerwer, Metzger in Bochum & Wilhelmine Benke
@@ -3889,7 +3889,7 @@ HOR_KB009_2-051-03;Verstorbene(r);I07948;m;1916;Bergmann;Bergmann;Bergbau;Bergma
 HOR_KB009_2-051-06;Verstorbene(r);I06029;m;1916;Ackerer;Ackerer, Landwirt;Landwirtschaft;Ackerer in Horneburg
 HOR_KB009_2-052-02;Verstorbene(r);I07959;m;1916;Landwirt;Ackerer, Landwirt;Landwirtschaft;Landwirt in Rapen
 HOR_KB009_2-052-06;Verstorbene(r);I07966;m;1916;Anstreicher;Anstreicher, Maler;Bauhandwerk;Anstreicher in Horneburg
-HOR_KB009_2-052-09;Verstorbene(r);I05574;w;1916;Näherin;Näherin;Bekleidung, Schuhe, Leder;Näherin in Horneburg
+HOR_KB009_2-052-09;Verstorbene(r);I05574;w;1916;Näherin;Näherin, Schneiderin;Bekleidung, Schuhe, Leder;Näherin in Horneburg
 STA_S_1916-018;Vater (Sterbefall);N:igna:kuderski;m;1916;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Ignatz Kuderski und seiner Ehefrau Elisabeth geb. 
 STA_S_1916-022;Vater (Sterbefall);N:gotl:olesch;m;1916;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Gottlieb Ollesch und seiner Ehefrau Frieda Martha 
 STA_S_1916-035;Vater (Sterbefall);I04029;m;1916;Küfer;Faßbinder, Böttcher;Holzhandwerk;Sohn der Eheleute Küfer Nikolaus Behler und … geb. Opphoff (Vorname der Mutter
@@ -3904,7 +3904,7 @@ STA_S_1916-168;Vater (Sterbefall);N:stef:kaczmarek;m;1916;Bergmanns;Bergmann;Ber
 STA_S_1916-172;Vater (Sterbefall);I06220;m;1916;Berginvaliden;Berginvalide;Bergbau;Sohn des Berginvaliden Heinrich Fischer, wohnhaft in Horneburg, Mutte
 STA_S_1916-172;Verstorbene(r);I06505;m;1916;Unteroffizier;Soldat;Militär;Unteroffizier der 3. Batterie Feldartillerie-Regiment 22
 STA_S_1916-173;Vater (Sterbefall);I05467;m;1916;Leinweber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Tochter der Eheleute Leinweber Wilhelm Koch und Theresia geb. Sträterhoff, beide 
-STA_S_1916-173;Verstorbene(r);I05574;w;1916;Näherin;Näherin;Bekleidung, Schuhe, Leder;Näherin
+STA_S_1916-173;Verstorbene(r);I05574;w;1916;Näherin;Näherin, Schneiderin;Bekleidung, Schuhe, Leder;Näherin
 STA_S_1917-047;Vater (Sterbefall);I06608;m;1916;Bergmann;Bergmann;Bergbau;Sohn der Eheleute Bergmann Karl Hüttner und Maria geb. van Henen?, wohnhaft in
 STA_S_1917-047;Verstorbene(r);I06607;m;1916;Musketier;Soldat;Militär;Musketier der 3. Kompagnie Inf.-Rgt. 57
 STA_S_1919-133;Vater (Sterbefall);N:karl:hutner;m;1916;Bergmann;Bergmann;Bergbau;Sohn der Eheleute Bergmann Karl Hüttner und Maria geb. van Neuen?, wohnhaft in
@@ -3969,7 +3969,7 @@ HOR_KB009_1-020-08;Vater (Braut);I06220;m;1919;Bergmann;Bergmann;Bergbau;Bergman
 HOR_KB009_1-020-08;Vater (Bräutigam);N:mein:grewe;m;1919;Schmied;Schmied;Metall, Maschinen;Schmied Meinolph Grewe & Luise? Gerskamp in Mengede
 HOR_KB009_1-020-09;Vater (Bräutigam);I06227;m;1919;Bergmann;Bergmann;Bergbau;Bergmann Euseb. Kalb & Elisab. Nethövel in Horneburg
 HOR_KB009_1-020-10;Vater (Bräutigam);N:wilh:hubert;m;1919;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Arbeiter Wilh. Hubbert & Anna Niehues in Datteln
-HOR_KB009_2-058-06;Verstorbene(r);I08032;w;1919;Näherin;Näherin;Bekleidung, Schuhe, Leder;Näherin in Horneburg
+HOR_KB009_2-058-06;Verstorbene(r);I08032;w;1919;Näherin;Näherin, Schneiderin;Bekleidung, Schuhe, Leder;Näherin in Horneburg
 HOR_KB009_2-058-07;Verstorbene(r);I08036;m;1919;Bergmann;Bergmann;Bergbau;Bergmann Datteln
 HOR_KB009_2-058-09;Verstorbene(r);I08040;m;1919;Bergmann;Bergmann;Bergbau;Bergmann in Rapen
 HOR_KB009_2-059-02;Verstorbene(r);I08042;m;1919;Wachtmeister;Soldat;Militär;Wachtmeister in Horneburg
@@ -3978,7 +3978,7 @@ STA_S_1919-026;Vater (Sterbefall);I06682;m;1919;Bergmann;Bergmann;Bergbau;Sohn d
 STA_S_1919-026;Verstorbene(r);I06744;m;1919;Bergmann;Bergmann;Bergbau;Bergmann
 STA_S_1919-039;Vater (Sterbefall);N:jose:kohlochter;m;1919;Bergmanns;Bergmann;Bergbau;Tochter des Bergmanns Josef Kohlöchter und seiner Ehefrau Johanna geb. N
 STA_S_1919-045;Vater (Sterbefall);M:STA_S_1919-045:Vater (Sterbefall);m;1919;Werkmeister;Angestellter, Ingenieur;Sonstige;Tochter der Eheleute Werkmeister Ferdinand Müller und Maria geb. Schulte-Meckingh
-STA_S_1919-045;Verstorbene(r);I08032;w;1919;Näherin;Näherin;Bekleidung, Schuhe, Leder;Näherin
+STA_S_1919-045;Verstorbene(r);I08032;w;1919;Näherin;Näherin, Schneiderin;Bekleidung, Schuhe, Leder;Näherin
 STA_S_1919-071;Vater (Sterbefall);N:jose:bruning;m;1919;Pumpenmachers;Brunnen- und Pumpenbauer;Bauhandwerk;Tochter des Pumpenmachers Joseph Brüning und seiner verstorbenen Ehefrau
 STA_S_1919-074;Verstorbene(r);I08038;m;1919;Invalide;Invalide, Rentner;Rentner, Invalide;Invalide
 STA_S_1919-093;Vater (Sterbefall);N:hein:schulte;m;1919;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Heinrich Schulte und seiner Ehefrau Franziska geb.
