@@ -29,7 +29,7 @@ ofb.VORNAMEN.update({"elis": "Elisabeth", "elisab": "Elisabeth", "lisette": "Eli
     "adolf": "Adolph", "adolph": "Adolph", "hermannus": "Hermann", "gottfried": "Gottfried", "godfrid": "Gottfried",
     "gottfrid": "Gottfried", "godefridus": "Gottfried", "nicolaus": "Nikolaus", "nikolaus": "Nikolaus", "clara": "Klara",
     "bernardina": "Bernhardine", "bernadina": "Bernhardine", "bernardine": "Bernhardine", "sybilla": "Sibilla", "sibylla": "Sibilla",
-    "wilhelmina": "Wilhelmine", "wilhelmine": "Wilhelmine", "theresia": "Theresia", "agnes": "Agnes", "mechtild": "Mechthild"})
+    "wilhelmina": "Wilhelmine", "wilhelmine": "Wilhelmine", "vinzenz": "Vincenz", "vincenz": "Vincenz", "theresia": "Theresia", "agnes": "Agnes", "mechtild": "Mechthild"})
 P = lambda n: os.path.join(D, n)
 L = lambda f: list(csv.DictReader(open(P(f), encoding="utf-8-sig"), delimiter=";"))
 

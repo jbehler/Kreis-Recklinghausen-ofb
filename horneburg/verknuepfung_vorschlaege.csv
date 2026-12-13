@@ -72,7 +72,7 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB005-013-11;T:HOR_KB003-026-11:K;95;"Taufe 1805, Geburtsjahr lt. Alter ≈1804; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB005-013-11;T:HOR_KB003-027-07:K;95;"Taufe 1806, Geburtsjahr lt. Alter ≈1804; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1878-031;T:HOR_KB006_1-014-04:M;80;Ehefrau von Adolph Stratmann
-;Tod->Person;STA_S_1878-031;T:HOR_KB006_1-017-07:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;STA_S_1878-031;T:HOR_KB006_1-027-07:M;80;Ehefrau von Adolph Stratmann
 ;Tod->Person;STA_S_1935-071;H:HOR_KB009_1-018-02:B;80;Ehemann von Franziska Baumeister
 ;Tod->Person;STA_S_1935-071;T:HOR_KB007-013-05:K;65;"Taufe 1868, Geburtsjahr lt. Alter ≈1868; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;STA_S_1935-071;T:HOR_KB007-007-02:K;45;Taufe 1865, Geburtsjahr lt. Alter ≈1868
@@ -118,9 +118,9 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB008_2-013-03;T:HOR_KB003-029-09:V;50;"Ehemann von Anna Catharina Elisabetha Mues; Geburtsname abweichend (Göbel / Mues)"
 ;Tod->Person;HOR_KB008_2-015-01;T:HOR_KB006_1-014-04:V;80;Ehemann von Louise Schulte Meckinghoven
 ;Tod->Person;HOR_KB008_2-015-01;T:HOR_KB003-030-14:K;65;"Taufe 1811, Geburtsjahr lt. Alter ≈1810; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;HOR_KB008_2-015-01;T:HOR_KB006_1-017-07:V;50;"Ehemann von Louise Schulte; Geburtsname abweichend (Meckinghoven / Schulte)"
+;Tod->Person;HOR_KB008_2-015-01;T:HOR_KB006_1-027-07:V;50;"Ehemann von Louise Schulte; Geburtsname abweichend (Meckinghoven / Schulte)"
 ;Tod->Person;HOR_KB008_2-028-01;T:HOR_KB006_1-014-04:M;80;Ehefrau von Adolph Stratmann
-;Tod->Person;HOR_KB008_2-028-01;T:HOR_KB006_1-017-07:M;80;Ehefrau von Adolph Stratmann
+;Tod->Person;HOR_KB008_2-028-01;T:HOR_KB006_1-027-07:M;80;Ehefrau von Adolph Stratmann
 ;Tod->Person;HOR_KB008_2-053-11;T:HOR_KB007-062-07:M;80;Ehefrau von Wilhelm Sinder
 ;Tod->Person;HOR_KB005-017-05;T:HOR_KB003-035-14:K;75;"Taufe 1815, Geburtsjahr lt. Alter ≈1814; Eltern passen"
 ;Tod->Person;HOR_KB005-017-05;T:HOR_KB003-035-11:K;20;"Taufe 1814, Geburtsjahr lt. Alter ≈1814; Sterbeeintrag nennt andere Eltern?"
@@ -817,6 +817,7 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;HOR_KB009_2-015-10;HOR_KB009_1-003-07;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB009_1-003-07 (1904–1904)"
 ;Tod->Familie;HOR_KB009_2-016-02;HOR_KB008_1-015-08;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB008_1-015-08 (1897–1904)"
 ;Tod->Familie;HOR_KB009_2-016-09;HOR_KB007-055-02;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-055-02 (1892–1904)"
+;Tod->Familie;HOR_KB009_2-017-10;HOR_KB007-070-10;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB007-070-10 (1900–1902)"
 ;Tod->Familie;HOR_KB009_2-018-01;HOR_KB007-083-04;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB007-083-04 (1904–1904)"
 ;Tod->Familie;HOR_KB009_2-020-05;HOR_KB009_1-007-10;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB009_1-007-10 (1907–1907)"
 ;Tod->Familie;HOR_KB009_2-021-08;STA_H_1890-027;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie STA_H_1890-027 (1890–1903)"
@@ -830,6 +831,7 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;HOR_KB009_2-026-01;HOR_KB008_1-019-05;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB008_1-019-05 (1902–1903)"
 ;Tod->Familie;HOR_KB009_2-027-09;HOR_KB009_1-003-06;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB009_1-003-06 (1904–1904)"
 ;Tod->Familie;HOR_KB009_2-027-10;HOR_KB007-079-09;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-079-09 (1903–1903)"
+;Tod->Familie;HOR_KB009_2-028-08;HOR_KB007-070-10;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB007-070-10 (1900–1902)"
 ;Tod->Familie;HOR_KB009_2-029-03;HOR_KB007-078-01;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB007-078-01 (1903–1904); kein Alter"
 ;Tod->Familie;HOR_KB009_2-029-05;HOR_KB008_1-014-03;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB008_1-014-03 (1894–1904)"
 ;Tod->Familie;HOR_KB009_2-029-10;HOR_KB009_1-010-08;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB009_1-010-08 (1908–1908)"

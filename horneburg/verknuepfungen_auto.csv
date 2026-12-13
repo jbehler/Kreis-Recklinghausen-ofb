@@ -1079,6 +1079,7 @@
 ;Taufe->Heirat;HOR_KB003-043-06;HOR_KB004-017-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-043-08;HOR_KB004-021-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-043-09;HOR_KB004-015-08;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB003-043-10;HOR_KB004-019-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-044-02;HOR_KB004-021-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-044-04;HOR_KB004-020-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-044-06;HOR_KB004-015-10;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1266,6 +1267,7 @@
 ;Taufe->Heirat;HOR_KB006_1-016-10;HOR_KB004-024-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-017-01;HOR_KB006_2-006-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-017-02;HOR_KB006_2-003-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-017-07;HOR_KB006_2-006-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-017-08;HOR_KB006_2-005-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-017-09;HOR_KB006_2-007-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-017-10;HOR_KB006_2-007-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1665,6 +1667,7 @@
 ;Taufe->Heirat;HOR_KB007-061-01;HOR_KB008_1-010-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-061-03;HOR_KB008_1-011-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-062-01;HOR_KB008_1-007-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB007-062-02;HOR_KB008_1-014-08;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-062-05;HOR_KB008_1-004-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-062-07;HOR_KB008_1-004-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-062-09;HOR_KB008_1-015-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1711,6 +1714,7 @@
 ;Taufe->Heirat;HOR_KB007-069-06;HOR_KB008_1-009-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-069-08;HOR_KB008_1-016-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-069-09;HOR_KB008_1-016-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB007-069-11;HOR_KB008_1-011-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-070-01;HOR_KB008_1-013-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-070-02;HOR_KB008_1-010-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-070-06;HOR_KB008_1-008-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1785,6 +1789,7 @@
 ;Tod->Person;HOR_KB005-015-08;T:HOR_KB003-033-07:K;"Taufe 1811, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; Geburtsdatum 23.11.1811 passt zur Taufe"
 ;Tod->Person;HOR_KB005-015-24;T:HOR_KB003-035-14:K;"Taufe 1815, Geburtsjahr lt. Alter ≈1815; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Geburtsdatum 10.01.1815 passt zur Taufe"
 ;Tod->Person;HOR_KB005-016-05;T:HOR_KB003-028-18:K;"Taufe 1808, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; Geburtsdatum 06.07.1808 passt zur Taufe"
+;Tod->Person;HOR_KB005-016-14;T:HOR_KB003-035-11:K;"Taufe 1814, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; Geburtsdatum 22.11.1814 passt zur Taufe; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB001_3-014-05;T:HOR_KB001_1-044-12:K;"Taufe 1695, Geburtsjahr lt. Alter ≈1692; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 7 Tage vor dem Tod; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB002_3-009-03;T:HOR_KB002_1-010-08:K;"Taufe 1732, Geburtsjahr lt. Alter ≈1728; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 18 Tage vor dem Tod; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB002_3-009-04;T:HOR_KB002_1-010-04:K;"Taufe 1732, Geburtsjahr lt. Alter ≈1728; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 143 Tage vor dem Tod; Eltern passen; Mutter-Familienname passt"
@@ -1948,7 +1953,6 @@
 ;Tod->Person;HOR_KB005-013-06;T:HOR_KB003-025-04:K;"Taufe 1802, Geburtsjahr lt. Alter ≈1804; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB005-014-13;T:HOR_KB003-029-12:K;"Taufe 1809, kein Alter; Eltern passen; Mutter-Familienname passt; Geburtsdatum 28.10.1809 passt zur Taufe"
 ;Tod->Person;HOR_KB005-016-13;T:HOR_KB003-036-10:K;"Taufe 1815, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Geburtsdatum 20.09.1815 passt zur Taufe"
-;Tod->Person;HOR_KB005-016-14;T:HOR_KB003-035-11:K;"Taufe 1814, kein Alter; Eltern passen; Mutter-Familienname passt; Geburtsdatum 22.11.1814 passt zur Taufe"
 ;Tod->Person;HOR_KB005-017-02;T:HOR_KB003-034-01:K;"Taufe 1812, Geburtsjahr lt. Alter ≈1813; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB005-017-08;T:HOR_KB003-038-08:K;"Taufe 1816, Geburtsjahr lt. Alter ≈1816; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB005-024-03;T:HOR_KB003-036-08:K;"Taufe 1815, Geburtsjahr lt. Alter ≈1816; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
@@ -2828,6 +2832,8 @@
 ;Heirat->Taufe;HOR_KB004-017-09:F;HOR_KB003-017-03;"Vorname+Familienname, Alter passt; alle Vornamen gleich wie bei den Taufen der eigenen Kinder; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-018-01:B;HOR_KB002_1-046-05;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-018-04:B;HOR_KB003-018-14;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-019-02:B;HOR_KB002_1-051-05;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-019-02:F;HOR_KB003-019-12;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-019-06:B;HOR_KB003-017-12;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-019-04:B;HOR_KB003-018-16;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-020-03:F;HOR_KB003-007-09;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Vater-Vorname in Heirat genannt"
