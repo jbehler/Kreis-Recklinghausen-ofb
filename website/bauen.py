@@ -712,6 +712,18 @@ def ds_mutter_kind(ziel):
     print(f"Mütter um eine Geburt gestorben: {sum(zaehl.values())}")
 
 
+def ds_berufe(ziel):
+    """Berufe nach Jahrzehnt und Geschlecht (horneburg/berufe.py, Zuordnung der Schreibweisen in
+    berufe_gruppen.csv). Jede Person zählt je Jahrzehnt einmal mit dem dort am häufigsten genannten Beruf."""
+    sys.path.insert(0, str(HOR))
+    import berufe
+    pj = berufe.personen_je_jahrzehnt(berufe.nennungen())
+    zaehl = Counter((r["Jahrzehnt"], r["Geschlecht"], r["Berufsfeld"], r["Beruf"]) for r in pj)
+    schreib(ziel / "berufe.csv", ["Ort", "Jahrzehnt", "Geschlecht", "Berufsfeld", "Beruf", "Personen"],
+            [["Horneburg", *k, n] for k, n in sorted(zaehl.items())])
+    print(f"Berufe: {len(pj)} Person-Jahrzehnte, davon Frauen {sum(1 for r in pj if r['Geschlecht'] == 'w')}")
+
+
 def ds_entscheidungen(ziel):
     zeilen = []
     for ort, ordner in (("Horneburg", HOR), ("Ahsen", AHS)):
@@ -893,6 +905,7 @@ def main():
     ds_heiratsalter(daten)
     ds_todesursachen(daten)
     ds_mutter_kind(daten)
+    ds_berufe(daten)
     ds_entscheidungen(daten)
     ds_quellen(daten)
     if not a.ohne_netz:
