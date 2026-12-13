@@ -153,7 +153,7 @@ window.ofbZeige = () => {
 
   <section class="ofb-card" id="netz">
     <h2>Das Familiennetz</h2>
-    <p class="ofb-note">Personen (Kreise) und Familien (Rauten) aus dem OFB, verbunden über Eltern, Partner und Kinder. Die Gruppen sind nach ihren zwei häufigsten Familiennamen und dem Zeitraum ihrer Einträge benannt; über die Auswahl „Gruppe“ oder einen Klick auf einen Gruppennamen springt man hinein. Gesucht werden kann nach Name oder GEDCOM-ID; ein Klick auf einen Punkt zeigt sein Umfeld. „← Zurück“ und die Pfadzeile führen wieder hinaus; die Adresse merkt sich die Ansicht, sie lässt sich als Link weitergeben. Ziehen verschiebt, Strg/⌘ + Mausrad oder zwei Finger zoomen. Entwurf und Berechnung: ChatGPT (horneburg/netzwerk.py).</p>
+    <p class="ofb-note">Personen (Kreise) und Familien (Rauten) aus dem OFB, verbunden über Eltern, Partner und Kinder. Gruppen und ihre farbigen Teilgruppen sind nach den zwei häufigsten Familiennamen und dem Zeitraum ihrer Einträge benannt; über die Auswahl „Gruppe“ oder einen Klick auf einen Namen springt man hinein. Je weiter man vergrößert, desto mehr Namen erscheinen: erst weitere Gruppen und Teilgruppen, dann die Familien (Familiennamen der Eheleute), dann die Personen, zuletzt mit vollen Vornamen. Gesucht werden kann nach Name oder GEDCOM-ID; ein Klick auf einen Punkt oder Namen zeigt sein Umfeld. „← Zurück“ und die Pfadzeile führen wieder hinaus; die Adresse merkt sich die Ansicht, sie lässt sich als Link weitergeben. Ziehen verschiebt; Doppelklick, Strg/⌘ + Mausrad oder zwei Finger zoomen. Entwurf und Berechnung: ChatGPT (horneburg/netzwerk.py).</p>
     <p class="ofb-note" data-ort="Datteln Waltrop Ahsen" hidden>Das Familiennetz gibt es bisher nur für Horneburg. Es entsteht aus den verknüpften Personen und Familien des OFB; für Datteln, Waltrop und Ahsen sind die Taufen noch nicht zu Familien verknüpft.</p>
     <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg">—</div>
   </section>
@@ -188,10 +188,13 @@ window.ofbZeige = () => {
 </style>
 <script>
 (() => {
-  // Familiennetz Horneburg. Daten: daten/familiennetz.json (horneburg/netzwerk.py, Gruppennamen von website/bauen.py).
-  // knoten[i] = [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe der größten Gruppe, verbundene Familien]
-  // Ansichten: gesamt | haupt (größte Gruppe) | gruppe (t<n> Teilgruppe, g<n> getrennte Gruppe) | person (Umfeld).
-  // Die Adresse merkt sich die Ansicht: #Horneburg/netz/haupt, …/netz/t3, …/netz/g12, …/netz/I00123.
+  // Familiennetz Horneburg. Daten: daten/familiennetz.json (horneburg/netzwerk.py, Gruppen- und Kurznamen von website/bauen.py).
+  // knoten[i] = [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe (größere Gruppen), verbundene Familien]
+  // kurz[i] = Kurzname (Familie: Familiennamen der Partner, Person: erster Vorname + Familienname) oder leer.
+  // gruppen: art "g" = getrennte Gruppe (Komponente), art "t" = Teilgruppe, in = zugehörige Gruppe.
+  // Ansichten: gesamt | gruppe (g<n> Gruppe, t<n> Teilgruppe darin hervorgehoben) | person (Umfeld).
+  // Je weiter vergrößert, desto mehr Namen: Gruppen → Teilgruppen → Familien → Personen.
+  // Die Adresse merkt sich die Ansicht: #Horneburg/netz/haupt (= g1), …/netz/g12, …/netz/t3, …/netz/I00123.
   const MARKUP = `
     <p class="ofb-note" data-n="bilanz"></p>
     <div class="n-block"><h3>Personen nach Netzgröße</h3><div data-n="anteile"></div></div>
@@ -223,6 +226,7 @@ window.ofbZeige = () => {
       <button class="n-btn" type="button" data-zoom="0.66666667" aria-label="Verkleinern">−</button>
       <button class="n-btn" type="button" data-n="einpassen">Einpassen</button>
       <span data-n="ausschnitt" aria-live="polite"></span>
+      <span data-n="stufe"></span>
     </div>
     <p data-n="auswahl" aria-live="polite" style="margin:0"></p>
     <ul class="n-umfeld" data-n="umfeld" aria-label="Direkte Verbindungen" hidden></ul>
@@ -230,9 +234,13 @@ window.ofbZeige = () => {
       <p class="ofb-note">Zahl weiterer Familien, mit denen jeweils mindestens eine Person geteilt wird (meist Kinder, die selbst eine Familie gründen). Bei gleicher Zahl entscheidet die Reihenfolge der Familien-IDs.</p>
       <ol class="n-liste" data-n="ranking"></ol></div>`;
 
+  // Detailstufen: Pixel je Layout-Einheit (Punkte liegen im Mittel etwa 3,5 Einheiten auseinander)
+  const AB_FAMILIEN = 4, AB_PERSONEN = 7, VOLLE_NAMEN = 14;
+
   function starte(root, daten) {
     const {knoten, kanten, teile, ranking} = daten;
     const gruppen = daten.gruppen || [];
+    const kurz = daten.kurz || [];
     root.innerHTML = MARKUP;
     const feld = (n) => root.querySelector('[data-n="' + n + '"]');
     const canvas = root.querySelector('canvas');
@@ -252,12 +260,34 @@ window.ofbZeige = () => {
     const nachId = new Map(knoten.map((k, i) => [k[0], i]));
     const alle = knoten.map((_, i) => i);
     const gruppeNachId = new Map(gruppen.map((g) => [g.id, g]));
-    const mitglieder = new Map(gruppen.map((g) => [g.id, alle.filter((i) => g.art === 't' ? knoten[i][6] === g.nr : knoten[i][5] === g.nr)]));
-    const haupt = mitglieder.get('g1') || alle.filter((i) => knoten[i][5] === 1);
+    const sammeln = (feldNr) => {
+      const m = new Map();
+      knoten.forEach((k, i) => { if (k[feldNr]) { if (!m.has(k[feldNr])) m.set(k[feldNr], []); m.get(k[feldNr]).push(i); } });
+      return m;
+    };
+    const komponenten = sammeln(5), teilknoten = sammeln(6);
+    const mitglieder = (id) => (id[0] === 't' ? teilknoten : komponenten).get(Number(id.slice(1))) || [];
     const titel = (g) => (g.namen.join('/') || 'ohne Namen') + (g.von ? ' ' + g.von + (g.bis !== g.von ? '–' + g.bis : '') : '');
-    const gruppeVon = (i) => knoten[i][5] === 1 && knoten[i][6] ? 't' + knoten[i][6] : 'g' + knoten[i][5];
+    const gruppeVon = (i) => 'g' + knoten[i][5];
+    const teilVon = (i) => knoten[i][6] ? 't' + knoten[i][6] : null;
+    const oberVon = (id) => id[0] === 't' ? gruppeNachId.get(id)?.in : id;
+    // Teilgruppen je Gruppe, Farbe nach Rang innerhalb der Gruppe
+    const teileVon = new Map(), farbNr = new Map();
+    gruppen.filter((g) => g.art === 't').sort((a, b) => a.nr - b.nr).forEach((g) => {
+      if (!teileVon.has(g.in)) teileVon.set(g.in, []);
+      farbNr.set(g.nr, teileVon.get(g.in).length);
+      teileVon.get(g.in).push(g);
+    });
+    teileVon.forEach((l) => l.sort((a, b) => b.personen - a.personen || a.nr - b.nr));
+    // Umriss jeder benannten Gruppe in Layout-Koordinaten
+    const umriss = new Map(gruppen.map((g) => {
+      const m = mitglieder(g.id);
+      return [g.id, {l: d3.min(m, (i) => knoten[i][2]), r: d3.max(m, (i) => knoten[i][2]),
+        o: d3.min(m, (i) => knoten[i][3]), u: d3.max(m, (i) => knoten[i][3])}];
+    }));
 
-    const zustand = {ansicht: {art: 'haupt'}, auswahl: null, sichtbar: haupt, hervor: null, kanten, position: null, zoom: 1, x: 0, y: 0, etiketten: []};
+    const zustand = {ansicht: {art: 'gruppe', gruppe: 'g1'}, auswahl: null, sichtbar: komponenten.get(1) || alle, hervor: null,
+      kanten, position: null, zoom: 1, x: 0, y: 0, etiketten: []};
     let breite = 0, hoehe = 0, grundmassstab = 1, mitteX = 0, mitteY = 0, start = null, palette = {}, bereit = false, eigeneSchritte = 0;
     const farbtest = document.createElement('span');
     farbtest.hidden = true;
@@ -284,24 +314,18 @@ window.ofbZeige = () => {
       feld('anteile').append(zeile);
     }
 
-    // ---- Auswahlliste der Gruppen (absteigend nach Personen)
+    // ---- Auswahlliste der Gruppen (absteigend nach Personen; Teilgruppen nur im Bild und in der Pfadzeile)
     const option = (wert, text) => { const o = document.createElement('option'); o.value = wert; o.textContent = text; return o; };
     const g1 = gruppeNachId.get('g1');
     auswahlListe.append(option('gesamt', 'Gesamtnetz (alle ' + format(teile.length) + ' Gruppen)'));
-    auswahlListe.append(option('haupt', 'Größte Gruppe: ' + (g1 ? titel(g1) + ' · ' : '') + format(teile[0][0]) + ' Personen'));
-    const teilListe = gruppen.filter((g) => g.art === 't');
+    auswahlListe.append(option('g1', 'Größte Gruppe: ' + (g1 ? titel(g1) + ' · ' : '') + format(teile[0][0]) + ' Personen'));
     const weitere = gruppen.filter((g) => g.art === 'g' && g.nr !== 1);
-    if (teilListe.length) {
-      const og = document.createElement('optgroup'); og.label = 'Teilgruppen der größten Gruppe';
-      teilListe.forEach((g) => og.append(option(g.id, titel(g) + ' · ' + format(g.personen) + ' Personen')));
-      auswahlListe.append(og);
-    }
     if (weitere.length) {
       const og = document.createElement('optgroup'); og.label = 'Weitere Gruppen ab 5 Personen';
       weitere.forEach((g) => og.append(option(g.id, titel(g) + ' · ' + format(g.personen) + ' Personen')));
       auswahlListe.append(og);
     }
-    const ohneListe = option('', '– Person außerhalb der Liste –'); ohneListe.disabled = true; ohneListe.hidden = true;
+    const ohneListe = option('', '– Gruppe unter 5 Personen –'); ohneListe.disabled = true; ohneListe.hidden = true;
     auswahlListe.append(ohneListe);
 
     // ---- Farben und Zeichnen
@@ -311,22 +335,29 @@ window.ofbZeige = () => {
         neutral: farbe('var(--color-fg-muted)'), serie: farbe(serie(0)), teil: TEILFARBEN.map(farbe)};
       zeichnen();
     }
-    const teilFarbe = (nr) => palette.teil[(nr - 1) % palette.teil.length];
+    const teilFarbe = (nr) => palette.teil[(farbNr.get(nr) ?? nr - 1) % palette.teil.length];
     const koordinaten = (i) => zustand.position?.get(i) ?? [knoten[i][2], knoten[i][3]];
+    const massstab = () => grundmassstab * zustand.zoom;
     function einpassen() {
       const ziel = zustand.hervor && zustand.hervor.size ? [...zustand.hervor] : zustand.sichtbar;
       let l = Infinity, r = -Infinity, o = Infinity, u = -Infinity;
       for (const i of ziel) { const [x, y] = koordinaten(i); l = Math.min(l, x); r = Math.max(r, x); o = Math.min(o, y); u = Math.max(u, y); }
       mitteX = (l + r) / 2; mitteY = (o + u) / 2;
       grundmassstab = Math.min((breite - 46) / Math.max(r - l, 10), (hoehe - 62) / Math.max(u - o, 10));
-      if (zustand.ansicht.art === 'gruppe') grundmassstab = Math.min(grundmassstab, 9);
+      if (zustand.ansicht.art === 'gruppe') grundmassstab = Math.min(grundmassstab, 14);
       Object.assign(zustand, {zoom: 1, x: 0, y: 0});
       zeichnen();
     }
-    function bildpunkt(i) {
-      const [x, y] = koordinaten(i), f = grundmassstab * zustand.zoom;
+    function bild(x, y) {
+      const f = massstab();
       return [(x - mitteX) * f + breite / 2 + zustand.x, (y - mitteY) * f + hoehe / 2 + zustand.y];
     }
+    const bildpunkt = (i) => bild(...koordinaten(i));
+    function bildumriss(id) {
+      const u = umriss.get(id), [l, o] = bild(u.l, u.o), [r, un] = bild(u.r, u.u);
+      return {l, r, o, u: un, b: r - l};
+    }
+    const imBild = (b) => b.r >= 0 && b.l <= breite && b.u >= 0 && b.o <= hoehe;
     function knotenFarbe(i) {
       const a = zustand.ansicht.art, t = knoten[i][6];
       if (i === zustand.auswahl) return palette.schrift;
@@ -334,18 +365,84 @@ window.ofbZeige = () => {
       if (a === 'gruppe' || a === 'person') return palette.serie;
       return palette.neutral;
     }
-    function gruppenEtiketten() {
-      // Etiketten am Schwerpunkt: Teilgruppen in der größten Gruppe, große getrennte Gruppen im Gesamtnetz
-      const a = zustand.ansicht.art;
-      let liste = [];
-      if (a === 'haupt' || (a === 'gruppe' && zustand.ansicht.gruppe.startsWith('t'))) liste = teilListe;
-      else if (a === 'gesamt') liste = gruppen.filter((g) => g.art === 'g' && g.personen >= 50);
-      else if (a === 'gruppe') liste = [gruppeNachId.get(zustand.ansicht.gruppe)].filter(Boolean);
-      return liste.map((g) => {
-        const pkte = mitglieder.get(g.id).map(bildpunkt);
-        return {g, x: d3.mean(pkte, (p) => p[0]), y: d3.min(pkte, (p) => p[1]) - 10,
-          aktiv: !zustand.hervor || zustand.ansicht.gruppe === g.id};
-      });
+
+    // Beschriftung: frei stehende Etiketten, wichtigere zuerst; was keinen Platz findet, erscheint beim Vergrößern
+    let belegt = [];
+    function etikett(text, x, y, schrift, fuell, deckung, klickZiel, einpassenInsBild) {
+      ctx.font = schrift;
+      const halb = ctx.measureText(text).width / 2, h = parseFloat(schrift.match(/(\d+(\.\d+)?)px/)[1]) / 2 + 2;
+      if (einpassenInsBild) { x = Math.max(halb + 3, Math.min(breite - halb - 3, x)); y = Math.max(h + 2, Math.min(hoehe - h - 2, y)); }
+      else if (x - halb < 0 || x + halb > breite || y - h < 0 || y + h > hoehe) return false;
+      const box = [x - halb - 3, x + halb + 3, y - h, y + h];
+      if (belegt.some((b) => box[0] < b[1] && box[1] > b[0] && box[2] < b[3] && box[3] > b[2])) return false;
+      belegt.push(box);
+      if (klickZiel) zustand.etiketten.push({ziel: klickZiel, l: box[0], r: box[1], o: box[2], u: box[3]});
+      ctx.globalAlpha = deckung;
+      ctx.strokeStyle = palette.hintergrund; ctx.fillStyle = fuell;
+      ctx.strokeText(text, x, y); ctx.fillText(text, x, y);
+      ctx.globalAlpha = 1;
+      return true;
+    }
+    const kuerzen = (t, n) => t.length > n ? t.slice(0, n - 1) + '…' : t;
+    function gruppenEtiketten(schriftart) {
+      const a = zustand.ansicht.art, v = zustand.ansicht;
+      const fett = (px) => '600 ' + px + 'px ' + schriftart;
+      const liste = a === 'gesamt' ? gruppen.filter((g) => g.art === 'g') : [gruppeNachId.get(oberVon(v.gruppe))].filter(Boolean);
+      for (const g of liste) {
+        const b = bildumriss(g.id);
+        if (!imBild(b)) continue;
+        const teil = teileVon.get(g.id) || [];
+        const eigene = a === 'gruppe';
+        if (teil.length && (eigene || b.b >= 90 * Math.sqrt(teil.length))) {
+          for (const t of teil) {
+            const bt = bildumriss(t.id);
+            if (!imBild(bt)) continue;
+            const aktiv = !zustand.hervor || v.gruppe === t.id;
+            etikett(titel(t), (bt.l + bt.r) / 2, bt.o - 11, fett(bt.b > 60 || eigene ? 15 : 13), teilFarbe(t.nr), aktiv ? 1 : 0.45,
+              {art: 'gruppe', gruppe: t.id}, eigene);
+          }
+        } else {
+          etikett(titel(g), (b.l + b.r) / 2, b.o - 11, fett(b.b > 120 ? 15 : 12), palette.schrift, 1, {art: 'gruppe', gruppe: g.id}, eigene);
+        }
+      }
+    }
+    function knotenEtiketten(punkte, schriftart) {
+      const f = massstab(), detail = zustand.ansicht.art === 'person', hervor = zustand.hervor;
+      const kandidaten = [];
+      for (const [i, [x, y]] of punkte) {
+        if (x < 0 || y < 0 || x > breite || y > hoehe || (hervor && !hervor.has(i))) continue;
+        const familie = knoten[i][4];
+        let stufe;
+        if (detail) {
+          const direkt = i === zustand.auswahl ? 0 : nachbarn[zustand.auswahl].includes(i) ? 1 : 2;
+          if (direkt === 2 && zustand.zoom < 1.6) continue;
+          stufe = direkt;
+        } else {
+          if (f < (familie ? AB_FAMILIEN : AB_PERSONEN)) continue;
+          stufe = familie ? 1 : 2;
+        }
+        kandidaten.push([stufe, -nachbarn[i].length, i, x, y]);
+      }
+      kandidaten.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]);
+      for (const [stufe, , i, x, y] of kandidaten.slice(0, 600)) {
+        const familie = knoten[i][4], sel = i === zustand.auswahl;
+        // Familien stehen immer mit den Familiennamen da, die vollen Namen tragen die Partner selbst
+        const voll = sel || (!familie && (detail ? stufe < 2 : f >= VOLLE_NAMEN));
+        const text = kuerzen(voll || !kurz[i] ? knoten[i][1] : kurz[i], 40);
+        const schrift = (sel ? '600 13px ' : familie ? '500 11px ' : '11px ') + schriftart;
+        const farbe = familie || sel ? palette.schrift : palette.neutral;
+        etikett(text, x, familie ? y + 13 : y - 11, schrift, farbe, 1, sel ? null : {art: 'person', person: i}, false);
+      }
+    }
+    function stufeZeigen() {
+      const a = zustand.ansicht.art, f = massstab();
+      const ring = a === 'person' && zustand.sichtbar.length > 1 + new Set(nachbarn[zustand.auswahl]).size;
+      const text = a === 'person' ? (ring && zustand.zoom < 1.6 ? 'Vergrößern zeigt auch die Namen im äußeren Ring' : '')
+        : f < AB_FAMILIEN ? 'Vergrößern zeigt weitere Gruppen, dann Familien und Personen'
+        : f < AB_PERSONEN ? 'Namen: Familien – weiter vergrößern für Personen'
+        : f < VOLLE_NAMEN ? 'Namen: Familien und Personen (kurz) – weiter vergrößern für volle Namen'
+        : 'Namen: Familien und Personen';
+      feld('stufe').textContent = text ? '· ' + text : '';
     }
     function zeichnen() {
       if (!breite || !palette.teil) return;
@@ -366,54 +463,26 @@ window.ofbZeige = () => {
         ctx.stroke();
       }
       ctx.globalAlpha = 1;
-      const namen = [];
       for (const [i, [x, y]] of punkte) {
         if (x < -12 || y < -12 || x > breite + 12 || y > hoehe + 12) continue;
         const familie = knoten[i][4], sel = i === zustand.auswahl;
         const gross = detail || hervor;
-        const r = sel ? 7 : gross ? (familie ? 5 : 3.8) : Math.min(familie ? 4.8 : 3.3, (familie ? 2 : 1.15) * Math.sqrt(zustand.zoom));
+        const r = sel ? 7 : gross ? (familie ? 5 : 3.8) : Math.min(familie ? 4.8 : 3.3, (familie ? 2 : 1.15) * Math.sqrt(Math.max(1, massstab())));
         ctx.fillStyle = knotenFarbe(i);
         ctx.globalAlpha = hervor && !hervor.has(i) ? 0.15 : knoten[i][6] || detail || hervor ? 1 : 0.66;
         ctx.beginPath();
         if (familie) { ctx.moveTo(x, y - r); ctx.lineTo(x + r, y); ctx.lineTo(x, y + r); ctx.lineTo(x - r, y); ctx.closePath(); }
         else ctx.arc(x, y, r, 0, Math.PI * 2);
         ctx.fill();
-        if (detail && (sel || nachbarn[zustand.auswahl].includes(i))) namen.push([i, x, y]);
       }
       ctx.globalAlpha = 1;
-      const cs = getComputedStyle(root);
+      const schriftart = getComputedStyle(root).fontFamily;
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = 4;
-      const belegt = [];
-      const frei = (x, y, halb) => !belegt.some(([a, b, c]) => Math.abs(y - b) < 16 && Math.abs(x - a) < halb + c + 6);
-      // Gruppennamen (größere Gruppen zuerst; überdeckte fallen weg und erscheinen beim Zoomen)
+      belegt = [];
       zustand.etiketten = [];
-      ctx.font = '600 ' + cs.fontSize + ' ' + cs.fontFamily;
-      for (const e of gruppenEtiketten()) {
-        const text = titel(e.g);
-        const halb = ctx.measureText(text).width / 2;
-        if (e.x < -halb / 2 || e.x > breite + halb / 2 || e.y < 0 || e.y > hoehe) continue; // Gruppe außerhalb des Bildes
-        const lx = Math.max(halb + 3, Math.min(breite - halb - 3, e.x)), ly = Math.max(13, Math.min(hoehe - 13, e.y));
-        if (!frei(lx, ly, halb)) continue;
-        belegt.push([lx, ly, halb]);
-        zustand.etiketten.push({id: e.g.id, l: lx - halb, r: lx + halb, o: ly - 9, u: ly + 9});
-        ctx.globalAlpha = e.aktiv ? 1 : 0.45;
-        ctx.strokeStyle = palette.hintergrund;
-        ctx.fillStyle = e.g.art === 't' ? teilFarbe(e.g.nr) : palette.schrift;
-        ctx.strokeText(text, lx, ly); ctx.fillText(text, lx, ly);
-      }
-      ctx.globalAlpha = 1;
-      // Personennamen im Umfeld
-      ctx.font = cs.fontSize + ' ' + cs.fontFamily;
-      namen.sort(([a], [b]) => Number(b === zustand.auswahl) - Number(a === zustand.auswahl));
-      for (const [i, x, y] of namen) {
-        const kurz = knoten[i][1].length > 32 ? knoten[i][1].slice(0, 30) + '…' : knoten[i][1];
-        const halb = ctx.measureText(kurz).width / 2;
-        const lx = Math.max(halb + 3, Math.min(breite - halb - 3, x)), ly = Math.max(13, y - 15);
-        if (!frei(lx, ly, halb)) continue;
-        belegt.push([lx, ly, halb]);
-        ctx.strokeStyle = palette.hintergrund; ctx.fillStyle = palette.schrift;
-        ctx.strokeText(kurz, lx, ly); ctx.fillText(kurz, lx, ly);
-      }
+      if (!detail) gruppenEtiketten(schriftart);
+      knotenEtiketten(punkte, schriftart);
+      stufeZeigen();
     }
     function umfeld(i) {
       const direkt = [...new Set(nachbarn[i])].sort((a, b) => a - b);
@@ -427,22 +496,24 @@ window.ofbZeige = () => {
     }
 
     // ---- Ansicht wechseln, Pfad, Adresse
-    const ansichtText = (v) => v.art === 'gesamt' ? 'gesamt' : v.art === 'haupt' ? 'haupt' : v.art === 'gruppe' ? v.gruppe : knoten[v.person][0];
+    const ansichtText = (v) => v.art === 'gesamt' ? 'gesamt' : v.art === 'gruppe' ? (v.gruppe === 'g1' ? 'haupt' : v.gruppe) : knoten[v.person][0];
     function ausText(text) {
-      const teile = (text || '').split('/');
-      if (teile[0] === 'gesamt') return {art: 'gesamt'};
-      if (teile[0] === 'haupt' || teile[0] === 'g1') return {art: 'haupt'};
-      if (gruppeNachId.has(teile[0])) return {art: 'gruppe', gruppe: teile[0]};
-      if (nachId.has(teile[0])) return {art: 'person', person: nachId.get(teile[0])};
+      const t = (text || '').split('/')[0];
+      if (t === 'gesamt') return {art: 'gesamt'};
+      if (t === 'haupt') return {art: 'gruppe', gruppe: 'g1'};
+      if (gruppeNachId.has(t) || (/^g\d+$/.test(t) && komponenten.has(Number(t.slice(1))))) return {art: 'gruppe', gruppe: t};
+      if (nachId.has(t)) return {art: 'person', person: nachId.get(t)};
       return null;
     }
     function pfadVon(v) {
       const p = [{text: 'Gesamtnetz', ziel: {art: 'gesamt'}}];
-      const gruppeId = v.art === 'gruppe' ? v.gruppe : v.art === 'person' ? gruppeVon(v.person) : null;
-      const inHaupt = v.art === 'haupt' || (gruppeId && (gruppeId.startsWith('t') || gruppeId === 'g1'));
-      if (inHaupt) p.push({text: 'Größte Gruppe', ziel: {art: 'haupt'}});
-      if (gruppeId && gruppeId !== 'g1' && gruppeNachId.has(gruppeId)) p.push({text: titel(gruppeNachId.get(gruppeId)), ziel: {art: 'gruppe', gruppe: gruppeId}});
-      else if (v.art === 'person' && !inHaupt) p.push({text: 'kleine Gruppe', ziel: null});
+      const gid = v.art === 'gruppe' ? oberVon(v.gruppe) : v.art === 'person' ? gruppeVon(v.person) : null;
+      const tid = v.art === 'gruppe' ? (v.gruppe[0] === 't' ? v.gruppe : null) : v.art === 'person' ? teilVon(v.person) : null;
+      if (gid && mitglieder(gid).length > 1) {
+        const text = gid === 'g1' ? 'Größte Gruppe' : gruppeNachId.has(gid) ? titel(gruppeNachId.get(gid)) : 'kleine Gruppe';
+        p.push({text, ziel: {art: 'gruppe', gruppe: gid}});
+      }
+      if (tid && gruppeNachId.has(tid)) p.push({text: titel(gruppeNachId.get(tid)), ziel: {art: 'gruppe', gruppe: tid}});
       if (v.art === 'person') p.push({text: knoten[v.person][1], ziel: null});
       return p;
     }
@@ -478,19 +549,18 @@ window.ofbZeige = () => {
       zustand.position = a === 'person' ? umfeld(v.person) : null;
       if (a === 'person') zustand.sichtbar = [...zustand.position.keys()];
       else if (a === 'gesamt') zustand.sichtbar = alle;
-      else if (a === 'haupt') zustand.sichtbar = haupt;
-      else zustand.sichtbar = v.gruppe.startsWith('t') ? haupt : mitglieder.get(v.gruppe);
-      zustand.hervor = a === 'gruppe' && v.gruppe.startsWith('t') ? new Set(mitglieder.get(v.gruppe)) : null;
+      else zustand.sichtbar = mitglieder(oberVon(v.gruppe));
+      zustand.hervor = a === 'gruppe' && v.gruppe[0] === 't' ? new Set(mitglieder(v.gruppe)) : null;
       const sichtbar = new Set(zustand.sichtbar);
       zustand.kanten = a === 'gesamt' ? kanten : kanten.filter(([x, y]) => sichtbar.has(x) && sichtbar.has(y));
-      // Auswahlliste mitführen
-      const gid = a === 'gruppe' ? v.gruppe : a === 'person' ? gruppeVon(v.person) : a;
-      auswahlListe.value = gid === 'g1' ? 'haupt' : [...auswahlListe.options].some((o) => o.value === gid) ? gid : '';
+      // Auswahlliste mitführen (bei Teilgruppen und Personen die Gruppe, zu der sie gehören)
+      const gid = a === 'gruppe' ? oberVon(v.gruppe) : a === 'person' ? gruppeVon(v.person) : a;
+      auswahlListe.value = [...auswahlListe.options].some((o) => o.value === gid) ? gid : '';
       ohneListe.hidden = auswahlListe.value !== '';
       // Legende und Zahlen
-      feld('legende').textContent = a === 'gesamt' ? 'Farben: Teilgruppen der größten Gruppe · Namen: Gruppen ab 50 Personen'
+      feld('legende').textContent = a === 'gesamt' ? 'Farben: Teilgruppen der größeren Gruppen · Klick auf einen Namen öffnet die Gruppe'
         : a === 'person' ? 'Umfeld: direkte Verbindungen und ein Schritt weiter'
-        : 'Farben und Namen: Teilgruppen (die zwei häufigsten Familiennamen und Zeitraum)';
+        : (teileVon.has(oberVon(v.gruppe)) ? 'Farben und Namen: Teilgruppen (die zwei häufigsten Familiennamen und Zeitraum)' : 'Name: die zwei häufigsten Familiennamen und Zeitraum');
       const menge = zustand.hervor ? [...zustand.hervor] : zustand.sichtbar;
       const f = menge.filter(i => knoten[i][4]).length;
       const kz = zustand.hervor ? zustand.kanten.filter(([x, y]) => zustand.hervor.has(x) && zustand.hervor.has(y)).length : zustand.kanten.length;
@@ -525,7 +595,7 @@ window.ofbZeige = () => {
     }
     auswahlListe.addEventListener('change', () => {
       const w = auswahlListe.value;
-      if (w) gehe(w === 'gesamt' ? {art: 'gesamt'} : w === 'haupt' ? {art: 'haupt'} : {art: 'gruppe', gruppe: w});
+      if (w) gehe(w === 'gesamt' ? {art: 'gesamt'} : {art: 'gruppe', gruppe: w});
     });
     feld('zurueck').addEventListener('click', () => {
       if (eigeneSchritte > 0) history.back();
@@ -534,7 +604,7 @@ window.ofbZeige = () => {
     const ausAdresse = () => ausText(decodeURIComponent(location.hash.slice(1)).split('/netz/')[1]);
     const beiZurueck = () => {
       if (eigeneSchritte > 0) eigeneSchritte--;
-      anwenden(ausAdresse() || {art: 'haupt'});
+      anwenden(ausAdresse() || {art: 'gruppe', gruppe: 'g1'});
     };
     window.addEventListener('popstate', beiZurueck);
 
@@ -559,7 +629,7 @@ window.ofbZeige = () => {
 
     // ---- Zoomen und Verschieben (Maus, Strg/⌘ + Rad, zwei Finger)
     function zoomen(faktor, x = breite / 2, y = hoehe / 2) {
-      const zoom = Math.min(40, Math.max(0.65, zustand.zoom * faktor)), v = zoom / zustand.zoom;
+      const zoom = Math.min(60, Math.max(0.65, zustand.zoom * faktor)), v = zoom / zustand.zoom;
       zustand.x = x - breite / 2 - (x - breite / 2 - zustand.x) * v;
       zustand.y = y - hoehe / 2 - (y - hoehe / 2 - zustand.y) * v;
       zustand.zoom = zoom; zeichnen();
@@ -570,6 +640,7 @@ window.ofbZeige = () => {
       if (!ev.ctrlKey && !ev.metaKey) return;
       ev.preventDefault(); zoomen(Math.exp(-ev.deltaY * 0.006), ev.offsetX, ev.offsetY);
     }, {passive: false});
+    canvas.addEventListener('dblclick', (ev) => { const [x, y] = lokal(ev); zoomen(ev.shiftKey ? 1 / 1.8 : 1.8, x, y); });
     const finger = new Map();
     let pinch = null;
     const lokal = (ev) => { const r = canvas.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; };
@@ -598,17 +669,24 @@ window.ofbZeige = () => {
     });
     const loslassen = (ev) => { finger.delete(ev.pointerId); if (finger.size < 2) pinch = null; };
     canvas.addEventListener('pointercancel', (ev) => { loslassen(ev); start = null; });
+    let klickTimer = null;
     canvas.addEventListener('pointerup', (ev) => {
       loslassen(ev);
       if (!start || !ev.isPrimary) return;
       const dist = Math.hypot(ev.clientX - start[0], ev.clientY - start[1]); start = null;
       if (dist > 5) return;
+      // zweiter Klick eines Doppelklicks: nur zoomen (dblclick), nicht springen
+      if (klickTimer) { clearTimeout(klickTimer); klickTimer = null; return; }
       const [px, py] = lokal(ev);
-      const etikett = zustand.etiketten.find((e) => px >= e.l && px <= e.r && py >= e.o && py <= e.u);
-      if (etikett) { gehe(etikett.id === 'g1' ? {art: 'haupt'} : {art: 'gruppe', gruppe: etikett.id}); return; }
-      let kand = null, ab = 10;
-      for (const i of zustand.sichtbar) { const [x, y] = bildpunkt(i); const d = Math.hypot(x - px, y - py); if (d < ab) { ab = d; kand = i; } }
-      if (kand !== null) gehe({art: 'person', person: kand});
+      let z = null;
+      const e = zustand.etiketten.find((e) => px >= e.l && px <= e.r && py >= e.o && py <= e.u);
+      if (e) z = e.ziel;
+      else {
+        let kand = null, ab = 10;
+        for (const i of zustand.sichtbar) { const [x, y] = bildpunkt(i); const d = Math.hypot(x - px, y - py); if (d < ab) { ab = d; kand = i; } }
+        if (kand !== null) z = {art: 'person', person: kand};
+      }
+      if (z) klickTimer = setTimeout(() => { klickTimer = null; gehe(z); }, 250);
     });
 
     // ---- Rangliste
@@ -632,7 +710,7 @@ window.ofbZeige = () => {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       if (breite && !bereit) {
         const ausLink = ausAdresse();
-        anwenden(ausLink || {art: 'haupt'});
+        anwenden(ausLink || {art: 'gruppe', gruppe: 'g1'});
         bereit = true;
         if (ausLink) root.closest('section')?.scrollIntoView({block: 'start'});
       } else if (breite) einpassen();
