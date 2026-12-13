@@ -897,6 +897,7 @@
 ;Taufe->Heirat;HOR_KB003-018-03;HOR_KB004-007-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-018-04;HOR_KB002_2-024-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-018-11;HOR_KB004-008-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB003-018-12;HOR_KB004-010-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-018-16;HOR_KB004-010-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-018-19;HOR_KB004-010-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-019-01;HOR_KB004-010-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -953,6 +954,7 @@
 ;Taufe->Heirat;HOR_KB003-025-11;HOR_KB004-011-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-025-12;HOR_KB004-013-10;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-025-14;HOR_KB004-011-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB003-025-15;HOR_KB004-013-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-025-17;HOR_KB004-010-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-025-18;HOR_KB004-010-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-025-19;HOR_KB004-014-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1354,6 +1356,7 @@
 ;Taufe->Heirat;HOR_KB006_1-031-02;HOR_KB006_2-008-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-031-06;HOR_KB006_2-011-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-031-08;HOR_KB006_2-010-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB006_1-032-01;HOR_KB006_2-007-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-032-03;HOR_KB006_2-011-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-032-04;HOR_KB006_2-011-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB006_1-032-05;HOR_KB006_2-006-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -2582,7 +2585,6 @@
 ;Tod->Person;HOR_KB006_3-027-04;T:HOR_KB006_1-012-10:M;Ehefrau von Joseph Benke
 ;Tod->Person;HOR_KB006_3-028-01;T:HOR_KB003-047-06:M;Ehefrau von Georg Rombeck
 ;Tod->Person;HOR_KB006_3-028-03;T:HOR_KB003-047-02:M;Ehefrau von Franz Tellmann
-;Tod->Person;HOR_KB006_3-029-01;T:HOR_KB003-050-04:V;Ehemann von Francisca Hüser
 ;Tod->Person;HOR_KB006_3-029-02;T:HOR_KB006_1-015-05:M;Ehefrau von Nicolaus Stratmann
 ;Tod->Person;HOR_KB006_3-029-06;T:HOR_KB006_1-031-07:M;Ehefrau von Joseph Beckmann
 ;Tod->Person;HOR_KB006_3-031-05;T:HOR_KB006_1-003-09:M;Ehefrau von Wilhelm Bröss
@@ -2610,7 +2612,7 @@
 ;Tod->Person;HOR_KB008_2-006-04;T:HOR_KB003-052-07:K;"Taufe 1828, Geburtsjahr lt. Alter ≈1828; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Elisabeth Sindern (Heirat/Kinder 1864–1864)"
 ;Tod->Person;HOR_KB008_2-007-02;T:HOR_KB006_1-043-15:M;Ehefrau von Heinrich Lukas
 ;Tod->Person;HOR_KB008_2-007-05;T:HOR_KB006_1-043-15:V;"Ehemann von Lisette Möller; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;HOR_KB008_2-007-06;T:HOR_KB006_1-025-02:V;"Ehemann von Elisabeth Leps; 3 Taufeltern-Einträge desselben Paares (1842–1854) zusammengeführt"
+;Tod->Person;HOR_KB008_2-007-06;T:HOR_KB006_1-032-01:V;"Ehemann von Maria Elisabeth Leps; 2 Taufeltern-Einträge desselben Paares (1849–1854) zusammengeführt"
 ;Tod->Person;HOR_KB008_2-008-03;T:HOR_KB006_1-004-04:M;Ehefrau von Franz Plankermann
 ;Tod->Person;HOR_KB008_2-008-05;H:HOR_KB004-023-01:F;Ehefrau von Franz Adolph Kiep
 ;Tod->Person;HOR_KB008_2-009-01;T:HOR_KB003-027-22:K;"Taufe 1807, Geburtsjahr lt. Alter ≈1806; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Gertrud Hubbert (Heirat/Kinder 1837–1837)"
@@ -2638,7 +2640,7 @@
 ;Tod->Person;HOR_KB008_2-026-05;T:HOR_KB003-057-09:M;Ehefrau von Johann Wilhelm Besselmann
 ;Tod->Person;HOR_KB008_2-026-06;T:HOR_KB006_1-012-09:M;Ehefrau von Caspar Inkmann
 ;Tod->Person;HOR_KB008_2-027-04;T:HOR_KB007-012-03:M;"Ehefrau von Hermann Halstrick; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;HOR_KB008_2-033-03;T:HOR_KB006_1-025-02:M;Ehefrau von Antonn Elfert
+;Tod->Person;HOR_KB008_2-033-03;T:HOR_KB006_1-032-01:M;Ehefrau von Anton Elfert
 ;Tod->Person;HOR_KB008_2-035-03;T:HOR_KB007-034-05:M;Ehefrau von Wilhelm Elfert
 ;Tod->Person;HOR_KB008_2-036-01;T:HOR_KB006_1-028-06:M;Ehefrau von Anton Schwarzhoff
 ;Tod->Person;HOR_KB008_2-037-01;T:HOR_KB006_1-048-06:M;Ehefrau von Adolph Schwalbenberg
@@ -2847,6 +2849,7 @@
 ;Heirat->Taufe;HOR_KB004-021-02:B;HOR_KB003-007-06;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; als einziger alle Vornamen gleich (andere nur Teilname)"
 ;Heirat->Taufe;HOR_KB004-022-07:B;HOR_KB002_1-047-05;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-023-01:B;HOR_KB003-015-10;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
+;Heirat->Taufe;HOR_KB004-023-02:B;HOR_KB003-018-12;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-023-03:B;HOR_KB003-021-03;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-023-07:F;HOR_KB003-021-07;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-024-02:F;HOR_KB003-026-16;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"

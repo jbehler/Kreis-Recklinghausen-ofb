@@ -104,6 +104,8 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB006_3-025-05;H:HOR_KB006_2-004-02:F;80;Ehefrau von Theodor Spörckel
 ;Tod->Person;HOR_KB006_3-025-05;T:HOR_KB003-030-09:M;80;Ehefrau von Theodorus Sporkel
 ;Tod->Person;HOR_KB006_3-025-05;T:HOR_KB003-033-15:K;45;Taufe 1812, Geburtsjahr lt. Alter ≈1810
+;Tod->Person;HOR_KB006_3-029-01;T:HOR_KB003-050-04:V;80;Ehemann von Francisca Hüser
+;Tod->Person;HOR_KB006_3-029-01;T:HOR_KB003-018-12:K;60;"Taufe 1792, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
 ;Tod->Person;HOR_KB006_3-047-08;H:HOR_KB006_2-011-05:F;80;Ehefrau von Theodor Spörckel
 ;Tod->Person;HOR_KB006_3-047-08;T:HOR_KB003-049-01:K;65;"Taufe 1824, Geburtsjahr lt. Alter ≈1825; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;HOR_KB006_3-047-08;T:HOR_KB003-050-04:K;45;Taufe 1825, Geburtsjahr lt. Alter ≈1825
@@ -636,8 +638,6 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Heirat->Taufe;HOR_KB009_1-025-04:B;HOR_KB007-063-09;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB009_1-025-04:F;HOR_KB007-074-12;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB009_1-025-06:F;HOR_KB007-056-10;40;Vorname+Familienname, Alter passt
-;Tod->Familie;HOR_KB001_3-002-06;HOR_KB003-018-12;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB003-018-12 (1792–1792); kein Alter"
-;Tod->Familie;HOR_KB001_3-004-05;HOR_KB003-018-12;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB003-018-12 (1792–1792); kein Alter"
 ;Tod->Familie;HOR_KB001_3-004-06;HOR_KB006_2-008-06;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB006_2-008-06 (1847–1854); kein Alter"
 ;Tod->Familie;HOR_KB001_3-005-13;HOR_KB002_2-023-03;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB002_2-023-03 (1767–1767); kein Alter"
 ;Tod->Familie;HOR_KB001_3-006-01;HOR_KB002_2-023-03;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB002_2-023-03 (1767–1767); kein Alter"
