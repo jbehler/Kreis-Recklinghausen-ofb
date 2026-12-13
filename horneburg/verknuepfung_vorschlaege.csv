@@ -2,7 +2,6 @@
 ;STA-Tod=Tod;STA_S_1876-068;HOR_KB008_2-025-02;60;"Schreibweise abweichend: Standesamt Wilhelm Joseph Schulte (3 Monate), Kirchenbuch Joseph Wilh. Wesser? (3 M. 4 T.); Tod 0 Tage"
 ;STA-Tod=Tod;STA_S_1876-102;HOR_KB008_2-025-06;70;"Schreibweise abweichend: Standesamt Elisabeth Peveling geborene Schülken (62 Jahre), Kirchenbuch Elisabeth Schultken (60 J.); Tod 0 Tage"
 ;STA-Tod=Tod;STA_S_1877-010;HOR_KB008_2-026-01;60;"Schreibweise abweichend: Standesamt Elisabeth Westermann geb. Raulf? (59 Jahre), Kirchenbuch Elisabeth Kaul (57 J.); Tod 0 Tage"
-;STA-Tod=Tod;STA_S_1877-088;HOR_KB008_2-027-04;50;"Schreibweise abweichend: Standesamt Lisetta Halstrick geb. Hülsmann (42 Jahre), Kirchenbuch Elisabeth Hülsmann (41 J. 8 M.); Tod 0 Tage"
 ;STA-Tod=Tod;STA_S_1878-073;HOR_KB008_2-029-01;70;"Schreibweise abweichend: Standesamt Elisabeth Uhland? geb. Bilke (70 Jahre), Kirchenbuch Elisabeth Iffland (69 J.); Tod 0 Tage"
 ;STA-Tod=Tod;STA_S_1879-078;HOR_KB008_2-031-01;60;"Schreibweise abweichend: Standesamt Wilhelm Joseph Klaus (7½ Monate), Kirchenbuch Wilhelm Joseph Vilaus? (8 M.); Tod 0 Tage"
 ;STA-Tod=Tod;STA_S_1882-082;HOR_KB008_2-035-03;70;"Schreibweise abweichend: Standesamt Catharina Gertrud Elfert geb. Papenhoff (28 Jahre), Kirchenbuch Gertrud Tapenhoff? (28 J.); Tod 0 Tage"
@@ -104,9 +103,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB006_3-025-05;H:HOR_KB006_2-004-02:F;80;Ehefrau von Theodor Spörckel
 ;Tod->Person;HOR_KB006_3-025-05;T:HOR_KB003-030-09:M;80;Ehefrau von Theodorus Sporkel
 ;Tod->Person;HOR_KB006_3-025-05;T:HOR_KB003-033-15:K;45;Taufe 1812, Geburtsjahr lt. Alter ≈1810
-;Tod->Person;HOR_KB006_3-047-08;H:HOR_KB006_2-011-05:F;80;Ehefrau von Theodor Spörckel
-;Tod->Person;HOR_KB006_3-047-08;T:HOR_KB003-049-01:K;65;"Taufe 1824, Geburtsjahr lt. Alter ≈1825; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;HOR_KB006_3-047-08;T:HOR_KB003-050-04:K;45;Taufe 1825, Geburtsjahr lt. Alter ≈1825
 ;Tod->Person;HOR_KB008_2-003-05;T:HOR_KB006_1-015-03:V;80;Ehemann von Maria Elisabeth Wilhelmina Brüggemann
 ;Tod->Person;HOR_KB008_2-003-05;T:HOR_KB003-033-09:K;60;"Taufe 1811, Geburtsjahr lt. Alter ≈1812; alle Vornamen / Rufname gleich"
 ;Tod->Person;HOR_KB008_2-008-02;T:HOR_KB003-038-04:V;80;Ehemann von Gertrud Stein
@@ -636,8 +632,6 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Heirat->Taufe;HOR_KB009_1-025-04:B;HOR_KB007-063-09;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB009_1-025-04:F;HOR_KB007-074-12;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB009_1-025-06:F;HOR_KB007-056-10;40;Vorname+Familienname, Alter passt
-;Tod->Familie;HOR_KB001_3-002-06;HOR_KB003-018-12;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB003-018-12 (1792–1792); kein Alter"
-;Tod->Familie;HOR_KB001_3-004-05;HOR_KB003-018-12;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB003-018-12 (1792–1792); kein Alter"
 ;Tod->Familie;HOR_KB001_3-004-06;HOR_KB006_2-008-06;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB006_2-008-06 (1847–1854); kein Alter"
 ;Tod->Familie;HOR_KB001_3-005-13;HOR_KB002_2-023-03;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB002_2-023-03 (1767–1767); kein Alter"
 ;Tod->Familie;HOR_KB001_3-006-01;HOR_KB002_2-023-03;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB002_2-023-03 (1767–1767); kein Alter"
@@ -709,14 +703,11 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;HOR_KB006_3-039-06;HOR_KB006_1-035-08;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_1-035-08 (1856–1861)"
 ;Tod->Familie;HOR_KB006_3-043-04;HOR_KB006_2-016-01;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-016-01 (1861–1863); kein Alter"
 ;Tod->Familie;HOR_KB006_3-043-06;HOR_KB007-007-08;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB007-007-08 (1865–1865)"
-;Tod->Familie;HOR_KB008_2-004-03;HOR_KB006_2-019-01;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-019-01 (1865–1875); kein Alter"
 ;Tod->Familie;HOR_KB008_2-004-06;HOR_KB006_2-013-04;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-013-04 (1856–1867); kein Alter"
 ;Tod->Familie;HOR_KB008_2-005-04;HOR_KB006_2-017-03;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-017-03 (1863–1871); kein Alter"
 ;Tod->Familie;HOR_KB008_2-008-01;HOR_KB006_2-015-05;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-015-05 (1861–1871); evtl. = Taufe HOR_KB007-011-05"
 ;Tod->Familie;HOR_KB008_2-042-03;HOR_KB006_1-031-03;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB006_1-031-03 (1854–1857)"
-;Tod->Familie;HOR_KB008_2-009-04;HOR_KB006_2-019-01;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-019-01 (1865–1875); kein Alter"
 ;Tod->Familie;HOR_KB008_2-010-01;HOR_KB006_2-020-02;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-020-02 (1866–1877); kein Alter"
-;Tod->Familie;HOR_KB008_2-013-02;HOR_KB006_2-019-01;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-019-01 (1865–1875); kein Alter"
 ;Tod->Familie;HOR_KB008_2-015-02;HOR_KB006_2-015-05;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-015-05 (1861–1871); kein Alter"
 ;Tod->Familie;HOR_KB008_2-015-03;HOR_KB006_1-034-09;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_1-034-09 (1856–1866); evtl. = Taufe HOR_KB006_1-047-03"
 ;Tod->Familie;HOR_KB008_2-017-02;HOR_KB006_2-015-05;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-015-05 (1861–1871); evtl. = Taufe HOR_KB007-019-05"

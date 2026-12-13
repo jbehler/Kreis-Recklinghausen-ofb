@@ -34,7 +34,9 @@ P = lambda n: os.path.join(D, n)
 L = lambda f: list(csv.DictReader(open(P(f), encoding="utf-8-sig"), delimiter=";"))
 
 # ------------------------------------------------------------ Hilfen
-GEN = re.compile(r"\s+(?:gen\.?|gt\.?|gnt\.?|genannt|genandt|dicta|dictus|condicta|condictus|cond\.?|alias|vulgo|geb\.?|geborne|geborene|nata)\s+.*$", re.I)
+# „genannt“ auch in allen lateinischen Formen (condicta, condicti, condicto, condictae, dictus …) und „sive“ (oder)
+LAT_GEN = r"(?:con)?dict(?:a|ae|i|o|us|um)?|cond\.?|sive"
+GEN = re.compile(r"\s+(?:gen\.?|gt\.?|gnt\.?|genannt|genandt|" + LAT_GEN + r"|alias|vulgo|geb\.?|geborne|geborene|nata)\s+.*$", re.I)
 def fam(nn):
     """Lautcode des Familiennamens (Teil vor 'genannt/alias/geb.')"""
     t = GEN.sub("", sauber(nn or ""))
@@ -275,7 +277,7 @@ def nn_aehnlich(a, b):
 def namensteile(nn):
     """Lautcodes aller Namensteile: 'Bramsel gt. Nierhoff' -> {Bramsel, Nierhoff}; ähnliche Schreibungen über 4-stelligen Code"""
     t = re.sub(r"\(.*?\)", " ", sauber(nn or ""))
-    teile = re.split(r"\s+(?:gen\.?|gt\.?|gnt\.?|genannt|geb\.?|geborene|geborne|verw\.?|alias|vulgo)\s+", t, flags=re.I)
+    teile = re.split(r"\s+(?:gen\.?|gt\.?|gnt\.?|genannt|geb\.?|geborene|geborne|verw\.?|alias|vulgo|" + LAT_GEN + r")\s+", t, flags=re.I)
     return {koelner_phonetik(stamm(x))[:4] for x in teile if stamm(x)} - {""}
 def geburtsname(nn):
     mg = re.search(r"\b(?:geb\.?|geborene|geborne|geb)\s+(.+)$", nn or "", re.I)
