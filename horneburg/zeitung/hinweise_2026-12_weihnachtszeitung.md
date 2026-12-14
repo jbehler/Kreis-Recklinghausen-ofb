@@ -1,0 +1,33 @@
+# Hinweise aus der Weihnachtszeitung (Dezember 2026)
+
+Beim Zusammenstellen der privaten Weihnachtszeitung („Horneburger Weihnachtsbote 2026“) aus `zeitungsfunde.jsonl` aufgefallen. Alles hier ist **Vorschlag für Jörg**; Lesungen und Verknüpfungen sind nicht geändert. Eingetragen sind nur die fünf von Jörg bestätigten WikiTree-IDs in `horneburg/wikitree_ids_manuell.csv` (Kindermann-25, Stiene-4, Schulte-1849, Berens-322, Wieland-635). Sie wirken beim nächsten Lauf von `ofb_link.py`.
+
+## 1. Lesung „Steine“ → vermutlich Stiene
+- [[HOR_KB008_2-056-10]] Tod 2.9.1901, Pfarrer in Horneburg, gelesen „Franz Steine“. Bild: https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=56
+- Zeitungsfund A048–A051 (Glocke 5.9.1901 u. a.): „Franz Stiene, Pfarrer zu Horneburg … geboren 1839 zu Warendorf“.
+- Passend dazu STA_S_1895-129 „Theresia Stiene geb. Leder“ (im Kirchenbuch-Bemerkungsfeld als Mutter „Theresia Reder“ vermutet).
+- Bitte am Bild prüfen, ob „Stiene“ zu lesen ist. Erst danach in `sterbefaelle.csv` ändern.
+
+## 2. Verlobung Maria Tigges × Heinrich Elfert (Weihnachten 1907): welcher Heinrich?
+- Zeitung A058 (Glocke 27.12.1907) Verlobung, A063/A064 (Glocke 19.5.1910) Tod der Ehefrau „nach kaum zweijähriger Ehe“ bei einem Besuch im Elternhaus.
+- Aufgebot [[HOR_KB009_1-011-03]] „Heinrich Elfert?“ × Maria Tigges, 1908, „entlassen nach Beckum?“, Tod [[HOR_KB009_2-024-06]].
+- Ein Heinrich Gottfried Elfert hat ein eigenes Aufgebot 27.4.1909 mit Auguste Michels [[HOR_KB009_1-012-04]]. Das WikiTree-Profil Elfert-24 gehört zu dieser Ehe. Elfert-24 also **nicht** für die Tigges-Ehe verwenden.
+- Im OFB gibt es mehrere Heinrich Elfert ohne Zuordnung (Taufe 1880 [[HOR_KB007-034-05]], Ehemann 1908, Ehemann 1909, Ehemann 1920 [[HOR_KB009_1-022-08]]). Zu klären ist, ob der Witwer Tigges 1920 erneut heiratete.
+
+## 3. Pühs/Püks (Frage F3): Zeitungsartikel 1941
+- Zeitungsfund A194 (Tremonia 18.1.1941): Johanna Theresia Schulte, geb. 19.1.1860 in Horneburg, Witwe des Anton Puß (geb. 1.4.1855 in Hopsten, Kr. Tecklenburg, † 27.2.1918 in Horneburg), 7 Kinder, 4 Knaben und 3 Mädchen.
+- OFB: Anton Pühs † 27.2.1918 (Datum stimmt), Ehefrau als „Theresia Schütte“ gelesen. Zwei Familien: Pühs mit 7 Kindern (4 Söhne, 3 Töchter, passt genau) und Püks mit 4 Kindern (1893–1896).
+- Auffällig: Heinrich Püks, getauft 26.12.1894, und Heinrich Pühs, † 13.3.1895, könnten dasselbe Kind sein. Das spräche für eine einzige Familie; dann wäre die Zahl 7 nicht vollständig.
+- In den Horneburger Taufen gibt es im Januar und Februar 1860 keine Theresia Schulte bzw. Schütte (nur zwei Taufen, [[HOR_KB006_1-044-01]] und [[HOR_KB006_1-044-02]]). Sie ist vielleicht anderswo getauft oder trägt einen anderen Namen.
+- Neue Fakten (nicht belegt im Kirchenbuch): Geburtsort Hopsten des Ehemanns, Geburtsdatum der Frau.
+
+## 4. Veraltete PIDs in `personenzuordnungen.csv`
+- Die PIDs in `horneburg/zeitung/personenzuordnungen.csv` stammen aus einem älteren Lauf von `ofb_link.py` und zeigen heute auf andere Personen. Beispiel: I05571 war Wesener † 1852, heute ist es eine Person mit Taufe 1858. Wesener ist jetzt I05401.
+- Vorschlag: Die Datei künftig über Erwähnungen (`S:<Tod-ID>:D`, `H:<Heirat-ID>:B` …) statt über PIDs zuordnen, so wie `wikitree_ids_manuell.csv`.
+
+## 5. Weitere kleine Beobachtungen
+- Goldene Hochzeit 1934 (A151–A158) ist die Ehe Bernard Joseph Schulte × Maria Elisabeth Schülken: kirchlich 29.11.1884 [[HOR_KB008_1-007-03]], standesamtlich 28.11.1884 (Zeitung feiert am 28.). Nicht verwechseln mit Joseph Schulte × Maria Sibilla Elisabeth Elfert, STA_H_1884-025.
+- Silberhochzeit 1934 (A155/A156): Friedrich Karl Berens × Lucia Wieland [[HOR_KB009_1-013-02]], getraut von Pfarrer Kindermann („idem“). Laut Zeitung war Berens langjähriger Chef der Freiwilligen Feuerwehr Horneburg.
+- Koppelkamp 1918 (A083): beide † 31.10.1918 um 9 Uhr nachmittags, beerdigt am 4.11.1918 in Reihe XV Nr. 182/183 [[HOR_KB009_2-057-03]], [[HOR_KB009_2-057-04]]. Die Zuordnung der Ehefrau („geb. Haus?“) zu August bestätigt die Zeitung („Eheleute August und Gertrud Koppelkamp“, 64 und 60 J.).
+- Wesener † 1852 (A004): Die Zeitung nennt „Nachmittags 2½ Uhr“, das Kirchenbuch „Mittags 1½ Uhr“ [[HOR_KB006_3-025-08]].
+- Elisabeth Ohrendorf, 80 Jahre 1930 (A128) = Taufe Licetta Henrietta Möller 15.7.1850 [[HOR_KB006_1-026-02]] (mittel). Die Heirat Ohrendorf ist im OFB nicht gefunden.
