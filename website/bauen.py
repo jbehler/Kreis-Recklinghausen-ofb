@@ -161,7 +161,7 @@ def ereignisse():
     for z in lies(HOR / "heiraten.csv"):
         erg["Horneburg"].append(("Heiraten", z["Datum_ISO"], [z["Br_NN"], z["Braut_NN"]]))
     for z in lies(HOR / "sterbefaelle.csv"):
-        erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod"] or z["Datum_Begraebnis"], [z["NN"]]))
+        erg["Horneburg"].append(("Sterbefälle", sterbedatum(z), [z["NN"]]))
     # Standesamt: nur Einträge, die keinem Kirchenbucheintrag zugeordnet sind (keine Doppelzählung)
     gleich = set()
     nein = {(z["Quelle"], z["Ziel"]) for z in lies(HOR / "verknuepfungen_manuell.csv") if z["Entscheidung"] in ("N", "VERBOTEN")}
@@ -176,7 +176,7 @@ def ereignisse():
     for z in lies(HOR / "standesamt_sterbefaelle.csv"):
         if z["ID"] not in gleich:
             erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod_ISO"], [z["NN"]]))
-    # Datteln, Waltrop und Ahsen: Taufen (und vorhandene Heiraten)
+    # Kirchenbücher von Datteln, Waltrop und Ahsen
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
                       ("Ahsen", AHS / "taufen_ahsen.csv")):
         if pfad.exists():
@@ -186,7 +186,18 @@ def ereignisse():
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Heiraten", z["Datum_ISO"], [z["Br_NN"], z["Braut_NN"]]))
+    for z in waltroper_sterbefaelle():
+        erg["Waltrop"].append(("Sterbefälle", sterbedatum(z), [z["NN"]]))
     return erg
+
+
+def waltroper_sterbefaelle():
+    pfad = WAL / "sterbefaelle_waltrop.csv"
+    return lies(pfad) if pfad.exists() else []
+
+
+def sterbedatum(z):
+    return z["Datum_Tod"] or z["Datum_Begraebnis"]
 
 
 def taufen_je_ort():
@@ -768,6 +779,8 @@ def ds_quellen(ziel):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(z["Datum_ISO"]))
+    for z in waltroper_sterbefaelle():
+        eintr[("Waltrop", z["Signatur"])].append(jahr(sterbedatum(z)))
     sta = {"Sterbefälle": [jahr(z["Datum_Tod_ISO"]) for z in lies(HOR / "standesamt_sterbefaelle.csv")],
            "Heiraten": [jahr(z["Datum_ISO"]) for z in lies(HOR / "standesamt_heiraten.csv")]}
     ordner = {"Horneburg": HOR, "Datteln": DAT, "Waltrop": WAL, "Ahsen": AHS}
