@@ -1,0 +1,69 @@
+{
+ "titel": "Beispiel: Gegenlesung Horneburg gegen P 7",
+ "kennung": "beispiel",
+ "hinweis": "P 7 ist für 1779–1793 eine Abschrift von Pastor P. R. Stein (1794), keine unabhängige Lesung.\nÜbernehmen: die Lesung aus P 7 kommt in die Daten. Beibehalten: die bisherige Lesung bleibt. Eigene Lesung: Ihr Text gilt.",
+ "lizenz": "Beispiel ohne Bilder. Bei echten Seiten: Lizenz jeder Bildquelle nennen (siehe STANDARD.md).",
+ "pakete": [
+  {
+   "paket": "1",
+   "titel": "Taufen 1779–1781",
+   "quelle": "KB003 Bild 5–7 / P 7 Nr. 872 Bild 7–8",
+   "eintraege": [
+    {
+     "id": "HOR_KB003-005-01",
+     "k": "005-01",
+     "bilder": [
+      {
+       "quelle": "Matricula KB003 Bild 5",
+       "link": "https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=5",
+       "linktext": "Original bei Matricula",
+       "farbe": "a"
+      },
+      {
+       "quelle": "LAV NRW OWL, P 7 Nr. 872 Bild 7",
+       "link": "https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP7%2F~008%2F00872%2Fmets.xml&tx_dlf[page]=7",
+       "linktext": "im DFG-Viewer",
+       "farbe": "b"
+      }
+     ],
+     "felder": [
+      {
+       "feld": "Datum_Quelle/Datum_ISO",
+       "werte": [
+        {
+         "quelle": "bisher (Matricula)",
+         "text": "Anno 1779 ab? Januarij (26?)",
+         "farbe": "a"
+        },
+        {
+         "quelle": "P 7",
+         "text": "26. Jany",
+         "farbe": "b"
+        }
+       ],
+       "ergebnis": "bestätigt",
+       "hinweis": "Tag 26 auch in P7, Vorschlag Datum 1779-01-26 ohne ?"
+      },
+      {
+       "feld": "Mutter_Nachname",
+       "werte": [
+        {
+         "quelle": "bisher (Matricula)",
+         "text": "Lebbel?",
+         "farbe": "a"
+        },
+        {
+         "quelle": "P 7",
+         "text": "Sebbel",
+         "farbe": "b"
+        }
+       ],
+       "ergebnis": "abweichend",
+       "hinweis": "P7 schreibt deutlich Sebbel, im Original wohl ebenfalls langes S"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
