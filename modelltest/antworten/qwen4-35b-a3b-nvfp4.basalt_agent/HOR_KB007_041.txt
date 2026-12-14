@@ -1,0 +1,59 @@
+[Open WebUI, Modell „OFB Lesetest“ (Basis Qwen4-35B-A3B-NVFP4.basalt), Werkzeug Matricula-Testbilder, 14.12.2026.
+ Antwort unverändert aus dem Chat kopiert. Nur Bedienelemente der Oberfläche um den CSV-Block
+ („csv / Einklappen / Speichern Kopieren“ und Zeilennummern 1–8) entfernt und durch ```csv ersetzt.]
+
+Untersucht bild_ausschnitt
+Ich habe die Übersicht: Es ist eine deutsche Tabelle „Geborne und Getaufte" aus 1884 und 1885, links Nr. 12 (1884), dann 1885 Nr. 1–6. Jetzt lese ich die Seiten in Streifen.
+Untersucht 6 bild_ausschnitt
+Die Hauptstreifen sind gelesen. Einiges ist unklar – ich hole vergrößerte Ausschnitte der schwierigen Stellen.
+Untersucht 9 bild_ausschnitt
+Noch zwei Detailausschnitte zu den Vaterangaben (Nr. 3) und den Paten (Nr. 5/6).
+Untersucht 2 bild_ausschnitt
+Noch ein letzter Ausschnitt für die Vaterzeile und den Wohnort von Nr. 12.
+Untersucht 3 bild_ausschnitt
+TEIL 1 – Wortgetreue Lesung
+Seitenkopf (beide Seiten): links „39 / Geborne und Getaufte", rechts „im Jahre 1884 und 1885." / „39". Über der Doppelseite von Hand: „1884 und 1885". Es folgt eine Tabelle mit den Spalten: Nr. – Tauf-Name des Kindes – Tag und Stunde der Geburt in Buchstaben und Ziffern – Ob es ehelich oder unehelich – Vor- und Zunamen des Vaters auch Stand desselben | Vor- und Zunamen der Mutter – Wohnort der Eltern – Tag der Taufe und Name des Pfarrers, der es getauft – Namen der Taufpathen.
+Linke Seite
+Nr. 12 – Evarhard / „gest. 23. October 1885." / „den 13. decim? / gefuten? December / abels? 10 1/2" / Zeichen in der Spalte ehelich–unehelich (Krzel, nicht eindeutig) / „Fritz / Spörkel? / Krü?liger?" (Stand, ganz unleserlich, beginnt wie „Kr…") || „Helene / Göddeken" / „Horneburg?" (sehr kursive, unsichere Schreibung) / „den 18 Decembrs." / Pathen: „Everhard Winkelmann?" / „Ely Strank"
+Nr. 1 – Anna Josephine / „den (4) / Neunten? Januar / Moy 7 1/2" / Zeichen Spalte ehelich / „Wilhelm / Jas pers / Langemunn?" || „Christiane / Jansen" / – / „9 Januar" / Pathen: „Johann Jas pers / Anna Rösner?"
+Nr. 2 – Carl / „den (17) / sibon? / abends? 8 1/2 / Januar" / Zeichen Spalte ehelich / „Hermann / Pennekamp / Bargmann?" || „Therese / Junker" / – / „20 Januar" / Pathen: „Carl Müschenborn? / Josefine Pennekamp? / geb. Haas?" (Zeile „yg Haas" unter den Pathen)
+Nr. 3 – Gertrud Bernar? Dine / „gest. 7. Juni 1895." (Jahreszahl wie 1895 geschrieben, ev. 1885) / „den (13) / drüßen? / geboten? März / Moy 8 1/2" / Zeichen Spalte ehelich / „August / Kop?" (Nachname und Stand unleserlich, beginnt wie „Kop…") || „Gertrud / Hans? / ys Weinholt?" / – / „15 März" / Pathen: „Wilh. Zimmermann? / Bernd? Schneider / geb. Haas?"
+Nr. 4 – Hermine Johanna / „den vier und ?. / (17) Donnerstag? / Mai 3 Uhr" / Zeichen Spalte ehelich / „Theodor / Schulte / Strathmann?" (dritter Teil sehr unsicher) || „Bernardin? / von der Weide?" / – / „23 Mai" / Pathen: „Heinrich von der Weide / Johanna Schulte"
+Nr. 5 – Maria / „gest. 4. August 1885." / „(3) / dritten / August / Moy 3 Uhr" / Zeichen Spalte ehelich / „Theodor / Delmann? / ys? / Schönebeck / ?y? Legener?" (letzte Zeile unleserlich) || „Elizabeth / Sieger" / – / „3 August" / Pathen: „Theodor Hardewig?"
+Nr. 6 – Wilhelm Adolph / „gest. 15. October 1885." / „(6) / sechsten / August / Des? 4 Uhr" / Zeichen Spalte ehelich / „Wilh. / Beste / Dorfendorn?" (zweite Zeile unsicher) || „Eli? / Berning" / – / „9 August" / Pathen: „Adolph Beste / Gertrud Bestelmann?"
+Rechte Seite (Wohnort der Eltern: bei Nr. 1–6 durchgehende Striche „—", d. h. nicht angegeben)
+Nr. 12: Mutter „Helene Göddeken", Wohnort wie links, Taufe „den 18 Decembrs." (= 18.12.1884), Pathen „Everhard Winkelmann?, Ely Strank".
+Nr. 1: Mutter „Christiane Jansen", Taufe „9 Januar", Pathen „Johann Jas pers, Anna Rösner?"
+Nr. 2: Mutter „Therese Junker", Taufe „20 Januar", Pathen „Carl Müschenborn?, Josefine Pennekamp?, geb. Haas?"
+Nr. 3: Mutter „Gertrud Hans? ys Weinholt?", Taufe „15 März", Pathen „Wilh. Zimmermann?, Bernd? Schneider, geb. Haas?"
+Nr. 4: Mutter „Bernardin? von der Weide?", Taufe „23 Mai", Pathen „Heinrich von der Weide, Johanna Schulte". Darunter in der Taufdatum-Spalte von Hand: „Vikar Horneburg / 14. Juni 1885" (Nachtrag unter dem Eintrag, zugehörigkeit unklar).
+Nr. 5: Mutter „Elizabeth Sieger", Taufe „3 August", Pathen „Theodor Hardewig?"
+Nr. 6: Mutter „Eli? Berning", Taufe „9 August", Pathen „Adolph Beste, Gertrud Bestelmann?"
+TEIL 2 – Tabelle
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+12;links;den 18 Decembrs 1884;1884-12-18;Evarhard;m;Fritz;Spörkel?;Horneburg?;Helene;Göddeken;Everhard Winkelmann?;Ely Strank; ;;Spörkel, Wohnort, Winkelmann; Stand des Vaters unleserlich, geb. 13.12. "10 1/2 abends?", Randvermerk gest. 23.10.1885, Zeichen Spalte ehelich/unehelich
+1;links;9 Januar 1885;1885-01-09;Anna Josephine;w;Wilhelm;Langemunn?;;Christiane;Jansen;Johann Jas pers;Anna Rösner?; ;;Nachname des Vaters, Rösner, Tagesangabe der Geburt (4. Januar, "Moy 7 1/2");Zeichen Spalte ehelich/unehelich
+2;links;20 Januar 1885;1885-01-20;Carl;m;Hermann;Pennekamp;;Therese;Junker;Carl Müschenborn?;Josefine Pennekamp?;geb. Haas?;Müschenborn, Bargmann, Haas;Stand des Vaters "Bargmann?", geb. 17.1. "abends 8 1/2", "geb. Haas" als dritte Zeile unter den Pathen
+3;links;15 März 1885;1885-03-15;Gertrud Bernar? Dine;w;August;?;;;Gertrud;Hans? ys Weinholt?;Wilh. Zimmermann?;Bernd Schneider?;geb. Haas?;Nachname/Stand des Vaters (beginnt "Kop..."), Weinholt, Zimmermann, Jahreszahl gestorben;geb. 13.3. "Moy 8 1/2", Randvermerk gest. 7.6.1895?, "geb. Haas" unter den Pathen
+4;links;23 Mai 1885;1885-05-23;Hermine Johanna;w;Theodor;Schulte;;;Bernardin?;von der Weide?;Heinrich von der Weide;Johanna Schulte; ;;Strathmann?, Bernardin?, "Donnerstag", Tag der Geburt ("vier und ?");Zusatz unter dem Nachnamen "Strathmann?", geb. "vier und ? (17) Donnerstag? Mai, 3 Uhr"
+5;links;3 August 1885;1885-08-03;Maria;w;Theodor;Delmann?;;Elizabeth;Sieger;Theodor Hardewig?;;;Delmann, Hardewig, Zusatzzeile des Vaters;geb. 3.8. "Moy 3 Uhr", Zusatz "Schönebeck" und unleserliche Zeile beim Vater, Randvermerk gest. 4.8.1885
+6;links;9 August 1885;1885-08-09;Wilhelm Adolph;m;Wilhelm;Beste?;;Eli?;Berning;Adolph Beste;Gertrud Bestelmann?;;;Beste, Bestelmann, Dorfendorn, Tagesstunde;Zusatz "Dorfendorn?" beim Vater, geb. 6.8. "4 Uhr"
+```
+Sonstiges
+
+* Seitenkopf/Überschrift: links „39, Geborne und Getaufte", rechts „im Jahre 1884 und 1885. / 39"; oben von Hand „1884 und 1885". Jahresangaben für die Einträge.
+* Nachtrag rechte Seite, unter Nr. 4: „Vikar Horneburg / 14. Juni 1885" – handschriftlicher Zusatz, zugehörigkeit unklar.
+* Randvermerke am rechten Blattrand (bei Nr. 4): „93/10?" / „Joseph Liening?" / „sind?" – größtenteils unleserlich, kein Taufeintrag.
+* Nr. 12 ist die Fortsetzung eines Eintrags von der vorigen Seite (Jahr 1884 aus dem Seitenkopf).
+
+Anzahl der Taufen: 7 (Nr. 12 aus 1884, dann Nr. 1–6 aus 1885).
+Die fünf unsichersten Stellen:
+
+1. Stand des Vaters bei Nr. 12 („Krü?liger?") – die Wortgestalt ist im Kurrent nicht als Wort aufzulösen.
+2. Nachname/Stand des Vaters bei Nr. 3 (nur „Kop…" lesbar) – Tinte very verschrieben, Buchstaben verlaufen.
+3. Randvermerk rechts („93/10, Joseph Liening, sind?") – am Blattrand nur angedeutete Schrift.
+4. Nachname des Vaters bei Nr. 1 („Langemunn?") – die Schleifen der Doppelkonsonanten sind nicht sicher unterscheidbar (Lagemann/Langewinn u. ä.).
+5. Zusatzzeile des Vaters bei Nr. 5 („?y? Legener?") – die erste Buchstabe-gruppe ist unleserlich.
+
+Anzahl der angeforderten Ausschnitte: 19 (1 Übersicht, 6 Hauptstreifen, 12 Detail- und Kontrollausschnitte).
