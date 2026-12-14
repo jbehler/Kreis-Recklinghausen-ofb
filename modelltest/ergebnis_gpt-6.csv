@@ -3,7 +3,7 @@ HOR_KB001_1_004;HOR_KB001_1-004-01;1;Datum_ISO;1651-03-25;1651-03-25;1.00;gleich
 HOR_KB001_1_004;HOR_KB001_1-004-01;1;Kind_Vorname;Mechtildis;Mechtildis?;1.00;gleich;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-01;1;Geschlecht;w;w;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-01;1;Vater_Vorname;Vincent;Vincenten;0.95;ähnlich;;
-HOR_KB001_1_004;HOR_KB001_1-004-01;1;Vater_Nachname;Schmidt?;Schmit?;0.92;ref_uns;ja;
+HOR_KB001_1_004;HOR_KB001_1-004-01;1;Vater_Nachname;Schenck;Schmit?;0.46;falsch;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-01;1;Paten;"Albert Heidtfeldt; Mechtildis Westkamp";"Albert Huitsfelt?; Mechtildis? Wolskamp?";0.87;ref_uns;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-02;2;Datum_ISO;1651-04-10;1651-04-10;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-02;2;Kind_Vorname;Hans Melchior;Hans Malchior;0.92;ähnlich;;
@@ -22,12 +22,12 @@ HOR_KB001_1_004;HOR_KB001_1-004-04;4;Kind_Vorname;Wilhelmus;Wilhelmus;1.00;gleic
 HOR_KB001_1_004;HOR_KB001_1-004-04;4;Geschlecht;m;m;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-04;4;Vater_Vorname;Melchior;Malchioren;0.88;ähnlich;;
 HOR_KB001_1_004;HOR_KB001_1-004-04;4;Vater_Nachname;Stuckele?;Stanghuls?;0.50;ref_uns;ja;
-HOR_KB001_1_004;HOR_KB001_1-004-04;4;Paten;"Wilhelmus Schmidt; Elisabeth Schmidt";"Wilhelmus Schuyt?; Elisabeth Schmit?";0.91;ähnlich;ja;
+HOR_KB001_1_004;HOR_KB001_1-004-04;4;Paten;"Wilhelmus Rheidt; Elisabeth Schenck";"Wilhelmus Schuyt?; Elisabeth Schmit?";0.77;falsch;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-05;5;Datum_ISO;1651-09-03;1651-09-03;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-05;5;Kind_Vorname;Gertrudis;Bertrudis?;0.89;ähnlich;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-05;5;Geschlecht;w;w;1.00;gleich;;
 HOR_KB001_1_004;HOR_KB001_1-004-05;5;Vater_Vorname;Joannes;Hermen;0.20;falsch;;ja
-HOR_KB001_1_004;HOR_KB001_1-004-05;5;Vater_Nachname;Sontag?;Sontags;0.95;ref_uns;;
+HOR_KB001_1_004;HOR_KB001_1-004-05;5;Vater_Nachname;Sontag;Sontags;0.95;ähnlich;;
 HOR_KB001_1_004;HOR_KB001_1-004-05;5;Paten;"Hannes? Klos zur Henrichenburg?; Gertrudis Silberfanger?";"Henrich Clos?; Barda? Eilersagers?";0.33;ref_uns;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-06;6;Datum_ISO;1651-11-26;1651-11-26;1.00;gleich;ja;
 HOR_KB001_1_004;HOR_KB001_1-004-06;6;Kind_Vorname;Maria Margaretha;Maria Margaretha;1.00;gleich;;
