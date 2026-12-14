@@ -2,11 +2,11 @@
 
 Beim Zusammenstellen der privaten Weihnachtszeitung („Horneburger Weihnachtsbote 2026“) aus `zeitungsfunde.jsonl` aufgefallen. Alles hier ist **Vorschlag für Jörg**; Lesungen und Verknüpfungen sind nicht geändert. Eingetragen sind nur die fünf von Jörg bestätigten WikiTree-IDs in `horneburg/wikitree_ids_manuell.csv` (Kindermann-25, Stiene-4, Schulte-1849, Berens-322, Wieland-635). Sie wirken beim nächsten Lauf von `ofb_link.py`.
 
-## 1. Lesung „Steine“ → vermutlich Stiene
+## 1. Lesung „Steine“ → Stiene (erledigt, von Jörg bestätigt 12/2026)
 - [[HOR_KB008_2-056-10]] Tod 2.9.1901, Pfarrer in Horneburg, gelesen „Franz Steine“. Bild: https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=56
 - Zeitungsfund A048–A051 (Glocke 5.9.1901 u. a.): „Franz Stiene, Pfarrer zu Horneburg … geboren 1839 zu Warendorf“.
 - Passend dazu STA_S_1895-129 „Theresia Stiene geb. Leder“ (im Kirchenbuch-Bemerkungsfeld als Mutter „Theresia Reder“ vermutet).
-- Bitte am Bild prüfen, ob „Stiene“ zu lesen ist. Erst danach in `sterbefaelle.csv` ändern.
+- Jörg bestätigt „Stiene“ (12/2026), in `sterbefaelle.csv` und der Rohdatei korrigiert. Offen: Eintrag der Mutter [[HOR_KB008_2-050-11]] („Theresia Reder“, „Pfarrer Steine“) am Bild prüfen, vermutlich ebenfalls Stiene, geb. Leder (STA_S_1895-129). Bild: https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=50
 
 ## 2. Verlobung Maria Tigges × Heinrich Elfert (Weihnachten 1907): welcher Heinrich?
 - Zeitung A058 (Glocke 27.12.1907) Verlobung, A063/A064 (Glocke 19.5.1910) Tod der Ehefrau „nach kaum zweijähriger Ehe“ bei einem Besuch im Elternhaus.
