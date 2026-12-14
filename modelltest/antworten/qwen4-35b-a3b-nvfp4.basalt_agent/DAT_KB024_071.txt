@@ -1,0 +1,44 @@
+[Open WebUI, Modell „OFB Lesetest“ (Basis Qwen4-35B-A3B-NVFP4.basalt), Werkzeug Matricula-Testbilder, 14.12.2026.
+ Antwort unverändert aus dem Chat kopiert (ohne die Anzeige der Werkzeugaufrufe). Nur Bedienelemente der
+ Oberfläche um den CSV-Block („csv / Einklappen / Speichern Kopieren / 99“, Zeilennummern 1–11, „›“)
+ entfernt und durch ```csv ersetzt. Das chinesische Zeichen in „Sö捧?ten?“ stammt vom Modell.]
+
+Ich habe das Bild in mehreren vergrößernden Schritten gelesen. Die Kopfzeile der Doppelseite zeigt die Spaltenüberschriften der Tabelle („Geborne und Getaufte im Jahre 1861“), links Nummern, Taufname, „Tag und Stunde der Geburt … Buchstaben und Ziffern“, „ehelich oder unehelich“, „Vor- und Zunahme des Vaters, auch Stand desselben“; rechts „Vor- und Zunahmen der Mutter“, „Wohnort der Eltern“, „Tag der Taufe und Namen des Pfarrers der es getaufet“, „Namen der Tauspathen“.
+TEIL 1 – Wortgetreue Lesung
+
+1. links, 1. Januar 1861 — „1. / Florenz.? / obit 13. August 1861. / Wurthen? / 4/ Jann / Mittags 6 1/2 Uhr? / ehelich / Heinrich Phlipps / Tagelöhner. / Helena Helman? / Plostern? / 6 Uhr „ „ / König Pfarrer / Florenz Möller / Anna Maria Luthe?.“
+2. links, 2. — „2. / Carl / Sö捧?ten? / 3/ „ / Abends 6 Uhr / ehelich / Wilhelm Stromberg / Müller. / Francisca? / Datteln / 7 Uhr „ „ / Carl Stromberg / Bernardina? Imenkamp?.“
+3. links, 3. — „3. / Philipp / gebo. 31. Mai 1861 / Mouinten? / 9/ „ „ / Morgends 6 Uhr / ehelich / Heinrich Schlatedhölter? / Tagelöhner. / Maria Anna / Clostern / 10 Uhr „ „ „ / Philipp Heemann? / Bernardina Schlatedhölter?.“
+4. links, 4. — „4. / Gertrad / Gosfeßen? / 10/ „ „ / Morgends 11 Uhr / ehelich / Wilhelm Neuhaus? / Ofmied?? / Elisabeth / Metkinghousen? / 12 Uhr „ „ / Gertrud Hoffmann / Carl Cällenberg?.“
+5. links, 5. — „5. / Ernst / Gosfeßen? / 10/ / Mittags 12 Uhr / unehelich / Johann Philipp Harmsen? / Tagelöhner. / Lisette Hövener / Metkinghousen / 12 Uhr „ „ / Ernst Hövener / Josephine Pöhler?. — Randvermerk: „Der subsequenter matrimonirte in Datteln? den 20. Aprilis 1861 legitimatus. / in der Wühlmann??“
+6. links, 6. — „6. / Peter / gebo. 11. August 1861. / Gosfeßen? / 10/ „ „ / ehelich / Johann Möcklinghoff / Schmidte? / Theresia Nirmann? / Datteln / 13 Uhr „ „ / Peter Kathaar? / Cathar. Möcklinghoff.“
+7. links, 7. — „7. / Heinrich / gebo. 2. August 18?? / Fünf?gosfeßen? / 15/ „ „ / ehelich / Hermann Neuhaus / Tagelöhner. / Elisabeth / Prapen? / 17 Uhr „ „ / Heinrich Linnemann / Maria Neuhaus?.“
+8. links, 8. — „8. / Elisabeth Josephine / Aufgosfeßen? / 18/ „ „ / Morgends 4 Uhr / ehelich / Heinrich Kessen? / Linem?? / Francisca / Pelkum / 20 Uhr „ „ / gebo. Josephina Lettmann?? / Johann Theod. Rensmann?.“
+9. links, 9. — „9. / Marien Antonette? / 18 Uhr aufgosfeßen? / Morgends 8 Uhr / ehelich / Hermann Peveling gut / Oberhog? Lokam?? / Anna Maria / Nahrop? / 20 Uhr „ „ „ / Antonette Eickhoff gebo. Schlite? / Heinrich Reinckholt?.“
+10. links, Februar — „Februar / 10 / Festen? / 1/ „ „ / ehelich / Heinrich Baukman? / Lohnknecht?? / Elisabeth Schulte / von Ahsten / 3 Uhr „ „ „ / Carolina Lensmann? Pffru? / Wilhelm Totam?.“
+
+Sonstiges: Kopf der Doppelseite „Geborne und Getaufte im Jahre 1861“ (Seitenzahlen 123. / 124.); roter Strich unter Nr. 5; lateinischer Randvermerk bei Nr. 5 (s. o.); keine Toteneinträge oder Nottaufen.
+TEIL 2 – Tabelle
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+1;links;4/ Jann. Mittags 6 1/2 Uhr;1861-01-04;Florenz.?;?;Heinrich;Phlipps;Wurthen?;Helena Helman?;Plostern?;Florenz Möller;Anna Maria Luthe?;;Kind u. Mutterzeilen;geb. 13.8.1861, obit 13.8.1861. Paten ohne Wohnort. „König Pfarrer“ unter Tag der Taufe (ev. Taufender).
+2;links;3/ ... Abends 6 Uhr;1861-01-03;Carl;m;Wilhelm;Stromberg;Datteln;Francisca?;Datteln;Carl Stromberg;Bernardina? Imenkamp?;;;Ort „Sö捧?ten?“ unleserlich;Vater Müller; Kind mit Vornamen des Paten.
+3;links;9/ ... Morgends 6 Uhr;1861-01-09;Philipp;m;Heinrich;Schlatedhölter?;Clostern;Maria Anna;Heimann?;Philipp Heemann?;Bernardina Schlatedhölter?;;;geb. 31.5.1861;Vater Tagelöhner; Ort „Mouinten?“ unleserlich, ev. Clostern.
+4;links;10/ ... Morgends 11 Uhr;1861-01-10;Gertrad;w;Wilhelm;Neuhaus?;Metkinghousen?;Elisabeth;Bolster?;Gertrud Hoffmann;Carl Cällenberg?;;;Vater „Ofmied??“; Ort der Geburt unleserlich („Gosfeßen?“).
+5;links;10/ ... Mittags 12 Uhr;1861-01-10;Ernst;m;Johann Philipp;Harmsen?;Metkinghousen;Lisette Hövener;Metkinghousen;Ernst Hövener;Josephine Pöhler?;;;unehelich;Vater Tagelöhner; Randvermerk: „Der subsequenter matrimonirte in Datteln? den 20. Aprilis 1861 legitimatus. / in der Wühlmann??“
+6;links;10/ ...;1861-01-10;Peter;m;Johann;Möcklinghoff;Datteln;Theresia;Nirmann?;Peter Kathaar?;Cathar. Möcklinghoff;;;geb. 11.8.1861;Vater „Schmidte?“; Mutterzeile in zweiter Zeile.
+7;links;15/ ...;1861-01-15;Heinrich;m;Hermann;Neuhaus;Prapen?;Elisabeth;Linnemann;Heinrich Linnemann;Maria Neuhaus?;;;geb. 2.8.18??;Vater Tagelöhner; „Fünf?gosfeßen?“ unleserlich.
+8;links;18/ ... Morgends 4 Uhr;1861-01-18;Elisabeth Josephine;w;Heinrich;Kessen?;Pelkum;Francisca;Spiekurb??;Johann Theod. Rensmann;;;Patename „gebo. Josephina Lettmann??“; „Aufgosfeßen?“ unleserlich; zweite Mutterzeile unleserlich.
+9;links;18 Uhr aufgosfeßen?, Morgends 8 Uhr;1861-02-18;Marien Antonette?;w;Hermann;Peveling;gut Oberhog? Lokam??;Anna Maria;Nahrop?;Antonette Eickhoff gebo. Schlite?;Heinrich Reinckholt?;;;Vater „gut Oberhog...“; Monatswechsel zwischen Nr. 9 und 10 („Februar“); Ort „Nahrop?“ unsicher.
+10;links;1/ ...;1861-02-01;Anna Maria;w;Heinrich;Baukman?;;Elisabeth Schulte;von Ahsten;Carolina Lensmann? Pffru?;Wilhelm Totam?;;;Vater „Lohnknecht??“; Monat Februar über Nr. 10 gesetzt.
+```
+Anzahl der Taufen: 10 (Nr. 1–10, alle links; rechte Seite enthält zu denselben Einträgen nur Mutter, Ort, Taufeintrag und Paten).
+Die fünf unsichersten Stellen
+
+1. Nr. 8, Mutter/Pate: „Francisca Spiekurb?? … gebo. Josephina Lettmann??“ – die zweite Zeile der Mutter- und Patenspalte ist sehr blass; die Lesung als „Spiekurbau“ bzw. „Lettmann“ ist unsicher.
+2. Nr. 2 und Nr. 4, Ort der Geburt links („Sö捧?ten?“ / „Gosfeßen?“) – der Ortsname der Geburt wird in mehreren Zeilen mit derselben, schwer lesbarigen Abkürzung geschrieben und nicht eindeutig entziffert.
+3. Nr. 10, Paten „Carolina Lensmann? Pffru?“ – der Zusatz „Pffru?“ (vielleicht „Pfr. Frw.“) ist nicht klar.
+4. Nr. 9, Mutterort „Nahrop?“ und Nrn. 3/7, Paten „Heemann?“/„Heimann?“ – die Schreibung H-/N- und der Ortsname schwanken zwischen den Zeilen.
+5. Nr. 5, Randvermerk „in Datteln? … in der Wühlmann??“ – der lateinische Vermerk ist am Buchstabensteg undeutlich.
+
+Anzahl angeforderter Ausschnitte: 21 (1 Übersicht, 10 Streifen, 10 Detailausschnitte).

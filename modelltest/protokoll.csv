@@ -11,3 +11,4 @@ gpt-6;DAT_KB024_071;2026-12-07;3;0;Linke und rechte Hälfte sowie eigene Ausschn
 gpt-6;DAT_KB028_005;2026-12-07;3;0;Linke und rechte Hälfte sowie eigene Ausschnitte, Blindlesung
 qwen4-35b-a3b-nvfp4.basalt_agent;HOR_KB007_041;2026-12-14;2;0;Open WebUI mit Werkzeug Matricula-Testbilder, Modell lädt und schneidet selbst zu, 21 Ausschnitte (Übersicht 1, Streifen 6, Details 14), ctx 65536, Blindlesung
 qwen4-35b-a3b-nvfp4.basalt_agent;DAT_KB028_005;2026-12-14;;0;Open WebUI mit Werkzeug Matricula-Testbilder, 7 Ausschnitte laut Modell (Übersicht 1, Streifen 6), Blindlesung
+qwen4-35b-a3b-nvfp4.basalt_agent;DAT_KB024_071;2026-12-14;;0;Open WebUI mit Werkzeug Matricula-Testbilder, 21 Ausschnitte laut Modell (Übersicht 1, Streifen 10, Details 10), Blindlesung
