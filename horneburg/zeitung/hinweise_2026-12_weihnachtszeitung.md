@@ -34,6 +34,7 @@ Beim Zusammenstellen der privaten Weihnachtszeitung („Horneburger Weihnachtsbo
 - Koppelkamp 1918 (A083): beide † 31.10.1918 um 9 Uhr nachmittags, beerdigt am 4.11.1918 in Reihe XV Nr. 182/183 [[HOR_KB009_2-057-03]], [[HOR_KB009_2-057-04]]. Die Zuordnung der Ehefrau („geb. Haus?“) zu August bestätigt die Zeitung („Eheleute August und Gertrud Koppelkamp“, 64 und 60 J.).
 - Wesener † 1852 (A004): Die Zeitung nennt „Nachmittags 2½ Uhr“, das Kirchenbuch „Mittags 1½ Uhr“ [[HOR_KB006_3-025-08]].
 - Elisabeth Ohrendorf, 80 Jahre 1930 (A128) = Taufe Licetta Henrietta Möller 15.7.1850 [[HOR_KB006_1-026-02]] (mittel). Die Heirat Ohrendorf ist im OFB nicht gefunden.
+  - Sterbeeintrag gesucht 12/2026 (Jörgs Frage), nicht gefunden: Sie lebte am 13.7.1930 noch. Im Horneburger Sterbebuch (bis 1938) und im Standesamt Waltrop kein Ohrendorf. Der Artikel steht in der Dorstener Lokalspalte (Dorstener Altersheim, „den alten Dorstenern“), „Schulstraße 4“ ist daher wohl in Dorsten, nicht in Horneburg (die Auswertung in zeitungsfunde.jsonl nimmt Horneburg an, nicht belegt). Dorsten St. Agatha hat Sterbebücher auf Matricula nur bis 1918 (KB019), das Register KB019_RS reicht nur bis 1879. Das Zeitungsportal (DDB) sperrt automatische Abfragen, Todesanzeige 1930–1933 in der Dorstener Volkszeitung daher nur von Hand suchbar.
 
 ## 6. Schulte'sche Kapelle (A015, Kirmes Henrichenburg 1882): Musikantenfamilie Schulte
 - Die Kirmes 1882 war in Henrichenburg, nur die Kapelle kam aus Horneburg (Jörg 12/2026). Leiter und Mitglieder nennt die Anzeige nicht.
