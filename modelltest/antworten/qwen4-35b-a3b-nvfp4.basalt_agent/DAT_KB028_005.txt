@@ -1,0 +1,65 @@
+[Open WebUI, Modell „OFB Lesetest“ (Basis Qwen4-35B-A3B-NVFP4.basalt), Werkzeug Matricula-Testbilder, 14.12.2026.
+ Antwort unverändert aus dem Chat kopiert (ohne die Anzeige der Werkzeugaufrufe). Nur Bedienelemente der
+ Oberfläche um den CSV-Block („csv / Einklappen / Speichern Kopieren / 99“, Zeilennummern 1–13, „›“)
+ entfernt und durch ```csv ersetzt.]
+
+TEIL 1 – Wortgetreue Lesung
+Doppelseite 5/6 (Blatt „5." links, „6." rechts), Kopf rechts: „im Jahre Eightundsechzig(?) = 1878." – Titelspalten: „Geborne und Getaufte" links, rechts „Vor- und Zunamen der Mutter / Wohnort der Eltern / Tag der Taufe und Name des Pfarrers, der es getauft / Namen der Taufpathen".
+Nr 25, links: „25. Johann Bernard / zwölfften-12.— vier 4 Uhr Morgens / [über Nr 25: „März."] / ehelich / Fleishaupt?, Joseph / Tagelöhner?"
+rechts: „Elisabeth Bornert / Datteln / 16. März / Hansen Pf.? / Bernard Bornert / Johanna Catharina Fleishaupt? oder Weishaupt?"
+Nr 26, links: „26. Franz / zwei und zwanzigsten-22.— elf 11 Uhr Vormittags / ehelich / Billmann, Wilhelm / Tagelöhner?"
+rechts: „Antonette Rötting? / Datteln / 24. — / — / Franz Rötting? / Gerhard Schläter?"
+Nr 27, links: „27. Wilhelmen? / drei und zwanzigsten-23.— fast 6 Uhr Abends / ehelich / Grote Striekfeld?, Wilhelm / Tagelöhner?"
+rechts: „Gertrud Spickerbaum / Datteln / 26. — / — / Stephan Spickerbaum? / Bina Remmelmann?"
+Nr 28, links: „28. Hermann / sieben und zwanzigsten-27.— elf 11 Uhr Abends / ehelich / Lettmann, Wilhelm / [Stand: ?]"
+rechts: „Louise Sophie Mechting? horten? / Mettinghorst? / 31. — / — / Hermann Lettmann / Anna Maria Cörd?"
+Nr 29, links: „29. Elisabeth Bernardine / neun und zwanzigsten-29.— zwei 2 Uhr Nachm?s / ehelich / Schulz, ? Jappe? Wilhelm / Tagelöhner?"
+rechts: „Anna Spilker / Mettinghorst? / 1. April [über Nr 29/30: „April."] / — / Elisabeth Gorda? / Bernard Schulz?"
+Nr 30, links: „30. Johanna Antonia / ein und dreißigsten-31.— / [keine Stunde] / ehelich / Möcklinghoff, Johann / Kaufmann?"
+rechts: „Anna Glomsky? / Datteln / 3. — / — / Josefa? Antonette Dahlhaus / Anna Glomsky?"
+Nr 31, links: „31. Hermann Caspar / Dirkten? Dirkden?-2.— zwölf 12 Uhr Nachm?s? / ehelich / Tiemann, Caspar / Tagelöhner?"
+rechts: „Francisca Hülsmann / Hatrop? / 6. — / — / Hermann Tiemann / Marianne Schumaicher?"
+Randunten links: „Nachgeschickt 2. 10. 9? in Datteln / mit Josphina Koch aus Datteln"
+Nr 32, links: „32. Maria Wilhelmine Antonia / vierden-4.— neun 9 Uhr Morgens / ehelich / Schwager, Max? / Malers?"
+rechts: „Maria Heifeld? / Datteln / 7. — / — / Wilhelmine Heifeld? / Max Schwager."
+Nr 33, links: „33. Johann Heinrich Wilhelm / siebenten-7.— ein 1 Uhr Nachmittags / ehelich / Westhoff Behsa?, Philipp / Tagelöhner?"
+rechts: „Elisabeth Preher? / Klostern? / 9. — / — / Heinrich Göde? sl Manger? / Cpfr.? Anna Westhoff"
+Nr 34, links: „34. Franz / neunten-9.— elf 11 Uhr Abends / ehelich / Heitkamp?, Wilhelm / Tagelöhner?"
+rechts: „Elisabeth Brakhs? / Datteln / 12. — / — / Franz Ostermann? Osterkamp? / Gpf.? Gertrud Luthe?"
+Nr 35, links: „35. Maria Francisca / zehnten-10.— vier 4 Uhr Nachmittags / ehelich / Otto, Heinrich / Tagelöhner"
+rechts: „Francisca Horte / Loosheide? / 14. — / — / Hermann Möller / Francisca Horte"
+Nr 36, links: „36. Heinrich Theodor / elften-11.— drei 3 Uhr Nachmittags / ehelich / Weishaupt, Heinrich / Tagelöhner"
+rechts: „Elisabeth Cornelius / Datteln / 14. — / — / Joseph Weishaupt / Maria Cornelius"
+TEIL 2 – Tabelle
+```csv
+Nr;Seite;Datum_Quelle;Datum_ISO;Kind_Vorname;Geschlecht;Vater_Vorname;Vater_Nachname;Vater_Ort_Hof;Mutter_Vorname;Mutter_Nachname;Pate1;Pate2;Pate3;Unsicher;Bemerkung
+25;links;16. März;1878-03-16;Johann Bernard;m;Joseph;Fleishaupt?;;Elisabeth;Bornert;Bernard Bornert;Johanna Catharina Fleishaupt?;;;geb. 12.3. vier Uhr Morgens;ehelich;Vaterstand Tagelöhner?;Pate2-Zuname ev. Weishaupt;Taufe von Hansen Pf.?
+26;links;24. März;1878-03-24;Franz;m;Wilhelm;Billmann;;Datteln;Antonette;Rötting?;Franz Rötting?;Gerhard Schläter?;;;geb. 22.3. elf Uhr Vormittags;ehelich
+27;links;26. März;1878-03-26;Wilhelmen?;w;Wilhelm;Grote Striekfeld?;;Datteln;Gertrud;Spickerbaum;Stephan Spickerbaum?;Bina Remmelmann;;;geb. 23.3. fast 6 Uhr Abends;ehelich;Kindname ev. Wilhelmine
+28;links;31. März;1878-03-31;Hermann;m;Wilhelm;Lettmann;;;Louise Sophie;Mechting?;Hermann Lettmann;Anna Maria Cörd;;;geb. 27.3. elf Uhr Abends;ehelich;Wohnort Mettinghorst?
+29;links;1. April;1878-04-01;Elisabeth Bernardine;w;? Jappe? Wilhelm;Schulz;;Mettinghorst?;Anna;Spilker;Elisabeth Gorda?;Bernard Schulz;;;geb. 29.3. zwei Uhr Nachm?s;ehelich;Vaterzu- und Vorname unleserlich
+30;links;3. April;1878-04-03;Johanna Antonia;w;Johann;Möcklinghoff;;Datteln;Anna;Glomsky?;Josefa? Antonette Dahlhaus;Anna Glomsky?;;;geb. 31.3, keine Stunde;ehelich;Vaterstand unleserlich, ev. Kaufmann
+31;links;6. April;1878-04-06;Hermann Caspar;m;Caspar;Tiemann;;Hatrop?;Francisca;Hülsmann;Hermann Tiemann;Marianne Schumaicher?;;;geb. 2. April?, zwölf Uhr Nachm?s?;ehelich;Randvermerk: Nachgeschickt 2.10.9? in Datteln mit Josphina Koch aus Datteln
+32;links;7. April;1878-04-07;Maria Wilhelmine Antonia;w;Max?;Schwager;;Datteln;Maria;Heifeld?;Wilhelmine Heifeld?;Max Schwager;;;geb. 4.4. neun Uhr Morgens;ehelich;Vaterstand unleserlich, ev. Malers
+33;links;9. April;1878-04-09;Johann Heinrich Wilhelm;m;Philipp;Westhoff Behsa?;;Klostern?;Elisabeth;Preher?;Heinrich Göde? sl Manger?;Cpfr.? Anna Westhoff;;;geb. 7.4. ein Uhr Nachmittags;ehelich;Wohnort und Paten 1 unleserlich
+34;links;12. April;1878-04-12;Franz;m;Wilhelm;Heitkamp?;;Datteln;Elisabeth;Brakhs?;Franz Ostermann?;Gertrud Luthe;;;geb. 9.4. elf Uhr Abends;ehelich;Pate1-Zuname ev. Osterkamp
+35;links;14. April;1878-04-14;Maria Francisca;w;Heinrich;Otto;;Loosheide?;Francisca;Horte;Hermann Möller;Francisca Horte;;;geb. 10.4. vier Uhr Nachmittags;ehelich;ehelich;Wohnort ev. Loohude/Loosheide
+36;links;14. April;1878-04-14;Heinrich Theodor;m;Heinrich;Weishaupt;;Datteln;Elisabeth;Cornelius;Joseph Weishaupt;Maria Cornelius;;;geb. 11.4. drei Uhr Nachmittags;ehelich
+```
+Sonstiges
+
+* Seitenkopf rechts: „im Jahre … = 1878." (Jahresangabe der Doppelseite).
+* Vormonatsangaben: „März" über Nr 25, „April" zwischen Nr 30 und 31 (Geburtsdatum-Kolumne links).
+* Randvermerk bei Nr 31: „Nachgeschickt 2. 10. 9? in Datteln / mit Josphina Koch aus Datteln" (Nachtrag, kein Taufeintrag).
+* In der Spalte „Tag der Taufe und Name des Pfarrers" ist nur bei Nr 25 ein Pfarrernamen angedeutet („Hansen Pf.?"), sonst Striche.
+
+Anzahl der Taufen: 12 (Nr 25–36, alle auf beiden Seiten).
+Die fünf unsichersten Stellen:
+
+1. Nr 31, Geburtstag: Das Wort vor „-2.—" liest sich wie „Dirkten?"/„Dirkden?" – Monatswechsel März/April macht „2. April" wahrscheinlich, aber nicht sicher lesbar.
+2. Nr 25/28/29, Ortsname: „Mettinghorst?"/„Mechting? horten" in Mutter-/Wohnortspalte – Kurrent mit eingeschriebenem „horten"-Zusatz, Ortsname nicht eindeutig.
+3. Nr 33, Pate 1: „Heinrich Göde? sl Manger?" – zwei Namen bzw. Zusätze kaum trennbar.
+4. Nr 25, Zuname des Vaters und von Patin 2: „Fleishaupt?" links, rechts „Weishaupt?" – F-/W- in Kurrent verwechselbar, gleiche Familie?
+5. Nr 27, Kindname: „Wilhelmen?" – Endung auf -n ev. Verkürzung von „Wilhelmine", nicht entscheidbar.
+
+Angeforderte Ausschnitte: 7 (1 Übersicht, 3 Streifen linke Seite, 3 Streifen rechte Seite).

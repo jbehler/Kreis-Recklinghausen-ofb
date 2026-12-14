@@ -62,3 +62,111 @@ HOR_KB007_041;HOR_KB007-041-18;6;Vater_Ort_Hof;Horneburg;;0.00;fehlt;;
 HOR_KB007_041;HOR_KB007-041-18;6;Mutter_Vorname;Elis.;Eli?;0.86;ähnlich;ja;
 HOR_KB007_041;HOR_KB007-041-18;6;Mutter_Nachname;Berning;Berning;1.00;gleich;;
 HOR_KB007_041;HOR_KB007-041-18;6;Paten;"Adolph Beste; Gertrud Besselmann?";"Adolph Beste; Gertrud Bestelmann?";0.97;ref_uns;ja;
+DAT_KB028_005;DAT_KB028-005-01;25;Datum_ISO;1878-03-16;1878-03-16;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-01;25;Kind_Vorname;Johann Bernard;Johann Bernard;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-01;25;Geschlecht;m;m;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-01;25;Vater_Vorname;Joseph;Joseph;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-01;25;Vater_Nachname;Weishaupt;Fleishaupt?;0.84;ähnlich;ja;
+DAT_KB028_005;DAT_KB028-005-01;25;Vater_Ort_Hof;Datteln;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-01;25;Mutter_Vorname;Elisabeth;Elisabeth;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-01;25;Mutter_Nachname;Bomert;Bornert;0.77;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-01;25;Paten;"Bernard Bomert; Ehefrau Catharina Weishaupt";"Bernard Bornert; Johanna Catharina Fleishaupt?";0.83;ähnlich;ja;
+DAT_KB028_005;DAT_KB028-005-02;26;Datum_ISO;1878-03-24;1878-03-24;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-02;26;Kind_Vorname;Franz;Franz;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-02;26;Geschlecht;m;m;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-02;26;Vater_Vorname;Wilhelm;Wilhelm;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-02;26;Vater_Nachname;Bültmann;Billmann;0.75;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-02;26;Vater_Ort_Hof;Pelkum;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-02;26;Mutter_Vorname;Antonette;Datteln;0.53;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-02;26;Mutter_Nachname;Hötting;Antonette;0.25;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-02;26;Paten;"Franz Hötting; Gertrud Schlüter";"Rötting?; Franz Rötting?; Gerhard Schläter?";0.58;falsch;ja;
+DAT_KB028_005;DAT_KB028-005-03;27;Datum_ISO;1878-03-26;1878-03-26;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-03;27;Kind_Vorname;Wilhelm;Wilhelmen?;0.95;ähnlich;ja;
+DAT_KB028_005;DAT_KB028-005-03;27;Geschlecht;m;w;0.00;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-03;27;Vater_Vorname;Wilhelm;Wilhelm;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-03;27;Vater_Nachname;Groß Heitfeld;Grote Striekfeld?;0.62;falsch;ja;
+DAT_KB028_005;DAT_KB028-005-03;27;Vater_Ort_Hof;Datteln;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-03;27;Mutter_Vorname;Gertrud;Datteln;0.15;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-03;27;Mutter_Nachname;Spickerbaum;Gertrud;0.33;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-03;27;Paten;"Stephan Spickerbaum; Dina Remmelmann?";"Spickerbaum; Stephan Spickerbaum?; Bina Remmelmann";0.64;ref_uns;ja;
+DAT_KB028_005;DAT_KB028-005-04;28;Datum_ISO;1878-03-31;1878-03-31;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-04;28;Kind_Vorname;Hermann;Hermann;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-04;28;Geschlecht;m;m;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-04;28;Vater_Vorname;Wilhelm;Wilhelm;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-04;28;Vater_Nachname;Lettmann;Lettmann;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-04;28;Vater_Ort_Hof;Meckinghoven;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-04;28;Mutter_Vorname;Louise;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-04;28;Mutter_Nachname;Schulte Meckinghoven;Louise Sophie;0.26;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-04;28;Paten;"Hermann Lettmann; Anna Maria Cordt";"Mechting?; Hermann Lettmann; Anna Maria Cörd";0.63;falsch;ja;
+DAT_KB028_005;DAT_KB028-005-05;29;Datum_ISO;1878-04-01;1878-04-01;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-05;29;Kind_Vorname;Elisabeth Bernardine;Elisabeth Bernardine;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-05;29;Geschlecht;w;w;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-05;29;Vater_Vorname;Wilhelm;? Jappe? Wilhelm;0.70;falsch;ja;
+DAT_KB028_005;DAT_KB028-005-05;29;Vater_Nachname;Schulz gt. Tappe;Schulz;0.57;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-05;29;Vater_Ort_Hof;Meckinghoven;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-05;29;Mutter_Vorname;Anna;Mettinghorst?;0.12;falsch;ja;
+DAT_KB028_005;DAT_KB028-005-05;29;Mutter_Nachname;Spitker?;Anna;0.00;ref_uns;;
+DAT_KB028_005;DAT_KB028-005-05;29;Paten;"Elisabeth Dörte?; Bernard Schulz";"Spilker; Elisabeth Gorda?; Bernard Schulz";0.58;ref_uns;ja;
+DAT_KB028_005;DAT_KB028-005-06;30;Datum_ISO;1878-04-03;1878-04-03;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-06;30;Kind_Vorname;Johanna Antonia;Johanna Antonia;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-06;30;Geschlecht;w;w;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-06;30;Vater_Vorname;Johann;Johann;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-06;30;Vater_Nachname;Möcklinghoff;Möcklinghoff;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-06;30;Vater_Ort_Hof;Datteln;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-06;30;Mutter_Vorname;Anna;Datteln;0.36;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-06;30;Mutter_Nachname;Glowsky;Anna;0.00;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-06;30;Paten;"Ehefr. Antonette Dahlhaus; Anton Glowsky";"Glomsky?; Josefa? Antonette Dahlhaus; Anna Glomsky?";0.55;falsch;ja;
+DAT_KB028_005;DAT_KB028-005-07;31;Datum_ISO;1878-04-06;1878-04-06;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-07;31;Kind_Vorname;Hermann Caspar;Hermann Caspar;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-07;31;Geschlecht;m;m;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-07;31;Vater_Vorname;Caspar;Caspar;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-07;31;Vater_Nachname;Joemann?;Tiemann;0.71;ref_uns;;
+DAT_KB028_005;DAT_KB028-005-07;31;Vater_Ort_Hof;Natrop;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-07;31;Mutter_Vorname;Francisca;Hatrop?;0.13;falsch;ja;
+DAT_KB028_005;DAT_KB028-005-07;31;Mutter_Nachname;Hülsmann;Francisca;0.25;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-07;31;Paten;"Hermann Joemann?; Marianne Schumacher";"Hülsmann; Hermann Tiemann; Marianne Schumaicher?";0.61;ref_uns;ja;
+DAT_KB028_005;DAT_KB028-005-08;32;Datum_ISO;1878-04-07;1878-04-07;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-08;32;Kind_Vorname;Maria Wilhelmine Antonia;Maria Wilhelmine Antonia;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-08;32;Geschlecht;w;w;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-08;32;Vater_Vorname;Max;Max?;1.00;gleich;ja;
+DAT_KB028_005;DAT_KB028-005-08;32;Vater_Nachname;Schwager;Schwager;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-08;32;Vater_Ort_Hof;Datteln;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-08;32;Mutter_Vorname;Maria;Datteln;0.18;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-08;32;Mutter_Nachname;Heitfeld;Maria;0.15;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-08;32;Paten;"Wilhelmine Heitfeld; Max Schwager";"Heifeld?; Wilhelmine Heifeld?; Max Schwager";0.66;falsch;ja;
+DAT_KB028_005;DAT_KB028-005-09;33;Datum_ISO;1878-04-09;1878-04-09;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-09;33;Kind_Vorname;Johann Heinrich Wilhelm;Johann Heinrich Wilhelm;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-09;33;Geschlecht;m;m;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-09;33;Vater_Vorname;Philipp;Philipp;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-09;33;Vater_Nachname;Westhoff gt. Reker?;Westhoff Behsa?;0.65;ref_uns;ja;
+DAT_KB028_005;DAT_KB028-005-09;33;Vater_Ort_Hof;Klostern;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-09;33;Mutter_Vorname;Elisabeth;Klostern?;0.12;falsch;ja;
+DAT_KB028_005;DAT_KB028-005-09;33;Mutter_Nachname;Reker?;Elisabeth;0.29;ref_uns;;
+DAT_KB028_005;DAT_KB028-005-09;33;Paten;"Heinrich Gödde? gt. Hanger?; Ehefr. Anna Westhoff";"Preher?; Heinrich Göde? sl Manger?; Cpfr.? Anna Westhoff";0.57;ref_uns;ja;
+DAT_KB028_005;DAT_KB028-005-10;34;Datum_ISO;1878-04-13;1878-04-12;0.00;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-10;34;Kind_Vorname;Franz;Franz;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-10;34;Geschlecht;m;m;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-10;34;Vater_Vorname;Wilhelm;Wilhelm;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-10;34;Vater_Nachname;Heitkamp;Heitkamp?;1.00;gleich;ja;
+DAT_KB028_005;DAT_KB028-005-10;34;Vater_Ort_Hof;Pelkum;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-10;34;Mutter_Vorname;Elisabeth;Datteln;0.27;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-10;34;Mutter_Nachname;Drahs?;Elisabeth;0.31;ref_uns;;
+DAT_KB028_005;DAT_KB028-005-10;34;Paten;"Franz Ostmann; Ehefr. Gertrud Lutke?";"Brakhs?; Franz Ostermann?; Gertrud Luthe";0.56;ref_uns;ja;
+DAT_KB028_005;DAT_KB028-005-11;35;Datum_ISO;1878-04-14;1878-04-14;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-11;35;Kind_Vorname;Maria Francisca;Maria Francisca;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-11;35;Geschlecht;w;w;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-11;35;Vater_Vorname;Heinrich;Heinrich;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-11;35;Vater_Nachname;Otte;Otto;0.75;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-11;35;Vater_Ort_Hof;Loosheide?;;0.00;ref_uns;;
+DAT_KB028_005;DAT_KB028-005-11;35;Mutter_Vorname;Francisca;Loosheide?;0.11;falsch;ja;
+DAT_KB028_005;DAT_KB028-005-11;35;Mutter_Nachname;Korte;Francisca;0.14;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-11;35;Paten;"Hermann Möller; Francisca Körte";"Horte; Hermann Möller; Francisca Horte";0.62;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-12;36;Datum_ISO;1878-04-14;1878-04-14;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-12;36;Kind_Vorname;Heinrich Theodor;Heinrich Theodor;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-12;36;Geschlecht;m;m;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-12;36;Vater_Vorname;Heinrich;Heinrich;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-12;36;Vater_Nachname;Weishaupt;Weishaupt;1.00;gleich;;
+DAT_KB028_005;DAT_KB028-005-12;36;Vater_Ort_Hof;Datteln;;0.00;fehlt;;
+DAT_KB028_005;DAT_KB028-005-12;36;Mutter_Vorname;Elisabeth;Datteln;0.27;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-12;36;Mutter_Nachname;Cornelius;Elisabeth;0.44;falsch;;ja
+DAT_KB028_005;DAT_KB028-005-12;36;Paten;"Joseph Weishaupt; Maria Cornelius";"Cornelius; Joseph Weishaupt; Maria Cornelius";0.67;falsch;;ja
