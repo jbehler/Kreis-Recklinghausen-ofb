@@ -97,19 +97,31 @@
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0005@
 0 @A00011@ INDI
+1 NAME Elisabeth /Watercotte/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHR
+2 DATE 29 JUN 1893
+2 PLAC Eickel, Westfalen, Deutschland
+2 SOUR @SA3@
+3 PAGE KB010-01-T, Bild 591, Nr. 236: 1893, geb. dreiundzwanzigsten (23) Juni zwölf (12) Uhr vorm., get. 29. Juni
+3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=591 (ID EIK_KB010-01-T-591-236)
+1 FAMC @FA0004@
+0 @A00012@ INDI
 1 NAME Wilhelmine /Schweden/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMC @FA0007@
 1 FAMS @FA0006@
-0 @A00012@ INDI
+0 @A00013@ INDI
 1 NAME  /Schweden/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0007@
-0 @A00013@ INDI
+0 @A00014@ INDI
 1 NAME Maria Ida /Rothe/
 1 SEX F
 1 _AUSW J
@@ -117,7 +129,7 @@
 1 CHR
 2 DATE 16 SEP 1900
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA3@
+2 SOUR @SA4@
 3 PAGE KB014-01-T, Bild 206, Nr. 712: 1900, geb. 10. September 7 1/2 Uhr nachmittags, get. 16. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB014-01-T/?pg=206 (ID EIK_KB014-01-T-206-712)
 1 FAMC @FA0006@
@@ -80088,7 +80100,7 @@
 1 CHR
 2 DATE 21 MAY 1885
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA4@
+2 SOUR @SA3@
 3 PAGE KB010-01-T, Bild 124, Nr. 211: 1885, geb. 19. Mai 8 Uhr morgens, get. 21. Mai
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=124 (ID EIK_KB010-01-T-124-211)
 1 NOTE Identifizierung: Friederike, geboren am 19.5.1885 in Eickel, Tochter von Ernst Rothe und Friederica Waterkotte, getauft am 21.5.1885 in Eickel St. Marien, Randvermerk „getraut 19/5 1908 in Horneburg“ 
@@ -82667,7 +82679,7 @@
 1 CHR
 2 DATE 23 SEP 1888
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA4@
+2 SOUR @SA3@
 3 PAGE KB010-01-T, Bild 319, Nr. 483: 1888, geb. 17. September 9 Uhr abends, get. 23. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=319 (ID EIK_KB010-01-T-319-483)
 1 NOTE Identifizierung: Anna Maria, geboren am 17.9.1888 in Eickel, Tochter von Friedrich Waterkotte und Friederike Kohlenberg, getauft am 23.9.1888 in Eickel St. Marien, Randvermerk „getraut in Horneburg am
@@ -107766,6 +107778,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=207 (ID EIK_KB006-01-H-207-13)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHIL @A00011@
 1 CHIL @I07600@
 0 @FA0005@ FAM
 1 HUSB @A00010@
@@ -107775,7 +107788,7 @@
 1 CHIL @A00008@
 0 @FA0006@ FAM
 1 HUSB @A00007@
-1 WIFE @A00011@
+1 WIFE @A00012@
 1 MARR
 2 DATE 24 SEP 1896
 2 PLAC Eickel, Westfalen, Deutschland
@@ -107785,12 +107798,12 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/?pg=105 (ID EIK_KB019-01-H-105-65)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00013@
+1 CHIL @A00014@
 0 @FA0007@ FAM
-1 HUSB @A00012@
+1 HUSB @A00013@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00011@
+1 CHIL @A00012@
 0 @S1@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB001_1
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/
@@ -108205,11 +108218,11 @@
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB005-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB005-01-T/
 0 @SA3@ SOUR
-1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB014-01-T
-1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB014-01-T/
-0 @SA4@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB010-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/
+0 @SA4@ SOUR
+1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB014-01-T
+1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB014-01-T/
 0 @SA5@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB006-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/
