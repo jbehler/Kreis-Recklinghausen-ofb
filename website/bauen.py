@@ -193,14 +193,12 @@ def ereignisse():
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Heiraten", z["Datum_ISO"], [z["Br_NN"], z["Braut_NN"]]))
-    for z in waltroper_sterbefaelle():
-        erg["Waltrop"].append(("Sterbefälle", sterbedatum(z), [z["NN"]]))
+    for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
+                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
+        if pfad.exists():
+            for z in lies(pfad):
+                erg[ort].append(("Sterbefälle", sterbedatum(z), [z["NN"]]))
     return erg
-
-
-def waltroper_sterbefaelle():
-    pfad = WAL / "sterbefaelle_waltrop.csv"
-    return lies(pfad) if pfad.exists() else []
 
 
 def sterbedatum(z):
@@ -786,8 +784,11 @@ def ds_quellen(ziel):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(z["Datum_ISO"]))
-    for z in waltroper_sterbefaelle():
-        eintr[("Waltrop", z["Signatur"])].append(jahr(sterbedatum(z)))
+    for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
+                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
+        if pfad.exists():
+            for z in lies(pfad):
+                eintr[(ort, z["Signatur"])].append(jahr(sterbedatum(z)))
     sta = {"Sterbefälle": [jahr(z["Datum_Tod_ISO"]) for z in lies(HOR / "standesamt_sterbefaelle.csv")],
            "Heiraten": [jahr(z["Datum_ISO"]) for z in lies(HOR / "standesamt_heiraten.csv")]}
     ordner = {"Horneburg": HOR, "Datteln": DAT, "Waltrop": WAL, "Ahsen": AHS}
