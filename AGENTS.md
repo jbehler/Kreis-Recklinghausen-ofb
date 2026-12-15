@@ -65,6 +65,7 @@ waltrop/                   Waltrop St. Peter – angelegt, Erfassung noch nicht 
   agenten/ANLEITUNG_TAB.md     Entwurf der Transkriptionsanleitung (Abweichungen zu Datteln)
   agenten/fortschritt.txt, status.py, waltrop2csv.py   wie Datteln
   bekannte_eintraege.csv       aus Horneburg schon zitierte Waltroper Einträge (bei Erfassung gegenprüfen)
+  familie_seidenpfennig_becker.md   sechs Tauffunde, Quellenprüfung zur Braut von 1798 und 1802
 ahsen/                     Ahsen St. Marien – angelegt 12/2026, Erfassung durch Gemini beginnt mit KB015
   buecher.csv                  alle 25 Matricula-Bücher (Art, Zeitraum, Bildzahl)
   scans/<Buch>/index.csv       Bildlisten aller Bücher (Bilder nicht geladen)
