@@ -1109,11 +1109,20 @@ for f in familien.values():
     if f["mann"] and f["frau"]:
         fam_paar.setdefault((f["mann"], f["frau"]), f)
 aus_fam = {}
-for z, mm, fm, km, ist_heirat in AUSW_EINHEITEN:
+# Erst die Einträge mit beiden Eltern, dann die mit nur einem Elternteil (z. B. Brautvater ohne Vornamen und
+# ohne Mutter, Eickel 1896): gehört das Kind schon zu einer auswärtigen Familie mit genau diesem Elternteil,
+# kommt der Eintrag dorthin statt in eine eigene Familie (sonst „mehrere Elternfamilien“).
+_einheiten = sorted(AUSW_EINHEITEN, key=lambda e: not (pid.get(e[1]) and pid.get(e[2])))
+for z, mm, fm, km, ist_heirat in _einheiten:
     mann, frau = pid.get(mm, ""), pid.get(fm, "")
     if not mann and not frau:
         continue
     f = fam_paar.get((mann, frau)) if mann and frau else None
+    if f is None and km and not (mann and frau):
+        f = next((g for g in aus_fam.values() if pid[km] in g["aus_kinder"]
+                  and (g["mann"] == mann if mann else g["frau"] == frau)), None)
+        if f is not None:
+            f["aus"].append(z)
     if f is None:
         schl = (mann, frau) if mann and frau else ("EINZEL", z["ID"], mann, frau)
         f = aus_fam.setdefault(schl, {"mann": mann, "frau": frau, "heirat": [], "taufen": [], "auswaertig": True,
