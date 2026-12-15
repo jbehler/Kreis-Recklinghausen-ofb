@@ -49,20 +49,20 @@
 2 CONC usine von Maria Louise und Friederike Rothe.
 1 FAMC @FA0001@
 1 FAMS @FA0004@
-0 @A00005@ INDI
+0 @A00011@ INDI
 1 NAME Ernst /Rothe/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMC @FA0003@
 1 FAMS @FA0002@
-0 @A00006@ INDI
+0 @A00012@ INDI
 1 NAME Barbara Rosina /Rothe/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0003@
-0 @A00007@ INDI
+0 @A00013@ INDI
 1 NAME Wilhelm Ernst /Rothe/
 1 SEX M
 1 _AUSW J
@@ -77,26 +77,26 @@
 2 CONC .11.1872, Eltern Ernst Rothe und Friederike Waterkotte (verstorben), Wilhelmine Schweden (EIK_KB019-01-H-105-65).
 1 FAMC @FA0002@
 1 FAMS @FA0006@
-0 @A00008@ INDI
+0 @A00015@ INDI
 1 NAME Friederica /Kohlenberg/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMC @FA0005@
 1 FAMS @FA0004@
-0 @A00009@ INDI
+0 @A00016@ INDI
 1 NAME Angela /Gerts/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0005@
-0 @A00010@ INDI
+0 @A00017@ INDI
 1 NAME Friederich /Kohlenberg/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0005@
-0 @A00011@ INDI
+0 @A00018@ INDI
 1 NAME Elisabeth /Watercotte/
 1 SEX F
 1 _AUSW J
@@ -108,20 +108,20 @@
 3 PAGE KB010-01-T, Bild 591, Nr. 236: 1893, geb. dreiundzwanzigsten (23) Juni zwölf (12) Uhr vorm., get. 29. Juni
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=591 (ID EIK_KB010-01-T-591-236)
 1 FAMC @FA0004@
-0 @A00012@ INDI
+0 @A00019@ INDI
 1 NAME Wilhelmine /Schweden/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMC @FA0007@
 1 FAMS @FA0006@
-0 @A00013@ INDI
+0 @A00020@ INDI
 1 NAME  /Schweden/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0007@
-0 @A00014@ INDI
+0 @A00021@ INDI
 1 NAME Maria Ida /Rothe/
 1 SEX F
 1 _AUSW J
@@ -107747,7 +107747,7 @@
 1 CHIL @A00001@
 1 CHIL @A00004@
 0 @FA0002@ FAM
-1 HUSB @A00005@
+1 HUSB @A00011@
 1 WIFE @A00001@
 1 MARR
 2 DATE 4 NOV 1871
@@ -107758,17 +107758,17 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=58 (ID EIK_KB006-01-H-058-28)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00007@
+1 CHIL @A00013@
 1 CHIL @I06609@
 1 CHIL @I07401@
 0 @FA0003@ FAM
-1 WIFE @A00006@
+1 WIFE @A00012@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00005@
+1 CHIL @A00011@
 0 @FA0004@ FAM
 1 HUSB @A00004@
-1 WIFE @A00008@
+1 WIFE @A00015@
 1 MARR
 2 DATE 23 FEB 1884
 2 PLAC Eickel, Westfalen, Deutschland
@@ -107778,17 +107778,17 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=207 (ID EIK_KB006-01-H-207-13)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00011@
+1 CHIL @A00018@
 1 CHIL @I07600@
 0 @FA0005@ FAM
-1 HUSB @A00010@
-1 WIFE @A00009@
+1 HUSB @A00017@
+1 WIFE @A00016@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00008@
+1 CHIL @A00015@
 0 @FA0006@ FAM
-1 HUSB @A00007@
-1 WIFE @A00012@
+1 HUSB @A00013@
+1 WIFE @A00019@
 1 MARR
 2 DATE 24 SEP 1896
 2 PLAC Eickel, Westfalen, Deutschland
@@ -107798,12 +107798,12 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/?pg=105 (ID EIK_KB019-01-H-105-65)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00014@
+1 CHIL @A00021@
 0 @FA0007@ FAM
-1 HUSB @A00013@
+1 HUSB @A00020@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00012@
+1 CHIL @A00019@
 0 @S1@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB001_1
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/
