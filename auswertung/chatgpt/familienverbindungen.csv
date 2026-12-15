@@ -1,11 +1,11 @@
 Position;Familien_ID;Familie;Anzahl_Verbundener_Familien;Verbundene_Familien_IDs
-1;F00988;Wernerus Josephus Spörckel × Maria Sybilla Hemerde;6;F00867 F01133 F01161 F01184 F01198 F01237
-2;F01209;Nicolaus Stratmann × Maria Josepha Koch;6;F01401 F01438 F01447 F01474 F01485 F01509
-3;F01396;Theodorus Nicolaus Spörkel × Wilhelmina Elisabetha Monse;6;F01237 F01242 F01359 F01508 F01593 F01599
-4;F01414;Joannes Hermannus Josephus Benke × Margaretha Agnes Möller;6;F01119 F01181 F01580 F01605 F01635 F01698
-5;F00923;Joannes Hermannus Lugge × Maria Catharina Berse;5;F00808 F01092 F01139 F01191 F01280
-6;F00939;Franciscus Arnoldus Döhne × Anna Gertrudis Lackhaus;5;F01056 F01138 F01141 F01166 F01174
-7;F01056;Joannes Nicolaus Schulte Hubert × Anna Maria Gertrudis Döhne;5;F00939 F01138 F01166 F01289 F01306
-8;F01069;Adolphus Nicolaus Wilhelmus Antonius Bröß × Anna Gertrudis Elisabetha Jacobs;5;F00910 F00912 F01236 F01256 F01273
-9;F01102;Joannes Franciscus Bernardus Planckerman × Anna Maria Möller;5;F00883 F01246 F01273 F01336 F01342
-10;F01388;Johann Adolph Henrich Sindern × Angela Elisabeth Meer;5;F01577 F01591 F01610 F01612 F01644
+1;F01382;Johann Adolph Henrich Sindern × Angela Elisabeth Meer;7;F01553 F01563 F01567 F01585 F01586 F01617 F01620
+2;F00987;Wernerus Josephus Spörckel × Maria Sybilla Hemerde;6;F00866 F01131 F01158 F01182 F01196 F01234
+3;F01131;Joannes Franciscus Bernardus Fleitmann × Maria Catharina Wilhelmina Spörkel;6;F00986 F00987 F01280 F01301 F01319 F01479
+4;F01206;Nicolaus Stratmann × Maria Josepha Koch;6;F01395 F01428 F01439 F01464 F01475 F01498
+5;F01390;Theodorus Nicolaus Spörkel × Wilhelmina Elisabetha Monse;6;F01234 F01239 F01353 F01499 F01569 F01575
+6;F01408;Joannes Hermannus Josephus Benke × Margaretha Agnes Möller;6;F01118 F01179 F01556 F01580 F01609 F01660
+7;F01464;Joannes Theodorus Wilhelmus Elfert × Anna Maria Franziska vulgo Bernardina Stratmann;6;F01206 F01253 F01614 F01621 F01653 F01747
+8;F01524;Wilhelm Schulte × Anna Maria Elisabeth Schönlau;6;F01227 F01652 F01667 F01696 F01733 F02027
+9;F01604;Godfrid Behler × Francisca Bernadina Fleitmann;6;F01389 F01476 F01817 F01920 F02007 F02009
+10;F00922;Joannes Hermannus Lugge × Maria Catharina Berse;5;F00808 F01091 F01137 F01189 F01276
