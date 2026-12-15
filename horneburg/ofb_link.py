@@ -123,13 +123,16 @@ def name_aus_text(text):
 def _kp(x):
     return koelner_phonetik(x)[:4]
 def text_hat_vorname(text, vn):
-    """kommt der (erste) Vorname vn im Text vor? (normiert, auch lat. Genitiv: Francisci, Annae, Joannis)"""
+    """kommt der (erste) Vorname vn im Text vor? (normiert, auch lat. Genitiv: Francisci, Annae, Joannis, auch als
+    bekannte Kurzform, z. B. Taufe Vater „Fritz“ = Heirat „Friedrich“, mit Jörg abgestimmt 12/2026)"""
     if not text or not vn:
         return False
     for x in re.split(r"[\s,&;()]+", sauber(text)):
         if not x or not x[:1].isupper():
             continue
         if ofb.vorname_token(x) == vn:
+            return True
+        if ofb.vornamen_vereinbar(ofb.vorname_token(x), vn):   # Kurzformen (vornamen_kurzformen.csv): Fritz = Friedrich
             return True
         for end in ("ae", "is", "i", "e", "a"):
             if x.lower().endswith(end) and ofb.vorname_token(x[: -len(end)] + "us") == vn:
