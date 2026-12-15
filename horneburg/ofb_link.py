@@ -123,13 +123,16 @@ def name_aus_text(text):
 def _kp(x):
     return koelner_phonetik(x)[:4]
 def text_hat_vorname(text, vn):
-    """kommt der (erste) Vorname vn im Text vor? (normiert, auch lat. Genitiv: Francisci, Annae, Joannis)"""
+    """kommt der (erste) Vorname vn im Text vor? (normiert, auch lat. Genitiv: Francisci, Annae, Joannis, auch als
+    bekannte Kurzform, z. B. Taufe Vater „Fritz“ = Heirat „Friedrich“, mit Jörg abgestimmt 12/2026)"""
     if not text or not vn:
         return False
     for x in re.split(r"[\s,&;()]+", sauber(text)):
         if not x or not x[:1].isupper():
             continue
         if ofb.vorname_token(x) == vn:
+            return True
+        if ofb.vornamen_vereinbar(ofb.vorname_token(x), vn):   # Kurzformen (vornamen_kurzformen.csv): Fritz = Friedrich
             return True
         for end in ("ae", "is", "i", "e", "a"):
             if x.lower().endswith(end) and ofb.vorname_token(x[: -len(end)] + "us") == vn:
@@ -795,13 +798,20 @@ for s_ in tode + tode_sta:
     if j_:
         r_ = uf.f(q_); todesjahr[r_] = min(todesjahr.get(r_, 9999), j_)
 
+def monat(wort):
+    """Monatsname, auch abgekürzt oder lateinisch/alt geschrieben (Dec., Sept., Novemb., Octob., Febr.) -> 1..12"""
+    w = wort.lower().strip(".").replace("dec", "dez").replace("oct", "okt").replace("maerz", "märz")
+    if len(w) < 3:
+        return None
+    return next((i for i, k in enumerate("januar februar märz april mai juni juli august september oktober november dezember".split(), 1)
+                 if k.startswith(w)), None)
+
 def geb_aus_alter(hd, txt):
     """Heiratsdatum + '45 J. 10 M. 27 T.' -> Geburtsdatum (date) oder None"""
     import datetime
-    MON = {k: i for i, k in enumerate("januar februar märz april mai juni juli august september oktober november dezember".split(), 1)}
     g = re.search(r"geb\.\s*(\d{1,2})\.\s*(\w+)\.?\s*(\d{4})", txt or "")
     if g:
-        mo = int(g[2]) if g[2].isdigit() else MON.get(g[2].lower())
+        mo = int(g[2]) if g[2].isdigit() else monat(g[2])
         try:
             if mo: return datetime.date(int(g[3]), mo, int(g[1]))
         except ValueError:
@@ -1162,6 +1172,7 @@ for r, f in familien.items():
 # Familie (dann eher Tod->Person) -> Vorschlag. Ziel = ID einer Heirat oder Taufe der Familie (bleibt stabil).
 for f in familien.values():
     f["tod_kinder"] = set()
+    f["man_kinder"] = set()
 fam_von_id = {}
 for f in familien.values():
     for h in f["heirat"]: fam_von_id[h["ID"]] = f
@@ -1261,11 +1272,27 @@ for p, d in sorted(personen.items()):
         tod_familie_n += 1
 print(f"Tod->Familie: {tod_familie_n} Verstorbene ohne Taufe einer Familie zugeordnet")
 
+# ------------------------------------------------------------ 4b. Kind -> Familie (manuell, ohne Horneburger Taufe)
+# Ordnet eine Person ohne Horneburger Taufe (Erwähnung, z. B. H:<Heirat-ID>:B) einer Elternfamilie zu.
+# Ziel = ID einer Heirat oder Taufe der Elternfamilie (wie bei Tod->Familie).
+kind_familie_n = 0
+for (t_, q_, z_) in sorted(ERZWUNGEN):
+    if t_ != "Kind->Familie":
+        continue
+    p = pid.get(q_)
+    ziel_f = fam_von_id.get(z_)
+    if p and ziel_f:
+        personen[p]["eltern_fam"].add(ziel_f["id"])
+        ziel_f["man_kinder"].add(p)
+        kind_familie_n += 1
+if kind_familie_n:
+    print(f"Kind->Familie: {kind_familie_n} Personen ohne Taufe einer Elternfamilie zugeordnet")
+
 # Auswärtige nur als Verbindung: Gruppen (über Familien verbunden) ohne Horneburger Person fallen weg,
 # z. B. solange die Person=Person-Entscheidungen zu einem auswärtigen Eintrag noch offen sind
 _auf = UF()
 for f in familien.values():
-    glieder = [x for x in (f["mann"], f["frau"]) if x] + [pid[f"T:{t['ID']}:K"] for t in f["taufen"]] + sorted(f["tod_kinder"] | f["aus_kinder"])
+    glieder = [x for x in (f["mann"], f["frau"]) if x] + [pid[f"T:{t['ID']}:K"] for t in f["taufen"]] + sorted(f["tod_kinder"] | f["man_kinder"] | f["aus_kinder"])
     _auf.f("FAM:" + f["id"])
     for x in glieder:
         _auf.u(x, "FAM:" + f["id"])
@@ -1319,7 +1346,7 @@ schreiben("ofb_personen.csv", prow, list(prow[0].keys()))
 pname = {r["PID"]: f"{r['Vorname']} {r['Familienname']}".strip() for r in prow}
 frow = []
 for r, f in sorted(familien.items(), key=lambda kv: kv[1]["id"]):
-    kinder = sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]} | f["tod_kinder"] | f["aus_kinder"])
+    kinder = sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]} | f["tod_kinder"] | f["man_kinder"] | f["aus_kinder"])
     frow.append({"FID": f["id"], "Mann": f["mann"], "Mann_Name": pname.get(f["mann"], ""), "Frau": f["frau"],
                  "Frau_Name": pname.get(f["frau"], ""),
                  "Heirat": ", ".join(f"{h['Datum_ISO']} ({h['ID']})" for h in f["heirat"] + f["aus_heirat"]),
@@ -1425,7 +1452,7 @@ for r, f in sorted(familien.items(), key=lambda kv: kv[1]["id"]):
         G += sour_a(z)
     if f["auswaertig"]:
         G += ["1 _AUSW J", "1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik"]
-    for k in sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]} | f["tod_kinder"] | f["aus_kinder"]):
+    for k in sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]} | f["tod_kinder"] | f["man_kinder"] | f["aus_kinder"]):
         G.append(f"1 CHIL @{k}@")
 for sig, sid in QUELLEN.items():
     if sig.startswith("STA_"):
