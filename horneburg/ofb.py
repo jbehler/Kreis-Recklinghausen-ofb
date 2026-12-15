@@ -66,7 +66,10 @@ VORNAMEN.update({"joes": "Johann", "joan": "Johann", "joann": "Johann", "joannis
                  "bartholdus": "Barthold", "bartholdi": "Barthold", "barthold": "Barthold",
                  "vincentius": "Vincenz", "vincent": "Vincenz", "henricus": "Heinrich", "henrich": "Heinrich",
                  "hinrich": "Heinrich", "theodorus": "Dietrich", "jodocus": "Jobst", "jobst": "Jobst",
-                 "angela": "Engel", "engel": "Engel", "engell": "Engel", "agatha": "Agatha", "agata": "Agatha"})
+                 "angela": "Engel", "engel": "Engel", "engell": "Engel", "agatha": "Agatha", "agata": "Agatha",
+                 # Friedrich in allen Schreibungen (Jörg 12/2026, z. B. Wegmann: Heirat „Friedrich“ = Taufe „Friederich“)
+                 "friedrich": "Friedrich", "friederich": "Friedrich", "friderich": "Friedrich", "friderick": "Friedrich",
+                 "fridericus": "Friedrich", "friedericus": "Friedrich"})
 BEKANNTE_VORNAMEN = set()  # wird aus den Taufen gefüllt (Kind/Vater/Mutter-Vornamen)
 
 def vorname_token(t):

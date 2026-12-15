@@ -123,13 +123,16 @@ def name_aus_text(text):
 def _kp(x):
     return koelner_phonetik(x)[:4]
 def text_hat_vorname(text, vn):
-    """kommt der (erste) Vorname vn im Text vor? (normiert, auch lat. Genitiv: Francisci, Annae, Joannis)"""
+    """kommt der (erste) Vorname vn im Text vor? (normiert, auch lat. Genitiv: Francisci, Annae, Joannis, auch als
+    bekannte Kurzform, z. B. Taufe Vater „Fritz“ = Heirat „Friedrich“, mit Jörg abgestimmt 12/2026)"""
     if not text or not vn:
         return False
     for x in re.split(r"[\s,&;()]+", sauber(text)):
         if not x or not x[:1].isupper():
             continue
         if ofb.vorname_token(x) == vn:
+            return True
+        if ofb.vornamen_vereinbar(ofb.vorname_token(x), vn):   # Kurzformen (vornamen_kurzformen.csv): Fritz = Friedrich
             return True
         for end in ("ae", "is", "i", "e", "a"):
             if x.lower().endswith(end) and ofb.vorname_token(x[: -len(end)] + "us") == vn:
@@ -795,13 +798,20 @@ for s_ in tode + tode_sta:
     if j_:
         r_ = uf.f(q_); todesjahr[r_] = min(todesjahr.get(r_, 9999), j_)
 
+def monat(wort):
+    """Monatsname, auch abgekürzt oder lateinisch/alt geschrieben (Dec., Sept., Novemb., Octob., Febr.) -> 1..12"""
+    w = wort.lower().strip(".").replace("dec", "dez").replace("oct", "okt").replace("maerz", "märz")
+    if len(w) < 3:
+        return None
+    return next((i for i, k in enumerate("januar februar märz april mai juni juli august september oktober november dezember".split(), 1)
+                 if k.startswith(w)), None)
+
 def geb_aus_alter(hd, txt):
     """Heiratsdatum + '45 J. 10 M. 27 T.' -> Geburtsdatum (date) oder None"""
     import datetime
-    MON = {k: i for i, k in enumerate("januar februar märz april mai juni juli august september oktober november dezember".split(), 1)}
     g = re.search(r"geb\.\s*(\d{1,2})\.\s*(\w+)\.?\s*(\d{4})", txt or "")
     if g:
-        mo = int(g[2]) if g[2].isdigit() else MON.get(g[2].lower())
+        mo = int(g[2]) if g[2].isdigit() else monat(g[2])
         try:
             if mo: return datetime.date(int(g[3]), mo, int(g[1]))
         except ValueError:
