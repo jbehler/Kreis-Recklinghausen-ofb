@@ -167,9 +167,12 @@ def main():
         for x in glieder[1:]:
             eltern[wurzel(x)] = wurzel(glieder[0])
     baum = {pid: wurzel(pid) for pid in P}
-    groesse = Counter(baum.values())
+    # auswärtige Personen (A…, auswaertige_eintraege.csv) verbinden nur Teilbäume, gezählt werden sie nicht
+    groesse = Counter(b for pid, b in baum.items() if P[pid].get("Auswaertig") != "J")
     nn_baum = defaultdict(Counter)
     for pid, b in baum.items():
+        if P[pid].get("Auswaertig") == "J":
+            continue
         n = ofb.sauber(P[pid]["Familienname"])
         if n:
             nn_baum[b][re.split(r"\s+(?:gen\.?|gt\.?|geb\.?)\s+", n)[0]] += 1
@@ -249,7 +252,7 @@ def main():
 
     zeilen = []
     for p in P.values():
-        if p["Eltern_Familie"] or groesse[baum[p["PID"]]] < 2 or not ehen[p["PID"]]:
+        if p["Eltern_Familie"] or groesse[baum[p["PID"]]] < 2 or not ehen[p["PID"]] or p.get("Auswaertig") == "J":
             continue
         mann = p["Geschlecht"] == "m"
         fams = sorted(ehen[p["PID"]], key=lambda f: min(fam_jahre(f) or [9999]))

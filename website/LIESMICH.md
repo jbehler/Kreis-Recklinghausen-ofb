@@ -35,4 +35,6 @@ cd website/_site && python3 -m http.server 8000   # dann http://localhost:8000
 5. Vor dem Commit `python3 website/bauen.py` laufen lassen (muss ohne Fehler durchlaufen) und die Seite einmal im Browser öffnen: Die Konsole muss ohne Fehler bleiben.
 6. Arbeiten in einem eigenen Branch, Pull Request auf `main`. Erst nach dem Merge ändert sich die öffentliche Seite.
 
+**Auswärtige Personen und Familien** (Horneburg, PIDs `A…`, FIDs `FA…`, Spalte `Auswaertig = J` in `ofb_personen.csv`/`ofb_familien.csv`, GEDCOM-Tag `_AUSW`): Sie stammen aus Kirchenbüchern anderer Pfarreien (`horneburg/auswaertige_eintraege.csv`) und verbinden nur Teilbäume. Im Familiennetz erscheinen sie hohl mit gestricheltem Rand, ihre Verbindungen gestrichelt; in keiner Statistik zählen sie mit (mit Jörg abgestimmt 12/2026). Neue Auswertungen lesen Horneburg deshalb über `hor_ofb("ofb_personen.csv")` bzw. `hor_ofb("ofb_familien.csv")` in `bauen.py`.
+
 **Farbskala der Heatmaps:** einheitlich `window.ofbFarbe` in `seite/index.html`, Rot (wenig) → Gelb → Grün (viel), von Jörg 12/2026 gewünscht. Rot–Grün ist für Menschen mit Rot-Grün-Schwäche schwer zu unterscheiden, deshalb stehen in den Kästchen bzw. im Tooltip immer auch die Zahlen.

@@ -38,6 +38,13 @@ def lies(pfad):
         return list(csv.DictReader(f, delimiter=";"))
 
 
+def hor_ofb(datei):
+    """ofb_personen.csv bzw. ofb_familien.csv von Horneburg ohne auswärtige Personen/Familien (Spalte Auswaertig = J,
+    aus horneburg/auswaertige_eintraege.csv). Diese verbinden nur Teilbäume im Familiennetz und zählen in keiner
+    Statistik (mit Jörg abgestimmt 12/2026)."""
+    return [z for z in lies(HOR / datei) if z.get("Auswaertig") != "J"]
+
+
 def schreib(pfad, kopf, zeilen):
     with open(pfad, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
@@ -161,7 +168,7 @@ def ereignisse():
     for z in lies(HOR / "heiraten.csv"):
         erg["Horneburg"].append(("Heiraten", z["Datum_ISO"], [z["Br_NN"], z["Braut_NN"]]))
     for z in lies(HOR / "sterbefaelle.csv"):
-        erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod"] or z["Datum_Begraebnis"], [z["NN"]]))
+        erg["Horneburg"].append(("Sterbefälle", sterbedatum(z), [z["NN"]]))
     # Standesamt: nur Einträge, die keinem Kirchenbucheintrag zugeordnet sind (keine Doppelzählung)
     gleich = set()
     nein = {(z["Quelle"], z["Ziel"]) for z in lies(HOR / "verknuepfungen_manuell.csv") if z["Entscheidung"] in ("N", "VERBOTEN")}
@@ -176,7 +183,7 @@ def ereignisse():
     for z in lies(HOR / "standesamt_sterbefaelle.csv"):
         if z["ID"] not in gleich:
             erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod_ISO"], [z["NN"]]))
-    # Datteln, Waltrop und Ahsen: Taufen (und vorhandene Heiraten)
+    # Kirchenbücher von Datteln, Waltrop und Ahsen
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
                       ("Ahsen", AHS / "taufen_ahsen.csv")):
         if pfad.exists():
@@ -186,7 +193,18 @@ def ereignisse():
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Heiraten", z["Datum_ISO"], [z["Br_NN"], z["Braut_NN"]]))
+    for z in waltroper_sterbefaelle():
+        erg["Waltrop"].append(("Sterbefälle", sterbedatum(z), [z["NN"]]))
     return erg
+
+
+def waltroper_sterbefaelle():
+    pfad = WAL / "sterbefaelle_waltrop.csv"
+    return lies(pfad) if pfad.exists() else []
+
+
+def sterbedatum(z):
+    return z["Datum_Tod"] or z["Datum_Begraebnis"]
 
 
 def taufen_je_ort():
@@ -234,7 +252,7 @@ FAMILIEN_MAX = 200   # so viele Namen je Ort stehen in familien.csv (Auswahl auf
 
 
 def ds_familien(erg, ziel, namen):
-    personen = lies(HOR / "ofb_personen.csv")
+    personen = hor_ofb("ofb_personen.csv")
     fam, jz, wolke = [], [], []
     for ort in ORTE:
         schreibw = defaultdict(Counter)    # schluessel -> Schreibweise -> Anzahl
@@ -312,7 +330,7 @@ def ds_vornamen(taufen, ziel):
 
 def ds_kindersterblichkeit(ziel):
     n = defaultdict(lambda: [0, 0, 0])
-    for p in lies(HOR / "ofb_personen.csv"):
+    for p in hor_ofb("ofb_personen.csv"):
         t = datum(p["Taufe"])
         if not t:
             continue
@@ -351,10 +369,10 @@ def geburt_aus_bemerkung(bemerkung, taufe):
 
 def ds_erstes_kind(ziel):
     """Je Familie mit genauem Heiratsdatum: Abstand Hochzeit -> erstes bekanntes Kind (Geburt, sonst Taufe)."""
-    personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
+    personen = {p["PID"]: p for p in hor_ofb("ofb_personen.csv")}
     taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
     zeilen = []
-    for f in lies(HOR / "ofb_familien.csv"):
+    for f in hor_ofb("ofb_familien.csv"):
         heirat = datum(f["Heirat"][:10])
         if not heirat:
             continue
@@ -471,7 +489,7 @@ def ds_lebensalter(ziel):
     taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
     kb = {s["ID"]: s for s in lies(HOR / "sterbefaelle.csv")}
     sta = {s["ID"]: s for s in lies(HOR / "standesamt_sterbefaelle.csv")}
-    personen = [p for p in lies(HOR / "ofb_personen.csv") if p["Tod_ID"]]
+    personen = [p for p in hor_ofb("ofb_personen.csv") if p["Tod_ID"]]
 
     def erster_vorname(p):
         return (p["Vorname"].split() or [""])[0].lower()
@@ -530,7 +548,7 @@ def ds_heiratsalter(ziel):
     kb = {h["ID"]: h for h in lies(HOR / "heiraten.csv")}
     sta = {h["ID"]: h for h in lies(HOR / "standesamt_heiraten.csv")}
     zeilen = []
-    for p in lies(HOR / "ofb_personen.csv"):
+    for p in hor_ofb("ofb_personen.csv"):
         if p["Geschlecht"] not in ("m", "w"):
             continue
         ehen = []
@@ -641,7 +659,7 @@ def ds_todesursachen(ziel):
     taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
     sta = {s["ID"]: s for s in lies(HOR / "standesamt_sterbefaelle.csv")}
     person = {}
-    for p in lies(HOR / "ofb_personen.csv"):
+    for p in hor_ofb("ofb_personen.csv"):
         for i in p["Tod_ID"].split(","):
             if i.strip():
                 person[i.strip()] = p
@@ -768,6 +786,8 @@ def ds_quellen(ziel):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(z["Datum_ISO"]))
+    for z in waltroper_sterbefaelle():
+        eintr[("Waltrop", z["Signatur"])].append(jahr(sterbedatum(z)))
     sta = {"Sterbefälle": [jahr(z["Datum_Tod_ISO"]) for z in lies(HOR / "standesamt_sterbefaelle.csv")],
            "Heiraten": [jahr(z["Datum_ISO"]) for z in lies(HOR / "standesamt_heiraten.csv")]}
     ordner = {"Horneburg": HOR, "Datteln": DAT, "Waltrop": WAL, "Ahsen": AHS}
@@ -828,8 +848,9 @@ def netz_gruppen(knoten, namen):
     """Benennt die Gruppen des Familiennetzes nach den zwei häufigsten Familiennamen (Schreibvarianten
     zusammengefasst wie bei den Familiennamen) und dem Zeitraum der Ereignisse ihrer Personen.
     Knoten: [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe (größere Gruppen), ...].
-    Teilgruppen (art "t") tragen in "in" die Gruppe, zu der sie gehören."""
-    personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
+    Teilgruppen (art "t") tragen in "in" die Gruppe, zu der sie gehören.
+    Auswärtige Personen (nur Verbindung) zählen weder bei den Namen noch bei der Personenzahl."""
+    personen = {p["PID"]: p for p in hor_ofb("ofb_personen.csv")}
     schreibw = defaultdict(Counter)
     for p in personen.values():
         n = name_sauber(p["Familienname"])
@@ -841,7 +862,7 @@ def netz_gruppen(knoten, namen):
         zaehler, jahre, fam = Counter(), [], 0
         for k in mitglieder:
             if k[4]:
-                fam += 1
+                fam += 0 if len(k) > 8 and k[8] else 1   # auswärtige Familien nicht mitzählen
                 continue
             p = personen.get(k[0])
             if not p:
@@ -856,7 +877,7 @@ def netz_gruppen(knoten, namen):
         haeufig = [anzeige[k] for k, _ in sorted(zaehler.items(), key=lambda kv: (-kv[1], anzeige[kv[0]]))[:2]]
         return {"id": f"{art}{nr}", "art": art, "nr": nr, "namen": haeufig,
                 "von": min(jahre) if jahre else None, "bis": max(jahre) if jahre else None,
-                "personen": len(mitglieder) - fam, "familien": fam}
+                "personen": sum(1 for k in mitglieder if not k[4] and k[0] in personen), "familien": fam}
 
     teil, komp = defaultdict(list), defaultdict(list)
     for k in knoten:
@@ -865,7 +886,7 @@ def netz_gruppen(knoten, namen):
             teil[k[6]].append(k)
     gruppen = [dict(beschreiben("t", nr, m), **{"in": f"g{m[0][5]}"}) for nr, m in teil.items()]
     gruppen += [beschreiben("g", nr, m) for nr, m in komp.items()
-                if nr == 1 or sum(not k[4] for k in m) >= NETZ_MIN_PERSONEN]
+                if nr == 1 or sum(not k[4] and k[0] in personen for k in m) >= NETZ_MIN_PERSONEN]
     return sorted(gruppen, key=lambda g: (g["art"], -g["personen"], g["nr"]))
 
 
