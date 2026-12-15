@@ -81,4 +81,13 @@ Im Familiennetz sind Idelmann (14 Personen, mit Heimeier) und Kalb (13 Personen)
 3. Kalb ↔ Idelmann über Waterkotte: Maria Waterkotte (Kalb) ist durch den Randvermerk der Eickeler Taufe 1888 sicher bestimmt. Ihr Vater Johann Friedrich und Friederica Waterkotte (Mutter von Maria Louise Rothe) haben laut beiden Eickeler Heiraten dieselben Eltern Wilhelm Waterkotte und Louise Loens, dazu die Taufen 1849 und 1857. Maria Waterkotte und Maria Louise Rothe sind damit Cousinen. Belegt, aber nur mit den Eickeler Einträgen.
 4. Kalb ↔ Idelmann über Rothe 1923: „Maria Rothe ex Eikel“ = Maria Ida, geb. 1900 Holsterhausen, Enkelin von Ernst Rothe, ist wahrscheinlich (Name, Herkunft Eickel, Taufpatin Ida Rothe), aber nicht durch einen Eintrag belegt. Die Heirat 1923 (Kirchenbuch nach 1922 oder Standesamt Waltrop 1923) würde es klären.
 
-**Offen:** wie die Eickeler Einträge ins OFB kommen (siehe Rückfrage an Jörg 12/2026). Bis dahin nichts verknüpft.
+Nachgelesen: Taufe Louise Maria Rothe, Eickel KB005-01-T Bild 176, 1871 Nr. 16: geb. 6.2.1871, getauft 8.2., Mutter Friederica Waterkotte, Vater Bergmann Ernst Rothe (hat sich als Vater bekannt, durch die nachfolgende Ehe legitimiert), Patin Ehefrau Louise Waterkotte. Taufe Friederike Rothe, KB010-01-T Bild 124, 1885 Nr. 211: geb. 19.5.1885, Eltern Bergmann Ernst Rothe und Friederica geb. Waterkotte, Randvermerk „getraut 19/5 1908 in Horneburg“.
+
+**Umsetzung (Jörg 12/2026, Variante A):** Die Eickeler Einträge stehen in `auswaertige_eintraege.csv` (IDs `EIK_…`). `ofb_link.py` macht daraus auswärtige Personen und Familien, die im Familiennetz nur als Verbindung erscheinen (gestrichelt) und in keiner Statistik zählen. Die Verbindungen nach Horneburg sind sechs Person=Person-Vorschläge in `verknuepfungen_manuell.csv` (Entscheidung „?“), noch nicht von Jörg entschieden:
+1. Taufe Eickel 1871 Louise Maria [[EIK_KB005-01-T-176-16]] = Braut Idelmann 1897 [[HOR_KB008_1-016-03]]
+2. Taufe Eickel 1885 Friederike [[EIK_KB010-01-T-124-211]] = Braut Sinder 1908 [[HOR_KB009_1-010-07]] (Randvermerk)
+3. Taufe Eickel 1888 Anna Maria [[EIK_KB010-01-T-319-483]] = Braut Kalb 1911 [[HOR_KB009_1-015-04]] (Randvermerk)
+4. Taufe 1849 Bernardina Friederica [[EIK_KB004-01-T-045-04]] = Braut Rothe 1871 [[EIK_KB006-01-H-058-28]]
+5. Taufe 1857 Johann Friedrich [[EIK_KB004-01-T-082-08]] = Bräutigam Waterkotte 1884 [[EIK_KB006-01-H-207-13]]
+6. Taufe 1872 Wilhelm Ernst [[EIK_KB005-01-T-228-198]] = Bräutigam Rothe 1896 [[EIK_KB019-01-H-105-65]]
+Mit 1–3 werden Idelmann und Kalb mit der größten Gruppe verbunden; 4–6 vermeiden nur Doppelpersonen in Eickel. Kalb ⚭ 1923 Maria Rothe ist nicht verknüpft (kein Eintrag, der Maria Ida belegt).
