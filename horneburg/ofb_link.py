@@ -1288,6 +1288,34 @@ for (t_, q_, z_) in sorted(ERZWUNGEN):
 if kind_familie_n:
     print(f"Kind->Familie: {kind_familie_n} Personen ohne Taufe einer Elternfamilie zugeordnet")
 
+# ------------------------------------------------------------ 4c. Geschwister (manuell, gemeinsame Eltern ohne eigenen Eintrag)
+# Verbindet zwei Personen als Geschwister (Quelle/Ziel als Erwähnung, z. B. H:<ID>:F).
+# Hat eine schon eine Elternfamilie, kommt die andere dazu; sonst entsteht eine auswärtige Elternfamilie (FA…, zählt in keiner Statistik).
+geschw_n = 0
+fam_nach_fid = {f["id"]: f for f in familien.values()}
+for (t_, q_, z_) in sorted(ERZWUNGEN):
+    if t_ != "Geschwister":
+        continue
+    pa, pb = pid.get(q_), pid.get(z_)
+    if not (pa and pb) or pa == pb:
+        continue
+    ef = sorted(personen[pa]["eltern_fam"] | personen[pb]["eltern_fam"])
+    if ef:
+        ziel_f = fam_nach_fid[ef[0]]
+    else:
+        fid_g = f"FA_G{geschw_n + 1:04d}"
+        ziel_f = {"id": fid_g, "mann": "", "frau": "", "heirat": [], "taufen": [], "auswaertig": True,
+                  "aus_heirat": [], "aus_kinder": set(), "aus": [], "tod_kinder": set(), "man_kinder": set()}
+        familien[f"GESCHW:{geschw_n + 1}"] = ziel_f
+        fam_nach_fid[fid_g] = ziel_f
+    for px in (pa, pb):
+        if ziel_f["id"] not in personen[px]["eltern_fam"]:
+            personen[px]["eltern_fam"].add(ziel_f["id"])
+            ziel_f["man_kinder"].add(px)
+    geschw_n += 1
+if geschw_n:
+    print(f"Geschwister: {geschw_n} Geschwister-Verbindung(en) eingetragen")
+
 # Auswärtige nur als Verbindung: Gruppen (über Familien verbunden) ohne Horneburger Person fallen weg,
 # z. B. solange die Person=Person-Entscheidungen zu einem auswärtigen Eintrag noch offen sind
 _auf = UF()
