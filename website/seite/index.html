@@ -171,6 +171,7 @@ window.ofbZeige = () => {
 .ofb-netz .n-mark { display: inline-block; width: .65em; height: .65em; margin-inline-end: .4em; background-color: var(--color-fg); vertical-align: middle; }
 .ofb-netz .n-person { border-radius: 50%; }
 .ofb-netz .n-familie { transform: rotate(45deg); }
+.ofb-netz .n-aus { background-color: transparent; border: 1px dashed var(--color-fg); box-sizing: border-box; }
 .ofb-netz .n-liste { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
 .ofb-netz .n-liste li, .ofb-netz .n-anteil { display: grid; grid-template-columns: minmax(0, 1fr) minmax(3rem, 30%) 4rem; gap: var(--cds-gap-sm); align-items: center; font-size: var(--cds-font-size-caption); }
 .ofb-netz .n-balken { height: 10px; border-radius: 2px; width: var(--anteil); }
@@ -189,7 +190,8 @@ window.ofbZeige = () => {
 <script>
 (() => {
   // Familiennetz Horneburg. Daten: daten/familiennetz.json (horneburg/netzwerk.py, Gruppen- und Kurznamen von website/bauen.py).
-  // knoten[i] = [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe (größere Gruppen), verbundene Familien]
+  // knoten[i] = [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe (größere Gruppen), verbundene Familien,
+  //   auswärtig (1 = Person/Familie nur aus Kirchenbüchern anderer Pfarreien: verbindet Teilbäume, zählt aber nicht mit)]
   // kurz[i] = Kurzname (Familie: Familiennamen der Partner, Person: erster Vorname + Familienname) oder leer.
   // gruppen: art "g" = getrennte Gruppe (Komponente), art "t" = Teilgruppe, in = zugehörige Gruppe.
   // Ansichten: gesamt | gruppe (g<n> Gruppe, t<n> Teilgruppe darin hervorgehoben) | person (Umfeld).
@@ -218,6 +220,7 @@ window.ofbZeige = () => {
     <div class="n-row">
       <span><span class="n-mark n-person" aria-hidden="true"></span>Person</span>
       <span><span class="n-mark n-familie" aria-hidden="true"></span>Familie</span>
+      <span data-n="auswaertig-legende" hidden><span class="n-mark n-person n-aus" aria-hidden="true"></span>auswärtig (gestrichelt, nur Verbindung, nicht mitgezählt)</span>
       <span data-n="legende"></span>
     </div>
     <canvas role="img" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder"></canvas>
@@ -253,9 +256,12 @@ window.ofbZeige = () => {
     const kinder = new Set();
     kanten.forEach(([a, b]) => { nachbarn[a].push(b); nachbarn[b].push(a); });
     kanten.forEach(([a, b]) => { if (knoten[a][4]) kinder.add(a + '/' + b); });
+    // Auswärtige (knoten[i][8]) sind in teile nicht mitgezählt
+    const aus = (i) => knoten[i][8] === 1;
+    const auswaertig = daten.auswaertig || [0, 0];
     const familienzahl = teile.reduce((s, t) => s + t[1], 0);
-    const personenzahl = knoten.length - familienzahl;
-    const nameMitId = (i) => knoten[i][1] + ' · ' + knoten[i][0];
+    const personenzahl = teile.reduce((s, t) => s + t[0], 0);
+    const nameMitId = (i) => knoten[i][1] + ' · ' + knoten[i][0] + (aus(i) ? ' · auswärtig, nur Verbindung' : '');
     const suchtext = knoten.map((_, i) => nameMitId(i).toLocaleLowerCase('de-DE'));
     const nachId = new Map(knoten.map((k, i) => [k[0], i]));
     const alle = knoten.map((_, i) => i);
@@ -297,7 +303,10 @@ window.ofbZeige = () => {
 
     // ---- Übersicht oben
     feld('bilanz').textContent = format(personenzahl) + ' Personen · ' + format(familienzahl) +
-      ' Familien · ' + format(teile.length) + ' getrennte Gruppen (Personen ohne Familie einzeln gezählt)';
+      ' Familien · ' + format(teile.length) + ' getrennte Gruppen (Personen ohne Familie einzeln gezählt)' +
+      (auswaertig[0] ? ' · dazu ' + format(auswaertig[0]) + ' auswärtige Personen und ' + format(auswaertig[1]) +
+        ' Familien aus Kirchenbüchern anderer Pfarreien, die Teilbäume verbinden (gestrichelt, nicht mitgezählt)' : '');
+    feld('auswaertig-legende').hidden = !auswaertig[0];
     const einzeln = teile.filter(([p, f]) => p === 1 && f === 0).length;
     const kategorien = [['Größte zusammenhängende Gruppe', teile[0][0]],
       ['Andere verbundene Gruppen', personenzahl - einzeln - teile[0][0]], ['Ohne Familie', einzeln]];
@@ -451,17 +460,21 @@ window.ofbZeige = () => {
       const hervor = zustand.hervor;
       const punkte = new Map(zustand.sichtbar.map(i => [i, bildpunkt(i)]));
       for (const stark of [false, true]) {
-        ctx.beginPath();
-        for (const [a, b] of zustand.kanten) {
-          const drin = !hervor || (hervor.has(a) && hervor.has(b));
-          if (drin !== stark) continue;
-          ctx.moveTo(...punkte.get(a)); ctx.lineTo(...punkte.get(b));
+        for (const gestrichelt of [false, true]) {   // Verbindungen zu Auswärtigen gestrichelt
+          ctx.beginPath();
+          for (const [a, b] of zustand.kanten) {
+            const drin = !hervor || (hervor.has(a) && hervor.has(b));
+            if (drin !== stark || (aus(a) || aus(b)) !== gestrichelt) continue;
+            ctx.moveTo(...punkte.get(a)); ctx.lineTo(...punkte.get(b));
+          }
+          ctx.setLineDash(gestrichelt ? [4, 3] : []);
+          ctx.strokeStyle = palette.neutral;
+          ctx.globalAlpha = stark ? (detail ? 0.62 : hervor ? 0.5 : 0.28) : 0.1;
+          ctx.lineWidth = detail ? 1.15 : hervor && stark ? 1 : 0.75;
+          ctx.stroke();
         }
-        ctx.strokeStyle = palette.neutral;
-        ctx.globalAlpha = stark ? (detail ? 0.62 : hervor ? 0.5 : 0.28) : 0.1;
-        ctx.lineWidth = detail ? 1.15 : hervor && stark ? 1 : 0.75;
-        ctx.stroke();
       }
+      ctx.setLineDash([]);
       ctx.globalAlpha = 1;
       for (const [i, [x, y]] of punkte) {
         if (x < -12 || y < -12 || x > breite + 12 || y > hoehe + 12) continue;
@@ -473,7 +486,10 @@ window.ofbZeige = () => {
         ctx.beginPath();
         if (familie) { ctx.moveTo(x, y - r); ctx.lineTo(x + r, y); ctx.lineTo(x, y + r); ctx.lineTo(x - r, y); ctx.closePath(); }
         else ctx.arc(x, y, r, 0, Math.PI * 2);
-        ctx.fill();
+        if (aus(i)) {   // auswärtig: hohl mit gestricheltem Rand
+          ctx.fillStyle = palette.hintergrund; ctx.fill();
+          ctx.setLineDash([2, 2]); ctx.lineWidth = 1.2; ctx.strokeStyle = knotenFarbe(i); ctx.stroke(); ctx.setLineDash([]);
+        } else ctx.fill();
       }
       ctx.globalAlpha = 1;
       const schriftart = getComputedStyle(root).fontFamily;
@@ -562,10 +578,12 @@ window.ofbZeige = () => {
         : a === 'person' ? 'Umfeld: direkte Verbindungen und ein Schritt weiter'
         : (teileVon.has(oberVon(v.gruppe)) ? 'Farben und Namen: Teilgruppen (die zwei häufigsten Familiennamen und Zeitraum)' : 'Name: die zwei häufigsten Familiennamen und Zeitraum');
       const menge = zustand.hervor ? [...zustand.hervor] : zustand.sichtbar;
-      const f = menge.filter(i => knoten[i][4]).length;
+      const f = menge.filter(i => knoten[i][4] && !aus(i)).length;
+      const na = menge.filter(aus).length;
       const kz = zustand.hervor ? zustand.kanten.filter(([x, y]) => zustand.hervor.has(x) && zustand.hervor.has(y)).length : zustand.kanten.length;
-      feld('ausschnitt').textContent = format(menge.length - f) + ' Personen · ' + format(f) + ' Familien · ' +
-        format(kz) + ' Verbindungen' + (a === 'person' ? ' · bis zu zwei Schritte' : '');
+      feld('ausschnitt').textContent = format(menge.length - f - na) + ' Personen · ' + format(f) + ' Familien · ' +
+        format(kz) + ' Verbindungen' + (na ? ' · dazu ' + format(na) + ' auswärtig (nur Verbindung)' : '') +
+        (a === 'person' ? ' · bis zu zwei Schritte' : '');
       const liste = feld('umfeld');
       liste.replaceChildren();
       liste.hidden = a !== 'person' || !nachbarn[v.person].length;

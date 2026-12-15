@@ -154,8 +154,9 @@ def jahr(d):
 def nennungen():
     global G
     G = gruppen()
-    P = {p["PID"]: p for p in L("ofb_personen.csv")}
-    F = {f["FID"]: f for f in L("ofb_familien.csv")}
+    # auswärtige Personen/Familien (Auswaertig = J) verbinden nur Teilbäume und zählen nicht (Jörg 12/2026)
+    P = {p["PID"]: p for p in L("ofb_personen.csv") if p.get("Auswaertig") != "J"}
+    F = {f["FID"]: f for f in L("ofb_familien.csv") if f.get("Auswaertig") != "J"}
     von_taufe, von_tod, fam_von_heirat = {}, {}, {}
     for p in P.values():
         if p["Taufe_ID"]:
