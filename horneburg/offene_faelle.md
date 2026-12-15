@@ -53,3 +53,32 @@ Für B gibt es keine Taufe einer anderen Anna Maria Schwarzhoff um 1814/15 in Ho
 **Einschätzung:** nicht entscheidbar. Von keinem der beiden gibt es in Horneburg eine Heirat oder einen Tod, nach 1807 kommt kein Adolph Behler mehr vor. Die Familie bleibt deshalb vom übrigen Behler-Netz getrennt.
 
 **Was helfen würde:** Heirat oder Tod eines Adolph Behler nach 1807 in den Nachbarpfarreien (Datteln, Recklinghausen, Waltrop, Oer) oder ein Hinweis in Akten zur Vaterschaft.
+
+## Fall 28 – Idelmann, Sinder(n) und Kalb über Rothe/Waterkotte aus Eickel (offen, 12/2026)
+
+Im Familiennetz sind Idelmann (14 Personen, mit Heimeier) und Kalb (13 Personen) eigene Teilbäume, Friederike Rothe hängt über Sinder an der größten Gruppe. Die Verwandtschaft läuft über Familien in Eickel (Erzbistum Paderborn, St. Marien), deren Einträge nicht im OFB stehen. Hinweis darauf von WikiTree (Rothe-404, Rothe-403, Rothe-392, Rothe-327, Watterkotte-1/-2/-4, Kalb-136); die Eickeler Einträge unten sind von uns im Original gelesen (Matricula, nur Links).
+
+**Horneburger Quellen**
+- Maria Louise Rothe, geb. 6.2.1871 Eickel, ⚭ 1897 Theodor Idelmann gt. Schönebeck [[HOR_KB008_1-016-03]] [[STA_H_1897-035]] (Eltern Bergmann Ernst Rothe und † Friederike geb. Waterkotte), ⚭ 1905 Heimeier [[HOR_KB009_1-005-07]] (Eltern Ernst Rothe und Friederike Waterkotte in Riemke), † 1911 [[STA_S_1911-054]].
+- Friederike Rothe ⚭ 1908 Wilhelm Sinder [[HOR_KB009_1-010-07]], Eltern Ernst Rothe und Friederike Waterkotte in Eikel, Zeuge Ernst Rothe. → Schwester von Maria Louise (gleiche Eltern mit Vor- und Geburtsnamen).
+- Maria Waterkotte ⚭ 1911 Wilhelm Kalb [[HOR_KB009_1-015-04]], 22 J. 7 M. 10 T., Eltern Friedrich Waterkotte und Friederike Kohtenberg? in Eikel. Elisabeth Waterkotte ⚭ 1917 Wilhelm Schulte [[HOR_KB009_1-020-03]], gleiche Eltern (Kohlenberg?) → Schwestern.
+- Randvermerk bei der Taufe von Johannes Kalb: „Viduus Johannes Kalb matrimonium iniit cum Maria Rothe ex? Eikel die 5. Febr. 1923 in Horneburg“ [[HOR_KB007-052-10]] (Lesung von Jörg bestätigt 12/2026). Die Heirat 1923 selbst ist nicht erfasst (KB009_1 endet 1922).
+
+**Eickel St. Marien (Matricula, DE_EBAP_54508)**
+- Heiraten KB006-01-H Bild 58, 1871 Nr. 28: 4.11.1871 Ernst Rothe aus Nittritz in Schlesien, Bergmann in Eickel, 24 J., Sohn der unverehelichten Barbara Rosina Rothe zu Nittritz, ⚭ Friederica Waterkotte aus Eickel, 22 J., Eltern Bergmann Wilhelm Waterkotte und Louise Loens zu Eickel; Zeugen Ferdinand Lamm?, Bertha Waterkotte. https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=58
+- Heiraten KB006-01-H Bild 207, 1884 Nr. 13: 23.2.1884 Johann Friederich Waterkotte, Bergmann zu Eickel, 27 J., Eltern Wilhelm Waterkotte und Louise Loens zu Eickel, ⚭ Friederica Kohlenberg zu Eickel, 21 J., Eltern Friederich Kohlenberg und Angela Gerts? zu Eickel; Zeugen Heinr. Waterkotte, Wilhelm ?. https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=207
+- Taufen KB004-01-T Bild 45, 1849 Nr. 4: Bernardina Friederica, geb. 4.4.1849, getauft 15.4., Eltern Bergmann Wilhelm Waterkotte und Louise Loens, Holthausen?. https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB004-01-T/?pg=45
+- Taufen KB004-01-T Bild 82, 1857 Nr. 8: Johann Friedrich, geb. 12.3.1857, getauft 22.3., Eltern Bergmann Wilhelm Waterkotte und Louise Loens, Eickel; Paten Johann Wilhelm Waterkotte, Hermann Waterkotte in Hillen. https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB004-01-T/?pg=82
+- Taufen KB010-01-T Bild 319, 1888 Nr. 483: Anna Maria, geb. 17.9.1888, getauft 23.9., Eltern Bergmann Friedrich Waterkotte und Friederike Kohlenberg, Eickel; Paten Heinrich Waterkotte, Eickel, Ehefrau Anna Brockgreitens?; Randvermerk „getraut in Horneburg am 27/4 1911 mit Wilhelm Kalb“. https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=319
+- Taufen KB005-01-T Bild 228, 1872 Nr. 198: Wilhelm Ernst, geb. 5.11.1872, getauft 7.11., Eltern Bergmann Ernst Rothe und Friederike geb. Waterkotte, Eickel; Paten Wilhelm Waterkotte, Gertrud Loens? zu Eickel. https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB005-01-T/?pg=228
+- Heiraten KB019-01-H Bild 105, 1896 Nr. 65: 24.9.1896 Wilhelm Ernst Rothe, Bergmann Eickel, geb. 5.11.1872, Eltern Bergmann Ernst Rothe und Friederike Waterkotte (letztere tot) in Eickel, ⚭ Wilhelmine Schweden in Hordel, geb. 1875; Zeugen Joseph Kohlenberg, Franz Schweden. https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/?pg=105
+- Taufen KB014-01-T Bild 206, 1900 Nr. 712: Maria Ida, geb. 10.9.1900, getauft 16.9., Eltern Bergmann Wilhelm Rothe und Wilhelmine Schweden, Holsterhausen; Paten Ehefrau Ida Rothe, Hofstede, Franz Schweden, Bergmann, Eickel. Kein Randvermerk zur Heirat. https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB014-01-T/?pg=206
+- Noch nicht gelesen: Taufe Maria Louise Rothe 1871, KB005-01-T Bild 176 Nr. 16 (laut WikiTree).
+
+**Einschätzung**
+1. Rothe-Schwestern (Idelmann/Heimeier und Sinder): aus Horneburger Quellen allein belegt.
+2. Waterkotte-Schwestern (Kalb und Schulte 1917): aus Horneburger Quellen allein belegt.
+3. Kalb ↔ Idelmann über Waterkotte: Maria Waterkotte (Kalb) ist durch den Randvermerk der Eickeler Taufe 1888 sicher bestimmt. Ihr Vater Johann Friedrich und Friederica Waterkotte (Mutter von Maria Louise Rothe) haben laut beiden Eickeler Heiraten dieselben Eltern Wilhelm Waterkotte und Louise Loens, dazu die Taufen 1849 und 1857. Maria Waterkotte und Maria Louise Rothe sind damit Cousinen. Belegt, aber nur mit den Eickeler Einträgen.
+4. Kalb ↔ Idelmann über Rothe 1923: „Maria Rothe ex Eikel“ = Maria Ida, geb. 1900 Holsterhausen, Enkelin von Ernst Rothe, ist wahrscheinlich (Name, Herkunft Eickel, Taufpatin Ida Rothe), aber nicht durch einen Eintrag belegt. Die Heirat 1923 (Kirchenbuch nach 1922 oder Standesamt Waltrop 1923) würde es klären.
+
+**Offen:** wie die Eickeler Einträge ins OFB kommen (siehe Rückfrage an Jörg 12/2026). Bis dahin nichts verknüpft.
