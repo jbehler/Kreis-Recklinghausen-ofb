@@ -1920,7 +1920,7 @@
 ;Tod->Person;STA_S_1908-201;T:HOR_KB006_1-018-02:K;"Taufe 1844, Geburtsjahr lt. Alter ≈1844; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1909-030;T:HOR_KB007-026-08:K;"Taufe 1876, Geburtsjahr lt. Alter ≈1877; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1910-035;T:HOR_KB007-037-10:K;"Taufe 1882, Geburtsjahr lt. Alter ≈1883; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1910-097;T:HOR_KB006_1-032-03:K;"Taufe 1854, Geburtsjahr lt. Alter ≈1855; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Dina von der Wiede (Heirat/Kinder 1887–1887)"
+;Tod->Person;STA_S_1910-097;T:HOR_KB006_1-032-03:K;"Taufe 1854, Geburtsjahr lt. Alter ≈1855; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Bernardine Wilhelmine von der Wiede (Heirat/Kinder 1880–1880)"
 ;Tod->Person;STA_S_1911-058;T:HOR_KB006_1-027-01:K;"Taufe 1851, Geburtsjahr lt. Alter ≈1851; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1912-052;T:HOR_KB006_1-035-01:K;"Taufe 1856, Geburtsjahr lt. Alter ≈1856; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1915-061;T:HOR_KB006_1-020-09:K;"Taufe 1846, Geburtsjahr lt. Alter ≈1847; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
@@ -2131,20 +2131,20 @@
 ;Tod->Person;STA_S_1876-073;T:HOR_KB003-027-11:K;"Taufe 1807, Geburtsjahr lt. Alter ≈1807; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1877-031;T:HOR_KB003-048-05:K;"Taufe 1824, Geburtsjahr lt. Alter ≈1824; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1879-075;T:HOR_KB007-014-01:K;"Taufe 1868, Geburtsjahr lt. Alter ≈1870; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1882-002;T:HOR_KB003-043-01:K;"Taufe 1820, Geburtsjahr lt. Alter ≈1820; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Josephina Kiep (Heirat/Kinder 1852–1866)"
+;Tod->Person;STA_S_1882-002;T:HOR_KB003-043-01:K;"Taufe 1820, Geburtsjahr lt. Alter ≈1820; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Josephine Kiep (Heirat/Kinder 1857–1866)"
 ;Tod->Person;STA_S_1882-025;T:HOR_KB006_1-048-08:K;"Taufe 1862, Geburtsjahr lt. Alter ≈1863; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1884-071;T:HOR_KB007-040-04:K;"Taufe 1884, Geburtsjahr lt. Alter ≈1884; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1885-074;T:HOR_KB007-042-09:K;"Taufe 1885, Geburtsjahr lt. Alter ≈1885; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1889-046;T:HOR_KB007-003-03:K;"Taufe 1863, Geburtsjahr lt. Alter ≈1864; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt; als einziger alle Vornamen gleich"
 ;Tod->Person;STA_S_1889-089;T:HOR_KB007-049-08:K;"Taufe 1889, Geburtsjahr lt. Alter ≈1889; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1890-126;T:HOR_KB003-035-03:K;"Taufe 1814, Geburtsjahr lt. Alter ≈1814; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag; zugleich Ehemann von Bernardine Stratmann; andere Kandidaten haben bereits einen Sterbeeintrag (Heirat/Kinder 1856–1856)"
+;Tod->Person;STA_S_1890-126;T:HOR_KB003-035-03:K;"Taufe 1814, Geburtsjahr lt. Alter ≈1814; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag; zugleich Ehemann von Bernardine Stratman; andere Kandidaten haben bereits einen Sterbeeintrag (Heirat/Kinder 1858–1858)"
 ;Tod->Person;STA_S_1893-065;T:HOR_KB007-050-05:K;"Taufe 1890, Geburtsjahr lt. Alter ≈1891; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1893-072;T:HOR_KB007-052-06:K;"Taufe 1891, Geburtsjahr lt. Alter ≈1891; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1895-002;T:HOR_KB007-058-06:K;"Taufe 1894, Geburtsjahr lt. Alter ≈1894; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1895-105;T:HOR_KB006_1-020-01:K;"Taufe 1845, Geburtsjahr lt. Alter ≈1845; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt; zugleich Ehefrau von Joseph Wilh. Julius Möller (Heirat/Kinder 1867–1867)"
+;Tod->Person;STA_S_1895-105;T:HOR_KB006_1-020-01:K;"Taufe 1845, Geburtsjahr lt. Alter ≈1845; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt; zugleich Ehefrau von Joseph Julius Möller (Heirat/Kinder 1869–1869)"
 ;Tod->Person;STA_S_1896-021;T:HOR_KB007-036-08:K;"Taufe 1881, Geburtsjahr lt. Alter ≈1882; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1898-058;T:HOR_KB007-032-07:K;"Taufe 1879, Geburtsjahr lt. Alter ≈1879; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1903-055;T:HOR_KB006_1-019-04:K;"Taufe 1845, Geburtsjahr lt. Alter ≈1845; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Helena Tappe gt. Göddeken (Heirat/Kinder 1875–1875)"
+;Tod->Person;STA_S_1903-055;T:HOR_KB006_1-019-04:K;"Taufe 1845, Geburtsjahr lt. Alter ≈1845; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Helena Tappe genannt Göddeken (Heirat/Kinder 1874–1874)"
 ;Tod->Person;STA_S_1903-153;T:HOR_KB007-079-02:K;"Taufe 1903, Geburtsjahr lt. Alter ≈1903; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1918-183;T:HOR_KB007-048-02:K;"Taufe 1888, Geburtsjahr lt. Alter ≈1889; alle Vornamen / Rufname gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB002_3-009-19;T:HOR_KB002_1-012-02:K;"Taufe 1733, Geburtsjahr lt. Alter ≈1730; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 15 Tage vor dem Tod; Eltern passen"
@@ -2172,7 +2172,7 @@
 ;Tod->Person;STA_S_1879-029;T:HOR_KB007-028-05:K;"Taufe 1877, Geburtsjahr lt. Alter ≈1877; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;STA_S_1879-067;T:HOR_KB003-029-03:K;"Taufe 1809, Geburtsjahr lt. Alter ≈1808; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Loise Wesener (Heirat/Kinder 1842–1842)"
 ;Tod->Person;STA_S_1880-027;T:HOR_KB006_1-018-01:K;"Taufe 1844, Geburtsjahr lt. Alter ≈1844; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1881-017;T:HOR_KB003-045-04:K;"Taufe 1821, Geburtsjahr lt. Alter ≈1822; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Elisabeth Schültken (Heirat/Kinder 1855–1855)"
+;Tod->Person;STA_S_1881-017;T:HOR_KB003-045-04:K;"Taufe 1821, Geburtsjahr lt. Alter ≈1822; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Elisabeth Schülken (Heirat/Kinder 1858–1858)"
 ;Tod->Person;STA_S_1881-023;T:HOR_KB003-038-03:K;"Taufe 1816, Geburtsjahr lt. Alter ≈1816; Eltern passen; Mutter-Familienname passt; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;STA_S_1881-049;T:HOR_KB003-029-10:K;"Taufe 1809, Geburtsjahr lt. Alter ≈1809; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1881-060;T:HOR_KB007-010-01:K;"Taufe 1866, Geburtsjahr lt. Alter ≈1866; Eltern passen; Mutter-Familienname passt"
@@ -2212,8 +2212,8 @@
 ;Tod->Person;STA_S_1904-053;T:HOR_KB007-024-07:K;"Taufe 1874, Geburtsjahr lt. Alter ≈1875; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1904-101;T:HOR_KB007-081-06:K;"Taufe 1904, Geburtsjahr lt. Alter ≈1904; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1904-173;T:HOR_KB007-065-11:K;"Taufe 1898, Geburtsjahr lt. Alter ≈1897; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;STA_S_1905-143;T:HOR_KB006_1-048-02:K;"Taufe 1862, Geburtsjahr lt. Alter ≈1862; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Maria Catharina Brinkert (Heirat/Kinder 1886–1886)"
-;Tod->Person;STA_S_1907-018;T:HOR_KB006_1-010-09:K;"Taufe 1839, Geburtsjahr lt. Alter ≈1840; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Josepha Stratmann (Heirat/Kinder 1874–1874)"
+;Tod->Person;STA_S_1905-143;T:HOR_KB006_1-048-02:K;"Taufe 1862, Geburtsjahr lt. Alter ≈1862; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Maria Brinkert (Heirat/Kinder 1887–1887)"
+;Tod->Person;STA_S_1907-018;T:HOR_KB006_1-010-09:K;"Taufe 1839, Geburtsjahr lt. Alter ≈1840; Eltern passen; Mutter-Familienname passt; zugleich Ehemann von Josephine Stratmann (Heirat/Kinder 1882–1882)"
 ;Tod->Person;STA_S_1907-068;T:HOR_KB006_1-032-07:K;"Taufe 1855, Geburtsjahr lt. Alter ≈1855; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1910-039;T:HOR_KB006_1-032-01:K;"Taufe 1854, Geburtsjahr lt. Alter ≈1855; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;STA_S_1913-045;T:HOR_KB007-055-01:K;"Taufe 1892, Geburtsjahr lt. Alter ≈1892; Eltern passen; Mutter-Familienname passt"
@@ -2341,7 +2341,7 @@
 ;Tod->Person;HOR_KB008_2-056-05;T:HOR_KB007-069-10:K;"Taufe 1900, Geburtsjahr lt. Alter ≈1900; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;HOR_KB009_2-005-02;T:HOR_KB007-078-06:K;"Taufe 1903, Geburtsjahr lt. Alter ≈1903; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;STA_S_1878-058;T:HOR_KB003-054-01:K;"Taufe 1828, Geburtsjahr lt. Alter ≈1828; alle Vornamen / Rufname gleich; Eltern passen; zugleich Ehemann von Maria Elisabet Gertrud Altrogge gt. Nöle (Heirat/Kinder 1859–1859)"
-;Tod->Person;STA_S_1893-001;T:HOR_KB003-036-06:K;"Taufe 1815, Geburtsjahr lt. Alter ≈1816; alle Vornamen / Rufname gleich; Eltern passen; zugleich Ehefrau von Joseph Ketteler (Heirat/Kinder 1842–1842)"
+;Tod->Person;STA_S_1893-001;T:HOR_KB003-036-06:K;"Taufe 1815, Geburtsjahr lt. Alter ≈1816; alle Vornamen / Rufname gleich; Eltern passen; zugleich Ehefrau von Joseph Ketteler (Heirat/Kinder 1844–1844)"
 ;Tod->Person;STA_S_1902-145;T:HOR_KB006_1-049-06:K;"Taufe 1862, Geburtsjahr lt. Alter ≈1862; alle Vornamen / Rufname gleich; Eltern passen"
 ;Tod->Person;STA_S_1903-120;T:HOR_KB007-078-08:K;"Taufe 1903, Geburtsjahr lt. Alter ≈1903; alle Vornamen / Rufname gleich; Eltern passen"
 ;Tod->Person;STA_S_1907-146;T:HOR_KB006_1-043-11:K;"Taufe 1859, Geburtsjahr lt. Alter ≈1859; alle Vornamen / Rufname gleich; Eltern passen"
@@ -2353,107 +2353,107 @@
 ;Tod->Person;HOR_KB008_2-036-03;T:HOR_KB007-028-07:K;"Taufe 1877, Geburtsjahr lt. Alter ≈1876; alle Vornamen / Rufname gleich; Eltern passen"
 ;Tod->Person;HOR_KB008_2-045-03;T:HOR_KB007-052-09:K;"Taufe 1891, Geburtsjahr lt. Alter ≈1891; alle Vornamen / Rufname gleich; Eltern passen"
 ;Tod->Person;STA_S_1874-006;T:HOR_KB006_1-029-05:M;Ehefrau von Joseph Koppelkamp
-;Tod->Person;STA_S_1875-094;T:HOR_KB006_1-042-05:V;Ehemann von Lisette Voss
-;Tod->Person;STA_S_1875-102;T:HOR_KB003-053-08:M;Ehefrau von Joseph Halstrick
+;Tod->Person;STA_S_1875-094;T:HOR_KB007-009-04:V;Ehemann von Lisette Voss
+;Tod->Person;STA_S_1875-102;T:HOR_KB003-042-10:M;Ehefrau von Joseph Victor Halstrick
 ;Tod->Person;STA_S_1876-022;T:HOR_KB003-054-03:M;Ehefrau von Joseph Neveling
 ;Tod->Person;STA_S_1876-071;H:HOR_KB006_2-025-03:B;Ehemann von Anna Maria Gertrud Schwarzhoff
 ;Tod->Person;STA_S_1877-010;T:HOR_KB006_1-026-08:M;Ehefrau von Wilhelm Westermann
-;Tod->Person;STA_S_1877-075;T:HOR_KB006_1-012-09:V;Ehemann von Anna Margaretha Krause
-;Tod->Person;STA_S_1877-090;T:HOR_KB007-005-01:V;Ehemann von Anna Catharina Rottmann
+;Tod->Person;STA_S_1877-075;H:HOR_KB006_2-005-04:B;Ehemann von Anna Margaretha Krause
+;Tod->Person;STA_S_1877-090;T:HOR_KB007-013-06:V;Ehemann von Anna Maria Rottmann
 ;Tod->Person;STA_S_1878-031;H:HOR_KB006_2-006-04:F;Ehefrau von Adolph Stratmann
-;Tod->Person;STA_S_1878-055;T:HOR_KB006_1-014-10:V;Ehemann von Maria Catharina Opshoff
+;Tod->Person;STA_S_1878-055;T:HOR_KB006_1-003-04:V;Ehemann von Maria Catharina Ophoff
 ;Tod->Person;STA_S_1878-069;T:HOR_KB006_1-037-05:V;Ehemann von Anna Maria Burstedde
 ;Tod->Person;STA_S_1878-074;H:HOR_KB006_2-026-02:F;Ehefrau von Hubert Stratmann
-;Tod->Person;STA_S_1879-018;T:HOR_KB003-053-08:V;Ehemann von Clara Middeldorf
+;Tod->Person;STA_S_1879-018;T:HOR_KB003-042-10:V;Ehemann von Clara Middeldorf
 ;Tod->Person;STA_S_1879-020;T:HOR_KB007-026-06:V;Ehemann von Agnes Ketteler
 ;Tod->Person;STA_S_1880-058;T:HOR_KB007-027-03:M;Ehefrau von Theodor Idelmann gt. Schönebeck
 ;Tod->Person;STA_S_1880-067;H:HOR_KB006_2-009-03:F;Ehefrau von Bernard Sindern
 ;Tod->Person;STA_S_1881-015;T:HOR_KB003-044-02:V;Ehemann von Anna Maria Beckmann
-;Tod->Person;STA_S_1883-026;T:HOR_KB007-013-01:V;"Ehemann von Lisette Hövener; 2 Taufeltern-Einträge desselben Paares (1864–1868) zusammengeführt"
+;Tod->Person;STA_S_1883-026;T:HOR_KB007-005-05:V;"Ehemann von Elisabeth Hövener; 2 Taufeltern-Einträge desselben Paares (1864–1868) zusammengeführt"
 ;Tod->Person;STA_S_1883-064;T:HOR_KB003-054-03:V;Ehemann von Elisabeth Kleinmann
 ;Tod->Person;STA_S_1884-010;T:HOR_KB007-011-07:M;Ehefrau von Wilhelm Fimpler
 ;Tod->Person;STA_S_1884-034;T:HOR_KB007-028-02:V;Ehemann von Elisabeth Borgmann
-;Tod->Person;STA_S_1884-062;T:HOR_KB006_1-019-05:K;"Taufe 1845, Geburtsjahr lt. Alter ≈1845; Eltern passen; zugleich Ehemann von Maria Elisabeth Spörckel (Heirat/Kinder 1867–1867)"
+;Tod->Person;STA_S_1884-062;T:HOR_KB006_1-019-05:K;"Taufe 1845, Geburtsjahr lt. Alter ≈1845; Eltern passen; zugleich Ehemann von Maria Elis. Spörkel (Heirat/Kinder 1869–1869)"
 ;Tod->Person;STA_S_1884-098;T:HOR_KB006_1-010-08:V;Ehemann von Christina Elisabeth Wittenberg
-;Tod->Person;STA_S_1886-073;T:HOR_KB007-024-02:V;Ehemann von Gertrud Iffland
-;Tod->Person;STA_S_1887-035;T:HOR_KB007-007-02:M;Ehefrau von Wilh. Schulte
-;Tod->Person;STA_S_1887-109;T:HOR_KB007-017-09:V;"Ehemann von Lisette Söndern; 2 Taufeltern-Einträge desselben Paares (1870–1877) zusammengeführt"
+;Tod->Person;STA_S_1886-073;T:HOR_KB007-039-02:V;Ehemann von Gertrud Ifland
+;Tod->Person;STA_S_1887-035;T:HOR_KB006_1-031-04:M;Ehefrau von Wilhelm Schulte
+;Tod->Person;STA_S_1887-109;T:HOR_KB007-023-03:V;"Ehemann von Lisette Söndern; 2 Taufeltern-Einträge desselben Paares (1874–1877) zusammengeführt"
 ;Tod->Person;STA_S_1888-023;H:HOR_KB006_2-010-03:F;Ehefrau von Wilhelm Ketteler
-;Tod->Person;STA_S_1889-034;T:HOR_KB007-014-04:V;"Ehemann von Maria Agnes Maas gt Behlert; 2 Taufeltern-Einträge desselben Paares (1868–1881) zusammengeführt"
-;Tod->Person;STA_S_1889-039;T:HOR_KB007-019-01:M;Ehefrau von Carl Müschenborn
-;Tod->Person;STA_S_1890-107;H:HOR_KB006_2-014-05:B;Ehemann von Maria Elisabeth Bernardina Plankermann
+;Tod->Person;STA_S_1889-034;T:HOR_KB007-018-02:V;"Ehemann von Agnes Behlert gt. Maas; 2 Taufeltern-Einträge desselben Paares (1870–1881) zusammengeführt"
+;Tod->Person;STA_S_1889-039;T:HOR_KB007-036-08:M;Ehefrau von Carl Muschenborn
+;Tod->Person;STA_S_1890-107;T:HOR_KB006_1-043-14:V;Ehemann von Maria Elisabeth Bernardine Plankermann
 ;Tod->Person;STA_S_1890-138;T:HOR_KB007-041-14:M;"Ehefrau von Hermann Pennekamp; 2 Taufeltern-Einträge desselben Paares (1883–1885) zusammengeführt"
 ;Tod->Person;STA_S_1891-008;T:HOR_KB007-046-03:M;Ehefrau von Ernst Saarmann
 ;Tod->Person;STA_S_1891-011;T:HOR_KB006_1-026-08:V;Ehemann von Elisabeth Raulf
-;Tod->Person;STA_S_1891-069;T:HOR_KB006_1-032-04:M;Ehefrau von Franz Wegmann
+;Tod->Person;STA_S_1891-069;T:HOR_KB006_1-040-17:M;Ehefrau von Franz Wegmann
 ;Tod->Person;STA_S_1892-070;H:HOR_KB006_2-018-01:F;Ehefrau von Franz Borgmann
-;Tod->Person;STA_S_1892-114;T:HOR_KB007-041-18:M;Ehefrau von Wilh. Beste
-;Tod->Person;STA_S_1895-038;T:HOR_KB006_1-028-06:V;"Ehemann von Anna Maria Isenberg; 2 Taufeltern-Einträge desselben Paares (1849–1852) zusammengeführt"
-;Tod->Person;STA_S_1895-115;T:HOR_KB007-026-04:V;"Ehemann von Josephine Paul; 2 Taufeltern-Einträge desselben Paares (1874–1876) zusammengeführt"
+;Tod->Person;STA_S_1892-114;T:HOR_KB007-045-01:M;Ehefrau von Wilhelm Beste
+;Tod->Person;STA_S_1895-038;T:HOR_KB006_1-046-09:V;"Ehemann von Anna Isenberg; 2 Taufeltern-Einträge desselben Paares (1849–1861) zusammengeführt"
+;Tod->Person;STA_S_1895-115;T:HOR_KB007-023-06:V;"Ehemann von Josephina Paul; 2 Taufeltern-Einträge desselben Paares (1874–1876) zusammengeführt"
 ;Tod->Person;STA_S_1895-126;T:HOR_KB007-021-03:V;Ehemann von Gertrud Schäfer
 ;Tod->Person;STA_S_1897-051;T:HOR_KB007-011-07:V;Ehemann von Maria Catharina Rottmann
-;Tod->Person;STA_S_1898-120;T:HOR_KB006_1-034-08:V;Ehemann von Elisabeth Bergmann
+;Tod->Person;STA_S_1898-120;T:HOR_KB006_1-039-03:V;Ehemann von Elisabeth Bergman
 ;Tod->Person;STA_S_1899-051;T:HOR_KB007-062-07:V;Ehemann von Wilhelmina Bergforth gt. Küper
 ;Tod->Person;STA_S_1901-018;H:HOR_KB008_1-014-07:B;Ehemann von Elis. Gertrud Havermann geb. Iffland
-;Tod->Person;STA_S_1901-074;T:HOR_KB006_1-035-01:M;Ehefrau von Wilhelm Koch
-;Tod->Person;STA_S_1902-047;H:HOR_KB006_2-015-05:F;Ehefrau von Franz Adolph Beste
-;Tod->Person;STA_S_1902-140;T:HOR_KB006_1-041-21:V;Ehemann von Maria Honneke
+;Tod->Person;STA_S_1901-074;H:HOR_KB006_2-012-03:F;Ehefrau von Heinrich Wilhelm Koch
+;Tod->Person;STA_S_1902-047;T:HOR_KB006_1-048-04:M;Ehefrau von Adolph Beste
+;Tod->Person;STA_S_1902-140;T:HOR_KB006_1-031-05:V;Ehemann von Anna Maria Honeke
 ;Tod->Person;STA_S_1902-156;T:HOR_KB006_1-043-11:M;Ehefrau von Theodor Rombek
 ;Tod->Person;STA_S_1903-187;H:HOR_KB006_2-022-04:B;"Ehemann von Gertrud Stoltenbauer; 2 Taufeltern-Einträge desselben Paares (1868–1879) zusammengeführt"
 ;Tod->Person;STA_S_1903-189;T:HOR_KB007-005-05:M;Ehefrau von Johann Philipp Sarmann
-;Tod->Person;STA_S_1904-014;T:HOR_KB007-005-04:M;Ehefrau von Wilh. Stöve
+;Tod->Person;STA_S_1904-014;T:HOR_KB006_1-029-02:M;Ehefrau von Wilhelm Stöve
 ;Tod->Person;STA_S_1904-036;T:HOR_KB007-007-07:V;"Ehemann von Lisette Schulte Meckinghoven; 2 Taufeltern-Einträge desselben Paares (1854–1865) zusammengeführt"
-;Tod->Person;STA_S_1904-041;T:HOR_KB007-079-04:M;"Ehefrau von Wilhelm Beste; 2 Taufeltern-Einträge desselben Paares (1901–1903) zusammengeführt"
-;Tod->Person;STA_S_1904-045;T:HOR_KB006_1-034-08:M;Ehefrau von Hermann Sträterhoff
+;Tod->Person;STA_S_1904-041;T:HOR_KB007-071-06:M;"Ehefrau von Wilhelm Beste; 2 Taufeltern-Einträge desselben Paares (1901–1903) zusammengeführt"
+;Tod->Person;STA_S_1904-045;T:HOR_KB006_1-039-03:M;Ehefrau von Hermann Sträterhoff
 ;Tod->Person;STA_S_1904-062;T:HOR_KB006_1-037-05:M;Ehefrau von Franz Küper genannt Bergfort
 ;Tod->Person;STA_S_1904-142;H:HOR_KB008_1-020-07:B;Ehemann von Anna Maria Abenath geb. Stöve
-;Tod->Person;STA_S_1905-062;T:HOR_KB007-060-02:V;Ehemann von Elisabeth Netthövel
-;Tod->Person;STA_S_1905-126;T:HOR_KB007-043-09:M;"Ehefrau von Heinrich Fischer; 2 Taufeltern-Einträge desselben Paares (1886–1893) zusammengeführt"
-;Tod->Person;STA_S_1907-020;H:HOR_KB006_2-026-03:F;Ehefrau von Johannes Wieland
+;Tod->Person;STA_S_1905-062;T:HOR_KB007-047-04:V;Ehemann von Lisette Netthövel
+;Tod->Person;STA_S_1905-126;T:HOR_KB007-057-09:M;"Ehefrau von Heinrich Fischer; 2 Taufeltern-Einträge desselben Paares (1885–1893) zusammengeführt"
+;Tod->Person;STA_S_1907-020;T:HOR_KB007-027-05:M;Ehefrau von Johannes Wieland
 ;Tod->Person;STA_S_1907-108;T:HOR_KB007-082-02:M;Ehefrau von Hermann Havermann
 ;Tod->Person;STA_S_1911-054;H:HOR_KB009_1-005-07:F;Ehefrau von Heinrich Johann Heimeier
 ;Tod->Person;STA_S_1912-061;T:HOR_KB007-066-07:M;Ehefrau von Heinrich Schulte
 ;Tod->Person;STA_S_1912-104;H:HOR_KB008_1-012-06:B;Ehemann von Bernardine Wehs
-;Tod->Person;STA_S_1913-115;T:HOR_KB007-076-02:M;Ehefrau von Wilhelm Lukas
-;Tod->Person;STA_S_1914-031;T:HOR_KB007-055-10:M;Ehefrau von Friederich Bergforth gt. Küper
+;Tod->Person;STA_S_1913-115;T:HOR_KB007-055-02:M;Ehefrau von Wilhelm Lucas
+;Tod->Person;STA_S_1914-031;T:HOR_KB007-066-05:M;Ehefrau von Friederich Bergforth gt Küper
 ;Tod->Person;STA_S_1914-050;H:HOR_KB009_1-017-02:F;Ehefrau von Michael Kuzlan
-;Tod->Person;STA_S_1915-013;T:HOR_KB007-040-11:V;Ehemann von Elisabeth Schülken
+;Tod->Person;STA_S_1915-013;T:HOR_KB007-049-09:V;Ehemann von Elis. Schülken
 ;Tod->Person;STA_S_1915-204;T:HOR_KB007-056-10:V;Ehemann von Sybilla Sinder
-;Tod->Person;STA_S_1916-035;T:HOR_KB006_1-023-03:K;"Taufe 1848, Geburtsjahr lt. Alter ≈1849; Eltern passen; zugleich Ehemann von Elis. Wesener (Heirat/Kinder 1882–1882)"
-;Tod->Person;STA_S_1916-058;T:HOR_KB007-031-01:V;Ehemann von Josephine Ketteler
-;Tod->Person;STA_S_1916-109;T:HOR_KB007-032-01:M;"Ehefrau von Gottfried Behler; 2 Taufeltern-Einträge desselben Paares (1876–1879) zusammengeführt"
+;Tod->Person;STA_S_1916-035;T:HOR_KB006_1-023-03:K;"Taufe 1848, Geburtsjahr lt. Alter ≈1849; Eltern passen; zugleich Ehemann von Elisabeth Wesener (Heirat/Kinder 1874–1874)"
+;Tod->Person;STA_S_1916-058;T:HOR_KB007-049-05:V;Ehemann von Josephine Kettler
+;Tod->Person;STA_S_1916-109;T:HOR_KB007-027-08:M;"Ehefrau von Godfried Behler; 2 Taufeltern-Einträge desselben Paares (1876–1892) zusammengeführt"
 ;Tod->Person;STA_S_1917-018;T:HOR_KB007-040-01:V;Ehemann von Maria Cath. Droste
-;Tod->Person;STA_S_1918-040;T:HOR_KB007-073-07:V;"Ehemann von Therese Schütte; 2 Taufeltern-Einträge desselben Paares (1887–1901) zusammengeführt"
+;Tod->Person;STA_S_1918-040;T:HOR_KB007-046-02:V;"Ehemann von Theresia Schütte; 2 Taufeltern-Einträge desselben Paares (1887–1901) zusammengeführt"
 ;Tod->Person;STA_S_1918-145;T:HOR_KB006_1-037-02:K;"Taufe 1857, Geburtsjahr lt. Alter ≈1857; Eltern passen; zugleich Ehemann von Elisabeth Halstrick (Heirat/Kinder 1891–1891)"
-;Tod->Person;STA_S_1918-196;T:HOR_KB007-070-05:V;"Ehemann von Gertrud Heinkhoff; 2 Taufeltern-Einträge desselben Paares (1882–1900) zusammengeführt"
-;Tod->Person;STA_S_1918-197;T:HOR_KB007-070-05:M;Ehefrau von August Koppelkamp
-;Tod->Person;STA_S_1918-244;T:HOR_KB007-024-04:V;"Ehemann von Maria Pflips; 2 Taufeltern-Einträge desselben Paares (1874–1888) zusammengeführt"
+;Tod->Person;STA_S_1918-196;T:HOR_KB007-057-12:V;"Ehemann von Gertrud Heinkholt; 2 Taufeltern-Einträge desselben Paares (1893–1900) zusammengeführt"
+;Tod->Person;STA_S_1918-197;T:HOR_KB007-057-12:M;Ehefrau von August Koppelkamp
+;Tod->Person;STA_S_1918-244;T:HOR_KB007-047-07:V;"Ehemann von Maria Philips; 2 Taufeltern-Einträge desselben Paares (1874–1888) zusammengeführt"
 ;Tod->Person;STA_S_1921-032;H:HOR_KB009_1-015-03:B;Ehemann von Maria Liebing
 ;Tod->Person;STA_S_1921-049;H:HOR_KB008_1-020-02:F;Ehefrau von Heinrich Ferdinand Hölken
 ;Tod->Person;STA_S_1922-109;T:HOR_KB006_1-038-04:K;"Taufe 1858, Geburtsjahr lt. Alter ≈1858; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Maria Hölken (Heirat/Kinder 1886–1886)"
 ;Tod->Person;STA_S_1923-130;T:HOR_KB007-080-04:V;Ehemann von Gertrud Baumann
-;Tod->Person;STA_S_1924-045;T:HOR_KB006_1-023-07:K;"Taufe 1848, Geburtsjahr lt. Alter ≈1848; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Elisabeth Elfert (Heirat/Kinder 1894–1894)"
+;Tod->Person;STA_S_1924-045;T:HOR_KB006_1-023-07:K;"Taufe 1848, Geburtsjahr lt. Alter ≈1848; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Lisette Elfert (Heirat/Kinder 1876–1876)"
 ;Tod->Person;STA_S_1925-011;T:HOR_KB007-052-06:M;Ehefrau von Otto Wach
-;Tod->Person;STA_S_1925-021;H:HOR_KB008_1-008-01:B;Ehemann von Elise Stoltenbauer
-;Tod->Person;STA_S_1925-023;H:HOR_KB008_1-013-02:B;"Ehemann von Maria Josephine Inkmann; 3 Taufeltern-Einträge desselben Paares (1892–1902) zusammengeführt"
-;Tod->Person;STA_S_1926-033;H:STA_H_1882-013:F;"Ehefrau von Theodor Rombeck; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;STA_S_1925-021;T:HOR_KB007-046-10:V;Ehemann von Elis. Stoltenbauer
+;Tod->Person;STA_S_1925-023;T:HOR_KB007-075-10:V;"Ehemann von Josepha Inkmann; 3 Taufeltern-Einträge desselben Paares (1892–1902) zusammengeführt"
+;Tod->Person;STA_S_1926-033;T:HOR_KB007-037-08:M;"Ehefrau von Theodor Rombeck; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;STA_S_1926-078;T:HOR_KB007-078-08:V;Ehemann von Maria Behler
 ;Tod->Person;STA_S_1926-120;T:HOR_KB007-075-02:M;Ehefrau von Wilhelm Sinder
 ;Tod->Person;STA_S_1927-074;H:HOR_KB009_1-012-01:B;Ehemann von Theresia Heisterkamp
-;Tod->Person;STA_S_1928-086;T:HOR_KB007-057-11:V;Ehemann von Maria Lipperheide
-;Tod->Person;STA_S_1929-082;T:HOR_KB006_1-039-02:K;"Taufe 1858, Geburtsjahr lt. Alter ≈1858; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Joseph Heinrich Fimpler (Heirat/Kinder 1879–1879)"
+;Tod->Person;STA_S_1928-086;T:HOR_KB007-072-07:V;Ehemann von Maria Lipperhaide
+;Tod->Person;STA_S_1929-082;T:HOR_KB006_1-039-02:K;"Taufe 1858, Geburtsjahr lt. Alter ≈1858; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Henrich Fimpler (Heirat/Kinder 1882–1882)"
 ;Tod->Person;STA_S_1930-124;H:HOR_KB009_1-010-08:F;Ehefrau von Hubert Stratmann
 ;Tod->Person;STA_S_1932-050;T:HOR_KB007-058-09:K;"Taufe 1894, Geburtsjahr lt. Alter ≈1895; alle Vornamen / Rufname gleich; Vornamen exakt gleich; andere Kandidaten haben bereits einen Sterbeeintrag; zugleich Ehefrau von Johannes Wieland; andere Kandidaten haben bereits einen Sterbeeintrag (Heirat/Kinder 1920–1920)"
-;Tod->Person;STA_S_1934-021;H:HOR_KB008_1-011-02:B;Ehemann von Lisette Hüttner
+;Tod->Person;STA_S_1934-021;T:HOR_KB007-055-09:V;Ehemann von Elisabeth Hüttner
 ;Tod->Person;STA_S_1934-060;T:HOR_KB007-048-03:K;"Taufe 1889, Geburtsjahr lt. Alter ≈1889; alle Vornamen / Rufname gleich; Vornamen exakt gleich; andere Kandidaten haben bereits einen Sterbeeintrag; zugleich Ehemann von Maria Aufderheide; andere Kandidaten haben bereits einen Sterbeeintrag (Heirat/Kinder 1917–1917)"
-;Tod->Person;STA_S_1934-082;T:HOR_KB007-075-05:V;"Ehemann von Antonette Lukas; 2 Taufeltern-Einträge desselben Paares (1885–1902) zusammengeführt"
+;Tod->Person;STA_S_1934-082;H:STA_H_1885-030:B;"Ehemann von Antonetta Agnes Lucas; 2 Taufeltern-Einträge desselben Paares (1885–1888) zusammengeführt"
 ;Tod->Person;STA_S_1935-115;H:HOR_KB009_1-007-10:B;Ehemann von Maria Gertrud Hörsgen
 ;Tod->Person;STA_S_1936-048;H:HOR_KB009_1-024-06:B;Ehemann von Auguste Elfert
 ;Tod->Person;HOR_KB001_3-008-02;H:HOR_KB001_2-004-05:F;Ehefrau von Vincent Woestkamp
-;Tod->Person;HOR_KB001_3-011-01;T:HOR_KB001_1-015-08:V;Ehemann von Agnes Mechtildis 
+;Tod->Person;HOR_KB001_3-011-01;H:HOR_KB001_2-003-01:B;Ehemann von Agnes Mechtildis Averbeck
 ;Tod->Person;HOR_KB001_3-011-12;T:HOR_KB001_1-037-09:K;"Taufe 1682, Geburtsjahr lt. Alter ≈1678; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 125 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-011-13;T:HOR_KB001_1-037-08:K;"Taufe 1682, Geburtsjahr lt. Alter ≈1678; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 239 Tage vor dem Tod"
-;Tod->Person;HOR_KB001_3-011-22;T:HOR_KB001_1-015-08:M;Ehefrau von Wilhelm Bartholdus Rive
+;Tod->Person;HOR_KB001_3-011-22;H:HOR_KB001_2-003-01:F;Ehefrau von Wilhelmus Bartholdus Rive
 ;Tod->Person;HOR_KB001_3-012-03;T:HOR_KB001_1-039-08:K;"Taufe 1685, Geburtsjahr lt. Alter ≈1682; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 4 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-012-14;T:HOR_KB001_1-041-01:K;"Taufe 1689, Geburtsjahr lt. Alter ≈1686; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 1 Tage vor dem Tod"
 ;Tod->Person;HOR_KB001_3-012-26;T:HOR_KB001_1-042-12:K;"Taufe 1691, Geburtsjahr lt. Alter ≈1688; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 6 Tage vor dem Tod; andere Kandidaten haben bereits einen Sterbeeintrag"
@@ -2486,32 +2486,32 @@
 ;Tod->Person;HOR_KB002_3-007-22;T:HOR_KB002_1-008-04:K;"Taufe 1729, Geburtsjahr lt. Alter ≈1726; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 28 Tage vor dem Tod"
 ;Tod->Person;HOR_KB002_3-007-26;T:HOR_KB002_1-007-11:K;"Taufe 1728, Geburtsjahr lt. Alter ≈1726; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 220 Tage vor dem Tod"
 ;Tod->Person;HOR_KB002_3-008-02;T:HOR_KB002_1-008-07:K;"Taufe 1729, Geburtsjahr lt. Alter ≈1726; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 46 Tage vor dem Tod"
-;Tod->Person;HOR_KB002_3-008-18;H:HOR_KB001_2-016-05:B;Ehemann von Gertrudis Asbeck
+;Tod->Person;HOR_KB002_3-008-18;T:HOR_KB001_1-056-04:V;Ehemann von Gertrudis Asbeck
 ;Tod->Person;HOR_KB002_3-010-15;T:HOR_KB002_1-013-10:K;"Taufe 1735, Geburtsjahr lt. Alter ≈1732; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 364 Tage vor dem Tod"
-;Tod->Person;HOR_KB002_3-011-18;T:HOR_KB001_1-048-09:M;Ehefrau von Joes Theodorus Schluters
-;Tod->Person;HOR_KB002_3-011-23;H:HOR_KB002_2-008-12:F;Ehefrau von Joannes Theodorus Reinken
+;Tod->Person;HOR_KB002_3-011-18;H:HOR_KB001_2-015-04:F;Ehefrau von Theodorus Schlüter
+;Tod->Person;HOR_KB002_3-011-23;T:HOR_KB002_1-016-08:M;Ehefrau von Joannes Theodorus Reinkens
 ;Tod->Person;HOR_KB002_3-012-17;H:HOR_KB002_2-009-04:F;Ehefrau von Joannes Delweg
 ;Tod->Person;HOR_KB002_3-013-08;H:HOR_KB002_2-010-10:F;Ehefrau von Joannes Delweg
-;Tod->Person;HOR_KB002_3-014-03;T:HOR_KB002_1-007-05:M;Ehefrau von Joannes Wernerus Hemmerde
+;Tod->Person;HOR_KB002_3-014-03;T:HOR_KB002_1-003-11:M;Ehefrau von Joannes Wernerus Hemmerde
 ;Tod->Person;HOR_KB002_3-018-08;T:HOR_KB002_1-020-04:M;Ehefrau von Joannes Christophorus Weyhoff
-;Tod->Person;HOR_KB002_3-022-15;T:HOR_KB002_1-013-03:M;Ehefrau von Joannes Nicolaus Ellinghaus
+;Tod->Person;HOR_KB002_3-022-15;H:HOR_KB002_2-007-02:F;Ehefrau von Joannes Nicolaus Ellinghaus
 ;Tod->Person;HOR_KB002_3-023-06;T:HOR_KB002_1-017-02:M;Ehefrau von Joannes Jäger
 ;Tod->Person;HOR_KB002_3-025-01;H:HOR_KB002_2-018-03:F;Ehefrau von Johann Heinrich Padenberg
-;Tod->Person;HOR_KB002_3-026-10;H:HOR_KB002_2-019-05:F;Ehefrau von Johann Heinrich Möllers
-;Tod->Person;HOR_KB005-005-01;T:HOR_KB002_1-019-09:V;Ehemann von Maria Elisabeth Hartman
-;Tod->Person;HOR_KB005-005-02;H:HOR_KB002_2-012-06:B;Ehemann von Anna Catharina Wissman
+;Tod->Person;HOR_KB002_3-026-10;T:HOR_KB002_1-035-08:M;Ehefrau von Joannes Henricus Möllers
+;Tod->Person;HOR_KB005-005-01;T:HOR_KB002_1-018-07:V;Ehemann von Maria Elisabetha Hartman
+;Tod->Person;HOR_KB005-005-02;T:HOR_KB002_1-030-03:V;Ehemann von Anna Catharina Wißmans
 ;Tod->Person;HOR_KB005-005-03;T:HOR_KB002_1-024-05:V;"Ehemann von Anna Maria Hoffzumberge; 2 Taufeltern-Einträge desselben Paares (1741–1748) zusammengeführt"
-;Tod->Person;HOR_KB005-006-01;T:HOR_KB002_1-019-01:V;"Ehemann von Elisabeth Hölken; 2 Taufeltern-Einträge desselben Paares (1737–1743) zusammengeführt"
+;Tod->Person;HOR_KB005-006-01;T:HOR_KB002_1-014-10:V;"Ehemann von Elisabetha Kolken; 2 Taufeltern-Einträge desselben Paares (1737–1743) zusammengeführt"
 ;Tod->Person;HOR_KB005-006-05;H:HOR_KB002_2-023-05:B;Ehemann von Christina Elisabeth Hallstrick gen. Grütholts
-;Tod->Person;HOR_KB005-006-12;T:HOR_KB002_1-013-11:M;Ehefrau von Joannes Wilhelmus Bencke
-;Tod->Person;HOR_KB005-006-13;T:HOR_KB002_1-019-06:V;Ehemann von Anna Catharina Hümeling
+;Tod->Person;HOR_KB005-006-12;T:HOR_KB002_1-027-05:M;Ehefrau von Wilhelmus Bencke
+;Tod->Person;HOR_KB005-006-13;T:HOR_KB002_1-021-08:V;Ehemann von Anna Catharina Hümelings
 ;Tod->Person;HOR_KB005-006-20;T:HOR_KB002_1-029-08:M;Ehefrau von Joannes Adolphus Schencke
 ;Tod->Person;HOR_KB005-007-08;H:HOR_KB002_2-022-05:F;Ehefrau von Johann Adolph Uphoff
-;Tod->Person;HOR_KB005-007-19;H:HOR_KB002_2-019-02:B;Ehemann von Angela Elisabeth Wulff
-;Tod->Person;HOR_KB005-007-20;T:HOR_KB002_1-041-09:M;Ehefrau von Joannes Franciscus Döhne
+;Tod->Person;HOR_KB005-007-19;T:HOR_KB002_1-040-07:V;Ehemann von Angelina Elisabetha Wulff
+;Tod->Person;HOR_KB005-007-20;T:HOR_KB002_1-039-02:M;Ehefrau von Joannes Franciscus Döhne
 ;Tod->Person;HOR_KB005-007-22;H:HOR_KB004-009-06:B;Ehemann von Anna Clara Klövers
 ;Tod->Person;HOR_KB005-007-26;H:HOR_KB002_2-013-02:F;Ehefrau von Joannes Nicolaus Reckman
-;Tod->Person;HOR_KB005-007-27;H:HOR_KB002_2-026-01:B;Ehemann von Anna Maria Wispelinghoff
+;Tod->Person;HOR_KB005-007-27;T:HOR_KB002_1-052-12:V;Ehemann von Anna Maria Wispelinghoff
 ;Tod->Person;HOR_KB005-008-05;H:HOR_KB002_2-023-05:F;Ehefrau von Johann Heinrich Möller
 ;Tod->Person;HOR_KB005-008-12;T:HOR_KB002_1-043-05:V;Ehemann von Christina Maria Witte
 ;Tod->Person;HOR_KB005-009-27;T:HOR_KB003-020-06:K;"Taufe 1795, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 146 Tage vor dem Tod"
@@ -2529,148 +2529,148 @@
 ;Tod->Person;HOR_KB005-011-38;T:HOR_KB003-026-20:K;"Taufe 1805, Geburtsjahr lt. Alter ≈1802; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 135 Tage vor dem Tod; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB005-013-20;H:HOR_KB004-011-08:B;Ehemann von Anna Maria Agnes Möller
 ;Tod->Person;HOR_KB005-013-23;H:HOR_KB004-012-05:F;Ehefrau von Johann Hauve
-;Tod->Person;HOR_KB005-013-25;T:HOR_KB003-007-14:M;Ehefrau von Wilhelmus Bencke
+;Tod->Person;HOR_KB005-013-25;T:HOR_KB002_1-052-10:M;Ehefrau von Wilhelmus Bencke
 ;Tod->Person;HOR_KB005-013-28;H:HOR_KB004-011-02:F;Ehefrau von Johann Franz Fleitman
-;Tod->Person;HOR_KB005-013-32;T:HOR_KB003-010-10:V;Ehemann von Elisabetha Mechtildis Hemerde
-;Tod->Person;HOR_KB005-014-04;T:HOR_KB003-026-09:V;"Ehemann von Elisabetha Fleitman; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB005-013-32;H:HOR_KB002_2-025-07:B;Ehemann von Maria Elisabeth Hemerde
+;Tod->Person;HOR_KB005-014-04;H:HOR_KB004-013-08:B;"Ehemann von Maria Elisabeth Fleitman; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB005-014-15;T:HOR_KB003-013-01:M;Ehefrau von Wilhelmus Bröß
-;Tod->Person;HOR_KB005-015-01;H:HOR_KB004-008-05:B;Ehemann von Elisabeth Steinkuhle
-;Tod->Person;HOR_KB005-015-02;T:HOR_KB003-026-01:V;Ehemann von Angela Aldenbrinck
-;Tod->Person;HOR_KB005-015-06;T:HOR_KB003-028-05:V;Ehemann von Elisabetha Jäger
+;Tod->Person;HOR_KB005-015-01;T:HOR_KB003-009-02:V;Ehemann von Catharina Elisabetha Steinkuhle
+;Tod->Person;HOR_KB005-015-02;H:HOR_KB004-014-12:B;Ehemann von Angela Aldenbrinck
+;Tod->Person;HOR_KB005-015-06;H:HOR_KB004-015-07:B;Ehemann von Elisabeth Jäger
 ;Tod->Person;HOR_KB005-015-12;T:HOR_KB003-007-12:V;Ehemann von Helena Funcke
 ;Tod->Person;HOR_KB005-015-14;H:HOR_KB004-007-01:F;Ehefrau von Caspar Rensing
-;Tod->Person;HOR_KB005-015-16;T:HOR_KB003-026-01:M;Ehefrau von Theodorus Lindeman
+;Tod->Person;HOR_KB005-015-16;H:HOR_KB004-014-12:F;Ehefrau von Theodor Lindeman
 ;Tod->Person;HOR_KB005-015-17;H:HOR_KB004-009-07:F;Ehefrau von Caspar Schulte Hubert
-;Tod->Person;HOR_KB005-015-18;T:HOR_KB003-018-08:V;Ehemann von Maria Clara Bröss
+;Tod->Person;HOR_KB005-015-18;T:HOR_KB003-020-18:V;Ehemann von Maria Clara Bröss
 ;Tod->Person;HOR_KB005-015-19;H:HOR_KB004-008-05:F;Ehefrau von Caspar Joseph Franz Arnold Horn
-;Tod->Person;HOR_KB005-016-08;T:HOR_KB002_1-044-07:K;"Taufe 1769, Geburtsjahr lt. Alter ≈1769; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Joannes Christophorus Lugge (Heirat/Kinder 1794–1794)"
+;Tod->Person;HOR_KB005-016-08;T:HOR_KB002_1-044-07:K;"Taufe 1769, Geburtsjahr lt. Alter ≈1769; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Christoph Lugge (Heirat/Kinder 1793–1793)"
 ;Tod->Person;HOR_KB005-017-07;T:HOR_KB003-027-10:M;"Ehefrau von Vincentius Schulte; 2 Taufeltern-Einträge desselben Paares (1806–1816) zusammengeführt"
-;Tod->Person;HOR_KB005-020-01;T:HOR_KB002_1-021-09:K;"Taufe 1745, Geburtsjahr lt. Alter ≈1746; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Henricus Schulte (Heirat/Kinder 1777–1777)"
-;Tod->Person;HOR_KB005-020-02;T:HOR_KB003-022-07:V;"Ehemann von Angela Elfert; 2 Taufeltern-Einträge desselben Paares (1798–1799) zusammengeführt"
-;Tod->Person;HOR_KB005-020-03;T:HOR_KB003-022-07:M;Ehefrau von Franc. Rombeck
+;Tod->Person;HOR_KB005-020-01;T:HOR_KB002_1-021-09:K;"Taufe 1745, Geburtsjahr lt. Alter ≈1746; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Johann Heinrich Schulte (Heirat/Kinder 1777–1786)"
+;Tod->Person;HOR_KB005-020-02;T:HOR_KB003-024-10:V;"Ehemann von Angela Elfert; 2 Taufeltern-Einträge desselben Paares (1799–1801) zusammengeführt"
+;Tod->Person;HOR_KB005-020-03;T:HOR_KB003-024-10:M;Ehefrau von Franciscus Rombeck
 ;Tod->Person;HOR_KB005-021-03;T:HOR_KB002_1-042-01:K;"Taufe 1766, Geburtsjahr lt. Alter ≈1766; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Wilhelmus Schulte (Heirat/Kinder 1802–1802)"
-;Tod->Person;HOR_KB005-023-01;T:HOR_KB003-027-20:M;Ehefrau von Godefridus Döhne
+;Tod->Person;HOR_KB005-023-01;H:HOR_KB004-013-01:F;Ehefrau von Gottfried Döene
 ;Tod->Person;HOR_KB005-023-09;T:HOR_KB002_1-049-02:V;Ehemann von Anna Catharina Kalckhoff
-;Tod->Person;HOR_KB005-024-02;T:HOR_KB003-010-10:M;Ehefrau von Georgius Stratman
-;Tod->Person;HOR_KB005-024-04;T:HOR_KB003-034-03:M;Ehefrau von Antonius Schwarzhof
-;Tod->Person;HOR_KB005-026-04;T:HOR_KB003-042-09:M;Ehefrau von Theodor Schwarzhoff
+;Tod->Person;HOR_KB005-024-02;H:HOR_KB002_2-025-07:F;Ehefrau von Johann Georg Stratman
+;Tod->Person;HOR_KB005-024-04;H:HOR_KB004-016-08:F;Ehefrau von Anton Theodor Schwarzhof
+;Tod->Person;HOR_KB005-026-04;H:HOR_KB004-020-07:F;Ehefrau von Theodor Schwarzhoff
 ;Tod->Person;HOR_KB005-028-10;T:HOR_KB003-048-06:V;Ehemann von Bernadina Beisinghoff
-;Tod->Person;HOR_KB006_3-004-03;H:HOR_KB004-012-01:F;"Ehefrau von Franz Möller; 2 Taufeltern-Einträge desselben Paares (1796–1798) zusammengeführt"
+;Tod->Person;HOR_KB006_3-004-03;T:HOR_KB003-021-15:M;"Ehefrau von Franc. Möller; 2 Taufeltern-Einträge desselben Paares (1796–1798) zusammengeführt"
 ;Tod->Person;HOR_KB006_3-005-08;T:HOR_KB003-024-11:M;Ehefrau von Wilhelmus Behler
-;Tod->Person;HOR_KB006_3-006-02;H:HOR_KB004-009-05:B;Ehemann von Gisbertina Buse
-;Tod->Person;HOR_KB006_3-006-04;H:HOR_KB004-017-02:B;Ehemann von Maria Elisabeth Josepha Schulte
+;Tod->Person;HOR_KB006_3-006-02;T:HOR_KB003-012-05:V;Ehemann von Gisbertina Buse
+;Tod->Person;HOR_KB006_3-006-04;T:HOR_KB003-035-09:V;Ehemann von Josepha Schulte
 ;Tod->Person;HOR_KB006_3-006-07;H:HOR_KB004-006-01:F;"Ehefrau von Franz Joseph Hülsmann; 2 Taufeltern-Einträge desselben Paares (1835–1835) zusammengeführt"
-;Tod->Person;HOR_KB006_3-006-08;T:HOR_KB003-019-14:M;Ehefrau von Theod. Möller
+;Tod->Person;HOR_KB006_3-006-08;H:HOR_KB004-010-06:F;Ehefrau von Johann Theodor Möller
 ;Tod->Person;HOR_KB006_3-006-09;H:HOR_KB006_2-003-04:F;Ehefrau von Johann Everhard Bäcker
-;Tod->Person;HOR_KB006_3-007-06;T:HOR_KB003-043-01:M;Ehefrau von Nicolaus Stratmann
+;Tod->Person;HOR_KB006_3-007-06;T:HOR_KB003-026-05:M;Ehefrau von Nicolaus Stratman
 ;Tod->Person;HOR_KB006_3-007-08;T:HOR_KB003-040-05:M;Ehefrau von Joseph Benke
-;Tod->Person;HOR_KB006_3-008-02;T:HOR_KB006_1-003-09:V;Ehemann von Josepha Plankermann
+;Tod->Person;HOR_KB006_3-008-02;H:HOR_KB004-017-09:B;Ehemann von Maria Mathilde Josepha Planckermann
 ;Tod->Person;HOR_KB006_3-008-08;T:HOR_KB006_1-003-05:M;Ehefrau von Wilhelm Möller
-;Tod->Person;HOR_KB006_3-008-10;T:HOR_KB003-023-09:M;Ehefrau von Joannes Henr. Meyer
-;Tod->Person;HOR_KB006_3-009-01;T:HOR_KB003-028-16:M;Ehefrau von Josephus Peveling
+;Tod->Person;HOR_KB006_3-008-10;H:HOR_KB004-011-07:F;Ehefrau von Johann Heinrich Meyer
+;Tod->Person;HOR_KB006_3-009-01;T:HOR_KB003-030-12:M;Ehefrau von Josephus Peveling
 ;Tod->Person;HOR_KB006_3-009-07;T:HOR_KB003-051-08:M;Ehefrau von Melchior Tillmann
 ;Tod->Person;HOR_KB006_3-009-08;T:HOR_KB003-044-03:M;Ehefrau von Christopher Lugge
 ;Tod->Person;HOR_KB006_3-012-05;T:HOR_KB006_1-006-04:V;Ehemann von Gertrud Scheimann
-;Tod->Person;HOR_KB006_3-013-10;T:HOR_KB003-041-05:M;Ehefrau von Wilhelm Schürmann
+;Tod->Person;HOR_KB006_3-013-10;T:HOR_KB003-025-10:M;Ehefrau von Wilhelmus Schürman
 ;Tod->Person;HOR_KB006_3-014-03;H:HOR_KB006_2-005-01:F;"Ehefrau von Antoni Elfert; 2 Taufeltern-Einträge desselben Paares (1838–1839) zusammengeführt"
-;Tod->Person;HOR_KB006_3-014-06;T:HOR_KB003-043-03:M;Ehefrau von Nicolaus Jäger
-;Tod->Person;HOR_KB006_3-015-01;T:HOR_KB003-030-10:M;Ehefrau von Clemens Westhof
+;Tod->Person;HOR_KB006_3-014-06;T:HOR_KB003-038-04:M;Ehefrau von Nikolaus Jäger
+;Tod->Person;HOR_KB006_3-015-01;T:HOR_KB003-041-02:M;Ehefrau von Clemens Westhoff
 ;Tod->Person;HOR_KB006_3-015-02;H:HOR_KB004-023-08:B;Ehemann von Elisabeth Hadewich
 ;Tod->Person;HOR_KB006_3-015-05;T:HOR_KB006_1-012-01:V;Ehemann von Elisabeth Beisinghoff
 ;Tod->Person;HOR_KB006_3-015-07;T:HOR_KB003-040-05:V;Ehemann von Magdalena Matena
 ;Tod->Person;HOR_KB006_3-016-09;T:HOR_KB003-054-02:M;Ehefrau von Theodor Meier
-;Tod->Person;HOR_KB006_3-017-04;T:HOR_KB003-036-10:V;Ehemann von Maria Catharina Linderbusch
-;Tod->Person;HOR_KB006_3-017-05;T:HOR_KB003-048-05:M;Ehefrau von Henrich Wilhelm Predeck
+;Tod->Person;HOR_KB006_3-017-04;T:HOR_KB003-029-16:V;Ehemann von Maria Catharina Linderbusch
+;Tod->Person;HOR_KB006_3-017-05;T:HOR_KB006_1-005-02:M;Ehefrau von Wilhelm Predeck
 ;Tod->Person;HOR_KB006_3-018-09;T:HOR_KB006_1-017-10:M;Ehefrau von Hermann Frohnen
 ;Tod->Person;HOR_KB006_3-019-02;T:HOR_KB003-048-07:M;Ehefrau von Henrich Schulte
 ;Tod->Person;HOR_KB006_3-019-05;H:HOR_KB006_2-007-03:F;Ehefrau von Johannes Joseph Buerbaum
 ;Tod->Person;HOR_KB006_3-019-10;T:HOR_KB003-048-03:V;Ehemann von Wilhelmina Fleitmann
 ;Tod->Person;HOR_KB006_3-020-02;T:HOR_KB003-041-08:M;Ehefrau von Johann Wilhelm Bernard Möller
 ;Tod->Person;HOR_KB006_3-020-04;H:HOR_KB004-023-08:F;Ehefrau von Johann Henrich Bäcker
-;Tod->Person;HOR_KB006_3-020-08;T:HOR_KB006_1-021-06:M;Ehefrau von Adolph Peveling
+;Tod->Person;HOR_KB006_3-020-08;T:HOR_KB006_1-013-06:M;Ehefrau von Adolph Peveling
 ;Tod->Person;HOR_KB006_3-021-01;T:HOR_KB006_1-017-02:M;"Ehefrau von Johann Adolph Schwalvenberg; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB006_3-021-08;T:HOR_KB006_1-003-11:M;Ehefrau von Johann Joseph Kuhlmann
 ;Tod->Person;HOR_KB006_3-022-02;T:HOR_KB003-055-05:M;Ehefrau von Henrich Küper
 ;Tod->Person;HOR_KB006_3-022-03;T:HOR_KB003-055-05:V;Ehemann von Anna Maria Philips
 ;Tod->Person;HOR_KB006_3-022-04;H:HOR_KB006_2-009-06:B;Ehemann von Bernadina Schnidersmann
 ;Tod->Person;HOR_KB006_3-023-01;T:HOR_KB003-033-09:M;"Ehefrau von Franciscus Beckmann; 2 Taufeltern-Einträge desselben Paares (1800–1811) zusammengeführt"
-;Tod->Person;HOR_KB006_3-023-05;T:HOR_KB006_1-014-05:M;"Ehefrau von Wilhelm Schulte; 2 Taufeltern-Einträge desselben Paares (1841–1841) zusammengeführt"
-;Tod->Person;HOR_KB006_3-024-02;T:HOR_KB003-043-05:M;Ehefrau von Henrich Wegmann
+;Tod->Person;HOR_KB006_3-023-05;H:HOR_KB006_2-006-05:F;"Ehefrau von Wilhelm Schulte; 2 Taufeltern-Einträge desselben Paares (1841–1848) zusammengeführt"
+;Tod->Person;HOR_KB006_3-024-02;T:HOR_KB003-049-09:M;Ehefrau von Henrich Wegmann
 ;Tod->Person;HOR_KB006_3-024-04;T:HOR_KB006_1-003-06:M;Ehefrau von Johann Bernard Hustert
 ;Tod->Person;HOR_KB006_3-026-03;T:HOR_KB006_1-010-07:M;Ehefrau von Carl Ferdinand Müschenborn
 ;Tod->Person;HOR_KB006_3-026-07;T:HOR_KB003-057-04:M;Ehefrau von Franz Bergfort
 ;Tod->Person;HOR_KB006_3-026-08;T:HOR_KB003-047-10:V;Ehemann von Agnes Dortland
 ;Tod->Person;HOR_KB006_3-027-04;T:HOR_KB006_1-012-10:M;Ehefrau von Joseph Benke
-;Tod->Person;HOR_KB006_3-028-01;T:HOR_KB003-057-01:M;Ehefrau von Georg Rombeck
+;Tod->Person;HOR_KB006_3-028-01;T:HOR_KB003-047-06:M;Ehefrau von Georg Rombeck
 ;Tod->Person;HOR_KB006_3-028-03;T:HOR_KB003-047-02:M;Ehefrau von Franz Tellmann
 ;Tod->Person;HOR_KB006_3-029-02;T:HOR_KB006_1-015-05:M;Ehefrau von Nicolaus Stratmann
 ;Tod->Person;HOR_KB006_3-029-06;T:HOR_KB006_1-024-10:M;Ehefrau von Joseph Albert Beckmann
-;Tod->Person;HOR_KB006_3-031-05;T:HOR_KB006_1-003-09:M;Ehefrau von Wilhelm Bröss
-;Tod->Person;HOR_KB006_3-032-01;T:HOR_KB003-029-09:M;Ehefrau von Theodorus Averkamp
-;Tod->Person;HOR_KB006_3-033-01;T:HOR_KB003-042-02:M;"Ehefrau von Bernard Schulte; 2 Taufeltern-Einträge desselben Paares (1819–1821) zusammengeführt"
+;Tod->Person;HOR_KB006_3-031-05;H:HOR_KB004-017-09:F;Ehefrau von Franz Adolph Wilhelm Bröss
+;Tod->Person;HOR_KB006_3-032-01;T:HOR_KB003-045-07:M;Ehefrau von Theodor Auverkamp
+;Tod->Person;HOR_KB006_3-033-01;H:HOR_KB004-015-10:F;"Ehefrau von Bernhard Schulte; 2 Taufeltern-Einträge desselben Paares (1807–1819) zusammengeführt"
 ;Tod->Person;HOR_KB006_3-033-02;H:HOR_KB004-015-01:F;Ehefrau von Bernhard Wesener
 ;Tod->Person;HOR_KB006_3-033-03;T:HOR_KB003-053-09:M;Ehefrau von Wilhelm Wessels
-;Tod->Person;HOR_KB006_3-034-03;T:HOR_KB003-044-07:M;Ehefrau von Henrich Wilhelm Stöve
-;Tod->Person;HOR_KB006_3-035-03;T:HOR_KB006_1-026-04:M;Ehefrau von Wilhelm Bernard Stoltenbauer
+;Tod->Person;HOR_KB006_3-034-03;H:HOR_KB004-018-04:F;Ehefrau von Heinrich Wilhelm Stöve
+;Tod->Person;HOR_KB006_3-035-03;T:HOR_KB006_1-022-07:M;Ehefrau von Wilhelm Bernard Stoltenbur
 ;Tod->Person;HOR_KB006_3-035-05;T:HOR_KB003-064-08:M;Ehefrau von Hermann Schulte Meckinghoven
 ;Tod->Person;HOR_KB006_3-037-01;T:HOR_KB003-055-03:V;Ehemann von Anna Maria Buerstedde
 ;Tod->Person;HOR_KB006_3-037-02;H:HOR_KB004-018-02:F;Ehefrau von Johann Gisbert Markfeld
 ;Tod->Person;HOR_KB006_3-037-07;T:HOR_KB006_1-009-07:M;Ehefrau von Adolph Joseph Lugge
-;Tod->Person;HOR_KB006_3-039-01;H:HOR_KB004-017-02:F;Ehefrau von Johann Ferdinand Joseph Winckelmann
+;Tod->Person;HOR_KB006_3-039-01;T:HOR_KB003-035-09:M;Ehefrau von Josephus Winkelmann
 ;Tod->Person;HOR_KB006_3-042-04;T:HOR_KB006_1-016-05:V;Ehemann von Clara Buerbaum
-;Tod->Person;HOR_KB006_3-043-03;T:HOR_KB006_1-035-01:V;Ehemann von Theresia Sträterhoff
+;Tod->Person;HOR_KB006_3-043-03;H:HOR_KB006_2-012-03:B;Ehemann von Theresia Sträterhof
 ;Tod->Person;HOR_KB006_3-044-03;T:HOR_KB003-048-07:V;"Ehemann von Anna Maria Spickerbohm; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;HOR_KB006_3-046-01;T:HOR_KB003-036-10:M;Ehefrau von Theodor Wieland
-;Tod->Person;HOR_KB006_3-046-03;T:HOR_KB007-003-02:V;Ehemann von Maria Catharine Otto gt Droste
+;Tod->Person;HOR_KB006_3-046-01;T:HOR_KB003-029-16:M;Ehefrau von Theodorus Wiland
+;Tod->Person;HOR_KB006_3-046-03;H:HOR_KB006_2-016-04:B;Ehemann von Maria Catharina Otte genannt Droste
 ;Tod->Person;HOR_KB006_3-047-02;T:HOR_KB003-049-07:K;"Taufe 1825, Geburtsjahr lt. Alter ≈1826; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Johann Peter Hopmann (Heirat/Kinder 1844–1844)"
-;Tod->Person;HOR_KB006_3-048-01;T:HOR_KB006_1-014-10:M;Ehefrau von Nicolaus Behler
-;Tod->Person;HOR_KB008_2-003-04;T:HOR_KB006_1-019-02:V;Ehemann von Elisabeth Hülsmann
-;Tod->Person;HOR_KB008_2-004-02;T:HOR_KB003-042-03:M;"Ehefrau von Franz Joseph Elfert; 2 Taufeltern-Einträge desselben Paares (1812–1819) zusammengeführt"
+;Tod->Person;HOR_KB006_3-048-01;T:HOR_KB006_1-003-04:M;Ehefrau von Nicolaus Behler
+;Tod->Person;HOR_KB008_2-003-04;T:HOR_KB003-057-09:V;Ehemann von Elisabeth Hülsmann
+;Tod->Person;HOR_KB008_2-004-02;H:HOR_KB004-016-09:F;"Ehefrau von Franz Joseph Elfert; 2 Taufeltern-Einträge desselben Paares (1812–1819) zusammengeführt"
 ;Tod->Person;HOR_KB008_2-005-02;T:HOR_KB006_1-010-08:M;Ehefrau von Hermann Westhoff
-;Tod->Person;HOR_KB008_2-006-04;T:HOR_KB003-052-07:K;"Taufe 1828, Geburtsjahr lt. Alter ≈1828; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Lisette Sindern (Heirat/Kinder 1866–1866)"
+;Tod->Person;HOR_KB008_2-006-04;T:HOR_KB003-052-07:K;"Taufe 1828, Geburtsjahr lt. Alter ≈1828; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Elisabeth Sindern (Heirat/Kinder 1865–1865)"
 ;Tod->Person;HOR_KB008_2-007-02;T:HOR_KB006_1-043-15:M;Ehefrau von Heinrich Lukas
 ;Tod->Person;HOR_KB008_2-007-05;T:HOR_KB006_1-043-15:V;"Ehemann von Lisette Möller; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;HOR_KB008_2-007-06;H:HOR_KB006_2-007-05:B;"Ehemann von Maria Elisabeth Leps sive Lebbes; 2 Taufeltern-Einträge desselben Paares (1842–1849) zusammengeführt"
-;Tod->Person;HOR_KB008_2-008-03;T:HOR_KB006_1-009-02:M;Ehefrau von Franz Plankermann
+;Tod->Person;HOR_KB008_2-007-06;T:HOR_KB006_1-025-02:V;"Ehemann von Elisabeth Leps; 2 Taufeltern-Einträge desselben Paares (1842–1849) zusammengeführt"
+;Tod->Person;HOR_KB008_2-008-03;T:HOR_KB006_1-004-04:M;Ehefrau von Franz Plankermann
 ;Tod->Person;HOR_KB008_2-008-05;T:HOR_KB006_1-004-06:M;Ehefrau von Adolph Kieps
 ;Tod->Person;HOR_KB008_2-009-01;T:HOR_KB003-027-22:K;"Taufe 1807, Geburtsjahr lt. Alter ≈1806; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Gertrud Hubbert (Heirat/Kinder 1837–1837)"
-;Tod->Person;HOR_KB008_2-009-02;T:HOR_KB003-057-01:V;Ehemann von Sibilla Schürmann
+;Tod->Person;HOR_KB008_2-009-02;T:HOR_KB003-047-06:V;Ehemann von Sybilla Schürmann
 ;Tod->Person;HOR_KB008_2-009-06;T:HOR_KB006_1-036-04:M;Ehefrau von Joseph Halstrik
-;Tod->Person;HOR_KB008_2-010-03;H:HOR_KB006_2-011-05:B;Ehemann von Francisca Halstrick
+;Tod->Person;HOR_KB008_2-010-03;T:HOR_KB006_1-031-06:V;Ehemann von Francisca Halstrik
 ;Tod->Person;HOR_KB008_2-011-02;T:HOR_KB006_1-005-11:K;"Taufe 1835, Geburtsjahr lt. Alter ≈1836; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Theresia Sträterhoff (Heirat/Kinder 1863–1863)"
-;Tod->Person;HOR_KB008_2-011-04;T:HOR_KB003-052-02:M;Ehefrau von Wilhelm Sträterhoff
+;Tod->Person;HOR_KB008_2-011-04;H:HOR_KB004-023-09:F;Ehefrau von Wilhelm Straeterhoff
 ;Tod->Person;HOR_KB008_2-012-01;T:HOR_KB006_1-029-05:V;Ehemann von Francisca Schulte
 ;Tod->Person;HOR_KB008_2-012-02;T:HOR_KB003-053-04:K;"Taufe 1828, Geburtsjahr lt. Alter ≈1831; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Georg Heinrich Stimberg (Heirat/Kinder 1856–1856)"
-;Tod->Person;HOR_KB008_2-012-06;T:HOR_KB006_1-007-06:M;Ehefrau von Johann Adolph Henrich Sindern
-;Tod->Person;HOR_KB008_2-013-04;T:HOR_KB006_1-009-02:V;Ehemann von Anna Maria Höltermann
+;Tod->Person;HOR_KB008_2-012-06;T:HOR_KB006_1-015-08:M;Ehefrau von Johann Adolph Sindern
+;Tod->Person;HOR_KB008_2-013-04;T:HOR_KB006_1-004-04:V;Ehemann von Anna Maria Holtermann
 ;Tod->Person;HOR_KB008_2-014-04;T:HOR_KB003-055-03:M;"Ehefrau von Wilhelm Schulte; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB008_2-015-01;T:HOR_KB003-030-14:K;"Taufe 1811, Geburtsjahr lt. Alter ≈1810; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehemann von Aloysia Schulte Meckinghoven (Heirat/Kinder 1841–1841)"
-;Tod->Person;HOR_KB008_2-016-01;T:HOR_KB006_1-031-01:M;Ehefrau von Wilhelm Beckmann
-;Tod->Person;HOR_KB008_2-016-03;T:HOR_KB006_1-007-06:V;Ehemann von Angela Elisabeth Meer
+;Tod->Person;HOR_KB008_2-016-01;T:HOR_KB006_1-022-02:M;Ehefrau von Wilhelm Beckmann
+;Tod->Person;HOR_KB008_2-016-03;T:HOR_KB006_1-015-08:V;Ehemann von Angela Elisabeth Meer
 ;Tod->Person;HOR_KB008_2-016-05;T:HOR_KB007-005-08:V;Ehemann von Anna Maria Huster
 ;Tod->Person;HOR_KB008_2-018-02;T:HOR_KB003-047-10:M;Ehefrau von Joseph Koppelkamp
 ;Tod->Person;HOR_KB008_2-019-01;T:HOR_KB006_1-023-05:M;Ehefrau von Friderich Fleitmann
-;Tod->Person;HOR_KB008_2-019-05;T:HOR_KB007-005-08:M;Ehefrau von Ernst August Wiesinger
-;Tod->Person;HOR_KB008_2-020-01;H:HOR_KB006_2-011-04:F;"Ehefrau von Henrich Stratmann; 2 Taufeltern-Einträge desselben Paares (1852–1866) zusammengeführt"
-;Tod->Person;HOR_KB008_2-020-03;H:HOR_KB006_2-016-02:F;Ehefrau von Johann Hermann Sindern
+;Tod->Person;HOR_KB008_2-019-05;H:HOR_KB006_2-017-03:F;Ehefrau von Ernst Heinrich August Wiesinger
+;Tod->Person;HOR_KB008_2-020-01;T:HOR_KB007-009-01:M;"Ehefrau von Heinrich Stratmann; 2 Taufeltern-Einträge desselben Paares (1857–1866) zusammengeführt"
+;Tod->Person;HOR_KB008_2-020-03;T:HOR_KB006_1-048-07:M;Ehefrau von Hermann Sindern
 ;Tod->Person;HOR_KB008_2-024-03;T:HOR_KB006_1-010-01:M;"Ehefrau von Theodor Henrich Auverkamp; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB008_2-025-05;T:HOR_KB007-018-01:M;Ehefrau von Wilhelm Sindern
-;Tod->Person;HOR_KB008_2-026-05;T:HOR_KB006_1-019-02:M;Ehefrau von Johann Besselmann
-;Tod->Person;HOR_KB008_2-026-06;T:HOR_KB006_1-012-09:M;Ehefrau von Caspar Inkmann
+;Tod->Person;HOR_KB008_2-026-05;T:HOR_KB003-057-09:M;Ehefrau von Johann Wilhelm Besselmann
+;Tod->Person;HOR_KB008_2-026-06;H:HOR_KB006_2-005-04:F;Ehefrau von Caspar Inckmann
 ;Tod->Person;HOR_KB008_2-027-04;T:HOR_KB007-012-03:M;"Ehefrau von Hermann Halstrick; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;HOR_KB008_2-033-03;H:HOR_KB006_2-007-05:F;Ehefrau von Antoni Elfert
+;Tod->Person;HOR_KB008_2-033-03;T:HOR_KB006_1-025-02:M;Ehefrau von Antonn Elfert
 ;Tod->Person;HOR_KB008_2-035-03;T:HOR_KB007-030-07:M;Ehefrau von Wilhelm Elfert
-;Tod->Person;HOR_KB008_2-036-01;T:HOR_KB006_1-028-06:M;Ehefrau von Anton Schwarzhoff
+;Tod->Person;HOR_KB008_2-036-01;T:HOR_KB006_1-046-09:M;Ehefrau von Anton Schwarzhoff
 ;Tod->Person;HOR_KB008_2-037-01;T:HOR_KB006_1-048-06:M;Ehefrau von Adolph Schwalbenberg
-;Tod->Person;HOR_KB008_2-038-04;T:HOR_KB007-038-16:M;Ehefrau von Theodor Idelmann gt. Schönebeck
-;Tod->Person;HOR_KB008_2-039-02;T:HOR_KB007-013-05:M;"Ehefrau von Wilhelm Schulte; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB008_2-038-04;H:HOR_KB008_1-006-04:F;Ehefrau von Theodor Idelmann
+;Tod->Person;HOR_KB008_2-039-02;T:HOR_KB007-008-01:M;"Ehefrau von Wilhelm Schulte; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB008_2-040-01;H:HOR_KB006_2-019-03:B;Ehemann von Francisca Kalthoff
 ;Tod->Person;HOR_KB008_2-042-07;T:HOR_KB006_1-042-09:M;Ehefrau von Hermann Joseph Schülken
 ;Tod->Person;HOR_KB008_2-044-06;H:HOR_KB006_2-019-03:F;Ehefrau von Johann Peter Hopmann
 ;Tod->Person;HOR_KB008_2-045-01;T:HOR_KB007-028-02:M;Ehefrau von Franz Schlüter
 ;Tod->Person;HOR_KB008_2-053-04;T:HOR_KB007-007-07:M;"Ehefrau von Wilh. Schulte; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB008_2-059-07;T:HOR_KB007-052-05:M;Ehefrau von Jos. Klaus
-;Tod->Person;HOR_KB008_2-061-03;T:HOR_KB007-073-08:M;"Ehefrau von Heinrich Havermann; 2 Taufeltern-Einträge desselben Paares (1899–1901) zusammengeführt"
+;Tod->Person;HOR_KB008_2-061-03;T:HOR_KB007-068-08:M;"Ehefrau von Heinrich Havermann; 2 Taufeltern-Einträge desselben Paares (1899–1901) zusammengeführt"
 ;Tod->Person;HOR_KB009_2-024-06;H:HOR_KB009_1-011-03:F;Ehefrau von Heinrich Elfert
 ;Tod->Person;STA_S_1883-101;T:HOR_KB007-032-06:K;"Taufe 1879, Geburtsjahr lt. Alter ≈1878; Eltern passen"
 ;Tod->Person;STA_S_1892-099;T:HOR_KB003-038-02:K;"Taufe 1816, Geburtsjahr lt. Alter ≈1816; Eltern passen"
@@ -3077,7 +3077,7 @@
 ;Heirat->Taufe;STA_H_1898-005:B;HOR_KB007-023-07;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Geburtsdatum aus Heiratsalter = 10.07.1874"
 ;Heirat->Taufe;STA_H_1899-038:B;HOR_KB007-017-01;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Geburtsdatum aus Heiratsalter = 03.01.1870"
 ;Heirat->Taufe;HOR_KB004-013-01:B;HOR_KB002_1-044-08;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Wiederheirat möglich (Ehepartner der Ehe 1793 vor 1798 gestorben); nach Ausschluss gleichnamiger Personen eindeutig"
-;Heirat->Taufe;HOR_KB004-016-09:F;HOR_KB003-013-01;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Taufe HOR_KB003-010-01 gehört zur gleichzeitigen Ehe 1808 (HOR_KB004-015-13) – anderer Mann/Frau gleichen Namens; nach Ausschluss gleichnamiger Personen eindeutig"
+;Heirat->Taufe;HOR_KB004-016-09:F;HOR_KB003-013-01;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; nach Ausschluss gleichnamiger Personen eindeutig"
 ;Heirat->Taufe;HOR_KB008_1-006-02:B;HOR_KB006_1-030-10;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; nach Ausschluss gleichnamiger Personen eindeutig"
 ;Tod->Person;STA_S_1923-092;T:HOR_KB006_1-027-02:K;"Taufe 1851, Geburtsjahr lt. Alter ≈1851; einziger Kandidat ohne Sterbeeintrag; Beruf wie bei eigener Heirat (gastwirt)"
 ;Tod->Person;HOR_KB006_3-029-07;T:HOR_KB003-030-06:K;"Taufe 1810, Geburtsjahr lt. Alter ≈1810; einziger Kandidat ohne Sterbeeintrag; Beruf wie bei eigener Heirat (schuhmacher)"
