@@ -37517,6 +37517,9 @@
 3 PAGE KB006_3, Bild 10, S. 8: den eilften August (11ten August) 1839 morgens sieben Uhr; begr. 14. August
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=10 (ID HOR_KB006_3-010-07)
 1 NOTE Sterbeeintrag: Jüngling; Musikant
+1 NOTE Identifizierung: Friderich Schulte, Musikant, unverheiratet, starb am 11.8.1839 in Horneburg an Auszehrung, laut Eintrag 29 Jahre und 22 Tage alt (HOR_KB006_3-010-07). Er ist der am 17.7.1811 geborene
+2 CONC  und am 18.7.1811 getaufte Fridericus, Sohn von Vincentius Schulte und Bernardina Horn (HOR_KB003-033-05). Nach dem Alter wäre er um den 20.7.1810 geboren: Tag und Monat passen fast, das Jahr ist um e
+2 CONC ins zu hoch. Eine andere Taufe eines Friedrich Schulte aus dieser Zeit gibt es in Horneburg nicht. (von Jörg bestätigt 12/2026)
 1 FAMC @F01213@
 0 @I04230@ INDI
 1 NAME Leopoldus Gustavus /de Gourcy/
@@ -38489,7 +38492,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 35, S. 57: 14ma Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=35 (ID HOR_KB003-035-15)
-1 NOTE Taufeintrag unsicher: Mutter_NN, Pate2
+1 NOTE Taufeintrag unsicher: Pate2
 1 DEAT
 2 DATE 4 FEB 1815
 2 AGE infans (geb. 12.1.1815)
@@ -38525,6 +38528,9 @@
 3 PAGE KB005, Bild 15, S. 19: 15ma Januar 1815, 17ma Januar sepulta
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=15 (ID HOR_KB005-015-23)
 1 NOTE Sterbeeintrag: uxor; No. domus 40
+1 NOTE Identifizierung: Anna Maria Pago, Ehefrau des Strumpfwebers (tibialium textor) Friedrich Schwarzhof, Haus Nr. 40, starb am 15.1.1815 im Alter von etwa 45 Jahren im Wochenbett (in puerperio) (HOR_KB005
+2 CONC -015-23). Am Tag zuvor, dem 14.1.1815, war ihr am 12.1. geborener Sohn Bernardus Godefridus Carolus getauft worden, Eltern Fridericus Schwarzhof, Strumpfwirker, und Anna Maria Pago, Haus Nr. 40 (HOR_K
+2 CONC B003-035-15). Das Kind starb am 4.2.1815, sein Sterbeeintrag nennt dieselben Eltern (HOR_KB005-015-25). (Lesung Pago und Verknüpfung von Jörg bestätigt 12/2026)
 1 FAMS @F01265@
 0 @I04307@ INDI
 1 NAME Anna Maria Regina /Wiesmann/
