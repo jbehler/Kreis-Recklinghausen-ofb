@@ -20737,7 +20737,7 @@
 1 NOTE Taufeintrag unsicher: Tag
 1 FAMC @F00866@
 0 @I02637@ INDI
-1 NAME Joannes Casparus Josephus /Muss/
+1 NAME Joannes Casparus Josephus /Mues/
 1 SEX M
 1 CHR
 2 DATE 29 SEP 1751
@@ -20748,7 +20748,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=28 (ID HOR_KB002_1-028-02)
 1 NOTE Taufeintrag unsicher: Pate1
 1 FAMC @F00881@
-1 FAMS @F01047@
+1 FAMS @F01046@
 0 @I02638@ INDI
 1 NAME Joanna Maria Angela Elisabetha /Schulte/
 1 SEX F
@@ -21109,7 +21109,7 @@
 2 CONC enke“, 90 Jahre und 5 Monate alt (HOR_KB006_3-015-08), also geboren um Mai 1753. Eine andere Christina Schencke ist in Horneburg nicht getauft. Beide Heiratseinträge nennen die Mutter „Elisabeth Schne
 2 CONC iders“, die Taufen der Kinder Adolphs dagegen „Sybilla Schneiders“.
 1 FAMC @F00906@
-1 FAMS @F01062@
+1 FAMS @F01061@
 1 FAMS @F01166@
 0 @I02674@ INDI
 1 NAME Joannes Theodorus /Jacobs/
@@ -21267,7 +21267,7 @@
 3 PAGE KB002_1, Bild 30, S. 55: 24ta Februarij 1754
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=30 (ID HOR_KB002_1-030-06)
 1 FAMC @F00822@
-1 FAMS @F01062@
+1 FAMS @F01061@
 0 @I02691@ INDI
 1 NAME Joannes Victor Antonius /Schlüters/
 1 SEX M
@@ -21456,7 +21456,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=15 (ID HOR_KB005-015-19)
 1 NOTE Sterbeeintrag: relicta vidua; No. domus 6
 1 FAMC @F00900@
-1 FAMS @F01063@
+1 FAMS @F01062@
 0 @I02709@ INDI
 1 NAME Joanna Maria Agnes /Planckerman/
 1 SEX F
@@ -22180,7 +22180,7 @@
 2 CONC 0). Im August 1797 heiratete sie als 'Witwe Philipps' Johann Bernhard Dreseman (HOR_KB004-012-09); 1798 wurde ein Sohn getauft (HOR_KB003-022-01). Bei der Heirat ihres Sohnes Franz Schulte Hubbert 181
 2 CONC 5 wird Bernhard Dreseman als Stiefvater genannt (HOR_KB004-017-08). Alle drei Ehen betreffen also dieselbe Frau (Wiederheirat jeweils nach dem Tod des Ehemanns).
 1 FAMC @F00938@
-1 FAMS @F01055@
+1 FAMS @F01054@
 1 FAMS @F01136@
 1 FAMS @F01163@
 0 @I02795@ INDI
@@ -22979,7 +22979,7 @@
 3 PAGE KB002_1, Bild 38, S. 70: 1761 21ma Junij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=38 (ID HOR_KB002_1-038-01)
 1 FAMC @F00902@
-1 FAMS @F01061@
+1 FAMS @F01060@
 0 @I02891@ INDI
 1 NAME Maria Sibilla Josepha /Kiepe/
 1 SEX F
@@ -26507,18 +26507,17 @@
 1 CHR
 2 DATE 26 JAN 1779
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Bernardus C.? Rive, Maria Catharina Bracht
+2 NOTE Paten: Bernardus C. Rive, Maria Catharina Bracht
 2 SOUR @S7@
-3 PAGE KB003, Bild 5, S. 1: Anno 1779 ab? Januarij
+3 PAGE KB003, Bild 5, S. 1: Anno 1779 26 Januarij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=5 (ID HOR_KB003-005-01)
-1 NOTE Taufeintrag unsicher: Datum_Quelle, Datum_ISO, Mutter_NN, Pate1
 1 FAMC @F01041@
 0 @I03263@ INDI
 1 NAME Josephus /Schönebeck/
 1 SEX M
 1 FAMS @F01041@
 0 @I03264@ INDI
-1 NAME Maria Josepha /Lebbel/
+1 NAME Maria Josepha /Sebbel/
 1 SEX F
 1 FAMS @F01041@
 0 @I03265@ INDI
@@ -26535,11 +26534,11 @@
 1 CHR
 2 DATE 18 MAR 1779
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Maria Angela Elisabetha Lembeck?, Joannes Theodorus Löwer?
+2 NOTE Paten: Maria Angela Elisabetha Rombeck, Joannes Theodorus Löwer?
 2 SOUR @S7@
 3 PAGE KB003, Bild 5, S. 1: 18 Martij [1779]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=5 (ID HOR_KB003-005-02)
-1 NOTE Taufeintrag unsicher: Pate1, Pate2
+1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F01031@
 0 @I03267@ INDI
 1 NAME J. Franciscus /Elfert/
@@ -26551,11 +26550,10 @@
 1 CHR
 2 DATE 24 JUN 1779
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Franciscus Dincklage, Maria Elisabetha Wesener?
+2 NOTE Paten: Franciscus Dincklage, Maria Elisabetha Wesener
 2 SOUR @S7@
 3 PAGE KB003, Bild 5, S. 1: 24 Junij [1779]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=5 (ID HOR_KB003-005-03)
-1 NOTE Taufeintrag unsicher: Mutter_NN, Pate2
 1 DEAT
 2 DATE 6 NOV 1779
 2 AGE infans
@@ -26564,20 +26562,19 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=5 (ID HOR_KB005-005-04)
 1 FAMC @F00942@
 0 @I03269@ INDI
-1 NAME Anna Maria /Sternemans/
+1 NAME Anna Maria /Stennemans/
 1 SEX F
-1 FAMS @F01047@
+1 FAMS @F01046@
 0 @I03270@ INDI
 1 NAME Joannes Henricus /Schlüter/
 1 SEX M
 1 CHR
 2 DATE 11 JUL 1779
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Henricus Schlüter, Maria Elisabetha Stirmans?
+2 NOTE Paten: Henricus Schlüter, Maria Elisabetha Stirmans
 2 SOUR @S7@
 3 PAGE KB003, Bild 5, S. 1: 11 Julij [1779]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=5 (ID HOR_KB003-005-04)
-1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F01042@
 0 @I03271@ INDI
 1 NAME Joannes Wilhelmus /Schlüter/
@@ -26593,7 +26590,7 @@
 1 CHR
 2 DATE 1 OCT 1779
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Anna Maria Springmühle, Wilhelmus Pothe?
+2 NOTE Paten: Anna Maria Springmühle, Wilhelmus Porthe?
 2 SOUR @S7@
 3 PAGE KB003, Bild 5, S. 1: 1ma 8bris [1779]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=5 (ID HOR_KB003-005-05)
@@ -26615,9 +26612,8 @@
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Paten: Joannes Theodorus Stratman, Anna Maria Hemerde
 2 SOUR @S7@
-3 PAGE KB003, Bild 5, S. 1: ?5 8bris [1779]
+3 PAGE KB003, Bild 5, S. 1: 15 8bris [1779]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=5 (ID HOR_KB003-005-06)
-1 NOTE Taufeintrag unsicher: Datum_Quelle, Datum_ISO
 1 FAMC @F01032@
 1 FAMS @F01222@
 0 @I03277@ INDI
@@ -26630,7 +26626,6 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 5, S. 1: 22 8bris [1779]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=5 (ID HOR_KB003-005-07)
-1 NOTE Taufeintrag unsicher: Vater_NN
 1 FAMC @F00987@
 1 FAMS @F01234@
 0 @I03278@ INDI
@@ -26643,7 +26638,6 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 6, S. 2: 22 8bris [1779]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=6 (ID HOR_KB003-006-01)
-1 NOTE Taufeintrag unsicher: Mutter_NN
 1 FAMC @F00980@
 0 @I03279@ INDI
 1 NAME Franciscus Wilhelmus /Bencke/
@@ -26683,11 +26677,11 @@
 1 CHR
 2 DATE 24 NOV 1779
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Magdalena Grudtholt?, Joannes Frageman?
+2 NOTE Paten: Magdalena Grudtholt, Joannes Trageman
 2 SOUR @S7@
 3 PAGE KB003, Bild 6, S. 2: 24 9bris [1779]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=6 (ID HOR_KB003-006-02)
-1 NOTE Taufeintrag unsicher: Vater_Ort_Hof, Mutter_NN, Pate1, Pate2
+1 NOTE Taufeintrag unsicher: Vater_Ort_Hof
 1 FAMC @F01044@
 0 @I03283@ INDI
 1 NAME Josephus /Backhaus/
@@ -26700,11 +26694,11 @@
 0 @I03285@ INDI
 1 NAME Joannes Bernardus /Bröß/
 1 SEX M
-1 FAMS @F01046@
+1 FAMS @F01047@
 0 @I03286@ INDI
 1 NAME Anna Catharina /Aders/
 1 SEX F
-1 FAMS @F01046@
+1 FAMS @F01047@
 0 @I03287@ INDI
 1 NAME Maria Margaretha Wilhelmina /Tremblau/
 1 SEX F
@@ -26726,11 +26720,10 @@
 1 CHR
 2 DATE 28 FEB 1780
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Joanna? Angela Elisabetha Heekmans?, Joannes Theodorus Elfert
+2 NOTE Paten: Angela Elisabetha Reckmans, Joannes Theodorus Elfert
 2 SOUR @S7@
 3 PAGE KB003, Bild 6, S. 2: 28 feb [1780]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=6 (ID HOR_KB003-006-03)
-1 NOTE Taufeintrag unsicher: Pate1
 1 DEAT
 2 DATE 9 MAR 1817
 2 CAUS Wassersucht
@@ -26757,37 +26750,27 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 6, S. 2: 24 martij [1780]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=6 (ID HOR_KB003-006-04)
-1 NOTE Taufeintrag unsicher: Mutter_NN
-1 FAMC @F01049@
+1 FAMC @F01046@
 0 @I03290@ INDI
-1 NAME Joannes Josephus /Mues/
-1 SEX M
-1 FAMS @F01049@
-0 @I03291@ INDI
-1 NAME Anna Maria /Henmans/
-1 SEX F
-1 FAMS @F01049@
-0 @I03292@ INDI
 1 NAME Franciscus Josephus /Jäger/
 1 SEX M
 1 CHR
 2 DATE 28 MAR 1780
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Joannes Franciscus Döhne?, Maria Francisca Hubert
+2 NOTE Paten: Joannes Franciscus Döhne, Maria Francisca Hubert
 2 SOUR @S7@
 3 PAGE KB003, Bild 6, S. 2: 28 martij [1780]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=6 (ID HOR_KB003-006-05)
-1 NOTE Taufeintrag unsicher: Pate1
 1 FAMC @F01028@
-0 @I03293@ INDI
+0 @I03291@ INDI
 1 NAME Theodor /Nienhaus/
 1 SEX M
-1 FAMS @F01053@
-0 @I03294@ INDI
+1 FAMS @F01052@
+0 @I03292@ INDI
 1 NAME Elisabeth /Fridthoff/
 1 SEX F
-1 FAMS @F01053@
-0 @I03295@ INDI
+1 FAMS @F01052@
+0 @I03293@ INDI
 1 NAME Joannes Henricus Nicolaus /Winckelmans/
 1 SEX M
 1 CHR
@@ -26811,12 +26794,12 @@
 3 PAGE KB005, Bild 27, S. 42-43: den drey und zwanzigsten Jänner Morgens acht Uhr 1823, begr. den 25ten Jänner
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=27 (ID HOR_KB005-027-01)
 1 NOTE Sterbeeintrag: Tagelöhner; unverheiratet
-1 FAMC @F01050@
-0 @I03296@ INDI
+1 FAMC @F01049@
+0 @I03294@ INDI
 1 NAME Catharina Elisabetha /Winckelmans/
 1 SEX F
-1 FAMS @F01050@
-0 @I03297@ INDI
+1 FAMS @F01049@
+0 @I03295@ INDI
 1 NAME Joannes Bernardus /Schulte/
 1 SEX M
 1 CHR
@@ -26842,27 +26825,26 @@
 1 NOTE Sterbeeintrag: Ehemann; Ackersmann
 1 FAMC @F01038@
 1 FAMS @F01227@
-0 @I03298@ INDI
+0 @I03296@ INDI
 1 NAME Johanna Catharina /Nierhof/
 1 SEX F
 1 CHR
 2 DATE 21 OCT 1780
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Johanna Rombeck?, Wilhelmus Stenman?
+2 NOTE Paten: Johanna Rombeck, Wilhelmus Stenman
 2 SOUR @S7@
 3 PAGE KB003, Bild 6, S. 3: 21 8bris [1780]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=6 (ID HOR_KB003-006-08)
-1 NOTE Taufeintrag unsicher: Pate1, Pate2
-1 FAMC @F01051@
-0 @I03299@ INDI
+1 FAMC @F01050@
+0 @I03297@ INDI
 1 NAME Gisbertus /Nierhof/
 1 SEX M
-1 FAMS @F01051@
-0 @I03300@ INDI
+1 FAMS @F01050@
+0 @I03298@ INDI
 1 NAME Maria Elisabetha /Spormecker/
 1 SEX F
-1 FAMS @F01051@
-0 @I03301@ INDI
+1 FAMS @F01050@
+0 @I03299@ INDI
 1 NAME Catharina Wilhelmina /Werhoff/
 1 SEX F
 1 DEAT
@@ -26871,7 +26853,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 5, S. 1: 29 8bris 1780
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=5 (ID HOR_KB005-005-07)
-0 @I03302@ INDI
+0 @I03300@ INDI
 1 NAME Maria Wilhelmina /Schürman/
 1 SEX F
 1 CHR
@@ -26881,9 +26863,8 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 6, S. 3: 2 9bris [1780]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=6 (ID HOR_KB003-006-09)
-1 NOTE Taufeintrag unsicher: Mutter_NN
 1 FAMC @F01012@
-0 @I03303@ INDI
+0 @I03301@ INDI
 1 NAME Johanna Catharina /Bröss/
 1 SEX F
 1 CHR
@@ -26906,8 +26887,8 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 5, S. 1: 25 decembris 1780, 26 sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=5 (ID HOR_KB005-005-09)
-1 FAMC @F01046@
-0 @I03304@ INDI
+1 FAMC @F01047@
+0 @I03302@ INDI
 1 NAME Johanna Catharina /Rombeck/
 1 SEX F
 1 DEAT
@@ -26921,27 +26902,26 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 5, S. 1: 12 9bris 1780, 14 sepult.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=5 (ID HOR_KB005-005-08)
-0 @I03305@ INDI
+0 @I03303@ INDI
 1 NAME Maria Gertrudis /Bochum/
 1 SEX F
 1 CHR
 2 DATE 8 DEC 1780
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Anna Maria Bokum, Henricus Wilhelmus Jöeman?
+2 NOTE Paten: Anna Maria Bokum, Henricus Wilhelmus Jöeman
 2 SOUR @S7@
 3 PAGE KB003, Bild 6, S. 3: 8 decembris [1780]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=6 (ID HOR_KB003-006-11)
-1 NOTE Taufeintrag unsicher: Vater_NN, Pate2
-1 FAMC @F01052@
-0 @I03306@ INDI
+1 FAMC @F01051@
+0 @I03304@ INDI
 1 NAME Wilhelmus /Bochum/
 1 SEX M
-1 FAMS @F01052@
-0 @I03307@ INDI
+1 FAMS @F01051@
+0 @I03305@ INDI
 1 NAME Gertrudis /Brönninghaus/
 1 SEX F
-1 FAMS @F01052@
-0 @I03308@ INDI
+1 FAMS @F01051@
+0 @I03306@ INDI
 1 NAME Joannes Christianus Adolphus /Biesenbach/
 1 SEX M
 1 CHR
@@ -26949,11 +26929,11 @@
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Paten: Joannes Christianus Borneman, Maria Agnes Koeks?
 2 SOUR @S7@
-3 PAGE KB003, Bild 6, S. 3: 9? decembris [1780]
+3 PAGE KB003, Bild 6, S. 3: 9 decembris [1780]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=6 (ID HOR_KB003-006-12)
-1 NOTE Taufeintrag unsicher: Datum_Quelle, Datum_ISO, Pate2
+1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F01031@
-0 @I03309@ INDI
+0 @I03307@ INDI
 1 NAME Johanna /Muss/
 1 SEX F
 1 DEAT
@@ -26962,7 +26942,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 5, S. 1: 26 decembris 1780
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=5 (ID HOR_KB005-005-10)
-0 @I03310@ INDI
+0 @I03308@ INDI
 1 NAME Joannes Fridericus /Behler/
 1 SEX M
 1 CHR
@@ -26974,7 +26954,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-01)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Behler-145
 1 FAMC @F01003@
-0 @I03311@ INDI
+0 @I03309@ INDI
 1 NAME Margaretha /Nierhoff/
 1 SEX F
 1 DEAT
@@ -26982,7 +26962,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 2: 30 maij 1781
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-02)
-0 @I03312@ INDI
+0 @I03310@ INDI
 1 NAME Franciscus /Jäger/
 1 SEX M
 1 DEAT
@@ -26990,15 +26970,15 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 2: 4 Junii 1781
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-03)
-0 @I03313@ INDI
+0 @I03311@ INDI
 1 NAME Johann Georg /Dörlöchter/
 1 SEX M
-1 FAMS @F01056@
-0 @I03314@ INDI
+1 FAMS @F01055@
+0 @I03312@ INDI
 1 NAME Elisabeth /Eickelkamp/
 1 SEX F
-1 FAMS @F01056@
-0 @I03315@ INDI
+1 FAMS @F01055@
+0 @I03313@ INDI
 1 NAME Joannes Nicolaus /Schulte Hubert/
 1 SEX M
 1 DEAT
@@ -27019,8 +26999,8 @@
 2 CONC  Tod getauft. Am 5.7.1793 heiratete Gertrud Döhne, Tochter von Johann Franz Döhne und Maria Gertrud Lackhus, Wilhelm Philipps aus Rapen (HOR_KB004-011-05); 1794 wurde ein Sohn getauft (HOR_KB003-019-1
 2 CONC 0). Im August 1797 heiratete sie als 'Witwe Philipps' Johann Bernhard Dreseman (HOR_KB004-012-09); 1798 wurde ein Sohn getauft (HOR_KB003-022-01). Bei der Heirat ihres Sohnes Franz Schulte Hubbert 181
 2 CONC 5 wird Bernhard Dreseman als Stiefvater genannt (HOR_KB004-017-08). Alle drei Ehen betreffen also dieselbe Frau (Wiederheirat jeweils nach dem Tod des Ehemanns).
-1 FAMS @F01055@
-0 @I03316@ INDI
+1 FAMS @F01054@
+0 @I03314@ INDI
 1 NAME Wilhelmus Theodorus /Behler/
 1 SEX M
 1 DEAT
@@ -27028,7 +27008,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 2: 16 august 1781
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-04)
-0 @I03317@ INDI
+0 @I03315@ INDI
 1 NAME Joan. Henricus /Averkamp/
 1 SEX M
 1 DEAT
@@ -27042,7 +27022,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 2: 10 7bris 1781, 12 eod. sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-06)
-0 @I03318@ INDI
+0 @I03316@ INDI
 1 NAME Joannes Vincentius Ludovicus Ignatius /Keus/
 1 SEX M
 1 DEAT
@@ -27050,7 +27030,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 2: 12 7bris 1781
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-07)
-0 @I03319@ INDI
+0 @I03317@ INDI
 1 NAME Maria Elisabetha /Dincklage/
 1 SEX F
 1 DEAT
@@ -27058,7 +27038,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 2: 12 7bris 1781
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-08)
-0 @I03320@ INDI
+0 @I03318@ INDI
 1 NAME Elisabetha /Möllers/
 1 SEX F
 1 DEAT
@@ -27066,7 +27046,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 2: 23 7bris 1781
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-09)
-0 @I03321@ INDI
+0 @I03319@ INDI
 1 NAME Jodocus Josephus /Behler/
 1 SEX M
 1 DEAT
@@ -27080,7 +27060,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 2: 26 7bris 1781, 28 eod. sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-10)
-0 @I03322@ INDI
+0 @I03320@ INDI
 1 NAME Casparus Franciscus Arnoldus Xaverius Josephus /Samuel/
 1 SEX M
 1 CHR
@@ -27090,17 +27070,16 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 7, S. 4: 1ma 8bris [1781]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-02)
-1 NOTE Taufeintrag unsicher: Vater_Ort_Hof, Mutter_NN, Monat
-1 FAMC @F01054@
-0 @I03323@ INDI
+1 FAMC @F01053@
+0 @I03321@ INDI
 1 NAME Marx /Samuel/
 1 SEX M
-1 FAMS @F01054@
-0 @I03324@ INDI
+1 FAMS @F01053@
+0 @I03322@ INDI
 1 NAME Rachel /Kosman/
 1 SEX F
-1 FAMS @F01054@
-0 @I03325@ INDI
+1 FAMS @F01053@
+0 @I03323@ INDI
 1 NAME Maria Agatha /Büchte/
 1 SEX F
 1 DEAT
@@ -27114,7 +27093,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 2: 1 8bris 1781, 3 sepult.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-11)
-0 @I03326@ INDI
+0 @I03324@ INDI
 1 NAME Maria Catharina /Holtfort/
 1 SEX F
 1 DEAT
@@ -27128,7 +27107,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 2: 8 9bris 1781, 10 eod. sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-14)
-0 @I03327@ INDI
+0 @I03325@ INDI
 1 NAME Wenceslaus /Kiepe/
 1 SEX M
 1 DEAT
@@ -27143,7 +27122,7 @@
 3 PAGE KB005, Bild 6, S. 2: 16 9bris 1781, 18 sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-15)
 1 NOTE Sterbeeintrag: maritus
-0 @I03328@ INDI
+0 @I03326@ INDI
 1 NAME Casparus Arnoldus Josephus Alexander /Sporkel/
 1 SEX M
 1 CHR
@@ -27154,19 +27133,18 @@
 3 PAGE KB003, Bild 7, S. 4: 17 9bris [1781]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-03)
 1 FAMC @F00987@
-0 @I03329@ INDI
-1 NAME Elisabetha  Maria /Mues/
+0 @I03327@ INDI
+1 NAME Elisabetha Maria /Mues/
 1 SEX F
 1 CHR
 2 DATE 13 DEC 1781
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Maria Elisabetha Mues?, Henricus Prein?
+2 NOTE Paten: Maria Elisabetha Muß, Henricus Prein
 2 SOUR @S7@
 3 PAGE KB003, Bild 7, S. 4: 13 decembris [1781]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-04)
-1 NOTE Taufeintrag unsicher: Kind, Mutter_NN, Pate1, Pate2
-1 FAMC @F01049@
-0 @I03330@ INDI
+1 FAMC @F01046@
+0 @I03328@ INDI
 1 NAME Vincentius /Beisinghoff/
 1 SEX M
 1 DEAT
@@ -27180,7 +27158,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 3: 18 Febr 1782, 20 eod. sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-16)
-0 @I03331@ INDI
+0 @I03329@ INDI
 1 NAME Joannes Theodorus /Plumpe/
 1 SEX M
 1 CHR
@@ -27191,16 +27169,16 @@
 3 PAGE KB003, Bild 7, S. 4: 20 feb [1782]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-05)
 1 NOTE Taufeintrag unsicher: Vater_Ort_Hof
-1 FAMC @F01057@
-0 @I03332@ INDI
+1 FAMC @F01056@
+0 @I03330@ INDI
 1 NAME Joannes Theodorus /Plumpe/
 1 SEX M
-1 FAMS @F01057@
-0 @I03333@ INDI
+1 FAMS @F01056@
+0 @I03331@ INDI
 1 NAME Maria Elisabetha /Schulte Hubert/
 1 SEX F
-1 FAMS @F01057@
-0 @I03334@ INDI
+1 FAMS @F01056@
+0 @I03332@ INDI
 1 NAME Elisabetha /Fleitmans/
 1 SEX F
 1 DEAT
@@ -27214,7 +27192,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 3: 21 Febr 1782, 23 sepult.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-17)
-0 @I03335@ INDI
+0 @I03333@ INDI
 1 NAME Josephus /Lindeman/
 1 SEX M
 1 DEAT
@@ -27228,7 +27206,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 3: 26 Febr 1782, 28 eod. sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-18)
-0 @I03336@ INDI
+0 @I03334@ INDI
 1 NAME Georgius Henricus /Auverkamp/
 1 SEX M
 1 CHR
@@ -27240,7 +27218,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-06)
 1 FAMC @F00980@
 1 FAMS @F01302@
-0 @I03337@ INDI
+0 @I03335@ INDI
 1 NAME Anna Catharina Francisca /Schulte Hubert/
 1 SEX F
 1 CHR
@@ -27250,13 +27228,13 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 7, S. 5: 10 Aprilis [1782]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-07)
-1 FAMC @F01055@
+1 FAMC @F01054@
 1 FAMS @F01301@
-0 @I03338@ INDI
+0 @I03336@ INDI
 1 NAME Anna Maria /Bockums/
 1 SEX F
-1 FAMS @F01061@
-0 @I03339@ INDI
+1 FAMS @F01060@
+0 @I03337@ INDI
 1 NAME Caspar Joseph Franz Arnold /Horn/
 1 SEX M
 1 DEAT
@@ -27272,16 +27250,16 @@
 3 PAGE KB005, Bild 15, S. 18: 29na Januar 1812 circa horam 8vam matutinam, 30ma sepultus
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=15 (ID HOR_KB005-015-01)
 1 NOTE Sterbeeintrag: maritus; No. domus 6
-1 FAMS @F01063@
-0 @I03340@ INDI
+1 FAMS @F01062@
+0 @I03338@ INDI
 1 NAME Werner /Engelskamp/
 1 SEX M
-1 FAMS @F01064@
-0 @I03341@ INDI
+1 FAMS @F01063@
+0 @I03339@ INDI
 1 NAME Maria Catharina /Böker/
 1 SEX F
-1 FAMS @F01064@
-0 @I03342@ INDI
+1 FAMS @F01063@
+0 @I03340@ INDI
 1 NAME Maria Sibilla Catharina Josepha /Bröß/
 1 SEX F
 1 CHR
@@ -27291,8 +27269,8 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 7, S. 5: 3 may [1782]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-08)
-1 FAMC @F01046@
-0 @I03343@ INDI
+1 FAMC @F01047@
+0 @I03341@ INDI
 1 NAME Maria Josepha /Holtfort/
 1 SEX F
 1 CHR
@@ -27310,7 +27288,7 @@
 1 FAMC @F01030@
 1 FAMS @F01225@
 1 FAMS @F01296@
-0 @I03344@ INDI
+0 @I03342@ INDI
 1 NAME Maria Gisbertina Victoria /Holtfort/
 1 SEX F
 1 CHR
@@ -27322,7 +27300,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-10)
 1 NOTE Taufeintrag unsicher: Mutter_NN, Pate2
 1 FAMC @F01030@
-0 @I03345@ INDI
+0 @I03343@ INDI
 1 NAME Wilhelmus /Schencke/
 1 SEX M
 1 DEAT
@@ -27336,7 +27314,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 3: 2do Junij 1782, 4 eod. sepult.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-19)
-0 @I03346@ INDI
+0 @I03344@ INDI
 1 NAME Vincentius Wilhelmus Josephus /Bencke/
 1 SEX M
 1 CHR
@@ -27347,7 +27325,7 @@
 3 PAGE KB003, Bild 7, S. 5: 3 Julij [1782]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-11)
 1 FAMC @F01023@
-0 @I03347@ INDI
+0 @I03345@ INDI
 1 NAME Joannes Franciscus Bernardus /Rensing/
 1 SEX M
 1 CHR
@@ -27380,9 +27358,9 @@
 2 CONC  Wahrscheinlichkeit der 1782 Getaufte.
 1 NOTE Identifizierung: Joannes Franciscus Bernardus Rensing ⚭ Bernardina Stembrock (1809–1810) und Franz Rensing ⚭ Bernardina Ambrock (1815–1815): gleicher Name und gleicher Beruf (Schuster, Schuhmacher), K
 2 CONC 1 gleiches Paar (Schreibvariante). (HOR_KB004-016-04) (HOR_KB003-036-11) – von Jörg bestätigt
-1 FAMC @F01058@
+1 FAMC @F01057@
 1 FAMS @F01241@
-0 @I03348@ INDI
+0 @I03346@ INDI
 1 NAME Casparus /Rensing/
 1 SEX M
 1 DEAT
@@ -27397,12 +27375,12 @@
 3 PAGE KB005, Bild 15, S. 19: 14ma Aprilis 1813 circa horam 10mam vespertinam, 16ta sepultus
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=15 (ID HOR_KB005-015-12)
 1 NOTE Sterbeeintrag: maritus; No. domus 20
-1 FAMS @F01058@
-0 @I03349@ INDI
+1 FAMS @F01057@
+0 @I03347@ INDI
 1 NAME Helena /Funcke/
 1 SEX F
-1 FAMS @F01058@
-0 @I03350@ INDI
+1 FAMS @F01057@
+0 @I03348@ INDI
 1 NAME Wernerus Josephus /Bencke/
 1 SEX M
 1 CHR
@@ -27426,7 +27404,7 @@
 1 NOTE Identifizierung: Wernerus Josephus Bencke wurde am 10.8.1782 als Sohn von Werner Bencke und Maria Margaretha Brinckman getauft (HOR_KB003-007-13) und starb am 6.11.1782 (HOR_KB005-006-22); der Sterbee
 2 CONC intrag nennt kein Alter, ein anderer Wernerus Josephus Bencke ist in dieser Zeit nicht getauft.
 1 FAMC @F01037@
-0 @I03351@ INDI
+0 @I03349@ INDI
 1 NAME Maria Isabella Theodora /Bencke/
 1 SEX F
 1 CHR
@@ -27437,7 +27415,7 @@
 3 PAGE KB003, Bild 7, S. 5: 17 Augusti [1782]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-14)
 1 FAMC @F00942@
-0 @I03352@ INDI
+0 @I03350@ INDI
 1 NAME Francisca Lucia Nicolina /Schulte Hubert/
 1 SEX F
 1 CHR
@@ -27448,16 +27426,16 @@
 3 PAGE KB003, Bild 7, S. 5: 22 7bris [1782]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=7 (ID HOR_KB003-007-15)
 1 NOTE Taufeintrag unsicher: Vater_Ort_Hof, Monat
-1 FAMC @F01059@
-0 @I03353@ INDI
+1 FAMC @F01058@
+0 @I03351@ INDI
 1 NAME Joannes Henricus /Schulte Hubert/
 1 SEX M
-1 FAMS @F01059@
-0 @I03354@ INDI
+1 FAMS @F01058@
+0 @I03352@ INDI
 1 NAME Maria Francisca /Schulte Ostrop/
 1 SEX F
-1 FAMS @F01059@
-0 @I03355@ INDI
+1 FAMS @F01058@
+0 @I03353@ INDI
 1 NAME Catharina Elisabetha /Elfert/
 1 SEX F
 1 CHR
@@ -27470,7 +27448,7 @@
 1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F01045@
 1 FAMS @F01194@
-0 @I03356@ INDI
+0 @I03354@ INDI
 1 NAME Franciscus /Bencke/
 1 SEX M
 1 DEAT
@@ -27485,7 +27463,7 @@
 3 PAGE KB005, Bild 6, S. 3: 28 8bris 1782, 30 sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-21)
 1 NOTE Sterbeeintrag: viduus
-0 @I03357@ INDI
+0 @I03355@ INDI
 1 NAME Gertrud /Büchte/
 1 SEX F
 1 DEAT
@@ -27499,7 +27477,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 3: 9 9bris 1782, 11 sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-23)
-0 @I03358@ INDI
+0 @I03356@ INDI
 1 NAME Theodorus Adolphus /Stratmann/
 1 SEX M
 1 CHR
@@ -27525,7 +27503,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=18 (ID HOR_KB006_3-018-03)
 1 NOTE Sterbeeintrag: unverehelicht; Branntweinbrenner
 1 FAMC @F01032@
-0 @I03359@ INDI
+0 @I03357@ INDI
 1 NAME Maria Wilhelmina Bernardina /Schulte/
 1 SEX F
 1 CHR
@@ -27537,7 +27515,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-03)
 1 NOTE Taufeintrag unsicher: Kind
 1 FAMC @F00992@
-0 @I03360@ INDI
+0 @I03358@ INDI
 1 NAME Theodorus Wilhelmus /Schumacher/
 1 SEX M
 1 CHR
@@ -27547,16 +27525,16 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 8, S. 6: 14 decembris [1782]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-04)
-1 FAMC @F01060@
-0 @I03361@ INDI
+1 FAMC @F01059@
+0 @I03359@ INDI
 1 NAME Theodorus Wilhelmus /Schumacher/
 1 SEX M
-1 FAMS @F01060@
-0 @I03362@ INDI
+1 FAMS @F01059@
+0 @I03360@ INDI
 1 NAME Gertrudis /Ostermans/
 1 SEX F
-1 FAMS @F01060@
-0 @I03363@ INDI
+1 FAMS @F01059@
+0 @I03361@ INDI
 1 NAME Fridericus Theodorus Victor /Behler/
 1 SEX M
 1 DEAT
@@ -27564,7 +27542,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 3: 19 January 1783
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-24)
-0 @I03364@ INDI
+0 @I03362@ INDI
 1 NAME Maria Agnes Antonetta /Nierhof/
 1 SEX F
 1 CHR
@@ -27574,8 +27552,8 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 8, S. 6: 25 febr [1783]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-05)
-1 FAMC @F01051@
-0 @I03365@ INDI
+1 FAMC @F01050@
+0 @I03363@ INDI
 1 NAME Maria Josepha /Kiepe/
 1 SEX F
 1 CHR
@@ -27586,8 +27564,8 @@
 3 PAGE KB003, Bild 8, S. 6: 28 febr [1783]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-06)
 1 NOTE Taufeintrag unsicher: Mutter_NN
-1 FAMC @F01061@
-0 @I03366@ INDI
+1 FAMC @F01060@
+0 @I03364@ INDI
 1 NAME Bernardina Maria Catharina /Biesenbach/
 1 SEX F
 1 CHR
@@ -27599,7 +27577,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-07)
 1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F01031@
-0 @I03367@ INDI
+0 @I03365@ INDI
 1 NAME Petrus Adolphus /Schürman/
 1 SEX M
 1 CHR
@@ -27611,7 +27589,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-08)
 1 NOTE Taufeintrag unsicher: Datum_Quelle
 1 FAMC @F01012@
-0 @I03368@ INDI
+0 @I03366@ INDI
 1 NAME Maria Agnes /Secks/
 1 SEX F
 1 DEAT
@@ -27625,7 +27603,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 3: 25 Julij 1783, 27 eod. sepult.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-25)
-0 @I03369@ INDI
+0 @I03367@ INDI
 1 NAME Anna Maria Elisabetha Adolphina /Behler/
 1 SEX F
 1 CHR
@@ -27637,7 +27615,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-09)
 1 NOTE Taufeintrag unsicher: Mutter_NN, Pate1
 1 FAMC @F01003@
-0 @I03370@ INDI
+0 @I03368@ INDI
 1 NAME Maria Wilhelmina /Bencke/
 1 SEX F
 1 CHR
@@ -27662,7 +27640,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=15 (ID HOR_KB006_3-015-03)
 1 NOTE Sterbeeintrag: Jungfrau; unverehelicht
 1 FAMC @F01037@
-0 @I03371@ INDI
+0 @I03369@ INDI
 1 NAME Joanna Catharina Elisabetha Constantina Aloysia /Keus/
 1 SEX F
 1 CHR
@@ -27672,16 +27650,16 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 8, S. 7: 24 7bris [1783]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-11)
-1 FAMC @F01065@
-0 @I03372@ INDI
+1 FAMC @F01064@
+0 @I03370@ INDI
 1 NAME Casparus Arnoldus /Keus/
 1 SEX M
-1 FAMS @F01065@
-0 @I03373@ INDI
+1 FAMS @F01064@
+0 @I03371@ INDI
 1 NAME Joanna Bernardina /Rose/
 1 SEX F
-1 FAMS @F01065@
-0 @I03374@ INDI
+1 FAMS @F01064@
+0 @I03372@ INDI
 1 NAME Maria Francisca /Buse/
 1 SEX F
 1 DEAT
@@ -27695,7 +27673,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 3: 26 7bris 1783, 28 eod. sepult.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-26)
-0 @I03375@ INDI
+0 @I03373@ INDI
 1 NAME Joannes Josephus /Schulte/
 1 SEX M
 1 CHR
@@ -27706,7 +27684,7 @@
 3 PAGE KB003, Bild 8, S. 7: 11 Januarij [1784]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-12)
 1 FAMC @F01038@
-0 @I03376@ INDI
+0 @I03374@ INDI
 1 NAME Maria Francisca Josepha /Sporkel/
 1 SEX F
 1 CHR
@@ -27717,7 +27695,7 @@
 3 PAGE KB003, Bild 8, S. 7: 12 Jan [1784]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-13)
 1 FAMC @F00987@
-0 @I03377@ INDI
+0 @I03375@ INDI
 1 NAME Maria Elisabetha Dorothea /Engelskamp/
 1 SEX F
 1 CHR
@@ -27728,16 +27706,16 @@
 3 PAGE KB003, Bild 8, S. 7: 16 Jan [1784]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-14)
 1 NOTE Taufeintrag unsicher: Pate1
-1 FAMC @F01066@
-0 @I03378@ INDI
+1 FAMC @F01065@
+0 @I03376@ INDI
 1 NAME Joannes Wernerus /Engelskamp/
 1 SEX M
-1 FAMS @F01066@
-0 @I03379@ INDI
+1 FAMS @F01065@
+0 @I03377@ INDI
 1 NAME Maria Catharina /Böcker/
 1 SEX F
-1 FAMS @F01066@
-0 @I03380@ INDI
+1 FAMS @F01065@
+0 @I03378@ INDI
 1 NAME Anna Helena /Arns/
 1 SEX F
 1 DEAT
@@ -27751,7 +27729,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 6, S. 3: 20 Febr 1784, 22 sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-27)
-0 @I03381@ INDI
+0 @I03379@ INDI
 1 NAME Joannes Vincentius Adolphus Josephus /Schulte/
 1 SEX M
 1 CHR
@@ -27761,8 +27739,8 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 8, S. 7: 26ta feb [1784]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-15)
-1 FAMC @F01062@
-0 @I03382@ INDI
+1 FAMC @F01061@
+0 @I03380@ INDI
 1 NAME Franciscus Antonius /Plankerman/
 1 SEX M
 1 CHR
@@ -27774,7 +27752,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=9 (ID HOR_KB003-009-01)
 1 NOTE Taufeintrag unsicher: Pate1, Pate2
 1 FAMC @F01016@
-0 @I03383@ INDI
+0 @I03381@ INDI
 1 NAME Joannes Hermannus Wilhelmus Casparus Josephus /Horn/
 1 SEX M
 1 CHR
@@ -27785,8 +27763,8 @@
 3 PAGE KB003, Bild 9, S. 8: 8 Aprilis [1784]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=9 (ID HOR_KB003-009-02)
 1 NOTE Taufeintrag unsicher: Pate2
-1 FAMC @F01063@
-0 @I03384@ INDI
+1 FAMC @F01062@
+0 @I03382@ INDI
 1 NAME Joannes Wilhelmus /Gladdi/
 1 SEX M
 1 CHR
@@ -27798,7 +27776,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=9 (ID HOR_KB003-009-03)
 1 NOTE Taufeintrag unsicher: Pate1
 1 FAMC @F01035@
-0 @I03385@ INDI
+0 @I03383@ INDI
 1 NAME Anna Catharina /Gladdi/
 1 SEX F
 1 CHR
@@ -27810,7 +27788,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=9 (ID HOR_KB003-009-04)
 1 NOTE Taufeintrag unsicher: Pate1
 1 FAMC @F01035@
-0 @I03386@ INDI
+0 @I03384@ INDI
 1 NAME Joannes Wilhelmus /Bencke/
 1 SEX M
 1 DEAT
@@ -27825,7 +27803,7 @@
 3 PAGE KB005, Bild 6, S. 3: 1ma Julij 1784, 2 eod. sepult.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=6 (ID HOR_KB005-006-28)
 1 NOTE Sterbeeintrag: viduus
-0 @I03387@ INDI
+0 @I03385@ INDI
 1 NAME Maria Dorothea /Buse/
 1 SEX F
 1 DEAT
@@ -27839,7 +27817,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 7, S. 4: 14 July 1784, et 17 sepult.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=7 (ID HOR_KB005-007-01)
-0 @I03388@ INDI
+0 @I03386@ INDI
 1 NAME Joannes Theodorus Franciscus /Schulte Hubert/
 1 SEX M
 1 CHR
@@ -27849,8 +27827,8 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 9, S. 8: 31 Julij [1784]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=9 (ID HOR_KB003-009-05)
-1 FAMC @F01055@
-0 @I03389@ INDI
+1 FAMC @F01054@
+0 @I03387@ INDI
 1 NAME Joannes Bernardus Josephus /Mues/
 1 SEX M
 1 CHR
@@ -27872,7 +27850,15 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 7, S. 4: 9 8bris 1784, 10 sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=7 (ID HOR_KB005-007-02)
-1 FAMC @F01049@
+1 FAMC @F01066@
+0 @I03388@ INDI
+1 NAME Joannes Josephus /Mues/
+1 SEX M
+1 FAMS @F01066@
+0 @I03389@ INDI
+1 NAME Anna Maria /Henmans/
+1 SEX F
+1 FAMS @F01066@
 0 @I03390@ INDI
 1 NAME Maria Catharina /Dincklage/
 1 SEX F
@@ -27928,7 +27914,7 @@
 3 PAGE KB003, Bild 9, S. 9: 4ta 9bris [1784]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=9 (ID HOR_KB003-009-09)
 1 NOTE Taufeintrag unsicher: Pate1
-1 FAMC @F01065@
+1 FAMC @F01064@
 1 FAMS @F01261@
 0 @I03396@ INDI
 1 NAME Angela Elisabetha /Niehe/
@@ -27986,7 +27972,7 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 7, S. 4: 25ta Augusti 1785, et 26 sep.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=7 (ID HOR_KB005-007-09)
-1 FAMC @F01046@
+1 FAMC @F01047@
 0 @I03401@ INDI
 1 NAME Hermannus Josephus /Schulte Hubert/
 1 SEX M
@@ -27997,7 +27983,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 9, S. 9: 22 Febr [1785]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=9 (ID HOR_KB003-009-11)
-1 FAMC @F01059@
+1 FAMC @F01058@
 0 @I03402@ INDI
 1 NAME Joannes Henricus /Bencke/
 1 SEX M
@@ -28075,7 +28061,7 @@
 3 PAGE KB003, Bild 10, S. 10: 30ma Julij [1785]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=10 (ID HOR_KB003-010-02)
 1 NOTE Taufeintrag unsicher: Pate1
-1 FAMC @F01049@
+1 FAMC @F01066@
 0 @I03409@ INDI
 1 NAME Joanna Maria Gertrudis /Lötte/
 1 SEX F
@@ -28173,7 +28159,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 10, S. 10: 11ma 9bris [1785]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=10 (ID HOR_KB003-010-06)
-1 FAMC @F01065@
+1 FAMC @F01064@
 0 @I03420@ INDI
 1 NAME Joannes Wenceslaus /Beisinghoff/
 1 SEX M
@@ -28198,7 +28184,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 10, S. 11: 24 Januarij [1786]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=10 (ID HOR_KB003-010-07)
-1 FAMC @F01062@
+1 FAMC @F01061@
 0 @I03422@ INDI
 1 NAME Joannes Hermannus /Hölken/
 1 SEX M
@@ -28321,7 +28307,7 @@
 3 PAGE KB003, Bild 10, S. 11: 26ta Februarij [1786]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=10 (ID HOR_KB003-010-13)
 1 NOTE Taufeintrag unsicher: Pate2
-1 FAMC @F01061@
+1 FAMC @F01060@
 1 FAMS @F01239@
 0 @I03435@ INDI
 1 NAME Joannes Theodorus Josephus /Raulff/
@@ -28474,7 +28460,7 @@
 3 PAGE KB003, Bild 11, S. 12: 10 Julij [1786]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=11 (ID HOR_KB003-011-05)
 1 NOTE Taufeintrag unsicher: Pate1, Pate2
-1 FAMC @F01058@
+1 FAMC @F01057@
 0 @I03451@ INDI
 1 NAME Joannes Theodorus Josephus /Wusman/
 1 SEX M
@@ -28530,7 +28516,7 @@
 3 PAGE KB005, Bild 24, S. 36-37: den 5ten May 2 Uhr Nachmittags 1820, begr. d. 7ten May
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=24 (ID HOR_KB005-024-04)
 1 NOTE Sterbeeintrag: Ehefrau
-1 FAMC @F01059@
+1 FAMC @F01058@
 1 FAMS @F01251@
 0 @I03456@ INDI
 1 NAME Hermannus Josephus Theodorus /Plumpe/
@@ -28542,7 +28528,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 11, S. 13: 22 Augusti [1786]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=11 (ID HOR_KB003-011-09)
-1 FAMC @F01057@
+1 FAMC @F01056@
 0 @I03457@ INDI
 1 NAME Maria Isabella /Schürman/
 1 SEX F
@@ -28626,7 +28612,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 11, S. 13: 24ta 8bris [1786]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=11 (ID HOR_KB003-011-12)
-1 FAMC @F01055@
+1 FAMC @F01054@
 0 @I03463@ INDI
 1 NAME Joannes Vincentius Josephus /Schulte/
 1 SEX M
@@ -28661,7 +28647,7 @@
 3 PAGE KB003, Bild 11, S. 13: 28 9bris [1786]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=11 (ID HOR_KB003-011-14)
 1 NOTE Taufeintrag unsicher: Pate1
-1 FAMC @F01065@
+1 FAMC @F01064@
 0 @I03465@ INDI
 1 NAME Maria Isabella /Kessebaum/
 2 NICK Kessebaum gen. Backhaus
@@ -28865,7 +28851,7 @@
 3 PAGE KB005, Bild 17, S. 22-23: Am neunzehnten Julius [1816] Morgens gegen zehn Uhr, am zwanzigsten Juli begraben
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=17 (ID HOR_KB005-017-07)
 1 NOTE Sterbeeintrag: No. 6
-1 FAMC @F01063@
+1 FAMC @F01062@
 1 FAMS @F01213@
 0 @I03487@ INDI
 1 NAME Joannes Georgius Josephus /Buse/
@@ -29077,7 +29063,7 @@
 3 PAGE KB003, Bild 13, S. 16: 2da martij [1788]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=13 (ID HOR_KB003-013-05)
 1 NOTE Taufeintrag unsicher: Pate2
-1 FAMC @F01049@
+1 FAMC @F01066@
 0 @I03510@ INDI
 1 NAME Maria Sibilla /Bröss/
 1 SEX F
@@ -29142,7 +29128,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 13, S. 16: 16ta Julij [1788]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=13 (ID HOR_KB003-013-08)
-1 FAMC @F01065@
+1 FAMC @F01064@
 0 @I03518@ INDI
 1 NAME Joannes Adolphus Henricus Josephus /Averkamp/
 1 SEX M
@@ -29178,7 +29164,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 13, S. 17: 7ma 8bris [1788]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=13 (ID HOR_KB003-013-10)
-1 FAMC @F01062@
+1 FAMC @F01061@
 0 @I03521@ INDI
 1 NAME Joannes Henricus Adolphus Josephus /Lugge/
 1 SEX M
@@ -29489,7 +29475,7 @@
 3 PAGE KB003, Bild 14, S. 19: 2?ta may [1789]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=14 (ID HOR_KB003-014-10)
 1 NOTE Taufeintrag unsicher: Datum_Quelle, Datum_ISO
-1 FAMC @F01055@
+1 FAMC @F01054@
 0 @I03557@ INDI
 1 NAME Joannes Henricus Josephus /Schulte Hubert/
 1 SEX M
@@ -29500,7 +29486,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 14, S. 19: 6ta may [1789]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=14 (ID HOR_KB003-014-11)
-1 FAMC @F01059@
+1 FAMC @F01058@
 0 @I03558@ INDI
 1 NAME J. Henricus Adolphus /Peveling/
 1 SEX M
@@ -29564,7 +29550,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 14, S. 19: 9na Augusti [1789]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=14 (ID HOR_KB003-014-16)
-1 FAMC @F01065@
+1 FAMC @F01064@
 0 @I03565@ INDI
 1 NAME Johann Hermann /Becker/
 1 SEX M
@@ -29627,7 +29613,7 @@
 3 PAGE KB003, Bild 15, S. 20: 5ta 9bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=15 (ID HOR_KB003-015-02)
 1 NOTE Taufeintrag unsicher: Pate1, Pate3
-1 FAMC @F01058@
+1 FAMC @F01057@
 0 @I03573@ INDI
 1 NAME Joannes Christopherus /Kessen/
 1 SEX M
@@ -29685,7 +29671,7 @@
 3 PAGE KB003, Bild 15, S. 20: 28va Januarii
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=15 (ID HOR_KB003-015-06)
 1 NOTE Taufeintrag unsicher: Mutter_NN, Pate1
-1 FAMC @F01052@
+1 FAMC @F01051@
 0 @I03580@ INDI
 1 NAME Joannes Theodorus Fridericus /Behler/
 1 SEX M
@@ -29729,7 +29715,7 @@
 2 CONC e; er wird dort ausdrücklich 'Jüngling' (unverheiratet) genannt, sein Vater war bereits verstorben und die Mutter hatte wieder geheiratet (HOR_KB004-020-01) – beides passt nicht zum Mann von 1814, des
 2 CONC sen Ehefrau bis 1846 lebte. Dieses Paar ließ als 'Wilhelm Schulte' und 'Maria Buerstedde' 1821–1835 sechs Kinder taufen (HOR_KB003-045-05) (HOR_KB003-047-08) (HOR_KB003-051-02) (HOR_KB003-055-03) (HOR
 2 CONC _KB006_1-003-03) (HOR_KB006_1-005-09). Die Taufe des Bräutigams von 1818 (um 1790) ist in Horneburg nicht verzeichnet.
-1 FAMC @F01062@
+1 FAMC @F01061@
 1 FAMS @F01264@
 0 @I03582@ INDI
 1 NAME Joannes Wernerus Josephus /Spörckel/
@@ -29823,7 +29809,7 @@
 3 PAGE KB006_3, Bild 24, S. 22: 1852 Nr. 3: d. 8ten April 1852 morgens neun Uhr; begr. den 11ten April
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=24 (ID HOR_KB006_3-024-08)
 1 NOTE Sterbeeintrag: Ehemann; Maurermeister
-1 FAMC @F01061@
+1 FAMC @F01060@
 1 FAMS @F01321@
 0 @I03588@ INDI
 1 NAME Henricus Wilhelmus /Rüping/
@@ -29977,7 +29963,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 16, S. 22: 20ma 7bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=16 (ID HOR_KB003-016-03)
-1 FAMC @F01057@
+1 FAMC @F01056@
 0 @I03602@ INDI
 1 NAME Joannes Henricus Josephus /Westhoff/
 1 SEX M
@@ -30117,7 +30103,7 @@
 3 PAGE KB003, Bild 16, S. 23: 2da? Maij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=16 (ID HOR_KB003-016-11)
 1 NOTE Taufeintrag unsicher: Datum
-1 FAMC @F01065@
+1 FAMC @F01064@
 0 @I03615@ INDI
 1 NAME Bernardina /Planckerman/
 1 SEX F
@@ -30328,7 +30314,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 17, S. 25: 4ta 7bris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=17 (ID HOR_KB003-017-08)
-1 FAMC @F01047@
+1 FAMC @F01046@
 0 @I03636@ INDI
 1 NAME Joannes Henricus /Wegman/
 1 SEX M
@@ -30379,7 +30365,7 @@
 3 PAGE KB003, Bild 17, S. 25: 3tia Xbris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=17 (ID HOR_KB003-017-12)
 1 NOTE Taufeintrag unsicher: Mutter_NN, Pate1
-1 FAMC @F01055@
+1 FAMC @F01054@
 1 FAMS @F01284@
 0 @I03641@ INDI
 1 NAME Joannes Franciscus /Schulte Hubert/
@@ -30392,7 +30378,7 @@
 3 PAGE KB003, Bild 17, S. 25: 8va Xbris
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=17 (ID HOR_KB003-017-13)
 1 NOTE Taufeintrag unsicher: Vater_Ort_Hof
-1 FAMC @F01059@
+1 FAMC @F01058@
 0 @I03642@ INDI
 1 NAME Maria Bernardina Adolphina /Benke/
 1 SEX F
@@ -30781,7 +30767,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 18, S. 27: 6ta Octob.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=18 (ID HOR_KB003-018-11)
-1 FAMC @F01062@
+1 FAMC @F01061@
 0 @I03679@ INDI
 1 NAME Maria Catharina /Lugge/
 1 SEX F
@@ -31566,7 +31552,7 @@
 3 PAGE KB003, Bild 19, S. 29: 1795 / 12ma Jan.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=19 (ID HOR_KB003-019-13)
 1 NOTE Taufeintrag unsicher: Pate1
-1 FAMC @F01059@
+1 FAMC @F01058@
 0 @I03742@ INDI
 1 NAME Anna Maria Bernardina /Möller/
 1 SEX F
@@ -31900,7 +31886,7 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 20, S. 30: 1ma Jan.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=20 (ID HOR_KB003-020-09)
-1 FAMC @F01047@
+1 FAMC @F01046@
 0 @I03774@ INDI
 1 NAME Theod. Wilh. /Theelen/
 1 SEX M
@@ -32001,7 +31987,7 @@
 3 PAGE KB003, Bild 20, S. 31: 17ma Mart.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=20 (ID HOR_KB003-020-12)
 1 NOTE Taufeintrag unsicher: Pate1, Pate2
-1 FAMC @F01065@
+1 FAMC @F01064@
 0 @I03782@ INDI
 1 NAME Anna Maria Angela Elis. /Sindern/
 1 SEX F
@@ -95995,7 +95981,7 @@
 1 CHIL @I03171@
 1 CHIL @I03227@
 1 CHIL @I03268@
-1 CHIL @I03351@
+1 CHIL @I03349@
 0 @F00943@ FAM
 1 HUSB @I02799@
 1 WIFE @I02800@
@@ -96325,7 +96311,7 @@
 1 CHIL @I03148@
 1 CHIL @I03225@
 1 CHIL @I03278@
-1 CHIL @I03336@
+1 CHIL @I03334@
 1 CHIL @I03518@
 0 @F00981@ FAM
 1 HUSB @I02982@
@@ -96408,8 +96394,8 @@
 1 CHIL @I03173@
 1 CHIL @I03231@
 1 CHIL @I03277@
-1 CHIL @I03328@
-1 CHIL @I03376@
+1 CHIL @I03326@
+1 CHIL @I03374@
 1 CHIL @I03445@
 1 CHIL @I03559@
 0 @F00988@ FAM
@@ -96473,7 +96459,7 @@
 1 CHIL @I03140@
 1 CHIL @I03199@
 1 CHIL @I03247@
-1 CHIL @I03359@
+1 CHIL @I03357@
 1 CHIL @I03429@
 0 @F00993@ FAM
 1 HUSB @I03011@
@@ -96574,8 +96560,8 @@
 1 CHIL @I03160@
 1 CHIL @I03211@
 1 CHIL @I03257@
-1 CHIL @I03310@
-1 CHIL @I03369@
+1 CHIL @I03308@
+1 CHIL @I03367@
 1 CHIL @I03413@
 1 CHIL @I03489@
 1 CHIL @I03580@
@@ -96648,8 +96634,8 @@
 1 CHIL @I03150@
 1 CHIL @I03184@
 1 CHIL @I03239@
-1 CHIL @I03302@
-1 CHIL @I03367@
+1 CHIL @I03300@
+1 CHIL @I03365@
 1 CHIL @I03457@
 0 @F01013@ FAM
 1 HUSB @I03116@
@@ -96687,7 +96673,7 @@
 3 PAGE KB002_2, Bild 24, S. 141: 7ma Maij 1773
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=24 (ID HOR_KB002_2-024-10)
 1 CHIL @I03158@
-1 CHIL @I03382@
+1 CHIL @I03380@
 0 @F01017@ FAM
 1 HUSB @I03142@
 1 WIFE @I03143@
@@ -96739,7 +96725,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=25 (ID HOR_KB002_2-025-03)
 1 CHIL @I03202@
 1 CHIL @I03255@
-1 CHIL @I03346@
+1 CHIL @I03344@
 1 CHIL @I03402@
 1 CHIL @I03472@
 1 CHIL @I03642@
@@ -96771,7 +96757,7 @@
 1 WIFE @I03193@
 1 CHIL @I03191@
 1 CHIL @I03232@
-1 CHIL @I03292@
+1 CHIL @I03290@
 0 @F01029@ FAM
 1 HUSB @I03194@
 1 WIFE @I03195@
@@ -96788,8 +96774,8 @@
 1 WIFE @I03210@
 1 CHIL @I03208@
 1 CHIL @I03241@
-1 CHIL @I03343@
-1 CHIL @I03344@
+1 CHIL @I03341@
+1 CHIL @I03342@
 0 @F01031@ FAM
 1 HUSB @I03200@
 1 WIFE @I03201@
@@ -96803,8 +96789,8 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=25 (ID HOR_KB002_2-025-06)
 1 CHIL @I03224@
 1 CHIL @I03266@
-1 CHIL @I03308@
-1 CHIL @I03366@
+1 CHIL @I03306@
+1 CHIL @I03364@
 1 CHIL @I03405@
 0 @F01032@ FAM
 1 HUSB @I03206@
@@ -96819,7 +96805,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=25 (ID HOR_KB002_2-025-07)
 1 CHIL @I03226@
 1 CHIL @I03276@
-1 CHIL @I03358@
+1 CHIL @I03356@
 1 CHIL @I03428@
 0 @F01033@ FAM
 1 HUSB @I03213@
@@ -96842,8 +96828,8 @@
 1 WIFE @I03220@
 1 CHIL @I03218@
 1 CHIL @I03240@
-1 CHIL @I03384@
-1 CHIL @I03385@
+1 CHIL @I03382@
+1 CHIL @I03383@
 1 CHIL @I03454@
 1 CHIL @I03550@
 0 @F01036@ FAM
@@ -96862,16 +96848,16 @@
 3 PAGE KB002_2, Bild 26, S. 144: 15 maij 1778
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=26 (ID HOR_KB002_2-026-03)
 1 CHIL @I03233@
-1 CHIL @I03350@
-1 CHIL @I03370@
+1 CHIL @I03348@
+1 CHIL @I03368@
 1 CHIL @I03638@
 0 @F01038@ FAM
 1 HUSB @I03236@
 1 WIFE @I02484@
 1 CHIL @I03235@
 1 CHIL @I03251@
-1 CHIL @I03297@
-1 CHIL @I03375@
+1 CHIL @I03295@
+1 CHIL @I03373@
 1 CHIL @I03463@
 1 CHIL @I03504@
 1 CHIL @I03704@
@@ -96922,26 +96908,12 @@
 3 PAGE KB004, Bild 7, S. 1: 2 Junij [1779]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=7 (ID HOR_KB004-007-02)
 1 CHIL @I03288@
-1 CHIL @I03355@
+1 CHIL @I03353@
 1 CHIL @I03404@
 1 CHIL @I03499@
 1 CHIL @I03647@
 1 CHIL @I03764@
 0 @F01046@ FAM
-1 HUSB @I03285@
-1 WIFE @I03286@
-1 MARR
-2 DATE 24 NOV 1779
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Zeugen: Nicolaus Ader, Wilhelm Bröss
-2 NOTE drei Proklamationen; Dimissoriale seitens der Braut vorgelegt; Jahresabschluss "4 Cop." beglaubigt 31.12.1779 J. T. Ketteler pastor in Horneburg
-2 SOUR @S79@
-3 PAGE KB004, Bild 7, S. 1: 24 9bris [1779]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=7 (ID HOR_KB004-007-04)
-1 CHIL @I03303@
-1 CHIL @I03342@
-1 CHIL @I03400@
-0 @F01047@ FAM
 1 HUSB @I02637@
 1 WIFE @I03269@
 1 MARR
@@ -96952,8 +96924,24 @@
 2 SOUR @S79@
 3 PAGE KB004, Bild 7, S. 1: 29? Junij [1779]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=7 (ID HOR_KB004-007-03)
+1 CHIL @I03289@
+1 CHIL @I03327@
 1 CHIL @I03635@
 1 CHIL @I03773@
+0 @F01047@ FAM
+1 HUSB @I03285@
+1 WIFE @I03286@
+1 MARR
+2 DATE 24 NOV 1779
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Zeugen: Nicolaus Ader, Wilhelm Bröss
+2 NOTE drei Proklamationen; Dimissoriale seitens der Braut vorgelegt; Jahresabschluss "4 Cop." beglaubigt 31.12.1779 J. T. Ketteler pastor in Horneburg
+2 SOUR @S79@
+3 PAGE KB004, Bild 7, S. 1: 24 9bris [1779]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=7 (ID HOR_KB004-007-04)
+1 CHIL @I03301@
+1 CHIL @I03340@
+1 CHIL @I03400@
 0 @F01048@ FAM
 1 HUSB @I03260@
 1 WIFE @I03261@
@@ -96966,29 +96954,21 @@
 3 PAGE KB004, Bild 7, S. 1: 19 Januarij 1779
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=7 (ID HOR_KB004-007-01)
 0 @F01049@ FAM
-1 HUSB @I03290@
-1 WIFE @I03291@
-1 CHIL @I03289@
-1 CHIL @I03329@
-1 CHIL @I03389@
-1 CHIL @I03408@
-1 CHIL @I03509@
-0 @F01050@ FAM
-1 WIFE @I03296@
-1 CHIL @I03295@
-0 @F01051@ FAM
-1 HUSB @I03299@
-1 WIFE @I03300@
-1 CHIL @I03298@
-1 CHIL @I03364@
-0 @F01052@ FAM
-1 HUSB @I03306@
-1 WIFE @I03307@
-1 CHIL @I03305@
-1 CHIL @I03579@
-0 @F01053@ FAM
-1 HUSB @I03293@
 1 WIFE @I03294@
+1 CHIL @I03293@
+0 @F01050@ FAM
+1 HUSB @I03297@
+1 WIFE @I03298@
+1 CHIL @I03296@
+1 CHIL @I03362@
+0 @F01051@ FAM
+1 HUSB @I03304@
+1 WIFE @I03305@
+1 CHIL @I03303@
+1 CHIL @I03579@
+0 @F01052@ FAM
+1 HUSB @I03291@
+1 WIFE @I03292@
 1 MARR
 2 DATE 9 APR 1780
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -96997,12 +96977,12 @@
 2 SOUR @S79@
 3 PAGE KB004, Bild 8, S. 2: 9na? Aprilis 1780
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=8 (ID HOR_KB004-008-01)
+0 @F01053@ FAM
+1 HUSB @I03321@
+1 WIFE @I03322@
+1 CHIL @I03320@
 0 @F01054@ FAM
-1 HUSB @I03323@
-1 WIFE @I03324@
-1 CHIL @I03322@
-0 @F01055@ FAM
-1 HUSB @I03315@
+1 HUSB @I03313@
 1 WIFE @I02794@
 1 MARR
 2 DATE 26 JUN 1781
@@ -97012,14 +96992,14 @@
 2 SOUR @S79@
 3 PAGE KB004, Bild 8, S. 2: 26 Junij [1781]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=8 (ID HOR_KB004-008-03)
-1 CHIL @I03337@
-1 CHIL @I03388@
+1 CHIL @I03335@
+1 CHIL @I03386@
 1 CHIL @I03462@
 1 CHIL @I03556@
 1 CHIL @I03640@
-0 @F01056@ FAM
-1 HUSB @I03313@
-1 WIFE @I03314@
+0 @F01055@ FAM
+1 HUSB @I03311@
+1 WIFE @I03312@
 1 MARR
 2 DATE 17 JUN 1781
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -97028,34 +97008,34 @@
 2 SOUR @S79@
 3 PAGE KB004, Bild 8, S. 2: 17 Junij 1781
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=8 (ID HOR_KB004-008-02)
-0 @F01057@ FAM
-1 HUSB @I03332@
-1 WIFE @I03333@
-1 CHIL @I03331@
+0 @F01056@ FAM
+1 HUSB @I03330@
+1 WIFE @I03331@
+1 CHIL @I03329@
 1 CHIL @I03456@
 1 CHIL @I03601@
-0 @F01058@ FAM
-1 HUSB @I03348@
-1 WIFE @I03349@
-1 CHIL @I03347@
+0 @F01057@ FAM
+1 HUSB @I03346@
+1 WIFE @I03347@
+1 CHIL @I03345@
 1 CHIL @I03450@
 1 CHIL @I03572@
-0 @F01059@ FAM
-1 HUSB @I03353@
-1 WIFE @I03354@
-1 CHIL @I03352@
+0 @F01058@ FAM
+1 HUSB @I03351@
+1 WIFE @I03352@
+1 CHIL @I03350@
 1 CHIL @I03401@
 1 CHIL @I03455@
 1 CHIL @I03557@
 1 CHIL @I03641@
 1 CHIL @I03741@
+0 @F01059@ FAM
+1 HUSB @I03359@
+1 WIFE @I03360@
+1 CHIL @I03358@
 0 @F01060@ FAM
-1 HUSB @I03361@
-1 WIFE @I03362@
-1 CHIL @I03360@
-0 @F01061@ FAM
 1 HUSB @I02890@
-1 WIFE @I03338@
+1 WIFE @I03336@
 1 MARR
 2 DATE 23 APR 1782
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -97064,10 +97044,10 @@
 2 SOUR @S79@
 3 PAGE KB004, Bild 8, S. 3: 23 Aprilis 1782
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=8 (ID HOR_KB004-008-04)
-1 CHIL @I03365@
+1 CHIL @I03363@
 1 CHIL @I03434@
 1 CHIL @I03587@
-0 @F01062@ FAM
+0 @F01061@ FAM
 1 HUSB @I02690@
 1 WIFE @I02673@
 1 MARR
@@ -97078,13 +97058,13 @@
 2 SOUR @S79@
 3 PAGE KB004, Bild 8, S. 3: 19? 9bris [1782]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=8 (ID HOR_KB004-008-07)
-1 CHIL @I03381@
+1 CHIL @I03379@
 1 CHIL @I03421@
 1 CHIL @I03520@
 1 CHIL @I03581@
 1 CHIL @I03678@
-0 @F01063@ FAM
-1 HUSB @I03339@
+0 @F01062@ FAM
+1 HUSB @I03337@
 1 WIFE @I02708@
 1 MARR
 2 DATE 28 APR 1782
@@ -97094,11 +97074,11 @@
 2 SOUR @S79@
 3 PAGE KB004, Bild 8, S. 3: 28 Aprilis [1782]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=8 (ID HOR_KB004-008-05)
-1 CHIL @I03383@
+1 CHIL @I03381@
 1 CHIL @I03486@
-0 @F01064@ FAM
-1 HUSB @I03340@
-1 WIFE @I03341@
+0 @F01063@ FAM
+1 HUSB @I03338@
+1 WIFE @I03339@
 1 MARR
 2 DATE 30 APR 1782
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -97107,10 +97087,10 @@
 2 SOUR @S79@
 3 PAGE KB004, Bild 8, S. 3: 30 Aprilis [1782]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=8 (ID HOR_KB004-008-06)
-0 @F01065@ FAM
-1 HUSB @I03372@
-1 WIFE @I03373@
-1 CHIL @I03371@
+0 @F01064@ FAM
+1 HUSB @I03370@
+1 WIFE @I03371@
+1 CHIL @I03369@
 1 CHIL @I03395@
 1 CHIL @I03419@
 1 CHIL @I03464@
@@ -97118,10 +97098,16 @@
 1 CHIL @I03564@
 1 CHIL @I03614@
 1 CHIL @I03781@
+0 @F01065@ FAM
+1 HUSB @I03376@
+1 WIFE @I03377@
+1 CHIL @I03375@
 0 @F01066@ FAM
-1 HUSB @I03378@
-1 WIFE @I03379@
-1 CHIL @I03377@
+1 HUSB @I03388@
+1 WIFE @I03389@
+1 CHIL @I03387@
+1 CHIL @I03408@
+1 CHIL @I03509@
 0 @F01067@ FAM
 1 HUSB @I03392@
 1 WIFE @I03393@
@@ -98191,7 +98177,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=14 (ID HOR_KB004-014-06)
 0 @F01194@ FAM
 1 HUSB @I03938@
-1 WIFE @I03355@
+1 WIFE @I03353@
 1 MARR
 2 DATE 8 SEP 1800
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -98474,7 +98460,7 @@
 1 CHIL @I04115@
 0 @F01225@ FAM
 1 HUSB @I04120@
-1 WIFE @I03343@
+1 WIFE @I03341@
 1 CHIL @I04119@
 0 @F01226@ FAM
 1 HUSB @I04122@
@@ -98482,7 +98468,7 @@
 1 CHIL @I04121@
 1 CHIL @I04316@
 0 @F01227@ FAM
-1 HUSB @I03297@
+1 HUSB @I03295@
 1 WIFE @I04125@
 1 MARR
 2 DATE 6 SEP 1807
@@ -98612,7 +98598,7 @@
 1 CHIL @I04207@
 1 CHIL @I04283@
 0 @F01241@ FAM
-1 HUSB @I03347@
+1 HUSB @I03345@
 1 WIFE @I04191@
 1 MARR
 2 DATE 31 OCT 1809
@@ -99160,7 +99146,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=20 (ID HOR_KB004-020-05)
 0 @F01296@ FAM
 1 HUSB @I04403@
-1 WIFE @I03343@
+1 WIFE @I03341@
 1 MARR
 2 DATE 14 APR 1818
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -99196,7 +99182,7 @@
 1 CHIL @I04567@
 0 @F01301@ FAM
 1 HUSB @I03025@
-1 WIFE @I03337@
+1 WIFE @I03335@
 1 MARR
 2 DATE 16 FEB 1819
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -99208,7 +99194,7 @@
 1 CHIL @I04463@
 1 CHIL @I04515@
 0 @F01302@ FAM
-1 HUSB @I03336@
+1 HUSB @I03334@
 1 WIFE @I04448@
 1 MARR
 2 DATE ABT MAY 1819

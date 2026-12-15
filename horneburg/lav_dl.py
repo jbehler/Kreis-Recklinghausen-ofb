@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Lädt ein Digitalisat des Landesarchivs NRW (METS, z. B. aus DFG-Viewer-Link).
 Nutzung: python3 lav_dl.py <DFG-Viewer-URL | METS-URL> [ziel=scans]
+         NUR_INDEX=1 python3 lav_dl.py … lädt nur titel.txt und index.csv, keine Bilder
 Ablage:  scans/LAV_<Bestand>_<Nr>/LAV_<Bestand>_<Nr>_<NNN>.jpg + index.csv + titel.txt
+         (P 9/13: LAV_P9-13_02089, P 7 Kirchenbuchduplikate: LAV_P7_00872)
 Dateigruppen-Vorrang wie im wikitree_Citationdownloader: MAX, FULL, DOWNLOAD, DEFAULT …
 """
 import csv, os, re, sys, time, urllib.parse, urllib.request
@@ -26,7 +28,14 @@ def main():
     url = mets_url(sys.argv[1])
     root = ET.fromstring(hole(url))
     m = re.search(r"/(P\d+)[^/]*/(?:[^/]+/)*?(P[\d-]+_\d+)/mets\.xml", url)
-    sig = "LAV_" + (m.group(2) if m else re.sub(r"\W+", "_", url)[-40:])
+    m7 = re.search(r"/(P\d+)/~\d+/(\d+)/mets\.xml", url)
+    if m:
+        sig = "LAV_" + m.group(2)
+    elif m7:
+        sig = f"LAV_{m7.group(1)}_{m7.group(2)}"
+    else:
+        sig = "LAV_" + re.sub(r"\W+", "_", url)[-40:]
+    nur_index = os.environ.get("NUR_INDEX") == "1"
     ziel = os.path.join(sys.argv[2] if len(sys.argv) > 2 else "scans", sig)
     os.makedirs(ziel, exist_ok=True)
     # Titel / Signatur
@@ -64,7 +73,7 @@ def main():
         name = f"{sig}_{n:03d}.jpg"
         pfad = os.path.join(ziel, name)
         rows.append([n, lab, name, f"https://dfg-viewer.de/show/?tx_dlf[id]={urllib.parse.quote(url, safe='')}&tx_dlf[page]={n}", bild])
-        if os.path.exists(pfad) and os.path.getsize(pfad) > 1000:
+        if nur_index or (os.path.exists(pfad) and os.path.getsize(pfad) > 1000):
             continue
         try:
             daten = hole(bild)
