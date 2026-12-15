@@ -8,6 +8,8 @@ L = lambda p: list(csv.DictReader(open(p, encoding="utf-8-sig"), delimiter=";"))
 P = {p["PID"]: p for p in L("ofb_personen.csv")}
 F = {f["FID"]: f for f in L("ofb_familien.csv")}
 AUTO = {(a["Typ"], a["Quelle"]): a for a in L("verknuepfungen_auto.csv")}
+MAN_TH = {(r["Quelle"], r["Ziel"]) for r in L("verknuepfungen_manuell.csv")
+          if (r.get("Entscheidung") or "").strip().upper() == "J" and r["Typ"] == "Taufe->Heirat"}
 
 def d(s):
     m = re.match(r"(\d{4})(?:-(\d\d))?(?:-(\d\d))?", s or "")
@@ -45,7 +47,7 @@ for fid, f in F.items():
     kinder = sorted((d(P[k]["Taufe"]), k) for k in [x.strip() for x in f["Kinder"].split(",")] if k in P and d(P[k]["Taufe"]))
     hd = d(f["Heirat"])
     for kt, k in kinder:
-        if hd and kt < hd and jahre(kt, hd) > 1:
+        if hd and kt < hd and jahre(kt, hd) > 1 and not any((P[k]["Taufe_ID"], hid) in MAN_TH for hid in re.findall(r"\(([^)]+)\)", f["Heirat"])):
             melde("Kind lange vor Heirat", k, f"Taufe {kt}, Heirat Eltern {f['Heirat']}", fid)
         for el, rolle, mn, mx, nach in ((w, "Mutter", 14, 52, 0), (m, "Vater", 16, 75, 0.8)):
             if not el: continue
