@@ -825,6 +825,74 @@ def familiennetz(ziel, namen):
     daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
                            if p["Geschlecht"] in ("m", "w")}
     (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    personenbelege(ziel)
+
+
+def personenbelege(ziel):
+    """Personendetails getrennt vom Netz laden, je Datei höchstens 100 Personen."""
+    quellen = {}
+    for datei, art in (("taufen", "Taufe"), ("heiraten", "Heirat"), ("sterbefaelle", "Tod"),
+                       ("standesamt_heiraten", "Heirat"), ("standesamt_sterbefaelle", "Tod"),
+                       ("auswaertige_eintraege", "Eintrag")):
+        for r in lies(HOR / (datei + ".csv")):
+            typ = r.get("Art", art)
+            tag = r.get("Datum_ISO") or r.get("Datum_Tod") or r.get("Datum_Tod_ISO")
+            if not tag and r.get("Datum_Begraebnis"):
+                tag, typ = r["Datum_Begraebnis"], "Begräbnis"
+            ort = "Standesamt Waltrop" if "Band" in r else r.get("Ort", "Horneburg")
+            # Einzelne ältere Bemerkungen enthalten ein unmaskiertes Trennzeichen.
+            link = (r.get(None) or [r["Link"]])[-1]
+            q = dict(art=typ, ort=ort, datum=tag or "", link=link)
+            if "Band" in r:
+                q["band"] = r["Band"]
+            quellen[r["ID"]] = q
+
+    for r in lies(DAT / "taufen_datteln.csv"):
+        quellen.setdefault(r["ID"], dict(art="Taufe", ort="Datteln", datum=r["Datum_ISO"], link=r["Link"]))
+
+    # Der OFB-Export kennt die Rollen der einzelnen Erwähnungen. Nur seine
+    # Identifizierungsnotizen übernehmen, keine offenen Vorschläge aus der CSV.
+    texte = defaultdict(list)
+    pid = None
+    fortsetzung = False
+    for zeile in (HOR / "horneburg_ofb.ged").read_text(encoding="utf-8-sig").splitlines():
+        if zeile.startswith("0 "):
+            pid = zeile.split("@")[1] if zeile.endswith("@ INDI") else None
+        if pid and zeile.startswith("1 NOTE Identifizierung: "):
+            texte[pid].append(zeile.removeprefix("1 NOTE Identifizierung: "))
+            fortsetzung = True
+        elif fortsetzung and zeile.startswith("2 CONC "):
+            texte[pid][-1] += zeile[7:]
+        else:
+            fortsetzung = False
+
+    personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
+    familien = {f["FID"]: f for f in lies(HOR / "ofb_familien.csv")}
+    pakete = defaultdict(dict)
+    for pid, p in personen.items():
+        eigene = [p["Taufe_ID"], *re.findall(r"\(([^)]+)\)", p["Heiraten"]), *p["Tod_ID"].split(", ")]
+        eigene = [i for i in eigene if i]
+        weitere = {i: "Auswärtiger Eintrag" for i in p["Auswaertige_Eintraege"].split(", ") if i}
+        for fid in filter(None, p["Ehe_Familien"].split(", ")):
+            for kind in filter(None, familien[fid]["Kinder"].split(", ")):
+                k = personen[kind]
+                name = (k["Vorname"] + " " + k["Familienname"]).strip() or kind
+                if k["Taufe_ID"]:
+                    weitere[k["Taufe_ID"]] = "Kind · " + name
+                else:
+                    for i in filter(None, k["Tod_ID"].split(", ")):
+                        weitere[i] = "Kind · " + name
+        for i in eigene:
+            weitere.pop(i, None)
+        refs = {i for t in texte[pid] for i in re.findall(r"\(([^()]+)\)", t) if i in quellen}
+        ids = sorted(set(eigene) | weitere.keys() | refs)
+        pakete[pid[:-2]][pid] = dict(eigene=eigene, weitere=weitere, texte=texte[pid],
+                                       quellen={i: quellen[i] for i in ids})
+    ordner = ziel / "personen"
+    ordner.mkdir(exist_ok=True)
+    for gruppe, paket in pakete.items():
+        (ordner / (gruppe + ".json")).write_text(
+            json.dumps(paket, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def netz_lebensdaten():

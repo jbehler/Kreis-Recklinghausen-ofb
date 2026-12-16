@@ -11,6 +11,7 @@
 <script src="js/dash.js"></script>
 <link rel="stylesheet" href="css/beziehungsdiagramm.css">
 <script src="js/beziehungsdiagramm.js"></script>
+<script src="js/personenbelege.js"></script>
 <link rel="stylesheet" href="css/ansicht.css">
 </head>
 <body>
@@ -333,6 +334,14 @@ body.netz-vollbild-offen { overflow: hidden; }
     <div class="n-bild">
       <canvas class="n-netzbild" role="img" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder"></canvas>
       <canvas class="n-puls" data-n="puls" aria-hidden="true" hidden></canvas>
+      <aside class="n-belege" data-n="belege" aria-label="Person und Quellen" hidden>
+        <div class="n-kopf">
+          <strong data-n="personentitel"></strong>
+          <button type="button" class="n-btn" data-n="mehr" aria-expanded="false" aria-label="Quellenansicht vergrößern">⤢</button>
+          <button type="button" class="n-btn" data-n="schliessen" aria-label="Personendaten schließen">×</button>
+        </div>
+        <div class="n-inhalt" data-n="belegliste" aria-live="polite" tabindex="0"></div>
+      </aside>
       <button class="n-btn n-vollbild-bedienung" type="button" data-n="vollbild-bedienung" aria-expanded="false" aria-controls="ofb-netz-bedienung">Suche und Ansicht</button>
       <button class="n-btn n-vollbild" type="button" data-n="vollbild" aria-label="Vollbild öffnen" title="Vollbild öffnen">⛶</button>
     </div>
@@ -629,7 +638,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         const text = kuerzen(voll || !kurz[i] ? knoten[i][1] : kurz[i], 40);
         const schrift = (sel || markiert ? '600 13px ' : familie ? '500 11px ' : '11px ') + schriftart;
         const farbe = markiert ? palette.merkfarbe : familie || sel || verbindung ? palette.schrift : palette.neutral;
-        const klickZiel = sel ? null : {art: 'person', person: i};
+        const klickZiel = {art: 'person', person: i};
         const abstand = markiert ? 19 : verbindung ? 16 : 11;
         const passt = etikett(text, x, familie ? y + 13 : y - abstand, schrift, farbe, 1, klickZiel, false);
         if ((markiert || verbindung) && !passt) etikett(text, x, y + abstand, schrift, farbe, 1, klickZiel, false);
@@ -799,7 +808,15 @@ body.netz-vollbild-offen { overflow: hidden; }
         } else history.replaceState({...history.state, seite}, '', neu);
       } catch (e) {}
     }
+    const belege = personenbelege(feld, datumText);
+    function personAnzeigen(v) {
+      if (v.art !== 'person' || knoten[v.person][4]) return belege.schliessen();
+      zeigeVollbildBedienung(false);
+      const [id, name] = knoten[v.person];
+      belege.zeigen(id, name, daten.lebensdaten?.[id]?.[0]);
+    }
     function anwenden(v) {
+      personAnzeigen(v);
       hervorhebungBeenden();
       zustand.merklisteImBlick = false;
       zustand.ansicht = v;
@@ -850,7 +867,10 @@ body.netz-vollbild-offen { overflow: hidden; }
       einpassen();
     }
     function gehe(v, push = true) {
-      if (ansichtText(v) === ansichtText(zustand.ansicht) && bereit && !zustand.verbindung && !zustand.merklisteImBlick) return;
+      if (ansichtText(v) === ansichtText(zustand.ansicht) && bereit && !zustand.verbindung && !zustand.merklisteImBlick) {
+        personAnzeigen(v);
+        return;
+      }
       anwenden(v);
       adresseSchreiben(push);
     }
@@ -909,7 +929,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     const merkstatus = feld('merkstatus');
     function gemerktePersonZeigen(i) {
       if (zustand.auswahl === i) einpassen();
-      else gehe({art: 'person', person: i});
+      gehe({art: 'person', person: i});
     }
     function merkeInListe(i) {
       feld('merkliste').hidden = false;
@@ -1240,6 +1260,10 @@ body.netz-vollbild-offen { overflow: hidden; }
     });
     const beiEscape = ev => {
       if (ansicht.querySelector('dialog[open]')) return;
+      if (ev.key === 'Escape' && !feld('belege').hidden && ansicht.clientWidth) {
+        belege.schliessen();
+        return;
+      }
       if (ev.key === 'Escape' && ansicht.classList.contains('n-bildschirm') && !ev.defaultPrevented) {
         schliesseBildschirm();
         vollbild.focus();
