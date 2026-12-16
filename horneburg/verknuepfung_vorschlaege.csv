@@ -73,43 +73,43 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;STA_S_1935-071;H:HOR_KB009_1-018-02:B;80;Ehemann von Franziska Baumeister
 ;Tod->Person;STA_S_1935-071;T:HOR_KB007-013-05:K;65;"Taufe 1868, Geburtsjahr lt. Alter ≈1868; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;STA_S_1935-071;T:HOR_KB007-007-02:K;45;Taufe 1865, Geburtsjahr lt. Alter ≈1868
-;Tod->Person;HOR_KB002_3-027-04;T:HOR_KB002_1-003-04:M;80;Ehefrau von Joannes Henricus Aleman
+;Tod->Person;HOR_KB002_3-027-04;T:HOR_KB001_1-055-09:M;80;Ehefrau von Joes Henricus Aleman
 ;Tod->Person;HOR_KB002_3-027-04;T:HOR_KB001_1-038-04:K;65;"Taufe 1683, Geburtsjahr lt. Alter ≈1683; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;HOR_KB002_3-027-04;T:HOR_KB001_1-036-11:K;45;Taufe 1681, Geburtsjahr lt. Alter ≈1683
-;Tod->Person;HOR_KB002_3-030-03;T:HOR_KB002_1-018-02:M;80;Ehefrau von Melchior Schürman
 ;Tod->Person;HOR_KB002_3-030-03;T:HOR_KB002_1-024-05:M;80;Ehefrau von Joannes Melchior Schürman
+;Tod->Person;HOR_KB002_3-030-03;T:HOR_KB002_1-018-02:M;80;Ehefrau von Melchior Schürman
 ;Tod->Person;HOR_KB005-010-33;T:HOR_KB003-024-06:K;80;"Taufe 1801, Geburtsjahr lt. Alter ≈1798; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 1 Tage vor dem Tod"
 ;Tod->Person;HOR_KB005-010-33;T:HOR_KB003-022-04:K;65;"Taufe 1798, Geburtsjahr lt. Alter ≈1798; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;HOR_KB005-010-33;T:HOR_KB003-022-03:K;45;Taufe 1798, Geburtsjahr lt. Alter ≈1798
-;Tod->Person;HOR_KB005-014-03;T:HOR_KB003-024-07:M;80;Ehefrau von Fridericus Wegman
+;Tod->Person;HOR_KB005-014-03;H:HOR_KB004-009-04:F;80;Ehefrau von Friedrich Wilhelm Wegman
 ;Tod->Person;HOR_KB005-014-03;T:HOR_KB002_1-036-03:K;60;"Taufe 1759, Geburtsjahr lt. Alter ≈1760; alle Vornamen / Rufname gleich"
-;Tod->Person;HOR_KB005-014-16;T:HOR_KB002_1-046-03:M;80;Ehefrau von Christophorus Schulte
+;Tod->Person;HOR_KB005-014-16;T:HOR_KB002_1-051-05:M;80;Ehefrau von Joannes Christophorus Schulte
 ;Tod->Person;HOR_KB005-014-16;H:HOR_KB002_2-024-01:F;80;Ehefrau von Johann Christoph Schulte
-;Tod->Person;HOR_KB005-014-19;T:HOR_KB003-014-18:M;80;Ehefrau von J. Bernardus Plankerman
-;Tod->Person;HOR_KB005-014-19;T:HOR_KB003-029-12:M;80;Ehefrau von Bernardus Plankerman
+;Tod->Person;HOR_KB005-014-19;T:HOR_KB003-017-03:M;80;Ehefrau von J. Bernardus Blanckerman
 ;Tod->Person;HOR_KB005-014-19;H:HOR_KB004-015-14:F;80;Ehefrau von Johann Bernhard Planckerman
-;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-035-11:M;80;Ehefrau von Adolphus Schulte
+;Tod->Person;HOR_KB005-014-19;T:HOR_KB003-033-07:M;80;Ehefrau von Bernardus Plankermann
+;Tod->Person;HOR_KB005-016-11;H:HOR_KB004-015-13:F;80;Ehefrau von Adolph Schulte
 ;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-010-01:K;60;"Taufe 1785, Geburtsjahr lt. Alter ≈1785; alle Vornamen / Rufname gleich"
 ;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-007-08:K;45;Taufe 1782, Geburtsjahr lt. Alter ≈1785
-;Tod->Person;HOR_KB006_3-006-10;H:HOR_KB004-013-08:F;80;"Ehefrau von Johann Müller; andere Kandidaten haben bereits einen Sterbeeintrag"
+;Tod->Person;HOR_KB006_3-006-10;T:HOR_KB003-023-05:M;80;"Ehefrau von Joannes Möller; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB006_3-006-10;T:HOR_KB002_1-048-06:K;65;"Taufe 1773, Geburtsjahr lt. Alter ≈1773; alle Vornamen / Rufname gleich; Vornamen exakt gleich; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB006_3-006-10;H:HOR_KB004-010-05:F;50;"Ehefrau von Johann Joseph Werner Möller; Geburtsname abweichend (Fleitmann / Sterman); andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;HOR_KB006_3-015-06;T:HOR_KB003-041-07:V;80;Ehemann von A. Maria Elisabeth Kemper
+;Tod->Person;HOR_KB006_3-015-06;T:HOR_KB003-043-11:V;80;Ehemann von Elisabeth Kemper
 ;Tod->Person;HOR_KB006_3-015-06;T:HOR_KB003-017-12:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
 ;Tod->Person;HOR_KB006_3-015-06;H:HOR_KB004-019-06:B;50;"Ehemann von Anna Maria Elisabeth Langen; Geburtsname abweichend (Kemper / Langen)"
 ;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-041-10:V;80;Ehemann von Maria Elisabeth Havermann
 ;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-017-09:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
-;Tod->Person;HOR_KB006_3-025-05;T:HOR_KB003-039-02:M;80;Ehefrau von Theodor Sporkel
 ;Tod->Person;HOR_KB006_3-025-05;H:HOR_KB006_2-004-02:F;80;Ehefrau von Theodor Spörckel
+;Tod->Person;HOR_KB006_3-025-05;T:HOR_KB003-029-05:M;80;Ehefrau von Theodorus Sporkel
 ;Tod->Person;HOR_KB006_3-025-05;T:HOR_KB003-033-15:K;45;Taufe 1812, Geburtsjahr lt. Alter ≈1810
-;Tod->Person;HOR_KB008_2-003-05;T:HOR_KB006_1-026-05:V;80;Ehemann von Elisabeth Wilhelmina Brüggemann
+;Tod->Person;HOR_KB008_2-003-05;T:HOR_KB006_1-022-02:V;80;Ehemann von M. Elisabeth Wilhelmina Brüggemann
 ;Tod->Person;HOR_KB008_2-003-05;T:HOR_KB003-033-09:K;60;"Taufe 1811, Geburtsjahr lt. Alter ≈1812; alle Vornamen / Rufname gleich"
-;Tod->Person;HOR_KB008_2-008-02;T:HOR_KB003-038-04:V;80;Ehemann von Gertrud Stein
+;Tod->Person;HOR_KB008_2-008-02;T:HOR_KB003-034-09:V;80;Ehemann von Gertrudis Stein
 ;Tod->Person;HOR_KB008_2-008-02;T:HOR_KB002_1-051-04:K;60;"Taufe 1775, Geburtsjahr lt. Alter ≈1774; alle Vornamen / Rufname gleich"
 ;Tod->Person;HOR_KB008_2-013-03;T:HOR_KB006_1-010-01:V;80;Ehemann von Anna Maria Göbel
 ;Tod->Person;HOR_KB008_2-013-03;T:HOR_KB003-029-09:K;65;"Taufe 1809, Geburtsjahr lt. Alter ≈1811; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
-;Tod->Person;HOR_KB008_2-013-03;T:HOR_KB003-029-09:V;50;"Ehemann von Anna Catharina Elisabetha Mues; Geburtsname abweichend (Göbel / Mues)"
-;Tod->Person;HOR_KB008_2-053-11;T:HOR_KB007-062-07:M;80;Ehefrau von Wilhelm Sinder
+;Tod->Person;HOR_KB008_2-013-03;H:HOR_KB004-021-02:B;50;"Ehemann von Anna Catharina Bohmholt; Geburtsname abweichend (Göbel / Bohmholt)"
+;Tod->Person;HOR_KB008_2-053-11;H:HOR_KB008_1-004-03:F;80;Ehefrau von Wilhelm Sinder
 ;Tod->Person;HOR_KB005-017-05;T:HOR_KB003-035-14:K;75;"Taufe 1815, Geburtsjahr lt. Alter ≈1814; Eltern passen"
 ;Tod->Person;HOR_KB005-017-05;T:HOR_KB003-035-11:K;20;"Taufe 1814, Geburtsjahr lt. Alter ≈1814; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;STA_S_1923-123;T:HOR_KB006_1-034-05:K;65;"Taufe 1856, Geburtsjahr lt. Alter ≈1856; alle Vornamen / Rufname gleich; Vornamen exakt gleich; als einziger exakt gleiche Vornamen"
@@ -144,37 +144,37 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB006_3-026-06;H:HOR_KB004-023-05:F;50;"Ehefrau von Wilhelm Koch; Alter weicht vom Heiratseintrag ab (13 J.)"
 ;Tod->Person;HOR_KB008_2-038-01;T:HOR_KB003-025-17:K;60;"Taufe 1804, Geburtsjahr lt. Alter ≈1802; alle Vornamen / Rufname gleich; als einziger alle Vornamen gleich"
 ;Tod->Person;HOR_KB008_2-038-01;T:HOR_KB003-024-09:K;45;Taufe 1801, Geburtsjahr lt. Alter ≈1802
+;Tod->Person;HOR_KB002_3-008-17;T:HOR_KB001_1-050-08:K;55;"Taufe 1704, kein Alter; Eltern passen"
 ;Tod->Person;HOR_KB002_3-008-17;T:HOR_KB001_1-008-02:K;55;"Taufe 1656, kein Alter; Eltern passen"
 ;Tod->Person;HOR_KB002_3-008-17;T:HOR_KB001_1-042-10:K;55;"Taufe 1691, kein Alter; Eltern passen"
-;Tod->Person;HOR_KB002_3-008-17;T:HOR_KB001_1-050-08:K;55;"Taufe 1704, kein Alter; Eltern passen"
 ;Tod->Person;HOR_KB002_3-009-05;T:HOR_KB002_1-010-02:K;55;"Taufe 1731, Geburtsjahr lt. Alter ≈1728; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 72 Tage vor dem Tod; Sterbeeintrag nennt andere Eltern?"
 ;Tod->Person;HOR_KB002_3-011-12;T:HOR_KB002_1-015-11:K;55;"Taufe 1738, Geburtsjahr lt. Alter ≈1736; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Taufe 126 Tage vor dem Tod; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB005-016-03;T:HOR_KB003-033-04:K;55;"Taufe 1811, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB005-016-03;T:HOR_KB002_1-024-05:K;15;"Taufe 1748, kein Alter; Eltern passen; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB005-016-03;T:HOR_KB002_1-051-01:K;15;"Taufe 1775, kein Alter; Eltern passen; Geburtsdatum passt nicht; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB009_2-032-02;T:HOR_KB007-063-06:K;0;"Taufe 1896, kein Alter; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;STA_S_1901-030;T:HOR_KB006_1-041-21:M;50;"Ehefrau von Ferdinand Hölken; Geburtsname abweichend (Hölken geb. Denninghaus / Honneke)"
-;Tod->Person;STA_S_1920-152;H:HOR_KB009_1-021-04:B;50;"Ehemann von Maria Meer; Geburtsname abweichend (Hels / Meer)"
+;Tod->Person;STA_S_1901-030;T:HOR_KB006_1-031-05:M;50;"Ehefrau von Ferdinand Hölken; Geburtsname abweichend (Hölken geb. Denninghaus / Honeke)"
 ;Tod->Person;STA_S_1920-152;H:HOR_KB009_1-014-07:B;50;"Ehemann von Elisabeth Meer; Geburtsname abweichend (Hels / Meer); Alter weicht vom Heiratseintrag ab (11 J.)"
+;Tod->Person;STA_S_1920-152;H:HOR_KB009_1-021-04:B;50;"Ehemann von Maria Meer; Geburtsname abweichend (Hels / Meer)"
+;Tod->Person;STA_S_1927-043;T:HOR_KB007-059-05:V;50;"Ehemann von Maria Beckmann; Geburtsname abweichend (Müller Klemm / Beckmann)"
 ;Tod->Person;STA_S_1927-043;H:HOR_KB009_1-009-06:B;50;"Ehemann von Maria Ginsky; Geburtsname abweichend (Müller Klemm / Ginsky)"
-;Tod->Person;STA_S_1927-043;T:HOR_KB007-063-08:V;50;"Ehemann von Maria Beckmann; Geburtsname abweichend (Müller Klemm / Beckmann)"
 ;Tod->Person;HOR_KB001_3-014-13;H:HOR_KB001_2-014-04:F;50;"Ehefrau von Joannes Hemmerde; Geburtsname abweichend (Martmann / Mottmons)"
 ;Tod->Person;HOR_KB002_3-007-09;H:HOR_KB002_2-006-08:F;50;"Ehefrau von Joannes Brun...; Geburtsname abweichend (Berndts / auff der Landwehr)"
-;Tod->Person;HOR_KB005-006-15;H:HOR_KB002_2-015-06:B;50;"Ehemann von Catharina Margaretha Wetterkamp; Geburtsname abweichend (Schencke / Wetterkamp)"
-;Tod->Person;HOR_KB005-007-07;T:HOR_KB002_1-052-04:M;50;"Ehefrau von Joannes Henricus Fleitman; Geburtsname abweichend (Nölker / Nolle)"
-;Tod->Person;HOR_KB005-007-16;H:HOR_KB004-007-04:B;50;"Ehemann von Anna Catharina Ader; Geburtsname abweichend (Elders / Ader)"
-;Tod->Person;HOR_KB005-007-16;T:HOR_KB002_1-012-10:V;50;"Ehemann von Anna Maria Mönnichaus; Geburtsname abweichend (Elders / Mönnichaus)"
+;Tod->Person;HOR_KB005-006-15;T:HOR_KB002_1-035-06:V;50;"Ehemann von Catharina Margaretha Wetterkamp; Geburtsname abweichend (Schencke / Wetterkamp)"
+;Tod->Person;HOR_KB005-007-07;T:HOR_KB002_1-048-06:M;50;"Ehefrau von Henricus Fleitman; Geburtsname abweichend (Nölker / Nolle)"
+;Tod->Person;HOR_KB005-007-16;T:HOR_KB002_1-017-10:V;50;"Ehemann von Anna Mönnichausen; Geburtsname abweichend (Elders / Mönnichausen)"
 ;Tod->Person;HOR_KB005-007-16;T:HOR_KB003-010-01:V;50;"Ehemann von Anna Gertrudis Jacobs; Geburtsname abweichend (Elders / Jacobs)"
-;Tod->Person;HOR_KB005-007-17;T:HOR_KB002_1-038-09:M;50;"Ehefrau von Joannes Vincentius Beisinghoff; Geburtsname abweichend (Glolecken / Grölicker)"
-;Tod->Person;HOR_KB005-008-14;T:HOR_KB002_1-019-01:M;50;"Ehefrau von Jodocus Schulte; Geburtsname abweichend (Goss / Hölken)"
+;Tod->Person;HOR_KB005-007-16;T:HOR_KB003-009-10:V;50;"Ehemann von Anna Catharina Aders; Geburtsname abweichend (Elders / Aders)"
+;Tod->Person;HOR_KB005-007-17;T:HOR_KB002_1-037-07:M;50;"Ehefrau von Joannes Vincentius Beisinghoff; Geburtsname abweichend (Glolecken / Gröbleyn)"
+;Tod->Person;HOR_KB005-008-14;T:HOR_KB002_1-028-03:M;50;"Ehefrau von Jodocus Schulte; Geburtsname abweichend (Goss / Höllkens)"
 ;Tod->Person;HOR_KB005-014-02;T:HOR_KB002_1-018-02:M;50;"Ehefrau von Melchior Schürman; Geburtsname abweichend (Halms / Hoff zum Berge)"
 ;Tod->Person;HOR_KB005-015-13;T:HOR_KB003-010-13:M;50;"Ehefrau von Joannes Adolphus Kiep; Geburtsname abweichend (Linweber / Bockums)"
 ;Tod->Person;HOR_KB005-023-07;H:HOR_KB004-012-04:F;50;"Ehefrau von Wilhelm Ellinghaus; Geburtsname abweichend (Wiggerhaus / Wiebringhaus sive Baumeister)"
-;Tod->Person;HOR_KB006_3-040-05;T:HOR_KB006_1-024-10:V;50;"Ehemann von Elisabeth Bröß; Geburtsname abweichend (Fellinghoff / Bröß)"
+;Tod->Person;HOR_KB006_3-040-05;T:HOR_KB006_1-026-07:V;50;"Ehemann von Elisabeth Bröß; Geburtsname abweichend (Fellinghoff / Bröß)"
 ;Tod->Person;HOR_KB006_3-043-05;H:HOR_KB006_2-007-08:F;50;"Ehefrau von Joseph Buse; Geburtsname abweichend (Falweiher? / Scheimann genannt Jochem)"
 ;Tod->Person;HOR_KB008_2-006-03;H:HOR_KB006_2-007-08:B;50;"Ehemann von Gertrud Scheimann genannt Jochem; Geburtsname abweichend (Falwecher / Scheimann genannt Jochem)"
 ;Tod->Person;HOR_KB008_2-006-03;T:HOR_KB003-012-10:K;45;Taufe 1787, Geburtsjahr lt. Alter ≈1786
-;Tod->Person;HOR_KB008_2-026-01;H:HOR_KB006_2-009-09:F;50;"Ehefrau von Wilhelm Westermann; Geburtsname abweichend (Kaul / Raulf verw. Spörckel)"
+;Tod->Person;HOR_KB008_2-026-01;T:HOR_KB006_1-026-08:M;50;"Ehefrau von Wilhelm Westermann; Geburtsname abweichend (Kaul / Raulf)"
 ;Tod->Person;HOR_KB008_2-034-03;T:HOR_KB006_1-008-01:M;50;"Ehefrau von Theodor Behler; Geburtsname abweichend (Schneider / Hubbert)"
 ;Tod->Person;STA_S_1926-119;T:HOR_KB006_1-043-16:K;45;Taufe 1859, Geburtsjahr lt. Alter ≈1859
 ;Tod->Person;STA_S_1931-037;T:HOR_KB007-046-02:K;45;Taufe 1887, Geburtsjahr lt. Alter ≈1888
@@ -206,7 +206,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB005-011-32;T:HOR_KB003-024-07:K;45;Taufe 1801, Geburtsjahr lt. Alter ≈1802
 ;Tod->Person;HOR_KB005-015-07;T:HOR_KB002_1-031-05:K;45;Taufe 1754, Geburtsjahr lt. Alter ≈1752
 ;Tod->Person;HOR_KB005-023-03;T:HOR_KB002_1-038-04:K;45;Taufe 1761, Geburtsjahr lt. Alter ≈1762
-;Tod->Person;HOR_KB005-026-02;T:HOR_KB002_1-027-04:K;45;Taufe 1750, Geburtsjahr lt. Alter ≈1751
 ;Tod->Person;HOR_KB005-027-03;T:HOR_KB002_1-051-01:K;45;Taufe 1775, Geburtsjahr lt. Alter ≈1776
 ;Tod->Person;HOR_KB005-027-04;T:HOR_KB002_1-015-12:K;45;Taufe 1738, Geburtsjahr lt. Alter ≈1735
 ;Tod->Person;HOR_KB005-028-06;T:HOR_KB002_1-019-05:K;45;Taufe 1743, Geburtsjahr lt. Alter ≈1744
@@ -214,7 +213,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB005-028-11;T:HOR_KB002_1-030-01:K;45;Taufe 1753, Geburtsjahr lt. Alter ≈1753
 ;Tod->Person;HOR_KB005-029-04;T:HOR_KB003-022-08:K;45;Taufe 1799, Geburtsjahr lt. Alter ≈1800
 ;Tod->Person;HOR_KB005-029-06;T:HOR_KB003-013-14:K;45;Taufe 1788, Geburtsjahr lt. Alter ≈1789
-;Tod->Person;HOR_KB005-029-07;T:HOR_KB002_1-033-01:K;45;Taufe 1757, Geburtsjahr lt. Alter ≈1756
 ;Tod->Person;HOR_KB005-030-03;T:HOR_KB003-009-13:K;45;Taufe 1785, Geburtsjahr lt. Alter ≈1788
 ;Tod->Person;HOR_KB005-030-03;T:HOR_KB003-012-14:K;45;Taufe 1787, Geburtsjahr lt. Alter ≈1788
 ;Tod->Person;HOR_KB005-030-07;T:HOR_KB002_1-036-04:K;45;Taufe 1760, Geburtsjahr lt. Alter ≈1763
@@ -389,8 +387,8 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB002_2-007-10:B;HOR_KB001_1-052-12;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB002_2-007-11:B;HOR_KB001_1-051-03;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB002_2-008-01:F;HOR_KB001_1-046-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;HOR_KB002_2-008-05:F;HOR_KB001_1-046-02;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-008-05:F;HOR_KB002_1-003-06;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-008-05:F;HOR_KB001_1-046-02;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-008-09:B;HOR_KB001_1-052-12;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB002_2-008-10:F;HOR_KB001_1-045-02;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-008-11:B;HOR_KB001_1-047-02;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
@@ -473,9 +471,9 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB002_2-020-06:B;HOR_KB002_1-004-09;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-020-09:F;HOR_KB002_1-013-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB002_2-021-07:B;HOR_KB002_1-011-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;HOR_KB002_2-021-09:B;HOR_KB002_1-013-03;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-021-09:B;HOR_KB002_1-003-03;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-021-09:B;HOR_KB002_1-013-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;HOR_KB002_2-021-09:B;HOR_KB002_1-018-04;40;Vorname+Familienname, Alter passt
+;Heirat->Taufe;HOR_KB002_2-021-09:B;HOR_KB002_1-013-03;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-022-01:F;HOR_KB002_1-018-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB002_2-022-03:F;HOR_KB002_1-015-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
 ;Heirat->Taufe;HOR_KB002_2-022-03:F;HOR_KB001_1-053-04;40;Vorname+Familienname, Alter passt
@@ -541,9 +539,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB004-016-09:B;HOR_KB003-009-13;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-016-09:B;HOR_KB003-018-03;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-016-09:B;HOR_KB003-012-14;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;HOR_KB004-017-02:B;HOR_KB003-012-01;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;HOR_KB004-017-02:B;HOR_KB003-015-09;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
-;Heirat->Taufe;HOR_KB004-017-02:B;HOR_KB002_1-040-04;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
 ;Heirat->Taufe;HOR_KB004-017-08:B;HOR_KB003-017-13;30;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Heirat nennt andere Eltern; als einziger alle Vornamen gleich (andere nur Teilname)"
 ;Heirat->Taufe;HOR_KB004-017-08:B;HOR_KB003-009-05;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
 ;Heirat->Taufe;HOR_KB004-017-08:B;HOR_KB003-011-12;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
@@ -657,12 +652,8 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;HOR_KB005-015-09;HOR_KB004-010-06;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-010-06 (1790–1813)"
 ;Tod->Familie;HOR_KB005-016-03;HOR_KB004-012-08;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-012-08 (1797–1818); kein Alter; evtl. = Taufe HOR_KB003-033-04, HOR_KB003-041-05"
 ;Tod->Familie;HOR_KB005-016-06;HOR_KB004-015-05;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-015-05 (1805–1816); kein Alter"
-;Tod->Familie;HOR_KB005-016-07;HOR_KB004-017-02;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB004-017-02 (1813–1825); kein Alter"
 ;Tod->Familie;HOR_KB005-017-05;HOR_KB004-015-05;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-015-05 (1805–1816)"
-;Tod->Familie;HOR_KB005-017-10;HOR_KB004-017-02;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-017-02 (1813–1825); kein Alter"
-;Tod->Familie;HOR_KB005-021-04;HOR_KB004-017-02;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-017-02 (1813–1825); kein Alter"
 ;Tod->Familie;HOR_KB005-021-06;HOR_KB004-016-09;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB004-016-09 (1812–1824)"
-;Tod->Familie;HOR_KB005-022-04;HOR_KB004-017-02;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB004-017-02 (1813–1825); kein Alter"
 ;Tod->Familie;HOR_KB005-026-09;HOR_KB003-041-06;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB003-041-06 (1818–1835); kein Alter"
 ;Tod->Familie;HOR_KB005-026-08;HOR_KB004-017-08;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB004-017-08 (1815–1815)"
 ;Tod->Familie;HOR_KB005-030-06;HOR_KB003-041-06;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB003-041-06 (1818–1835); kein Alter"

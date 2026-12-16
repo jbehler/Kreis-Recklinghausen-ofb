@@ -36,7 +36,6 @@ T:HOR_KB007-063-02:K;Michalak-178;Johann Heinrich Michalak, * 4.9.1896, ~ 7.9.18
 T:HOR_KB007-067-12:K;Michalak-177;Thomas Michalak, * 21.7.1899, ~ 24.7.1899 Horneburg, † 18.9.1900, Sohn von Ignatz Michalak (Michalak-176), WikiTree-Profil mit gleichen Daten
 T:HOR_KB007-073-09:K;Michalak-175;Antonia Michalak, * 22.12.1901, ~ 26.12.1901 Horneburg, Tochter von Ignatz Michalak (Michalak-176), WikiTree-Profil (Startpunkt von Jörg 12/2026)
 T:HOR_KB007-081-03:K;Michalak-334;Maria Johanna Michalak, * 2.1.1904, ~ 6.1.1904 Horneburg, Tochter von Ignatz Michalak (Michalak-176), WikiTree-Profil mit gleichen Daten
-
 T:HOR_KB007-016-01:K;Müschenborn-1;Taufe 31.8.1869 Carl Philip Müschenborn (⚭ 1896 Anna Maria Louise Michels, † 4.7.1927), von Jörg angegeben 12/2026
 H:HOR_KB006_2-005-02:B;Müschenborn-14;Bräutigam 26.5.1838 Carl Ferdinand Müschenborn (⚭ Licetta Jäger, † 19.3.1879), Profil mit gleichen Daten, 12/2026
 H:HOR_KB006_2-005-02:F;Jäger-1324;Braut 26.5.1838 Licetta Jäger (⚭ Carl Ferdinand Müschenborn, † 11.4.1853), Profil mit gleichen Daten, 12/2026
@@ -73,3 +72,26 @@ T:HOR_KB006_1-015-08:K;Sindern-5;Taufe 27.9.1842 Wilhelm Peter Sindern († 5.5.
 T:HOR_KB007-034-05:K;Elfert-24;Taufe 9.5.1880 Heinrich Gottfried Elfert (⚭ 27.4.1909 Auguste Michels), Profil mit gleichen Daten, 12/2026
 T:HOR_KB006_1-020-09:K;Elfert-11;Taufe 13.6.1846 Nicolaus Wilhelm Elfert († 31.3.1915), Profil mit gleichen Daten, 12/2026
 H:HOR_KB008_1-004-01:F;Papenhoff-1;Braut 5.6.1877 Cath. Gertrud Papenhoff (⚭ Nicolaus Wilhelm Elfert, † 1.12.1882), Profil mit gleichen Daten, 12/2026
+H:HOR_KB006_2-007-09:B;Hopmann-27;Bräutigam 1843 Johann Peter Hopmann ⚭ Gertrud Winkelmann (Winkelmann-186), ⚭ 1865 Francisca Kalthoff, † 2.4.1887 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-017-09:K;Hopmann-30;Taufe 29.7.1844 Maria Francisca Josepha Hopmann, Tochter von Hopmann-27 und Winkelmann-186
+T:HOR_KB006_1-023-07:K;Hopmann-16;Taufe 3.12.1848 Hugo Hopmann, Sohn von Hopmann-27 und Winkelmann-186, ⚭ 1876 Elfert-27, † 8.4.1924 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-027-08:K;Hopmann-29;Taufe 13.11.1851 Adolph Hopmann, Sohn von Hopmann-27 und Winkelmann-186, † 2.8.1875
+T:HOR_KB006_1-033-09:K;Hopmann-28;Taufe 25.9.1855 Maria Josephine Hopmann, Tochter von Hopmann-27 und Winkelmann-186
+T:HOR_KB006_1-040-12:K;Hopmann-31;Taufe 16.6.1858 Theodora Wilhelmine Hopmann, Tochter von Hopmann-27 und Winkelmann-186
+T:HOR_KB007-005-02:K;Hopmann-32;Taufe 21.3.1864 Johanna Elisabeth Hopmann, Tochter von Hopmann-27 und Winkelmann-186, † 8.9.1874
+T:HOR_KB006_1-030-04:K;Elfert-27;Taufe 3.7.1853 Elisabeth Sybilla Elfert, Tochter von Elfert-20 und Stratmann-103, ⚭ 1876 Hopmann-16 (Verbindungskette Winkelmann-186)
+T:HOR_KB003-039-01:K;Stratmann-103;Taufe 22.9.1816 Anna Maria Franziska vulgo Bernardina Stratmann, ⚭ 1845 Elfert-20, † 10.4.1893 (Verbindungskette Winkelmann-186)
+H:HOR_KB004-015-03:B;Stratmann-105;Bräutigam 1804 Nicolaus Stratmann ⚭ Maria Josepha Koch, Vater von Stratmann-103 und Stratmann-104 (Verbindungskette Winkelmann-186)
+T:HOR_KB003-030-14:K;Stratmann-104;Taufe 1.1.1811 Adolphus Stratmann, ⚭ 1841 Aloysia Schulte Meckinghoven, † 8.9.1871 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-017-07:K;Stratmann-102;Taufe 1.6.1844 Machtildis Josepha Stratmann, Tochter von Stratmann-104, ⚭ 1873 Elfert-12 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-010-09:K;Elfert-12;Taufe 4.4.1839 Johannes Henricus Wilhelmus Elfert, Sohn von Elfert-8 und Neuhaus-305, ⚭ 1873 Stratmann-102, † 20.2.1907 (Verbindungskette Winkelmann-186)
+T:HOR_KB003-026-19:K;Elfert-8;Taufe 14.11.1805 Franz Anton Elfert, ⚭ 1838 Neuhaus-305, ⚭ 1842 Lebbes-3, † 30.3.1868 (Verbindungskette Winkelmann-186)
+H:HOR_KB006_2-005-01:F;Neuhaus-305;Braut 1838 Anna Helena Neuhaus ⚭ Elfert-8, † 24.1.1842 (Verbindungskette Winkelmann-186)
+H:HOR_KB006_2-007-05:F;Lebbes-3;Braut 1842 Maria Elisabeth Leps/Lebbes ⚭ Elfert-8, † 6.3.1881 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-032-01:K;Elfert-7;Taufe 12.11.1854 Elisabeth Elfert, Tochter von Elfert-8 und Lebbes-3, ⚭ 1883 Fleitmann-8, † 12.4.1910 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-027-01:K;Fleitmann-8;Taufe 2.2.1851 Franz Fleitmann, Sohn von Fleitmann-7 und Bäcker-289, ⚭ 1883 Elfert-7, † 30.4.1911 (Verbindungskette Winkelmann-186)
+H:HOR_KB006_2-009-04:B;Fleitmann-7;Bräutigam 1848 Friederich Fleitmann ⚭ Bäcker-289, Vater von Fleitmann-6 und Fleitmann-8 (Verbindungskette Winkelmann-186)
+T:HOR_KB003-048-06:K;Bäcker-289;Taufe 4.7.1824 Sybilla Bernadina Bäcker, ⚭ 1848 Fleitmann-7, † 28.1.1874 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-023-05:K;Fleitmann-6;Taufe 30.8.1848 Francisca Bernadina (Dina) Fleitmann, ⚭ 1874 Behler-65, † 29.6.1916 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-021-09:K;Behler-65;Taufe 23.6.1847 Godfrid Behler, ⚭ 1874 Fleitmann-6, † 22.11.1927 (Verbindungskette Winkelmann-186)
+T:HOR_KB007-024-06:K;Behler-64;Taufe 10.12.1874 Friederich Behler, Sohn von Behler-65 und Fleitmann-6, ⚭ 1907 (Verbindungskette Winkelmann-186)
