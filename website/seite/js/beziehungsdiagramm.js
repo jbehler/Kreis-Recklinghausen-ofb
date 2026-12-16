@@ -1,6 +1,12 @@
 // Der ausgewählte Personenpfad bestimmt die Pfeile. Gemeinsame Eltern ergänzen den Kontext.
 (() => {
-  const orange = '#c65616', grau = '#b4b4b4', schrift = '#262525';
+  // Aufgelöste Farben bleiben auch im eigenständigen PNG erhalten.
+  function farben() {
+    const stil = getComputedStyle(document.documentElement);
+    const wert = name => stil.getPropertyValue('--' + name).trim();
+    return {akzent: wert('akzent'), grau: wert('color-fg-muted'), schrift: wert('color-fg'),
+      linie: wert('color-border-line'), panel: wert('color-panel'), hell: wert('hell'), grund: wert('color-bg')};
+  }
   const breite = 168, spalte = 348;
   const messung = document.createElement('canvas').getContext('2d');
   function zeilen(text, platz, font) {
@@ -104,9 +110,10 @@
     return {karten, pfeile, familien, grade};
   }
 
-  function zeichneBaum(daten, weg, elternVon) {
-    const {karten, pfeile, familien, grade} = anordnen(weg, elternVon);
-    const enden = new Set([weg[0].von, weg.at(-1).bis]);
+  function zeichneBaum(daten, layout, enden) {
+    const {karten, pfeile = [], familien = [], grade = [], aeste = []} = layout;
+    const palette = farben();
+    const {akzent, grau, schrift, panel, hell, grund} = palette;
     for (const k of karten) {
       const [id, name] = daten.knoten[k.id];
       const [geburt, taufe, tod] = daten.lebensdaten[id] || [];
@@ -131,6 +138,10 @@
       return gruppe.append('text').attr('x', x).attr('y', y).attr('font-size', groesse)
         .attr('font-weight', fett ? 'bold' : 'normal').attr('fill', farbe).text(wert);
     }
+    for (const {source, target} of aeste) {
+      const ast = (source.y + target.y) * reihe / 2;
+      linie([[source.x, source.y * reihe], [source.x, ast], [target.x, ast], [target.x, target.y * reihe]], akzent, 2);
+    }
     for (const {start, rechts, eltern, wende} of familien) {
       const oben = (start.y - 1) * reihe;
       const mitte = d3.mean(eltern, k => k.x);
@@ -146,12 +157,12 @@
       const mitte = (x + ziel) / 2, halb = y + dy * reihe / 2;
       const ende = dy ? ziel : ziel - breite / 2 - 3;
       const unten = dy ? rechts.y * reihe - dy * (hoehe / 2 + 3) : y;
-      linie(dy ? [[x, y], [x, halb], [ziel, halb], [ziel, unten]] : [[x, y], [ende, y]], orange, 2);
+      linie(dy ? [[x, y], [x, halb], [ziel, halb], [ziel, unten]] : [[x, y], [ende, y]], akzent, 2);
       const spitze = bild.append('g').attr('transform', 'translate(' + ende + ',' + unten + ') rotate(' + (90 * dy) + ')');
-      spitze.append('path').attr('d', 'M-9,-5 L0,0 L-9,5').attr('fill', 'none').attr('stroke', orange).attr('stroke-width', 2);
-      text(bild, mitte, halb + 5, label, 14, '#73401f').attr('stroke', '#f6f6f5').attr('stroke-width', 6).attr('paint-order', 'stroke');
+      spitze.append('path').attr('d', 'M-9,-5 L0,0 L-9,5').attr('fill', 'none').attr('stroke', akzent).attr('stroke-width', 2);
+      text(bild, mitte, halb + 5, label, 14, akzent).attr('stroke', grund).attr('stroke-width', 6).attr('paint-order', 'stroke');
     }
-    for (const grad of grade) text(bild, grad.x, grad.y * reihe + 4, grad.text, 13, '#686460');
+    for (const grad of grade) text(bild, grad.x, grad.y * reihe + 4, grad.text, 13, grau);
     for (const k of karten) {
       const ende = enden.has(k.id);
       const karte = bild.append('g').attr('transform', 'translate(' + k.x + ',' + (k.y * reihe - hoehe / 2) + ')');
@@ -159,30 +170,31 @@
         return karte.append('rect').attr('x', -breite / 2).attr('y', y).attr('width', breite)
           .attr('height', hoehe).attr('rx', 10).attr('fill', farbe);
       }
-      rahmen(4, '#e5e4e3');
-      rahmen(0, ende ? '#fff6ee' : 'white').attr('stroke', ende ? orange : '#dedddc')
+      rahmen(3, palette.linie);
+      rahmen(0, ende ? hell : panel).attr('stroke', ende ? akzent : palette.linie)
         .attr('stroke-width', ende ? 2.5 : 1).attr('stroke-dasharray', daten.knoten[k.id][8] ? '5 3' : null);
-      karte.append('circle').attr('cy', 28).attr('r', 18).attr('fill', ende ? '#ffe4cf' : '#efefee');
+      karte.append('circle').attr('cy', 28).attr('r', 18).attr('fill', ende ? panel : hell);
       karte.append('path').attr('d', 'M-12 38 Q-12 23 0 29 Q12 23 12 38 Q0 49 -12 38 M-6 22 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0')
-        .attr('fill', ende ? orange : '#9a9896');
+        .attr('fill', ende ? akzent : grau);
       const versatz = (hoehe - 96 - 17 * k.zeilen.length) / 2;
       k.zeilen.forEach((name, i) => text(karte, 0, 66 + versatz + 17 * i, name, 14, schrift, true));
-      text(karte, 0, hoehe - 15, k.daten, 13, '#5e5a56');
+      text(karte, 0, hoehe - 15, k.daten, 13, grau);
     }
-    return {inhalt, w, h, startX: -x0, startY: -y0 + hoehe / 2};
+    return {inhalt, w, h, palette, startX: karten[0].x - x0, startY: karten[0].y * reihe - y0};
   }
 
-  async function alsPng(baum, kopf) {
+  async function alsPng(baum, kopf, titel) {
+    const {grund, akzent, schrift} = baum.palette;
     const w = Math.max(560, baum.w);
     const svg = d3.create('svg').attr('xmlns', 'http://www.w3.org/2000/svg')
       .attr('font-family', 'Arial, sans-serif').attr('text-anchor', 'middle');
-    svg.append('rect').attr('width', '100%').attr('height', '100%').attr('fill', '#f6f6f5');
+    svg.append('rect').attr('width', '100%').attr('height', '100%').attr('fill', grund);
     let y = 12;
     for (const [nr, wert] of kopf.entries()) {
       for (const teil of zeilen(wert, w - 48, 'bold 18px Arial')) {
         y += 26;
         svg.append('text').attr('x', w / 2).attr('y', y).attr('font-size', nr === 2 ? 16 : 18)
-          .attr('font-weight', nr === 2 ? 'normal' : 'bold').attr('fill', nr === 2 ? orange : schrift).text(teil);
+          .attr('font-weight', nr === 2 ? 'normal' : 'bold').attr('fill', nr === 2 ? akzent : schrift).text(teil);
       }
     }
     const h = baum.h + y + 16;
@@ -200,7 +212,7 @@
     canvas.getContext('2d').drawImage(bild, 0, 0);
     const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
     if (!blob) throw new Error('PNG konnte nicht erstellt werden.');
-    return new File([blob], 'Beziehungsdiagramm.png', {type: 'image/png'});
+    return new File([blob], titel + '.png', {type: 'image/png'});
   }
 
   window.beziehungsdiagramm = (ansicht, daten, weg, elternVon, abstammung) => {
@@ -209,15 +221,46 @@
     const geschlecht = i => daten.geschlecht?.[daten.knoten[i][0]];
     const schritte = weg.map(s => ({...s, label: rolle(s.art, geschlecht(s.bis))}));
     const kopf = [name(von), name(bis), bezeichnung(abstammung, schritte, geschlecht(bis))];
-    const baum = zeichneBaum(daten, schritte, elternVon);
+    const baum = zeichneBaum(daten, anordnen(schritte, elternVon), new Set([von, bis]));
+    anzeigen(ansicht, baum, 'Beziehungsdiagramm', kopf, [name(von), ...schritte.map(s => s.label + ' ' + name(s.bis))]);
+  };
+
+  window.stammbaum = (ansicht, daten, start, direkte, aufwaerts) => {
+    // Gleiche Personen dürfen in mehreren Zweigen vorkommen. Nur Zyklen im eigenen Zweig stoppen.
+    function zweig(id, pfad) {
+      pfad.add(id);
+      const children = [];
+      for (const ziel of direkte(id)?.keys() ?? []) {
+        if (!pfad.has(ziel)) children.push(zweig(ziel, pfad));
+      }
+      pfad.delete(id);
+      return {id, children};
+    }
+    const wurzel = d3.hierarchy(zweig(start, new Set()));
+    d3.tree().nodeSize([breite + 22, aufwaerts ? -1 : 1]).separation((a, b) => a.parent === b.parent ? 1 : 1.25)(wurzel);
+    const karten = wurzel.descendants();
+    for (const k of karten) k.id = k.data.id;
+    const personen = new Set(karten.map(k => k.id));
+    const anzahl = personen.size - 1;
+    const titel = aufwaerts ? 'Vorfahren' : 'Nachfahren';
+    const name = daten.knoten[start][1];
+    const info = anzahl ? anzahl + (anzahl === 1 ? ' Person' : ' Personen') + ' · ' + wurzel.height +
+      (wurzel.height === 1 ? ' Generation' : ' Generationen') +
+      (personen.size < karten.length ? ' · Einzelne Personen erscheinen in mehreren Zweigen.' : '')
+      : 'Keine ' + titel + ' im Ortsfamilienbuch belegt.';
+    const baum = zeichneBaum(daten, {karten, aeste: wurzel.links()}, new Set([start]));
+    anzeigen(ansicht, baum, titel, [name, titel, info], [...personen].map(i => daten.knoten[i][1]));
+  };
+
+  function anzeigen(ansicht, baum, titel, kopf, namen) {
     const dialog = document.createElement('dialog');
     dialog.className = 'baum';
-    dialog.setAttribute('aria-label', 'Beziehungsdiagramm');
+    dialog.setAttribute('aria-label', titel);
     dialog.innerHTML = `
       <header>
         <div class="baum-leiste">
           <button class="baum-symbol" aria-label="Diagramm schließen" autofocus>×</button>
-          <strong>Beziehungsdiagramm</strong>
+          <strong></strong>
           <button aria-label="Speichern und teilen" aria-expanded="false">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
               <circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/>
@@ -237,17 +280,22 @@
         <output></output>
         <button class="baum-symbol" aria-label="Vergrößern">+</button>
         <button class="baum-symbol" aria-label="Verkleinern">−</button>
-        <button class="baum-symbol" aria-label="Zentrieren und einpassen">◎</button>
+        <button aria-label="Alle zeigen und zentrieren">Alle zeigen</button>
       </div>`;
     const [schliessen, menu, speichern, teilen, plus, minus, zentrieren] = dialog.querySelectorAll('button');
     const [start, ziel] = dialog.querySelectorAll('b');
+    dialog.querySelector('strong').textContent = titel;
     start.textContent = kopf[0];
     ziel.textContent = kopf[1];
     const beschreibung = document.createElement('span');
     beschreibung.textContent = kopf[2];
-    ziel.append(beschreibung);
+    if (titel === 'Beziehungsdiagramm') ziel.append(beschreibung);
+    else {
+      ziel.remove();
+      start.append(beschreibung);
+    }
     const flaeche = d3.select(dialog.querySelector('.baum-flaeche'));
-    flaeche.attr('aria-label', [name(von), ...schritte.map(s => s.label + ' ' + name(s.bis))].join(', '));
+    flaeche.attr('aria-label', namen.join(', '));
     flaeche.node().append(baum.inhalt.node());
     const prozent = dialog.querySelector('output');
     const zoom = d3.zoom().on('zoom', ev => {
@@ -283,7 +331,7 @@
       speichern.disabled = true;
       status.textContent = 'PNG wird erstellt …';
       try {
-        datei = await alsPng(baum, kopf);
+        datei = await alsPng(baum, kopf, titel);
         status.textContent = '';
         teilen.hidden = !(navigator.share && navigator.canShare?.({files: [datei]}));
       } catch {
@@ -310,7 +358,7 @@
     };
     teilen.onclick = async () => {
       try {
-        await navigator.share({files: [datei], title: 'Beziehungsdiagramm'});
+        await navigator.share({files: [datei], title: titel});
         menueZeigen(false);
       } catch (fehler) {
         if (fehler.name !== 'AbortError') status.textContent = 'Teilen fehlgeschlagen. Du kannst das PNG speichern.';
@@ -325,5 +373,5 @@
     dialog.showModal();
     groesse.observe(flaeche.node());
     einpassen(true);
-  };
+  }
 })();
