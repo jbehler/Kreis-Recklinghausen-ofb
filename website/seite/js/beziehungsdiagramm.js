@@ -1,0 +1,329 @@
+// Der ausgewählte Personenpfad bestimmt die Pfeile. Gemeinsame Eltern ergänzen den Kontext.
+(() => {
+  const orange = '#c65616', grau = '#b4b4b4', schrift = '#262525';
+  const breite = 168, spalte = 348;
+  const messung = document.createElement('canvas').getContext('2d');
+  function zeilen(text, platz, font) {
+    messung.font = font;
+    const liste = [];
+    let zeile = '';
+    for (const wort of text.split(' ')) {
+      if (messung.measureText((zeile + ' ' + wort).trim()).width > platz && zeile) {
+        liste.push(zeile);
+        zeile = '';
+      }
+      for (const zeichen of (zeile ? ' ' : '') + wort) {
+        if (messung.measureText(zeile + zeichen).width > platz) {
+          liste.push(zeile);
+          zeile = '';
+        }
+        zeile += zeichen;
+      }
+    }
+    return [...liste, zeile];
+  }
+
+  function rolle(art, geschlecht) {
+    const formen = {
+      Elternteil: ['Vater', 'Mutter'], Kind: ['Sohn', 'Tochter'],
+      Geschwister: ['Bruder', 'Schwester'], 'Partner/-in': ['Partner', 'Partnerin']
+    };
+    if (!geschlecht) return art;
+    return formen[art][geschlecht === 'm' ? 0 : 1];
+  }
+
+  function bezeichnung(abstammung, schritte, geschlecht) {
+    if (!abstammung || schritte.some(s => s.art === 'Partner/-in')) {
+      return schritte.map(s => s.label).join(' → ');
+    }
+    const {a, b} = abstammung;
+    const nah = Math.min(a, b), fern = Math.max(a, b);
+    const form = (m, w, neutral) => geschlecht === 'm' ? m : geschlecht === 'w' ? w : neutral;
+    if (!nah) {
+      if (fern === 1) return rolle(a ? 'Elternteil' : 'Kind', geschlecht);
+      if (fern > 5) return (a ? 'Vorfahre' : 'Nachkomme') + ' über ' + fern + ' Generationen';
+      const name = a ? form('Großvater', 'Großmutter', 'Großelternteil') : form('Enkel', 'Enkelin', 'Enkelkind');
+      return fern === 2 ? name : 'Ur' + 'ur'.repeat(fern - 3) + name.toLowerCase();
+    }
+    if (fern === 1) return rolle('Geschwister', geschlecht);
+    if (nah === 1) {
+      if (fern > 5) return 'Seitenlinie über Geschwister · ' + (fern - 1) + ' Generationen Unterschied';
+      const name = a > b ? form('Onkel', 'Tante', 'Onkel oder Tante') : form('Neffe', 'Nichte', 'Neffe oder Nichte');
+      if (fern === 2) return name;
+      const vorsilbe = ['Groß', 'Urgroß', 'Ururgroß'][fern - 3];
+      return name.split(' oder ').map(n => vorsilbe + n.toLowerCase()).join(' oder ');
+    }
+    const abstand = fern - nah;
+    return form('Cousin', 'Cousine', 'Cousin/Cousine') + ' ' + (nah - 1) + '. Grades' +
+      (abstand ? ' · ' + abstand + (abstand === 1 ? ' Generation' : ' Generationen') + ' Unterschied' : '');
+  }
+
+  function anordnen(weg, elternVon) {
+    const karten = [];
+    function karte(id, x, y) {
+      const punkt = {id, x, y};
+      karten.push(punkt);
+      return punkt;
+    }
+    let links = karte(weg[0].von, 0, 0);
+    const pfeile = [], familien = [], grade = [];
+    const kontext = [];
+    for (const [nr, s] of weg.entries()) {
+      const dy = s.art === 'Elternteil' ? -1 : s.art === 'Kind' ? 1 : 0;
+      const wende = dy && pfeile.at(-1)?.dy === -dy;
+      const rechts = karte(s.bis, links.x + (!dy || wende ? spalte : 0), links.y + dy);
+      pfeile.push({links, rechts, dy, label: s.label});
+      if (s.art === 'Geschwister' || (wende && dy === 1)) {
+        const start = wende ? pfeile[nr - 1].links : links;
+        const gemeinsam = [...elternVon[start.id].keys()].filter(i => elternVon[rechts.id].has(i));
+        const mitte = (start.x + rechts.x) / 2;
+        kontext.push({start, rechts, gemeinsam, mitte, spitze: wende ? links : null});
+        // Cousinengrade nur entlang zweier paralleler Abstammungslinien.
+        const index = nr - (wende ? 2 : 1);
+        for (let grad = 1; pfeile[index - grad + 1]?.dy === -1 && weg[nr + grad]?.art === 'Kind'; grad++) {
+          grade.push({x: mitte, y: start.y + grad, text: 'Cousins ' + grad + '. Grades'});
+        }
+      }
+      links = rechts;
+    }
+    // Erst nach dem Pfad die freien Plätze für zusätzliche Eltern belegen.
+    for (const {start, rechts, gemeinsam, mitte, spitze} of kontext) {
+      const eltern = spitze ? [spitze] : [];
+      for (const id of gemeinsam) {
+        if (karten.some(k => k.id === id)) continue;
+        const y = start.y - 1;
+        const ideal = spitze ? rechts.x : mitte + (eltern.length - (gemeinsam.length - 1) / 2) * 194;
+        let x = ideal;
+        for (let n = 1; karten.some(k => k.y === y && Math.abs(k.x - x) < breite + 12); n++) {
+          x = ideal + (n % 2 ? 1 : -1) * Math.ceil(n / 2) * 194;
+        }
+        eltern.push(karte(id, x, y));
+      }
+      if (eltern.length) familien.push({start, rechts, eltern, wende: !!spitze});
+    }
+    return {karten, pfeile, familien, grade};
+  }
+
+  function zeichneBaum(daten, weg, elternVon) {
+    const {karten, pfeile, familien, grade} = anordnen(weg, elternVon);
+    const enden = new Set([weg[0].von, weg.at(-1).bis]);
+    for (const k of karten) {
+      const [id, name] = daten.knoten[k.id];
+      const [geburt, taufe, tod] = daten.lebensdaten[id] || [];
+      const jahr = d => d.slice(0, 4) + (d.length > 4 && d.includes('?') ? '?' : '');
+      const anfang = geburt ? '* ' + jahr(geburt) : taufe ? 'Taufe ' + jahr(taufe) : '* ?';
+      k.daten = anfang + '  ·  † ' + (tod ? jahr(tod) : '?');
+      k.zeilen = zeilen(name, breite - 20, 'bold 14px Arial');
+    }
+    const hoehe = 96 + Math.max(2, ...karten.map(k => k.zeilen.length)) * 17;
+    const reihe = hoehe + 90;
+    const x0 = d3.min(karten, k => k.x) - breite / 2 - 22;
+    const y0 = d3.min(karten, k => k.y) * reihe - hoehe / 2 - 22;
+    const w = d3.max(karten, k => k.x) + breite / 2 + 22 - x0;
+    const h = d3.max(karten, k => k.y) * reihe + hoehe / 2 + 22 - y0;
+    const inhalt = d3.create('svg:g').attr('font-family', 'Arial, sans-serif').attr('text-anchor', 'middle');
+    const bild = inhalt.append('g').attr('transform', 'translate(' + (-x0) + ',' + (-y0) + ')');
+    function linie(punkte, farbe, dicke) {
+      bild.append('path').attr('d', d3.line()(punkte)).attr('fill', 'none')
+        .attr('stroke', farbe).attr('stroke-width', dicke).attr('stroke-linejoin', 'round');
+    }
+    function text(gruppe, x, y, wert, groesse, farbe, fett = false) {
+      return gruppe.append('text').attr('x', x).attr('y', y).attr('font-size', groesse)
+        .attr('font-weight', fett ? 'bold' : 'normal').attr('fill', farbe).text(wert);
+    }
+    for (const {start, rechts, eltern, wende} of familien) {
+      const oben = (start.y - 1) * reihe;
+      const mitte = d3.mean(eltern, k => k.x);
+      const ast = oben + reihe / 2;
+      if (eltern.length > 1) linie(eltern.map(k => [k.x, oben]), grau, 1.5);
+      if (wende) continue;
+      linie([[mitte, oben], [mitte, ast]], grau, 1.5);
+      const unten = start.y * reihe - hoehe / 2;
+      linie([[start.x, unten], [start.x, ast], [rechts.x, ast], [rechts.x, unten]], grau, 1.5);
+    }
+    for (const {links, rechts, dy, label} of pfeile) {
+      const x = links.x, y = links.y * reihe, ziel = rechts.x;
+      const mitte = (x + ziel) / 2, halb = y + dy * reihe / 2;
+      const ende = dy ? ziel : ziel - breite / 2 - 3;
+      const unten = dy ? rechts.y * reihe - dy * (hoehe / 2 + 3) : y;
+      linie(dy ? [[x, y], [x, halb], [ziel, halb], [ziel, unten]] : [[x, y], [ende, y]], orange, 2);
+      const spitze = bild.append('g').attr('transform', 'translate(' + ende + ',' + unten + ') rotate(' + (90 * dy) + ')');
+      spitze.append('path').attr('d', 'M-9,-5 L0,0 L-9,5').attr('fill', 'none').attr('stroke', orange).attr('stroke-width', 2);
+      text(bild, mitte, halb + 5, label, 14, '#73401f').attr('stroke', '#f6f6f5').attr('stroke-width', 6).attr('paint-order', 'stroke');
+    }
+    for (const grad of grade) text(bild, grad.x, grad.y * reihe + 4, grad.text, 13, '#686460');
+    for (const k of karten) {
+      const ende = enden.has(k.id);
+      const karte = bild.append('g').attr('transform', 'translate(' + k.x + ',' + (k.y * reihe - hoehe / 2) + ')');
+      function rahmen(y, farbe) {
+        return karte.append('rect').attr('x', -breite / 2).attr('y', y).attr('width', breite)
+          .attr('height', hoehe).attr('rx', 10).attr('fill', farbe);
+      }
+      rahmen(4, '#e5e4e3');
+      rahmen(0, ende ? '#fff6ee' : 'white').attr('stroke', ende ? orange : '#dedddc')
+        .attr('stroke-width', ende ? 2.5 : 1).attr('stroke-dasharray', daten.knoten[k.id][8] ? '5 3' : null);
+      karte.append('circle').attr('cy', 28).attr('r', 18).attr('fill', ende ? '#ffe4cf' : '#efefee');
+      karte.append('path').attr('d', 'M-12 38 Q-12 23 0 29 Q12 23 12 38 Q0 49 -12 38 M-6 22 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0')
+        .attr('fill', ende ? orange : '#9a9896');
+      const versatz = (hoehe - 96 - 17 * k.zeilen.length) / 2;
+      k.zeilen.forEach((name, i) => text(karte, 0, 66 + versatz + 17 * i, name, 14, schrift, true));
+      text(karte, 0, hoehe - 15, k.daten, 13, '#5e5a56');
+    }
+    return {inhalt, w, h, startX: -x0, startY: -y0 + hoehe / 2};
+  }
+
+  async function alsPng(baum, kopf) {
+    const w = Math.max(560, baum.w);
+    const svg = d3.create('svg').attr('xmlns', 'http://www.w3.org/2000/svg')
+      .attr('font-family', 'Arial, sans-serif').attr('text-anchor', 'middle');
+    svg.append('rect').attr('width', '100%').attr('height', '100%').attr('fill', '#f6f6f5');
+    let y = 12;
+    for (const [nr, wert] of kopf.entries()) {
+      for (const teil of zeilen(wert, w - 48, 'bold 18px Arial')) {
+        y += 26;
+        svg.append('text').attr('x', w / 2).attr('y', y).attr('font-size', nr === 2 ? 16 : 18)
+          .attr('font-weight', nr === 2 ? 'normal' : 'bold').attr('fill', nr === 2 ? orange : schrift).text(teil);
+      }
+    }
+    const h = baum.h + y + 16;
+    const faktor = Math.min(3, 8192 / Math.max(w, h), Math.sqrt(15000000 / (w * h)));
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.round(w * faktor);
+    canvas.height = Math.round(h * faktor);
+    svg.attr('width', canvas.width).attr('height', canvas.height).attr('viewBox', '0 0 ' + w + ' ' + h);
+    const kopie = baum.inhalt.node().cloneNode(true);
+    kopie.setAttribute('transform', 'translate(' + ((w - baum.w) / 2) + ',' + (y + 16) + ')');
+    svg.node().append(kopie);
+    const bild = new Image();
+    bild.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(svg.node()));
+    await bild.decode();
+    canvas.getContext('2d').drawImage(bild, 0, 0);
+    const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/png'));
+    if (!blob) throw new Error('PNG konnte nicht erstellt werden.');
+    return new File([blob], 'Beziehungsdiagramm.png', {type: 'image/png'});
+  }
+
+  window.beziehungsdiagramm = (ansicht, daten, weg, elternVon, abstammung) => {
+    const von = weg[0].von, bis = weg.at(-1).bis;
+    const name = i => daten.knoten[i][1];
+    const geschlecht = i => daten.geschlecht?.[daten.knoten[i][0]];
+    const schritte = weg.map(s => ({...s, label: rolle(s.art, geschlecht(s.bis))}));
+    const kopf = [name(von), name(bis), bezeichnung(abstammung, schritte, geschlecht(bis))];
+    const baum = zeichneBaum(daten, schritte, elternVon);
+    const dialog = document.createElement('dialog');
+    dialog.className = 'baum';
+    dialog.setAttribute('aria-label', 'Beziehungsdiagramm');
+    dialog.innerHTML = `
+      <header>
+        <div class="baum-leiste">
+          <button class="baum-symbol" aria-label="Diagramm schließen" autofocus>×</button>
+          <strong>Beziehungsdiagramm</strong>
+          <button aria-label="Speichern und teilen" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/>
+              <path d="M8 11L15 6M8 13L15 18"/>
+            </svg>
+          </button>
+        </div>
+        <div class="baum-kopf"><b></b><b></b></div>
+      </header>
+      <div class="baum-export" hidden>
+        <button>Als PNG speichern</button>
+        <button hidden>Teilen</button>
+        <span role="status"></span>
+      </div>
+      <svg class="baum-flaeche" role="img"></svg>
+      <div class="baum-zoom">
+        <output></output>
+        <button class="baum-symbol" aria-label="Vergrößern">+</button>
+        <button class="baum-symbol" aria-label="Verkleinern">−</button>
+        <button class="baum-symbol" aria-label="Zentrieren und einpassen">◎</button>
+      </div>`;
+    const [schliessen, menu, speichern, teilen, plus, minus, zentrieren] = dialog.querySelectorAll('button');
+    const [start, ziel] = dialog.querySelectorAll('b');
+    start.textContent = kopf[0];
+    ziel.textContent = kopf[1];
+    const beschreibung = document.createElement('span');
+    beschreibung.textContent = kopf[2];
+    ziel.append(beschreibung);
+    const flaeche = d3.select(dialog.querySelector('.baum-flaeche'));
+    flaeche.attr('aria-label', [name(von), ...schritte.map(s => s.label + ' ' + name(s.bis))].join(', '));
+    flaeche.node().append(baum.inhalt.node());
+    const prozent = dialog.querySelector('output');
+    const zoom = d3.zoom().on('zoom', ev => {
+      baum.inhalt.attr('transform', ev.transform);
+      prozent.value = Math.round(ev.transform.k * 100) + ' %';
+    });
+    function einpassen(startansicht = false) {
+      const {width, height} = flaeche.node().getBoundingClientRect();
+      if (!width || !height) return;
+      const k = Math.min(width / baum.w, height / baum.h, 1.4);
+      zoom.scaleExtent([k / 2, 5]);
+      if (startansicht && k < 0.44) {
+        const faktor = 0.78;
+        const position = (platz, laenge, start) => laenge * faktor < platz
+          ? (platz - laenge * faktor) / 2
+          : Math.min(0, Math.max(platz - laenge * faktor, platz / 2 - start * faktor));
+        const x = position(width, baum.w, baum.startX);
+        const y = position(height, baum.h, baum.startY);
+        flaeche.call(zoom.transform, d3.zoomIdentity.translate(x, y).scale(faktor));
+        return;
+      }
+      flaeche.call(zoom.transform, d3.zoomIdentity.translate((width - k * baum.w) / 2, (height - k * baum.h) / 2).scale(k));
+    }
+    flaeche.call(zoom);
+    plus.onclick = () => flaeche.call(zoom.scaleBy, 1.35);
+    minus.onclick = () => flaeche.call(zoom.scaleBy, 1 / 1.35);
+    zentrieren.onclick = () => einpassen();
+    schliessen.onclick = () => dialog.close();
+    const exportMenue = dialog.querySelector('.baum-export');
+    const status = exportMenue.querySelector('[role=status]');
+    let datei;
+    async function vorbereiten() {
+      speichern.disabled = true;
+      status.textContent = 'PNG wird erstellt …';
+      try {
+        datei = await alsPng(baum, kopf);
+        status.textContent = '';
+        teilen.hidden = !(navigator.share && navigator.canShare?.({files: [datei]}));
+      } catch {
+        status.textContent = 'PNG konnte nicht erstellt werden. Bitte erneut versuchen.';
+      } finally {
+        speichern.disabled = false;
+      }
+    }
+    function menueZeigen(offen) {
+      exportMenue.hidden = !offen;
+      menu.setAttribute('aria-expanded', String(offen));
+      if (offen && !datei && !speichern.disabled) vorbereiten();
+    }
+    menu.onclick = () => menueZeigen(exportMenue.hidden);
+    flaeche.node().addEventListener('pointerdown', () => menueZeigen(false));
+    speichern.onclick = () => {
+      if (!datei) return vorbereiten();
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(datei);
+      link.download = datei.name;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+      menueZeigen(false);
+    };
+    teilen.onclick = async () => {
+      try {
+        await navigator.share({files: [datei], title: 'Beziehungsdiagramm'});
+        menueZeigen(false);
+      } catch (fehler) {
+        if (fehler.name !== 'AbortError') status.textContent = 'Teilen fehlgeschlagen. Du kannst das PNG speichern.';
+      }
+    };
+    const groesse = new ResizeObserver(() => einpassen(true));
+    dialog.onclose = () => {
+      groesse.disconnect();
+      dialog.remove();
+    };
+    ansicht.append(dialog);
+    dialog.showModal();
+    groesse.observe(flaeche.node());
+    einpassen(true);
+  };
+})();
