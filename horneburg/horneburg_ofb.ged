@@ -41,6 +41,37 @@
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0002@
 0 @A00005@ INDI
+1 NAME Constantia /Kalb/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHR
+2 DATE 13 APR 1845
+2 PLAC Hünfeld, Westfalen, Deutschland
+2 SOUR @SA2@
+3 PAGE 2-02, Bild 108, Nr. 963: 1845, geb. zwölften April um zwei Uhr Nachmittags, get. den dreizehnten April
+3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-02/?pg=108 (ID HUE_2-02-108-963)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-280
+1 NOTE Identifizierung: Constantia Kalb wurde am 12.4.1845 in Hünfeld (vor dem Niederthore Nr. 258) geboren und am 13.4.1845 in Hünfeld St. Jakobus getauft, erstgeborene Tochter des Wagnermeisters Andreas Ka
+2 CONC lb und der Klara geb. Kraus (HUE_2-02-108-963), ältere Schwester von Eusebius Kalb (HUE_2-02-169-06). Am 1.8.1867 heiratete sie in Hünfeld Melchior Neumann (HUE_3-02-109-439), mit exakt demselben Gebu
+2 CONC rtsdatum 12.4.1845 und denselben Eltern Andreas Kalb und Clara geb. Kraus.
+1 FAMC @FA0003@
+1 FAMS @FA0005@
+0 @A00006@ INDI
+1 NAME Klara /Kraus/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Kraus-1932
+1 FAMS @FA0003@
+0 @A00007@ INDI
+1 NAME Andreas /Kalb/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-210
+1 FAMS @FA0003@
+0 @A00008@ INDI
 1 NAME Bernardina Friederica /Waterkotte/
 1 SEX F
 1 _AUSW J
@@ -48,26 +79,26 @@
 1 CHR
 2 DATE 15 APR 1849
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA2@
+2 SOUR @SA3@
 3 PAGE KB004-01-T, Bild 45, Nr. 4: 1849, geb. 4. April 3 Uhr morgens, get. 15. April
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB004-01-T/?pg=45 (ID EIK_KB004-01-T-045-04)
 1 NOTE Identifizierung: Bernardina Friederica, geboren am 4.4.1849, Tochter des Bergmanns Wilhelm Waterkotte und der Louise Loens (EIK_KB004-01-T-045-04), heiratete am 4.11.1871 mit 22 Jahren als Friederica 
 2 CONC Waterkotte, Eltern Wilhelm Waterkotte und Louise Loens zu Eickel, Ernst Rothe (EIK_KB006-01-H-058-28).
-1 FAMC @FA0003@
-1 FAMS @FA0006@
-0 @A00006@ INDI
+1 FAMC @FA0004@
+1 FAMS @FA0009@
+0 @A00009@ INDI
 1 NAME Louise /Loens/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 FAMS @FA0003@
-0 @A00007@ INDI
+1 FAMS @FA0004@
+0 @A00010@ INDI
 1 NAME Wilhelm /Waterkotte/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 FAMS @FA0003@
-0 @A00008@ INDI
+1 FAMS @FA0004@
+0 @A00011@ INDI
 1 NAME Johann Friederich /Waterkotte/
 1 SEX M
 1 _AUSW J
@@ -75,49 +106,69 @@
 1 CHR
 2 DATE 22 MAR 1857
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA2@
+2 SOUR @SA3@
 3 PAGE KB004-01-T, Bild 82, Nr. 8: 1857, geb. 12. März 7 Uhr abends, get. 22. März
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB004-01-T/?pg=82 (ID EIK_KB004-01-T-082-08)
 1 NOTE Identifizierung: Johann Friedrich, geboren am 12.3.1857, Sohn des Bergmanns Wilhelm Waterkotte und der Louise Loens (EIK_KB004-01-T-082-08), heiratete am 23.2.1884 als Johann Friederich Waterkotte, 27
 2 CONC  J., Eltern Wilhelm Waterkotte und Louise Loens zu Eickel, Friederica Kohlenberg (EIK_KB006-01-H-207-13). Er ist der Vater der 1888 getauften Anna Maria (EIK_KB010-01-T-319-483), damit ist sie eine Co
 2 CONC usine von Maria Louise und Friederike Rothe.
-1 FAMC @FA0003@
-1 FAMS @FA0008@
-0 @A00009@ INDI
+1 FAMC @FA0004@
+1 FAMS @FA0011@
+0 @A00012@ INDI
+1 NAME Melchior /Neumann/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-2265
+1 FAMC @FA0006@
+1 FAMS @FA0005@
+0 @A00013@ INDI
+1 NAME Maria Rosina /Betz/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0006@
+0 @A00014@ INDI
+1 NAME Johann Georg /Neumann/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0006@
+0 @A00015@ INDI
 1 NAME Werner /Schweden/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 NOTE Identifizierung: Der Heiratseintrag 1896 (EIK_KB019-01-H-105-65) nennt als Vater der Braut nur den Bergmann Schweden, der Vorname ist leer gelassen. Ihre Taufe 1875 (EIK_KB005-01-T-347-391) nennt den 
 2 CONC Bergmann Werner Schweden.
-1 FAMC @FA0005@
-1 FAMS @FA0004@
-0 @A00010@ INDI
+1 FAMC @FA0008@
+1 FAMS @FA0007@
+0 @A00016@ INDI
 1 NAME Gertrud /Lang/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 FAMS @FA0005@
-0 @A00011@ INDI
+1 FAMS @FA0008@
+0 @A00017@ INDI
 1 NAME Everhard /Schweden/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 FAMS @FA0005@
-0 @A00012@ INDI
+1 FAMS @FA0008@
+0 @A00018@ INDI
 1 NAME Ernst /Rothe/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 FAMC @FA0007@
-1 FAMS @FA0006@
-0 @A00013@ INDI
+1 FAMC @FA0010@
+1 FAMS @FA0009@
+0 @A00019@ INDI
 1 NAME Barbara Rosina /Rothe/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 FAMS @FA0007@
-0 @A00014@ INDI
+1 FAMS @FA0010@
+0 @A00020@ INDI
 1 NAME Wilhelm Ernst /Rothe/
 1 SEX M
 1 _AUSW J
@@ -125,14 +176,14 @@
 1 CHR
 2 DATE 7 NOV 1872
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA3@
+2 SOUR @SA4@
 3 PAGE KB005-01-T, Bild 228, Nr. 198: 1872, geb. 5. November 4 Uhr nachmittags, get. 7. November
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB005-01-T/?pg=228 (ID EIK_KB005-01-T-228-198)
 1 NOTE Identifizierung: Wilhelm Ernst, geboren am 5.11.1872, Sohn des Bergmanns Ernst Rothe und der Friederica geb. Waterkotte (EIK_KB005-01-T-228-198), heiratete am 24.9.1896 als Wilhelm Ernst Rothe, geb. 5
 2 CONC .11.1872, Eltern Ernst Rothe und Friederike Waterkotte (verstorben), Wilhelmine Schweden (EIK_KB019-01-H-105-65).
-1 FAMC @FA0006@
-1 FAMS @FA0010@
-0 @A00015@ INDI
+1 FAMC @FA0009@
+1 FAMS @FA0015@
+0 @A00021@ INDI
 1 NAME Maria Wilhelmine Elisabeth /Schweden/
 1 SEX F
 1 _AUSW J
@@ -140,33 +191,58 @@
 1 CHR
 2 DATE 12 DEC 1875
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA3@
+2 SOUR @SA4@
 3 PAGE KB005-01-T, Bild 347, Nr. 391: 1875, geb. den zehnten (10) Dezember 4 Uhr Morgens, get. den 12. Dezember
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB005-01-T/?pg=347 (ID EIK_KB005-01-T-347-391)
 1 NOTE Identifizierung: Maria Wilhelmine Elisabeth, geboren 10.12.1875 in Eickel als Tochter des Bergmanns Werner Schweden und der Auguste geb. Haßelberg (EIK_KB005-01-T-347-391), heiratete am 24.9.1896 in E
 2 CONC ickel Wilhelm Ernst Rothe (EIK_KB019-01-H-105-65), dort Wilhelmine Schweden in Hordel, geb. 1875 im Dezember, Vater Bergmann (Vorname leer gelassen).
-1 FAMC @FA0004@
-1 FAMS @FA0010@
-0 @A00016@ INDI
+1 FAMC @FA0007@
+1 FAMS @FA0015@
+0 @A00022@ INDI
 1 NAME Friederica /Kohlenberg/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 FAMC @FA0009@
-1 FAMS @FA0008@
-0 @A00017@ INDI
+1 FAMC @FA0012@
+1 FAMS @FA0011@
+0 @A00023@ INDI
 1 NAME Angela /Gerts/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 FAMS @FA0009@
-0 @A00018@ INDI
+1 FAMS @FA0012@
+0 @A00024@ INDI
 1 NAME Friederich /Kohlenberg/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 FAMS @FA0009@
-0 @A00019@ INDI
+1 FAMS @FA0012@
+0 @A00025@ INDI
+1 NAME Franziska /Stachowiak/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0013@
+0 @A00026@ INDI
+1 NAME Mathias /Michalak/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-179
+1 FAMS @FA0013@
+0 @A00027@ INDI
+1 NAME Franziska /Jansing/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0014@
+0 @A00028@ INDI
+1 NAME Heinrich /Drüing/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0014@
+0 @A00029@ INDI
 1 NAME Maria Ida /Rothe/
 1 SEX F
 1 _AUSW J
@@ -174,10 +250,10 @@
 1 CHR
 2 DATE 16 SEP 1900
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA4@
+2 SOUR @SA5@
 3 PAGE KB014-01-T, Bild 206, Nr. 712: 1900, geb. 10. September 7 1/2 Uhr nachmittags, get. 16. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB014-01-T/?pg=206 (ID EIK_KB014-01-T-206-712)
-1 FAMC @FA0010@
+1 FAMC @FA0015@
 0 @I00001@ INDI
 1 NAME Wernerus /Wulf/
 1 SEX M
@@ -28806,7 +28882,7 @@
 1 NOTE Identifizierung: Bei der Heirat von Gisbertina Buse mit Gerhard Anton Wilhelm Rombeck am 17.10.1786 (HOR_KB004-009-05) und bei der Heirat von Loisa Buse (vidua Schwarzhof vulgo Klems) mit Franz Möller
 2 CONC  am 13.6.1796 (HOR_KB004-012-01) sind exakt dieselben Eltern Maximilian Friedrich Buse und Josina Christina Homburg genannt. Beim ersten Kind von Franz Möller und Maria Lovisa Buse am 22.3.1796 ist Gi
 2 CONC sbertina Buse condicta Rombeck Taufpatin (HOR_KB003-020-14). Herkunft und Heirat der Eltern sind als zukünftige Aufgabe in offene_faelle.md festgehalten. Entscheidung Jörg 12/2026.
-1 FAMC @FA0011@
+1 FAMC @FA0016@
 1 FAMS @F01082@
 0 @I03456@ INDI
 1 NAME Franciscus Arnoldus Hermannus /Schulte Hubert/
@@ -30492,7 +30568,7 @@
 1 NOTE Identifizierung: Bei der Heirat von Gisbertina Buse mit Gerhard Anton Wilhelm Rombeck am 17.10.1786 (HOR_KB004-009-05) und bei der Heirat von Loisa Buse (vidua Schwarzhof vulgo Klems) mit Franz Möller
 2 CONC  am 13.6.1796 (HOR_KB004-012-01) sind exakt dieselben Eltern Maximilian Friedrich Buse und Josina Christina Homburg genannt. Beim ersten Kind von Franz Möller und Maria Lovisa Buse am 22.3.1796 ist Gi
 2 CONC sbertina Buse condicta Rombeck Taufpatin (HOR_KB003-020-14). Herkunft und Heirat der Eltern sind als zukünftige Aufgabe in offene_faelle.md festgehalten. Entscheidung Jörg 12/2026.
-1 FAMC @FA0011@
+1 FAMC @FA0016@
 1 FAMS @F01119@
 1 FAMS @F01152@
 0 @I03621@ INDI
@@ -51200,7 +51276,7 @@
 1 CHR
 2 DATE 22 MAR 1816
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA5@
+2 SOUR @SA6@
 3 PAGE KB011-02-T, Bild 590, Nr. 31: den 21. März [1816] Nachts 11 Uhr geboren, den 22. getauft
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/?pg=590 (ID BRI_KB011-02-T-590-31)
 1 NOTE Identifizierung: Brautmutter in Eickel 1869 Gertrud Habbel (EIK_KB006-01-H-042-04) = Mutter der Taufe Angela Augusta 1847 (HOR_KB006_1-022-04).
@@ -51994,7 +52070,7 @@
 1 CHR
 2 DATE 1 JAN 1827
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA6@
+2 SOUR @SA7@
 3 PAGE KB015-02-T, Bild 13, Nr. 1: 1827, geb. 31 December vorigen Jahrs [1826] Nachmittags 3 Uhr, get. 1. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=13 (ID BRI_KB015-02-T-013-01)
 1 NOTE Identifizierung: Maria Anna Isenberg wurde am 31.12.1826 in Brilon geboren, am 1.1.1827 in Brilon St. Petrus und Andreas unehelich getauft und durch die Ehe ihrer Eltern Friderich Isenberg und Elisabe
@@ -52041,7 +52117,7 @@
 1 NOTE Identifizierung: Angela Augusta, geboren 26.12.1847 in Horneburg als Tochter des Schneidermeisters Wilhelm Hasselberg und der Gertrud Habbel (HOR_KB006_1-022-04), heiratete am 6.2.1869 in Eickel den B
 2 CONC ergmann Werner Schweden aus Worringen (EIK_KB006-01-H-042-04). Der Heiratseintrag nennt sie Angela Auguste Haßelberg, 21 J., Tochter des Schneiders Wilhelm Haßelberg und der Gertrud Habbel zu Eickel.
 1 FAMC @F01460@
-1 FAMS @FA0004@
+1 FAMS @FA0007@
 0 @I05261@ INDI
 1 NAME Gerhardina Elisabeth /Hülsmann/
 2 NICK Hülsmann gen. Nigge
@@ -57053,7 +57129,7 @@
 1 CHR
 2 DATE 28 SEP 1829
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA6@
+2 SOUR @SA7@
 3 PAGE KB015-02-T, Bild 56, Nr. 93: 1829, geb. 27 September Nachmittags 3 Uhr, get. 28 September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=56 (ID BRI_KB015-02-T-056-93)
 1 NOTE Identifizierung: Theresia Isenberg wurde am 27.9.1829 in Brilon geboren und am 28.9.1829 in Brilon St. Petrus und Andreas getauft, Tochter von Friedrich Isenberg und Elisabeth geb. Habbel (BRI_KB015-0
@@ -65630,10 +65706,22 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02184%2Fmets.xml&tx_dlf[page]=65 (ID STA_S_1905-062)
 1 NOTE Sterbeeintrag Standesamt: Bergmann; Horneburg Nr. 29; † Horneburg Nr. 29
 1 NOTE Standesamt: geb. zu Hünfeld; Eltern: Sohn der zu Hünfeld verstorbenen Eheleute Walkmüller? Andreas Kalb und Klara geb. Kraus; Ehe: verheiratet mit Elisabeth geb. Nethövel, wohnhaft in Horneburg
+1 CHR
+2 DATE 15 JAN 1854
+2 PLAC Hünfeld, Westfalen, Deutschland
+2 SOUR @SA2@
+3 PAGE 2-02, Bild 169, Nr. 6: 1854, geb. dreizehnten Januar sieben Uhr Abends, get. 15. Januar
+3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-02/?pg=169 (ID HUE_2-02-169-06)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-208
+1 NOTE Identifizierung: Eusebius Kalb wurde am 13.1.1854 in Hünfeld (vor dem Niederthore HsNr. 258) geboren und am 15.1.1854 in Hünfeld St. Jakobus getauft, Sohn des Wagnermeisters Andreas Kalb und der Clara
+2 CONC  geb. Kraus (HUE_2-02-169-06). Am 3.11.1885 (standesamtlich Waltrop (STA_H_1885-033)) bzw. 5.11.1885 (kirchlich Horneburg (HOR_KB008_1-008-04)) heiratete er Maria Elisabeth Nethövel, mit exakt demselb
+2 CONC en Geburtsdatum 13.1.1854 in Hünfeld und denselben Eltern (Stellmacher/Wagnermeister Andreas Kalb und Clara geb. Kraus).
+1 FAMC @FA0003@
 1 FAMS @F01654@
 0 @I06148@ INDI
 1 NAME Maria Elisabeth /Netthövel/
 1 SEX F
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Nethövel-5
 1 FAMS @F01654@
 0 @I06149@ INDI
 1 NAME Maria Elisabeth /Hölken/
@@ -65968,6 +66056,7 @@
 3 PAGE KB007, Bild 44, S. 42: 31 Juli [1886]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=44 (ID HOR_KB007-044-10)
 1 NOTE Taufeintrag unsicher: Pate2
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-218
 1 FAMC @F01654@
 1 FAMS @F01995@
 0 @I06170@ INDI
@@ -66766,6 +66855,7 @@
 2 SOUR @S56@
 3 PAGE KB007, Bild 47, S. 45: den 24 Juni [1888]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=47 (ID HOR_KB007-047-04)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-219
 1 NOTE Identifizierung: Lisette wurde am 21.6.1888 in Horneburg geboren und am 24.6. getauft, Tochter des Bergmanns Eusebius Kalb und der Lisette Netthövel (HOR_KB007-047-04). Laut Randvermerk heiratete sie 
 2 CONC am 9.5.1912 Heinrich Kettler. Das Horneburger Heiratsbuch verzeichnet ihre Entlassung zur Trauung nach Oer am 5.5.1912 (HOR_KB009_1-016-02).
 1 FAMC @F01654@
@@ -67454,6 +67544,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02169%2Fmets.xml&tx_dlf[page]=91 (ID STA_S_1890-088)
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg Nr. 31; † Horneburg Nr. 31, in seiner Wohnung
 1 NOTE Standesamt: ; Eltern: Tochter des Bergmanns Eusebius? Kalb und der Maria Elisabeth geb. Nettkövel?, zu Horneburg Nr. 31; Ehe: -
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-290
 0 @I06266@ INDI
 1 NAME Johannes /Beste/
 1 SEX M
@@ -67986,6 +68077,7 @@
 2 SOUR @S56@
 3 PAGE KB007, Bild 52, S. 50: 9 August [1891]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=52 (ID HOR_KB007-052-10)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-136
 1 FAMC @F01654@
 1 FAMS @F02047@
 0 @I06302@ INDI
@@ -68912,15 +69004,32 @@
 3 PAGE KB007, Bild 56, S. 54: 20. November
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=56 (ID HOR_KB007-056-02)
 1 NOTE Taufeintrag unsicher: Vater_Ort_Hof, Pate2
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-185
 1 FAMC @F01697@
 1 FAMS @F02081@
 0 @I06369@ INDI
 1 NAME Thomas /Michalak/
 1 SEX M
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-180
+1 NOTE Identifizierung: Ignatz Michalak (geb. 29.7.1868, Entlassung Horneburg 10.11.1895 (HOR_KB008_1-015-02), Heirat Ahsen 16.11.1895 (AHS_KB019-015-03)) und Thomas Michalak (geb. 17.12.1869, Heirat Hornebu
+2 CONC rg 3./4.2.1893 (STA_H_1893-005) (HOR_KB008_1-013-05)) sind Brüder, Söhne des Ackerwirths Mathias/Matthias Michalak (im Standesamt 1893 irrig Melchior geschrieben) und der Franziska geb. Stachowiak aus
+2 CONC  Kawitsch (Posen).
+1 FAMC @FA0013@
 1 FAMS @F01697@
 0 @I06370@ INDI
 1 NAME Anna Crescentia /Neumann/
 1 SEX F
+1 CHR
+2 DATE 6 FEB 1872
+2 PLAC Hünfeld, Westfalen, Deutschland
+2 SOUR @SA8@
+3 PAGE 2-03, Bild 19, Nr. 121: 1872, geb. fünfter Februar 5 1/2 Uhr Morgens, get. 6. Februar
+3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=19 (ID HUE_2-03-019-121)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-1987
+1 NOTE Identifizierung: Crescentia Neumann wurde am 5.2.1872 in Hünfeld (Niederthor Nr. 257) geboren und am 6.2.1872 in Hünfeld St. Jakobus getauft, Tochter des Taglöhners Melchior Neumann und der Constantia
+2 CONC  geb. Kalb (HUE_2-03-019-121) (auch im Nachtrag der Elternheirat (HUE_3-02-109-439) als 3. Kind genannt). Am 3.2.1893 (standesamtlich Waltrop (STA_H_1893-005), Zeuge ihr Onkel Eusebius/Eustachius Kalb
+2 CONC ) bzw. 4.2.1893 (kirchlich Horneburg (HOR_KB008_1-013-05)) heiratete sie Thomas Michalak, mit exakt demselben Geburtsdatum 5.2.1872 in Hünfeld und denselben Eltern.
+1 FAMC @FA0005@
 1 FAMS @F01697@
 0 @I06371@ INDI
 1 NAME Joseph Heinrich /Leitz/
@@ -70070,6 +70179,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=91 (ID STA_S_1916-087)
 1 NOTE Sterbeeintrag Standesamt: Grenadier der 3. Kompagnie Grenadier-Regiment 1, Schuhmacher; Horneburg; † bei Verdun, Frankreich (gefallen)
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der Eheleute Bergmann Thomas Michalak und Anna geb. Neumann, wohnhaft in Horneburg, Hauptstraße 13; Ehe: ledig
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-181
 1 FAMC @F01697@
 0 @I06449@ INDI
 1 NAME Heinrich August /Abenath/
@@ -70305,6 +70415,7 @@
 2 SOUR @S56@
 3 PAGE KB007, Bild 60, S. 58: 24. Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=60 (ID HOR_KB007-060-02)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-216
 1 FAMC @F01654@
 1 FAMS @F02050@
 0 @I06466@ INDI
@@ -70707,10 +70818,23 @@
 0 @I06492@ INDI
 1 NAME Ignatz /Michalak/
 1 SEX M
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-176
+1 NOTE Identifizierung: Ignatz Michalak, geb. 29.7.1868, Sohn des Mathias Michalak in Posen, wurde am 10.11.1895 in Horneburg zur Trauung nach Ahsen entlassen (HOR_KB008_1-015-02) und heiratete am 16.11.1895
+2 CONC  in Ahsen St. Marien Antonia Drüing (AHS_KB019-015-03)
+1 NOTE Identifizierung: Ignatz Michalak (geb. 29.7.1868, Entlassung Horneburg 10.11.1895 (HOR_KB008_1-015-02), Heirat Ahsen 16.11.1895 (AHS_KB019-015-03)) und Thomas Michalak (geb. 17.12.1869, Heirat Hornebu
+2 CONC rg 3./4.2.1893 (STA_H_1893-005) (HOR_KB008_1-013-05)) sind Brüder, Söhne des Ackerwirths Mathias/Matthias Michalak (im Standesamt 1893 irrig Melchior geschrieben) und der Franziska geb. Stachowiak aus
+2 CONC  Kawitsch (Posen).
+1 NOTE Identifizierung: Ignatz Michalak (Heirat Ahsen 16.11.1895 (AHS_KB019-015-03)) und Michael Michalak (Heirat Horneburg 11.6.1908 (HOR_KB009_1-010-09)) sind Brüder: beide Einträge nennen dieselben Eltern
+2 CONC  Mathias Michalak und Franziska Stachowiak (in Posen bzw. Zakrzewo).
+1 FAMC @FA0013@
 1 FAMS @F01728@
 0 @I06493@ INDI
 1 NAME Elis. Antonia /Drüing/
 1 SEX F
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Drüing-1
+1 NOTE Identifizierung: Elisabeth Antonia Drüing, geb. 3.8.1872, Tochter des Ackerers Heinrich Drüing und der Franziska Jansing in Ahsen/Leven, heiratete nach Entlassung aus Horneburg (HOR_KB008_1-015-02) am
+2 CONC  16.11.1895 in Ahsen St. Marien Ignatz Michalak (AHS_KB019-015-03).
+1 FAMC @FA0014@
 1 FAMS @F01728@
 0 @I06494@ INDI
 1 NAME Hermann Carl /Schulte/
@@ -71168,6 +71292,7 @@
 2 SOUR @S56@
 3 PAGE KB007, Bild 63, S. 61: 7. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=63 (ID HOR_KB007-063-02)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-178
 1 FAMC @F01728@
 0 @I06535@ INDI
 1 NAME Anton Joseph /Röckinghausen/
@@ -71329,6 +71454,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02196%2Fmets.xml&tx_dlf[page]=41 (ID STA_S_1917-037)
 1 NOTE Sterbeeintrag Standesamt: ohne Beruf; Horneburg, Hauptstraße 13; † Horneburg, in seiner (des Anzeigenden) Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Anzeigenden und seiner Ehefrau Crescentia? geb. Neumann; Ehe: ledig
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-182
 1 FAMC @F01697@
 0 @I06546@ INDI
 1 NAME Elisabeth /Hiltrop/
@@ -71628,6 +71754,7 @@
 3 PAGE KB007, Bild 65, S. 63: 25. Juli
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=65 (ID HOR_KB007-065-01)
 1 NOTE Taufeintrag unsicher: Mutter_NN, Pate1
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-217
 1 NOTE Identifizierung: Jakob wurde am 22.7.1897 in Horneburg geboren und am 25.7. getauft, Sohn des Bergmanns Eusebius Kalb und der Elisabeth Netthövel (HOR_KB007-065-01). Am 22.2.1922 heiratete er in Horne
 2 CONC burg Hermine Bauernfeind, Eltern Eusebius Kalb und Elisabeth Netthövel, Zeuge u. a. sein Bruder Thomas Kalb (HOR_KB009_1-025-09). Er ist das einzige Kind dieses Namens der Eheleute. Der Vermerk vom 3.
 2 CONC 8.1897 unter seinem Taufeintrag ist der Visitationsvermerk des Weihbischofs Maximilian von Galen, keine Todesnotiz.
@@ -71712,7 +71839,7 @@
 1 CHR
 2 DATE 8 FEB 1871
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA3@
+2 SOUR @SA4@
 3 PAGE KB005-01-T, Bild 176, Nr. 16: 1871, geb. 6. Februar 2 Uhr nachmittags, get. 8. Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB005-01-T/?pg=176 (ID EIK_KB005-01-T-176-16)
 1 NOTE Identifizierung: Maria Louise Rothe, geb. 6.2.1871 in Eickel, Tochter des Bergmanns Ernst Rothe und der Friederike Waterkotte, heiratete am 9.11.1897 den Witwer Theodor Idelmann gt. Schönebeck (HOR_KB
@@ -71721,7 +71848,7 @@
 1 NOTE Identifizierung: Louise Maria, geboren am 6.2.1871 in Eickel, Tochter von Ernst Rothe und Friederica Waterkotte, wurde am 8.2.1871 in Eickel St. Marien getauft und durch die Heirat ihrer Eltern am 4.1
 2 CONC 1.1871 legitimiert (EIK_KB005-01-T-176-16) (EIK_KB006-01-H-058-28). Die Standesamtsheirat mit Theodor Idelmann 1897 nennt dasselbe Geburtsdatum, Geburtsort Eickel und die Eltern Ernst Rothe und Friede
 2 CONC rike geb. Waterkotte (STA_H_1897-035) (HOR_KB008_1-016-03); ebenso die Heirat mit Heimeier 1905 (HOR_KB009_1-005-07).
-1 FAMC @FA0006@
+1 FAMC @FA0009@
 1 FAMS @F01745@
 1 FAMS @F01895@
 0 @I06577@ INDI
@@ -72410,6 +72537,7 @@
 3 PAGE KB007, Bild 67, S. 65: 21. Mai [1899]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=67 (ID HOR_KB007-067-07)
 1 NOTE Taufeintrag unsicher: Pate1
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-183
 1 FAMC @F01697@
 1 FAMS @F02080@
 0 @I06618@ INDI
@@ -72568,6 +72696,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02179%2Fmets.xml&tx_dlf[page]=95 (ID STA_S_1900-092)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 34; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bergmanns Ignatz Michalak und der Antonia geb. Drüing?, zu Horneburg Nr. 34; Ehe: ledig
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-177
 1 FAMC @F01728@
 0 @I06625@ INDI
 1 NAME Heinrich Wilhelm /Pathe/
@@ -73337,6 +73466,7 @@
 2 SOUR @S56@
 3 PAGE KB007, Bild 70, S. 68: 29. April [1900]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=70 (ID HOR_KB007-070-06)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-215
 1 FAMC @F01654@
 0 @I06693@ INDI
 1 NAME Wilhelm /Rüter/
@@ -73883,6 +74013,7 @@
 3 PAGE KB007, Bild 71, S. 69: 17. Januar [1901]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=71 (ID HOR_KB007-071-07)
 1 NOTE Taufeintrag unsicher: Pate2
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-184
 1 FAMC @F01697@
 0 @I06740@ INDI
 1 NAME Angela Josephina /Stimberg/
@@ -74709,6 +74840,7 @@
 2 SOUR @S56@
 3 PAGE KB007, Bild 73, S. 71: 26. December [1901]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=73 (ID HOR_KB007-073-09)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-175
 1 FAMC @F01728@
 0 @I06818@ INDI
 1 NAME Heinrich /Lüns/
@@ -75179,6 +75311,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02181%2Fmets.xml&tx_dlf[page]=142 (ID STA_S_1902-139)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Bergmanns Thomas Michalak und seiner Ehefrau Constantia? geb. Neumann, zu Horneburg Nr. 29; Ehe: -
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-333
 1 NOTE Identifizierung: Maria Henrika Michalak, Kind von Thomas Michalak und Anna Neumann, wurde am 3.6.1902 getauft (HOR_KB007-075-06). Maria Michalak starb am 6.12.1902 im Alter von 6 M. (HOR_KB008_2-058-0
 2 CONC 4) (STA_S_1902-139). Der Sterbeeintrag nennt als Eltern: Tochter des Bergmanns Thomas Michalak und seiner Ehefrau Constantia? geb. Neumann, zu Horneburg Nr. 29. Eltern, Vorname und Alter stimmen übere
 2 CONC in, eine andere passende Taufe gibt es nicht.
@@ -75650,6 +75783,17 @@
 0 @I06910@ INDI
 1 NAME Elisabeth /Neumann/
 1 SEX F
+1 CHR
+2 DATE 12 JAN 1879
+2 PLAC Hünfeld, Westfalen, Deutschland
+2 SOUR @SA8@
+3 PAGE 2-03, Bild 62, Nr. 434: 1879, geb. zehnter Januar 3 Uhr Morgens, get. 12. Januar
+3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=62 (ID HUE_2-03-062-434)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-2266
+1 NOTE Identifizierung: Elisabeth Neumann wurde am 10.1.1879 in Hünfeld (Niederthor Nr. 257) geboren und am 12.1.1879 in Hünfeld St. Jakobus getauft, Tochter des Taglöhners Melchior Neumann und der Constanti
+2 CONC a geb. Kalb (HUE_2-03-062-434) (auch im Nachtrag der Elternheirat (HUE_3-02-109-439) als 6. Kind genannt). Am 14.2.1903 heiratete sie in Horneburg Johannes Vinken (HOR_KB008_1-020-01), mit dem exakt p
+2 CONC assenden Alter von 24 Jahren, 1 Monat und 4 Tagen, Vater Melchior Neumann in Hünfeld und ihrem Schwager Thomas Michalak als Trauzeugen.
+1 FAMC @FA0005@
 1 FAMS @F01836@
 0 @I06911@ INDI
 1 NAME Elisabeth /Havermann/
@@ -76888,6 +77032,7 @@
 3 PAGE KB007, Bild 81, S. 79: 6. Januar 1904
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=81 (ID HOR_KB007-081-03)
 1 NOTE Taufeintrag unsicher: Mutter_NN
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-334
 1 FAMC @F01728@
 0 @I07029@ INDI
 1 NAME Auguste Josepha /Saarmann/
@@ -80268,12 +80413,12 @@
 1 CHR
 2 DATE 21 MAY 1885
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA7@
+2 SOUR @SA9@
 3 PAGE KB010-01-T, Bild 124, Nr. 211: 1885, geb. 19. Mai 8 Uhr morgens, get. 21. Mai
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=124 (ID EIK_KB010-01-T-124-211)
 1 NOTE Identifizierung: Friederike, geboren am 19.5.1885 in Eickel, Tochter von Ernst Rothe und Friederica Waterkotte, getauft am 21.5.1885 in Eickel St. Marien, Randvermerk „getraut 19/5 1908 in Horneburg“ 
 2 CONC (EIK_KB010-01-T-124-211). Am 19.5.1908 heiratete Friederike Rothe, 23 J., Tochter von Ernst Rothe und Friederike Waterkotte in Eikel, in Horneburg Wilhelm Sinder (HOR_KB009_1-010-07).
-1 FAMC @FA0006@
+1 FAMC @FA0009@
 1 FAMS @F01951@
 0 @I07369@ INDI
 1 NAME Maria Sibilla /Elfert/
@@ -80375,6 +80520,9 @@
 0 @I07374@ INDI
 1 NAME Michael /Michalak/
 1 SEX M
+1 NOTE Identifizierung: Ignatz Michalak (Heirat Ahsen 16.11.1895 (AHS_KB019-015-03)) und Michael Michalak (Heirat Horneburg 11.6.1908 (HOR_KB009_1-010-09)) sind Brüder: beide Einträge nennen dieselben Eltern
+2 CONC  Mathias Michalak und Franziska Stachowiak (in Posen bzw. Zakrzewo).
+1 FAMC @FA0013@
 1 FAMS @F01953@
 0 @I07375@ INDI
 1 NAME Maria Catharina /Saarmann/
@@ -82847,13 +82995,13 @@
 1 CHR
 2 DATE 23 SEP 1888
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA7@
+2 SOUR @SA9@
 3 PAGE KB010-01-T, Bild 319, Nr. 483: 1888, geb. 17. September 9 Uhr abends, get. 23. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=319 (ID EIK_KB010-01-T-319-483)
 1 NOTE Identifizierung: Anna Maria, geboren am 17.9.1888 in Eickel, Tochter von Friedrich Waterkotte und Friederike Kohlenberg, getauft am 23.9.1888 in Eickel St. Marien, Randvermerk „getraut in Horneburg am
 2 CONC  27/4 1911 mit Wilhelm Kalb“ (EIK_KB010-01-T-319-483). Am 27.4.1911 heiratete Maria Waterkotte, 22 J. 7 M. 10 T., Tochter von Friedrich Waterkotte und Friederike Kohlenberg in Eikel, in Horneburg Wilh
 2 CONC elm Kalb (HOR_KB009_1-015-04).
-1 FAMC @FA0008@
+1 FAMC @FA0011@
 1 FAMS @F01995@
 0 @I07568@ INDI
 1 NAME Anton /Szymkowiak/
@@ -87345,13 +87493,13 @@
 1 CHR
 2 DATE 29 JUN 1893
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA7@
+2 SOUR @SA9@
 3 PAGE KB010-01-T, Bild 591, Nr. 236: 1893, geb. dreiundzwanzigsten (23) Juni zwölf (12) Uhr vorm., get. 29. Juni
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=591 (ID EIK_KB010-01-T-591-236)
 1 NOTE Identifizierung: Elisabeth, geboren 23.6.1893 in Eickel als Tochter des Bergmanns Friedrich Watercotte und der Friederike Kohlenberg (EIK_KB010-01-T-591-236), heiratete am 16.10.1917 in Horneburg Wilh
 2 CONC elm Schulte (HOR_KB009_1-020-03). Ihr Alter dort (24 J. 3 M. 23 T.) ergibt genau den 23.6.1893, die Eltern Friedrich Waterkotte und Friederike Kohlenberg? in Eickel stimmen überein. Schwester der Mari
 2 CONC a Waterkotte ⚭ Kalb 1911 (EIK_KB010-01-T-319-483).
-1 FAMC @FA0008@
+1 FAMC @FA0011@
 1 FAMS @F02041@
 0 @I07882@ INDI
 1 NAME Leo /Starzewski/
@@ -100958,7 +101106,7 @@
 2 DATE 28 JAN 1844
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Hanau?, Henrich Brauckmann
-2 SOUR @SA8@
+2 SOUR @SA10@
 3 PAGE KB020, Bild 74, Nr. 2: 1844 Januar acht und zwanzigsten 28ten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=74 (ID DAT_KB020-074-02)
 1 CHIL @I05210@
@@ -104272,6 +104420,13 @@
 2 SOUR @S84@
 3 PAGE KB008_1, Bild 15, S. 12: am 10. November [1895]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_1/?pg=15 (ID HOR_KB008_1-015-02)
+1 MARR
+2 DATE 16 NOV 1895
+2 PLAC Ahsen, Westfalen, Deutschland
+2 NOTE Zeugen: Wilh. Bomholt, Bern. Bomholt
+2 SOUR @SA11@
+3 PAGE KB019, Bild 15, Nr. 3: 1895, November d. 16. sechszehnten
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/?pg=15 (ID AHS_KB019-015-03)
 1 CHIL @I06534@
 1 CHIL @I06624@
 1 CHIL @I06731@
@@ -107897,7 +108052,7 @@
 1 MARR
 2 DATE 26 APR 1828
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA9@
+2 SOUR @SA12@
 3 PAGE KB016-01-H, Bild 11, Nr. b: unter dem 26ten April [1828] an Hr. Pastorn zu Thülen Dimittirt
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/?pg=11 (ID BRI_KB016-01-H-011-04)
 1 _AUSW J
@@ -107910,80 +108065,120 @@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 CHIL @A00005@
-1 CHIL @A00008@
+1 CHIL @I06147@
 0 @FA0004@ FAM
-1 HUSB @A00009@
+1 HUSB @A00010@
+1 WIFE @A00009@
+1 _AUSW J
+1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHIL @A00008@
+1 CHIL @A00011@
+0 @FA0005@ FAM
+1 HUSB @A00012@
+1 WIFE @A00005@
+1 MARR
+2 DATE 1 AUG 1867
+2 PLAC Hünfeld, Westfalen, Deutschland
+2 SOUR @SA13@
+3 PAGE 3-02, Bild 109, Nr. 439: am ersten August [1867]
+3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/?pg=109 (ID HUE_3-02-109-439)
+1 _AUSW J
+1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHIL @I06370@
+1 CHIL @I06910@
+0 @FA0006@ FAM
+1 HUSB @A00014@
+1 WIFE @A00013@
+1 _AUSW J
+1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHIL @A00012@
+0 @FA0007@ FAM
+1 HUSB @A00015@
 1 WIFE @I05260@
 1 MARR
 2 DATE 6 FEB 1869
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Johann Schweden, Gertrud Schwartzhoff
-2 SOUR @SA10@
+2 SOUR @SA14@
 3 PAGE KB006-01-H, Bild 42, Nr. 4: 1869 (neun und sechzig), den sechsten (6) Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=42 (ID EIK_KB006-01-H-042-04)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00015@
-0 @FA0005@ FAM
-1 HUSB @A00011@
-1 WIFE @A00010@
+1 CHIL @A00021@
+0 @FA0008@ FAM
+1 HUSB @A00017@
+1 WIFE @A00016@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00009@
-0 @FA0006@ FAM
-1 HUSB @A00012@
-1 WIFE @A00005@
+1 CHIL @A00015@
+0 @FA0009@ FAM
+1 HUSB @A00018@
+1 WIFE @A00008@
 1 MARR
 2 DATE 4 NOV 1871
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Lamm?, Bertha Waterkotte
-2 SOUR @SA10@
+2 SOUR @SA14@
 3 PAGE KB006-01-H, Bild 58, Nr. 28: den vierten (4) November 1871
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=58 (ID EIK_KB006-01-H-058-28)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00014@
+1 CHIL @A00020@
 1 CHIL @I06576@
 1 CHIL @I07368@
-0 @FA0007@ FAM
-1 WIFE @A00013@
+0 @FA0010@ FAM
+1 WIFE @A00019@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00012@
-0 @FA0008@ FAM
-1 HUSB @A00008@
-1 WIFE @A00016@
+1 CHIL @A00018@
+0 @FA0011@ FAM
+1 HUSB @A00011@
+1 WIFE @A00022@
 1 MARR
 2 DATE 23 FEB 1884
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Heinr. Waterkotte, Wilhelm ?
-2 SOUR @SA10@
+2 SOUR @SA14@
 3 PAGE KB006-01-H, Bild 207, Nr. 13: den drei und zwanzigsten (23) Februar 1884
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=207 (ID EIK_KB006-01-H-207-13)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 CHIL @I07567@
 1 CHIL @I07881@
-0 @FA0009@ FAM
-1 HUSB @A00018@
-1 WIFE @A00017@
+0 @FA0012@ FAM
+1 HUSB @A00024@
+1 WIFE @A00023@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00016@
-0 @FA0010@ FAM
-1 HUSB @A00014@
-1 WIFE @A00015@
+1 CHIL @A00022@
+0 @FA0013@ FAM
+1 HUSB @A00026@
+1 WIFE @A00025@
+1 _AUSW J
+1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHIL @I06369@
+1 CHIL @I06492@
+1 CHIL @I07374@
+0 @FA0014@ FAM
+1 HUSB @A00028@
+1 WIFE @A00027@
+1 _AUSW J
+1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHIL @I06493@
+0 @FA0015@ FAM
+1 HUSB @A00020@
+1 WIFE @A00021@
 1 MARR
 2 DATE 24 SEP 1896
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Joseph Kohlenberg, Franz Schweden
-2 SOUR @SA11@
+2 SOUR @SA15@
 3 PAGE KB019-01-H, Bild 105, Nr. 65: vierundzwanzigste (24) September 1896
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/?pg=105 (ID EIK_KB019-01-H-105-65)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00019@
-0 @FA0011@ FAM
+1 CHIL @A00029@
+0 @FA0016@ FAM
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 CHIL @I03455@
@@ -108399,33 +108594,45 @@
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB008-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB008-02-T/
 0 @SA2@ SOUR
+1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 2-02
+1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-02/
+0 @SA3@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB004-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB004-01-T/
-0 @SA3@ SOUR
+0 @SA4@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB005-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB005-01-T/
-0 @SA4@ SOUR
+0 @SA5@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB014-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB014-01-T/
-0 @SA5@ SOUR
+0 @SA6@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB011-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/
-0 @SA6@ SOUR
+0 @SA7@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB015-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/
-0 @SA7@ SOUR
+0 @SA8@ SOUR
+1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 2-03
+1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/
+0 @SA9@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB010-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/
-0 @SA8@ SOUR
+0 @SA10@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB020
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/
-0 @SA9@ SOUR
+0 @SA11@ SOUR
+1 TITL Kath. Kirchenbuch Ahsen, St. Marien, KB019
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
+0 @SA12@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB016-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/
-0 @SA10@ SOUR
+0 @SA13@ SOUR
+1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 3-02
+1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/
+0 @SA14@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB006-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/
-0 @SA11@ SOUR
+0 @SA15@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB019-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/
 0 TRLR
