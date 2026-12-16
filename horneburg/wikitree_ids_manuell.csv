@@ -1,4 +1,4 @@
-﻿Erwaehnung;WikiTree_ID;Begruendung
+Erwaehnung;WikiTree_ID;Begruendung
 H:HOR_KB004-025-01:F;Ophoff-4;Braut 1831 Maria Catharina Ophoff ⚭ Nicolaus Behler (Behler-124), Tod 1.2.1866 – Profil mit gleichen Daten, von Jörg bestätigt 12/2026
 H:HOR_KB002_2-009-07:B;Behler-122;Bräutigam 1736 Bernardus Henricus Peler = Joannes Bernardus Behler ⚭ 1747 (Fall 27), Profil mit beiden Ehen, von Jörg bestätigt 12/2026
 H:HOR_KB002_2-009-07:F;Gysenberg-2;Braut 1736 Anna Margaretha Gysenberg, † 14.7.1745, Profil mit gleichen Daten (Taufe/Heirat), von Jörg bestätigt 12/2026
@@ -7,3 +7,33 @@ T:HOR_KB002_1-014-05:K;Behler-161;Taufe 19.1.1737 Theodora Margaretha, Profil mi
 T:HOR_KB002_1-016-07:K;Behler-160;Taufe 10.11.1739 Gertrudis Margaretha, Profil mit gleichen Daten (Taufe/Heirat), von Jörg bestätigt 12/2026
 T:HOR_KB002_1-018-11:K;Behler-159;Taufe 23.9.1742 Anna Maria Margaretha, ⚭ 1761 Niehaus (Fall 26), Profil mit gleichen Daten (Taufe/Heirat), von Jörg bestätigt 12/2026
 T:HOR_KB002_1-021-05:K;Behler-158;Taufe 17.6.1745 Catharina Elisabetha, † 16.9.1747, Profil mit gleichen Daten (Taufe/Heirat), von Jörg bestätigt 12/2026
+A:HUE_2-02-108-963:V;Kalb-210;Wagnermeister Andreas (Ignaz) Kalb in Hünfeld, Vater von Constantia (1845) und Eusebius Kalb (1854), WikiTree-Profil mit gleichen Hünfelder Quellen
+A:HUE_2-02-108-963:M;Kraus-1932;Clara/Klara Kraus in Hünfeld, Ehefrau von Andreas Kalb (Kalb-210), WikiTree-Profil mit gleichen Hünfelder Quellen
+A:HUE_2-02-108-963:K;Kalb-280;Constantia Kalb, * 12.4.1845 Hünfeld, ⚭ 1867 Melchior Neumann, WikiTree-Profil verweist auf HUE_2-02-108-963
+H:HOR_KB008_1-008-04:B;Kalb-208;Eusebius Kalb, * 13.1.1854 Hünfeld, † 16.4.1905 Horneburg, WikiTree-Profil verweist auf HUE_2-02-169-06, HOR_KB008_1-008-04 und STA_H_1885-033
+H:HOR_KB008_1-008-04:F;Nethövel-5;Maria Elisabeth Nethövel, * 16.6.1860 Hagem/Datteln, ⚭ 1885 Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-044-10:K;Kalb-218;Wilhelm Kalb, * 27.7.1886, ~ 31.7.1886 Horneburg, Sohn von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-047-04:K;Kalb-219;Lisette Kalb, * 21.6.1888, ~ 24.6.1888 Horneburg, Tochter von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+S:STA_S_1890-088:D;Kalb-290;Totgeborene/unbenannte Tochter Kalb, 25.4.1890 Horneburg, Tochter von Eusebius Kalb (Kalb-208), WikiTree-Profil verweist auf STA_S_1890-088
+T:HOR_KB007-052-10:K;Kalb-136;Johannes Kalb, * 4.8.1891, ~ 9.8.1891 Horneburg, Sohn von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-060-02:K;Kalb-216;Heinrich Kalb, * 19.2.1895, ~ 24.2.1895 Horneburg, Sohn von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-065-01:K;Kalb-217;Jacob Kalb, * 22.7.1897, ~ 25.7.1897 Horneburg, Sohn von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-070-06:K;Kalb-215;Thomas Kalb, * 25.4.1900, ~ 29.4.1900 Horneburg, Sohn von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+A:HUE_3-02-109-439:B;Neumann-2265;Melchior Neumann, * 6.1.1838 Hünfeld, ⚭ 1867 Constantia Kalb (Kalb-280), WikiTree-Profil mit gleichen Daten
+H:HOR_KB008_1-013-05:F;Neumann-1987;Anna Crescentia (Constantia) Neumann, * 5.2.1872 Hünfeld, ⚭ 1893 Thomas Michalak (Michalak-180), WikiTree-Profil verweist auf HOR_KB008_1-013-05
+H:HOR_KB008_1-020-01:F;Neumann-2266;Elisabeth Neumann, * 10.1.1879 Hünfeld, Tochter von Melchior Neumann (Neumann-2265) und Constantia Kalb (Kalb-280), ⚭ 1903 Johannes Vinken
+A:AHS_KB019-015-03:BV;Michalak-179;Mathias/Matthias Michalak, Vater von Ignatz (Michalak-176) und Thomas Michalak (Michalak-180), WikiTree-Profil verweist auf HOR_KB008_1-013-05 und HOR_KB008_1-015-02
+H:HOR_KB008_1-013-05:B;Michalak-180;Thomas Michalak, * 17.12.1869 Kawitsch, ⚭ 1893 Anna Crescentia Neumann (Neumann-1987), WikiTree-Profil verweist auf HOR_KB008_1-013-05
+T:HOR_KB007-056-02:K;Michalak-185;Thomas Michalek/Michalak, * 17.11.1892, ~ 20.11.1892 Horneburg, Sohn von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-059-03:K;Michalak-181;Franz Michalak, * 29.7.1894, ~ 2.8.1894 Horneburg, † 4.5.1916, Sohn von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-063-11:K;Michalak-182;Bernardina Michalak, * 28.12.1896, ~ 31.12.1896 Horneburg, † 17.3.1917, Tochter von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-067-07:K;Michalak-183;Antonia Michalak, * 17.5.1899, ~ 21.5.1899 Horneburg, Tochter von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-071-07:K;Michalak-184;Hugo Michalak, * 12.1.1901, ~ 17.1.1901 Horneburg, Sohn von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-075-06:K;Michalak-333;Maria Henrika Michalak, * 31.5.1902, ~ 3.6.1902 Horneburg, † 6.12.1902, Tochter von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+H:HOR_KB008_1-015-02:B;Michalak-176;Ignatz Michalak, * 29.7.1868, ⚭ 1895 Elisabeth Antonia Drüing (Drüing-1), WikiTree-Profil verweist auf HOR_KB008_1-015-02
+H:HOR_KB008_1-015-02:F;Drüing-1;Elisabeth Antonia Drüing, * 3.8.1872 Ahsen, ⚭ 1895 Ignatz Michalak (Michalak-176), WikiTree-Profil verweist auf HOR_KB008_1-015-02
+T:HOR_KB007-063-02:K;Michalak-178;Johann Heinrich Michalak, * 4.9.1896, ~ 7.9.1896 Horneburg, Sohn von Ignatz Michalak (Michalak-176), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-067-12:K;Michalak-177;Thomas Michalak, * 21.7.1899, ~ 24.7.1899 Horneburg, † 18.9.1900, Sohn von Ignatz Michalak (Michalak-176), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-073-09:K;Michalak-175;Antonia Michalak, * 22.12.1901, ~ 26.12.1901 Horneburg, Tochter von Ignatz Michalak (Michalak-176), WikiTree-Profil (Startpunkt von Jörg 12/2026)
+T:HOR_KB007-081-03:K;Michalak-334;Maria Johanna Michalak, * 2.1.1904, ~ 6.1.1904 Horneburg, Tochter von Ignatz Michalak (Michalak-176), WikiTree-Profil mit gleichen Daten
+
