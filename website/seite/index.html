@@ -158,12 +158,12 @@ window.ofbZeige = () => {
     <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg">—</div>
   </section>
 <style>
-.ofb-netz { display: grid; gap: var(--cds-gap-md); min-height: 520px; }
+.ofb-netz { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-md); min-height: 520px; }
 .ofb-netz h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
 .ofb-netz .n-block { display: grid; gap: var(--cds-gap-sm); }
 .ofb-netz .n-ctrl { display: flex; flex-wrap: wrap; align-items: end; gap: var(--cds-gap-md); }
 .ofb-netz label { display: grid; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.ofb-netz input { font: inherit; color: var(--color-fg); background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 6px 8px; min-width: 16em; }
+.ofb-netz input { font: inherit; color: var(--color-fg); background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 6px 8px; width: min(27em, 100%); }
 .ofb-netz .n-btn { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 5px 10px; cursor: pointer; text-align: start; }
 .ofb-netz .n-btn:hover { border-color: var(--color-fg-muted); }
 .ofb-netz .n-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
@@ -186,6 +186,26 @@ window.ofbZeige = () => {
 .ofb-netz .n-pfad li[aria-current] { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
 .ofb-netz .n-link { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
 .ofb-netz .n-btn:disabled { opacity: .45; cursor: default; }
+.ofb-netz .n-ansicht { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-width: 0; }
+.ofb-netz .n-bild { position: relative; }
+.ofb-netz .n-vollbild { position: absolute; inset: .5rem .5rem auto auto; font-size: 1.15rem; line-height: 1; min-width: 36px; min-height: 36px; text-align: center; padding: 4px; }
+.ofb-netz .n-ansicht:fullscreen, .ofb-netz .n-ansicht.n-bildschirm {
+  padding: clamp(.5rem, 2vw, 1.25rem); background: var(--color-bg); color: var(--color-fg); overflow: auto;
+}
+.ofb-netz .n-bildschirm { position: fixed; inset: 0; z-index: 10000; }
+body:has(.n-bildschirm) { overflow: hidden; }
+.ofb-netz .n-ansicht:fullscreen .n-bild, .ofb-netz .n-bildschirm .n-bild { flex: 1 0 220px; }
+.ofb-netz .n-ansicht:fullscreen canvas, .ofb-netz .n-bildschirm canvas { height: 100%; touch-action: none; }
+.ofb-netz .n-verbindung summary { font-size: var(--cds-font-size-caption); cursor: pointer; }
+.ofb-netz .n-verbindung form { margin-block: .5rem; }
+.ofb-netz .n-verbindung p { margin: .5rem 0 0; }
+.ofb-netz .n-kette {
+  display: grid; justify-items: start; gap: 4px; margin: .5rem 0 0; padding: .25rem;
+  list-style: none; max-height: min(16rem, 32vh); overflow: auto; overscroll-behavior: contain;
+}
+.ofb-netz .n-kette li { min-width: 0; max-width: 100%; }
+.ofb-netz .n-kette button { overflow-wrap: anywhere; }
+.ofb-netz .n-beziehung { display: block; margin: 0 0 4px .7rem; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
 </style>
 <script>
 (() => {
@@ -200,6 +220,7 @@ window.ofbZeige = () => {
   const MARKUP = `
     <p class="ofb-note" data-n="bilanz"></p>
     <div class="n-block"><h3>Personen nach Netzgröße</h3><div data-n="anteile"></div></div>
+    <div class="n-ansicht" data-n="ansicht">
     <div class="n-ctrl">
       <label class="n-wahl">Gruppe
         <select class="dash-select n-gruppe" data-n="gruppe"></select>
@@ -213,6 +234,22 @@ window.ofbZeige = () => {
       </form>
     </div>
     <p class="n-fehler" data-n="fehler" role="alert" hidden></p>
+    <details class="n-verbindung" data-n="verbindung">
+      <summary>Kürzeste Verbindung finden</summary>
+      <form class="n-ctrl" data-n="verbindung-suche">
+        <label>Erste Person
+          <input data-n="person1" list="ofb-netz-person1" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
+          <datalist id="ofb-netz-person1"></datalist>
+        </label>
+        <label>Zweite Person
+          <input data-n="person2" list="ofb-netz-person2" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
+          <datalist id="ofb-netz-person2"></datalist>
+        </label>
+        <button class="n-btn" type="submit">Verbindung zeigen</button>
+      </form>
+      <p data-n="verbindung-status" role="status" hidden></p>
+      <ol class="n-kette" role="list" aria-label="Kürzeste Verbindung" data-n="kette" hidden></ol>
+    </details>
     <nav class="n-pfad" aria-label="Ansicht im Familiennetz">
       <button class="n-btn" type="button" data-n="zurueck">← Zurück</button>
       <ol data-n="pfad"></ol>
@@ -223,7 +260,10 @@ window.ofbZeige = () => {
       <span data-n="auswaertig-legende" hidden><span class="n-mark n-person n-aus" aria-hidden="true"></span>auswärtig (gestrichelt, nur Verbindung, nicht mitgezählt)</span>
       <span data-n="legende"></span>
     </div>
-    <canvas role="img" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder"></canvas>
+    <div class="n-bild">
+      <canvas role="img" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder"></canvas>
+      <button class="n-btn n-vollbild" type="button" data-n="vollbild" aria-label="Vollbild öffnen" title="Vollbild öffnen">⛶</button>
+    </div>
     <div class="n-row">
       <button class="n-btn" type="button" data-zoom="1.5" aria-label="Vergrößern">+</button>
       <button class="n-btn" type="button" data-zoom="0.66666667" aria-label="Verkleinern">−</button>
@@ -233,6 +273,7 @@ window.ofbZeige = () => {
     </div>
     <p data-n="auswahl" aria-live="polite" style="margin:0"></p>
     <ul class="n-umfeld" data-n="umfeld" aria-label="Direkte Verbindungen" hidden></ul>
+    </div>
     <div class="n-block"><h3>Familien mit den meisten direkten Verbindungen</h3>
       <p class="ofb-note">Zahl weiterer Familien, mit denen jeweils mindestens eine Person geteilt wird (meist Kinder, die selbst eine Familie gründen). Bei gleicher Zahl entscheidet die Reihenfolge der Familien-IDs.</p>
       <ol class="n-liste" data-n="ranking"></ol></div>`;
@@ -250,7 +291,6 @@ window.ofbZeige = () => {
     const ctx = canvas.getContext('2d');
     const auswahlListe = feld('gruppe');
     const eingabe = feld('eingabe');
-    const datalist = root.querySelector('datalist');
     const format = (n) => n.toLocaleString('de-DE');
     const nachbarn = knoten.map(() => []);
     const kinder = new Set();
@@ -262,7 +302,17 @@ window.ofbZeige = () => {
     const familienzahl = teile.reduce((s, t) => s + t[1], 0);
     const personenzahl = teile.reduce((s, t) => s + t[0], 0);
     const nameMitId = (i) => knoten[i][1] + ' · ' + knoten[i][0] + (aus(i) ? ' · auswärtig, nur Verbindung' : '');
-    const suchtext = knoten.map((_, i) => nameMitId(i).toLocaleLowerCase('de-DE'));
+    const datumText = (d) => d.replace(/^(\d{4})-(\d{2})-(\d{2})/, '$3.$2.$1').replace(/^(\d{4})-(\d{2})/, '$2.$1');
+    const vorschlaege = knoten.map(([id, name, , , familie], i) => {
+      if (familie) return nameMitId(i);
+      const [geburt, taufe, tod] = daten.lebensdaten?.[id] || [];
+      const anfang = geburt ? '* ' + datumText(geburt) : taufe ? 'Taufe ' + datumText(taufe) : '* ?';
+      return name + ' · ' + anfang + ' · † ' + (tod ? datumText(tod) : '?') + ' · ' + id +
+        (aus(i) ? ' · auswärtig, nur Verbindung' : '');
+    });
+    const klein = (text) => text.toLocaleLowerCase('de-DE');
+    const suchtext = vorschlaege.map(klein);
+    const alteSuchtexte = knoten.map((_, i) => klein(nameMitId(i)));
     const nachId = new Map(knoten.map((k, i) => [k[0], i]));
     const alle = knoten.map((_, i) => i);
     const gruppeNachId = new Map(gruppen.map((g) => [g.id, g]));
@@ -347,14 +397,18 @@ window.ofbZeige = () => {
     const teilFarbe = (nr) => palette.teil[(farbNr.get(nr) ?? nr - 1) % palette.teil.length];
     const koordinaten = (i) => zustand.position?.get(i) ?? [knoten[i][2], knoten[i][3]];
     const massstab = () => grundmassstab * zustand.zoom;
-    function einpassen() {
+    function einpassen(lageBehalten = false) {
       const ziel = zustand.hervor && zustand.hervor.size ? [...zustand.hervor] : zustand.sichtbar;
       let l = Infinity, r = -Infinity, o = Infinity, u = -Infinity;
       for (const i of ziel) { const [x, y] = koordinaten(i); l = Math.min(l, x); r = Math.max(r, x); o = Math.min(o, y); u = Math.max(u, y); }
       mitteX = (l + r) / 2; mitteY = (o + u) / 2;
+      const alterMassstab = grundmassstab;
       grundmassstab = Math.min((breite - 46) / Math.max(r - l, 10), (hoehe - 62) / Math.max(u - o, 10));
       if (zustand.ansicht.art === 'gruppe') grundmassstab = Math.min(grundmassstab, 14);
-      Object.assign(zustand, {zoom: 1, x: 0, y: 0});
+      if (lageBehalten) {
+        zustand.x *= grundmassstab / alterMassstab;
+        zustand.y *= grundmassstab / alterMassstab;
+      } else Object.assign(zustand, {zoom: 1, x: 0, y: 0});
       zeichnen();
     }
     function bild(x, y) {
@@ -590,7 +644,7 @@ window.ofbZeige = () => {
       feld('auswahl').textContent = '';
       if (a === 'person') {
         const i = v.person;
-        eingabe.value = nameMitId(i);
+        eingabe.value = vorschlaege[i];
         feld('auswahl').textContent = nameMitId(i) + (knoten[i][4] ? ' · ' + format(knoten[i][7]) + ' verbundene Familien' : '') +
           (liste.hidden ? ' · keine direkte Verbindung im OFB' : '');
         for (const j of [...new Set(nachbarn[i])]) {
@@ -627,23 +681,179 @@ window.ofbZeige = () => {
     window.addEventListener('popstate', beiZurueck);
 
     // ---- Suche
-    const treffer = () => { const s = eingabe.value.trim().toLocaleLowerCase('de-DE'); return s ? alle.filter(i => suchtext[i].includes(s)) : []; };
-    eingabe.addEventListener('input', () => {
-      feld('fehler').hidden = true;
-      datalist.replaceChildren(...treffer().slice(0, 30).map(i => { const o = document.createElement('option'); o.value = nameMitId(i); return o; }));
-    });
+    const personen = alle.filter(i => !knoten[i][4]);
+    function personensuche(input, kandidaten, beiEingabe) {
+      const treffer = (s) => s ? kandidaten.filter(i => suchtext[i].includes(s) || alteSuchtexte[i].includes(s)) : [];
+      input.addEventListener('input', () => {
+        beiEingabe();
+        input.list.replaceChildren(...treffer(klein(input.value.trim())).slice(0, 30)
+          .map(i => option(vorschlaege[i], '')));
+      });
+      return () => {
+        const s = klein(input.value.trim());
+        const passend = treffer(s);
+        const genau = passend.find(i => suchtext[i] === s || alteSuchtexte[i] === s || klein(knoten[i][0]) === s);
+        return {id: genau ?? (passend.length === 1 ? passend[0] : undefined), anzahl: passend.length};
+      };
+    }
+    const findeUmfeld = personensuche(eingabe, alle, () => { feld('fehler').hidden = true; });
+    const suchfehler = (anzahl) => anzahl
+      ? format(anzahl) + ' Treffer. Bitte einen Vorschlag oder die GEDCOM-ID auswählen.'
+      : 'Kein Treffer für diese Eingabe.';
     feld('suche').addEventListener('submit', (ev) => {
       ev.preventDefault();
-      const s = eingabe.value.trim().toLocaleLowerCase('de-DE');
-      const passend = treffer();
-      const genau = passend.find(i => suchtext[i] === s || knoten[i][0].toLowerCase() === s);
-      if (genau !== undefined || passend.length === 1) gehe({art: 'person', person: genau ?? passend[0]});
-      else {
+      const {id, anzahl} = findeUmfeld();
+      if (id !== undefined) {
+        feld('fehler').hidden = true;
+        gehe({art: 'person', person: id});
+      } else {
         const fe = feld('fehler');
-        fe.textContent = passend.length ? format(passend.length) + ' Treffer. Bitte einen Vorschlag oder die GEDCOM-ID auswählen.' : 'Kein Treffer für diese Eingabe.';
+        fe.textContent = suchfehler(anzahl);
         fe.hidden = false;
       }
     });
+
+    // Jede direkte Beziehung zwischen zwei Personen zählt als ein Schritt.
+    function beziehungenAufbauen() {
+      const netz = knoten.map(() => new Map());
+      const kinderJeElternteil = new Map();
+      function verbinden(a, b, hin, zurueck = hin) {
+        if (a === b || netz[a].has(b)) return;
+        netz[a].set(b, hin);
+        netz[b].set(a, zurueck);
+      }
+      function paare(personen, art) {
+        personen.forEach((a, i) => personen.slice(i + 1).forEach(b => verbinden(a, b, art)));
+      }
+      for (const f of alle.filter(i => knoten[i][4])) {
+        const mitglieder = [...new Set(nachbarn[f])];
+        const eltern = mitglieder.filter(i => !kinder.has(f + '/' + i));
+        const kinderDerFamilie = mitglieder.filter(i => kinder.has(f + '/' + i));
+        paare(eltern, 'Partner/-in');
+        for (const e of eltern) {
+          if (!kinderJeElternteil.has(e)) kinderJeElternteil.set(e, new Set());
+          for (const k of kinderDerFamilie) {
+            verbinden(e, k, 'Kind', 'Elternteil');
+            kinderJeElternteil.get(e).add(k);
+          }
+        }
+        paare(kinderDerFamilie, 'Geschwister');
+      }
+      // Ein gemeinsamer Elternteil verbindet auch Kinder aus verschiedenen Familien.
+      for (const kinder of kinderJeElternteil.values()) paare([...kinder], 'Geschwister');
+      return netz;
+    }
+    let beziehungen;
+    function kuerzesteVerbindung(von, bis) {
+      if (knoten[von][5] !== knoten[bis][5]) return [];
+      beziehungen ??= beziehungenAufbauen();
+      const vorgaenger = new Map([[von, null]]);
+      const warteschlange = [von];
+      for (const i of warteschlange) {
+        if (i === bis) {
+          const weg = [];
+          for (let j = bis; j !== null; j = vorgaenger.get(j)) weg.push(j);
+          return weg.reverse();
+        }
+        for (const j of beziehungen[i].keys()) {
+          if (vorgaenger.has(j)) continue;
+          vorgaenger.set(j, i);
+          warteschlange.push(j);
+        }
+      }
+      return [];
+    }
+    const kette = feld('kette');
+    const verbindungStatus = feld('verbindung-status');
+    function verbindungLeeren() {
+      kette.replaceChildren();
+      kette.hidden = true;
+      verbindungStatus.hidden = true;
+    }
+    const endpunkte = ['person1', 'person2'].map(n => {
+      const input = feld(n);
+      return {input, finden: personensuche(input, personen, verbindungLeeren)};
+    });
+    feld('verbindung-suche').addEventListener('submit', ev => {
+      ev.preventDefault();
+      verbindungLeeren();
+      const treffer = endpunkte.map(({finden}) => finden());
+      const fehlt = treffer.findIndex(({id}) => id === undefined);
+      verbindungStatus.hidden = false;
+      if (fehlt !== -1) {
+        verbindungStatus.textContent = (fehlt === 0 ? 'Erste Person. ' : 'Zweite Person. ') + suchfehler(treffer[fehlt].anzahl);
+        endpunkte[fehlt].input.focus();
+        return;
+      }
+      const [von, bis] = treffer.map(({id}) => id);
+      endpunkte.forEach(({input}, i) => { input.value = vorschlaege[treffer[i].id]; });
+      if (von === bis) {
+        verbindungStatus.textContent = 'Bitte zwei verschiedene Personen auswählen.';
+        return;
+      }
+      const weg = kuerzesteVerbindung(von, bis);
+      if (!weg.length) {
+        verbindungStatus.textContent = 'Zwischen diesen Personen gibt es im OFB keine Verbindung.';
+        return;
+      }
+      const schritte = weg.length - 1;
+      verbindungStatus.textContent = 'Kürzeste Verbindung · ' + format(schritte) + (schritte === 1 ? ' Schritt' : ' Schritte');
+      weg.forEach((i, nr) => {
+        const li = document.createElement('li');
+        if (nr) {
+          const art = document.createElement('span');
+          art.className = 'n-beziehung';
+          art.textContent = '↓ ' + beziehungen[weg[nr - 1]].get(i);
+          li.append(art);
+        }
+        const b = document.createElement('button');
+        b.className = 'n-btn';
+        b.type = 'button';
+        b.textContent = vorschlaege[i];
+        b.addEventListener('click', () => gehe({art: 'person', person: i}));
+        li.append(b);
+        kette.append(li);
+      });
+      kette.hidden = false;
+    });
+
+    // ---- Vollbild
+    const ansicht = feld('ansicht');
+    const vollbild = feld('vollbild');
+    const aktualisiereVollbild = () => {
+      const offen = document.fullscreenElement === ansicht || ansicht.classList.contains('n-bildschirm');
+      const text = offen ? 'Vollbild schließen' : 'Vollbild öffnen';
+      vollbild.setAttribute('aria-label', text);
+      vollbild.title = text;
+      vollbild.textContent = offen ? '×' : '⛶';
+    };
+    const schliesseBildschirm = () => {
+      ansicht.classList.remove('n-bildschirm');
+      aktualisiereVollbild();
+    };
+    vollbild.addEventListener('click', async () => {
+      if (document.fullscreenElement === ansicht) {
+        await document.exitFullscreen();
+      } else if (ansicht.classList.contains('n-bildschirm')) {
+        schliesseBildschirm();
+      } else {
+        try {
+          await ansicht.requestFullscreen();
+        } catch {
+          ansicht.classList.add('n-bildschirm');
+          aktualisiereVollbild();
+          vollbild.scrollIntoView({block: 'nearest'});
+        }
+      }
+    });
+    const beiEscape = ev => {
+      if (ev.key === 'Escape' && ansicht.classList.contains('n-bildschirm') && !ev.defaultPrevented) {
+        schliesseBildschirm();
+        vollbild.focus();
+      }
+    };
+    document.addEventListener('fullscreenchange', aktualisiereVollbild);
+    document.addEventListener('keydown', beiEscape);
 
     // ---- Zoomen und Verschieben (Maus, Strg/⌘ + Rad, zwei Finger)
     function zoomen(faktor, x = breite / 2, y = hoehe / 2) {
@@ -653,7 +863,7 @@ window.ofbZeige = () => {
       zustand.zoom = zoom; zeichnen();
     }
     root.querySelectorAll('[data-zoom]').forEach(b => b.addEventListener('click', () => zoomen(Number(b.dataset.zoom))));
-    feld('einpassen').addEventListener('click', einpassen);
+    feld('einpassen').addEventListener('click', () => einpassen());
     canvas.addEventListener('wheel', (ev) => {
       if (!ev.ctrlKey && !ev.metaKey) return;
       ev.preventDefault(); zoomen(Math.exp(-ev.deltaY * 0.006), ev.offsetX, ev.offsetY);
@@ -731,7 +941,7 @@ window.ofbZeige = () => {
         anwenden(ausLink || {art: 'gruppe', gruppe: 'g1'});
         bereit = true;
         if (ausLink) root.closest('section')?.scrollIntoView({block: 'start'});
-      } else if (breite) einpassen();
+      } else if (breite) einpassen(true);
     });
     ro.observe(canvas);
     const mo = new MutationObserver(aktualisiereFarben);
@@ -739,7 +949,13 @@ window.ofbZeige = () => {
     const mq = matchMedia('(prefers-color-scheme: dark)');
     mq.addEventListener('change', aktualisiereFarben);
     aktualisiereFarben();
-    return () => { ro.disconnect(); mo.disconnect(); mq.removeEventListener('change', aktualisiereFarben); window.removeEventListener('popstate', beiZurueck); };
+    return () => {
+      ro.disconnect(); mo.disconnect(); mq.removeEventListener('change', aktualisiereFarben);
+      window.removeEventListener('popstate', beiZurueck);
+      document.removeEventListener('fullscreenchange', aktualisiereVollbild);
+      document.removeEventListener('keydown', beiEscape);
+      if (document.fullscreenElement === ansicht) document.exitFullscreen().catch(() => {});
+    };
   }
 
   dash.draw('netz', {

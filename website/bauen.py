@@ -821,7 +821,33 @@ def familiennetz(ziel, namen):
         daten = json.loads((Path(tmp) / "horneburg-familiennetz.json").read_text(encoding="utf-8"))
     daten["gruppen"] = netz_gruppen(daten["knoten"], namen)
     daten["kurz"] = netz_kurznamen(daten["knoten"])
+    daten["lebensdaten"] = netz_lebensdaten()
     (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def netz_lebensdaten():
+    """Belegte Geburt, ersatzweise gekennzeichnete Taufe, und Tod je Personen-ID."""
+    taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
+    sterbefaelle = {s["ID"]: s for datei in ("sterbefaelle.csv", "standesamt_sterbefaelle.csv")
+                   for s in lies(HOR / datei)}
+    daten = {}
+    for p in lies(HOR / "ofb_personen.csv"):
+        geburt, art = geburt_der_person(p, taufen)
+        if art is None:
+            geburt = geburt_in_angabe(taufen.get(p["Taufe_ID"], {}).get("Bemerkung"))
+        elif art == "Taufe":
+            geburt = None
+        if not geburt:
+            tod = datum(p["Tod"])
+            for eintrag in p["Tod_ID"].split(","):
+                s = sterbefaelle.get(eintrag.strip(), {})
+                g = geburt_in_angabe(s.get("Geburtsdatum_Geburtsort")) or geburt_in_angabe(s.get("Alter"))
+                if g and (tod is None or g <= tod):
+                    geburt = g
+                    break
+        if geburt or p["Taufe"] or p["Tod"]:
+            daten[p["PID"]] = [geburt.isoformat() if geburt else "", p["Taufe"], p["Tod"]]
+    return daten
 
 
 def netz_kurznamen(knoten):
