@@ -158,7 +158,8 @@ window.ofbZeige = () => {
     <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg">—</div>
   </section>
 <style>
-.ofb-netz { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-md); min-height: 520px; }
+.ofb-netz { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-md); min-height: 520px; --netz-merkfarbe: #a54812; }
+@media (prefers-color-scheme: dark) { .ofb-netz { --netz-merkfarbe: #f0a36d; } }
 .ofb-netz h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
 .ofb-netz .n-block { display: grid; gap: var(--cds-gap-sm); }
 .ofb-netz .n-ctrl { display: flex; flex-wrap: wrap; align-items: end; gap: var(--cds-gap-md); }
@@ -172,6 +173,17 @@ window.ofbZeige = () => {
 .ofb-netz .n-person { border-radius: 50%; }
 .ofb-netz .n-familie { transform: rotate(45deg); }
 .ofb-netz .n-aus { background-color: transparent; border: 1px dashed var(--color-fg); box-sizing: border-box; }
+.ofb-netz .n-mark.n-gemerkt { width: .9em; height: .9em; background: transparent; border: 2px solid var(--netz-merkfarbe); }
+.ofb-netz .n-merkliste { display: grid; gap: var(--cds-gap-sm); }
+.ofb-netz .n-merkliste ul {
+  display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); margin: 0; padding: 2px;
+  list-style: none; max-height: 8rem; overflow: auto;
+}
+.ofb-netz .n-merkliste li { display: flex; min-width: 0; max-width: 100%; }
+.ofb-netz .n-merkliste li button:first-child { min-width: 0; overflow-wrap: anywhere; border-radius: var(--cds-radius) 0 0 var(--cds-radius); }
+.ofb-netz .n-merkliste li button + button { border-inline-start: 0; border-radius: 0 var(--cds-radius) var(--cds-radius) 0; }
+.ofb-netz .n-merkliste .n-merkname { border-inline-start: 3px solid var(--netz-merkfarbe); }
+.ofb-netz .n-merkstatus { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .ofb-netz .n-liste { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
 .ofb-netz .n-liste li, .ofb-netz .n-anteil { display: grid; grid-template-columns: minmax(0, 1fr) minmax(3rem, 30%) 4rem; gap: var(--cds-gap-sm); align-items: center; font-size: var(--cds-font-size-caption); }
 .ofb-netz .n-balken { height: 10px; border-radius: 2px; width: var(--anteil); }
@@ -236,9 +248,18 @@ body:has(.n-bildschirm) { overflow: hidden; }
           <datalist id="ofb-netz-treffer"></datalist>
         </label>
         <button class="n-btn" type="submit">Umfeld zeigen</button>
+        <button class="n-btn" type="button" data-n="merken">Person merken</button>
       </form>
     </div>
     <p class="n-fehler" data-n="fehler" role="alert" hidden></p>
+    <div class="n-merkliste" data-n="merkliste" hidden>
+      <div class="n-row">
+        <h3>Gemerkte Personen</h3>
+        <button class="n-btn" type="button" data-n="gemerkte-zeigen">Alle im Netz zeigen</button>
+      </div>
+      <ul aria-label="Gemerkte Personen" data-n="gemerkte-personen"></ul>
+    </div>
+    <span class="n-merkstatus" data-n="merkstatus" role="status"></span>
     <details class="n-verbindung" data-n="verbindung">
       <summary>Verbindung zwischen zwei Personen finden</summary>
       <form class="n-ctrl" data-n="verbindung-suche">
@@ -269,6 +290,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
     <div class="n-row">
       <span><span class="n-mark n-person" aria-hidden="true"></span>Person</span>
       <span><span class="n-mark n-familie" aria-hidden="true"></span>Familie</span>
+      <span data-n="merklegende" hidden><span class="n-mark n-person n-gemerkt" aria-hidden="true"></span>Gemerkte Person</span>
       <span data-n="auswaertig-legende" hidden><span class="n-mark n-person n-aus" aria-hidden="true"></span>auswärtig (gestrichelt, nur Verbindung, nicht mitgezählt)</span>
       <span data-n="legende"></span>
     </div>
@@ -360,7 +382,8 @@ body:has(.n-bildschirm) { overflow: hidden; }
     }));
 
     const zustand = {ansicht: {art: 'gruppe', gruppe: 'g1'}, auswahl: null, sichtbar: komponenten.get(1) || alle, hervor: null, verbindung: null,
-      kanten, position: null, zoom: 1, x: 0, y: 0, etiketten: []};
+      kanten, position: null, zoom: 1, x: 0, y: 0, etiketten: [], merklisteImBlick: false};
+    const gemerkt = new Set();
     let breite = 0, hoehe = 0, grundmassstab = 1, mitteX = 0, mitteY = 0, start = null, palette = {}, bereit = false, eigeneSchritte = 0;
     const farbtest = document.createElement('span');
     farbtest.hidden = true;
@@ -408,7 +431,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
     function farbe(wert) { farbtest.style.color = wert; return getComputedStyle(farbtest).color; }
     function aktualisiereFarben() {
       palette = {schrift: farbe('var(--color-fg)'), hintergrund: farbe('var(--color-bg)'),
-        neutral: farbe('var(--color-fg-muted)'), serie: farbe(serie(0)), teil: TEILFARBEN.map(farbe)};
+        neutral: farbe('var(--color-fg-muted)'), serie: farbe(serie(0)), merkfarbe: farbe('var(--netz-merkfarbe)'), teil: TEILFARBEN.map(farbe)};
       zeichnen();
     }
     const teilFarbe = (nr) => palette.teil[(farbNr.get(nr) ?? nr - 1) % palette.teil.length];
@@ -419,7 +442,9 @@ body:has(.n-bildschirm) { overflow: hidden; }
     function einpassen(lageBehalten = false, animieren = false) {
       zoomStoppen();
       const verbindung = zustand.verbindung;
-      const ziel = verbindung?.knoten ?? (zustand.hervor?.size ? zustand.hervor : zustand.sichtbar);
+      const fokus = verbindung || zustand.merklisteImBlick;
+      const ziel = zustand.merklisteImBlick ? gemerkt
+        : verbindung?.knoten ?? (zustand.hervor?.size ? zustand.hervor : zustand.sichtbar);
       let l = Infinity, r = -Infinity, o = Infinity, u = -Infinity;
       for (const i of ziel) { const [x, y] = koordinaten(i); l = Math.min(l, x); r = Math.max(r, x); o = Math.min(o, y); u = Math.max(u, y); }
       const alterMassstab = grundmassstab;
@@ -427,8 +452,8 @@ body:has(.n-bildschirm) { overflow: hidden; }
       const vorherX = mitteX - zustand.x / faktor, vorherY = mitteY - zustand.y / faktor;
       const zielX = (l + r) / 2, zielY = (o + u) / 2;
       const zielMassstab = Math.min(
-        Math.max(1, breite - (verbindung ? 110 : 46)) / Math.max(r - l, 10),
-        Math.max(1, hoehe - (verbindung ? 96 : 62)) / Math.max(u - o, 10),
+        Math.max(1, breite - (fokus ? 110 : 46)) / Math.max(r - l, 10),
+        Math.max(1, hoehe - (fokus ? 96 : 62)) / Math.max(u - o, 10),
         zustand.ansicht.art === 'gruppe' && !verbindung ? 14 : Infinity);
       mitteX = zielX; mitteY = zielY; grundmassstab = zielMassstab;
       if (lageBehalten) {
@@ -514,12 +539,15 @@ body:has(.n-bildschirm) { overflow: hidden; }
       const verbindung = zustand.verbindung;
       const kandidaten = [];
       for (const [i, [x, y]] of punkte) {
-        if (x < 0 || y < 0 || x > breite || y > hoehe || (hervor && !hervor.has(i))) continue;
+        const markiert = gemerkt.has(i);
+        if (x < 0 || y < 0 || x > breite || y > hoehe || (!markiert && hervor && !hervor.has(i))) continue;
         const familie = knoten[i][4];
         let stufe;
-        if (verbindung) {
+        if (markiert) {
+          stufe = -1;
+        } else if (verbindung) {
           if (familie || !verbindung.knoten.has(i)) continue;
-          stufe = verbindung.enden.has(i) ? 0 : 1;
+          stufe = verbindung.enden.has(i) ? -2 : 1;
         } else if (detail) {
           const direkt = i === zustand.auswahl ? 0 : nachbarn[zustand.auswahl].includes(i) ? 1 : 2;
           if (direkt === 2 && zustand.zoom < 1.6) continue;
@@ -533,14 +561,16 @@ body:has(.n-bildschirm) { overflow: hidden; }
       kandidaten.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]);
       for (const [stufe, , i, x, y] of kandidaten.slice(0, 600)) {
         const familie = knoten[i][4], sel = i === zustand.auswahl;
+        const markiert = gemerkt.has(i);
         // Familien stehen immer mit den Familiennamen da, die vollen Namen tragen die Partner selbst
-        const voll = verbindung || sel || (!familie && (detail ? stufe < 2 : f >= VOLLE_NAMEN));
+        const voll = markiert || verbindung || sel || (!familie && (detail ? stufe < 2 : f >= VOLLE_NAMEN));
         const text = kuerzen(voll || !kurz[i] ? knoten[i][1] : kurz[i], 40);
-        const schrift = (sel ? '600 13px ' : familie ? '500 11px ' : '11px ') + schriftart;
-        const farbe = familie || sel || verbindung ? palette.schrift : palette.neutral;
+        const schrift = (sel || markiert ? '600 13px ' : familie ? '500 11px ' : '11px ') + schriftart;
+        const farbe = markiert ? palette.merkfarbe : familie || sel || verbindung ? palette.schrift : palette.neutral;
         const klickZiel = sel ? null : {art: 'person', person: i};
-        const passt = etikett(text, x, familie ? y + 13 : y - (verbindung ? 16 : 11), schrift, farbe, 1, klickZiel, false);
-        if (verbindung && !passt) etikett(text, x, y + 16, schrift, farbe, 1, klickZiel, false);
+        const abstand = markiert ? 19 : verbindung ? 16 : 11;
+        const passt = etikett(text, x, familie ? y + 13 : y - abstand, schrift, farbe, 1, klickZiel, false);
+        if ((markiert || verbindung) && !passt) etikett(text, x, y + abstand, schrift, farbe, 1, klickZiel, false);
       }
     }
     function stufeZeigen() {
@@ -623,11 +653,21 @@ body:has(.n-bildschirm) { overflow: hidden; }
         } else ctx.fill();
       }
       ctx.globalAlpha = 1;
+      ctx.strokeStyle = palette.merkfarbe;
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      for (const i of gemerkt) {
+        const punkt = punkte.get(i);
+        if (!punkt) continue;
+        const [x, y] = punkt;
+        ctx.moveTo(x + 11, y); ctx.arc(x, y, 11, 0, Math.PI * 2);
+      }
+      ctx.stroke();
       const schriftart = getComputedStyle(root).fontFamily;
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = 4;
       belegt = [];
       zustand.etiketten = [];
-      if (!detail && !verbindung) gruppenEtiketten(schriftart);
+      if (!detail && !verbindung && !zustand.merklisteImBlick) gruppenEtiketten(schriftart);
       knotenEtiketten(punkte, schriftart);
       stufeZeigen();
     }
@@ -691,6 +731,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
     }
     function anwenden(v) {
       hervorhebungBeenden();
+      zustand.merklisteImBlick = false;
       zustand.ansicht = v;
       const a = v.art;
       zustand.auswahl = a === 'person' ? v.person : null;
@@ -739,7 +780,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
       einpassen();
     }
     function gehe(v, push = true) {
-      if (ansichtText(v) === ansichtText(zustand.ansicht) && bereit && !zustand.verbindung) return;
+      if (ansichtText(v) === ansichtText(zustand.ansicht) && bereit && !zustand.verbindung && !zustand.merklisteImBlick) return;
       anwenden(v);
       adresseSchreiben(push);
     }
@@ -788,6 +829,87 @@ body:has(.n-bildschirm) { overflow: hidden; }
         const fe = feld('fehler');
         fe.textContent = suchfehler(anzahl);
         fe.hidden = false;
+      }
+    });
+
+    // ---- Merkliste
+    const merken = feld('merken');
+    const gemerkteListe = feld('gemerkte-personen');
+    const merkstatus = feld('merkstatus');
+    function gemerktePersonZeigen(i) {
+      if (zustand.auswahl === i) einpassen();
+      else gehe({art: 'person', person: i});
+    }
+    function merkeInListe(i) {
+      feld('merkliste').hidden = false;
+      feld('merklegende').hidden = false;
+      const li = document.createElement('li');
+      const zeigen = document.createElement('button');
+      zeigen.type = 'button';
+      zeigen.className = 'n-btn n-merkname';
+      zeigen.textContent = vorschlaege[i];
+      zeigen.addEventListener('click', () => {
+        gemerktePersonZeigen(i);
+        canvas.scrollIntoView({block: 'nearest'});
+      });
+      const entfernen = document.createElement('button');
+      entfernen.type = 'button';
+      entfernen.className = 'n-btn';
+      entfernen.textContent = '×';
+      entfernen.setAttribute('aria-label', vorschlaege[i] + ' aus der Merkliste entfernen');
+      entfernen.addEventListener('click', () => {
+        const nachbar = li.nextElementSibling || li.previousElementSibling;
+        const ziel = nachbar?.lastElementChild;
+        gemerkt.delete(i);
+        feld('merkliste').hidden = !gemerkt.size;
+        feld('merklegende').hidden = !gemerkt.size;
+        li.remove();
+        (ziel ?? merken).focus();
+        merkstatus.textContent = knoten[i][1] + ' aus der Merkliste entfernt.';
+        if (zustand.merklisteImBlick) {
+          zustand.merklisteImBlick = gemerkt.size > 0;
+          einpassen();
+        } else zeichnen();
+      });
+      li.append(zeigen, entfernen);
+      gemerkteListe.append(li);
+    }
+    function alleGemerktenZeigen() {
+      const gruppen = new Set([...gemerkt].map(gruppeVon));
+      const ziel = gruppen.size === 1 ? {art: 'gruppe', gruppe: gruppen.values().next().value} : {art: 'gesamt'};
+      gehe(ziel);
+      zustand.merklisteImBlick = true;
+      einpassen(false, true);
+    }
+    feld('gemerkte-zeigen').addEventListener('click', () => {
+      alleGemerktenZeigen();
+      canvas.scrollIntoView({block: 'nearest'});
+    });
+    merken.addEventListener('click', () => {
+      const {id, anzahl} = findeUmfeld();
+      const fehler = feld('fehler');
+      if (id === undefined || knoten[id][4]) {
+        fehler.textContent = id === undefined ? suchfehler(anzahl) : 'Bitte eine Person auswählen.';
+        fehler.hidden = false;
+        eingabe.focus();
+        return;
+      }
+      fehler.hidden = true;
+      eingabe.value = vorschlaege[id];
+      if (gemerkt.has(id)) {
+        merkstatus.textContent = knoten[id][1] + ' steht bereits auf der Merkliste.';
+        return;
+      }
+      gemerkt.add(id);
+      merkeInListe(id);
+      merkstatus.textContent = knoten[id][1] + ' gemerkt.';
+      if (zustand.merklisteImBlick) {
+        alleGemerktenZeigen();
+      } else {
+        const [x, y] = bildpunkt(id);
+        if (!zustand.sichtbar.includes(id) || x < 12 || y < 12 || x > breite - 12 || y > hoehe - 12) {
+          gemerktePersonZeigen(id);
+        } else zeichnen();
       }
     });
 
