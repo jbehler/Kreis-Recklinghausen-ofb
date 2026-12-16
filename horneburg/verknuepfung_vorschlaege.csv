@@ -91,9 +91,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB006_3-006-10;H:HOR_KB004-013-08:F;80;"Ehefrau von Johann Müller; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB006_3-006-10;T:HOR_KB002_1-048-06:K;65;"Taufe 1773, Geburtsjahr lt. Alter ≈1773; alle Vornamen / Rufname gleich; Vornamen exakt gleich; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB006_3-006-10;H:HOR_KB004-010-05:F;50;"Ehefrau von Johann Joseph Werner Möller; Geburtsname abweichend (Fleitmann / Sterman); andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;HOR_KB006_3-015-06;T:HOR_KB003-043-11:V;80;Ehemann von Elisabeth Kemper
-;Tod->Person;HOR_KB006_3-015-06;T:HOR_KB003-017-12:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
-;Tod->Person;HOR_KB006_3-015-06;H:HOR_KB004-019-06:B;50;"Ehemann von Anna Maria Elisabeth Langen; Geburtsname abweichend (Kemper / Langen)"
 ;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-043-05:V;80;Ehemann von Maria Elisabeth Havermann
 ;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-017-09:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
 ;Tod->Person;HOR_KB006_3-025-05;H:HOR_KB006_2-004-02:F;80;Ehefrau von Theodor Spörckel
@@ -666,7 +663,6 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;HOR_KB006_3-039-06;HOR_KB006_1-035-08;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_1-035-08 (1856–1861)"
 ;Tod->Familie;HOR_KB006_3-043-04;HOR_KB006_2-016-01;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-016-01 (1861–1863); kein Alter"
 ;Tod->Familie;HOR_KB006_3-043-06;HOR_KB007-007-08;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB007-007-08 (1865–1865)"
-;Tod->Familie;HOR_KB008_2-004-06;HOR_KB006_2-013-04;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-013-04 (1856–1867); kein Alter"
 ;Tod->Familie;HOR_KB008_2-005-04;HOR_KB006_2-017-03;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-017-03 (1863–1871); kein Alter"
 ;Tod->Familie;HOR_KB008_2-008-01;HOR_KB006_2-015-05;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-015-05 (1861–1871); evtl. = Taufe HOR_KB007-011-05"
 ;Tod->Familie;HOR_KB008_2-042-03;HOR_KB006_1-031-03;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB006_1-031-03 (1854–1857)"
@@ -721,7 +717,6 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;HOR_KB008_2-056-13;HOR_KB007-055-02;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB007-055-02 (1892–1904)"
 ;Tod->Familie;STA_S_1901-104;HOR_KB007-055-02;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-055-02 (1892–1904)"
 ;Tod->Familie;HOR_KB008_2-057-01;HOR_KB007-075-02;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB007-075-02 (1902–1902)"
-;Tod->Familie;HOR_KB008_2-057-02;HOR_KB008_1-009-03;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB008_1-009-03 (1886–1900)"
 ;Tod->Familie;STA_S_1902-012;HOR_KB008_1-004-04;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB008_1-004-04 (1877–1897)"
 ;Tod->Familie;STA_S_1902-019;STA_H_1888-034;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie STA_H_1888-034 (1888–1888)"
 ;Tod->Familie;HOR_KB008_2-058-02;STA_H_1890-027;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie STA_H_1890-027 (1890–1903)"
