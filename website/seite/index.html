@@ -167,7 +167,7 @@ window.ofbZeige = () => {
 .ofb-netz .n-btn { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 5px 10px; cursor: pointer; text-align: start; }
 .ofb-netz .n-btn:hover { border-color: var(--color-fg-muted); }
 .ofb-netz .n-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.ofb-netz canvas { width: 100%; height: clamp(310px, 49vw, 480px); display: block; background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); touch-action: pan-y; cursor: grab; }
+.ofb-netz .n-netzbild { width: 100%; height: clamp(310px, 49vw, 480px); display: block; background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); touch-action: pan-y; cursor: grab; }
 .ofb-netz .n-mark { display: inline-block; width: .65em; height: .65em; margin-inline-end: .4em; background-color: var(--color-fg); vertical-align: middle; }
 .ofb-netz .n-person { border-radius: 50%; }
 .ofb-netz .n-familie { transform: rotate(45deg); }
@@ -188,6 +188,9 @@ window.ofbZeige = () => {
 .ofb-netz .n-btn:disabled { opacity: .45; cursor: default; }
 .ofb-netz .n-ansicht { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-width: 0; }
 .ofb-netz .n-bild { position: relative; }
+.ofb-netz .n-puls { position: absolute; inset: 1px; width: calc(100% - 2px); height: calc(100% - 2px); pointer-events: none; animation: netz-puls 1.8s ease-in-out infinite alternate; }
+@keyframes netz-puls { from { opacity: .06; } to { opacity: .30; } }
+@media (prefers-reduced-motion: reduce) { .ofb-netz .n-puls { display: none; } }
 .ofb-netz .n-vollbild { position: absolute; inset: .5rem .5rem auto auto; font-size: 1.15rem; line-height: 1; min-width: 36px; min-height: 36px; text-align: center; padding: 4px; }
 .ofb-netz .n-ansicht:fullscreen, .ofb-netz .n-ansicht.n-bildschirm {
   padding: clamp(.5rem, 2vw, 1.25rem); background: var(--color-bg); color: var(--color-fg); overflow: auto;
@@ -195,9 +198,11 @@ window.ofbZeige = () => {
 .ofb-netz .n-bildschirm { position: fixed; inset: 0; z-index: 10000; }
 body:has(.n-bildschirm) { overflow: hidden; }
 .ofb-netz .n-ansicht:fullscreen .n-bild, .ofb-netz .n-bildschirm .n-bild { flex: 1 0 220px; }
-.ofb-netz .n-ansicht:fullscreen canvas, .ofb-netz .n-bildschirm canvas { height: 100%; touch-action: none; }
+.ofb-netz .n-ansicht:fullscreen .n-netzbild, .ofb-netz .n-bildschirm .n-netzbild { height: 100%; touch-action: none; }
 .ofb-netz .n-verbindung summary { font-size: var(--cds-font-size-caption); cursor: pointer; }
 .ofb-netz .n-verbindung form { margin-block: .5rem; }
+.ofb-netz .n-verbindung label { min-width: 0; max-width: 100%; }
+.ofb-netz .n-verbindung select { min-width: 0; width: 100%; text-overflow: ellipsis; }
 .ofb-netz .n-verbindung p { margin: .5rem 0 0; }
 .ofb-netz .n-kette {
   display: grid; justify-items: start; gap: 4px; margin: .5rem 0 0; padding: .25rem;
@@ -235,7 +240,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
     </div>
     <p class="n-fehler" data-n="fehler" role="alert" hidden></p>
     <details class="n-verbindung" data-n="verbindung">
-      <summary>Kürzeste Verbindung finden</summary>
+      <summary>Verbindung zwischen zwei Personen finden</summary>
       <form class="n-ctrl" data-n="verbindung-suche">
         <label>Erste Person
           <input data-n="person1" list="ofb-netz-person1" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
@@ -244,6 +249,13 @@ body:has(.n-bildschirm) { overflow: hidden; }
         <label>Zweite Person
           <input data-n="person2" list="ofb-netz-person2" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
           <datalist id="ofb-netz-person2"></datalist>
+        </label>
+        <label>Art der Verbindung
+          <select class="dash-select" data-n="verbindung-art">
+            <option value="alle">Kürzeste Verbindung</option>
+            <option value="ohne-partner">Kürzeste Verbindung ohne Partnerschaften</option>
+            <option value="vorfahren">Nur blutsverwandt (über gemeinsame Vorfahren)</option>
+          </select>
         </label>
         <button class="n-btn" type="submit">Verbindung zeigen</button>
       </form>
@@ -261,13 +273,15 @@ body:has(.n-bildschirm) { overflow: hidden; }
       <span data-n="legende"></span>
     </div>
     <div class="n-bild">
-      <canvas role="img" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder"></canvas>
+      <canvas class="n-netzbild" role="img" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder"></canvas>
+      <canvas class="n-puls" data-n="puls" aria-hidden="true" hidden></canvas>
       <button class="n-btn n-vollbild" type="button" data-n="vollbild" aria-label="Vollbild öffnen" title="Vollbild öffnen">⛶</button>
     </div>
     <div class="n-row">
       <button class="n-btn" type="button" data-zoom="1.5" aria-label="Vergrößern">+</button>
       <button class="n-btn" type="button" data-zoom="0.66666667" aria-label="Verkleinern">−</button>
       <button class="n-btn" type="button" data-n="einpassen">Einpassen</button>
+      <button class="n-btn" type="button" data-n="pfad-aus" hidden>Hervorhebung beenden</button>
       <span data-n="ausschnitt" aria-live="polite"></span>
       <span data-n="stufe"></span>
     </div>
@@ -287,8 +301,11 @@ body:has(.n-bildschirm) { overflow: hidden; }
     const kurz = daten.kurz || [];
     root.innerHTML = MARKUP;
     const feld = (n) => root.querySelector('[data-n="' + n + '"]');
-    const canvas = root.querySelector('canvas');
+    const canvas = root.querySelector('.n-netzbild');
     const ctx = canvas.getContext('2d');
+    const puls = feld('puls');
+    const pulsCtx = puls.getContext('2d');
+    const wenigBewegung = matchMedia('(prefers-reduced-motion: reduce)');
     const auswahlListe = feld('gruppe');
     const eingabe = feld('eingabe');
     const format = (n) => n.toLocaleString('de-DE');
@@ -342,7 +359,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
         o: d3.min(m, (i) => knoten[i][3]), u: d3.max(m, (i) => knoten[i][3])}];
     }));
 
-    const zustand = {ansicht: {art: 'gruppe', gruppe: 'g1'}, auswahl: null, sichtbar: komponenten.get(1) || alle, hervor: null,
+    const zustand = {ansicht: {art: 'gruppe', gruppe: 'g1'}, auswahl: null, sichtbar: komponenten.get(1) || alle, hervor: null, verbindung: null,
       kanten, position: null, zoom: 1, x: 0, y: 0, etiketten: []};
     let breite = 0, hoehe = 0, grundmassstab = 1, mitteX = 0, mitteY = 0, start = null, palette = {}, bereit = false, eigeneSchritte = 0;
     const farbtest = document.createElement('span');
@@ -397,18 +414,40 @@ body:has(.n-bildschirm) { overflow: hidden; }
     const teilFarbe = (nr) => palette.teil[(farbNr.get(nr) ?? nr - 1) % palette.teil.length];
     const koordinaten = (i) => zustand.position?.get(i) ?? [knoten[i][2], knoten[i][3]];
     const massstab = () => grundmassstab * zustand.zoom;
-    function einpassen(lageBehalten = false) {
-      const ziel = zustand.hervor && zustand.hervor.size ? [...zustand.hervor] : zustand.sichtbar;
+    let zoomBild = 0;
+    function zoomStoppen() { cancelAnimationFrame(zoomBild); zoomBild = 0; }
+    function einpassen(lageBehalten = false, animieren = false) {
+      zoomStoppen();
+      const verbindung = zustand.verbindung;
+      const ziel = verbindung?.knoten ?? (zustand.hervor?.size ? zustand.hervor : zustand.sichtbar);
       let l = Infinity, r = -Infinity, o = Infinity, u = -Infinity;
       for (const i of ziel) { const [x, y] = koordinaten(i); l = Math.min(l, x); r = Math.max(r, x); o = Math.min(o, y); u = Math.max(u, y); }
-      mitteX = (l + r) / 2; mitteY = (o + u) / 2;
       const alterMassstab = grundmassstab;
-      grundmassstab = Math.min((breite - 46) / Math.max(r - l, 10), (hoehe - 62) / Math.max(u - o, 10));
-      if (zustand.ansicht.art === 'gruppe') grundmassstab = Math.min(grundmassstab, 14);
+      const faktor = massstab();
+      const vorherX = mitteX - zustand.x / faktor, vorherY = mitteY - zustand.y / faktor;
+      const zielX = (l + r) / 2, zielY = (o + u) / 2;
+      const zielMassstab = Math.min(
+        Math.max(1, breite - (verbindung ? 110 : 46)) / Math.max(r - l, 10),
+        Math.max(1, hoehe - (verbindung ? 96 : 62)) / Math.max(u - o, 10),
+        zustand.ansicht.art === 'gruppe' && !verbindung ? 14 : Infinity);
+      mitteX = zielX; mitteY = zielY; grundmassstab = zielMassstab;
       if (lageBehalten) {
         zustand.x *= grundmassstab / alterMassstab;
         zustand.y *= grundmassstab / alterMassstab;
       } else Object.assign(zustand, {zoom: 1, x: 0, y: 0});
+      if (animieren && !wenigBewegung.matches) {
+        const beginn = performance.now();
+        const schritt = (jetzt) => {
+          const t = Math.min(1, (jetzt - beginn) / 380), fortschritt = 1 - (1 - t) ** 3;
+          zustand.zoom = (faktor / zielMassstab) ** (1 - fortschritt);
+          zustand.x = (zielX - vorherX) * (1 - fortschritt) * massstab();
+          zustand.y = (zielY - vorherY) * (1 - fortschritt) * massstab();
+          zeichnen();
+          zoomBild = t < 1 ? requestAnimationFrame(schritt) : 0;
+        };
+        schritt(beginn);
+        return;
+      }
       zeichnen();
     }
     function bild(x, y) {
@@ -423,6 +462,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
     const imBild = (b) => b.r >= 0 && b.l <= breite && b.u >= 0 && b.o <= hoehe;
     function knotenFarbe(i) {
       const a = zustand.ansicht.art, t = knoten[i][6];
+      if (zustand.verbindung) return zustand.verbindung.knoten.has(i) ? palette.serie : palette.neutral;
       if (i === zustand.auswahl) return palette.schrift;
       if (t) return teilFarbe(t);
       if (a === 'gruppe' || a === 'person') return palette.serie;
@@ -471,12 +511,16 @@ body:has(.n-bildschirm) { overflow: hidden; }
     }
     function knotenEtiketten(punkte, schriftart) {
       const f = massstab(), detail = zustand.ansicht.art === 'person', hervor = zustand.hervor;
+      const verbindung = zustand.verbindung;
       const kandidaten = [];
       for (const [i, [x, y]] of punkte) {
         if (x < 0 || y < 0 || x > breite || y > hoehe || (hervor && !hervor.has(i))) continue;
         const familie = knoten[i][4];
         let stufe;
-        if (detail) {
+        if (verbindung) {
+          if (familie || !verbindung.knoten.has(i)) continue;
+          stufe = verbindung.enden.has(i) ? 0 : 1;
+        } else if (detail) {
           const direkt = i === zustand.auswahl ? 0 : nachbarn[zustand.auswahl].includes(i) ? 1 : 2;
           if (direkt === 2 && zustand.zoom < 1.6) continue;
           stufe = direkt;
@@ -490,29 +534,50 @@ body:has(.n-bildschirm) { overflow: hidden; }
       for (const [stufe, , i, x, y] of kandidaten.slice(0, 600)) {
         const familie = knoten[i][4], sel = i === zustand.auswahl;
         // Familien stehen immer mit den Familiennamen da, die vollen Namen tragen die Partner selbst
-        const voll = sel || (!familie && (detail ? stufe < 2 : f >= VOLLE_NAMEN));
+        const voll = verbindung || sel || (!familie && (detail ? stufe < 2 : f >= VOLLE_NAMEN));
         const text = kuerzen(voll || !kurz[i] ? knoten[i][1] : kurz[i], 40);
         const schrift = (sel ? '600 13px ' : familie ? '500 11px ' : '11px ') + schriftart;
-        const farbe = familie || sel ? palette.schrift : palette.neutral;
-        etikett(text, x, familie ? y + 13 : y - 11, schrift, farbe, 1, sel ? null : {art: 'person', person: i}, false);
+        const farbe = familie || sel || verbindung ? palette.schrift : palette.neutral;
+        const klickZiel = sel ? null : {art: 'person', person: i};
+        const passt = etikett(text, x, familie ? y + 13 : y - (verbindung ? 16 : 11), schrift, farbe, 1, klickZiel, false);
+        if (verbindung && !passt) etikett(text, x, y + 16, schrift, farbe, 1, klickZiel, false);
       }
     }
     function stufeZeigen() {
       const a = zustand.ansicht.art, f = massstab();
       const ring = a === 'person' && zustand.sichtbar.length > 1 + new Set(nachbarn[zustand.auswahl]).size;
-      const text = a === 'person' ? (ring && zustand.zoom < 1.6 ? 'Vergrößern zeigt auch die Namen im äußeren Ring' : '')
+      const text = zustand.verbindung ? 'Gesuchte Verbindung hervorgehoben'
+        : a === 'person' ? (ring && zustand.zoom < 1.6 ? 'Vergrößern zeigt auch die Namen im äußeren Ring' : '')
         : f < AB_FAMILIEN ? 'Vergrößern zeigt weitere Gruppen, dann Familien und Personen'
         : f < AB_PERSONEN ? 'Namen: Familien – weiter vergrößern für Personen'
         : f < VOLLE_NAMEN ? 'Namen: Familien und Personen (kurz) – weiter vergrößern für volle Namen'
         : 'Namen: Familien und Personen';
-      feld('stufe').textContent = text ? '· ' + text : '';
+      const stufe = feld('stufe'), inhalt = text ? '· ' + text : '';
+      if (stufe.textContent !== inhalt) stufe.textContent = inhalt;
+    }
+    function pfadZeichnen(kontext, punkte, linienbreite) {
+      kontext.strokeStyle = palette.serie;
+      kontext.lineWidth = linienbreite;
+      kontext.lineCap = 'round';
+      for (const gestrichelt of [false, true]) {
+        kontext.beginPath();
+        for (const [a, b] of zustand.verbindung.kanten) {
+          if ((aus(a) || aus(b)) !== gestrichelt) continue;
+          kontext.moveTo(...punkte.get(a)); kontext.lineTo(...punkte.get(b));
+        }
+        kontext.setLineDash(gestrichelt ? [5, 4] : []);
+        kontext.stroke();
+      }
+      kontext.setLineDash([]);
     }
     function zeichnen() {
       if (!breite || !palette.teil) return;
       ctx.clearRect(0, 0, breite, hoehe);
       const detail = zustand.ansicht.art === 'person';
       const hervor = zustand.hervor;
-      const punkte = new Map(zustand.sichtbar.map(i => [i, bildpunkt(i)]));
+      const verbindung = zustand.verbindung;
+      const knotenfolge = verbindung ? [...zustand.sichtbar.filter(i => !verbindung.knoten.has(i)), ...verbindung.knoten] : zustand.sichtbar;
+      const punkte = new Map(knotenfolge.map(i => [i, bildpunkt(i)]));
       for (const stark of [false, true]) {
         for (const gestrichelt of [false, true]) {   // Verbindungen zu Auswärtigen gestrichelt
           ctx.beginPath();
@@ -523,20 +588,32 @@ body:has(.n-bildschirm) { overflow: hidden; }
           }
           ctx.setLineDash(gestrichelt ? [4, 3] : []);
           ctx.strokeStyle = palette.neutral;
-          ctx.globalAlpha = stark ? (detail ? 0.62 : hervor ? 0.5 : 0.28) : 0.1;
+          ctx.globalAlpha = verbindung ? 0.14 : stark ? (detail ? 0.62 : hervor ? 0.5 : 0.28) : 0.1;
           ctx.lineWidth = detail ? 1.15 : hervor && stark ? 1 : 0.75;
           ctx.stroke();
         }
       }
       ctx.setLineDash([]);
       ctx.globalAlpha = 1;
+      if (verbindung) {
+        pfadZeichnen(ctx, punkte, 3.2);
+        pulsCtx.clearRect(0, 0, breite, hoehe);
+        pfadZeichnen(pulsCtx, punkte, 12);
+        pulsCtx.fillStyle = palette.serie;
+        for (const i of verbindung.knoten) {
+          const [x, y] = punkte.get(i);
+          pulsCtx.beginPath(); pulsCtx.arc(x, y, verbindung.enden.has(i) ? 16 : 10, 0, Math.PI * 2); pulsCtx.fill();
+        }
+      }
       for (const [i, [x, y]] of punkte) {
         if (x < -12 || y < -12 || x > breite + 12 || y > hoehe + 12) continue;
         const familie = knoten[i][4], sel = i === zustand.auswahl;
         const gross = detail || hervor;
-        const r = sel ? 7 : gross ? (familie ? 5 : 3.8) : Math.min(familie ? 4.8 : 3.3, (familie ? 2 : 1.15) * Math.sqrt(Math.max(1, massstab())));
+        const amPfad = verbindung?.knoten.has(i);
+        const r = amPfad ? (verbindung.enden.has(i) ? 8 : 5) : sel ? 7 : gross ? (familie ? 5 : 3.8)
+          : Math.min(familie ? 4.8 : 3.3, (familie ? 2 : 1.15) * Math.sqrt(Math.max(1, massstab())));
         ctx.fillStyle = knotenFarbe(i);
-        ctx.globalAlpha = hervor && !hervor.has(i) ? 0.15 : knoten[i][6] || detail || hervor ? 1 : 0.66;
+        ctx.globalAlpha = verbindung ? (amPfad ? 1 : 0.35) : hervor && !hervor.has(i) ? 0.15 : knoten[i][6] || detail || hervor ? 1 : 0.66;
         ctx.beginPath();
         if (familie) { ctx.moveTo(x, y - r); ctx.lineTo(x + r, y); ctx.lineTo(x, y + r); ctx.lineTo(x - r, y); ctx.closePath(); }
         else ctx.arc(x, y, r, 0, Math.PI * 2);
@@ -550,7 +627,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = 4;
       belegt = [];
       zustand.etiketten = [];
-      if (!detail) gruppenEtiketten(schriftart);
+      if (!detail && !verbindung) gruppenEtiketten(schriftart);
       knotenEtiketten(punkte, schriftart);
       stufeZeigen();
     }
@@ -613,6 +690,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
       try { if (push) { history.pushState({netz: true}, '', neu); eigeneSchritte++; } else history.replaceState(history.state, '', neu); } catch (e) {}
     }
     function anwenden(v) {
+      hervorhebungBeenden();
       zustand.ansicht = v;
       const a = v.art;
       zustand.auswahl = a === 'person' ? v.person : null;
@@ -661,7 +739,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
       einpassen();
     }
     function gehe(v, push = true) {
-      if (ansichtText(v) === ansichtText(zustand.ansicht) && bereit) return;
+      if (ansichtText(v) === ansichtText(zustand.ansicht) && bereit && !zustand.verbindung) return;
       anwenden(v);
       adresseSchreiben(push);
     }
@@ -714,58 +792,144 @@ body:has(.n-bildschirm) { overflow: hidden; }
     });
 
     // Jede direkte Beziehung zwischen zwei Personen zählt als ein Schritt.
+    // Der Weg im gezeichneten Netz führt über die zugehörigen Familienknoten.
     function beziehungenAufbauen() {
       const netz = knoten.map(() => new Map());
+      const elternVon = knoten.map(() => new Map());
       const kinderJeElternteil = new Map();
-      function verbinden(a, b, hin, zurueck = hin) {
+      function verbinden(a, b, zwischen, hin, zurueck = hin) {
         if (a === b || netz[a].has(b)) return;
-        netz[a].set(b, hin);
-        netz[b].set(a, zurueck);
+        netz[a].set(b, {von: a, bis: b, art: hin, zwischen});
+        netz[b].set(a, {von: b, bis: a, art: zurueck, zwischen: [...zwischen].reverse()});
       }
-      function paare(personen, art) {
-        personen.forEach((a, i) => personen.slice(i + 1).forEach(b => verbinden(a, b, art)));
+      function paareInFamilie(personen, f, art) {
+        personen.forEach((a, i) => personen.slice(i + 1).forEach(b => verbinden(a, b, [f], art)));
       }
       for (const f of alle.filter(i => knoten[i][4])) {
         const mitglieder = [...new Set(nachbarn[f])];
         const eltern = mitglieder.filter(i => !kinder.has(f + '/' + i));
         const kinderDerFamilie = mitglieder.filter(i => kinder.has(f + '/' + i));
-        paare(eltern, 'Partner/-in');
+        paareInFamilie(eltern, f, 'Partner/-in');
         for (const e of eltern) {
-          if (!kinderJeElternteil.has(e)) kinderJeElternteil.set(e, new Set());
+          if (!kinderJeElternteil.has(e)) kinderJeElternteil.set(e, new Map());
           for (const k of kinderDerFamilie) {
-            verbinden(e, k, 'Kind', 'Elternteil');
-            kinderJeElternteil.get(e).add(k);
+            verbinden(e, k, [f], 'Kind', 'Elternteil');
+            elternVon[k].set(e, f);
+            kinderJeElternteil.get(e).set(k, f);
           }
         }
-        paare(kinderDerFamilie, 'Geschwister');
+        paareInFamilie(kinderDerFamilie, f, 'Geschwister');
       }
       // Ein gemeinsamer Elternteil verbindet auch Kinder aus verschiedenen Familien.
-      for (const kinder of kinderJeElternteil.values()) paare([...kinder], 'Geschwister');
-      return netz;
+      for (const [e, kinder] of kinderJeElternteil) {
+        const eintraege = [...kinder];
+        eintraege.forEach(([a, fa], i) => eintraege.slice(i + 1).forEach(([b, fb]) =>
+          verbinden(a, b, [fa, e, fb], 'Geschwister')));
+      }
+      return {netz, elternVon};
     }
-    let beziehungen;
-    function kuerzesteVerbindung(von, bis) {
-      if (knoten[von][5] !== knoten[bis][5]) return [];
-      beziehungen ??= beziehungenAufbauen();
+    function kuerzesteVerbindung(netz, von, bis, ohnePartner) {
       const vorgaenger = new Map([[von, null]]);
       const warteschlange = [von];
       for (const i of warteschlange) {
         if (i === bis) {
           const weg = [];
-          for (let j = bis; j !== null; j = vorgaenger.get(j)) weg.push(j);
+          for (let s = vorgaenger.get(bis); s; s = vorgaenger.get(s.von)) weg.push(s);
           return weg.reverse();
         }
-        for (const j of beziehungen[i].keys()) {
-          if (vorgaenger.has(j)) continue;
-          vorgaenger.set(j, i);
+        for (const [j, s] of netz[i]) {
+          if (vorgaenger.has(j) || (ohnePartner && s.art === 'Partner/-in')) continue;
+          vorgaenger.set(j, s);
           warteschlange.push(j);
         }
       }
       return [];
     }
+    function gemeinsameAbstammung(elternVon, von, bis) {
+      function aufstieg(start) {
+        const vorfahren = new Map([[start, {generation: 0}]]);
+        const reihe = [start];
+        for (const kind of reihe) {
+          for (const [elternteil, familie] of elternVon[kind]) {
+            if (vorfahren.has(elternteil)) continue;
+            vorfahren.set(elternteil, {generation: vorfahren.get(kind).generation + 1, kind, familie});
+            reihe.push(elternteil);
+          }
+        }
+        return vorfahren;
+      }
+      const links = aufstieg(von), rechts = aufstieg(bis);
+      let ahn, a, b;
+      for (const [i, {generation: l}] of links) {
+        const r = rechts.get(i)?.generation;
+        if (r === undefined) continue;
+        if (ahn === undefined || l + r < a + b || (l + r === a + b && Math.max(l, r) < Math.max(a, b))) {
+          [ahn, a, b] = [i, l, r];
+        }
+      }
+      if (ahn === undefined) return null;
+      function abstieg(vorfahren) {
+        const schritte = [];
+        for (let i = ahn; vorfahren.get(i).kind !== undefined; i = vorfahren.get(i).kind) {
+          const {kind, familie} = vorfahren.get(i);
+          schritte.push({von: i, bis: kind, zwischen: [familie], art: 'Kind'});
+        }
+        return schritte;
+      }
+      const auf = abstieg(links).reverse().map(s => ({von: s.bis, bis: s.von, zwischen: s.zwischen, art: 'Elternteil'}));
+      return {ahn, a, b, weg: [...auf, ...abstieg(rechts)]};
+    }
+    function verwandtschaftText({a, b}) {
+      const nah = Math.min(a, b), fern = Math.max(a, b);
+      if (nah === 0) {
+        const namen = ['Elternteil und Kind', 'Großelternteil und Enkelkind', 'Urgroßelternteil und Urenkelkind'];
+        return namen[fern - 1] ?? 'Direkte Linie über ' + format(fern) + ' Generationen';
+      }
+      if (fern === 1) return 'Geschwister';
+      if (nah === 1) {
+        if (fern === 2) return 'Onkel oder Tante und Neffe oder Nichte';
+        if (fern === 3) return 'Großonkel oder Großtante und Großneffe oder Großnichte';
+        return 'Seitenlinie über Geschwister, mit ' + format(fern - nah) + ' Generationen Unterschied';
+      }
+      const abstand = fern - nah;
+      return 'Cousin/Cousine ' + format(nah - 1) + '. Grades' +
+        (abstand ? ' · ' + format(abstand) + (abstand === 1 ? ' Generation Unterschied' : ' Generationen Unterschied') : '');
+    }
+
+    const pfadAus = feld('pfad-aus');
+    const bildBeschreibung = canvas.getAttribute('aria-label');
+    function hervorhebungBeenden() {
+      if (!zustand.verbindung) return false;
+      zustand.verbindung = null;
+      puls.hidden = true;
+      pfadAus.hidden = true;
+      canvas.setAttribute('aria-label', bildBeschreibung);
+      zoomStoppen();
+      return true;
+    }
+    pfadAus.addEventListener('click', () => {
+      if (hervorhebungBeenden()) einpassen();
+      feld('einpassen').focus();
+    });
+    function verbindungZeichnen(von, bis, weg) {
+      gehe({art: 'gruppe', gruppe: gruppeVon(von)});
+      const folge = [von, ...weg.flatMap(s => [...s.zwischen, s.bis])];
+      zustand.verbindung = {
+        knoten: new Set(folge),
+        kanten: folge.slice(1).map((b, nr) => [folge[nr], b]),
+        enden: new Set([von, bis])
+      };
+      puls.hidden = false;
+      pfadAus.hidden = false;
+      canvas.setAttribute('aria-label', 'Hervorgehobene Verbindung zwischen ' + knoten[von][1] + ' und ' + knoten[bis][1]);
+      einpassen(false, true);
+      canvas.scrollIntoView({block: 'nearest'});
+    }
+    let beziehungen;
     const kette = feld('kette');
     const verbindungStatus = feld('verbindung-status');
     function verbindungLeeren() {
+      if (hervorhebungBeenden()) einpassen();
       kette.replaceChildren();
       kette.hidden = true;
       verbindungStatus.hidden = true;
@@ -773,6 +937,10 @@ body:has(.n-bildschirm) { overflow: hidden; }
     const endpunkte = ['person1', 'person2'].map(n => {
       const input = feld(n);
       return {input, finden: personensuche(input, personen, verbindungLeeren)};
+    });
+    const suchart = feld('verbindung-art');
+    suchart.addEventListener('change', () => {
+      if (endpunkte.every(({input}) => input.value.trim())) feld('verbindung-suche').requestSubmit();
     });
     feld('verbindung-suche').addEventListener('submit', ev => {
       ev.preventDefault();
@@ -791,19 +959,30 @@ body:has(.n-bildschirm) { overflow: hidden; }
         verbindungStatus.textContent = 'Bitte zwei verschiedene Personen auswählen.';
         return;
       }
-      const weg = kuerzesteVerbindung(von, bis);
-      if (!weg.length) {
-        verbindungStatus.textContent = 'Zwischen diesen Personen gibt es im OFB keine Verbindung.';
+      const art = suchart.value;
+      beziehungen ??= beziehungenAufbauen();
+      const verbunden = knoten[von][5] === knoten[bis][5];
+      const abstammung = verbunden ? gemeinsameAbstammung(beziehungen.elternVon, von, bis) : null;
+      const weg = art === 'vorfahren' ? abstammung?.weg
+        : verbunden ? kuerzesteVerbindung(beziehungen.netz, von, bis, art === 'ohne-partner') : [];
+      if (!weg?.length) {
+        verbindungStatus.textContent = art === 'vorfahren' ? 'Im OFB ist kein gemeinsamer Vorfahr belegt.'
+          : art === 'ohne-partner' ? 'Im OFB gibt es keinen Weg ohne Partnerschaften.'
+          : 'Zwischen diesen Personen gibt es im OFB keine Verbindung.';
         return;
       }
-      const schritte = weg.length - 1;
-      verbindungStatus.textContent = 'Kürzeste Verbindung · ' + format(schritte) + (schritte === 1 ? ' Schritt' : ' Schritte');
-      weg.forEach((i, nr) => {
+      const verwandt = abstammung
+        ? verwandtschaftText(abstammung) + ' · ' + (abstammung.ahn === von || abstammung.ahn === bis ? 'Vorfahr: ' : 'Gemeinsamer Vorfahr: ') + knoten[abstammung.ahn][1]
+        : 'Kein gemeinsamer Vorfahr im OFB belegt.';
+      const titel = art === 'vorfahren' ? 'Verbindung über einen gemeinsamen Vorfahren'
+        : art === 'ohne-partner' ? 'Kürzeste Verbindung ohne Partnerschaften' : 'Kürzeste Verbindung';
+      verbindungStatus.textContent = titel + ' · ' + format(weg.length) + (weg.length === 1 ? ' Schritt' : ' Schritte') + ' · ' + verwandt;
+      [von, ...weg.map(s => s.bis)].forEach((i, nr) => {
         const li = document.createElement('li');
         if (nr) {
           const art = document.createElement('span');
           art.className = 'n-beziehung';
-          art.textContent = '↓ ' + beziehungen[weg[nr - 1]].get(i);
+          art.textContent = '↓ ' + weg[nr - 1].art;
           li.append(art);
         }
         const b = document.createElement('button');
@@ -815,6 +994,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
         kette.append(li);
       });
       kette.hidden = false;
+      verbindungZeichnen(von, bis, weg);
     });
 
     // ---- Vollbild
@@ -857,6 +1037,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
 
     // ---- Zoomen und Verschieben (Maus, Strg/⌘ + Rad, zwei Finger)
     function zoomen(faktor, x = breite / 2, y = hoehe / 2) {
+      zoomStoppen();
       const zoom = Math.min(60, Math.max(0.65, zustand.zoom * faktor)), v = zoom / zustand.zoom;
       zustand.x = x - breite / 2 - (x - breite / 2 - zustand.x) * v;
       zustand.y = y - hoehe / 2 - (y - hoehe / 2 - zustand.y) * v;
@@ -873,6 +1054,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
     let pinch = null;
     const lokal = (ev) => { const r = canvas.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; };
     canvas.addEventListener('pointerdown', (ev) => {
+      zoomStoppen();
       finger.set(ev.pointerId, lokal(ev));
       canvas.setPointerCapture(ev.pointerId);
       if (finger.size === 2) {
@@ -934,14 +1116,16 @@ body:has(.n-bildschirm) { overflow: hidden; }
     const ro = new ResizeObserver(([e]) => {
       ({width: breite, height: hoehe} = e.contentRect);
       const dpr = window.devicePixelRatio || 1;
-      canvas.width = Math.round(breite * dpr); canvas.height = Math.round(hoehe * dpr);
+      puls.width = canvas.width = Math.round(breite * dpr);
+      puls.height = canvas.height = Math.round(hoehe * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      pulsCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
       if (breite && !bereit) {
         const ausLink = ausAdresse();
         anwenden(ausLink || {art: 'gruppe', gruppe: 'g1'});
         bereit = true;
         if (ausLink) root.closest('section')?.scrollIntoView({block: 'start'});
-      } else if (breite) einpassen(true);
+      } else if (breite) einpassen(!zoomBild);
     });
     ro.observe(canvas);
     const mo = new MutationObserver(aktualisiereFarben);
@@ -950,6 +1134,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
     mq.addEventListener('change', aktualisiereFarben);
     aktualisiereFarben();
     return () => {
+      zoomStoppen();
       ro.disconnect(); mo.disconnect(); mq.removeEventListener('change', aktualisiereFarben);
       window.removeEventListener('popstate', beiZurueck);
       document.removeEventListener('fullscreenchange', aktualisiereVollbild);
