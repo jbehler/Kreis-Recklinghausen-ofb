@@ -199,18 +199,38 @@ window.ofbZeige = () => {
 .ofb-netz .n-link { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
 .ofb-netz .n-btn:disabled { opacity: .45; cursor: default; }
 .ofb-netz .n-ansicht { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-width: 0; }
+.ofb-netz .n-bedienung { display: contents; }
+.ofb-netz .n-personinfo { order: 1; display: grid; gap: var(--cds-gap-sm); }
+.ofb-netz .n-zoominfo { display: contents; }
+.ofb-netz .n-buehne { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-sm); }
 .ofb-netz .n-bild { position: relative; }
 .ofb-netz .n-puls { position: absolute; inset: 1px; width: calc(100% - 2px); height: calc(100% - 2px); pointer-events: none; animation: netz-puls 1.8s ease-in-out infinite alternate; }
 @keyframes netz-puls { from { opacity: .06; } to { opacity: .30; } }
 @media (prefers-reduced-motion: reduce) { .ofb-netz .n-puls { display: none; } }
-.ofb-netz .n-vollbild { position: absolute; inset: .5rem .5rem auto auto; font-size: 1.15rem; line-height: 1; min-width: 36px; min-height: 36px; text-align: center; padding: 4px; }
-.ofb-netz .n-ansicht:fullscreen, .ofb-netz .n-ansicht.n-bildschirm {
-  padding: clamp(.5rem, 2vw, 1.25rem); background: var(--color-bg); color: var(--color-fg); overflow: auto;
+.ofb-netz .n-vollbild { position: absolute; inset: .5rem .5rem auto auto; z-index: 3; font-size: 1.15rem; line-height: 1; min-width: 36px; min-height: 36px; text-align: center; padding: 4px; }
+.ofb-netz .n-vollbild-bedienung { display: none; }
+.ofb-netz .n-vollansicht {
+  position: fixed; inset: 0; z-index: 10000; width: 100%; height: 100vh; height: 100dvh;
+  padding: max(.5rem, env(safe-area-inset-top)) max(.5rem, env(safe-area-inset-right))
+    max(.5rem, env(safe-area-inset-bottom)) max(.5rem, env(safe-area-inset-left));
+  margin: 0; background: var(--color-bg); color: var(--color-fg); overflow: hidden;
 }
-.ofb-netz .n-bildschirm { position: fixed; inset: 0; z-index: 10000; }
-body:has(.n-bildschirm) { overflow: hidden; }
-.ofb-netz .n-ansicht:fullscreen .n-bild, .ofb-netz .n-bildschirm .n-bild { flex: 1 0 220px; }
-.ofb-netz .n-ansicht:fullscreen .n-netzbild, .ofb-netz .n-bildschirm .n-netzbild { height: 100%; touch-action: none; }
+body.netz-vollbild-offen { overflow: hidden; }
+.ofb-netz .n-vollansicht .n-buehne { height: 100%; grid-template-rows: minmax(0, 1fr) auto; }
+.ofb-netz .n-vollansicht .n-netzbild { position: absolute; inset: 0; height: 100%; touch-action: none; }
+.ofb-netz .n-vollansicht .n-vollbild-bedienung {
+  display: block; position: absolute; z-index: 3; inset: .5rem 3.25rem auto auto; min-height: 36px;
+}
+.ofb-netz .n-vollansicht .n-bedienung { display: none; }
+.ofb-netz .n-vollansicht.n-bedienung-offen .n-bedienung {
+  display: grid; position: absolute; z-index: 2; gap: var(--cds-gap-sm);
+  inset: max(3.5rem, calc(env(safe-area-inset-top) + 3rem)) max(1rem, env(safe-area-inset-right)) auto auto;
+  width: min(44rem, calc(100% - 2rem)); max-height: calc(100% - 7rem);
+  padding: .75rem; overflow: auto; overscroll-behavior: contain;
+  color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line);
+  border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover);
+}
+.ofb-netz .n-vollansicht .n-zoominfo { display: flex; }
 .ofb-netz .n-verbindung summary { font-size: var(--cds-font-size-caption); cursor: pointer; }
 .ofb-netz .n-verbindung form { margin-block: .5rem; }
 .ofb-netz .n-verbindung label { min-width: 0; max-width: 100%; }
@@ -238,6 +258,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
     <p class="ofb-note" data-n="bilanz"></p>
     <div class="n-block"><h3>Personen nach Netzgröße</h3><div data-n="anteile"></div></div>
     <div class="n-ansicht" data-n="ansicht">
+    <div class="n-bedienung" id="ofb-netz-bedienung" data-n="bedienung">
     <div class="n-ctrl">
       <label class="n-wahl">Gruppe
         <select class="dash-select n-gruppe" data-n="gruppe"></select>
@@ -294,21 +315,29 @@ body:has(.n-bildschirm) { overflow: hidden; }
       <span data-n="auswaertig-legende" hidden><span class="n-mark n-person n-aus" aria-hidden="true"></span>auswärtig (gestrichelt, nur Verbindung, nicht mitgezählt)</span>
       <span data-n="legende"></span>
     </div>
+    <div class="n-personinfo">
+      <p data-n="auswahl" aria-live="polite" style="margin:0"></p>
+      <ul class="n-umfeld" data-n="umfeld" aria-label="Direkte Verbindungen" hidden></ul>
+    </div>
+    </div>
+    <div class="n-buehne">
     <div class="n-bild">
       <canvas class="n-netzbild" role="img" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder"></canvas>
       <canvas class="n-puls" data-n="puls" aria-hidden="true" hidden></canvas>
+      <button class="n-btn n-vollbild-bedienung" type="button" data-n="vollbild-bedienung" aria-expanded="false" aria-controls="ofb-netz-bedienung">Suche und Ansicht</button>
       <button class="n-btn n-vollbild" type="button" data-n="vollbild" aria-label="Vollbild öffnen" title="Vollbild öffnen">⛶</button>
     </div>
-    <div class="n-row">
+    <div class="n-row" data-n="zoomleiste">
       <button class="n-btn" type="button" data-zoom="1.5" aria-label="Vergrößern">+</button>
       <button class="n-btn" type="button" data-zoom="0.66666667" aria-label="Verkleinern">−</button>
       <button class="n-btn" type="button" data-n="einpassen">Einpassen</button>
       <button class="n-btn" type="button" data-n="pfad-aus" hidden>Hervorhebung beenden</button>
-      <span data-n="ausschnitt" aria-live="polite"></span>
-      <span data-n="stufe"></span>
+      <span class="n-zoominfo n-row" data-n="zoominfo">
+        <span data-n="ausschnitt" aria-live="polite"></span>
+        <span data-n="stufe"></span>
+      </span>
     </div>
-    <p data-n="auswahl" aria-live="polite" style="margin:0"></p>
-    <ul class="n-umfeld" data-n="umfeld" aria-label="Direkte Verbindungen" hidden></ul>
+    </div>
     </div>
     <div class="n-block"><h3>Familien mit den meisten direkten Verbindungen</h3>
       <p class="ofb-note">Zahl weiterer Familien, mit denen jeweils mindestens eine Person geteilt wird (meist Kinder, die selbst eine Familie gründen). Bei gleicher Zahl entscheidet die Reihenfolge der Familien-IDs.</p>
@@ -1122,8 +1151,24 @@ body:has(.n-bildschirm) { overflow: hidden; }
     // ---- Vollbild
     const ansicht = feld('ansicht');
     const vollbild = feld('vollbild');
+    const vollbildBedienung = feld('vollbild-bedienung');
+    const zoomInfo = feld('zoominfo');
+    function zeigeVollbildBedienung(offen) {
+      ansicht.classList.toggle('n-bedienung-offen', offen);
+      vollbildBedienung.setAttribute('aria-expanded', String(offen));
+    }
+    vollbildBedienung.addEventListener('click', () => {
+      const offen = !ansicht.classList.contains('n-bedienung-offen');
+      zeigeVollbildBedienung(offen);
+      if (offen) auswahlListe.focus({preventScroll: true});
+    });
     const aktualisiereVollbild = () => {
       const offen = document.fullscreenElement === ansicht || ansicht.classList.contains('n-bildschirm');
+      ansicht.classList.toggle('n-vollansicht', offen);
+      document.body.classList.toggle('netz-vollbild-offen', offen);
+      const infoPlatz = feld(offen ? 'bedienung' : 'zoomleiste');
+      if (zoomInfo.parentElement !== infoPlatz) infoPlatz.append(zoomInfo);
+      if (!offen) zeigeVollbildBedienung(false);
       const text = offen ? 'Vollbild schließen' : 'Vollbild öffnen';
       vollbild.setAttribute('aria-label', text);
       vollbild.title = text;
@@ -1143,9 +1188,8 @@ body:has(.n-bildschirm) { overflow: hidden; }
           await ansicht.requestFullscreen();
         } catch {
           ansicht.classList.add('n-bildschirm');
-          aktualisiereVollbild();
-          vollbild.scrollIntoView({block: 'nearest'});
         }
+        aktualisiereVollbild();
       }
     });
     const beiEscape = ev => {
@@ -1261,6 +1305,7 @@ body:has(.n-bildschirm) { overflow: hidden; }
       window.removeEventListener('popstate', beiZurueck);
       document.removeEventListener('fullscreenchange', aktualisiereVollbild);
       document.removeEventListener('keydown', beiEscape);
+      document.body.classList.remove('netz-vollbild-offen');
       if (document.fullscreenElement === ansicht) document.exitFullscreen().catch(() => {});
     };
   }
