@@ -93,6 +93,26 @@
 #netz .n-pfad { gap: 10px; }
 #netz .n-pfad ol { flex: 1; }
 #netz .n-bild { min-width: 0; }
+#netz .n-belege:not([hidden]) {
+  position: absolute; z-index: 1; bottom: 10px; right: 10px; width: min(350px, 42%);
+  max-height: calc(100% - 70px); display: flex; flex-direction: column;
+  background: var(--color-panel, white); border: 1px solid var(--color-border-line);
+  box-shadow: 0 4px 20px #12382f24; border-radius: 14px; overflow: hidden;
+  font-size: 14px; line-height: 1.5; overflow-wrap: anywhere;
+}
+#netz .n-kopf { display: flex; align-items: center; gap: 5px; background: var(--hell); padding: 6px 10px; }
+#netz .n-kopf strong { flex: 1; max-height: 4.5em; overflow: auto; font-size: 16px; }
+#netz .n-kopf button { padding: 0; min-width: 36px; font-size: 20px; text-align: center; }
+#netz .n-inhalt { overflow: auto; overscroll-behavior: contain; padding: 10px 15px 16px; }
+#netz .n-inhalt h4, #netz .n-inhalt summary { font-size: 15px; color: var(--akzent); margin: 10px 0 4px; }
+#netz .n-inhalt a { color: var(--akzent); text-decoration: underline; text-underline-offset: 3px; }
+#netz .n-inhalt small { display: block; color: var(--color-fg-muted); font-size: 13px; }
+#netz .n-quelle { display: grid; padding: 8px 0; border-top: 1px solid var(--color-border-line); }
+#netz .n-quelle span { color: var(--color-fg-muted); }
+@media (max-width: 800px) {
+  #netz .n-belege:not([hidden]) { width: auto; left: 6px; right: 6px; bottom: 6px; max-height: 47%; }
+}
+#netz .n-belege.gross:not([hidden]) { width: min(620px, calc(100% - 12px)); left: auto; right: 6px; max-height: calc(100% - 62px); }
 #netz .n-netzbild { background: var(--color-bg); }
 #netz .n-zoominfo { display: flex; gap: 6px; flex: 1 1 260px; }
 #netz .n-buehne { gap: 12px; }

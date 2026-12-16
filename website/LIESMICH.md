@@ -20,6 +20,12 @@ website/
 ```
 `website/_site/` wird **nicht** eingecheckt. Bei jedem Push auf `main` baut GitHub Actions (`.github/workflows/website.yml`) die Seite neu und veröffentlicht sie mit GitHub Pages.
 
+**Personenkarte im Familiennetz** – `personenbelege()` in `bauen.py` erzeugt aus Personen, Familien,
+Originaleinträgen und den Identifizierungsnotizen des zugehörigen GEDCOM-Exports kleine JSON-Dateien
+unter `daten/personen/`. Die Karte lädt beim Anklicken nur die Gruppe der jeweiligen Personen-ID.
+Eigene Einträge und weitere Familienbelege bleiben getrennt. Bei Änderungen der Verknüpfungen müssen
+Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen.
+
 ## Lokal ansehen
 ```
 pip install numpy wordcloud        # einmalig; ohne wordcloud fehlen nur die Wortwolken
