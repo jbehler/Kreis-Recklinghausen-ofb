@@ -9,6 +9,8 @@
 <!-- Seite: in website/seite/ bearbeiten. Daten erzeugt website/bauen.py, nicht von Hand ändern. -->
 <script src="lib/d3.v7.9.2.min.js"></script>
 <script src="js/dash.js"></script>
+<link rel="stylesheet" href="css/beziehungsdiagramm.css">
+<script src="js/beziehungsdiagramm.js"></script>
 </head>
 <body>
 <main id="dash-root">
@@ -302,6 +304,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         <button class="n-btn" type="submit">Verbindung zeigen</button>
       </form>
       <p data-n="verbindung-status" role="status" hidden></p>
+      <button class="n-btn" type="button" data-n="diagramm" hidden>Als Stammbaum anzeigen</button>
       <ol class="n-kette" role="list" aria-label="Kürzeste Verbindung" data-n="kette" hidden></ol>
     </details>
     <nav class="n-pfad" aria-label="Ansicht im Familiennetz">
@@ -1080,6 +1083,8 @@ body.netz-vollbild-offen { overflow: hidden; }
     const kette = feld('kette');
     const verbindungStatus = feld('verbindung-status');
     function verbindungLeeren() {
+      feld('diagramm').hidden = true;
+      feld('diagramm').onclick = null;
       if (hervorhebungBeenden()) einpassen();
       kette.replaceChildren();
       kette.hidden = true;
@@ -1145,6 +1150,8 @@ body.netz-vollbild-offen { overflow: hidden; }
         kette.append(li);
       });
       kette.hidden = false;
+      feld('diagramm').hidden = false;
+      feld('diagramm').onclick = () => window.beziehungsdiagramm(ansicht, daten, weg, beziehungen.elternVon, abstammung);
       verbindungZeichnen(von, bis, weg);
     });
 
@@ -1193,6 +1200,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       }
     });
     const beiEscape = ev => {
+      if (ansicht.querySelector('dialog[open]')) return;
       if (ev.key === 'Escape' && ansicht.classList.contains('n-bildschirm') && !ev.defaultPrevented) {
         schliesseBildschirm();
         vollbild.focus();
