@@ -75,6 +75,7 @@ window.dash = (() => {
     const z = zeichner[name];
     if (!z) return;
     document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => {
+      if (el.closest('[hidden]') && name !== 'lead') return;
       try {
         if (typeof z.fn === 'function') { z.fn(el); return; }
         if (!z.made.has(el)) z.made.set(el, z.fn.mount ? z.fn.mount(el) : {});
@@ -97,7 +98,7 @@ window.dash = (() => {
 
   return {
     data, calc, draw,
-    colors: ['#2f6fb0', '#c2571a', '#1f8a64', '#a33673', '#6348a5', '#737d88'],
+    colors: ['#158378', '#cf772c', '#6576be', '#a33673', '#6348a5', '#737d88'],
     onData: (fn) => { fn(); },
     _quellen: QUELLEN
   };
