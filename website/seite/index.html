@@ -163,7 +163,8 @@ window.ofbZeige = () => {
     <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg">—</div>
     <details class="hinweise"><summary>So liest du das Familiennetz</summary>
       <p>Kreise stehen für Personen, Rauten für Familien. Gestrichelte Verbindungen stammen aus anderen Pfarreien. Die Farben unterscheiden Teilgruppen. Ihre Namen zeigen die häufigsten Familiennamen und den Zeitraum.</p>
-      <p>Tippe auf einen Namen oder Punkt, um das Umfeld zu öffnen. Ziehen verschiebt das Netz. Mit zwei Fingern, Doppelklick oder Strg/⌘ und Mausrad zoomst du. Beim Vergrößern erscheinen weitere Namen. Die Adresse der Ansicht kannst du weitergeben.</p>
+      <p>Tippe auf eine Person, um ihre Quellen zu lesen oder einen Stammbaum ihrer Vorfahren oder Nachfahren zu öffnen. Unter „Verbindung“ kannst du zwei Personen auswählen und ihren gemeinsamen Weg als Beziehungsdiagramm anzeigen.</p>
+      <p>Ziehen verschiebt das Netz. Mit zwei Fingern, Doppelklick oder Strg/⌘ und Mausrad zoomst du. Beim Vergrößern erscheinen weitere Namen. Die Adresse der Ansicht kannst du weitergeben.</p>
     </details>
   </section>
 <style>
@@ -208,7 +209,6 @@ window.ofbZeige = () => {
 .ofb-netz .n-link { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
 .ofb-netz .n-btn:disabled { opacity: .45; cursor: default; }
 .ofb-netz .n-ansicht { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-width: 0; }
-.ofb-netz .n-bedienung { display: contents; }
 .ofb-netz .n-personinfo { order: 1; display: grid; gap: var(--cds-gap-sm); }
 .ofb-netz .n-zoominfo { display: contents; }
 .ofb-netz .n-buehne { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-sm); }
@@ -217,7 +217,6 @@ window.ofbZeige = () => {
 @keyframes netz-puls { from { opacity: .06; } to { opacity: .30; } }
 @media (prefers-reduced-motion: reduce) { .ofb-netz .n-puls { display: none; } }
 .ofb-netz .n-vollbild { position: absolute; inset: .5rem .5rem auto auto; z-index: 3; font-size: 1.15rem; line-height: 1; min-width: 36px; min-height: 36px; text-align: center; padding: 4px; }
-.ofb-netz .n-vollbild-bedienung { display: none; }
 .ofb-netz .n-vollansicht {
   position: fixed; inset: 0; z-index: 10000; width: 100%; height: 100vh; height: 100dvh;
   padding: max(.5rem, env(safe-area-inset-top)) max(.5rem, env(safe-area-inset-right))
@@ -227,20 +226,6 @@ window.ofbZeige = () => {
 body.netz-vollbild-offen { overflow: hidden; }
 .ofb-netz .n-vollansicht .n-buehne { height: 100%; grid-template-rows: minmax(0, 1fr) auto; }
 .ofb-netz .n-vollansicht .n-netzbild { position: absolute; inset: 0; height: 100%; touch-action: none; }
-.ofb-netz .n-vollansicht .n-vollbild-bedienung {
-  display: block; position: absolute; z-index: 3; inset: .5rem 3.25rem auto auto; min-height: 36px;
-}
-.ofb-netz .n-vollansicht .n-bedienung { display: none; }
-.ofb-netz .n-vollansicht.n-bedienung-offen .n-bedienung {
-  display: grid; position: absolute; z-index: 2; gap: var(--cds-gap-sm);
-  inset: max(3.5rem, calc(env(safe-area-inset-top) + 3rem)) max(1rem, env(safe-area-inset-right)) auto auto;
-  width: min(44rem, calc(100% - 2rem)); max-height: calc(100% - 7rem);
-  padding: .75rem; overflow: auto; overscroll-behavior: contain;
-  color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line);
-  border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover);
-}
-.ofb-netz .n-vollansicht .n-zoominfo { display: flex; }
-.ofb-netz .n-verbindung summary { font-size: var(--cds-font-size-caption); cursor: pointer; }
 .ofb-netz .n-verbindung form { margin-block: .5rem; }
 .ofb-netz .n-verbindung label { min-width: 0; max-width: 100%; }
 .ofb-netz .n-verbindung select { min-width: 0; width: 100%; text-overflow: ellipsis; }
@@ -266,12 +251,19 @@ body.netz-vollbild-offen { overflow: hidden; }
   const MARKUP = `
     <div class="netz-zahlen" data-n="zahlen"></div>
     <div class="n-ansicht" data-n="ansicht">
-    <div class="n-bedienung" id="ofb-netz-bedienung" data-n="bedienung">
-    <button class="n-btn n-suchschalter" type="button" aria-expanded="false" data-n="suchschalter">Personen und Verbindungen suchen</button>
-    <div class="n-ctrl">
+    <div class="n-werkzeuge" role="group" aria-label="Werkzeuge im Familiennetz">
+      <button type="button" class="n-btn" aria-controls="netz-suche"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Suche</button>
+      <button type="button" class="n-btn" aria-controls="netz-verbindung"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="6" r="3"/><circle cx="19" cy="18" r="3"/><path d="M8 6h7a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h7"/></svg>Verbindung</button>
+      <button type="button" class="n-btn" aria-controls="netz-merkliste"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18l-7-5-7 5z"/></svg>Merkliste <span data-n="anzahl" hidden></span></button>
+      <button type="button" class="n-btn" aria-controls="netz-gruppen"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="M12 8v3M5 15v-4h14v4"/></svg>Gruppen</button>
+    </div>
+    <div class="n-bedienung" data-n="bedienung">
+    <div id="netz-gruppen" hidden>
       <label class="n-wahl">Gruppe
         <select class="dash-select n-gruppe" data-n="gruppe"></select>
       </label>
+    </div>
+    <div id="netz-suche" hidden>
       <form class="n-ctrl" data-n="suche">
         <label>Person oder Familie
           <input data-n="eingabe" list="ofb-netz-treffer" autocomplete="off" placeholder="Name oder GEDCOM-ID">
@@ -280,8 +272,11 @@ body.netz-vollbild-offen { overflow: hidden; }
         <button class="n-btn" type="submit">Umfeld zeigen</button>
         <button class="n-btn" type="button" data-n="merken">Person merken</button>
       </form>
+      <p class="n-fehler" data-n="fehler" role="alert" hidden></p>
+      <span class="n-merkstatus" data-n="merkstatus" role="status"></span>
     </div>
-    <p class="n-fehler" data-n="fehler" role="alert" hidden></p>
+    <div id="netz-merkliste" hidden>
+    <p data-n="leer">Noch keine Personen gemerkt. Wähle in der Suche eine Person aus und tippe auf „Person merken“.</p>
     <div class="n-merkliste" data-n="merkliste" hidden>
       <div class="n-row">
         <h3>Gemerkte Personen</h3>
@@ -289,9 +284,9 @@ body.netz-vollbild-offen { overflow: hidden; }
       </div>
       <ul aria-label="Gemerkte Personen" data-n="gemerkte-personen"></ul>
     </div>
-    <span class="n-merkstatus" data-n="merkstatus" role="status"></span>
-    <details class="n-verbindung" data-n="verbindung">
-      <summary>Verbindung finden</summary>
+    </div>
+    <div id="netz-verbindung" class="n-verbindung" data-n="verbindung" hidden>
+      <p>Wähle zwei Personen, um ihre Verbindung im Netz oder als Stammbaum zu sehen.</p>
       <form class="n-ctrl" data-n="verbindung-suche">
         <label>Erste Person
           <input data-n="person1" list="ofb-netz-person1" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
@@ -311,14 +306,15 @@ body.netz-vollbild-offen { overflow: hidden; }
         <button class="n-btn" type="submit">Verbindung zeigen</button>
       </form>
       <p data-n="verbindung-status" role="status" hidden></p>
-      <button class="n-btn" type="button" data-n="diagramm" hidden>Als Stammbaum anzeigen</button>
       <ol class="n-kette" role="list" aria-label="Kürzeste Verbindung" data-n="kette" hidden></ol>
-    </details>
+    </div>
+    </div>
+    <button class="n-btn" type="button" data-n="diagramm" hidden>Als Stammbaum anzeigen</button>
     <nav class="n-pfad" aria-label="Ansicht im Familiennetz">
       <button class="n-btn" type="button" data-n="zurueck">← Zurück</button>
       <ol data-n="pfad"></ol>
     </nav>
-    <div class="n-row">
+    <div class="n-row n-legende">
       <span><span class="n-mark n-person" aria-hidden="true"></span>Person</span>
       <span><span class="n-mark n-familie" aria-hidden="true"></span>Familie</span>
       <span data-n="merklegende" hidden><span class="n-mark n-person n-gemerkt" aria-hidden="true"></span>Gemerkte Person</span>
@@ -328,7 +324,6 @@ body.netz-vollbild-offen { overflow: hidden; }
     <div class="n-personinfo">
       <p data-n="auswahl" aria-live="polite" style="margin:0"></p>
       <ul class="n-umfeld" data-n="umfeld" aria-label="Direkte Verbindungen" hidden></ul>
-    </div>
     </div>
     <div class="n-buehne">
     <div class="n-bild">
@@ -340,9 +335,12 @@ body.netz-vollbild-offen { overflow: hidden; }
           <button type="button" class="n-btn" data-n="mehr" aria-expanded="false" aria-label="Quellenansicht vergrößern">⤢</button>
           <button type="button" class="n-btn" data-n="schliessen" aria-label="Personendaten schließen">×</button>
         </div>
+        <div class="n-stammbaum">
+          <button type="button" class="n-btn" data-n="vorfahren">↑ Vorfahren</button>
+          <button type="button" class="n-btn" data-n="nachfahren">↓ Nachfahren</button>
+        </div>
         <div class="n-inhalt" data-n="belegliste" aria-live="polite" tabindex="0"></div>
       </aside>
-      <button class="n-btn n-vollbild-bedienung" type="button" data-n="vollbild-bedienung" aria-expanded="false" aria-controls="ofb-netz-bedienung">Suche und Ansicht</button>
       <button class="n-btn n-vollbild" type="button" data-n="vollbild" aria-label="Vollbild öffnen" title="Vollbild öffnen">⛶</button>
     </div>
     <div class="n-row" data-n="zoomleiste">
@@ -443,12 +441,23 @@ body.netz-vollbild-offen { overflow: hidden; }
 
     // ---- Übersicht oben
     feld('zahlen').textContent = format(personenzahl) + ' Personen  ·  ' + format(familienzahl) + ' Familien';
-    const suchschalter = feld('suchschalter');
-    suchschalter.onclick = () => {
-      const offen = feld('bedienung').classList.toggle('suche-offen');
-      suchschalter.setAttribute('aria-expanded', String(offen));
-      suchschalter.textContent = offen ? 'Suche ausblenden' : 'Personen und Verbindungen suchen';
-    };
+    const werkzeuge = root.querySelectorAll('.n-werkzeuge button');
+    function werkzeug(id) {
+      feld('bedienung').hidden = !id;
+      for (const knopf of werkzeuge) {
+        const ziel = knopf.getAttribute('aria-controls');
+        knopf.setAttribute('aria-expanded', String(ziel === id));
+        root.querySelector('#' + ziel).hidden = ziel !== id;
+      }
+      feld('bedienung').scrollTop = 0;
+    }
+    for (const knopf of werkzeuge) {
+      knopf.onclick = () => {
+        const id = knopf.getAttribute('aria-controls');
+        werkzeug(knopf.getAttribute('aria-expanded') === 'true' ? null : id);
+      };
+    }
+    werkzeug(matchMedia('(min-width: 741px)').matches ? 'netz-suche' : null);
     feld('bilanz').textContent = format(personenzahl) + ' Personen · ' + format(familienzahl) +
       ' Familien · ' + format(teile.length) + ' getrennte Gruppen (Personen ohne Familie einzeln gezählt)' +
       (auswaertig[0] ? ' · dazu ' + format(auswaertig[0]) + ' auswärtige Personen und ' + format(auswaertig[1]) +
@@ -495,7 +504,6 @@ body.netz-vollbild-offen { overflow: hidden; }
     const teilFarbe = (nr) => palette.teil[(farbNr.get(nr) ?? nr - 1) % palette.teil.length];
     const koordinaten = (i) => zustand.position?.get(i) ?? [knoten[i][2], knoten[i][3]];
     const massstab = () => grundmassstab * zustand.zoom;
-    let abstandX = 1, abstandY = 1;
     let zoomBild = 0;
     function zoomStoppen() { cancelAnimationFrame(zoomBild); zoomBild = 0; }
     function einpassen(lageBehalten = false, animieren = false) {
@@ -508,22 +516,18 @@ body.netz-vollbild-offen { overflow: hidden; }
       for (const i of ziel) { const [x, y] = koordinaten(i); l = Math.min(l, x); r = Math.max(r, x); o = Math.min(o, y); u = Math.max(u, y); }
       const alterMassstab = grundmassstab;
       const faktor = massstab();
-      const vorherX = mitteX - zustand.x / (faktor * abstandX);
-      const vorherY = mitteY - zustand.y / (faktor * abstandY);
+      const vorherX = mitteX - zustand.x / faktor;
+      const vorherY = mitteY - zustand.y / faktor;
       const zielX = (l + r) / 2, zielY = (o + u) / 2;
       const zielMassstab = Math.min(
         Math.max(1, breite - (fokus ? 110 : 46)) / Math.max(r - l, 10),
         Math.max(1, hoehe - (fokus ? 96 : 62)) / Math.max(u - o, 10),
         zustand.ansicht.art === 'gruppe' && !verbindung ? 14 : Infinity);
       mitteX = zielX; mitteY = zielY; grundmassstab = zielMassstab;
-      // Auf hohen und breiten Bildschirmen die Gruppe auffächern. Kreise und Schrift behalten ihre Form.
-      const auffaechern = zustand.ansicht.art === 'gruppe' && !fokus && zustand.sichtbar.length > 30;
-      const altX = abstandX, altY = abstandY;
-      abstandX = auffaechern ? Math.min(1.65, Math.max(1, (breite - 60) / (Math.max(10, r - l) * zielMassstab))) : 1;
-      abstandY = auffaechern ? Math.min(2.2, Math.max(1, (hoehe - 96) / (Math.max(10, u - o) * zielMassstab))) : 1;
+      // Netz und Verbindungspfad in beiden Achsen mit demselben Maßstab zeichnen.
       if (lageBehalten) {
-        zustand.x *= grundmassstab * abstandX / (alterMassstab * altX);
-        zustand.y *= grundmassstab * abstandY / (alterMassstab * altY);
+        zustand.x *= grundmassstab / alterMassstab;
+        zustand.y *= grundmassstab / alterMassstab;
       } else Object.assign(zustand, {zoom: 1, x: 0, y: 0});
       if (animieren && !wenigBewegung.matches) {
         const beginn = performance.now();
@@ -542,7 +546,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     }
     function bild(x, y) {
       const f = massstab();
-      return [(x - mitteX) * f * abstandX + breite / 2 + zustand.x, (y - mitteY) * f * abstandY + hoehe / 2 + zustand.y];
+      return [(x - mitteX) * f + breite / 2 + zustand.x, (y - mitteY) * f + hoehe / 2 + zustand.y];
     }
     const bildpunkt = (i) => bild(...koordinaten(i));
     function bildumriss(id) {
@@ -811,7 +815,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     const belege = personenbelege(feld, datumText);
     function personAnzeigen(v) {
       if (v.art !== 'person' || knoten[v.person][4]) return belege.schliessen();
-      zeigeVollbildBedienung(false);
+      if (ansicht.classList.contains('n-vollansicht') || breite < 700) werkzeug(null);
       const [id, name] = knoten[v.person];
       belege.zeigen(id, name, daten.lebensdaten?.[id]?.[0]);
     }
@@ -876,6 +880,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     }
     auswahlListe.addEventListener('change', () => {
       const w = auswahlListe.value;
+      if (w) werkzeug(null);
       if (w) gehe(w === 'gesamt' ? {art: 'gesamt'} : {art: 'gruppe', gruppe: w});
     });
     feld('zurueck').addEventListener('click', () => {
@@ -931,8 +936,14 @@ body.netz-vollbild-offen { overflow: hidden; }
       if (zustand.auswahl === i) einpassen();
       gehe({art: 'person', person: i});
     }
+    function merkzahl() {
+      feld('anzahl').hidden = !gemerkt.size;
+      feld('anzahl').textContent = gemerkt.size;
+      feld('merkliste').hidden = !gemerkt.size;
+      feld('leer').hidden = !!gemerkt.size;
+    }
     function merkeInListe(i) {
-      feld('merkliste').hidden = false;
+      merkzahl();
       feld('merklegende').hidden = false;
       const li = document.createElement('li');
       const zeigen = document.createElement('button');
@@ -952,7 +963,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         const nachbar = li.nextElementSibling || li.previousElementSibling;
         const ziel = nachbar?.lastElementChild;
         gemerkt.delete(i);
-        feld('merkliste').hidden = !gemerkt.size;
+        merkzahl();
         feld('merklegende').hidden = !gemerkt.size;
         li.remove();
         (ziel ?? merken).focus();
@@ -966,6 +977,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       gemerkteListe.append(li);
     }
     function alleGemerktenZeigen() {
+      werkzeug(null);
       const gruppen = new Set([...gemerkt].map(gruppeVon));
       const ziel = gruppen.size === 1 ? {art: 'gruppe', gruppe: gruppen.values().next().value} : {art: 'gesamt'};
       gehe(ziel);
@@ -1039,7 +1051,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         eintraege.forEach(([a, fa], i) => eintraege.slice(i + 1).forEach(([b, fb]) =>
           verbinden(a, b, [fa, e, fb], 'Geschwister')));
       }
-      return {netz, elternVon};
+      return {netz, elternVon, kinderJeElternteil};
     }
     function kuerzesteVerbindung(netz, von, bis, ohnePartner) {
       const vorgaenger = new Map([[von, null]]);
@@ -1116,6 +1128,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       zustand.verbindung = null;
       puls.hidden = true;
       pfadAus.hidden = true;
+      feld('diagramm').hidden = true;
       canvas.setAttribute('aria-label', bildBeschreibung);
       zoomStoppen();
       return true;
@@ -1136,9 +1149,18 @@ body.netz-vollbild-offen { overflow: hidden; }
       pfadAus.hidden = false;
       canvas.setAttribute('aria-label', 'Hervorgehobene Verbindung zwischen ' + knoten[von][1] + ' und ' + knoten[bis][1]);
       einpassen(false, true);
-      canvas.scrollIntoView({block: 'nearest'});
     }
     let beziehungen;
+    for (const art of ['vorfahren', 'nachfahren']) {
+      feld(art).onclick = () => {
+        const i = zustand.auswahl;
+        if (i === null || knoten[i][4]) return;
+        beziehungen ??= beziehungenAufbauen();
+        const aufwaerts = art === 'vorfahren';
+        const direkte = id => aufwaerts ? beziehungen.elternVon[id] : beziehungen.kinderJeElternteil.get(id);
+        window.stammbaum(ansicht, daten, i, direkte, aufwaerts);
+      };
+    }
     const kette = feld('kette');
     const verbindungStatus = feld('verbindung-status');
     function verbindungLeeren() {
@@ -1209,32 +1231,39 @@ body.netz-vollbild-offen { overflow: hidden; }
         kette.append(li);
       });
       kette.hidden = false;
+      verbindungZeichnen(von, bis, weg);
       feld('diagramm').hidden = false;
       feld('diagramm').onclick = () => window.beziehungsdiagramm(ansicht, daten, weg, beziehungen.elternVon, abstammung);
-      verbindungZeichnen(von, bis, weg);
+      if (ansicht.classList.contains('n-vollansicht')) werkzeug(null);
+      else feld('diagramm').scrollIntoView({block: 'start'});
     });
 
     // ---- Vollbild
     const ansicht = feld('ansicht');
     const vollbild = feld('vollbild');
-    const vollbildBedienung = feld('vollbild-bedienung');
-    const zoomInfo = feld('zoominfo');
-    function zeigeVollbildBedienung(offen) {
-      ansicht.classList.toggle('n-bedienung-offen', offen);
-      vollbildBedienung.setAttribute('aria-expanded', String(offen));
-    }
-    vollbildBedienung.addEventListener('click', () => {
-      const offen = !ansicht.classList.contains('n-bedienung-offen');
-      zeigeVollbildBedienung(offen);
-      if (offen) auswahlListe.focus({preventScroll: true});
+    // Zusatzinfos im Vollbild in das passende Werkzeug verschieben.
+    const zusatzinfos = [
+      ['.n-pfad', '#netz-gruppen'], ['.n-legende', '#netz-gruppen'],
+      ['.n-zoominfo', '#netz-gruppen'], ['.n-personinfo', '#netz-suche']
+    ].map(([wahl, ziel]) => {
+      const element = root.querySelector(wahl);
+      const platz = document.createComment(wahl);
+      element.before(platz);
+      return {element, platz, panel: root.querySelector(ziel)};
     });
+    let letzterVollbildstand = false;
     const aktualisiereVollbild = () => {
       const offen = document.fullscreenElement === ansicht || ansicht.classList.contains('n-bildschirm');
       ansicht.classList.toggle('n-vollansicht', offen);
       document.body.classList.toggle('netz-vollbild-offen', offen);
-      const infoPlatz = feld(offen ? 'bedienung' : 'zoomleiste');
-      if (zoomInfo.parentElement !== infoPlatz) infoPlatz.append(zoomInfo);
-      if (!offen) zeigeVollbildBedienung(false);
+      if (offen !== letzterVollbildstand) {
+        werkzeug(null);
+        for (const {element, platz, panel} of zusatzinfos) {
+          if (offen) panel.append(element);
+          else platz.after(element);
+        }
+      }
+      letzterVollbildstand = offen;
       const text = offen ? 'Vollbild schließen' : 'Vollbild öffnen';
       vollbild.setAttribute('aria-label', text);
       vollbild.title = text;
@@ -1260,6 +1289,12 @@ body.netz-vollbild-offen { overflow: hidden; }
     });
     const beiEscape = ev => {
       if (ansicht.querySelector('dialog[open]')) return;
+      if (ev.key === 'Escape' && !feld('bedienung').hidden && ansicht.clientWidth) {
+        const aktiv = root.querySelector('.n-werkzeuge [aria-expanded=true]');
+        werkzeug(null);
+        aktiv?.focus();
+        return;
+      }
       if (ev.key === 'Escape' && !feld('belege').hidden && ansicht.clientWidth) {
         belege.schliessen();
         return;
