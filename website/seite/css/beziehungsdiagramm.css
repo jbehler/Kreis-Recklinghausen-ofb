@@ -31,6 +31,14 @@ body:has(.baum[open]) { overflow: hidden; }
 .baum .baum-kopf span { display: block; font-size: .85rem; font-weight: 400; }
 .baum .baum-flaeche { flex: 1; min-height: 0; width: 100%; touch-action: none; cursor: grab; }
 .baum .baum-flaeche:active { cursor: grabbing; }
+.baum .baum-person[role=button] { cursor: pointer; }
+.baum .baum-person[role=button]:is(:hover, :focus-visible) rect:last-of-type {
+  stroke: var(--akzent); stroke-width: 3px;
+}
+#netz .baum .n-belege:not([hidden]) { bottom: 76px; max-height: calc(100% - 155px); }
+@media (max-width: 800px) {
+  #netz .baum .n-belege:not([hidden]):not(.gross) { max-height: 46%; }
+}
 .baum .baum-zoom, .baum .baum-export {
   background: var(--color-panel); border: 1px solid var(--color-border-line); box-shadow: 0 3px 14px #12382f15; padding: 4px 10px; border-radius: 12px;
 }

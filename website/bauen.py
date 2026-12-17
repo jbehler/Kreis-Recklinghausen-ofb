@@ -822,13 +822,27 @@ def familiennetz(ziel, namen):
     daten["gruppen"] = netz_gruppen(daten["knoten"], namen)
     daten["kurz"] = netz_kurznamen(daten["knoten"])
     daten["lebensdaten"] = netz_lebensdaten()
+    daten["lebensjahre"] = personenbelege(ziel, daten["lebensdaten"])
     daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
                            if p["Geschlecht"] in ("m", "w")}
     (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    personenbelege(ziel)
 
 
-def personenbelege(ziel):
+def belegte_jahre(geburt, eintraege):
+    """Nur eigene Ereignisse begrenzen die Lebenszeit. Ein Begräbnis kann im Folgejahr liegen."""
+    jahre = set()
+    todesjahre = set()
+    for art, tag in [("Geburt", geburt), *eintraege]:
+        if art not in ("Geburt", "Taufe", "Heirat", "Tod") or not re.match(r"^\d{4}(?:-|$)", tag or ""):
+            continue
+        jahr = int(tag[:4])
+        (todesjahre if art == "Tod" else jahre).add(jahr)
+    if len(todesjahre) == 1 and (not jahre or max(jahre) <= min(todesjahre)):
+        jahre.update(todesjahre)
+    return [min(jahre), max(jahre)] if jahre else None
+
+
+def personenbelege(ziel, lebensdaten):
     """Personendetails getrennt vom Netz laden, je Datei höchstens 100 Personen."""
     quellen = {}
     for datei, art in (("taufen", "Taufe"), ("heiraten", "Heirat"), ("sterbefaelle", "Tod"),
@@ -850,14 +864,23 @@ def personenbelege(ziel):
     for r in lies(DAT / "taufen_datteln.csv"):
         quellen.setdefault(r["ID"], dict(art="Taufe", ort="Datteln", datum=r["Datum_ISO"], link=r["Link"]))
 
-    # Der OFB-Export kennt die Rollen der einzelnen Erwähnungen. Nur seine
-    # Identifizierungsnotizen übernehmen, keine offenen Vorschläge aus der CSV.
+    # Der GEDCOM-Export trennt die eigene auswärtige Taufe von Erwähnungen
+    # als Elternteil. Offene Zuordnungsvorschläge bleiben unberücksichtigt.
+    eigene_taufen = defaultdict(list)
+    taufe = False
     texte = defaultdict(list)
     pid = None
     fortsetzung = False
     for zeile in (HOR / "horneburg_ofb.ged").read_text(encoding="utf-8-sig").splitlines():
         if zeile.startswith("0 "):
             pid = zeile.split("@")[1] if zeile.endswith("@ INDI") else None
+            taufe = False
+        if pid and zeile.startswith("1 "):
+            taufe = zeile == "1 CHR"
+        if pid and taufe and zeile.startswith("3 NOTE "):
+            treffer = re.search(r"\(ID ([^()]+)\)$", zeile)
+            if treffer and treffer[1] in quellen:
+                eigene_taufen[pid].append(treffer[1])
         if pid and zeile.startswith("1 NOTE Identifizierung: "):
             texte[pid].append(zeile.removeprefix("1 NOTE Identifizierung: "))
             fortsetzung = True
@@ -869,9 +892,17 @@ def personenbelege(ziel):
     personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
     familien = {f["FID"]: f for f in lies(HOR / "ofb_familien.csv")}
     pakete = defaultdict(dict)
+    zeitraeume = {}
     for pid, p in personen.items():
         eigene = [p["Taufe_ID"], *re.findall(r"\(([^)]+)\)", p["Heiraten"]), *p["Tod_ID"].split(", ")]
-        eigene = [i for i in eigene if i]
+        eigene.extend(eigene_taufen[pid])
+        for fid in filter(None, p["Ehe_Familien"].split(", ")):
+            eigene.extend(re.findall(r"\(([^)]+)\)", familien[fid]["Heirat"]))
+        eigene = list(dict.fromkeys(i for i in eigene if i))
+        zeitraum = belegte_jahre(lebensdaten.get(pid, [""])[0],
+                                 [(quellen[i]["art"], quellen[i]["datum"]) for i in eigene])
+        if zeitraum:
+            zeitraeume[pid] = zeitraum
         weitere = {i: "Auswärtiger Eintrag" for i in p["Auswaertige_Eintraege"].split(", ") if i}
         for fid in filter(None, p["Ehe_Familien"].split(", ")):
             for kind in filter(None, familien[fid]["Kinder"].split(", ")):
@@ -893,6 +924,7 @@ def personenbelege(ziel):
     for gruppe, paket in pakete.items():
         (ordner / (gruppe + ".json")).write_text(
             json.dumps(paket, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return zeitraeume
 
 
 def netz_lebensdaten():

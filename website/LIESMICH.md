@@ -26,6 +26,13 @@ unter `daten/personen/`. Die Karte lädt beim Anklicken nur die Gruppe der jewei
 Eigene Einträge und weitere Familienbelege bleiben getrennt. Bei Änderungen der Verknüpfungen müssen
 Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen.
 
+**Zeitstrahl und Stammbäume** – Das Familiennetz erhält für jede Person mit datierten eigenen
+Ereignissen den Zeitraum `lebensjahre[PID] = [erstes Jahr, letztes Jahr]`. Beide Grenzen zählen.
+Bei widersprüchlichen Sterbejahren entfällt der Tod als Grenze. Begräbnisse und Erwähnungen als
+Elternteil zählen nicht als eigener Lebensbeleg. Auswärtige Taufen werden über die eigene Taufe
+im GEDCOM-Export erkannt. Die Vorfahren- und Nachfahrenansicht nutzt dieselbe Personenkarte wie
+das Netz. Ein Wechsel der Ausgangsperson im Baum verändert die Auswahl im Netz nicht.
+
 ## Lokal ansehen
 ```
 pip install numpy wordcloud        # einmalig; ohne wordcloud fehlen nur die Wortwolken
