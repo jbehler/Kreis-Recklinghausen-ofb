@@ -123,13 +123,16 @@ def name_aus_text(text):
 def _kp(x):
     return koelner_phonetik(x)[:4]
 def text_hat_vorname(text, vn):
-    """kommt der (erste) Vorname vn im Text vor? (normiert, auch lat. Genitiv: Francisci, Annae, Joannis)"""
+    """kommt der (erste) Vorname vn im Text vor? (normiert, auch lat. Genitiv: Francisci, Annae, Joannis, auch als
+    bekannte Kurzform, z. B. Taufe Vater „Fritz“ = Heirat „Friedrich“, mit Jörg abgestimmt 12/2026)"""
     if not text or not vn:
         return False
     for x in re.split(r"[\s,&;()]+", sauber(text)):
         if not x or not x[:1].isupper():
             continue
         if ofb.vorname_token(x) == vn:
+            return True
+        if ofb.vornamen_vereinbar(ofb.vorname_token(x), vn):   # Kurzformen (vornamen_kurzformen.csv): Fritz = Friedrich
             return True
         for end in ("ae", "is", "i", "e", "a"):
             if x.lower().endswith(end) and ofb.vorname_token(x[: -len(end)] + "us") == vn:
@@ -795,13 +798,20 @@ for s_ in tode + tode_sta:
     if j_:
         r_ = uf.f(q_); todesjahr[r_] = min(todesjahr.get(r_, 9999), j_)
 
+def monat(wort):
+    """Monatsname, auch abgekürzt oder lateinisch/alt geschrieben (Dec., Sept., Novemb., Octob., Febr.) -> 1..12"""
+    w = wort.lower().strip(".").replace("dec", "dez").replace("oct", "okt").replace("maerz", "märz")
+    if len(w) < 3:
+        return None
+    return next((i for i, k in enumerate("januar februar märz april mai juni juli august september oktober november dezember".split(), 1)
+                 if k.startswith(w)), None)
+
 def geb_aus_alter(hd, txt):
     """Heiratsdatum + '45 J. 10 M. 27 T.' -> Geburtsdatum (date) oder None"""
     import datetime
-    MON = {k: i for i, k in enumerate("januar februar märz april mai juni juli august september oktober november dezember".split(), 1)}
     g = re.search(r"geb\.\s*(\d{1,2})\.\s*(\w+)\.?\s*(\d{4})", txt or "")
     if g:
-        mo = int(g[2]) if g[2].isdigit() else MON.get(g[2].lower())
+        mo = int(g[2]) if g[2].isdigit() else monat(g[2])
         try:
             if mo: return datetime.date(int(g[3]), mo, int(g[1]))
         except ValueError:
@@ -991,6 +1001,44 @@ for src, rows in _tv.items():
         uf.u(q, r0["Ziel"]); _mit_tod.add(uf.f(q)); _weg.update(id(r_) for r_ in rows)
 VORSCHLAG[:] = [r_ for r_ in VORSCHLAG if id(r_) not in _weg]
 
+# ------------------------------------------------------------ Auswärtige Einträge (auswaertige_eintraege.csv)
+# Kirchenbucheinträge anderer Pfarreien (z. B. Eickel), von uns im Original gelesen. Sie verbinden nur
+# Teilbäume im Familiennetz und zählen in keiner Statistik (mit Jörg abgestimmt 12/2026). Erst hier, nach allen
+# automatischen Regeln, eingelesen: verknüpft werden sie nur über Person=Person-Entscheidungen (J) in
+# verknuepfungen_manuell.csv, nie automatisch. Erwähnungen A:<ID>:<Rolle>, Taufe K/V/M,
+# Heirat B/F, Eltern des Bräutigams BV/BM, Eltern der Braut FV/FM.
+# Personen nur aus auswärtigen Einträgen bekommen PIDs A00001 …, Familien nur aus ihnen FIDs FA0001 …
+AUSW = L("auswaertige_eintraege.csv") if os.path.exists(P("auswaertige_eintraege.csv")) else []
+AUSW_EINHEITEN = []   # (Eintrag, Mann-Erwähnung, Frau-Erwähnung, Kind-Erwähnung, Heirat ja/nein)
+def m_a(z, rolle, vn, nn, g):
+    if sauber(vn) or sauber(nn):
+        return m(f"A:{z['ID']}:{rolle}", vn, nn, g, z)
+    return ""
+for z in AUSW:
+    if z["Art"] == "Taufe":
+        k_ = m_a(z, "K", z["VN"], z["NN"] or z["Vater_NN"] or z["Mutter_NN"], z["Geschlecht"])
+        AUSW_EINHEITEN.append((z, m_a(z, "V", z["Vater_VN"], z["Vater_NN"], "m"), m_a(z, "M", z["Mutter_VN"], z["Mutter_NN"], "w"), k_, False))
+    elif z["Art"] == "Heirat":
+        b_, f_ = m_a(z, "B", z["VN"], z["NN"], "m"), m_a(z, "F", z["Partner_VN"], z["Partner_NN"], "w")
+        AUSW_EINHEITEN.append((z, b_, f_, "", True))
+        AUSW_EINHEITEN.append((z, m_a(z, "BV", z["Vater_VN"], z["Vater_NN"], "m"), m_a(z, "BM", z["Mutter_VN"], z["Mutter_NN"], "w"), b_, False))
+        AUSW_EINHEITEN.append((z, m_a(z, "FV", z["Partner_Vater_VN"], z["Partner_Vater_NN"], "m"),
+                               m_a(z, "FM", z["Partner_Mutter_VN"], z["Partner_Mutter_NN"], "w"), f_, False))
+# Innerhalb der auswärtigen Einträge Eindeutiges automatisch zusammenführen (wie bei den Horneburger Taufen):
+# gleiches Elternpaar (beide Vornamen ähnlich, z. B. Friederike/Friederica, beide Familiennamen gleich) = dieselben
+# Eltern, also eine Familie.
+# So entstehen die Eickeler Familien aus unseren Lesungen; von Hand entschieden werden nur die Verbindungen
+# nach Horneburg und die Fälle „getaufte Person = später Verheiratete“ (verknuepfungen_manuell.csv).
+_elt = [(mm, fm) for (z, mm, fm, km, h) in AUSW_EINHEITEN if mm and fm]
+for i, (m1, f1) in enumerate(_elt):
+    for m2, f2 in _elt[i + 1:]:
+        if vn_aehnlich(info[m1]["vn"], info[m2]["vn"]) and vn_aehnlich(info[f1]["vn"], info[f2]["vn"]) \
+                and fam(info[m1]["nn"]) == fam(info[m2]["nn"]) and fam(info[f1]["nn"]) == fam(info[f2]["nn"]):
+            uf.u(m1, m2); uf.u(f1, f2)
+for (t_, q_, z_) in sorted(ERZWUNGEN):
+    if t_ == "Person=Person" and (q_.startswith("A:") or z_.startswith("A:")) and q_ in info and z_ in info:
+        uf.u(q_, z_)
+
 # ------------------------------------------------------------ Personen bilden
 gruppen_p = defaultdict(list)
 for k in info:
@@ -1013,11 +1061,19 @@ if os.path.exists(P("wikitree_ids_manuell.csv")):
 def sortkey(k):
     q = info[k]["q"]
     return q.get("Datum_ISO") or q.get("Datum_Tod") or q.get("Datum_Begraebnis") or "9999"
-reihen = sorted(gruppen_p.values(), key=lambda g: min(sortkey(k) for k in g))
+# Horneburger Personen I…, nur nach Horneburger Erwähnungen sortiert (PIDs bleiben stabil); Personen nur aus
+# auswärtigen Einträgen A… (eigene Zählung)
+ist_aus = lambda k: k.startswith("A:")
+reihen = sorted((g for g in gruppen_p.values() if not all(map(ist_aus, g))),
+                key=lambda g: min(sortkey(k) for k in g if not ist_aus(k)))
 pid = {}
 for n, g in enumerate(reihen, 1):
     for k in g:
         pid[k] = f"I{n:05d}"
+for n, g in enumerate(sorted((g for g in gruppen_p.values() if all(map(ist_aus, g))),
+                             key=lambda g: (min(sortkey(k) for k in g), min(g))), 1):
+    for k in g:
+        pid[k] = f"A{n:05d}"
 
 # Familien: jede fam_uf-Wurzel mit Mann/Frau-Personen
 familien = {}
@@ -1043,17 +1099,56 @@ fid = {}
 for n, (r, f) in enumerate(sorted(familien.items(), key=lambda kv: min([jahr(h["Datum_ISO"]) or 9999 for h in kv[1]["heirat"]] +
                                                                     [jahr(t["Datum_ISO"]) or 9999 for t in kv[1]["taufen"]])), 1):
     fid[r] = f"F{n:05d}"; f["id"] = fid[r]
+for f in familien.values():
+    f.update({"auswaertig": False, "aus_heirat": [], "aus_kinder": set()})
+
+# Familien aus auswärtigen Einträgen: gleiches Elternpaar (dieselben Personen) = eine Familie; hat eine Horneburger
+# Familie dasselbe Paar, kommt das Kind bzw. die Heirat dorthin. Sonst neue Familie FA… (zählt in keiner Statistik).
+fam_paar = {}
+for f in familien.values():
+    if f["mann"] and f["frau"]:
+        fam_paar.setdefault((f["mann"], f["frau"]), f)
+aus_fam = {}
+# Erst die Einträge mit beiden Eltern, dann die mit nur einem Elternteil (z. B. Brautvater ohne Vornamen und
+# ohne Mutter, Eickel 1896): gehört das Kind schon zu einer auswärtigen Familie mit genau diesem Elternteil,
+# kommt der Eintrag dorthin statt in eine eigene Familie (sonst „mehrere Elternfamilien“).
+_einheiten = sorted(AUSW_EINHEITEN, key=lambda e: not (pid.get(e[1]) and pid.get(e[2])))
+for z, mm, fm, km, ist_heirat in _einheiten:
+    mann, frau = pid.get(mm, ""), pid.get(fm, "")
+    if not mann and not frau:
+        continue
+    f = fam_paar.get((mann, frau)) if mann and frau else None
+    if f is None and km and not (mann and frau):
+        f = next((g for g in aus_fam.values() if pid[km] in g["aus_kinder"]
+                  and (g["mann"] == mann if mann else g["frau"] == frau)), None)
+        if f is not None:
+            f["aus"].append(z)
+    if f is None:
+        schl = (mann, frau) if mann and frau else ("EINZEL", z["ID"], mann, frau)
+        f = aus_fam.setdefault(schl, {"mann": mann, "frau": frau, "heirat": [], "taufen": [], "auswaertig": True,
+                                      "aus_heirat": [], "aus_kinder": set(), "aus": []})
+        f["aus"].append(z)
+    if ist_heirat:
+        f["aus_heirat"].append(z)
+    if km:
+        f["aus_kinder"].add(pid[km])
+for n, (schl, f) in enumerate(sorted(aus_fam.items(), key=lambda kv: (min(z["Datum_ISO"] for z in kv[1]["aus"]), str(kv[0]))), 1):
+    f["id"] = f"FA{n:04d}"
+    familien[f"AUS:{n}"] = f
 
 # Person-Daten zusammenstellen
 personen = {}
 for k, p in pid.items():
     d = personen.setdefault(p, {"PID": p, "vn": [], "nn": [], "g": set(), "taufe": [], "heirat": [], "tod": [], "eltern_fam": set(),
-                                "ehe_fam": set(), "wt": set()})
+                                "ehe_fam": set(), "wt": set(), "aus": []})
     q = info[k]["q"]; typ, eid, rolle = k.split(":")
-    d["vn"].append(info[k]["vn"]); d["nn"].append(info[k]["nn"])
+    if typ != "A" or p.startswith("A"):   # Namen Horneburger Personen nur aus Horneburger Quellen
+        d["vn"].append(info[k]["vn"]); d["nn"].append(info[k]["nn"])
     if k in wt_manuell: d["wt"].add(wt_manuell[k])
     if info[k]["g"] in ("m", "w"): d["g"].add(info[k]["g"])
-    if rolle == "K":
+    if typ == "A":   # auswärtiger Eintrag: nur Verbindung, nicht als Taufe/Heirat der Person zählen
+        if q not in d["aus"]: d["aus"].append(q)
+    elif rolle == "K":
         d["taufe"].append(q)
         if eid in wt: d["wt"].add(wt[eid])
     elif rolle == "D":
@@ -1063,6 +1158,8 @@ for k, p in pid.items():
 for r, f in familien.items():
     for t in f["taufen"]:
         personen[pid[f"T:{t['ID']}:K"]]["eltern_fam"].add(f["id"])
+    for k_ in f["aus_kinder"]:
+        personen[k_]["eltern_fam"].add(f["id"])
     for x in ("mann", "frau"):
         if f[x]:
             personen[f[x]]["ehe_fam"].add(f["id"])
@@ -1075,6 +1172,7 @@ for r, f in familien.items():
 # Familie (dann eher Tod->Person) -> Vorschlag. Ziel = ID einer Heirat oder Taufe der Familie (bleibt stabil).
 for f in familien.values():
     f["tod_kinder"] = set()
+    f["man_kinder"] = set()
 fam_von_id = {}
 for f in familien.values():
     for h in f["heirat"]: fam_von_id[h["ID"]] = f
@@ -1092,7 +1190,7 @@ def tod_datum(d):
 
 fam_nach_nn = defaultdict(list)
 for f in familien.values():
-    if f["mann"] and f["frau"]:
+    if f["mann"] and f["frau"] and not f["auswaertig"]:   # auswärtige Familien bekommen keine Horneburger Sterbefälle
         for c in {fam(n) for n in personen[f["mann"]]["nn"] if fam(n)}:
             fam_nach_nn[c].append(f)
 tod_familie_n = 0
@@ -1174,6 +1272,71 @@ for p, d in sorted(personen.items()):
         tod_familie_n += 1
 print(f"Tod->Familie: {tod_familie_n} Verstorbene ohne Taufe einer Familie zugeordnet")
 
+# ------------------------------------------------------------ 4b. Kind -> Familie (manuell, ohne Horneburger Taufe)
+# Ordnet eine Person ohne Horneburger Taufe (Erwähnung, z. B. H:<Heirat-ID>:B) einer Elternfamilie zu.
+# Ziel = ID einer Heirat oder Taufe der Elternfamilie (wie bei Tod->Familie).
+kind_familie_n = 0
+for (t_, q_, z_) in sorted(ERZWUNGEN):
+    if t_ != "Kind->Familie":
+        continue
+    p = pid.get(q_)
+    ziel_f = fam_von_id.get(z_)
+    if p and ziel_f:
+        personen[p]["eltern_fam"].add(ziel_f["id"])
+        ziel_f["man_kinder"].add(p)
+        kind_familie_n += 1
+if kind_familie_n:
+    print(f"Kind->Familie: {kind_familie_n} Personen ohne Taufe einer Elternfamilie zugeordnet")
+
+# ------------------------------------------------------------ 4c. Geschwister (manuell, gemeinsame Eltern ohne eigenen Eintrag)
+# Verbindet zwei Personen als Geschwister (Quelle/Ziel als Erwähnung, z. B. H:<ID>:F).
+# Hat eine schon eine Elternfamilie, kommt die andere dazu; sonst entsteht eine auswärtige Elternfamilie (FA…, zählt in keiner Statistik).
+geschw_n = 0
+fam_nach_fid = {f["id"]: f for f in familien.values()}
+for (t_, q_, z_) in sorted(ERZWUNGEN):
+    if t_ != "Geschwister":
+        continue
+    pa, pb = pid.get(q_), pid.get(z_)
+    if not (pa and pb) or pa == pb:
+        continue
+    ef = sorted(personen[pa]["eltern_fam"] | personen[pb]["eltern_fam"])
+    if ef:
+        ziel_f = fam_nach_fid[ef[0]]
+    else:
+        fid_g = f"FA_G{geschw_n + 1:04d}"
+        ziel_f = {"id": fid_g, "mann": "", "frau": "", "heirat": [], "taufen": [], "auswaertig": True,
+                  "aus_heirat": [], "aus_kinder": set(), "aus": [], "tod_kinder": set(), "man_kinder": set()}
+        familien[f"GESCHW:{geschw_n + 1}"] = ziel_f
+        fam_nach_fid[fid_g] = ziel_f
+    for px in (pa, pb):
+        if ziel_f["id"] not in personen[px]["eltern_fam"]:
+            personen[px]["eltern_fam"].add(ziel_f["id"])
+            ziel_f["man_kinder"].add(px)
+    geschw_n += 1
+if geschw_n:
+    print(f"Geschwister: {geschw_n} Geschwister-Verbindung(en) eingetragen")
+
+# Auswärtige nur als Verbindung: Gruppen (über Familien verbunden) ohne Horneburger Person fallen weg,
+# z. B. solange die Person=Person-Entscheidungen zu einem auswärtigen Eintrag noch offen sind
+_auf = UF()
+for f in familien.values():
+    glieder = [x for x in (f["mann"], f["frau"]) if x] + [pid[f"T:{t['ID']}:K"] for t in f["taufen"]] + sorted(f["tod_kinder"] | f["man_kinder"] | f["aus_kinder"])
+    _auf.f("FAM:" + f["id"])
+    for x in glieder:
+        _auf.u(x, "FAM:" + f["id"])
+_mit_hor = {_auf.f(p) for p in personen if not p.startswith("A")}
+for p in [p for p in personen if p.startswith("A") and _auf.f(p) not in _mit_hor]:
+    del personen[p]
+for r in [r for r, f in familien.items() if f["auswaertig"] and _auf.f("FAM:" + f["id"]) not in _mit_hor]:
+    del familien[r]
+_neu = {f["id"]: f"FA{n:04d}" for n, f in enumerate(sorted((f for f in familien.values() if f["auswaertig"]), key=lambda f: f["id"]), 1)}
+for f in familien.values():
+    f["id"] = _neu.get(f["id"], f["id"])
+for d in personen.values():
+    d["eltern_fam"] = {_neu.get(x, x) for x in d["eltern_fam"]}
+    d["ehe_fam"] = {_neu.get(x, x) for x in d["ehe_fam"]}
+print(f"Auswärtige: {sum(p.startswith('A') for p in personen)} Personen, {len(_neu)} Familien als Verbindung im Netz")
+
 def bester_name(d):
     # Taufname bevorzugen, sonst längster
     vn = d["taufe"][0]["Kind_Vorname"] if d["taufe"] else max(d["vn"], key=len)
@@ -1204,15 +1367,18 @@ for p, d in sorted(personen.items()):
                  "Heiraten": ", ".join(f"{h['Datum_ISO']} ({h['ID']})" for h in d["heirat"]),
                  "Tod": (s["Datum_Tod"] or s["Datum_Begraebnis"]) if s else "", "Tod_ID": ", ".join(x["ID"] for x in d["tod"]),
                  "Eltern_Familie": ", ".join(sorted(d["eltern_fam"])), "Ehe_Familien": ", ".join(sorted(d["ehe_fam"])),
-                 "WikiTree_ID": ", ".join(sorted(d["wt"])), "Konflikt": "; ".join(k for pp, k in konflikte if pp == p)})
+                 "WikiTree_ID": ", ".join(sorted(d["wt"])), "Konflikt": "; ".join(k for pp, k in konflikte if pp == p),
+                 "Auswaertig": "J" if p.startswith("A") else "",
+                 "Auswaertige_Eintraege": ", ".join(z["ID"] for z in d["aus"])})
 schreiben("ofb_personen.csv", prow, list(prow[0].keys()))
 pname = {r["PID"]: f"{r['Vorname']} {r['Familienname']}".strip() for r in prow}
 frow = []
 for r, f in sorted(familien.items(), key=lambda kv: kv[1]["id"]):
-    kinder = sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]} | f["tod_kinder"])
+    kinder = sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]} | f["tod_kinder"] | f["man_kinder"] | f["aus_kinder"])
     frow.append({"FID": f["id"], "Mann": f["mann"], "Mann_Name": pname.get(f["mann"], ""), "Frau": f["frau"],
-                 "Frau_Name": pname.get(f["frau"], ""), "Heirat": ", ".join(f"{h['Datum_ISO']} ({h['ID']})" for h in f["heirat"]),
-                 "Kinder": ", ".join(kinder), "Anzahl_Kinder": len(kinder)})
+                 "Frau_Name": pname.get(f["frau"], ""),
+                 "Heirat": ", ".join(f"{h['Datum_ISO']} ({h['ID']})" for h in f["heirat"] + f["aus_heirat"]),
+                 "Kinder": ", ".join(kinder), "Anzahl_Kinder": len(kinder), "Auswaertig": "J" if f["auswaertig"] else ""})
 schreiben("ofb_familien.csv", frow, list(frow[0].keys()))
 for (t_, q_, z_) in sorted(VERBOTEN):   # abgelehnte Auto-Verknüpfungen erhalten
     AUTO.append({"Entscheidung": "N", "Typ": t_, "Quelle": q_, "Ziel": z_, "Grund": "abgelehnt"})
@@ -1243,6 +1409,14 @@ def sour(q, typ):
         QUELLEN[sig] = f"S{len(QUELLEN)+1}"
     return [f"2 SOUR @{QUELLEN[sig]}@", f"3 PAGE {sig}, Bild {sta.bildnr(q.get('Matricula_Bild') or q.get('Bild'))}, {'' if q.get('STA') else 'S. '}{q['KB_Seite']}: {cl(q['Datum_Quelle'])[:120]}",
             f"3 NOTE {q['Link']} (ID {q['ID']})"]
+QUELLEN_A = {}
+def sour_a(z):
+    """Quelle eines auswärtigen Eintrags (auswaertige_eintraege.csv)"""
+    sk = (z["Ort"], z["Pfarrei"], z["Signatur"], z["Link"].split("?")[0])
+    if sk not in QUELLEN_A:
+        QUELLEN_A[sk] = f"SA{len(QUELLEN_A)+1}"
+    return [f"2 SOUR @{QUELLEN_A[sk]}@", f"3 PAGE {z['Signatur']}, Bild {z['Bild']}, Nr. {z['Nr']}: {cl(z['Datum_Quelle'])[:120]}",
+            f"3 NOTE {z['Link']} (ID {z['ID']})"]
 # Begründungen aus verknuepfungen_manuell.csv den Personen zuordnen
 BEGR = defaultdict(list)
 for r_ in (L("verknuepfungen_manuell.csv") if os.path.exists(P("verknuepfungen_manuell.csv")) else []):
@@ -1275,6 +1449,11 @@ for p, d in sorted(personen.items()):
         if s["Stand_Beruf_Ort"]: G.append(f"1 NOTE Sterbeeintrag{' Standesamt' if s.get('STA') else ''}: {cl(s['Stand_Beruf_Ort'])}")
         if s.get("STA") and (s.get("Geburtsdatum_Geburtsort") or s.get("Eltern")):
             G.append(f"1 NOTE Standesamt: {cl(s.get('Geburtsdatum_Geburtsort'))}; Eltern: {cl(s.get('Eltern')) or '-'}; Ehe: {cl(s.get('Ehepartner')) or '-'}")
+    if p.startswith("A"):
+        G += ["1 _AUSW J", "1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik"]
+    for z in d["aus"]:
+        if z["Art"] == "Taufe" and pid.get(f"A:{z['ID']}:K") == p:   # eigene auswärtige Taufe
+            G += ["1 CHR", f"2 DATE {gd(z['Datum_ISO'])}", f"2 PLAC {z['Ort']}, Westfalen, Deutschland"] + sour_a(z)
     for w_ in sorted(d["wt"]): G.append(f"1 NOTE WikiTree: https://www.wikitree.com/wiki/{w_}")
     for b_ in BEGR.get(p, []):
         t_ = "Identifizierung: " + cl(re.sub(r"\s*\[\[([^\]]+)\]\]", r" (\1)", b_))
@@ -1295,7 +1474,13 @@ for r, f in sorted(familien.items(), key=lambda kv: kv[1]["id"]):
         if z: G.append(f"2 NOTE Zeugen: {cl(z)}")
         if h["Bemerkung"]: G.append(f"2 NOTE {cl(h['Bemerkung'])[:240]}")
         G += sour(h, "H")
-    for k in sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]} | f["tod_kinder"]):
+    for z in f["aus_heirat"]:
+        G += ["1 MARR", f"2 DATE {gd(z['Datum_ISO'])}", f"2 PLAC {z['Ort']}, Westfalen, Deutschland"]
+        if z["Paten_Zeugen"]: G.append(f"2 NOTE Zeugen: {cl(z['Paten_Zeugen'])}")
+        G += sour_a(z)
+    if f["auswaertig"]:
+        G += ["1 _AUSW J", "1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik"]
+    for k in sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]} | f["tod_kinder"] | f["man_kinder"] | f["aus_kinder"]):
         G.append(f"1 CHIL @{k}@")
 for sig, sid in QUELLEN.items():
     if sig.startswith("STA_"):
@@ -1304,6 +1489,8 @@ for sig, sid in QUELLEN.items():
         continue
     G += [f"0 @{sid}@ SOUR", f"1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, {sig}",
           f"1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/{sig}/"]
+for (ort, pfarrei, sig, url), sid in QUELLEN_A.items():
+    G += [f"0 @{sid}@ SOUR", f"1 TITL Kath. Kirchenbuch {ort}, {pfarrei}, {sig}", f"1 PUBL {url}"]
 G.append("0 TRLR")
 with open(P("horneburg_ofb.ged"), "w", encoding="utf-8", newline="\r\n") as f:
     f.write("\n".join(G) + "\n")

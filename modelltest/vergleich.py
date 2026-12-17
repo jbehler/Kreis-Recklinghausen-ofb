@@ -2,7 +2,8 @@
 """Vergleicht Modell-Lesungen von Taufeinträgen mit unseren Lesungen (Referenz).
 python3 modelltest/vergleich.py <modell>
 Liest modelltest/antworten/<modell>/<Test>.txt (komplette Modellantwort; ausgewertet wird der
-CSV-Block mit Kopfzeile ab "Nr;"), Testliste aus testbilder.csv, Aufwand aus protokoll.csv.
+CSV-Block mit Kopfzeile ab "Nr;") oder die kompakte Lesung <Test>.kurz.
+Testliste aus testbilder.csv, Aufwand aus protokoll.csv bzw. aufwand.csv.
 Schreibt modelltest/ergebnis_<modell>.csv (jedes Feld einzeln) und gibt Übersichten aus.
 
 Bewertung je Feld (nach Normalisierung: klein, ohne ?, Satzzeichen, mehrfache Leerzeichen):
@@ -54,6 +55,13 @@ def paten(r):
 
 def antwort_lesen(pfad):
     txt = open(pfad, encoding="utf-8-sig").read()
+    if pfad.endswith(".kurz"):
+        if R not in sys.path:
+            sys.path.insert(0, R)
+        from erfassung.kurz import lesen
+        buch, bild = os.path.basename(pfad).removesuffix(".kurz").rsplit("_", 1)
+        lesung = lesen(txt, buch, int(bild), "taufen")
+        return [dict(r, Nr=str(int(r["ID"].split("-")[-1]))) for r in lesung.eintraege]
     zeilen = txt.splitlines()
     for i, z in enumerate(zeilen):
         if z.strip().lstrip("`").startswith("Nr;"):
@@ -92,7 +100,11 @@ def feld_bewerten(feld, r, a):
         rv, av = r.get(feld, ""), a.get(feld, "") or ""
         kurz = feld.replace("_Vorname", "_VN").replace("_Nachname", "_NN")
         ref_uns = "?" in rv or feld in r.get("Unsicher", "") or kurz in r.get("Unsicher", "")
-        mod_uns = "?" in av or feld in (a.get("Unsicher", "") or "")
+        unsicher = a.get("Unsicher", "") or ""
+        mod_uns = "?" in av or feld in unsicher or kurz in unsicher
+        if feld == "Datum_ISO" and (re.search(r"\b(Tag|Monat|Jahr|Datum|Datum_Quelle)\b", unsicher)
+                                    or "?" in (a.get("Datum_Quelle") or "")):
+            mod_uns = True
         if feld == "Datum_ISO":
             # gleicher Monat zählt nur dann als ähnlich, wenn eine Seite keinen Tag hat; anderer Tag = falsch
             q = 1.0 if rv.strip() == av.strip() else (0.85 if rv[:7] == av[:7] and rv[:7] and min(len(rv.strip()), len(av.strip())) < 10 else 0.0)
@@ -120,9 +132,15 @@ def main():
         for p in L(os.path.join(D, "protokoll.csv")):
             if p.get("Modell", "").strip() and p.get("Test"):
                 prot[(p["Modell"].strip(), p["Test"].strip())] = p
+    aufwand = os.path.join(D, "antworten", modell, "aufwand.csv")
+    if os.path.exists(aufwand):
+        for p in L(aufwand):
+            prot[(modell, p["Test"])] = {"Minuten": f"{int(p['Sekunden'])/60:.1f}", "Nachfragen": "0"}
     zeilen, je_test, je_feld = [], [], defaultdict(Counter)
     for t in L(os.path.join(D, "testbilder.csv")):
         pfad = os.path.join(D, "antworten", modell, t["Test"] + ".txt")
+        if not os.path.exists(pfad):
+            pfad = os.path.splitext(pfad)[0] + ".kurz"
         if not os.path.exists(pfad): continue
         ref = ref_all[(t["Ort"], t["Signatur"], int(t["Bild"]))]
         ant = antwort_lesen(pfad)

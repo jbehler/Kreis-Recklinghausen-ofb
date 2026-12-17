@@ -38,6 +38,13 @@ def lies(pfad):
         return list(csv.DictReader(f, delimiter=";"))
 
 
+def hor_ofb(datei):
+    """ofb_personen.csv bzw. ofb_familien.csv von Horneburg ohne auswärtige Personen/Familien (Spalte Auswaertig = J,
+    aus horneburg/auswaertige_eintraege.csv). Diese verbinden nur Teilbäume im Familiennetz und zählen in keiner
+    Statistik (mit Jörg abgestimmt 12/2026)."""
+    return [z for z in lies(HOR / datei) if z.get("Auswaertig") != "J"]
+
+
 def schreib(pfad, kopf, zeilen):
     with open(pfad, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
@@ -186,14 +193,12 @@ def ereignisse():
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Heiraten", z["Datum_ISO"], [z["Br_NN"], z["Braut_NN"]]))
-    for z in waltroper_sterbefaelle():
-        erg["Waltrop"].append(("Sterbefälle", sterbedatum(z), [z["NN"]]))
+    for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
+                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
+        if pfad.exists():
+            for z in lies(pfad):
+                erg[ort].append(("Sterbefälle", sterbedatum(z), [z["NN"]]))
     return erg
-
-
-def waltroper_sterbefaelle():
-    pfad = WAL / "sterbefaelle_waltrop.csv"
-    return lies(pfad) if pfad.exists() else []
 
 
 def sterbedatum(z):
@@ -245,7 +250,7 @@ FAMILIEN_MAX = 200   # so viele Namen je Ort stehen in familien.csv (Auswahl auf
 
 
 def ds_familien(erg, ziel, namen):
-    personen = lies(HOR / "ofb_personen.csv")
+    personen = hor_ofb("ofb_personen.csv")
     fam, jz, wolke = [], [], []
     for ort in ORTE:
         schreibw = defaultdict(Counter)    # schluessel -> Schreibweise -> Anzahl
@@ -323,7 +328,7 @@ def ds_vornamen(taufen, ziel):
 
 def ds_kindersterblichkeit(ziel):
     n = defaultdict(lambda: [0, 0, 0])
-    for p in lies(HOR / "ofb_personen.csv"):
+    for p in hor_ofb("ofb_personen.csv"):
         t = datum(p["Taufe"])
         if not t:
             continue
@@ -362,10 +367,10 @@ def geburt_aus_bemerkung(bemerkung, taufe):
 
 def ds_erstes_kind(ziel):
     """Je Familie mit genauem Heiratsdatum: Abstand Hochzeit -> erstes bekanntes Kind (Geburt, sonst Taufe)."""
-    personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
+    personen = {p["PID"]: p for p in hor_ofb("ofb_personen.csv")}
     taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
     zeilen = []
-    for f in lies(HOR / "ofb_familien.csv"):
+    for f in hor_ofb("ofb_familien.csv"):
         heirat = datum(f["Heirat"][:10])
         if not heirat:
             continue
@@ -482,7 +487,7 @@ def ds_lebensalter(ziel):
     taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
     kb = {s["ID"]: s for s in lies(HOR / "sterbefaelle.csv")}
     sta = {s["ID"]: s for s in lies(HOR / "standesamt_sterbefaelle.csv")}
-    personen = [p for p in lies(HOR / "ofb_personen.csv") if p["Tod_ID"]]
+    personen = [p for p in hor_ofb("ofb_personen.csv") if p["Tod_ID"]]
 
     def erster_vorname(p):
         return (p["Vorname"].split() or [""])[0].lower()
@@ -541,7 +546,7 @@ def ds_heiratsalter(ziel):
     kb = {h["ID"]: h for h in lies(HOR / "heiraten.csv")}
     sta = {h["ID"]: h for h in lies(HOR / "standesamt_heiraten.csv")}
     zeilen = []
-    for p in lies(HOR / "ofb_personen.csv"):
+    for p in hor_ofb("ofb_personen.csv"):
         if p["Geschlecht"] not in ("m", "w"):
             continue
         ehen = []
@@ -652,7 +657,7 @@ def ds_todesursachen(ziel):
     taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
     sta = {s["ID"]: s for s in lies(HOR / "standesamt_sterbefaelle.csv")}
     person = {}
-    for p in lies(HOR / "ofb_personen.csv"):
+    for p in hor_ofb("ofb_personen.csv"):
         for i in p["Tod_ID"].split(","):
             if i.strip():
                 person[i.strip()] = p
@@ -779,8 +784,11 @@ def ds_quellen(ziel):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(z["Datum_ISO"]))
-    for z in waltroper_sterbefaelle():
-        eintr[("Waltrop", z["Signatur"])].append(jahr(sterbedatum(z)))
+    for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
+                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
+        if pfad.exists():
+            for z in lies(pfad):
+                eintr[(ort, z["Signatur"])].append(jahr(sterbedatum(z)))
     sta = {"Sterbefälle": [jahr(z["Datum_Tod_ISO"]) for z in lies(HOR / "standesamt_sterbefaelle.csv")],
            "Heiraten": [jahr(z["Datum_ISO"]) for z in lies(HOR / "standesamt_heiraten.csv")]}
     ordner = {"Horneburg": HOR, "Datteln": DAT, "Waltrop": WAL, "Ahsen": AHS}
@@ -813,7 +821,141 @@ def familiennetz(ziel, namen):
         daten = json.loads((Path(tmp) / "horneburg-familiennetz.json").read_text(encoding="utf-8"))
     daten["gruppen"] = netz_gruppen(daten["knoten"], namen)
     daten["kurz"] = netz_kurznamen(daten["knoten"])
+    # Ohne Traueintrag belegt ein gemeinsames Kind nur die Elternschaft.
+    daten["heiraten"] = {}
+    for f in lies(HOR / "ofb_familien.csv"):
+        if f["Heirat"]:
+            jahr = re.match(r"\d{4}", f["Heirat"])
+            daten["heiraten"][f["FID"]] = jahr[0] if jahr else "?"
+    daten["lebensdaten"] = netz_lebensdaten()
+    daten["lebensjahre"] = personenbelege(ziel, daten["lebensdaten"])
+    daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
+                           if p["Geschlecht"] in ("m", "w")}
     (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+def belegte_jahre(geburt, eintraege):
+    """Nur eigene Ereignisse begrenzen die Lebenszeit. Ein Begräbnis kann im Folgejahr liegen."""
+    jahre = set()
+    todesjahre = set()
+    for art, tag in [("Geburt", geburt), *eintraege]:
+        if art not in ("Geburt", "Taufe", "Heirat", "Tod") or not re.match(r"^\d{4}(?:-|$)", tag or ""):
+            continue
+        jahr = int(tag[:4])
+        (todesjahre if art == "Tod" else jahre).add(jahr)
+    if len(todesjahre) == 1 and (not jahre or max(jahre) <= min(todesjahre)):
+        jahre.update(todesjahre)
+    return [min(jahre), max(jahre)] if jahre else None
+
+
+def personenbelege(ziel, lebensdaten):
+    """Personendetails getrennt vom Netz laden, je Datei höchstens 100 Personen."""
+    quellen = {}
+    for datei, art in (("taufen", "Taufe"), ("heiraten", "Heirat"), ("sterbefaelle", "Tod"),
+                       ("standesamt_heiraten", "Heirat"), ("standesamt_sterbefaelle", "Tod"),
+                       ("auswaertige_eintraege", "Eintrag")):
+        for r in lies(HOR / (datei + ".csv")):
+            typ = r.get("Art", art)
+            tag = r.get("Datum_ISO") or r.get("Datum_Tod") or r.get("Datum_Tod_ISO")
+            if not tag and r.get("Datum_Begraebnis"):
+                tag, typ = r["Datum_Begraebnis"], "Begräbnis"
+            ort = "Standesamt Waltrop" if "Band" in r else r.get("Ort", "Horneburg")
+            # Einzelne ältere Bemerkungen enthalten ein unmaskiertes Trennzeichen.
+            link = (r.get(None) or [r["Link"]])[-1]
+            q = dict(art=typ, ort=ort, datum=tag or "", link=link)
+            if "Band" in r:
+                q["band"] = r["Band"]
+            quellen[r["ID"]] = q
+
+    for r in lies(DAT / "taufen_datteln.csv"):
+        quellen.setdefault(r["ID"], dict(art="Taufe", ort="Datteln", datum=r["Datum_ISO"], link=r["Link"]))
+
+    # Der GEDCOM-Export trennt die eigene auswärtige Taufe von Erwähnungen
+    # als Elternteil. Offene Zuordnungsvorschläge bleiben unberücksichtigt.
+    eigene_taufen = defaultdict(list)
+    taufe = False
+    texte = defaultdict(list)
+    pid = None
+    fortsetzung = False
+    for zeile in (HOR / "horneburg_ofb.ged").read_text(encoding="utf-8-sig").splitlines():
+        if zeile.startswith("0 "):
+            pid = zeile.split("@")[1] if zeile.endswith("@ INDI") else None
+            taufe = False
+        if pid and zeile.startswith("1 "):
+            taufe = zeile == "1 CHR"
+        if pid and taufe and zeile.startswith("3 NOTE "):
+            treffer = re.search(r"\(ID ([^()]+)\)$", zeile)
+            if treffer and treffer[1] in quellen:
+                eigene_taufen[pid].append(treffer[1])
+        if pid and zeile.startswith("1 NOTE Identifizierung: "):
+            texte[pid].append(zeile.removeprefix("1 NOTE Identifizierung: "))
+            fortsetzung = True
+        elif fortsetzung and zeile.startswith("2 CONC "):
+            texte[pid][-1] += zeile[7:]
+        else:
+            fortsetzung = False
+
+    personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
+    familien = {f["FID"]: f for f in lies(HOR / "ofb_familien.csv")}
+    pakete = defaultdict(dict)
+    zeitraeume = {}
+    for pid, p in personen.items():
+        eigene = [p["Taufe_ID"], *re.findall(r"\(([^)]+)\)", p["Heiraten"]), *p["Tod_ID"].split(", ")]
+        eigene.extend(eigene_taufen[pid])
+        for fid in filter(None, p["Ehe_Familien"].split(", ")):
+            eigene.extend(re.findall(r"\(([^)]+)\)", familien[fid]["Heirat"]))
+        eigene = list(dict.fromkeys(i for i in eigene if i))
+        zeitraum = belegte_jahre(lebensdaten.get(pid, [""])[0],
+                                 [(quellen[i]["art"], quellen[i]["datum"]) for i in eigene])
+        if zeitraum:
+            zeitraeume[pid] = zeitraum
+        weitere = {i: "Auswärtiger Eintrag" for i in p["Auswaertige_Eintraege"].split(", ") if i}
+        for fid in filter(None, p["Ehe_Familien"].split(", ")):
+            for kind in filter(None, familien[fid]["Kinder"].split(", ")):
+                k = personen[kind]
+                name = (k["Vorname"] + " " + k["Familienname"]).strip() or kind
+                if k["Taufe_ID"]:
+                    weitere[k["Taufe_ID"]] = "Kind · " + name
+                else:
+                    for i in filter(None, k["Tod_ID"].split(", ")):
+                        weitere[i] = "Kind · " + name
+        for i in eigene:
+            weitere.pop(i, None)
+        refs = {i for t in texte[pid] for i in re.findall(r"\(([^()]+)\)", t) if i in quellen}
+        ids = sorted(set(eigene) | weitere.keys() | refs)
+        pakete[pid[:-2]][pid] = dict(eigene=eigene, weitere=weitere, texte=texte[pid],
+                                       quellen={i: quellen[i] for i in ids})
+    ordner = ziel / "personen"
+    ordner.mkdir(exist_ok=True)
+    for gruppe, paket in pakete.items():
+        (ordner / (gruppe + ".json")).write_text(
+            json.dumps(paket, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return zeitraeume
+
+
+def netz_lebensdaten():
+    """Belegte Geburt, ersatzweise gekennzeichnete Taufe, und Tod je Personen-ID."""
+    taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
+    sterbefaelle = {s["ID"]: s for datei in ("sterbefaelle.csv", "standesamt_sterbefaelle.csv")
+                   for s in lies(HOR / datei)}
+    daten = {}
+    for p in lies(HOR / "ofb_personen.csv"):
+        geburt, art = geburt_der_person(p, taufen)
+        if art is None:
+            geburt = geburt_in_angabe(taufen.get(p["Taufe_ID"], {}).get("Bemerkung"))
+        elif art == "Taufe":
+            geburt = None
+        if not geburt:
+            tod = datum(p["Tod"])
+            for eintrag in p["Tod_ID"].split(","):
+                s = sterbefaelle.get(eintrag.strip(), {})
+                g = geburt_in_angabe(s.get("Geburtsdatum_Geburtsort")) or geburt_in_angabe(s.get("Alter"))
+                if g and (tod is None or g <= tod):
+                    geburt = g
+                    break
+        if geburt or p["Taufe"] or p["Tod"]:
+            daten[p["PID"]] = [geburt.isoformat() if geburt else "", p["Taufe"], p["Tod"]]
+    return daten
 
 
 def netz_kurznamen(knoten):
@@ -841,8 +983,9 @@ def netz_gruppen(knoten, namen):
     """Benennt die Gruppen des Familiennetzes nach den zwei häufigsten Familiennamen (Schreibvarianten
     zusammengefasst wie bei den Familiennamen) und dem Zeitraum der Ereignisse ihrer Personen.
     Knoten: [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe (größere Gruppen), ...].
-    Teilgruppen (art "t") tragen in "in" die Gruppe, zu der sie gehören."""
-    personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
+    Teilgruppen (art "t") tragen in "in" die Gruppe, zu der sie gehören.
+    Auswärtige Personen (nur Verbindung) zählen weder bei den Namen noch bei der Personenzahl."""
+    personen = {p["PID"]: p for p in hor_ofb("ofb_personen.csv")}
     schreibw = defaultdict(Counter)
     for p in personen.values():
         n = name_sauber(p["Familienname"])
@@ -854,7 +997,7 @@ def netz_gruppen(knoten, namen):
         zaehler, jahre, fam = Counter(), [], 0
         for k in mitglieder:
             if k[4]:
-                fam += 1
+                fam += 0 if len(k) > 8 and k[8] else 1   # auswärtige Familien nicht mitzählen
                 continue
             p = personen.get(k[0])
             if not p:
@@ -869,7 +1012,7 @@ def netz_gruppen(knoten, namen):
         haeufig = [anzeige[k] for k, _ in sorted(zaehler.items(), key=lambda kv: (-kv[1], anzeige[kv[0]]))[:2]]
         return {"id": f"{art}{nr}", "art": art, "nr": nr, "namen": haeufig,
                 "von": min(jahre) if jahre else None, "bis": max(jahre) if jahre else None,
-                "personen": len(mitglieder) - fam, "familien": fam}
+                "personen": sum(1 for k in mitglieder if not k[4] and k[0] in personen), "familien": fam}
 
     teil, komp = defaultdict(list), defaultdict(list)
     for k in knoten:
@@ -878,7 +1021,7 @@ def netz_gruppen(knoten, namen):
             teil[k[6]].append(k)
     gruppen = [dict(beschreiben("t", nr, m), **{"in": f"g{m[0][5]}"}) for nr, m in teil.items()]
     gruppen += [beschreiben("g", nr, m) for nr, m in komp.items()
-                if nr == 1 or sum(not k[4] for k in m) >= NETZ_MIN_PERSONEN]
+                if nr == 1 or sum(not k[4] and k[0] in personen for k in m) >= NETZ_MIN_PERSONEN]
     return sorted(gruppen, key=lambda g: (g["art"], -g["personen"], g["nr"]))
 
 

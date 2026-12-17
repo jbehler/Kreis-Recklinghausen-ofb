@@ -9,6 +9,10 @@
 <!-- Seite: in website/seite/ bearbeiten. Daten erzeugt website/bauen.py, nicht von Hand ändern. -->
 <script src="lib/d3.v7.9.2.min.js"></script>
 <script src="js/dash.js"></script>
+<link rel="stylesheet" href="css/beziehungsdiagramm.css">
+<script src="js/beziehungsdiagramm.js"></script>
+<script src="js/personenbelege.js"></script>
+<link rel="stylesheet" href="css/ansicht.css">
 </head>
 <body>
 <main id="dash-root">
@@ -53,58 +57,58 @@
 </style>
 <div class="ofb">
   <header id="kopf">
-    <div class="ofb-bar">
+    <div class="kopfzeile">
+      <div class="marke">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M20 33V14M20 25L9 16M20 25L31 16M3 27Q11 25 20 33Q29 25 37 27M3 32Q12 30 20 37Q28 30 37 32"/>
+          <circle cx="20" cy="8" r="5"/><circle cx="7" cy="13" r="4"/><circle cx="33" cy="13" r="4"/>
+        </svg>
+        <div>Ortsfamilienbücher<small>Kreis Recklinghausen</small></div>
+      </div>
       <select class="dash-select" id="ofb" aria-label="Ortsfamilienbuch wählen">
-        <option value="Horneburg">OFB Horneburg</option>
-        <option value="Datteln">OFB Datteln</option>
-        <option value="Waltrop">OFB Waltrop</option>
-        <option value="Ahsen">OFB Ahsen</option>
+        <option>Horneburg</option><option>Datteln</option><option>Waltrop</option><option>Ahsen</option>
       </select>
     </div>
-    <h1 class="ofb-title">Ortsfamilienbuch <span data-ort="Horneburg">Horneburg</span><span data-ort="Datteln" hidden>Datteln</span><span data-ort="Waltrop" hidden>Waltrop</span><span data-ort="Ahsen" hidden>Ahsen</span></h1>
-    <p class="ofb-lead dash-skeleton" id="lead" data-draw="lead" data-source="summe" lang="de">—</p>
+    <nav id="bereiche" aria-label="Hauptnavigation">
+      <a data-seite="uebersicht">Übersicht</a>
+      <a data-seite="netz">Familiennetz</a>
+      <a data-seite="namen">Namen</a>
+      <a data-seite="auswertungen">Auswertungen</a>
+      <a data-seite="quellen">Quellen</a>
+    </nav>
   </header>
+  <div class="titelzeile">
+    <h1 class="ofb-title"></h1>
+    <span id="zeitraum"></span>
+  </div>
+  <nav id="themen" aria-label="Themen" hidden></nav>
 <script>
 window.ofbOrte = ['Horneburg', 'Datteln', 'Waltrop', 'Ahsen'];
 window.ofbOrt = () => document.querySelector('#ofb')?.value || 'Horneburg';
 window.ofbF = (rows) => rows.filter((r) => (r.Ort || 'Horneburg') === window.ofbOrt());
-window.ofbAlle = ['lead', 'jahrechart', 'monatechart', 'famchart', 'wolke', 'netz', 'kinderchart', 'kindabstand', 'kindzeit', 'vornamenchart', 'quellsumme', 'quellentab', 'entschchart'];
 window.ofbZeige = () => {
   const o = window.ofbOrt();
   document.querySelectorAll('[data-ort]').forEach((e) => { e.hidden = !e.dataset.ort.split(' ').includes(o); });
 };
-(() => {
-  const sel = document.querySelector('#ofb');
-  if (!sel) return;
-  const h = decodeURIComponent(location.hash.slice(1)).split('/')[0];
-  if (window.ofbOrte.includes(h)) sel.value = h;
-  window.ofbZeige();
-  sel.addEventListener('change', () => {
-    try { history.replaceState(null, '', '#' + sel.value); } catch (e) {}
-    window.ofbZeige();
-    window.ofbAlle.forEach((n) => dash.draw(n));
-  });
-})();
 </script>
 
   <section class="ofb-card" id="jahre">
-    <h2>Taufen, Heiraten und Sterbefälle je Jahr</h2>
-    <div class="ofb-bar">
-      <div class="ofb-legend">
-        <span><i class="ofb-sw" data-serie="0"></i>Taufen</span>
-        <span><i class="ofb-sw" data-serie="1"></i>Heiraten</span>
-        <span><i class="ofb-sw" data-serie="2"></i>Sterbefälle</span>
-      </div>
+    <div class="diagrammkopf">
+      <h2>Ereignisse im Zeitverlauf</h2>
       <select class="dash-select" id="glaettung" aria-label="Darstellung">
-        <option value="1">jährlich</option>
-        <option value="5">gleitender 5-Jahres-Durchschnitt</option>
+        <option value="1">Jährlich</option>
+        <option value="5">5-Jahres-Mittel</option>
       </select>
     </div>
+    <div id="lead" data-draw="lead" data-source="summe"></div>
     <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="jahrechart" data-source="jahre"></div>
+    <details class="hinweise"><summary>Hinweise zur Erfassung</summary>
+    <p id="spitze"></p>
     <p class="ofb-note" data-ort="Horneburg">Taufen sind bis 1904 erfasst, Heiraten bis 1922, Sterbefälle bis 1938 (ab 1925 nur aus dem Standesamt Waltrop). Standesamtliche Sterbefälle, die einem Kirchenbucheintrag zugeordnet sind, zählen nur einmal. KB014 (Aldekerk) ist nicht enthalten.</p>
-    <p class="ofb-note" data-ort="Datteln" hidden>Erfasst sind die Taufbücher KB028 (1878–1898) und KB024 (1854–1877) sowie die Anfänge von KB022 (ab 1840) und KB006 (ab 1695). Den genauen Stand zeigt die Quellenliste unten.</p>
-    <p class="ofb-note" data-ort="Waltrop" hidden>Den Bearbeitungsstand der Tauf- und Sterbebücher zeigt die Quellenliste unten.</p>
-    <p class="ofb-note" data-ort="Ahsen" hidden>Alle 7 Taufbücher (1715–1901, Dubletten der Parallelbücher KB003/KB004/KB005_1 zusammengeführt) sowie die Heiratsbücher KB013 und KB019 (1852–1924) sind erfasst. Die älteren Heiratsbücher und die Sterbebücher folgen; den Stand zeigt die Quellenliste unten.</p>
+    <p class="ofb-note" data-ort="Datteln" hidden>Erfasst sind die Taufbücher KB028 (1878–1898) und KB024 (1854–1877) sowie die Anfänge von KB022 (ab 1840) und KB006 (ab 1695). Den genauen Stand zeigt der Bereich „Quellen“.</p>
+    <p class="ofb-note" data-ort="Waltrop" hidden>Den Bearbeitungsstand der Tauf- und Sterbebücher zeigt der Bereich „Quellen“.</p>
+    <p class="ofb-note" data-ort="Ahsen" hidden>Alle 7 Taufbücher (1715–1901, Dubletten der Parallelbücher KB003/KB004/KB005_1 zusammengeführt), die Heiratsbücher KB007, KB010, KB013 und KB019 (1784–1924) sowie die Sterbebücher KB014, KB016 und KB017 (1846–1918) sind erfasst. Die älteren Heirats- und Sterbebücher folgen; den Stand zeigt der Bereich „Quellen“.</p>
+    </details>
   </section>
 
   <section class="ofb-card" id="monate">
@@ -120,7 +124,7 @@ window.ofbZeige = () => {
         <option value="absolut">absolut: Anzahl</option>
       </select>
     </div>
-    <p class="ofb-note">Jede Zeile ist ein Jahrzehnt, die Farbe reicht von Hellgelb (wenig) über Grün bis Dunkelblau (viel). Relativ: welcher Anteil der Ereignisse des Jahrzehnts auf den Monat fällt, so sind Jahrzehnte mit wenigen und vielen Einträgen vergleichbar. Absolut: die Zahl der Ereignisse im Monat über alle Jahre des Jahrzehnts. Die Skala gilt jeweils für den ganzen Zeitraum. Einträge ohne Monatsangabe fehlen, ebenso Jahrzehnte mit weniger als fünf Einträgen.</p>
+    <p class="ofb-note">Jede Zeile ist ein Jahrzehnt, die Farbe reicht von Rot (wenig) über Gelb bis Grün (viel). Relativ: welcher Anteil der Ereignisse des Jahrzehnts auf den Monat fällt, so sind Jahrzehnte mit wenigen und vielen Einträgen vergleichbar. Absolut: die Zahl der Ereignisse im Monat über alle Jahre des Jahrzehnts. Die Skala gilt jeweils für den ganzen Zeitraum. Einträge ohne Monatsangabe fehlen, ebenso Jahrzehnte mit weniger als fünf Einträgen.</p>
     <div class="ofb-chart ofb-h460 dash-skeleton" data-draw="monatechart" data-source="monate"></div>
   </section>
 
@@ -139,8 +143,8 @@ window.ofbZeige = () => {
         <option value="name">alphabetisch</option>
       </select>
     </div>
-    <p class="ofb-note" data-ort="Horneburg">Je Jahrzehnt ein Feld; die Farbe zeigt von Hellgelb über Grün bis Dunkelblau die Zahl der Nennungen als Vater, Mutter, Brautleute oder Verstorbene. Neben dem Namen steht die Zahl der Nennungen, rechts die Zahl der Personen im OFB. Fährt man mit der Maus über einen Namen (oder tippt ihn an), erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl. Schreibvarianten sind zusammengefasst (z. B. Behler/Behlers/Belers, Fleitman/Fleitmann, Bergforth/Bergfort gen. Küper); Varianten mit abweichendem Laut wie Westkamp/Woestkamp noch nicht.</p>
-    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen" hidden>Je Jahrzehnt ein Feld. Die Farbe zeigt von Hellgelb über Grün bis Dunkelblau, wie oft der Name bei Eltern in Taufen, Brautleuten oder Verstorbenen vorkommt. Neben dem Namen steht die Gesamtzahl der Nennungen. Fährt man mit der Maus über einen Namen oder tippt ihn an, erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl.</p>
+    <p class="ofb-note" data-ort="Horneburg">Je Jahrzehnt ein Feld; die Farbe zeigt von Rot über Gelb bis Grün die Zahl der Nennungen als Vater, Mutter, Brautleute oder Verstorbene. Neben dem Namen steht die Zahl der Nennungen, rechts die Zahl der Personen im OFB. Fährt man mit der Maus über einen Namen (oder tippt ihn an), erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl. Schreibvarianten sind zusammengefasst (z. B. Behler/Behlers/Belers, Fleitman/Fleitmann, Bergforth/Bergfort gen. Küper); Varianten mit abweichendem Laut wie Westkamp/Woestkamp noch nicht.</p>
+    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen" hidden>Je Jahrzehnt ein Feld. Die Farbe zeigt von Rot über Gelb bis Grün, wie oft der Name bei Eltern in Taufen, Brautleuten oder Verstorbenen vorkommt. Neben dem Namen steht die Gesamtzahl der Nennungen. Fährt man mit der Maus über einen Namen oder tippt ihn an, erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl.</p>
     <div class="ofb-chart ofb-h820 dash-skeleton" data-draw="famchart" data-source="familien familien_jahrzehnte"></div>
   </section>
 
@@ -152,25 +156,45 @@ window.ofbZeige = () => {
   </section>
 
   <section class="ofb-card" id="netz">
-    <h2>Das Familiennetz</h2>
-    <p class="ofb-note">Personen (Kreise) und Familien (Rauten) aus dem OFB, verbunden über Eltern, Partner und Kinder. Gruppen und ihre farbigen Teilgruppen sind nach den zwei häufigsten Familiennamen und dem Zeitraum ihrer Einträge benannt; über die Auswahl „Gruppe“ oder einen Klick auf einen Namen springt man hinein. Je weiter man vergrößert, desto mehr Namen erscheinen: erst weitere Gruppen und Teilgruppen, dann die Familien (Familiennamen der Eheleute), dann die Personen, zuletzt mit vollen Vornamen. Gesucht werden kann nach Name oder GEDCOM-ID; ein Klick auf einen Punkt oder Namen zeigt sein Umfeld. „← Zurück“ und die Pfadzeile führen wieder hinaus; die Adresse merkt sich die Ansicht, sie lässt sich als Link weitergeben. Ziehen verschiebt; Doppelklick, Strg/⌘ + Mausrad oder zwei Finger zoomen. Entwurf und Berechnung: ChatGPT (horneburg/netzwerk.py).</p>
-    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen" hidden>Das Familiennetz gibt es bisher nur für Horneburg. Es entsteht aus den verknüpften Personen und Familien des OFB; für Datteln, Waltrop und Ahsen sind die Taufen noch nicht zu Familien verknüpft.</p>
+    <div class="diagrammkopf">
+      <h2>Familiennetz</h2>
+      <a class="netz-link" data-seite="netz">Netz öffnen ↗</a>
+    </div>
     <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg">—</div>
+    <details class="hinweise"><summary>So liest du das Familiennetz</summary>
+      <p>Kreise stehen für Personen, Rauten für Familien. Gestrichelte Verbindungen stammen aus anderen Pfarreien. Die Farben unterscheiden Teilgruppen. Ihre Namen zeigen die häufigsten Familiennamen und den Zeitraum.</p>
+      <p>Tippe auf eine Person, um ihre Quellen zu lesen oder einen Stammbaum ihrer Vorfahren oder Nachfahren zu öffnen. Unter „Verbindung“ kannst du zwei Personen auswählen und ihren gemeinsamen Weg als Beziehungsdiagramm anzeigen.</p>
+      <p>Über „Zeitstrahl“ kannst du ein Jahr auswählen. Tippe auf die Schaltfläche erneut, um die normale Färbung wiederherzustellen.</p>
+      <p>Ziehen verschiebt das Netz. Mit zwei Fingern, Doppelklick oder Strg/⌘ und Mausrad zoomst du. Beim Vergrößern erscheinen weitere Namen. Die Adresse der Ansicht kannst du weitergeben.</p>
+    </details>
   </section>
 <style>
-.ofb-netz { display: grid; gap: var(--cds-gap-md); min-height: 520px; }
+.ofb-netz { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-md); min-height: 520px; --netz-merkfarbe: #a54812; }
+@media (prefers-color-scheme: dark) { .ofb-netz { --netz-merkfarbe: #f0a36d; } }
 .ofb-netz h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
 .ofb-netz .n-block { display: grid; gap: var(--cds-gap-sm); }
 .ofb-netz .n-ctrl { display: flex; flex-wrap: wrap; align-items: end; gap: var(--cds-gap-md); }
 .ofb-netz label { display: grid; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.ofb-netz input { font: inherit; color: var(--color-fg); background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 6px 8px; min-width: 16em; }
+.ofb-netz input { font: inherit; color: var(--color-fg); background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 6px 8px; width: min(27em, 100%); }
 .ofb-netz .n-btn { font: inherit; font-size: var(--cds-font-size-caption); color: var(--color-fg); background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 5px 10px; cursor: pointer; text-align: start; }
 .ofb-netz .n-btn:hover { border-color: var(--color-fg-muted); }
 .ofb-netz .n-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.ofb-netz canvas { width: 100%; height: clamp(310px, 49vw, 480px); display: block; background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); touch-action: pan-y; cursor: grab; }
+.ofb-netz .n-netzbild { width: 100%; height: clamp(310px, 49vw, 480px); display: block; background-color: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); touch-action: pan-y; cursor: grab; }
 .ofb-netz .n-mark { display: inline-block; width: .65em; height: .65em; margin-inline-end: .4em; background-color: var(--color-fg); vertical-align: middle; }
 .ofb-netz .n-person { border-radius: 50%; }
 .ofb-netz .n-familie { transform: rotate(45deg); }
+.ofb-netz .n-aus { background-color: transparent; border: 1px dashed var(--color-fg); box-sizing: border-box; }
+.ofb-netz .n-mark.n-gemerkt { width: .9em; height: .9em; background: transparent; border: 2px solid var(--netz-merkfarbe); }
+.ofb-netz .n-merkliste { display: grid; gap: var(--cds-gap-sm); }
+.ofb-netz .n-merkliste ul {
+  display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); margin: 0; padding: 2px;
+  list-style: none; max-height: 8rem; overflow: auto;
+}
+.ofb-netz .n-merkliste li { display: flex; min-width: 0; max-width: 100%; }
+.ofb-netz .n-merkliste li button:first-child { min-width: 0; overflow-wrap: anywhere; border-radius: var(--cds-radius) 0 0 var(--cds-radius); }
+.ofb-netz .n-merkliste li button + button { border-inline-start: 0; border-radius: 0 var(--cds-radius) var(--cds-radius) 0; }
+.ofb-netz .n-merkliste .n-merkname { border-inline-start: 3px solid var(--netz-merkfarbe); }
+.ofb-netz .n-merkstatus { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .ofb-netz .n-liste { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
 .ofb-netz .n-liste li, .ofb-netz .n-anteil { display: grid; grid-template-columns: minmax(0, 1fr) minmax(3rem, 30%) 4rem; gap: var(--cds-gap-sm); align-items: center; font-size: var(--cds-font-size-caption); }
 .ofb-netz .n-balken { height: 10px; border-radius: 2px; width: var(--anteil); }
@@ -185,54 +209,170 @@ window.ofbZeige = () => {
 .ofb-netz .n-pfad li[aria-current] { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
 .ofb-netz .n-link { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
 .ofb-netz .n-btn:disabled { opacity: .45; cursor: default; }
+.ofb-netz .n-ansicht { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-width: 0; }
+.ofb-netz .n-personinfo { order: 1; display: grid; gap: var(--cds-gap-sm); }
+.ofb-netz .n-zoominfo { display: contents; }
+.ofb-netz .n-buehne { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-sm); }
+.ofb-netz .n-bild { position: relative; }
+.ofb-netz .n-puls { position: absolute; inset: 1px; width: calc(100% - 2px); height: calc(100% - 2px); pointer-events: none; animation: netz-puls 1.8s ease-in-out infinite alternate; }
+@keyframes netz-puls { from { opacity: .06; } to { opacity: .30; } }
+@media (prefers-reduced-motion: reduce) { .ofb-netz .n-puls { display: none; } }
+.ofb-netz .n-vollbild { position: absolute; inset: .5rem .5rem auto auto; z-index: 3; font-size: 1.15rem; line-height: 1; min-width: 36px; min-height: 36px; text-align: center; padding: 4px; }
+.ofb-netz .n-vollansicht {
+  position: fixed; inset: 0; z-index: 10000; width: 100%; height: 100vh; height: 100dvh;
+  padding: max(.5rem, env(safe-area-inset-top)) max(.5rem, env(safe-area-inset-right))
+    max(.5rem, env(safe-area-inset-bottom)) max(.5rem, env(safe-area-inset-left));
+  margin: 0; background: var(--color-bg); color: var(--color-fg); overflow: hidden;
+}
+body.netz-vollbild-offen { overflow: hidden; }
+.ofb-netz .n-vollansicht .n-buehne { height: 100%; grid-template-rows: minmax(0, 1fr) auto; }
+.ofb-netz .n-vollansicht .n-netzbild { position: absolute; inset: 0; height: 100%; touch-action: none; }
+.ofb-netz .n-verbindung form { margin-block: .5rem; }
+.ofb-netz .n-verbindung label { min-width: 0; max-width: 100%; }
+.ofb-netz .n-verbindung select { min-width: 0; width: 100%; text-overflow: ellipsis; }
+.ofb-netz .n-verbindung p { margin: .5rem 0 0; }
+.ofb-netz .n-kette {
+  display: grid; justify-items: start; gap: 4px; margin: .5rem 0 0; padding: .25rem;
+  list-style: none; max-height: min(16rem, 32vh); overflow: auto; overscroll-behavior: contain;
+}
+.ofb-netz .n-kette li { min-width: 0; max-width: 100%; }
+.ofb-netz .n-kette button { overflow-wrap: anywhere; }
+.ofb-netz .n-beziehung { display: block; margin: 0 0 4px .7rem; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
 </style>
 <script>
 (() => {
   // Familiennetz Horneburg. Daten: daten/familiennetz.json (horneburg/netzwerk.py, Gruppen- und Kurznamen von website/bauen.py).
-  // knoten[i] = [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe (größere Gruppen), verbundene Familien]
+  // knoten[i] = [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe (größere Gruppen), verbundene Familien,
+  //   auswärtig (1 = Person/Familie nur aus Kirchenbüchern anderer Pfarreien: verbindet Teilbäume, zählt aber nicht mit)]
   // kurz[i] = Kurzname (Familie: Familiennamen der Partner, Person: erster Vorname + Familienname) oder leer.
   // gruppen: art "g" = getrennte Gruppe (Komponente), art "t" = Teilgruppe, in = zugehörige Gruppe.
   // Ansichten: gesamt | gruppe (g<n> Gruppe, t<n> Teilgruppe darin hervorgehoben) | person (Umfeld).
   // Je weiter vergrößert, desto mehr Namen: Gruppen → Teilgruppen → Familien → Personen.
   // Die Adresse merkt sich die Ansicht: #Horneburg/netz/haupt (= g1), …/netz/g12, …/netz/t3, …/netz/I00123.
   const MARKUP = `
-    <p class="ofb-note" data-n="bilanz"></p>
-    <div class="n-block"><h3>Personen nach Netzgröße</h3><div data-n="anteile"></div></div>
-    <div class="n-ctrl">
+    <div class="netz-zahlen" data-n="zahlen"></div>
+    <div class="n-ansicht" data-n="ansicht">
+    <div class="n-werkzeuge" role="group" aria-label="Werkzeuge im Familiennetz">
+      <button type="button" class="n-btn" aria-controls="netz-suche"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Suche</button>
+      <button type="button" class="n-btn" aria-controls="netz-verbindung"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="6" r="3"/><circle cx="19" cy="18" r="3"/><path d="M8 6h7a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h7"/></svg>Verbindung</button>
+      <button type="button" class="n-btn" aria-controls="netz-merkliste"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18l-7-5-7 5z"/></svg>Merkliste <span data-n="anzahl" hidden></span></button>
+      <button type="button" class="n-btn" aria-controls="netz-gruppen"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="M12 8v3M5 15v-4h14v4"/></svg>Gruppen</button>
+      <button type="button" class="n-btn" data-n="zeit" aria-pressed="false" aria-controls="netz-zeit"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>Zeitstrahl</button>
+    </div>
+    <div class="n-zeit" id="netz-zeit" hidden>
+      <div class="n-jahr">
+        <button class="n-btn" type="button" data-n="frueher" aria-label="Ein Jahr zurück">−</button>
+        <input type="number" aria-label="Jahr" data-n="jahr" inputmode="numeric">
+        <button class="n-btn" type="button" data-n="spaeter" aria-label="Ein Jahr vor">+</button>
+        <input type="range" aria-label="Jahr auf dem Zeitstrahl" data-n="zeitregler">
+      </div>
+      <div class="n-zeitinfo"><output data-n="zeitanzahl"></output><span>Grau · für dieses Jahr nicht belegt</span></div>
+      <details><summary>Welche Jahre zählen?</summary>Grün markiert sind Personen vom ersten bis zum letzten belegten Jahr einschließlich. Es zählen eigene Geburt, Taufe, Heirat und Tod. Bei nur einem Ereignis zählt nur dessen Jahr. Fehlende Lebensjahre werden nicht geschätzt. Die Anzeige umfasst auch gestrichelt markierte auswärtige Personen. Familien bleiben grau.</details>
+    </div>
+    <div class="n-bedienung" data-n="bedienung">
+    <div id="netz-gruppen" hidden>
       <label class="n-wahl">Gruppe
         <select class="dash-select n-gruppe" data-n="gruppe"></select>
       </label>
+    </div>
+    <div id="netz-suche" hidden>
       <form class="n-ctrl" data-n="suche">
         <label>Person oder Familie
           <input data-n="eingabe" list="ofb-netz-treffer" autocomplete="off" placeholder="Name oder GEDCOM-ID">
           <datalist id="ofb-netz-treffer"></datalist>
         </label>
         <button class="n-btn" type="submit">Umfeld zeigen</button>
+        <button class="n-btn" type="button" data-n="merken">Person merken</button>
       </form>
+      <p class="n-fehler" data-n="fehler" role="alert" hidden></p>
+      <span class="n-merkstatus" data-n="merkstatus" role="status"></span>
     </div>
-    <p class="n-fehler" data-n="fehler" role="alert" hidden></p>
+    <div id="netz-merkliste" hidden>
+    <p data-n="leer">Noch keine Personen gemerkt. Wähle in der Suche eine Person aus und tippe auf „Person merken“.</p>
+    <div class="n-merkliste" data-n="merkliste" hidden>
+      <div class="n-row">
+        <h3>Gemerkte Personen</h3>
+        <button class="n-btn" type="button" data-n="gemerkte-zeigen">Alle im Netz zeigen</button>
+      </div>
+      <ul aria-label="Gemerkte Personen" data-n="gemerkte-personen"></ul>
+    </div>
+    </div>
+    <div id="netz-verbindung" class="n-verbindung" data-n="verbindung" hidden>
+      <p>Wähle zwei Personen, um ihre Verbindung im Netz oder als Stammbaum zu sehen.</p>
+      <form class="n-ctrl" data-n="verbindung-suche">
+        <label>Erste Person
+          <input data-n="person1" list="ofb-netz-person1" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
+          <datalist id="ofb-netz-person1"></datalist>
+        </label>
+        <label>Zweite Person
+          <input data-n="person2" list="ofb-netz-person2" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
+          <datalist id="ofb-netz-person2"></datalist>
+        </label>
+        <label>Art der Verbindung
+          <select class="dash-select" data-n="verbindung-art">
+            <option value="alle">Kürzeste Verbindung</option>
+            <option value="ohne-partner">Kürzeste Verbindung ohne Partnerschaften</option>
+            <option value="vorfahren">Nur blutsverwandt (über gemeinsame Vorfahren)</option>
+          </select>
+        </label>
+        <button class="n-btn" type="submit">Verbindung zeigen</button>
+      </form>
+      <p data-n="verbindung-status" role="status" hidden></p>
+      <ol class="n-kette" role="list" aria-label="Kürzeste Verbindung" data-n="kette" hidden></ol>
+    </div>
+    </div>
+    <button class="n-btn" type="button" data-n="diagramm" hidden>Als Stammbaum anzeigen</button>
     <nav class="n-pfad" aria-label="Ansicht im Familiennetz">
       <button class="n-btn" type="button" data-n="zurueck">← Zurück</button>
       <ol data-n="pfad"></ol>
     </nav>
-    <div class="n-row">
+    <div class="n-row n-legende">
       <span><span class="n-mark n-person" aria-hidden="true"></span>Person</span>
       <span><span class="n-mark n-familie" aria-hidden="true"></span>Familie</span>
+      <span data-n="merklegende" hidden><span class="n-mark n-person n-gemerkt" aria-hidden="true"></span>Gemerkte Person</span>
+      <span data-n="auswaertig-legende" hidden><span class="n-mark n-person n-aus" aria-hidden="true"></span>auswärtig (gestrichelt, nur Verbindung, nicht mitgezählt)</span>
       <span data-n="legende"></span>
     </div>
-    <canvas role="img" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder"></canvas>
-    <div class="n-row">
+    <div class="n-personinfo">
+      <p data-n="auswahl" aria-live="polite" style="margin:0"></p>
+      <ul class="n-umfeld" data-n="umfeld" aria-label="Direkte Verbindungen" hidden></ul>
+    </div>
+    <div class="n-buehne">
+    <div class="n-bild">
+      <canvas class="n-netzbild" role="img" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder"></canvas>
+      <canvas class="n-puls" data-n="puls" aria-hidden="true" hidden></canvas>
+      <aside class="n-belege" data-n="belege" aria-label="Person und Quellen" hidden>
+        <div class="n-kopf">
+          <strong data-n="personentitel"></strong>
+          <button type="button" class="n-btn" data-n="mehr" aria-expanded="false" aria-label="Quellenansicht vergrößern">⤢</button>
+          <button type="button" class="n-btn" data-n="schliessen" aria-label="Personendaten schließen">×</button>
+        </div>
+        <div class="n-stammbaum">
+          <button type="button" class="n-btn" data-n="vorfahren">↑ Vorfahren</button>
+          <button type="button" class="n-btn" data-n="nachfahren">↓ Nachfahren</button>
+        </div>
+        <div class="n-inhalt" data-n="belegliste" aria-live="polite" tabindex="0"></div>
+      </aside>
+      <button class="n-btn n-vollbild" type="button" data-n="vollbild" aria-label="Vollbild öffnen" title="Vollbild öffnen">⛶</button>
+    </div>
+    <div class="n-row" data-n="zoomleiste">
       <button class="n-btn" type="button" data-zoom="1.5" aria-label="Vergrößern">+</button>
       <button class="n-btn" type="button" data-zoom="0.66666667" aria-label="Verkleinern">−</button>
       <button class="n-btn" type="button" data-n="einpassen">Einpassen</button>
-      <span data-n="ausschnitt" aria-live="polite"></span>
-      <span data-n="stufe"></span>
+      <button class="n-btn" type="button" data-n="pfad-aus" hidden>Hervorhebung beenden</button>
+      <span class="n-zoominfo n-row" data-n="zoominfo">
+        <span data-n="ausschnitt" aria-live="polite"></span>
+        <span data-n="stufe"></span>
+      </span>
     </div>
-    <p data-n="auswahl" aria-live="polite" style="margin:0"></p>
-    <ul class="n-umfeld" data-n="umfeld" aria-label="Direkte Verbindungen" hidden></ul>
+    </div>
+    </div>
+    <details class="hinweise"><summary>Netzgröße und meistverknüpfte Familien</summary>
+    <p class="ofb-note" data-n="bilanz"></p>
+    <div class="n-block"><h3>Personen nach Netzgröße</h3><div data-n="anteile"></div></div>
     <div class="n-block"><h3>Familien mit den meisten direkten Verbindungen</h3>
       <p class="ofb-note">Zahl weiterer Familien, mit denen jeweils mindestens eine Person geteilt wird (meist Kinder, die selbst eine Familie gründen). Bei gleicher Zahl entscheidet die Reihenfolge der Familien-IDs.</p>
-      <ol class="n-liste" data-n="ranking"></ol></div>`;
+      <ol class="n-liste" data-n="ranking"></ol></div></details>`;
 
   // Detailstufen: Pixel je Layout-Einheit (Punkte liegen im Mittel etwa 3,5 Einheiten auseinander)
   const AB_FAMILIEN = 4, AB_PERSONEN = 7, VOLLE_NAMEN = 14;
@@ -243,20 +383,35 @@ window.ofbZeige = () => {
     const kurz = daten.kurz || [];
     root.innerHTML = MARKUP;
     const feld = (n) => root.querySelector('[data-n="' + n + '"]');
-    const canvas = root.querySelector('canvas');
+    const canvas = root.querySelector('.n-netzbild');
     const ctx = canvas.getContext('2d');
+    const puls = feld('puls');
+    const pulsCtx = puls.getContext('2d');
+    const wenigBewegung = matchMedia('(prefers-reduced-motion: reduce)');
     const auswahlListe = feld('gruppe');
     const eingabe = feld('eingabe');
-    const datalist = root.querySelector('datalist');
     const format = (n) => n.toLocaleString('de-DE');
     const nachbarn = knoten.map(() => []);
     const kinder = new Set();
     kanten.forEach(([a, b]) => { nachbarn[a].push(b); nachbarn[b].push(a); });
     kanten.forEach(([a, b]) => { if (knoten[a][4]) kinder.add(a + '/' + b); });
+    // Auswärtige (knoten[i][8]) sind in teile nicht mitgezählt
+    const aus = (i) => knoten[i][8] === 1;
+    const auswaertig = daten.auswaertig || [0, 0];
     const familienzahl = teile.reduce((s, t) => s + t[1], 0);
-    const personenzahl = knoten.length - familienzahl;
-    const nameMitId = (i) => knoten[i][1] + ' · ' + knoten[i][0];
-    const suchtext = knoten.map((_, i) => nameMitId(i).toLocaleLowerCase('de-DE'));
+    const personenzahl = teile.reduce((s, t) => s + t[0], 0);
+    const nameMitId = (i) => knoten[i][1] + ' · ' + knoten[i][0] + (aus(i) ? ' · auswärtig, nur Verbindung' : '');
+    const datumText = (d) => d.replace(/^(\d{4})-(\d{2})-(\d{2})/, '$3.$2.$1').replace(/^(\d{4})-(\d{2})/, '$2.$1');
+    const vorschlaege = knoten.map(([id, name, , , familie], i) => {
+      if (familie) return nameMitId(i);
+      const [geburt, taufe, tod] = daten.lebensdaten?.[id] || [];
+      const anfang = geburt ? '* ' + datumText(geburt) : taufe ? 'Taufe ' + datumText(taufe) : '* ?';
+      return name + ' · ' + anfang + ' · † ' + (tod ? datumText(tod) : '?') + ' · ' + id +
+        (aus(i) ? ' · auswärtig, nur Verbindung' : '');
+    });
+    const klein = (text) => text.toLocaleLowerCase('de-DE');
+    const suchtext = vorschlaege.map(klein);
+    const alteSuchtexte = knoten.map((_, i) => klein(nameMitId(i)));
     const nachId = new Map(knoten.map((k, i) => [k[0], i]));
     const alle = knoten.map((_, i) => i);
     const gruppeNachId = new Map(gruppen.map((g) => [g.id, g]));
@@ -286,18 +441,71 @@ window.ofbZeige = () => {
         o: d3.min(m, (i) => knoten[i][3]), u: d3.max(m, (i) => knoten[i][3])}];
     }));
 
-    const zustand = {ansicht: {art: 'gruppe', gruppe: 'g1'}, auswahl: null, sichtbar: komponenten.get(1) || alle, hervor: null,
-      kanten, position: null, zoom: 1, x: 0, y: 0, etiketten: []};
+    const zustand = {ansicht: {art: 'gruppe', gruppe: 'g1'}, auswahl: null, sichtbar: komponenten.get(1) || alle, hervor: null, verbindung: null,
+      kanten, position: null, zoom: 1, x: 0, y: 0, etiketten: [], merklisteImBlick: false};
+    const gemerkt = new Set();
     let breite = 0, hoehe = 0, grundmassstab = 1, mitteX = 0, mitteY = 0, start = null, palette = {}, bereit = false, eigeneSchritte = 0;
     const farbtest = document.createElement('span');
     farbtest.hidden = true;
     root.append(farbtest);
     const serie = (k) => dash.colors[k % dash.colors.length];
-    const TEILFARBEN = d3.schemeTableau10;
+    const TEILFARBEN = ['#247c75', '#ae622a', '#6359aa', '#4270a8', '#ac5267', '#488042', '#8e5985', '#776042'];
 
     // ---- Übersicht oben
+    feld('zahlen').textContent = format(personenzahl) + ' Personen  ·  ' + format(familienzahl) + ' Familien';
+    const werkzeuge = root.querySelectorAll('.n-werkzeuge button:not([aria-pressed])');
+    const zeit = feld('zeit'), jahr = feld('jahr'), regler = feld('zeitregler');
+    const jahre = knoten.map(([id]) => daten.lebensjahre?.[id]);
+    const vonJahr = d3.min(jahre, j => j?.[0]), bisJahr = d3.max(jahre, j => j?.[1]);
+    let zeitAktiv = false;
+    let zeitjahr = Math.round((vonJahr + bisJahr) / 2);
+    const lebt = i => jahre[i] && jahre[i][0] <= zeitjahr && zeitjahr <= jahre[i][1];
+    zeit.hidden = vonJahr === undefined;
+    function jahrSetzen(wert) {
+      zeitjahr = Math.min(bisJahr, Math.max(vonJahr, Math.round(wert || zeitjahr)));
+      jahr.value = regler.value = zeitjahr;
+      feld('frueher').disabled = zeitjahr === vonJahr;
+      feld('spaeter').disabled = zeitjahr === bisJahr;
+      zeichnen();
+    }
+    for (const input of [jahr, regler]) {
+      input.min = vonJahr;
+      input.max = bisJahr;
+      input.oninput = () => {
+        if (input.validity.valid && input.value) jahrSetzen(input.valueAsNumber);
+      };
+      input.onchange = () => jahrSetzen(input.valueAsNumber);
+    }
+    feld('frueher').onclick = () => jahrSetzen(zeitjahr - 1);
+    feld('spaeter').onclick = () => jahrSetzen(zeitjahr + 1);
+    zeit.onclick = () => {
+      zeitAktiv = !zeitAktiv;
+      zeit.setAttribute('aria-pressed', String(zeitAktiv));
+      root.querySelector('#netz-zeit').hidden = !zeitAktiv;
+      if (zeitAktiv) werkzeug(null);
+      jahrSetzen(zeitjahr);
+    };
+    function werkzeug(id) {
+      feld('bedienung').hidden = !id;
+      for (const knopf of werkzeuge) {
+        const ziel = knopf.getAttribute('aria-controls');
+        knopf.setAttribute('aria-expanded', String(ziel === id));
+        root.querySelector('#' + ziel).hidden = ziel !== id;
+      }
+      feld('bedienung').scrollTop = 0;
+    }
+    for (const knopf of werkzeuge) {
+      knopf.onclick = () => {
+        const id = knopf.getAttribute('aria-controls');
+        werkzeug(knopf.getAttribute('aria-expanded') === 'true' ? null : id);
+      };
+    }
+    werkzeug(matchMedia('(min-width: 741px)').matches ? 'netz-suche' : null);
     feld('bilanz').textContent = format(personenzahl) + ' Personen · ' + format(familienzahl) +
-      ' Familien · ' + format(teile.length) + ' getrennte Gruppen (Personen ohne Familie einzeln gezählt)';
+      ' Familien · ' + format(teile.length) + ' getrennte Gruppen (Personen ohne Familie einzeln gezählt)' +
+      (auswaertig[0] ? ' · dazu ' + format(auswaertig[0]) + ' auswärtige Personen und ' + format(auswaertig[1]) +
+        ' Familien aus Kirchenbüchern anderer Pfarreien, die Teilbäume verbinden (gestrichelt, nicht mitgezählt)' : '');
+    feld('auswaertig-legende').hidden = !auswaertig[0];
     const einzeln = teile.filter(([p, f]) => p === 1 && f === 0).length;
     const kategorien = [['Größte zusammenhängende Gruppe', teile[0][0]],
       ['Andere verbundene Gruppen', personenzahl - einzeln - teile[0][0]], ['Ohne Familie', einzeln]];
@@ -331,21 +539,52 @@ window.ofbZeige = () => {
     // ---- Farben und Zeichnen
     function farbe(wert) { farbtest.style.color = wert; return getComputedStyle(farbtest).color; }
     function aktualisiereFarben() {
-      palette = {schrift: farbe('var(--color-fg)'), hintergrund: farbe('var(--color-bg)'),
-        neutral: farbe('var(--color-fg-muted)'), serie: farbe(serie(0)), teil: TEILFARBEN.map(farbe)};
+      palette = {zeit: farbe('var(--akzent)'), schrift: farbe('var(--color-fg)'), hintergrund: farbe('var(--color-bg)'),
+        neutral: farbe('var(--color-fg-muted)'), serie: '#317dca', merkfarbe: farbe('var(--netz-merkfarbe)'),
+        teil: TEILFARBEN.map(wert => matchMedia('(prefers-color-scheme: dark)').matches ? d3.interpolateRgb(wert, '#fff')(0.45) : wert)};
       zeichnen();
     }
     const teilFarbe = (nr) => palette.teil[(farbNr.get(nr) ?? nr - 1) % palette.teil.length];
     const koordinaten = (i) => zustand.position?.get(i) ?? [knoten[i][2], knoten[i][3]];
     const massstab = () => grundmassstab * zustand.zoom;
-    function einpassen() {
-      const ziel = zustand.hervor && zustand.hervor.size ? [...zustand.hervor] : zustand.sichtbar;
+    let zoomBild = 0;
+    function zoomStoppen() { cancelAnimationFrame(zoomBild); zoomBild = 0; }
+    function einpassen(lageBehalten = false, animieren = false) {
+      zoomStoppen();
+      const verbindung = zustand.verbindung;
+      const fokus = verbindung || zustand.merklisteImBlick;
+      const ziel = zustand.merklisteImBlick ? gemerkt
+        : verbindung?.knoten ?? (zustand.hervor?.size ? zustand.hervor : zustand.sichtbar);
       let l = Infinity, r = -Infinity, o = Infinity, u = -Infinity;
       for (const i of ziel) { const [x, y] = koordinaten(i); l = Math.min(l, x); r = Math.max(r, x); o = Math.min(o, y); u = Math.max(u, y); }
-      mitteX = (l + r) / 2; mitteY = (o + u) / 2;
-      grundmassstab = Math.min((breite - 46) / Math.max(r - l, 10), (hoehe - 62) / Math.max(u - o, 10));
-      if (zustand.ansicht.art === 'gruppe') grundmassstab = Math.min(grundmassstab, 14);
-      Object.assign(zustand, {zoom: 1, x: 0, y: 0});
+      const alterMassstab = grundmassstab;
+      const faktor = massstab();
+      const vorherX = mitteX - zustand.x / faktor;
+      const vorherY = mitteY - zustand.y / faktor;
+      const zielX = (l + r) / 2, zielY = (o + u) / 2;
+      const zielMassstab = Math.min(
+        Math.max(1, breite - (fokus ? 110 : 46)) / Math.max(r - l, 10),
+        Math.max(1, hoehe - (fokus ? 96 : 62)) / Math.max(u - o, 10),
+        zustand.ansicht.art === 'gruppe' && !verbindung ? 14 : Infinity);
+      mitteX = zielX; mitteY = zielY; grundmassstab = zielMassstab;
+      // Netz und Verbindungspfad in beiden Achsen mit demselben Maßstab zeichnen.
+      if (lageBehalten) {
+        zustand.x *= grundmassstab / alterMassstab;
+        zustand.y *= grundmassstab / alterMassstab;
+      } else Object.assign(zustand, {zoom: 1, x: 0, y: 0});
+      if (animieren && !wenigBewegung.matches) {
+        const beginn = performance.now();
+        const schritt = (jetzt) => {
+          const t = Math.min(1, (jetzt - beginn) / 380), fortschritt = 1 - (1 - t) ** 3;
+          zustand.zoom = (faktor / zielMassstab) ** (1 - fortschritt);
+          zustand.x = (zielX - vorherX) * (1 - fortschritt) * massstab();
+          zustand.y = (zielY - vorherY) * (1 - fortschritt) * massstab();
+          zeichnen();
+          zoomBild = t < 1 ? requestAnimationFrame(schritt) : 0;
+        };
+        schritt(beginn);
+        return;
+      }
       zeichnen();
     }
     function bild(x, y) {
@@ -359,7 +598,9 @@ window.ofbZeige = () => {
     }
     const imBild = (b) => b.r >= 0 && b.l <= breite && b.u >= 0 && b.o <= hoehe;
     function knotenFarbe(i) {
+      if (zeitAktiv) return lebt(i) ? palette.zeit : palette.neutral;
       const a = zustand.ansicht.art, t = knoten[i][6];
+      if (zustand.verbindung) return zustand.verbindung.knoten.has(i) ? palette.serie : palette.neutral;
       if (i === zustand.auswahl) return palette.schrift;
       if (t) return teilFarbe(t);
       if (a === 'gruppe' || a === 'person') return palette.serie;
@@ -394,12 +635,18 @@ window.ofbZeige = () => {
         const teil = teileVon.get(g.id) || [];
         const eigene = a === 'gruppe';
         if (teil.length && (eigene || b.b >= 90 * Math.sqrt(teil.length))) {
+          const kompakt = breite < 600 && zustand.zoom < 1.6;
+          const limit = kompakt ? 6 : zustand.zoom < 1.3 ? 12 : Infinity;
+          let beschriftet = 0;
           for (const t of teil) {
+            if (!zustand.hervor && beschriftet >= limit) break;
             const bt = bildumriss(t.id);
             if (!imBild(bt)) continue;
             const aktiv = !zustand.hervor || v.gruppe === t.id;
-            etikett(titel(t), (bt.l + bt.r) / 2, bt.o - 11, fett(bt.b > 60 || eigene ? 15 : 13), teilFarbe(t.nr), aktiv ? 1 : 0.45,
-              {art: 'gruppe', gruppe: t.id}, eigene);
+            if (kompakt && !aktiv) continue;
+            const name = zustand.zoom < 1.6 && !zustand.hervor ? t.namen.join(' / ') || 'ohne Namen' : titel(t);
+            if (etikett(name, (bt.l + bt.r) / 2, bt.o - 11, fett(kompakt ? 12 : 14), teilFarbe(t.nr), aktiv ? 1 : 0.45,
+              {art: 'gruppe', gruppe: t.id}, eigene)) beschriftet++;
           }
         } else {
           etikett(titel(g), (b.l + b.r) / 2, b.o - 11, fett(b.b > 120 ? 15 : 12), palette.schrift, 1, {art: 'gruppe', gruppe: g.id}, eigene);
@@ -408,12 +655,21 @@ window.ofbZeige = () => {
     }
     function knotenEtiketten(punkte, schriftart) {
       const f = massstab(), detail = zustand.ansicht.art === 'person', hervor = zustand.hervor;
+      const verbindung = zustand.verbindung;
       const kandidaten = [];
       for (const [i, [x, y]] of punkte) {
-        if (x < 0 || y < 0 || x > breite || y > hoehe || (hervor && !hervor.has(i))) continue;
+        const markiert = gemerkt.has(i);
+        if (x < 0 || y < 0 || x > breite || y > hoehe || (!markiert && hervor && !hervor.has(i))) continue;
         const familie = knoten[i][4];
         let stufe;
-        if (detail) {
+        if (markiert) {
+          stufe = -1;
+        } else if (verbindung) {
+          if (familie || !verbindung.knoten.has(i)) continue;
+          stufe = verbindung.enden.has(i) ? -2 : 1;
+        } else if (zeitAktiv && lebt(i)) {
+          stufe = 0;
+        } else if (detail) {
           const direkt = i === zustand.auswahl ? 0 : nachbarn[zustand.auswahl].includes(i) ? 1 : 2;
           if (direkt === 2 && zustand.zoom < 1.6) continue;
           stufe = direkt;
@@ -424,63 +680,126 @@ window.ofbZeige = () => {
         kandidaten.push([stufe, -nachbarn[i].length, i, x, y]);
       }
       kandidaten.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]);
-      for (const [stufe, , i, x, y] of kandidaten.slice(0, 600)) {
+      const zeitUebersicht = zeitAktiv && !detail && !verbindung && zustand.zoom < 1.5;
+      const grenze = zeitUebersicht ? (breite < 600 ? 6 : 16) : 600;
+      for (const [stufe, , i, x, y] of kandidaten.slice(0, grenze)) {
         const familie = knoten[i][4], sel = i === zustand.auswahl;
+        const markiert = gemerkt.has(i);
         // Familien stehen immer mit den Familiennamen da, die vollen Namen tragen die Partner selbst
-        const voll = sel || (!familie && (detail ? stufe < 2 : f >= VOLLE_NAMEN));
+        const voll = markiert || verbindung || sel || (!familie && (detail ? stufe < 2 : f >= VOLLE_NAMEN));
         const text = kuerzen(voll || !kurz[i] ? knoten[i][1] : kurz[i], 40);
-        const schrift = (sel ? '600 13px ' : familie ? '500 11px ' : '11px ') + schriftart;
-        const farbe = familie || sel ? palette.schrift : palette.neutral;
-        etikett(text, x, familie ? y + 13 : y - 11, schrift, farbe, 1, sel ? null : {art: 'person', person: i}, false);
+        const schrift = (sel || markiert ? '600 13px ' : familie ? '500 11px ' : '11px ') + schriftart;
+        const farbe = zeitAktiv && lebt(i) ? palette.zeit : markiert ? palette.merkfarbe : familie || sel || verbindung ? palette.schrift : palette.neutral;
+        const klickZiel = {art: 'person', person: i};
+        const abstand = markiert ? 19 : verbindung ? 16 : 11;
+        const passt = etikett(text, x, familie ? y + 13 : y - abstand, schrift, farbe, 1, klickZiel, false);
+        if ((markiert || verbindung) && !passt) etikett(text, x, y + abstand, schrift, farbe, 1, klickZiel, false);
       }
     }
     function stufeZeigen() {
       const a = zustand.ansicht.art, f = massstab();
       const ring = a === 'person' && zustand.sichtbar.length > 1 + new Set(nachbarn[zustand.auswahl]).size;
-      const text = a === 'person' ? (ring && zustand.zoom < 1.6 ? 'Vergrößern zeigt auch die Namen im äußeren Ring' : '')
+      const text = zustand.verbindung ? 'Gesuchte Verbindung hervorgehoben'
+        : a === 'person' ? (ring && zustand.zoom < 1.6 ? 'Vergrößern zeigt auch die Namen im äußeren Ring' : '')
         : f < AB_FAMILIEN ? 'Vergrößern zeigt weitere Gruppen, dann Familien und Personen'
         : f < AB_PERSONEN ? 'Namen: Familien – weiter vergrößern für Personen'
         : f < VOLLE_NAMEN ? 'Namen: Familien und Personen (kurz) – weiter vergrößern für volle Namen'
         : 'Namen: Familien und Personen';
-      feld('stufe').textContent = text ? '· ' + text : '';
+      const stufe = feld('stufe'), inhalt = text ? '· ' + text : '';
+      if (stufe.textContent !== inhalt) stufe.textContent = inhalt;
+    }
+    function pfadZeichnen(kontext, punkte, linienbreite) {
+      kontext.strokeStyle = palette.serie;
+      kontext.lineWidth = linienbreite;
+      kontext.lineCap = 'round';
+      for (const gestrichelt of [false, true]) {
+        kontext.beginPath();
+        for (const [a, b] of zustand.verbindung.kanten) {
+          if ((aus(a) || aus(b)) !== gestrichelt) continue;
+          kontext.moveTo(...punkte.get(a)); kontext.lineTo(...punkte.get(b));
+        }
+        kontext.setLineDash(gestrichelt ? [5, 4] : []);
+        kontext.stroke();
+      }
+      kontext.setLineDash([]);
     }
     function zeichnen() {
       if (!breite || !palette.teil) return;
       ctx.clearRect(0, 0, breite, hoehe);
       const detail = zustand.ansicht.art === 'person';
       const hervor = zustand.hervor;
-      const punkte = new Map(zustand.sichtbar.map(i => [i, bildpunkt(i)]));
-      for (const stark of [false, true]) {
-        ctx.beginPath();
-        for (const [a, b] of zustand.kanten) {
-          const drin = !hervor || (hervor.has(a) && hervor.has(b));
-          if (drin !== stark) continue;
-          ctx.moveTo(...punkte.get(a)); ctx.lineTo(...punkte.get(b));
-        }
-        ctx.strokeStyle = palette.neutral;
-        ctx.globalAlpha = stark ? (detail ? 0.62 : hervor ? 0.5 : 0.28) : 0.1;
-        ctx.lineWidth = detail ? 1.15 : hervor && stark ? 1 : 0.75;
-        ctx.stroke();
+      const verbindung = zustand.verbindung;
+      let knotenfolge = verbindung ? [...zustand.sichtbar.filter(i => !verbindung.knoten.has(i)), ...verbindung.knoten] : zustand.sichtbar;
+      if (zeitAktiv) {
+        const aktiv = knotenfolge.filter(lebt);
+        const info = format(aktiv.length) + ' von ' + format(knotenfolge.filter(i => !knoten[i][4]).length) +
+          ' Personenknoten im Jahr ' + zeitjahr;
+        if (feld('zeitanzahl').textContent !== info) feld('zeitanzahl').textContent = info;
+        // Aktive Personen zuletzt zeichnen, damit graue Familien sie nicht überdecken.
+        knotenfolge = [...knotenfolge.filter(i => !lebt(i)), ...aktiv];
       }
+      const punkte = new Map(knotenfolge.map(i => [i, bildpunkt(i)]));
+      for (const stark of [false, true]) {
+        for (const gestrichelt of [false, true]) {   // Verbindungen zu Auswärtigen gestrichelt
+          ctx.beginPath();
+          for (const [a, b] of zustand.kanten) {
+            const drin = !hervor || (hervor.has(a) && hervor.has(b));
+            if (drin !== stark || (aus(a) || aus(b)) !== gestrichelt) continue;
+            ctx.moveTo(...punkte.get(a)); ctx.lineTo(...punkte.get(b));
+          }
+          ctx.setLineDash(gestrichelt ? [4, 3] : []);
+          ctx.strokeStyle = palette.neutral;
+          ctx.globalAlpha = verbindung ? 0.14 : stark ? (detail ? 0.62 : hervor ? 0.5 : 0.28) : 0.1;
+          ctx.lineWidth = detail ? 1.15 : hervor && stark ? 1 : 0.75;
+          ctx.stroke();
+        }
+      }
+      ctx.setLineDash([]);
       ctx.globalAlpha = 1;
+      if (verbindung) {
+        pfadZeichnen(ctx, punkte, 3.2);
+        pulsCtx.clearRect(0, 0, breite, hoehe);
+        pfadZeichnen(pulsCtx, punkte, 12);
+        pulsCtx.fillStyle = palette.serie;
+        for (const i of verbindung.knoten) {
+          const [x, y] = punkte.get(i);
+          pulsCtx.beginPath(); pulsCtx.arc(x, y, verbindung.enden.has(i) ? 16 : 10, 0, Math.PI * 2); pulsCtx.fill();
+        }
+      }
       for (const [i, [x, y]] of punkte) {
         if (x < -12 || y < -12 || x > breite + 12 || y > hoehe + 12) continue;
         const familie = knoten[i][4], sel = i === zustand.auswahl;
         const gross = detail || hervor;
-        const r = sel ? 7 : gross ? (familie ? 5 : 3.8) : Math.min(familie ? 4.8 : 3.3, (familie ? 2 : 1.15) * Math.sqrt(Math.max(1, massstab())));
+        const amPfad = verbindung?.knoten.has(i);
+        const aktuell = zeitAktiv && lebt(i);
+        const r = amPfad ? (verbindung.enden.has(i) ? 8 : 5) : sel ? 7 : aktuell ? 4 : gross ? (familie ? 5 : 3.8)
+          : Math.min(familie ? 4.8 : 3.3, (familie ? 2 : 1.15) * Math.sqrt(Math.max(1, massstab())));
         ctx.fillStyle = knotenFarbe(i);
-        ctx.globalAlpha = hervor && !hervor.has(i) ? 0.15 : knoten[i][6] || detail || hervor ? 1 : 0.66;
+        ctx.globalAlpha = zeitAktiv ? (aktuell || sel || amPfad ? 1 : 0.26) : verbindung ? (amPfad ? 1 : 0.35) : hervor && !hervor.has(i) ? 0.15 : knoten[i][6] || detail || hervor ? 1 : 0.66;
         ctx.beginPath();
         if (familie) { ctx.moveTo(x, y - r); ctx.lineTo(x + r, y); ctx.lineTo(x, y + r); ctx.lineTo(x - r, y); ctx.closePath(); }
         else ctx.arc(x, y, r, 0, Math.PI * 2);
-        ctx.fill();
+        if (aus(i)) {   // auswärtig: hohl mit gestricheltem Rand
+          ctx.fillStyle = palette.hintergrund; ctx.fill();
+          ctx.setLineDash([2, 2]); ctx.lineWidth = 1.2; ctx.strokeStyle = knotenFarbe(i); ctx.stroke(); ctx.setLineDash([]);
+        } else ctx.fill();
       }
       ctx.globalAlpha = 1;
+      ctx.strokeStyle = palette.merkfarbe;
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      for (const i of gemerkt) {
+        const punkt = punkte.get(i);
+        if (!punkt) continue;
+        const [x, y] = punkt;
+        ctx.moveTo(x + 11, y); ctx.arc(x, y, 11, 0, Math.PI * 2);
+      }
+      ctx.stroke();
       const schriftart = getComputedStyle(root).fontFamily;
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = 4;
       belegt = [];
       zustand.etiketten = [];
-      if (!detail) gruppenEtiketten(schriftart);
+      if (!zeitAktiv && !detail && !verbindung && !zustand.merklisteImBlick) gruppenEtiketten(schriftart);
       knotenEtiketten(punkte, schriftart);
       stufeZeigen();
     }
@@ -540,9 +859,28 @@ window.ofbZeige = () => {
       const ort = decodeURIComponent(location.hash.slice(1)).split('/')[0] || 'Horneburg';
       const neu = '#' + ort + '/netz/' + ansichtText(zustand.ansicht);
       if (location.hash === neu) return;
-      try { if (push) { history.pushState({netz: true}, '', neu); eigeneSchritte++; } else history.replaceState(history.state, '', neu); } catch (e) {}
+      // Beim Zurückblättern bleibt das eingebettete Netz auf der Übersicht.
+      // Geteilte Links öffnen weiterhin die eigene Netzseite.
+      const seite = document.body.dataset.bereich;
+      try {
+        if (push) {
+          history.pushState({netz: true, seite}, '', neu);
+          eigeneSchritte++;
+        } else history.replaceState({...history.state, seite}, '', neu);
+      } catch (e) {}
+    }
+    const vorlage = feld('belege').cloneNode(true);
+    const belege = personenbelege(feld, datumText);
+    function personAnzeigen(v) {
+      if (v.art !== 'person' || knoten[v.person][4]) return belege.schliessen();
+      if (ansicht.classList.contains('n-vollansicht') || breite < 700) werkzeug(null);
+      const [id, name] = knoten[v.person];
+      belege.zeigen(id, name, daten.lebensdaten?.[id]?.[0]);
     }
     function anwenden(v) {
+      personAnzeigen(v);
+      hervorhebungBeenden();
+      zustand.merklisteImBlick = false;
       zustand.ansicht = v;
       const a = v.art;
       zustand.auswahl = a === 'person' ? v.person : null;
@@ -562,17 +900,19 @@ window.ofbZeige = () => {
         : a === 'person' ? 'Umfeld: direkte Verbindungen und ein Schritt weiter'
         : (teileVon.has(oberVon(v.gruppe)) ? 'Farben und Namen: Teilgruppen (die zwei häufigsten Familiennamen und Zeitraum)' : 'Name: die zwei häufigsten Familiennamen und Zeitraum');
       const menge = zustand.hervor ? [...zustand.hervor] : zustand.sichtbar;
-      const f = menge.filter(i => knoten[i][4]).length;
+      const f = menge.filter(i => knoten[i][4] && !aus(i)).length;
+      const na = menge.filter(aus).length;
       const kz = zustand.hervor ? zustand.kanten.filter(([x, y]) => zustand.hervor.has(x) && zustand.hervor.has(y)).length : zustand.kanten.length;
-      feld('ausschnitt').textContent = format(menge.length - f) + ' Personen · ' + format(f) + ' Familien · ' +
-        format(kz) + ' Verbindungen' + (a === 'person' ? ' · bis zu zwei Schritte' : '');
+      feld('ausschnitt').textContent = format(menge.length - f - na) + ' Personen · ' + format(f) + ' Familien · ' +
+        format(kz) + ' Verbindungen' + (na ? ' · dazu ' + format(na) + ' auswärtig (nur Verbindung)' : '') +
+        (a === 'person' ? ' · bis zu zwei Schritte' : '');
       const liste = feld('umfeld');
       liste.replaceChildren();
       liste.hidden = a !== 'person' || !nachbarn[v.person].length;
       feld('auswahl').textContent = '';
       if (a === 'person') {
         const i = v.person;
-        eingabe.value = nameMitId(i);
+        eingabe.value = vorschlaege[i];
         feld('auswahl').textContent = nameMitId(i) + (knoten[i][4] ? ' · ' + format(knoten[i][7]) + ' verbundene Familien' : '') +
           (liste.hidden ? ' · keine direkte Verbindung im OFB' : '');
         for (const j of [...new Set(nachbarn[i])]) {
@@ -589,53 +929,487 @@ window.ofbZeige = () => {
       einpassen();
     }
     function gehe(v, push = true) {
-      if (ansichtText(v) === ansichtText(zustand.ansicht) && bereit) return;
+      if (ansichtText(v) === ansichtText(zustand.ansicht) && bereit && !zustand.verbindung && !zustand.merklisteImBlick) {
+        personAnzeigen(v);
+        return;
+      }
       anwenden(v);
       adresseSchreiben(push);
     }
     auswahlListe.addEventListener('change', () => {
       const w = auswahlListe.value;
+      if (w) werkzeug(null);
       if (w) gehe(w === 'gesamt' ? {art: 'gesamt'} : {art: 'gruppe', gruppe: w});
     });
     feld('zurueck').addEventListener('click', () => {
-      if (eigeneSchritte > 0) history.back();
+      if (eigeneSchritte > 0 && history.state?.netz) history.back();
       else gehe(oben(zustand.ansicht), false);
     });
     const ausAdresse = () => ausText(decodeURIComponent(location.hash.slice(1)).split('/netz/')[1]);
     const beiZurueck = () => {
+      if (!location.hash.includes('/netz/') && !['', '#Horneburg', '#Horneburg/netz'].includes(location.hash)) return;
       if (eigeneSchritte > 0) eigeneSchritte--;
       anwenden(ausAdresse() || {art: 'gruppe', gruppe: 'g1'});
     };
     window.addEventListener('popstate', beiZurueck);
 
     // ---- Suche
-    const treffer = () => { const s = eingabe.value.trim().toLocaleLowerCase('de-DE'); return s ? alle.filter(i => suchtext[i].includes(s)) : []; };
-    eingabe.addEventListener('input', () => {
-      feld('fehler').hidden = true;
-      datalist.replaceChildren(...treffer().slice(0, 30).map(i => { const o = document.createElement('option'); o.value = nameMitId(i); return o; }));
-    });
+    const personen = alle.filter(i => !knoten[i][4]);
+    function personensuche(input, kandidaten, beiEingabe) {
+      const treffer = (s) => s ? kandidaten.filter(i => suchtext[i].includes(s) || alteSuchtexte[i].includes(s)) : [];
+      input.addEventListener('input', () => {
+        beiEingabe();
+        input.list.replaceChildren(...treffer(klein(input.value.trim())).slice(0, 30)
+          .map(i => option(vorschlaege[i], '')));
+      });
+      return () => {
+        const s = klein(input.value.trim());
+        const passend = treffer(s);
+        const genau = passend.find(i => suchtext[i] === s || alteSuchtexte[i] === s || klein(knoten[i][0]) === s);
+        return {id: genau ?? (passend.length === 1 ? passend[0] : undefined), anzahl: passend.length};
+      };
+    }
+    const findeUmfeld = personensuche(eingabe, alle, () => { feld('fehler').hidden = true; });
+    const suchfehler = (anzahl) => anzahl
+      ? format(anzahl) + ' Treffer. Bitte einen Vorschlag oder die GEDCOM-ID auswählen.'
+      : 'Kein Treffer für diese Eingabe.';
     feld('suche').addEventListener('submit', (ev) => {
       ev.preventDefault();
-      const s = eingabe.value.trim().toLocaleLowerCase('de-DE');
-      const passend = treffer();
-      const genau = passend.find(i => suchtext[i] === s || knoten[i][0].toLowerCase() === s);
-      if (genau !== undefined || passend.length === 1) gehe({art: 'person', person: genau ?? passend[0]});
-      else {
+      const {id, anzahl} = findeUmfeld();
+      if (id !== undefined) {
+        feld('fehler').hidden = true;
+        gehe({art: 'person', person: id});
+      } else {
         const fe = feld('fehler');
-        fe.textContent = passend.length ? format(passend.length) + ' Treffer. Bitte einen Vorschlag oder die GEDCOM-ID auswählen.' : 'Kein Treffer für diese Eingabe.';
+        fe.textContent = suchfehler(anzahl);
         fe.hidden = false;
       }
     });
 
+    // ---- Merkliste
+    const merken = feld('merken');
+    const gemerkteListe = feld('gemerkte-personen');
+    const merkstatus = feld('merkstatus');
+    function gemerktePersonZeigen(i) {
+      if (zustand.auswahl === i) einpassen();
+      gehe({art: 'person', person: i});
+    }
+    function merkzahl() {
+      feld('anzahl').hidden = !gemerkt.size;
+      feld('anzahl').textContent = gemerkt.size;
+      feld('merkliste').hidden = !gemerkt.size;
+      feld('leer').hidden = !!gemerkt.size;
+    }
+    function merkeInListe(i) {
+      merkzahl();
+      feld('merklegende').hidden = false;
+      const li = document.createElement('li');
+      const zeigen = document.createElement('button');
+      zeigen.type = 'button';
+      zeigen.className = 'n-btn n-merkname';
+      zeigen.textContent = vorschlaege[i];
+      zeigen.addEventListener('click', () => {
+        gemerktePersonZeigen(i);
+        canvas.scrollIntoView({block: 'nearest'});
+      });
+      const entfernen = document.createElement('button');
+      entfernen.type = 'button';
+      entfernen.className = 'n-btn';
+      entfernen.textContent = '×';
+      entfernen.setAttribute('aria-label', vorschlaege[i] + ' aus der Merkliste entfernen');
+      entfernen.addEventListener('click', () => {
+        const nachbar = li.nextElementSibling || li.previousElementSibling;
+        const ziel = nachbar?.lastElementChild;
+        gemerkt.delete(i);
+        merkzahl();
+        feld('merklegende').hidden = !gemerkt.size;
+        li.remove();
+        (ziel ?? merken).focus();
+        merkstatus.textContent = knoten[i][1] + ' aus der Merkliste entfernt.';
+        if (zustand.merklisteImBlick) {
+          zustand.merklisteImBlick = gemerkt.size > 0;
+          einpassen();
+        } else zeichnen();
+      });
+      li.append(zeigen, entfernen);
+      gemerkteListe.append(li);
+    }
+    function alleGemerktenZeigen() {
+      werkzeug(null);
+      const gruppen = new Set([...gemerkt].map(gruppeVon));
+      const ziel = gruppen.size === 1 ? {art: 'gruppe', gruppe: gruppen.values().next().value} : {art: 'gesamt'};
+      gehe(ziel);
+      zustand.merklisteImBlick = true;
+      einpassen(false, true);
+    }
+    feld('gemerkte-zeigen').addEventListener('click', () => {
+      alleGemerktenZeigen();
+      canvas.scrollIntoView({block: 'nearest'});
+    });
+    merken.addEventListener('click', () => {
+      const {id, anzahl} = findeUmfeld();
+      const fehler = feld('fehler');
+      if (id === undefined || knoten[id][4]) {
+        fehler.textContent = id === undefined ? suchfehler(anzahl) : 'Bitte eine Person auswählen.';
+        fehler.hidden = false;
+        eingabe.focus();
+        return;
+      }
+      fehler.hidden = true;
+      eingabe.value = vorschlaege[id];
+      if (gemerkt.has(id)) {
+        merkstatus.textContent = knoten[id][1] + ' steht bereits auf der Merkliste.';
+        return;
+      }
+      gemerkt.add(id);
+      merkeInListe(id);
+      merkstatus.textContent = knoten[id][1] + ' gemerkt.';
+      if (zustand.merklisteImBlick) {
+        alleGemerktenZeigen();
+      } else {
+        const [x, y] = bildpunkt(id);
+        if (!zustand.sichtbar.includes(id) || x < 12 || y < 12 || x > breite - 12 || y > hoehe - 12) {
+          gemerktePersonZeigen(id);
+        } else zeichnen();
+      }
+    });
+
+    // Jede direkte Beziehung zwischen zwei Personen zählt als ein Schritt.
+    // Der Weg im gezeichneten Netz führt über die zugehörigen Familienknoten.
+    function beziehungenAufbauen() {
+      const netz = knoten.map(() => new Map());
+      const elternVon = knoten.map(() => new Map());
+      const kinderJeElternteil = new Map();
+      const paare = new Map();
+      function verbinden(a, b, zwischen, hin, zurueck = hin) {
+        if (a === b || netz[a].has(b)) return;
+        netz[a].set(b, {von: a, bis: b, art: hin, zwischen});
+        netz[b].set(a, {von: b, bis: a, art: zurueck, zwischen: [...zwischen].reverse()});
+      }
+      function paareInFamilie(personen, f, art) {
+        personen.forEach((a, i) => personen.slice(i + 1).forEach(b => verbinden(a, b, [f], art)));
+      }
+      for (const f of alle.filter(i => knoten[i][4])) {
+        const mitglieder = [...new Set(nachbarn[f])];
+        const eltern = mitglieder.filter(i => !kinder.has(f + '/' + i));
+        const kinderDerFamilie = mitglieder.filter(i => kinder.has(f + '/' + i));
+        paareInFamilie(eltern, f, 'Partner/-in');
+        for (const e of eltern) {
+          if (!paare.has(e)) paare.set(e, []);
+          const partner = eltern.find(i => i !== e);
+          const heirat = daten.heiraten?.[knoten[f][0]];
+          if (partner !== undefined) paare.get(e).push({familie: f, partner, heirat});
+          if (!kinderJeElternteil.has(e)) kinderJeElternteil.set(e, new Map());
+          for (const k of kinderDerFamilie) {
+            verbinden(e, k, [f], 'Kind', 'Elternteil');
+            elternVon[k].set(e, f);
+            kinderJeElternteil.get(e).set(k, f);
+          }
+        }
+        paareInFamilie(kinderDerFamilie, f, 'Geschwister');
+      }
+      // Ein gemeinsamer Elternteil verbindet auch Kinder aus verschiedenen Familien.
+      for (const [e, kinder] of kinderJeElternteil) {
+        const eintraege = [...kinder];
+        eintraege.forEach(([a, fa], i) => eintraege.slice(i + 1).forEach(([b, fb]) =>
+          verbinden(a, b, [fa, e, fb], 'Geschwister')));
+      }
+      return {netz, elternVon, kinderJeElternteil, paare};
+    }
+    function kuerzesteVerbindung(netz, von, bis, ohnePartner) {
+      const vorgaenger = new Map([[von, null]]);
+      const warteschlange = [von];
+      for (const i of warteschlange) {
+        if (i === bis) {
+          const weg = [];
+          for (let s = vorgaenger.get(bis); s; s = vorgaenger.get(s.von)) weg.push(s);
+          return weg.reverse();
+        }
+        for (const [j, s] of netz[i]) {
+          if (vorgaenger.has(j) || (ohnePartner && s.art === 'Partner/-in')) continue;
+          vorgaenger.set(j, s);
+          warteschlange.push(j);
+        }
+      }
+      return [];
+    }
+    function gemeinsameAbstammung(elternVon, von, bis) {
+      function aufstieg(start) {
+        const vorfahren = new Map([[start, {generation: 0}]]);
+        const reihe = [start];
+        for (const kind of reihe) {
+          for (const [elternteil, familie] of elternVon[kind]) {
+            if (vorfahren.has(elternteil)) continue;
+            vorfahren.set(elternteil, {generation: vorfahren.get(kind).generation + 1, kind, familie});
+            reihe.push(elternteil);
+          }
+        }
+        return vorfahren;
+      }
+      const links = aufstieg(von), rechts = aufstieg(bis);
+      let ahn, a, b;
+      for (const [i, {generation: l}] of links) {
+        const r = rechts.get(i)?.generation;
+        if (r === undefined) continue;
+        if (ahn === undefined || l + r < a + b || (l + r === a + b && Math.max(l, r) < Math.max(a, b))) {
+          [ahn, a, b] = [i, l, r];
+        }
+      }
+      if (ahn === undefined) return null;
+      function abstieg(vorfahren) {
+        const schritte = [];
+        for (let i = ahn; vorfahren.get(i).kind !== undefined; i = vorfahren.get(i).kind) {
+          const {kind, familie} = vorfahren.get(i);
+          schritte.push({von: i, bis: kind, zwischen: [familie], art: 'Kind'});
+        }
+        return schritte;
+      }
+      const auf = abstieg(links).reverse().map(s => ({von: s.bis, bis: s.von, zwischen: s.zwischen, art: 'Elternteil'}));
+      return {ahn, a, b, weg: [...auf, ...abstieg(rechts)]};
+    }
+    function verwandtschaftText({a, b}) {
+      const nah = Math.min(a, b), fern = Math.max(a, b);
+      if (nah === 0) {
+        const namen = ['Elternteil und Kind', 'Großelternteil und Enkelkind', 'Urgroßelternteil und Urenkelkind'];
+        return namen[fern - 1] ?? 'Direkte Linie über ' + format(fern) + ' Generationen';
+      }
+      if (fern === 1) return 'Geschwister';
+      if (nah === 1) {
+        if (fern === 2) return 'Onkel oder Tante und Neffe oder Nichte';
+        if (fern === 3) return 'Großonkel oder Großtante und Großneffe oder Großnichte';
+        return 'Seitenlinie über Geschwister, mit ' + format(fern - nah) + ' Generationen Unterschied';
+      }
+      const abstand = fern - nah;
+      return 'Cousin/Cousine ' + format(nah - 1) + '. Grades' +
+        (abstand ? ' · ' + format(abstand) + (abstand === 1 ? ' Generation Unterschied' : ' Generationen Unterschied') : '');
+    }
+
+    const pfadAus = feld('pfad-aus');
+    const bildBeschreibung = canvas.getAttribute('aria-label');
+    function hervorhebungBeenden() {
+      if (!zustand.verbindung) return false;
+      zustand.verbindung = null;
+      puls.hidden = true;
+      pfadAus.hidden = true;
+      feld('diagramm').hidden = true;
+      canvas.setAttribute('aria-label', bildBeschreibung);
+      zoomStoppen();
+      return true;
+    }
+    pfadAus.addEventListener('click', () => {
+      if (hervorhebungBeenden()) einpassen();
+      feld('einpassen').focus();
+    });
+    function verbindungZeichnen(von, bis, weg) {
+      gehe({art: 'gruppe', gruppe: gruppeVon(von)});
+      const folge = [von, ...weg.flatMap(s => [...s.zwischen, s.bis])];
+      zustand.verbindung = {
+        knoten: new Set(folge),
+        kanten: folge.slice(1).map((b, nr) => [folge[nr], b]),
+        enden: new Set([von, bis])
+      };
+      puls.hidden = false;
+      pfadAus.hidden = false;
+      canvas.setAttribute('aria-label', 'Hervorgehobene Verbindung zwischen ' + knoten[von][1] + ' und ' + knoten[bis][1]);
+      einpassen(false, true);
+    }
+    let beziehungen;
+    function baumZeigen(i, art, verlauf = []) {
+      if (i === null || knoten[i][4]) return;
+      beziehungen ??= beziehungenAufbauen();
+      const aufwaerts = art === 'vorfahren';
+      const karte = vorlage.cloneNode(true);
+      const teil = name => name === 'belege' ? karte : karte.querySelector('[data-n="' + name + '"]');
+      const info = personenbelege(teil, datumText);
+      const dialog = window.stammbaum(ansicht, daten, i, beziehungen, aufwaerts, person => {
+        const [id, name] = knoten[person];
+        info.zeigen(id, name, daten.lebensdaten?.[id]?.[0]);
+        for (const richtung of ['vorfahren', 'nachfahren']) {
+          teil(richtung).onclick = () => {
+            if (i === person && richtung === art) return info.schliessen();
+            dialog.close();
+            baumZeigen(person, richtung, [...verlauf, {i, art}]);
+          };
+        }
+        teil('schliessen').focus({preventScroll: true});
+      });
+      dialog.append(karte);
+      dialog.addEventListener('close', info.schliessen);
+      dialog.addEventListener('cancel', ev => {
+        if (karte.hidden) return;
+        ev.preventDefault();
+        info.schliessen();
+      });
+      if (verlauf.length) {
+        const zurueck = document.createElement('button');
+        zurueck.textContent = '← Zurück';
+        zurueck.onclick = () => {
+          dialog.close();
+          const vorher = verlauf.at(-1);
+          baumZeigen(vorher.i, vorher.art, verlauf.slice(0, -1));
+        };
+        dialog.querySelector('.baum-leiste strong').before(zurueck);
+      }
+    }
+    for (const art of ['vorfahren', 'nachfahren']) {
+      feld(art).onclick = () => baumZeigen(zustand.auswahl, art);
+    }
+    const kette = feld('kette');
+    const verbindungStatus = feld('verbindung-status');
+    function verbindungLeeren() {
+      feld('diagramm').hidden = true;
+      feld('diagramm').onclick = null;
+      if (hervorhebungBeenden()) einpassen();
+      kette.replaceChildren();
+      kette.hidden = true;
+      verbindungStatus.hidden = true;
+    }
+    const endpunkte = ['person1', 'person2'].map(n => {
+      const input = feld(n);
+      return {input, finden: personensuche(input, personen, verbindungLeeren)};
+    });
+    const suchart = feld('verbindung-art');
+    suchart.addEventListener('change', () => {
+      if (endpunkte.every(({input}) => input.value.trim())) feld('verbindung-suche').requestSubmit();
+    });
+    feld('verbindung-suche').addEventListener('submit', ev => {
+      ev.preventDefault();
+      verbindungLeeren();
+      const treffer = endpunkte.map(({finden}) => finden());
+      const fehlt = treffer.findIndex(({id}) => id === undefined);
+      verbindungStatus.hidden = false;
+      if (fehlt !== -1) {
+        verbindungStatus.textContent = (fehlt === 0 ? 'Erste Person. ' : 'Zweite Person. ') + suchfehler(treffer[fehlt].anzahl);
+        endpunkte[fehlt].input.focus();
+        return;
+      }
+      const [von, bis] = treffer.map(({id}) => id);
+      endpunkte.forEach(({input}, i) => { input.value = vorschlaege[treffer[i].id]; });
+      if (von === bis) {
+        verbindungStatus.textContent = 'Bitte zwei verschiedene Personen auswählen.';
+        return;
+      }
+      const art = suchart.value;
+      beziehungen ??= beziehungenAufbauen();
+      const verbunden = knoten[von][5] === knoten[bis][5];
+      const abstammung = verbunden ? gemeinsameAbstammung(beziehungen.elternVon, von, bis) : null;
+      const weg = art === 'vorfahren' ? abstammung?.weg
+        : verbunden ? kuerzesteVerbindung(beziehungen.netz, von, bis, art === 'ohne-partner') : [];
+      if (!weg?.length) {
+        verbindungStatus.textContent = art === 'vorfahren' ? 'Im OFB ist kein gemeinsamer Vorfahr belegt.'
+          : art === 'ohne-partner' ? 'Im OFB gibt es keinen Weg ohne Partnerschaften.'
+          : 'Zwischen diesen Personen gibt es im OFB keine Verbindung.';
+        return;
+      }
+      const verwandt = abstammung
+        ? verwandtschaftText(abstammung) + ' · ' + (abstammung.ahn === von || abstammung.ahn === bis ? 'Vorfahr: ' : 'Gemeinsamer Vorfahr: ') + knoten[abstammung.ahn][1]
+        : 'Kein gemeinsamer Vorfahr im OFB belegt.';
+      const titel = art === 'vorfahren' ? 'Verbindung über einen gemeinsamen Vorfahren'
+        : art === 'ohne-partner' ? 'Kürzeste Verbindung ohne Partnerschaften' : 'Kürzeste Verbindung';
+      verbindungStatus.textContent = titel + ' · ' + format(weg.length) + (weg.length === 1 ? ' Schritt' : ' Schritte') + ' · ' + verwandt;
+      [von, ...weg.map(s => s.bis)].forEach((i, nr) => {
+        const li = document.createElement('li');
+        if (nr) {
+          const art = document.createElement('span');
+          art.className = 'n-beziehung';
+          art.textContent = '↓ ' + weg[nr - 1].art;
+          li.append(art);
+        }
+        const b = document.createElement('button');
+        b.className = 'n-btn';
+        b.type = 'button';
+        b.textContent = vorschlaege[i];
+        b.addEventListener('click', () => gehe({art: 'person', person: i}));
+        li.append(b);
+        kette.append(li);
+      });
+      kette.hidden = false;
+      verbindungZeichnen(von, bis, weg);
+      feld('diagramm').hidden = false;
+      feld('diagramm').onclick = () => window.beziehungsdiagramm(ansicht, daten, weg, beziehungen.elternVon, abstammung);
+      if (ansicht.classList.contains('n-vollansicht')) werkzeug(null);
+      else feld('diagramm').scrollIntoView({block: 'start'});
+    });
+
+    // ---- Vollbild
+    const ansicht = feld('ansicht');
+    const vollbild = feld('vollbild');
+    // Zusatzinfos im Vollbild in das passende Werkzeug verschieben.
+    const zusatzinfos = [
+      ['.n-pfad', '#netz-gruppen'], ['.n-legende', '#netz-gruppen'],
+      ['.n-zoominfo', '#netz-gruppen'], ['.n-personinfo', '#netz-suche']
+    ].map(([wahl, ziel]) => {
+      const element = root.querySelector(wahl);
+      const platz = document.createComment(wahl);
+      element.before(platz);
+      return {element, platz, panel: root.querySelector(ziel)};
+    });
+    let letzterVollbildstand = false;
+    const aktualisiereVollbild = () => {
+      const offen = document.fullscreenElement === ansicht || ansicht.classList.contains('n-bildschirm');
+      ansicht.classList.toggle('n-vollansicht', offen);
+      document.body.classList.toggle('netz-vollbild-offen', offen);
+      if (offen !== letzterVollbildstand) {
+        werkzeug(null);
+        for (const {element, platz, panel} of zusatzinfos) {
+          if (offen) panel.append(element);
+          else platz.after(element);
+        }
+      }
+      letzterVollbildstand = offen;
+      const text = offen ? 'Vollbild schließen' : 'Vollbild öffnen';
+      vollbild.setAttribute('aria-label', text);
+      vollbild.title = text;
+      vollbild.textContent = offen ? '×' : '⛶';
+    };
+    const schliesseBildschirm = () => {
+      ansicht.classList.remove('n-bildschirm');
+      aktualisiereVollbild();
+    };
+    vollbild.addEventListener('click', async () => {
+      if (document.fullscreenElement === ansicht) {
+        await document.exitFullscreen();
+      } else if (ansicht.classList.contains('n-bildschirm')) {
+        schliesseBildschirm();
+      } else {
+        try {
+          await ansicht.requestFullscreen();
+        } catch {
+          ansicht.classList.add('n-bildschirm');
+        }
+        aktualisiereVollbild();
+      }
+    });
+    const beiEscape = ev => {
+      if (ansicht.querySelector('dialog[open]')) return;
+      if (ev.key === 'Escape' && !feld('bedienung').hidden && ansicht.clientWidth) {
+        const aktiv = root.querySelector('.n-werkzeuge [aria-expanded=true]');
+        werkzeug(null);
+        aktiv?.focus();
+        return;
+      }
+      if (ev.key === 'Escape' && !feld('belege').hidden && ansicht.clientWidth) {
+        belege.schliessen();
+        return;
+      }
+      if (ev.key === 'Escape' && ansicht.classList.contains('n-bildschirm') && !ev.defaultPrevented) {
+        schliesseBildschirm();
+        vollbild.focus();
+      }
+    };
+    document.addEventListener('fullscreenchange', aktualisiereVollbild);
+    document.addEventListener('keydown', beiEscape);
+
     // ---- Zoomen und Verschieben (Maus, Strg/⌘ + Rad, zwei Finger)
     function zoomen(faktor, x = breite / 2, y = hoehe / 2) {
+      zoomStoppen();
       const zoom = Math.min(60, Math.max(0.65, zustand.zoom * faktor)), v = zoom / zustand.zoom;
       zustand.x = x - breite / 2 - (x - breite / 2 - zustand.x) * v;
       zustand.y = y - hoehe / 2 - (y - hoehe / 2 - zustand.y) * v;
       zustand.zoom = zoom; zeichnen();
     }
     root.querySelectorAll('[data-zoom]').forEach(b => b.addEventListener('click', () => zoomen(Number(b.dataset.zoom))));
-    feld('einpassen').addEventListener('click', einpassen);
+    feld('einpassen').addEventListener('click', () => einpassen());
     canvas.addEventListener('wheel', (ev) => {
       if (!ev.ctrlKey && !ev.metaKey) return;
       ev.preventDefault(); zoomen(Math.exp(-ev.deltaY * 0.006), ev.offsetX, ev.offsetY);
@@ -645,6 +1419,7 @@ window.ofbZeige = () => {
     let pinch = null;
     const lokal = (ev) => { const r = canvas.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; };
     canvas.addEventListener('pointerdown', (ev) => {
+      zoomStoppen();
       finger.set(ev.pointerId, lokal(ev));
       canvas.setPointerCapture(ev.pointerId);
       if (finger.size === 2) {
@@ -706,14 +1481,15 @@ window.ofbZeige = () => {
     const ro = new ResizeObserver(([e]) => {
       ({width: breite, height: hoehe} = e.contentRect);
       const dpr = window.devicePixelRatio || 1;
-      canvas.width = Math.round(breite * dpr); canvas.height = Math.round(hoehe * dpr);
+      puls.width = canvas.width = Math.round(breite * dpr);
+      puls.height = canvas.height = Math.round(hoehe * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      pulsCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
       if (breite && !bereit) {
         const ausLink = ausAdresse();
         anwenden(ausLink || {art: 'gruppe', gruppe: 'g1'});
         bereit = true;
-        if (ausLink) root.closest('section')?.scrollIntoView({block: 'start'});
-      } else if (breite) einpassen();
+        } else if (breite) einpassen(!zoomBild);
     });
     ro.observe(canvas);
     const mo = new MutationObserver(aktualisiereFarben);
@@ -721,7 +1497,15 @@ window.ofbZeige = () => {
     const mq = matchMedia('(prefers-color-scheme: dark)');
     mq.addEventListener('change', aktualisiereFarben);
     aktualisiereFarben();
-    return () => { ro.disconnect(); mo.disconnect(); mq.removeEventListener('change', aktualisiereFarben); window.removeEventListener('popstate', beiZurueck); };
+    return () => {
+      zoomStoppen();
+      ro.disconnect(); mo.disconnect(); mq.removeEventListener('change', aktualisiereFarben);
+      window.removeEventListener('popstate', beiZurueck);
+      document.removeEventListener('fullscreenchange', aktualisiereVollbild);
+      document.removeEventListener('keydown', beiEscape);
+      document.body.classList.remove('netz-vollbild-offen');
+      if (document.fullscreenElement === ansicht) document.exitFullscreen().catch(() => {});
+    };
   }
 
   dash.draw('netz', {
@@ -922,17 +1706,17 @@ dash.draw('lead', (el) => {
   const ort = window.ofbOrt();
   const r = (s.data || []).find((q) => q.Ort === ort);
   if (!r) { el.textContent = 'Für ' + ort + ' sind noch keine Einträge erfasst.'; return; }
-  const b = (t) => { const e = document.createElement('b'); e.textContent = t; return e; };
-  const satz = (...xs) => xs.forEach((x) => el.append(typeof x === 'string' ? document.createTextNode(x) : x));
-  if (r.Heiraten && r.Sterbefaelle) {
-    satz('Erfasst sind ', b(window.ofbZahl(r.Taufen)), ' Taufen, ', b(window.ofbZahl(r.Heiraten)), ' Heiraten und ', b(window.ofbZahl(r.Sterbefaelle)), ' Sterbefälle aus den Jahren ', b(String(r.Von)), ' bis ', b(String(r.Bis)), '.');
-    if (r.Spitzenjahr) satz(' Die meisten Sterbefälle in einem Jahr verzeichnen die Bücher ', b(String(r.Spitzenjahr)), ' mit ', b(window.ofbZahl(r.Spitzenwert)), ' Toten.');
-  } else if (r.Heiraten) {
-    satz('Erfasst sind bisher ', b(window.ofbZahl(r.Taufen)), ' Taufen und ', b(window.ofbZahl(r.Heiraten)), ' Heiraten aus den Jahren ', b(String(r.Von)), ' bis ', b(String(r.Bis)), '. Sterbefälle von ' + ort + ' sind noch nicht erfasst; den Bearbeitungsstand zeigt die Quellenliste am Ende der Seite.');
-  } else if (r.Sterbefaelle) {
-    satz('Erfasst sind bisher ', b(window.ofbZahl(r.Taufen)), ' Taufen und ', b(window.ofbZahl(r.Sterbefaelle)), ' Sterbefälle. Den Bearbeitungsstand zeigt die Quellenliste am Ende der Seite.');
-  } else {
-    satz('Erfasst sind bisher ', b(window.ofbZahl(r.Taufen)), ' Taufen aus den Jahren ', b(String(r.Von)), ' bis ', b(String(r.Bis)), '. Heiraten und Sterbefälle von ' + ort + ' sind noch nicht erfasst; die Auswertungen unten beruhen deshalb nur auf den Taufen. Den Bearbeitungsstand zeigt die Quellenliste am Ende der Seite.');
+  document.querySelector('#zeitraum').textContent = r.Von + ' – ' + r.Bis;
+  document.querySelector('#spitze').textContent = r.Spitzenjahr
+    ? 'Die meisten Sterbefälle verzeichnen die Bücher ' + r.Spitzenjahr + ' mit ' + window.ofbZahl(r.Spitzenwert) + ' Toten.' : '';
+  for (const [i, [key, label]] of window.ofbSerien.entries()) {
+    if (!r[key]) continue;
+    const eintrag = document.createElement('span');
+    eintrag.style.setProperty('--serie', dash.colors[i]);
+    const zahl = document.createElement('b');
+    zahl.textContent = window.ofbZahl(r[key]);
+    eintrag.append(zahl, label);
+    el.append(eintrag);
   }
 });
 
@@ -996,7 +1780,8 @@ window.ofbTip = (el) => {
       t.hidden = false;
       const w = t.offsetWidth, h = t.offsetHeight, W = el.clientWidth;
       let left = x + 12; if (left + w > W) left = Math.max(0, x - w - 12);
-      t.style.left = left + 'px'; t.style.top = Math.max(0, y - h / 2) + 'px';
+      t.style.left = Math.max(el.scrollLeft, Math.min(left, el.scrollLeft + W - w)) + 'px';
+      t.style.top = Math.max(0, y - h / 2) + 'px';
     },
     weg() { t.hidden = true; }
   };
@@ -1024,7 +1809,7 @@ dash.draw('jahrechart', (el) => {
   };
   if (!roh.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind noch keine Einträge erfasst.'); return; }
   const reihen = roh.map((r, i) => ({Jahr: r.Jahr, roh: r, v: Object.fromEntries(window.ofbSerien.map(([k]) => [k, wert(i, k)]))}));
-  const W = Math.max(280, el.clientWidth), H = 300, m = {t: 10, r: 14, b: 26, l: 36};
+  const W = el.clientWidth, H = W < 600 ? 210 : 260, m = {t: 12, r: 18, b: 26, l: 30};
   const x = d3.scaleLinear().domain(d3.extent(reihen, (r) => r.Jahr)).range([m.l, W - m.r]);
   const y = d3.scaleLinear().domain([0, d3.max(reihen, (r) => d3.max(window.ofbSerien, ([k]) => r.v[k] || 0))]).nice().range([H - m.b, m.t]);
   const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
@@ -1040,7 +1825,7 @@ dash.draw('jahrechart', (el) => {
   const punkte = window.ofbSerien.map((_, i) => svg.append('circle').attr('r', 3.5).style('fill', dash.colors[i]).attr('visibility', 'hidden'));
   const tip = window.ofbTip(el);
   svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
-    .on('pointermove', (ev) => {
+    .on('pointermove pointerdown', (ev) => {
       const [px] = d3.pointer(ev);
       const j = Math.round(x.invert(px));
       const r = reihen.find((q) => q.Jahr === j); if (!r) return;
@@ -1123,7 +1908,7 @@ dash.draw('famchart', (el) => {
   const dzMin = d3.min(zellen, (r) => r.dz), dzMax = d3.max(zellen, (r) => r.dz);
   window.ofbSkala(el, '1', window.ofbZahl(d3.max(zellen, (r) => r.n)), 'Nennungen im Jahrzehnt:');
   el.style.minHeight = '0';   // Platzhalterhöhe nur für den Ladezustand
-  const W = Math.max(280, el.clientWidth), zh = 16;
+  const W = Math.max(620, el.clientWidth), zh = 20;
   const svg = d3.select(el).append('svg').attr('width', W).attr('role', 'img')
     .attr('aria-label', `Nennungen der ${fam.length} häufigsten Familiennamen je Jahrzehnt`);
   const probe = svg.append('g');
@@ -1399,7 +2184,7 @@ dash.draw('vornamenchart', (el) => {
   const dek = Array.from(new Set(zellen.map((r) => r.dz))).sort((a, b) => a - b);
   const maxA = d3.max(zellen, (r) => r.a) || 1;
   window.ofbSkala(el, '0 %', window.ofbProz(maxA), 'Anteil der Getauften:');
-  const W = Math.max(280, el.clientWidth), zh = 18;
+  const W = Math.max(560, el.clientWidth), zh = 21;
   const svg = d3.select(el).append('svg').attr('width', W).attr('role', 'img').attr('aria-label', `Anteil der häufigsten Vornamen bei ${g} je Jahrzehnt`);
   const probe = svg.append('g');
   const nb = d3.max(namen, (n) => probe.append('text').attr('class', 'ofb-lbl').text(n).node().getComputedTextLength()) || 70;
@@ -1450,7 +2235,7 @@ dash.draw('tuchart', (el) => {
   const zeilen = mitMutter ? gruppen.concat([MZ]) : gruppen;
   const maxA = d3.max(zellen.concat(mZellen), (r) => r.a) || 1;
   window.ofbSkala(el, '0 %', window.ofbProz(maxA), 'Anteil im Jahrzehnt:');
-  const W = Math.max(280, el.clientWidth), zh = 18, luecke = mitMutter ? 10 : 0;
+  const W = Math.max(580, el.clientWidth), zh = 21, luecke = mitMutter ? 10 : 0;
   const svg = d3.select(el).append('svg').attr('width', W).attr('role', 'img')
     .attr('aria-label', `Todesursachen je Jahrzehnt, ${kl === 'alle' ? 'alle Altersklassen' : kl}`);
   const schmal = W < 560;
@@ -1532,7 +2317,7 @@ dash.draw('berufchart', (el) => {
   if (!zellen.length) { window.ofbLeer(el, 'Keine Berufsangaben in dieser Auswahl.'); return; }
   const maxA = d3.max(zellen, (r) => r.a) || 1;
   window.ofbSkala(el, '0 %', window.ofbProz(maxA), 'Anteil im Jahrzehnt:');
-  const W = Math.max(280, el.clientWidth), zh = 18;
+  const W = Math.max(640, el.clientWidth), zh = 21;
   const svg = d3.select(el).append('svg').attr('width', W).attr('role', 'img')
     .attr('aria-label', `Berufe je Jahrzehnt, ${gs === 'm' ? 'Männer' : 'Frauen'}, ${eb === 'feld' ? 'Berufsfelder' : 'einzelne Berufe'}`);
   const schmal = W < 560;
@@ -1664,12 +2449,12 @@ dash.draw('entschchart', (el) => {
   <p>Abschriften, Daten und Auswertungen dieses Projekts: <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.de">CC0 1.0</a> – frei nutzbar ohne Bedingungen, eine Quellenangabe ist willkommen. Ausnahmen (Zeitungsauszüge, WikiTree) im <a href="https://github.com/jbehler/kreis-recklinghausen-ofb#lizenz">README</a>.</p>
 </footer>
 <script>
-// Ortsauswahl erst anwenden, wenn alle Abschnitte im Dokument stehen
-window.ofbZeige();
+
 fetch('daten/stand.json').then((r) => r.json()).then((s) => {
   const d = s.erzeugt.split('-'); document.getElementById('datenstand').textContent = +d[2] + '.' + +d[1] + '.' + d[0];
 }).catch(() => {});
 </script>
 </main>
+<script src="js/navigation.js"></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-﻿Erwaehnung;WikiTree_ID;Begruendung
+Erwaehnung;WikiTree_ID;Begruendung
 H:HOR_KB004-025-01:F;Ophoff-4;Braut 1831 Maria Catharina Ophoff ⚭ Nicolaus Behler (Behler-124), Tod 1.2.1866 – Profil mit gleichen Daten, von Jörg bestätigt 12/2026
 H:HOR_KB002_2-009-07:B;Behler-122;Bräutigam 1736 Bernardus Henricus Peler = Joannes Bernardus Behler ⚭ 1747 (Fall 27), Profil mit beiden Ehen, von Jörg bestätigt 12/2026
 H:HOR_KB002_2-009-07:F;Gysenberg-2;Braut 1736 Anna Margaretha Gysenberg, † 14.7.1745, Profil mit gleichen Daten (Taufe/Heirat), von Jörg bestätigt 12/2026
@@ -7,30 +7,97 @@ T:HOR_KB002_1-014-05:K;Behler-161;Taufe 19.1.1737 Theodora Margaretha, Profil mi
 T:HOR_KB002_1-016-07:K;Behler-160;Taufe 10.11.1739 Gertrudis Margaretha, Profil mit gleichen Daten (Taufe/Heirat), von Jörg bestätigt 12/2026
 T:HOR_KB002_1-018-11:K;Behler-159;Taufe 23.9.1742 Anna Maria Margaretha, ⚭ 1761 Niehaus (Fall 26), Profil mit gleichen Daten (Taufe/Heirat), von Jörg bestätigt 12/2026
 T:HOR_KB002_1-021-05:K;Behler-158;Taufe 17.6.1745 Catharina Elisabetha, † 16.9.1747, Profil mit gleichen Daten (Taufe/Heirat), von Jörg bestätigt 12/2026
+A:HUE_2-02-108-963:V;Kalb-210;Wagnermeister Andreas (Ignaz) Kalb in Hünfeld, Vater von Constantia (1845) und Eusebius Kalb (1854), WikiTree-Profil mit gleichen Hünfelder Quellen
+A:HUE_2-02-108-963:M;Kraus-1932;Clara/Klara Kraus in Hünfeld, Ehefrau von Andreas Kalb (Kalb-210), WikiTree-Profil mit gleichen Hünfelder Quellen
+A:HUE_2-02-108-963:K;Kalb-280;Constantia Kalb, * 12.4.1845 Hünfeld, ⚭ 1867 Melchior Neumann, WikiTree-Profil verweist auf HUE_2-02-108-963
+H:HOR_KB008_1-008-04:B;Kalb-208;Eusebius Kalb, * 13.1.1854 Hünfeld, † 16.4.1905 Horneburg, WikiTree-Profil verweist auf HUE_2-02-169-06, HOR_KB008_1-008-04 und STA_H_1885-033
+H:HOR_KB008_1-008-04:F;Nethövel-5;Maria Elisabeth Nethövel, * 16.6.1860 Hagem/Datteln, ⚭ 1885 Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-044-10:K;Kalb-218;Wilhelm Kalb, * 27.7.1886, ~ 31.7.1886 Horneburg, Sohn von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-047-04:K;Kalb-219;Lisette Kalb, * 21.6.1888, ~ 24.6.1888 Horneburg, Tochter von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+S:STA_S_1890-088:D;Kalb-290;Totgeborene/unbenannte Tochter Kalb, 25.4.1890 Horneburg, Tochter von Eusebius Kalb (Kalb-208), WikiTree-Profil verweist auf STA_S_1890-088
+T:HOR_KB007-052-10:K;Kalb-136;Johannes Kalb, * 4.8.1891, ~ 9.8.1891 Horneburg, Sohn von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-060-02:K;Kalb-216;Heinrich Kalb, * 19.2.1895, ~ 24.2.1895 Horneburg, Sohn von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-065-01:K;Kalb-217;Jacob Kalb, * 22.7.1897, ~ 25.7.1897 Horneburg, Sohn von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-070-06:K;Kalb-215;Thomas Kalb, * 25.4.1900, ~ 29.4.1900 Horneburg, Sohn von Eusebius Kalb (Kalb-208), WikiTree-Profil mit gleichen Daten
+A:HUE_3-02-109-439:B;Neumann-2265;Melchior Neumann, * 6.1.1838 Hünfeld, ⚭ 1867 Constantia Kalb (Kalb-280), WikiTree-Profil mit gleichen Daten
+H:HOR_KB008_1-013-05:F;Neumann-1987;Anna Crescentia (Constantia) Neumann, * 5.2.1872 Hünfeld, ⚭ 1893 Thomas Michalak (Michalak-180), WikiTree-Profil verweist auf HOR_KB008_1-013-05
+H:HOR_KB008_1-020-01:F;Neumann-2266;Elisabeth Neumann, * 10.1.1879 Hünfeld, Tochter von Melchior Neumann (Neumann-2265) und Constantia Kalb (Kalb-280), ⚭ 1903 Johannes Vinken
+A:AHS_KB019-015-03:BV;Michalak-179;Mathias/Matthias Michalak, Vater von Ignatz (Michalak-176) und Thomas Michalak (Michalak-180), WikiTree-Profil verweist auf HOR_KB008_1-013-05 und HOR_KB008_1-015-02
+H:HOR_KB008_1-013-05:B;Michalak-180;Thomas Michalak, * 17.12.1869 Kawitsch, ⚭ 1893 Anna Crescentia Neumann (Neumann-1987), WikiTree-Profil verweist auf HOR_KB008_1-013-05
+T:HOR_KB007-056-02:K;Michalak-185;Thomas Michalek/Michalak, * 17.11.1892, ~ 20.11.1892 Horneburg, Sohn von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-059-03:K;Michalak-181;Franz Michalak, * 29.7.1894, ~ 2.8.1894 Horneburg, † 4.5.1916, Sohn von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-063-11:K;Michalak-182;Bernardina Michalak, * 28.12.1896, ~ 31.12.1896 Horneburg, † 17.3.1917, Tochter von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-067-07:K;Michalak-183;Antonia Michalak, * 17.5.1899, ~ 21.5.1899 Horneburg, Tochter von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-071-07:K;Michalak-184;Hugo Michalak, * 12.1.1901, ~ 17.1.1901 Horneburg, Sohn von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-075-06:K;Michalak-333;Maria Henrika Michalak, * 31.5.1902, ~ 3.6.1902 Horneburg, † 6.12.1902, Tochter von Thomas Michalak (Michalak-180), WikiTree-Profil mit gleichen Daten
+H:HOR_KB008_1-015-02:B;Michalak-176;Ignatz Michalak, * 29.7.1868, ⚭ 1895 Elisabeth Antonia Drüing (Drüing-1), WikiTree-Profil verweist auf HOR_KB008_1-015-02
+H:HOR_KB008_1-015-02:F;Drüing-1;Elisabeth Antonia Drüing, * 3.8.1872 Ahsen, ⚭ 1895 Ignatz Michalak (Michalak-176), WikiTree-Profil verweist auf HOR_KB008_1-015-02
+T:HOR_KB007-063-02:K;Michalak-178;Johann Heinrich Michalak, * 4.9.1896, ~ 7.9.1896 Horneburg, Sohn von Ignatz Michalak (Michalak-176), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-067-12:K;Michalak-177;Thomas Michalak, * 21.7.1899, ~ 24.7.1899 Horneburg, † 18.9.1900, Sohn von Ignatz Michalak (Michalak-176), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-073-09:K;Michalak-175;Antonia Michalak, * 22.12.1901, ~ 26.12.1901 Horneburg, Tochter von Ignatz Michalak (Michalak-176), WikiTree-Profil (Startpunkt von Jörg 12/2026)
+T:HOR_KB007-081-03:K;Michalak-334;Maria Johanna Michalak, * 2.1.1904, ~ 6.1.1904 Horneburg, Tochter von Ignatz Michalak (Michalak-176), WikiTree-Profil mit gleichen Daten
+T:HOR_KB007-016-01:K;Müschenborn-1;Taufe 31.8.1869 Carl Philip Müschenborn (⚭ 1896 Anna Maria Louise Michels, † 4.7.1927), von Jörg angegeben 12/2026
+H:HOR_KB006_2-005-02:B;Müschenborn-14;Bräutigam 26.5.1838 Carl Ferdinand Müschenborn (⚭ Licetta Jäger, † 19.3.1879), Profil mit gleichen Daten, 12/2026
+H:HOR_KB006_2-005-02:F;Jäger-1324;Braut 26.5.1838 Licetta Jäger (⚭ Carl Ferdinand Müschenborn, † 11.4.1853), Profil mit gleichen Daten, 12/2026
+T:HOR_KB006_1-010-07:K;Müschenborn-2;Taufe 3.3.1839 Carl Nicolaus Müschenborn (⚭ 1869 Anna Maria Papenhoff, † 15.5.1915), Profil mit gleichen Daten, 12/2026
+H:HOR_KB006_2-023-01:F;Papenhof-1;Braut 6.2.1869 Anna Maria Papenhoff (geb. 5.12.1838, † 29.6.1889), Profil mit gleichen Daten, 12/2026
+T:HOR_KB006_1-013-05:K;Müschenborn-20;Taufe 13.2.1841 Wilhelm Franz Müschenborn (Eltern Carl Ferdinand Müschenborn × Licetta Jäger), Profil mit gleichen Daten, 12/2026
+T:HOR_KB006_1-017-08:K;Müschenborn-21;Taufe 3.7.1844 Carolina Agnes Müschenborn (Eltern Carl Ferdinand Müschenborn × Licetta Jäger), Profil mit gleichen Daten, 12/2026
+T:HOR_KB006_1-028-02:K;Müschenborn-22;Taufe 27.1.1852 Elisabeth Friderica Müschenborn (Eltern Carl Ferdinand Müschenborn × Licetta Jäger), Profil mit gleichen Daten, 12/2026
+H:HOR_KB009_1-012-01:F;Heisterkamp-24;Braut 16.2.1909 Theresia Heisterkamp (⚭ Carl Philipp Müschenborn), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-019-01:K;Müschenborn-3;Taufe 8.2.1871 Maria Caroline Müschenborn († 21.6.1884), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-020-08:K;Müschenborn-4;Taufe 23.11.1872 Theodor Heinrich Müschenborn († 5.6.1904), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-024-07:K;Müschenborn-5;Taufe 16.12.1874 Anton Franz Müschenborn († 3.5.1904), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-027-09:K;Müschenborn-6;Taufe 29.11.1876 Christoph Felix Müschenborn († 18.8.1935), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-032-05:K;Müschenborn-7;Taufe 19.3.1879 Wilh. Joseph Müschenborn († 10.5.1880), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-036-08:K;Müschenborn-8;Taufe 8.9.1881 Anna Gertrud Müschenborn († 23.2.1896), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-064-10:K;Müschenborn-9;Taufe 10.5.1897 Carl Müschenborn (Eltern Carl Müschenborn × Louise Michels), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-066-04:K;Müschenborn-10;Taufe 4.5.1898 Heinrich Müschenborn (Eltern Carl Müschenborn × Louise Michels), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-067-11:K;Müschenborn-11;Taufe 24.7.1899 Franz Müschenborn († 8.12.1900), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-070-15:K;Müschenborn-12;Taufe 27.8.1900 Louise Elisabeth Müschenborn (Eltern Carl Müschenborn × Louise Michels), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-073-03:K;Müschenborn-13;Taufe 20.11.1901 Franz Müschenborn († 21.3.1905), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-077-06:K;Müschenborn-19;Taufe 21.3.1903 Wilhelm Müschenborn (Eltern Carl Müschenborn × Louise Michels), Profil mit gleichen Daten, 12/2026
+S:HOR_KB009_2-010-03:D;Müschenborn-18;Tod 17.11.1906 Maria Müschenborn (13 Tage, Tochter Carl Müschenborn × Louise Michels), Profil mit gleichen Daten, 12/2026
+H:HOR_KB008_1-015-05:F;Michels-1090;Braut 4.8.1896 Anna Maria Louise Michels (Taufe 6.12.1873 Datteln, † 4.11.1906), Profil mit gleichen Daten, 12/2026
+A:DAT_KB025-047-15:B;Michels-1216;Bräutigam 9.7.1872 Joseph Wilhelm Michels (⚭ Louise Sinder in Datteln), Profil mit gleichen Daten, 12/2026
+A:DAT_KB025-047-15:BV;Michels-1217;Vater Bernard Wilhelm Michels in Meckinghoven (Heirat Joseph Wilhelm Michels 1872), Profil mit gleichen Daten, 12/2026
+A:DAT_KB025-074-13:B;Michels-1213;Bräutigam 4.9.1877 Hermann Michels (Zimmermann in Meckinghoven), Profil mit gleichen Daten, 12/2026
+H:HOR_KB009_1-012-04:F;Michels-1212;Braut 27.4.1909 Auguste Michels (Taufe 2.8.1882 Datteln, ⚭ Heinrich Gottfried Elfert), Profil mit gleichen Daten, 12/2026
+T:HOR_KB006_1-019-01:K;Sindern-29;Taufe 5.1.1845 Anna Maria Elisabeth Louise Sindern (⚭ 9.7.1872 Joseph Wilhelm Michels), Profil mit gleichen Daten, 12/2026
+H:HOR_KB006_2-003-06:B;Sindern-6;Bräutigam 2.7.1835 Johann Adolph Henrich Sindern (⚭ Angela Elisabeth Meer, † 14.2.1872), Profil mit gleichen Daten, 12/2026
+H:HOR_KB006_2-003-06:F;Meer-65;Braut 2.7.1835 Angela Elisabeth Meer (⚭ Johann Adolph Henrich Sindern), Profil mit gleichen Daten, 12/2026
+T:HOR_KB006_1-007-06:K;Sindern-10;Taufe 18.6.1836 Elisabeth Sindern (Eltern Johann Adolph Sindern × Angela Elisabeth Meer), Profil mit gleichen Daten, 12/2026
+T:HOR_KB006_1-009-01:K;Sindern-2;Taufe 7.12.1837 Johann Hermann Sindern († 14.9.1915), Profil mit gleichen Daten, 12/2026
+T:HOR_KB006_1-015-08:K;Sindern-5;Taufe 27.9.1842 Wilhelm Peter Sindern († 5.5.1899), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-034-05:K;Elfert-24;Taufe 9.5.1880 Heinrich Gottfried Elfert (⚭ 27.4.1909 Auguste Michels), Profil mit gleichen Daten, 12/2026
+T:HOR_KB006_1-020-09:K;Elfert-11;Taufe 13.6.1846 Nicolaus Wilhelm Elfert († 31.3.1915), Profil mit gleichen Daten, 12/2026
+H:HOR_KB008_1-004-01:F;Papenhoff-1;Braut 5.6.1877 Cath. Gertrud Papenhoff (⚭ Nicolaus Wilhelm Elfert, † 1.12.1882), Profil mit gleichen Daten, 12/2026
+H:HOR_KB006_2-007-09:B;Hopmann-27;Bräutigam 1843 Johann Peter Hopmann ⚭ Gertrud Winkelmann (Winkelmann-186), ⚭ 1865 Francisca Kalthoff, † 2.4.1887 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-017-09:K;Hopmann-30;Taufe 29.7.1844 Maria Francisca Josepha Hopmann, Tochter von Hopmann-27 und Winkelmann-186
+T:HOR_KB006_1-023-07:K;Hopmann-16;Taufe 3.12.1848 Hugo Hopmann, Sohn von Hopmann-27 und Winkelmann-186, ⚭ 1876 Elfert-27, † 8.4.1924 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-027-08:K;Hopmann-29;Taufe 13.11.1851 Adolph Hopmann, Sohn von Hopmann-27 und Winkelmann-186, † 2.8.1875
+T:HOR_KB006_1-033-09:K;Hopmann-28;Taufe 25.9.1855 Maria Josephine Hopmann, Tochter von Hopmann-27 und Winkelmann-186
+T:HOR_KB006_1-040-12:K;Hopmann-31;Taufe 16.6.1858 Theodora Wilhelmine Hopmann, Tochter von Hopmann-27 und Winkelmann-186
+T:HOR_KB007-005-02:K;Hopmann-32;Taufe 21.3.1864 Johanna Elisabeth Hopmann, Tochter von Hopmann-27 und Winkelmann-186, † 8.9.1874
+T:HOR_KB006_1-030-04:K;Elfert-27;Taufe 3.7.1853 Elisabeth Sybilla Elfert, Tochter von Elfert-20 und Stratmann-103, ⚭ 1876 Hopmann-16 (Verbindungskette Winkelmann-186)
+T:HOR_KB003-039-01:K;Stratmann-103;Taufe 22.9.1816 Anna Maria Franziska vulgo Bernardina Stratmann, ⚭ 1845 Elfert-20, † 10.4.1893 (Verbindungskette Winkelmann-186)
+H:HOR_KB004-015-03:B;Stratmann-105;Bräutigam 1804 Nicolaus Stratmann ⚭ Maria Josepha Koch, Vater von Stratmann-103 und Stratmann-104 (Verbindungskette Winkelmann-186)
+T:HOR_KB003-030-14:K;Stratmann-104;Taufe 1.1.1811 Adolphus Stratmann, ⚭ 1841 Aloysia Schulte Meckinghoven, † 8.9.1871 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-017-07:K;Stratmann-102;Taufe 1.6.1844 Machtildis Josepha Stratmann, Tochter von Stratmann-104, ⚭ 1873 Elfert-12 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-010-09:K;Elfert-12;Taufe 4.4.1839 Johannes Henricus Wilhelmus Elfert, Sohn von Elfert-8 und Neuhaus-305, ⚭ 1873 Stratmann-102, † 20.2.1907 (Verbindungskette Winkelmann-186)
+T:HOR_KB003-026-19:K;Elfert-8;Taufe 14.11.1805 Franz Anton Elfert, ⚭ 1838 Neuhaus-305, ⚭ 1842 Lebbes-3, † 30.3.1868 (Verbindungskette Winkelmann-186)
+H:HOR_KB006_2-005-01:F;Neuhaus-305;Braut 1838 Anna Helena Neuhaus ⚭ Elfert-8, † 24.1.1842 (Verbindungskette Winkelmann-186)
+H:HOR_KB006_2-007-05:F;Lebbes-3;Braut 1842 Maria Elisabeth Leps/Lebbes ⚭ Elfert-8, † 6.3.1881 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-032-01:K;Elfert-7;Taufe 12.11.1854 Elisabeth Elfert, Tochter von Elfert-8 und Lebbes-3, ⚭ 1883 Fleitmann-8, † 12.4.1910 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-027-01:K;Fleitmann-8;Taufe 2.2.1851 Franz Fleitmann, Sohn von Fleitmann-7 und Bäcker-289, ⚭ 1883 Elfert-7, † 30.4.1911 (Verbindungskette Winkelmann-186)
+H:HOR_KB006_2-009-04:B;Fleitmann-7;Bräutigam 1848 Friederich Fleitmann ⚭ Bäcker-289, Vater von Fleitmann-6 und Fleitmann-8 (Verbindungskette Winkelmann-186)
+T:HOR_KB003-048-06:K;Bäcker-289;Taufe 4.7.1824 Sybilla Bernadina Bäcker, ⚭ 1848 Fleitmann-7, † 28.1.1874 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-023-05:K;Fleitmann-6;Taufe 30.8.1848 Francisca Bernadina (Dina) Fleitmann, ⚭ 1874 Behler-65, † 29.6.1916 (Verbindungskette Winkelmann-186)
+T:HOR_KB006_1-021-09:K;Behler-65;Taufe 23.6.1847 Godfrid Behler, ⚭ 1874 Fleitmann-6, † 22.11.1927 (Verbindungskette Winkelmann-186)
+T:HOR_KB007-024-06:K;Behler-64;Taufe 10.12.1874 Friederich Behler, Sohn von Behler-65 und Fleitmann-6, ⚭ 1907 (Verbindungskette Winkelmann-186)
 S:HOR_KB009_2-063-03:D;Kindermann-25;Tod 18.12.1921 Pfarrer Ludwig Kindermann, 72 J. – Profil mit gleichen Daten (Geburt 29.10.1849 Emsdetten laut Todesanzeige Münsterischer Anzeiger 21.12.1921, Zeitungsfund A090), von Jörg bestätigt 12/2026
 S:HOR_KB008_2-056-10:D;Stiene-4;Tod 2.9.1901 Pfarrer Franz (im Kirchenbuch gelesen Steine), 61 J. 11 M. 18 T. – Profil mit gleichen Daten (Glocke 5.9.1901, A048: Franz Stiene, geb. 1839 Warendorf), von Jörg bestätigt 12/2026
 H:HOR_KB008_1-007-03:B;Schulte-1849;Bräutigam 29.11.1884 Bernard Joseph Schulte, 25 J. 10 M. – Profil mit passendem Geburtsdatum, Goldene Hochzeit 28.11.1934 (Recklinghäuser Volks-Zeitung, A157), von Jörg bestätigt 12/2026
 H:HOR_KB009_1-013-02:B;Berens-322;Bräutigam 24.11.1909 Friedrich Karl Berens, 28 J. 4 M. 4 T., Eltern in Nordwalde? – Profil mit gleichen Daten und Ehefrau Wieland-635, Silberhochzeit 1934 (A155), von Jörg bestätigt 12/2026
 H:HOR_KB009_1-013-02:F;Wieland-635;Braut 24.11.1909 Lucia Wieland, 28 J. 0 M. 20 T. – Profil mit gleichen Daten und Ehemann Berens-322, Silberhochzeit 1934 (A155), von Jörg bestätigt 12/2026
 S:HOR_KB009_2-047-02:D;Müschenborn-2;Tod 15.5.1915 Lohgerber Carl Müschenborn, 76 J. = Taufe Carl Nicolaus 3.3.1839 – Profil mit passendem Geburtsdatum, gleichem Sterbedatum, Eltern Müschenborn-14 × Jäger-1324, Ehefrau Papenhof-1, Gemeindeverordneter (Wittener Volks-Zeitung 20.10.1891, A030), von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-H:HOR_KB006_2-005-02:B;Müschenborn-14;Bräutigam 26.5.1838 Lohgerber Carl Ferdinand Müschenborn, Vater Hauptmann Carl – Profil mit Ehefrau Jäger-1324 und den Kindern Müschenborn-2, -20, -21, -22 (Taufen 1839–1852), Alter bei der Heirat 30 J. und beim Tod 1879 76 J. [[HOR_KB008_2-030-01]] weichen voneinander ab, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-H:HOR_KB006_2-023-01:F;Papenhof-1;Braut 6.2.1869 Anna Maria Papenhoff, geb. 5.12.1838 laut Heiratseintrag – Profil mit gleichem Geburtsdatum, Ehemann Müschenborn-2, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB006_1-013-05:K;Müschenborn-20;Taufe Wilhelm Franz 13.2.1841 – Profil mit passendem Geburtsdatum und Eltern Müschenborn-14 × Jäger-1324 (Sterbejahr im Profil 1856, Kirchenbuch 2.4.1854 [[HOR_KB006_3-027-05]]), von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB006_1-017-08:K;Müschenborn-21;Taufe Carolina Agnes 3.7.1844 – Profil mit passendem Geburtsdatum und Eltern Müschenborn-14 × Jäger-1324, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB006_1-028-02:K;Müschenborn-22;Taufe Elisabeth Friderica 27.1.1852 – Profil mit passendem Geburtsdatum und Eltern Müschenborn-14 × Jäger-1324, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-016-01:K;Müschenborn-1;Taufe Carl Philip 31.8.1869 – Profil mit passendem Geburtsdatum, Eltern Müschenborn-2 × Papenhof-1, Ehefrauen Michels-1090 und Heisterkamp-24, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-019-01:K;Müschenborn-3;Taufe Maria Caroline 8.2.1871 – Profil mit passendem Geburtsdatum und Eltern Müschenborn-2 × Papenhof-1, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-020-08:K;Müschenborn-4;Taufe Theodor Heinrich 23.11.1872 – Profil mit passendem Geburtsdatum, gleichem Sterbedatum und Eltern Müschenborn-2 × Papenhof-1, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-024-07:K;Müschenborn-5;Taufe Anton Franz 16.12.1874 – Profil mit passendem Geburtsdatum, gleichem Sterbedatum und Eltern Müschenborn-2 × Papenhof-1, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-027-09:K;Müschenborn-6;Taufe Christoph Felix 29.11.1876 – Profil mit passendem Geburtsdatum, gleichem Sterbedatum und Eltern Müschenborn-2 × Papenhof-1, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-032-05:K;Müschenborn-7;Taufe Wilh. Joseph 19.3.1879 – Profil mit passendem Geburtsdatum, gleichem Sterbedatum und Eltern Müschenborn-2 × Papenhof-1, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-036-08:K;Müschenborn-8;Taufe Anna Gertrud 8.9.1881 – Profil mit passendem Geburtsdatum, gleichem Sterbedatum und Eltern Müschenborn-2 × Papenhof-1, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-H:HOR_KB008_1-015-05:F;Michels-1090;Braut 4.8.1896 Louise Michels (STA_H_1896-015 Anna Maria Louise) – Profil mit Ehemann Müschenborn-1 und den Kindern Müschenborn-9 bis -13, -18, -19, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-H:HOR_KB009_1-012-01:F;Heisterkamp-24;Braut 16.2.1909 Theresia Heisterkamp, 26 J. 9 M. 3 T., Eltern Theodor Heisterkamp × Maria Reising in Pelkum – Profil mit genau passendem Geburtsdatum, Ehemann Müschenborn-1, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-064-10:K;Müschenborn-9;Taufe Carl 10.5.1897 (geb. 6.5.) – Profil mit gleichem Geburtsdatum und Eltern Müschenborn-1 × Michels-1090, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-066-04:K;Müschenborn-10;Taufe Heinrich 4.5.1898 (geb. 3.5.) – Profil mit gleichem Geburtsdatum und Eltern Müschenborn-1 × Michels-1090, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-067-11:K;Müschenborn-11;Taufe Franz 24.7.1899 (geb. 20.7.) – Profil mit gleichem Geburtsdatum, gleichem Sterbedatum und Eltern Müschenborn-1 × Michels-1090, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-070-15:K;Müschenborn-12;Taufe Louise Elisabeth 27.8.1900 (geb. 22.8.) – Profil mit gleichem Geburtsdatum und Eltern Müschenborn-1 × Michels-1090, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-073-03:K;Müschenborn-13;Taufe Franz 20.11.1901 (geb. 17.11., Vater hier Karl) – Profil mit gleichem Geburtsdatum, gleichem Sterbedatum und Eltern Müschenborn-1 × Michels-1090, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-T:HOR_KB007-077-06:K;Müschenborn-19;Taufe Wilhelm 21.3.1903 (geb. 17.3.) – Profil mit gleichem Geburtsdatum und Eltern Müschenborn-1 × Michels-1090, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-S:HOR_KB009_2-010-03:D;Müschenborn-18;Tod 17.11.1906 Maria, 13 T., Kind des Lohgerbers Carl Müschenborn (Mutter † 4.11.1906 im Wochenbett [[HOR_KB009_2-010-02]]) – Profil mit gleichem Sterbedatum und Eltern Müschenborn-1 × Michels-1090, von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)

@@ -1,0 +1,62 @@
+.baum {
+  width: 100%; max-width: none; height: 100vh; height: 100dvh; max-height: none;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); margin: 0;
+  background: var(--color-bg); color: var(--color-fg); border: 0; overflow: hidden;
+  font: 15px/1.35 var(--font-anthropic-sans);
+}
+body:has(.baum[open]) { overflow: hidden; }
+.baum[open] { display: flex; flex-direction: column; }
+.baum header {
+  z-index: 1; background: var(--color-panel); padding: 6px max(12px, env(safe-area-inset-right)) 12px max(12px, env(safe-area-inset-left));
+  border-bottom: 1px solid var(--color-border-line); max-height: 36%; overflow: auto; flex: none;
+}
+.baum .baum-leiste, .baum .baum-zoom { display: flex; align-items: center; gap: 8px; }
+.baum .baum-leiste strong { flex: 1; color: var(--tinte); font: bold clamp(17px, 4.7vw, 23px)/1.2 Georgia, serif; }
+.baum button {
+  font: inherit; color: var(--akzent); background: var(--color-panel); border: 1px solid var(--color-border-line); cursor: pointer; border-radius: var(--cds-radius);
+  min-height: 40px; min-width: 40px; display: grid; place-items: center;
+}
+.baum button:hover, .baum button:focus-visible { background: var(--hell); }
+.baum .baum-symbol { font-size: 24px; }
+.baum .baum-kopf {
+  text-align: center; display: grid; max-width: 800px; margin: 6px auto 0;
+  border-radius: 12px; background: var(--hell); color: var(--tinte); overflow-wrap: anywhere;
+}
+.baum .baum-kopf b { padding: 10px 20px; font-size: .9rem; }
+.baum .baum-kopf b + b { border-top: 3px solid var(--color-panel); position: relative; }
+.baum .baum-kopf b + b::before {
+  content: "↓"; position: absolute; top: -13px; left: calc(50% - 12px); border-radius: 50%;
+  background: var(--akzent); color: var(--color-panel); width: 24px; line-height: 24px;
+}
+.baum .baum-kopf span { display: block; font-size: .85rem; font-weight: 400; }
+.baum .baum-flaeche { flex: 1; min-height: 0; width: 100%; touch-action: none; cursor: grab; }
+.baum .baum-flaeche:active { cursor: grabbing; }
+.baum .baum-person[role=button] { cursor: pointer; }
+.baum .baum-person[role=button]:is(:hover, :focus-visible) rect:last-of-type {
+  stroke-width: 4px;
+}
+.baum .baum-person[role=button]:not(.baum-zweig):is(:hover, :focus-visible) rect:last-of-type {
+  stroke: var(--akzent);
+}
+#netz .baum .n-belege:not([hidden]) { bottom: 76px; max-height: calc(100% - 155px); }
+@media (max-width: 800px) {
+  #netz .baum .n-belege:not([hidden]):not(.gross) { max-height: 46%; }
+}
+.baum .baum-zoom, .baum .baum-export {
+  background: var(--color-panel); border: 1px solid var(--color-border-line); box-shadow: 0 3px 14px #12382f15; padding: 4px 10px; border-radius: 12px;
+}
+.baum .baum-zoom { align-self: center; margin: 6px auto 12px; }
+.baum output { min-width: 4em; text-align: center; font-variant-numeric: tabular-nums; }
+.baum .baum-export { position: absolute; z-index: 2; top: calc(50px + env(safe-area-inset-top)); right: 12px; }
+.baum .baum-export button { width: 100%; padding: 0 12px; }
+.baum .baum-export [hidden] { display: none; }
+.baum .baum-export [role=status] { max-width: 240px; }
+@media (max-height: 500px) {
+  .baum header { padding-block: 0; }
+  .baum .baum-kopf { margin: 0 auto; grid-template-columns: 1fr 1fr; }
+  .baum .baum-kopf b:only-child { grid-column: 1 / -1; }
+  .baum .baum-kopf b { padding: 3px 10px; }
+  .baum .baum-kopf b + b { border: 0; border-left: 2px solid var(--color-panel); }
+  .baum .baum-kopf b + b::before { content: "→"; top: 4px; }
+  .baum .baum-zoom { margin: 2px auto; }
+}

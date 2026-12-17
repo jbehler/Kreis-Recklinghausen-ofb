@@ -1,0 +1,113 @@
+# Standard: Entscheidungsseite für Vorschläge an Jörg
+
+Gilt für alle Agenten (Claude, ChatGPT, Gemini …), sobald Jörg **mehrere Fälle** entscheiden soll: unsichere Lesungen, Gegenlesungen gegen eine zweite Quelle, Verknüpfungsvorschläge (Heirat→Taufe, Tod→Person, Person=Person …), Zuordnungslisten. Einzelne Rückfragen dürfen weiter im Chat gestellt werden (mit Bildausschnitt bzw. Link, AGENTS.md Grundregel 5).
+Vorbild ist die Seite „P 7 Gegenlesung Horneburg“ (Paket 1, Dezember 2026), mit der Jörg 34 Felder in einem Durchgang entschieden hat.
+
+## Grundsatz
+- **Die CSV im Repository ist die Hauptquelle.** Die Seite ist nur die Oberfläche zum Entscheiden. Jeder Fall steht vorher als Zeile in einer Vorschlagsdatei mit Spalte `Entscheidung` (J/N/…) und `Begruendung_Joerg` bzw. `Begründung`. Die Antworten werden nach der Entscheidung dorthin zurückgeschrieben.
+- **Eine Seite je Thema, fortlaufende Pakete.** Neue Pakete werden an dieselbe Seite angehängt; frühere Entscheidungen bleiben sichtbar und gespeichert.
+- **Nichts wird ohne Jörgs Wahl übernommen.** Die Einschätzung des Modells steht als Hinweis daneben, sie ist kein Ergebnis.
+
+## Was Jörg auf der Seite sieht
+1. **Kopf** (bleibt beim Scrollen stehen): Titel, Paket(e) mit Quelle, Fortschrittsbalken „x von y Feldern entschieden“, Filter Alle / Offen / je Einschätzung (z. B. Abweichend, Unklar, Bestätigt).
+2. **Hinweiskasten**: was die Knöpfe in diesem Thema bedeuten und was man über die Quellen wissen muss (z. B. „P 7 ist eine Abschrift von 1794, keine unabhängige Lesung“).
+3. **Je Fall ein Abschnitt** mit der ID als Überschrift (bei Bedarf ein Untertitel in Klartext), darunter die **Bildausschnitte übereinander**, jeder mit farbiger Quellenangabe und **Link zum Original** (Matricula, DFG-Viewer). Das Original bzw. die Hauptquelle steht oben in Rot (Farbe `a`), die Vergleichsquelle darunter in Blau (`b`), eine dritte in Grün (`c`).
+4. **Je strittigem Feld ein Kasten**:
+   - Feldname und Einschätzung als Marke (`bestätigt`, `abweichend`, `unklar`, `nicht in …`; bei Verknüpfungen `eindeutig`, `vorschlag`, `konflikt`),
+   - die Werte nebeneinander in den Farben der Quellen („bisher (Matricula)“ | „P 7“),
+   - ein kurzer Hinweis des Modells mit Begründung,
+   - Knöpfe für die Entscheidung, bei „Eigene Lesung“ ein Eingabefeld,
+   - ein Kommentarfeld (optional).
+5. **Allgemeine Anmerkungen** zum Paket, Knöpfe **„Ergebnis herunterladen“** (JSON-Datei) und **„Ergebnis kopieren“** (Text für den Chat).
+6. **Fußzeile** mit den Lizenzen aller gezeigten Bilder.
+
+Jede Wahl und jeder Kommentar wird sofort gespeichert: im Claude-Artefakt in dessen Datenbank, sonst im Browser (localStorage). Ein erneuter Klick auf den gewählten Knopf hebt die Wahl auf.
+
+## Entscheidungswerte
+| Wert | Standardtext (Lesungen) | bei Verknüpfungen | wird zu |
+|---|---|---|---|
+| `J` | Übernehmen | Ja, verknüpfen | `J` in der Vorschlags-CSV, Änderung in den Daten |
+| `N` | Beibehalten | Nein | `N` in der Vorschlags-CSV, Daten bleiben |
+| `E` | Eigene Lesung (mit Eingabe) | Anders (mit Angabe, z. B. andere ID) | Jörgs Text gilt, in der CSV `eigene Lesung` bzw. die Angabe |
+
+Andere Knöpfe sind möglich (`optionen` in daten.json oder je Feld), z. B. `S` „Später/offen lassen“. Was jeder Knopf bewirkt, steht im Hinweiskasten.
+
+## Pakete
+- Bewährt (P 7 Paket 1): ein Paket = ein zusammenhängender Quellenabschnitt mit etwa 15–20 Fällen bzw. 30–40 Feldern. Größere Pakete nur nach Absprache mit Jörg.
+- In ein Paket kommen nur Felder, die wirklich zu entscheiden sind. Was die Vergleichsquelle eindeutig bestätigt, steht trotzdem drin (Einschätzung `bestätigt`), weil Jörg auch das ? entfernen muss.
+- Fallen beim Vorbereiten weitere verdächtige Stellen auf (z. B. gleiche Fehllesung in anderen Einträgen), nicht stillschweigend ändern, sondern Jörg fragen, ob sie ins nächste Paket kommen.
+
+## Dateien in diesem Ordner
+```
+entscheidungsseite/
+  STANDARD.md          diese Beschreibung
+  vorlage.html         die Seite (HTML/CSS/JS ohne externe Abhängigkeiten), Daten werden eingebettet
+  seite.py             baut <ziel>/index.html aus daten.json, prüft das Format; Funktion ausschnitt() für Bildausschnitte
+  ergebnis.py          Ergebnis (Download-Datei oder Datenbank-Dokumente) -> Semikolon-CSV
+  beispiel_daten.json  Beispiel mit einem Fall aus P 7 Paket 1 (nur Links, keine Bilder)
+```
+Ausprobieren: `python3 entscheidungsseite/seite.py entscheidungsseite/beispiel_daten.json /tmp/beispiel`, dann `/tmp/beispiel/index.html` im Browser öffnen.
+
+## Format von daten.json
+```json
+{
+  "titel": "Gegenlesung Horneburg gegen P 7",
+  "kennung": "p7gegenlesung",
+  "untertitel": "(optional, sonst aus den Paketen gebildet)",
+  "hinweis": "Bedeutung der Knöpfe und Quellenhinweise, Zeilenumbruch mit \\n",
+  "lizenz": "Bilder: Matricula … (CC BY-NC-ND) … Landesarchiv NRW … (CC BY-SA 4.0)",
+  "optionen": [{"w": "J", "text": "Übernehmen"}, {"w": "N", "text": "Beibehalten"},
+               {"w": "E", "text": "Eigene Lesung", "eingabe": true}],
+  "pakete": [{
+    "paket": "1", "titel": "Taufen 1779–1781", "quelle": "KB003 Bild 5–7 / P 7 Nr. 872 Bild 7–8",
+    "eintraege": [{
+      "id": "HOR_KB003-005-01", "k": "005-01", "titel": "(optional)", "text": "(optional, Erläuterung)",
+      "bilder": [
+        {"quelle": "Matricula KB003 Bild 5", "datei": "img/005-01_a.jpg", "link": "https://data.matricula-online.eu/…?pg=5",
+         "linktext": "Original bei Matricula", "farbe": "a"},
+        {"quelle": "LAV NRW OWL, P 7 Nr. 872 Bild 7", "datei": "img/005-01_b.jpg", "link": "https://dfg-viewer.de/show/?…",
+         "linktext": "im DFG-Viewer", "farbe": "b"}],
+      "felder": [{
+        "feld": "Mutter_Nachname",
+        "werte": [{"quelle": "bisher (Matricula)", "text": "Lebbel?", "farbe": "a"},
+                  {"quelle": "P 7", "text": "Sebbel", "farbe": "b"}],
+        "ergebnis": "abweichend",
+        "hinweis": "P 7 schreibt deutlich Sebbel, im Original wohl ebenfalls langes S",
+        "optionen": "(optional, ersetzt die Knöpfe für dieses Feld)"}]
+    }]
+  }]
+}
+```
+Pflicht: `titel`, `kennung`, `pakete`, je Eintrag `id`, `k`, `felder`, je Feld `feld` und `werte`, je Bild `quelle` und `link`. `seite.py` prüft das.
+- `kennung` ist je Thema eindeutig und bleibt für immer gleich (Speicherort im Browser).
+- `k` ist der kurze Schlüssel eines Falls innerhalb des Pakets. **`paket`, `k` und `feld` nie ändern, wenn die Seite schon benutzt wurde**: daraus entsteht der Speicherschlüssel `<paket>_<k>_<feld>` (Sonderzeichen werden zu `_`).
+- `ergebnis`: das erste Wort wird zum Filterknopf, deshalb einheitliche Wörter je Thema verwenden.
+
+## Ablauf
+1. **Vorschläge in die CSV.** Neue Zeilen in der Vorschlagsdatei des Themas (z. B. `horneburg/p7_gegenlesung.csv`), Spalten mindestens ID, Feld, Werte der Quellen, Einschätzung, Bild-Links, Hinweis, `Entscheidung` (leer), Begründung (leer). Kein `;` im Text.
+2. **Ausschnitte und daten.json erzeugen** mit einem Paket-Skript des Themas (liest die CSV, schneidet mit `seite.ausschnitt()` aus, schreibt daten.json). Ausschnitte so groß, dass der ganze Eintrag samt Randnotizen zu sehen ist, Breite 1100 Pixel. Bilder, Ausschnitte und die gebaute Seite liegen **außerhalb des Repositorys** (Scratchpad o. ä.). `seite.py` verweigert einen Zielordner im Repository.
+3. **Seite bauen**: `python3 entscheidungsseite/seite.py daten.json <zielordner>`, muss ohne Fehlermeldung durchlaufen. Einmal im Browser öffnen: keine Fehler in der Konsole, ein Klick ändert den Zähler.
+4. **Bereitstellen.**
+   - Claude: als **privates Artefakt** (nur Jörg kann es öffnen, Lesemodus `owner`), Dateien `index.html` und `img/*` mit `publish_files`. Danach die Datenbank anmelden mit den Regeln `{"db":{"rules":[{"path":"","read":"owner","write":"owner"}]}}`. Sammlung `entscheidungen`, je Feld ein Dokument mit `paket, id, feld, werte, wahl, lesung, kommentar, zeit`. Das Artefakt nie teilen oder veröffentlichen (Matricula-Ausschnitte).
+   - Andere Modelle: den Zielordner als Datei (zip) an Jörg geben bzw. auf seinem Rechner ablegen. Jörg öffnet `index.html` direkt im Browser, Eingaben bleiben im Browser, am Ende „Ergebnis herunterladen“.
+5. **Jörg entscheidet** und meldet „Paket x ist entschieden“, ggf. mit der heruntergeladenen Datei.
+6. **Übernehmen.**
+   - Entscheidungen holen: Claude liest die Datenbank des Artefakts (Sammlung `entscheidungen`), sonst die Download-Datei. `python3 entscheidungsseite/ergebnis.py <datei> <scratch>/ergebnis.csv` macht daraus eine Tabelle `Paket;ID;Feld;Wahl;Lesung;Kommentar;Zeit`.
+   - In die Vorschlags-CSV: `Entscheidung` = J / N / eigene Lesung, `Begruendung_Joerg` = Kommentar (Semikolon → Komma).
+   - In die Daten (z. B. `taufen.csv`) nur nach Jörgs Wahl; geänderte Zeilen bekommen in `Bemerkung` den Grund mit „(Jörg MM/JJJJ)“ und Quellenverweis. Verknüpfungen gehen mit Begründung nach `verknuepfungen_manuell.csv` (`entscheidung_add.py`).
+   - Kommentare, die keine eindeutige Anweisung sind, nicht selbst auslegen, sondern nachfragen.
+   - Danach die üblichen Prüfungen (für Horneburg `PYTHONHASHSEED=0 python3 ofb_link.py`, `python3 pruefe.py` = 0, Vergleich `verknuepfungen_auto.csv` vorher/nachher) und in AGENTS.md unter „Stand“ festhalten.
+7. **Nächstes Paket** an dieselbe Seite anhängen (`pakete` erweitern, gleiche `kennung`), beim Artefakt als neue Version desselben Artefakts veröffentlichen.
+
+## Lizenzen und Datenschutz
+- **Matricula-Ausschnitte (CC BY-NC-ND) nie ins Repository** und nie auf eine öffentliche Seite. Nur private Arbeitsseite für Jörg. Im Repository stehen nur Links und Koordinaten.
+- Landesarchiv NRW (DFG-Viewer): CC BY-SA 4.0, in der Fußzeile nennen („Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 7 Nr. …“).
+- WikiTree-Profilangaben nicht auf die Seite (nur IDs und Links).
+- Für die gezeigten Einträge gilt dasselbe wie für die Daten (Personenstands- und Datenschutzrecht, AGENTS.md „Lizenzen“).
+
+## Bestehende Entscheidungsseiten
+| Thema | Kennung | Vorschlags-CSV | Ort der Seite | Stand |
+|---|---|---|---|---|
+| P 7 Gegenlesung Horneburg | `p7gegenlesung` | `horneburg/p7_gegenlesung.csv` | privates Claude-Artefakt „P 7 Gegenlesung Horneburg“ (Slug `b265a65e-e660-4699-bf8e-0c9b11a66ad4`) | Paket 1 (Taufen 1779–1781) entschieden und übernommen 14.12.2026 |
+
+Die Seite von Paket 1 entstand vor diesem Standard (Daten noch mit `bisher`/`p7` statt `werte`); ab Paket 2 wird sie mit `vorlage.html` gebaut, die Speicherschlüssel bleiben gleich.

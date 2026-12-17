@@ -278,6 +278,9 @@ def main():
     teile = komponenten(nachbarn, nachbarn)
     position, gruppen = layout(teile, nachbarn)
     familie_id = {k for k, (typ, _) in datensaetze.items() if typ == "FAM"}
+    # Auswärtige Personen/Familien (GEDCOM-Tag _AUSW, aus horneburg/auswaertige_eintraege.csv): nur Verbindung,
+    # im Netz gekennzeichnet, aber nicht mitgezählt
+    auswaertig = {k for k, (_, felder) in datensaetze.items() if felder.get("_AUSW")}
     familiennachbarn = {f: set() for f in familie_id}
     for haushalte in familien.values():
         for a, b in combinations(haushalte, 2):
@@ -295,12 +298,13 @@ def main():
     gexf_schreiben(ausgabe / "horneburg-gephi.gexf", knoten, kanten, statistik)
     graphml_schreiben(ausgabe / "horneburg-yed.graphml", knoten, kanten, statistik)
     nummer = {k: i for i, k in enumerate(knoten)}
-    ranking = sorted(familie_id, key=lambda k: (-len(familiennachbarn[k]), k))
+    ranking = sorted(familie_id - auswaertig, key=lambda k: (-len(familiennachbarn[k]), k))
     daten = {
-        "knoten": [[k, name, *statistik[k]] for k, name in knoten.items()],
+        "knoten": [[k, name, *statistik[k], int(k in auswaertig)] for k, name in knoten.items()],
         "kanten": [[nummer[a], nummer[b]] for a, b, _ in kanten],
-        "teile": [[len(teil) - sum(k in familie_id for k in teil), sum(k in familie_id for k in teil)]
-                  for teil in teile],
+        "teile": [[sum(k not in familie_id and k not in auswaertig for k in teil),
+                   sum(k in familie_id and k not in auswaertig for k in teil)] for teil in teile],
+        "auswaertig": [sum(k not in familie_id for k in auswaertig), sum(k in familie_id for k in auswaertig)],
         "ranking": [nummer[k] for k in ranking[:10]],
     }
     vorlage = Path(__file__).with_name("netzwerk_fragment.html").read_text(encoding="utf-8")
@@ -310,7 +314,8 @@ def main():
     (ausgabe / "horneburg-familiennetz.html").write_text(
         vorlage.replace("__NETZWERKDATEN__", json_daten), encoding="utf-8"
     )
-    print(f"{len(knoten) - len(familie_id)} Personen, {len(familie_id)} Familien, "
+    print(f"{len(knoten) - len(familie_id)} Personen, {len(familie_id)} Familien (davon auswärtig "
+          f"{daten['auswaertig'][0]} Personen, {daten['auswaertig'][1]} Familien), "
           f"{len(kanten)} Kanten, {len(teile)} Komponenten, {len(set(gruppen.values()))} Cluster")
     print(f"Hauptkomponente (Personen, Familien): {daten['teile'][0]}")
     for kennung in ranking[:5]:

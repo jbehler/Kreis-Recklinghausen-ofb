@@ -282,13 +282,13 @@ def groessen_schreiben(ausgabe, teile, familien):
     bild.save(ausgabe / "personen_nach_netzgroesse.png", optimize=True)
 
 
-def rangliste_schreiben(ausgabe, namen, familien, familien_pro_person):
+def rangliste_schreiben(ausgabe, namen, familien, familien_pro_person, auswaertig=frozenset()):
     verbundene = {f: set() for f in familien}
     for familiensatz in familien_pro_person.values():
         for a, b in combinations(familiensatz, 2):
             verbundene[a].add(b)
             verbundene[b].add(a)
-    auswahl = sorted(familien, key=lambda f: (-len(verbundene[f]), f))[:10]
+    auswahl = sorted(familien - auswaertig, key=lambda f: (-len(verbundene[f]), f))[:10]
     daten = [(i, f, namen[f], len(verbundene[f]), " ".join(sorted(verbundene[f])))
              for i, f in enumerate(auswahl, 1)]
     csv_schreiben(
@@ -325,6 +325,9 @@ def main():
     if not namen:
         parser.error("Keine Personen oder Familien in der GEDCOM-Datei")
     familien = {k for k, (typ, _) in datensaetze.items() if typ == "FAM"}
+    # auswärtige Personen/Familien (GEDCOM-Tag _AUSW, aus horneburg/auswaertige_eintraege.csv) verbinden nur
+    # Teilbäume und zählen in keiner Auswertung
+    auswaertig = {k for k, (_, felder) in datensaetze.items() if felder.get("_AUSW")}
     nachbarn = {k: set() for k in sorted(namen)}
     for a, b, _ in kanten:
         nachbarn[a].add(b)
@@ -334,8 +337,8 @@ def main():
     hauptkanten = [(a, b, rolle) for a, b, rolle in kanten if a in hauptteil]
     args.ausgabe.mkdir(parents=True, exist_ok=True)
     netzwerk_schreiben(args.ausgabe, teile[0], hauptkanten, nachbarn, namen, familien)
-    groessen_schreiben(args.ausgabe, teile, familien)
-    rangliste_schreiben(args.ausgabe, namen, familien, familien_pro_person)
+    groessen_schreiben(args.ausgabe, teile, familien | auswaertig)
+    rangliste_schreiben(args.ausgabe, namen, familien, familien_pro_person, auswaertig)
 
 
 if __name__ == "__main__":
