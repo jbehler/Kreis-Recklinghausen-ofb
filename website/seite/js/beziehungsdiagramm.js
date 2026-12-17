@@ -133,7 +133,7 @@
     const bild = inhalt.append('g').attr('transform', 'translate(' + (-x0) + ',' + (-y0) + ')');
     function linie(punkte, farbe, dicke) {
       bild.append('path').attr('d', d3.line()(punkte)).attr('fill', 'none')
-        .attr('stroke', farbe).attr('stroke-width', dicke).attr('stroke-linejoin', 'round');
+        .attr('stroke', farbe).attr('stroke-width', dicke).attr('stroke-linejoin', 'miter');
     }
     function text(gruppe, x, y, wert, groesse, farbe, fett = false) {
       return gruppe.append('text').attr('x', x).attr('y', y).attr('font-size', groesse)
@@ -152,21 +152,37 @@
       text(bild, mitte, (versatz > 1 ? oben : y) + 4, label, 13, akzent, true)
         .attr('stroke', grund).attr('stroke-width', 5).attr('paint-order', 'stroke');
     }
-    for (const {source, target} of aeste) {
-      if (layout.paare) {
-        // Der Ast beginnt am jeweiligen Paar. Bei nur einem Elternteil direkt an dessen Karte.
-        const paar = source.paare.find(p => p.familie === target.data.familie);
-        const x = !paar ? source.x : paar.versatz > 1 ? paar.partner.x : (source.x + paar.partner.x) / 2;
-        const y = source.y * reihe;
-        const abzweig = y + hoehe / 2 + 12;
-        linie([[x, paar && paar.versatz <= 1 ? y + 10 : y], [x, abzweig]], akzent, 2);
-        bild.append('path').attr('d', d3.linkVertical()({
-          source: [x, abzweig], target: [target.x, target.y * reihe - hoehe / 2]
-        })).attr('fill', 'none').attr('stroke', akzent).attr('stroke-width', 2);
-        continue;
+    // Eine waagerechte Linie je Geschwistergruppe. Überlappende Äste
+    // verschiedener Paare liegen versetzt, damit sie nicht zusammenlaufen.
+    for (const [ebene, generation] of d3.group(aeste, a => a.source.y)) {
+      const y = ebene * reihe;
+      const gruppen = d3.group(generation, a => a.source, a => layout.paare ? a.target.data.familie : null);
+      const zweige = [];
+      for (const [person, gruppenJePerson] of gruppen) {
+        for (const [familie, kinder] of gruppenJePerson) {
+          const paar = person.paare.find(p => p.familie === familie);
+          const x = !paar ? person.x : paar.versatz > 1 ? paar.partner.x : (person.x + paar.partner.x) / 2;
+          const ziele = kinder.map(a => a.target.x);
+          zweige.push({x, ziele, start: paar && paar.versatz <= 1 ? y + 10 : y,
+            links: Math.min(x, ...ziele), rechts: Math.max(x, ...ziele), spur: 0});
+        }
       }
-      const ast = (source.y + target.y) * reihe / 2;
-      linie([[source.x, source.y * reihe], [source.x, ast], [target.x, ast], [target.x, target.y * reihe]], akzent, 2);
+      zweige.sort((a, b) => a.x - b.x);
+      for (let i = 1; i < zweige.length; i++) {
+        if (zweige[i].links <= zweige[i - 1].x) zweige[i].spur = zweige[i - 1].spur + 1;
+      }
+      for (let i = zweige.length - 2; i >= 0; i--) {
+        if (zweige[i].rechts >= zweige[i + 1].x) zweige[i].spur = zweige[i + 1].spur + 1;
+      }
+      const zielY = generation[0].target.y * reihe;
+      const mitte = (y + zielY) / 2;
+      const max = d3.max(zweige, z => z.spur);
+      for (const ast of zweige) {
+        const knick = mitte + (ast.spur - max / 2) * Math.min(14, 48 / (max || 1));
+        for (const ziel of ast.ziele) {
+          linie([[ast.x, ast.start], [ast.x, knick], [ziel, knick], [ziel, zielY]], akzent, 2);
+        }
+      }
     }
     for (const {start, rechts, eltern, wende} of familien) {
       const oben = (start.y - 1) * reihe;
