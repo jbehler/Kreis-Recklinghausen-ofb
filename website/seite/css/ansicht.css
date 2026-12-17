@@ -95,7 +95,18 @@
   min-height: 44px; font-size: 15px; font-weight: 600;
 }
 #netz .n-werkzeuge svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
-#netz .n-werkzeuge button[aria-expanded=true] { background: var(--akzent); color: var(--color-panel); }
+#netz .n-werkzeuge button:is([aria-expanded=true], [aria-pressed=true]) { background: var(--akzent); color: var(--color-panel); }
+#netz .n-zeit { font-size: 13px; color: var(--color-fg-muted); }
+#netz .n-jahr, #netz .n-zeitinfo { display: flex; align-items: center; gap: 6px; }
+#netz .n-jahr button { font-size: 19px; padding: 4px; min-width: 36px; text-align: center; }
+#netz .n-jahr button:disabled { opacity: .4; }
+#netz [data-n=jahr] { width: 82px; text-align: center; padding: 4px; font-size: 17px; font-weight: 600; }
+#netz [data-n=zeitregler] { flex: 1; min-width: 60px; padding: 0; border: 0; accent-color: var(--akzent); cursor: pointer; }
+#netz .n-zeitinfo { flex-wrap: wrap; margin-block: 4px; gap: 2px 14px; }
+#netz .n-zeit output { color: var(--akzent); font-weight: 600; }
+#netz .n-zeit output::before { content: '● '; }
+#netz .n-zeit summary { cursor: pointer; }
+#netz .n-vollansicht .n-zeit { max-height: 28dvh; overflow-y: auto; }
 #netz [data-n=anzahl] { background: var(--tinte); color: var(--color-panel); border-radius: 20px; padding: 1px 6px; font-size: 12px; }
 #netz .n-bedienung { min-width: 0; font-size: 14px; }
 #netz [data-n=diagramm] { scroll-margin-top: 12px; align-self: flex-start; text-align: center; }
@@ -183,8 +194,8 @@ body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { heigh
   #lead b { font-size: 22px; }
   #lead span { column-gap: 5px; }
   #lead span::before { width: 8px; height: 8px; }
-  #netz .n-werkzeuge { display: grid; grid-template-columns: 1fr 1.45fr 1.15fr 1.1fr; gap: 3px; }
-  #netz .n-werkzeuge button { flex-direction: column; font-size: clamp(11px, 3.2vw, 14px); gap: 3px; padding: 6px 0; }
+  #netz .n-werkzeuge { display: grid; grid-template-columns: .8fr 1.26fr 1.04fr 1fr 1.06fr; gap: 3px; }
+  #netz .n-werkzeuge button { flex-direction: column; font-size: clamp(10px, 3vw, 14px); gap: 3px; padding: 6px 0; }
   #netz [data-n=anzahl] { position: absolute; top: -4px; right: 0; }
   #netz .n-vollansicht .n-bedienung { top: max(76px, calc(env(safe-area-inset-top) + 68px)); }
   #netz .n-ansicht:not(.n-vollansicht) .n-pfad { order: 1; }

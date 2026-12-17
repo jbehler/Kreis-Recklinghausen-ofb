@@ -165,7 +165,7 @@
     for (const grad of grade) text(bild, grad.x, grad.y * reihe + 4, grad.text, 13, grau);
     for (const k of karten) {
       const ende = enden.has(k.id);
-      const karte = bild.append('g').attr('transform', 'translate(' + k.x + ',' + (k.y * reihe - hoehe / 2) + ')');
+      const karte = bild.append('g').datum(k.id).attr('class', 'baum-person').attr('transform', 'translate(' + k.x + ',' + (k.y * reihe - hoehe / 2) + ')');
       function rahmen(y, farbe) {
         return karte.append('rect').attr('x', -breite / 2).attr('y', y).attr('width', breite)
           .attr('height', hoehe).attr('rx', 10).attr('fill', farbe);
@@ -225,7 +225,7 @@
     anzeigen(ansicht, baum, 'Beziehungsdiagramm', kopf, [name(von), ...schritte.map(s => s.label + ' ' + name(s.bis))]);
   };
 
-  window.stammbaum = (ansicht, daten, start, direkte, aufwaerts) => {
+  window.stammbaum = (ansicht, daten, start, direkte, aufwaerts, auswahl) => {
     // Gleiche Personen dürfen in mehreren Zweigen vorkommen. Nur Zyklen im eigenen Zweig stoppen.
     function zweig(id, pfad) {
       pfad.add(id);
@@ -249,7 +249,20 @@
       (personen.size < karten.length ? ' · Einzelne Personen erscheinen in mehreren Zweigen.' : '')
       : 'Keine ' + titel + ' im Ortsfamilienbuch belegt.';
     const baum = zeichneBaum(daten, {karten, aeste: wurzel.links()}, new Set([start]));
-    anzeigen(ansicht, baum, titel, [name, titel, info], [...personen].map(i => daten.knoten[i][1]));
+    const dialog = anzeigen(ansicht, baum, titel, [name, titel, info], [...personen].map(i => daten.knoten[i][1]));
+    dialog.querySelector('.baum-flaeche').setAttribute('role', 'group');
+    baum.inhalt.selectAll('.baum-person')
+      .attr('tabindex', 0).attr('role', 'button')
+      .attr('aria-label', id => daten.knoten[id][1] + ' · Personendaten öffnen')
+      .on('click', (ev, id) => {
+        if (!ev.defaultPrevented) auswahl(id);
+      })
+      .on('keydown', (ev, id) => {
+        if (ev.key !== 'Enter' && ev.key !== ' ') return;
+        ev.preventDefault();
+        auswahl(id);
+      });
+    return dialog;
   };
 
   function anzeigen(ansicht, baum, titel, kopf, namen) {
@@ -298,7 +311,7 @@
     flaeche.attr('aria-label', namen.join(', '));
     flaeche.node().append(baum.inhalt.node());
     const prozent = dialog.querySelector('output');
-    const zoom = d3.zoom().on('zoom', ev => {
+    const zoom = d3.zoom().clickDistance(5).on('zoom', ev => {
       baum.inhalt.attr('transform', ev.transform);
       prozent.value = Math.round(ev.transform.k * 100) + ' %';
     });
@@ -373,5 +386,6 @@
     dialog.showModal();
     groesse.observe(flaeche.node());
     einpassen(true);
+    return dialog;
   }
 })();
