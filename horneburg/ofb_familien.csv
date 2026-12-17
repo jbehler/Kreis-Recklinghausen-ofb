@@ -1394,7 +1394,7 @@ F01392;I04188;Adolphus Josephus Lugge;I04874;Christina Elisabeth Beermann;1837-1
 F01393;I04162;Theodorus Henricus Auverkamp;I04864;Anna Maria Göbel;1837-06-06 (HOR_KB006_2-004-05);I04908, I04980, I05109, I05203, I05265;5;
 F01394;I04222;Joes Hermannus Westhoff;I04881;Christina Elisabeth Wittenberg;1837-11-21 (HOR_KB006_2-004-08);I04940, I05031, I05156;3;
 F01395;I04860;Johann Everhard Bäcker;I04861;Maria Christina Hockenbrink;1837-04-29 (HOR_KB006_2-004-04);I05154;1;
-F01396;I04873;Christopher Bork;I04246;Maria Francisca Magdalena Hasselberg;1837-11-12 (HOR_KB006_2-004-06);;0;
+F01396;I04873;Christopher Bork;I04246;Maria Francisca Magdalena Hasselberg;1837-11-12 (HOR_KB006_2-004-06);A00005, A00012, A00013, A00015;4;
 F01397;I04891;Wilhelm Michels;I04892;Gertrud Holscher;;I04890;1;
 F01398;I04896;Wilhelm Luthe;I04897;Maria Melmann;;I04895;1;
 F01399;I04906;Bernard Schültchen;I04907;Anna Maria Sträterhoff;;I04905;1;
@@ -2098,23 +2098,23 @@ F02096;I08103;Germitsch;;;;I08102;1;
 F02097;I08108;Bencke;I08109;Elisabeth Hamphoff;;I08107;1;
 FA0001;A00003;Matthias Habbel;A00002;Maria Anna Ramroth;;A00001, I05186;2;J
 FA0002;A00004;Friderich Isenberg;A00001;Anna Elisabeth Habbel;1828-04-26 (BRI_KB016-01-H-011-04);I05231, I05575;2;J
-FA0003;A00007;Andreas Kalb;A00006;Klara Kraus;;A00005, I06105;2;J
-FA0004;A00010;Wilhelm Waterkotte;A00009;Louise Loens;;A00008, A00011;2;J
-FA0005;A00012;Melchior Neumann;A00005;Constantia Kalb;1867-08-01 (HUE_3-02-109-439);I06327, I06863;2;J
-FA0006;A00014;Johann Georg Neumann;A00013;Maria Rosina Betz;;A00012;1;J
-FA0007;A00015;Werner Schweden;I05233;Angela Augusta Hasselberg;1869-02-06 (EIK_KB006-01-H-042-04);A00023;1;J
-FA0008;A00017;Everhard Schweden;A00016;Gertrud Lang;;A00015;1;J
-FA0009;A00018;Ernst Rothe;A00008;Bernardina Friederica Waterkotte;1871-11-04 (EIK_KB006-01-H-058-28);A00022, I06532, I07316;3;J
-FA0010;;;A00019;Barbara Rosina Rothe;;A00018;1;J
-FA0011;A00020;Joseph Wilhelm Michels;I05168;Anna Maria Elisabeth Louise Sindern;1872-07-09 (DAT_KB025-047-15);I06486;1;J
-FA0012;A00021;Bernard Wilhelm Michels;;;;A00020;1;J
-FA0013;A00024;Hermann Michels;A00025;Wilhelmine Elisabeth Schroeder;1877-09-04 (DAT_KB025-074-13);I07380;1;J
-FA0014;A00021;Bernard Wilhelm Michels;;;;A00024;1;J
-FA0015;A00026;Johann Schroeder;;;;A00025;1;J
-FA0016;A00011;Johann Friederich Waterkotte;A00027;Friederica Kohlenberg;1884-02-23 (EIK_KB006-01-H-207-13);I07514, I07826;2;J
-FA0017;A00029;Friederich Kohlenberg;A00028;Angela Gerts;;A00027;1;J
-FA0018;A00031;Mathias Michalak;A00030;Franziska Stachowiak;;I06326, I06448, I07322;3;J
-FA0019;A00033;Heinrich Drüing;A00032;Franziska Jansing;;I06449;1;J
-FA0020;A00022;Wilhelm Ernst Rothe;A00023;Maria Wilhelmine Elisabeth Schweden;1896-09-24 (EIK_KB019-01-H-105-65);A00034;1;J
+FA0003;A00008;Andreas Kalb;A00007;Klara Kraus;;A00006, I06105;2;J
+FA0004;A00011;Wilhelm Waterkotte;A00010;Louise Loens;;A00009, A00014;2;J
+FA0005;A00016;Melchior Neumann;A00006;Constantia Kalb;1867-08-01 (HUE_3-02-109-439);I06327, I06863;2;J
+FA0006;A00018;Johann Georg Neumann;A00017;Maria Rosina Betz;;A00016;1;J
+FA0007;A00019;Werner Schweden;I05233;Angela Augusta Hasselberg;1869-02-06 (EIK_KB006-01-H-042-04);A00027;1;J
+FA0008;A00021;Everhard Schweden;A00020;Gertrud Lang;;A00019;1;J
+FA0009;A00022;Ernst Rothe;A00009;Bernardina Friederica Waterkotte;1871-11-04 (EIK_KB006-01-H-058-28);A00026, I06532, I07316;3;J
+FA0010;;;A00023;Barbara Rosina Rothe;;A00022;1;J
+FA0011;A00024;Joseph Wilhelm Michels;I05168;Anna Maria Elisabeth Louise Sindern;1872-07-09 (DAT_KB025-047-15);I06486;1;J
+FA0012;A00025;Bernard Wilhelm Michels;;;;A00024;1;J
+FA0013;A00028;Hermann Michels;A00029;Wilhelmine Elisabeth Schroeder;1877-09-04 (DAT_KB025-074-13);I07380;1;J
+FA0014;A00025;Bernard Wilhelm Michels;;;;A00028;1;J
+FA0015;A00030;Johann Schroeder;;;;A00029;1;J
+FA0016;A00014;Johann Friederich Waterkotte;A00031;Friederica Kohlenberg;1884-02-23 (EIK_KB006-01-H-207-13);I07514, I07826;2;J
+FA0017;A00033;Friederich Kohlenberg;A00032;Angela Gerts;;A00031;1;J
+FA0018;A00035;Mathias Michalak;A00034;Franziska Stachowiak;;I06326, I06448, I07322;3;J
+FA0019;A00037;Heinrich Drüing;A00036;Franziska Jansing;;I06449;1;J
+FA0020;A00026;Wilhelm Ernst Rothe;A00027;Maria Wilhelmine Elisabeth Schweden;1896-09-24 (EIK_KB019-01-H-105-65);A00038;1;J
 FA0021;;;;;;I03453, I03617;2;J
 FA0022;;;;;;I03796, I03846;2;J
