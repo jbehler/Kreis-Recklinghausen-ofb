@@ -18,12 +18,23 @@ PFARREI = {"DAT_": ("St. Amandus Datteln", "../datteln/taufen_datteln.csv"), "WA
 for kz, (_, f) in PFARREI.items():
     if os.path.exists(os.path.join(D, f)):
         for t in L(f): t["_art"] = "T"; Q.setdefault(t["ID"], t)
+# Einträge anderer Pfarreien, im Original gelesen (auswaertige_eintraege.csv, z. B. Eickel EIK_, Brilon BRI_);
+# erfasste Bücher (oben) haben Vorrang
+if os.path.exists(os.path.join(D, "auswaertige_eintraege.csv")):
+    for a in L("auswaertige_eintraege.csv"): a["_art"] = "A"; Q.setdefault(a["ID"], a)
+FEHLT = []
 MON = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
 def dat(iso):
     m = re.match(r"(\d{4})-(\d{2})-(\d{2})", iso or "")
     return f"{int(m[3])}. {MON[int(m[2])-1]} {m[1]}" if m else (iso or "")
+def namen(*teile): return " ".join(t.strip() for t in teile if t and t.strip())
 def inhalt(r):
     a = r["_art"]
+    if a == "A":
+        if r["Art"] == "Taufe":
+            return (f"Taufe {namen(r['VN'], r['NN'])}, {dat(r['Datum_ISO'])}, "
+                    f"Eltern {namen(r['Vater_VN'], r['Vater_NN'])} und {namen(r['Mutter_VN'], r['Mutter_NN'])}")
+        return f"{r['Art']} {namen(r['VN'], r['NN'])} und {namen(r['Partner_VN'], r['Partner_NN'])}, {dat(r['Datum_ISO'])}"
     if a == "T":
         return f"Taufe {r['Kind_Vorname']}, {dat(r['Datum_ISO'])}, Eltern {r['Vater_Vorname']} {r['Vater_Nachname']} und {r['Mutter_Vorname']} {r['Mutter_Nachname']}"
     if a == "H":
@@ -31,6 +42,9 @@ def inhalt(r):
     return f"Sterbefall {r['VN']} {r['NN']}, {dat(r.get('Datum_Tod') or r.get('Datum_Begraebnis'))}"
 def zitat(i):
     r = Q[i]
+    if r["_art"] == "A":
+        return (f"Katholische Kirchengemeinde {r['Pfarrei']} {r['Ort']}, Kirchenbuch {r['Signatur']}, Bild {int(r['Bild'])} Nr. {r['Nr']}: "
+                f"{inhalt(r)}. Digitalisat: [{r['Link']} Matricula, Bild {int(r['Bild'])}]")
     if r.get("STA"):
         band = r["Signatur"].split("_")[-1]; art = "Sterberegister" if r["Signatur"].startswith("STA_S") else "Heiratsregister"
         jahr = (r.get("Datum_ISO") or r.get("Datum_Tod") or "")[:4]
@@ -44,6 +58,7 @@ def wikitext(txt):
     gesehen = set()
     def ref(m):
         i = m.group(1)
+        if i not in Q: FEHLT.append(i); return m.group(0)
         if i in gesehen: return f'<ref name="{i}" />'
         gesehen.add(i); return f'<ref name="{i}">{zitat(i)}</ref>'
     return re.sub(r"\s*\[\[([^\]]+)\]\]", ref, txt)
@@ -54,6 +69,8 @@ for r in L("verknuepfungen_manuell.csv"):
     fertig.add((r.get("Person"), b))
     bloecke.append("\n".join(["=" * 78, f"Profil: {r.get('Person')}", "-" * 78,
                               "=== Identifizierung ===", wikitext(b), "", "(Quellenliste: <references /> unter == Quellen ==)", ""]))
+if FEHLT:
+    sys.exit("Quelle nicht gefunden (nichts geschrieben): " + ", ".join(sorted(set(FEHLT))))
 out = os.path.join(D, "wikitree_begruendungen.txt")
 open(out, "w", encoding="utf-8").write("WikiTree – Begründungen der Personen-Identifizierung (OFB Horneburg)\n"
     "Abschnitt '=== Identifizierung ===' in die Biografie kopieren (vor == Quellen ==).\n\n" + "\n".join(bloecke))
