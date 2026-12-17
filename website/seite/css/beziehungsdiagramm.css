@@ -33,7 +33,10 @@ body:has(.baum[open]) { overflow: hidden; }
 .baum .baum-flaeche:active { cursor: grabbing; }
 .baum .baum-person[role=button] { cursor: pointer; }
 .baum .baum-person[role=button]:is(:hover, :focus-visible) rect:last-of-type {
-  stroke: var(--akzent); stroke-width: 3px;
+  stroke-width: 4px;
+}
+.baum .baum-person[role=button]:not(.baum-zweig):is(:hover, :focus-visible) rect:last-of-type {
+  stroke: var(--akzent);
 }
 #netz .baum .n-belege:not([hidden]) { bottom: 76px; max-height: calc(100% - 155px); }
 @media (max-width: 800px) {

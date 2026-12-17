@@ -8,6 +8,24 @@
       linie: wert('color-border-line'), panel: wert('color-panel'), hell: wert('hell'), grund: wert('color-bg')};
   }
   const breite = 168, spalte = 348, paarAbstand = breite + 84;
+  // Nur bei mehreren Partnerschaften hervorheben. Die gemeinsame Person
+  // behält ihren eigenen Rahmen, die Farbe endet bei den direkten Kindern.
+  function paarfarben(paare) {
+    const palette = matchMedia('(prefers-color-scheme: dark)').matches
+      ? ['#83baff', '#ffb467', '#daacff', '#ff91ac', '#bbd76d', '#70d7e6']
+      : ['#2365b2', '#b5520b', '#8042b2', '#b33259', '#59751b', '#08798c'];
+    const vergeben = new Map();
+    for (const paar of paare) {
+      if (paar.person.paare.length < 2) continue;
+      const id = paar.familien[0];
+      if (!vergeben.has(id)) vergeben.set(id, palette[vergeben.size % palette.length]);
+      paar.farbe = vergeben.get(id);
+      paar.partner.rahmen = paar.farbe;
+      for (const kind of paar.person.children ?? []) {
+        if (paar.familien.includes(kind.data.familie)) kind.rahmen = paar.farbe;
+      }
+    }
+  }
   const messung = document.createElement('canvas').getContext('2d');
   function zeilen(text, platz, font) {
     messung.font = font;
@@ -139,7 +157,7 @@
       return gruppe.append('text').attr('x', x).attr('y', y).attr('font-size', groesse)
         .attr('font-weight', fett ? 'bold' : 'normal').attr('fill', farbe).text(wert);
     }
-    for (const {person, partner, heirat, versatz} of layout.paare ?? []) {
+    for (const {person, partner, heirat, versatz, farbe} of layout.paare ?? []) {
       const y = person.y * reihe;
       const mitte = (person.x + partner.x) / 2;
       const label = heirat ? (heirat === '?' ? 'Ehe' : '⚭ ' + heirat) : 'Elternpaar';
@@ -147,9 +165,9 @@
       const oben = y - hoehe / 2 - 26;
       if (versatz > 1) {
         const x = person.x + 36;
-        linie([[x, y], [x, oben], [partner.x, oben], [partner.x, y]], grau, 1.6);
-      } else linie([[person.x, y], [partner.x, y]], grau, 1.6);
-      text(bild, mitte, (versatz > 1 ? oben : y) + 4, label, 13, akzent, true)
+        linie([[x, y], [x, oben], [partner.x, oben], [partner.x, y]], farbe ?? grau, farbe ? 3 : 1.6);
+      } else linie([[person.x, y], [partner.x, y]], farbe ?? grau, farbe ? 3 : 1.6);
+      text(bild, mitte, (versatz > 1 ? oben : y) + 4, label, 13, farbe ?? akzent, true)
         .attr('stroke', grund).attr('stroke-width', 5).attr('paint-order', 'stroke');
     }
     // Eine waagerechte Linie je Geschwistergruppe. Überlappende Äste
@@ -160,10 +178,10 @@
       const zweige = [];
       for (const [person, gruppenJePerson] of gruppen) {
         for (const [familie, kinder] of gruppenJePerson) {
-          const paar = person.paare.find(p => p.familie === familie);
+          const paar = person.paare.find(p => p.familien.includes(familie));
           const x = !paar ? person.x : paar.versatz > 1 ? paar.partner.x : (person.x + paar.partner.x) / 2;
           const ziele = kinder.map(a => a.target.x);
-          zweige.push({x, ziele, start: paar && paar.versatz <= 1 ? y + 10 : y,
+          zweige.push({x, ziele, farbe: paar?.farbe, start: paar && paar.versatz <= 1 ? y + 10 : y,
             links: Math.min(x, ...ziele), rechts: Math.max(x, ...ziele), spur: 0});
         }
       }
@@ -180,7 +198,7 @@
       for (const ast of zweige) {
         const knick = mitte + (ast.spur - max / 2) * Math.min(14, 48 / (max || 1));
         for (const ziel of ast.ziele) {
-          linie([[ast.x, ast.start], [ast.x, knick], [ziel, knick], [ziel, zielY]], akzent, 2);
+          linie([[ast.x, ast.start], [ast.x, knick], [ziel, knick], [ziel, zielY]], ast.farbe ?? akzent, ast.farbe ? 3 : 2);
         }
       }
     }
@@ -209,13 +227,14 @@
       const ende = enden.has(k.id);
       const karte = bild.append('g').datum(k.id).attr('class', 'baum-person').attr('transform', 'translate(' + k.x + ',' + (k.y * reihe - hoehe / 2) + ')');
       if (k.partner) karte.classed('baum-partner', true);
+      if (k.rahmen) karte.classed('baum-zweig', true);
       function rahmen(y, farbe) {
         return karte.append('rect').attr('x', -breite / 2).attr('y', y).attr('width', breite)
           .attr('height', hoehe).attr('rx', 10).attr('fill', farbe);
       }
       rahmen(3, palette.linie);
-      rahmen(0, ende ? hell : panel).attr('stroke', ende ? akzent : palette.linie)
-        .attr('stroke-width', ende ? 2.5 : 1).attr('stroke-dasharray', daten.knoten[k.id][8] ? '5 3' : null);
+      rahmen(0, ende ? hell : panel).attr('stroke', k.rahmen ?? (ende ? akzent : palette.linie))
+        .attr('stroke-width', k.rahmen ? 3 : ende ? 2.5 : 1).attr('stroke-dasharray', daten.knoten[k.id][8] ? '5 3' : null);
       karte.append('circle').attr('cy', 28).attr('r', 18).attr('fill', ende || k.partner ? panel : hell)
         .attr('stroke', k.partner ? grau : 'none');
       karte.append('path').attr('d', 'M-12 38 Q-12 23 0 29 Q12 23 12 38 Q0 49 -12 38 M-6 22 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0')
@@ -276,13 +295,17 @@
       const children = [];
       const direkte = aufwaerts ? beziehungen.elternVon[id] : beziehungen.kinderJeElternteil.get(id);
       const paare = aufwaerts ? [] : beziehungen.paare.get(id) ?? [];
-      const gruppen = paare.map((paar, nr) => ({
-        ...paar, versatz: paare.length === 1 ? 1 : nr === 0 ? -1 : nr
+      // Trauung und Kinder können bei identischen Eltern-IDs in separaten
+      // Familiensätzen stehen. Dieselbe Partnerkarte nur einmal zeichnen.
+      const partnergruppen = d3.groups(paare, p => p.partner);
+      const gruppen = partnergruppen.map(([partner, eintraege], nr) => ({
+        partner, familien: eintraege.map(p => p.familie), heirat: eintraege.find(p => p.heirat)?.heirat,
+        versatz: partnergruppen.length === 1 ? 1 : nr === 0 ? -1 : nr
       }));
       for (const [ziel, f] of direkte ?? []) {
         if (!pfad.has(ziel)) children.push(zweig(ziel, pfad, f));
       }
-      const platz = kind => gruppen.find(p => p.familie === kind.familie)?.versatz ?? 0;
+      const platz = kind => gruppen.find(p => p.familien.includes(kind.familie))?.versatz ?? 0;
       children.sort((a, b) => platz(a) - platz(b));
       pfad.delete(id);
       return {id, children, gruppen, familie};
@@ -302,10 +325,10 @@
       // Eine Ehe rechts, zwei Ehen beidseits der Person. Den gesamten Block zentrieren.
       const links = gruppe.length > 1 ? 1 : 0;
       k.x += (links - gruppe.length / 2) * paarAbstand;
-      k.paare = gruppe.map(({familie, partner: id, heirat, versatz}) => {
+      k.paare = gruppe.map(({familien, partner: id, heirat, versatz}) => {
         const partner = {id, x: k.x + versatz * paarAbstand, y: k.y, partner: true};
         karten.push(partner);
-        return {person: k, partner, familie, heirat, versatz};
+        return {person: k, partner, familien, heirat, versatz};
       });
       paare.push(...k.paare);
     }
@@ -318,7 +341,10 @@
       (mehrfach ? ' · Einzelne Personen erscheinen in mehreren Zweigen.' : '')
       : 'Keine ' + titel + ' im Ortsfamilienbuch belegt.';
     const layout = {karten, aeste: wurzel.links()};
-    if (!aufwaerts) layout.paare = paare;
+    if (!aufwaerts) {
+      paarfarben(paare);
+      layout.paare = paare;
+    }
     const baum = zeichneBaum(daten, layout, new Set([start]));
     // Beim Öffnen auch auf dem Smartphone die Partner der Ausgangsperson zeigen.
     baum.startX -= wurzel.x;
