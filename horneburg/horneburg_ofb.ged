@@ -41,6 +41,18 @@
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0002@
 0 @A00005@ INDI
+1 NAME Wilhelm /Bork/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHR
+2 DATE 18 OCT 1840
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA2@
+3 PAGE KB022, Bild 10, Nr. 5: 18ten —
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB022/?pg=10 (ID DAT_KB022-010-05)
+1 FAMC @F01396@
+0 @A00006@ INDI
 1 NAME Constantia /Kalb/
 1 SEX F
 1 _AUSW J
@@ -48,7 +60,7 @@
 1 CHR
 2 DATE 13 APR 1845
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA2@
+2 SOUR @SA3@
 3 PAGE 2-02, Bild 108, Nr. 963: 1845, geb. zwölften April um zwei Uhr Nachmittags, get. den dreizehnten April
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-02/?pg=108 (ID HUE_2-02-108-963)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-280
@@ -57,21 +69,21 @@
 2 CONC rtsdatum 12.4.1845 und denselben Eltern Andreas Kalb und Clara geb. Kraus.
 1 FAMC @FA0003@
 1 FAMS @FA0005@
-0 @A00006@ INDI
+0 @A00007@ INDI
 1 NAME Klara /Kraus/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Kraus-1932
 1 FAMS @FA0003@
-0 @A00007@ INDI
+0 @A00008@ INDI
 1 NAME Andreas /Kalb/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-210
 1 FAMS @FA0003@
-0 @A00008@ INDI
+0 @A00009@ INDI
 1 NAME Bernardina Friederica /Waterkotte/
 1 SEX F
 1 _AUSW J
@@ -79,26 +91,50 @@
 1 CHR
 2 DATE 15 APR 1849
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA3@
+2 SOUR @SA4@
 3 PAGE KB004-01-T, Bild 45, Nr. 4: 1849, geb. 4. April 3 Uhr morgens, get. 15. April
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB004-01-T/?pg=45 (ID EIK_KB004-01-T-045-04)
 1 NOTE Identifizierung: Bernardina Friederica, geboren am 4.4.1849, Tochter des Bergmanns Wilhelm Waterkotte und der Louise Loens (EIK_KB004-01-T-045-04), heiratete am 4.11.1871 mit 22 Jahren als Friederica 
 2 CONC Waterkotte, Eltern Wilhelm Waterkotte und Louise Loens zu Eickel, Ernst Rothe (EIK_KB006-01-H-058-28).
 1 FAMC @FA0004@
 1 FAMS @FA0009@
-0 @A00009@ INDI
+0 @A00010@ INDI
 1 NAME Louise /Loens/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0004@
-0 @A00010@ INDI
+0 @A00011@ INDI
 1 NAME Wilhelm /Waterkotte/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0004@
-0 @A00011@ INDI
+0 @A00012@ INDI
+1 NAME Elisabeth /Borck/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHR
+2 DATE 2 MAY 1854
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA5@
+3 PAGE KB024, Bild 6, Nr. 10: 2ten
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB024/?pg=6 (ID DAT_KB024-006-10)
+1 FAMC @F01396@
+0 @A00013@ INDI
+1 NAME Anna Maria Gertrud /Borck/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHR
+2 DATE 15 MAY 1855
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA5@
+3 PAGE KB024, Bild 13, Nr. 8: 15ten
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB024/?pg=13 (ID DAT_KB024-013-08)
+1 FAMC @F01396@
+0 @A00014@ INDI
 1 NAME Johann Friederich /Waterkotte/
 1 SEX M
 1 _AUSW J
@@ -106,7 +142,7 @@
 1 CHR
 2 DATE 22 MAR 1857
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA3@
+2 SOUR @SA4@
 3 PAGE KB004-01-T, Bild 82, Nr. 8: 1857, geb. 12. März 7 Uhr abends, get. 22. März
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB004-01-T/?pg=82 (ID EIK_KB004-01-T-082-08)
 1 NOTE Identifizierung: Johann Friedrich, geboren am 12.3.1857, Sohn des Bergmanns Wilhelm Waterkotte und der Louise Loens (EIK_KB004-01-T-082-08), heiratete am 23.2.1884 als Johann Friederich Waterkotte, 27
@@ -114,7 +150,19 @@
 2 CONC usine von Maria Louise und Friederike Rothe.
 1 FAMC @FA0004@
 1 FAMS @FA0016@
-0 @A00012@ INDI
+0 @A00015@ INDI
+1 NAME Maria Francisca /Bork/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHR
+2 DATE 25 MAR 1858
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA5@
+3 PAGE KB024, Bild 40, Nr. 1: 25ten März
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB024/?pg=40 (ID DAT_KB024-040-01)
+1 FAMC @F01396@
+0 @A00016@ INDI
 1 NAME Melchior /Neumann/
 1 SEX M
 1 _AUSW J
@@ -122,19 +170,19 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-2265
 1 FAMC @FA0006@
 1 FAMS @FA0005@
-0 @A00013@ INDI
+0 @A00017@ INDI
 1 NAME Maria Rosina /Betz/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0006@
-0 @A00014@ INDI
+0 @A00018@ INDI
 1 NAME Johann Georg /Neumann/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0006@
-0 @A00015@ INDI
+0 @A00019@ INDI
 1 NAME Werner /Schweden/
 1 SEX M
 1 _AUSW J
@@ -143,32 +191,32 @@
 2 CONC Bergmann Werner Schweden.
 1 FAMC @FA0008@
 1 FAMS @FA0007@
-0 @A00016@ INDI
+0 @A00020@ INDI
 1 NAME Gertrud /Lang/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0008@
-0 @A00017@ INDI
+0 @A00021@ INDI
 1 NAME Everhard /Schweden/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0008@
-0 @A00018@ INDI
+0 @A00022@ INDI
 1 NAME Ernst /Rothe/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMC @FA0010@
 1 FAMS @FA0009@
-0 @A00019@ INDI
+0 @A00023@ INDI
 1 NAME Barbara Rosina /Rothe/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0010@
-0 @A00020@ INDI
+0 @A00024@ INDI
 1 NAME Joseph Wilhelm /Michels/
 1 SEX M
 1 _AUSW J
@@ -176,7 +224,7 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Michels-1216
 1 FAMC @FA0012@
 1 FAMS @FA0011@
-0 @A00021@ INDI
+0 @A00025@ INDI
 1 NAME Bernard Wilhelm /Michels/
 1 SEX M
 1 _AUSW J
@@ -186,7 +234,7 @@
 2 CONC ia Louise Michels 1873 (DAT_KB024-196-02) sowie als Wilhelm Michels (Zimmermann in Meckinghoven) beim Sohn Hermann Michels 1877 (DAT_KB025-074-13) belegt. Hinweis Jörg 12/2026.
 1 FAMS @FA0012@
 1 FAMS @FA0014@
-0 @A00022@ INDI
+0 @A00026@ INDI
 1 NAME Wilhelm Ernst /Rothe/
 1 SEX M
 1 _AUSW J
@@ -194,14 +242,14 @@
 1 CHR
 2 DATE 7 NOV 1872
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA4@
+2 SOUR @SA6@
 3 PAGE KB005-01-T, Bild 228, Nr. 198: 1872, geb. 5. November 4 Uhr nachmittags, get. 7. November
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB005-01-T/?pg=228 (ID EIK_KB005-01-T-228-198)
 1 NOTE Identifizierung: Wilhelm Ernst, geboren am 5.11.1872, Sohn des Bergmanns Ernst Rothe und der Friederica geb. Waterkotte (EIK_KB005-01-T-228-198), heiratete am 24.9.1896 als Wilhelm Ernst Rothe, geb. 5
 2 CONC .11.1872, Eltern Ernst Rothe und Friederike Waterkotte (verstorben), Wilhelmine Schweden (EIK_KB019-01-H-105-65).
 1 FAMC @FA0009@
 1 FAMS @FA0020@
-0 @A00023@ INDI
+0 @A00027@ INDI
 1 NAME Maria Wilhelmine Elisabeth /Schweden/
 1 SEX F
 1 _AUSW J
@@ -209,14 +257,14 @@
 1 CHR
 2 DATE 12 DEC 1875
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA4@
+2 SOUR @SA6@
 3 PAGE KB005-01-T, Bild 347, Nr. 391: 1875, geb. den zehnten (10) Dezember 4 Uhr Morgens, get. den 12. Dezember
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB005-01-T/?pg=347 (ID EIK_KB005-01-T-347-391)
 1 NOTE Identifizierung: Maria Wilhelmine Elisabeth, geboren 10.12.1875 in Eickel als Tochter des Bergmanns Werner Schweden und der Auguste geb. Haßelberg (EIK_KB005-01-T-347-391), heiratete am 24.9.1896 in E
 2 CONC ickel Wilhelm Ernst Rothe (EIK_KB019-01-H-105-65), dort Wilhelmine Schweden in Hordel, geb. 1875 im Dezember, Vater Bergmann (Vorname leer gelassen).
 1 FAMC @FA0007@
 1 FAMS @FA0020@
-0 @A00024@ INDI
+0 @A00028@ INDI
 1 NAME Hermann /Michels/
 1 SEX M
 1 _AUSW J
@@ -228,7 +276,7 @@
 2 CONC enannt. Hinweis Jörg 12/2026.
 1 FAMC @FA0014@
 1 FAMS @FA0013@
-0 @A00025@ INDI
+0 @A00029@ INDI
 1 NAME Wilhelmine Elisabeth /Schroeder/
 1 SEX F
 1 _AUSW J
@@ -237,57 +285,57 @@
 2 CONC lisabeth und Lisette Schröder, u. a. 1882 bei Anna Augusta (DAT_KB028-054-07). Hinweis Jörg 12/2026.
 1 FAMC @FA0015@
 1 FAMS @FA0013@
-0 @A00026@ INDI
+0 @A00030@ INDI
 1 NAME Johann /Schroeder/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0015@
-0 @A00027@ INDI
+0 @A00031@ INDI
 1 NAME Friederica /Kohlenberg/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMC @FA0017@
 1 FAMS @FA0016@
-0 @A00028@ INDI
+0 @A00032@ INDI
 1 NAME Angela /Gerts/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0017@
-0 @A00029@ INDI
+0 @A00033@ INDI
 1 NAME Friederich /Kohlenberg/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0017@
-0 @A00030@ INDI
+0 @A00034@ INDI
 1 NAME Franziska /Stachowiak/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0018@
-0 @A00031@ INDI
+0 @A00035@ INDI
 1 NAME Mathias /Michalak/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Michalak-179
 1 FAMS @FA0018@
-0 @A00032@ INDI
+0 @A00036@ INDI
 1 NAME Franziska /Jansing/
 1 SEX F
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0019@
-0 @A00033@ INDI
+0 @A00037@ INDI
 1 NAME Heinrich /Drüing/
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0019@
-0 @A00034@ INDI
+0 @A00038@ INDI
 1 NAME Maria Ida /Rothe/
 1 SEX F
 1 _AUSW J
@@ -295,7 +343,7 @@
 1 CHR
 2 DATE 16 SEP 1900
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA5@
+2 SOUR @SA7@
 3 PAGE KB014-01-T, Bild 206, Nr. 712: 1900, geb. 10. September 7 1/2 Uhr nachmittags, get. 16. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB014-01-T/?pg=206 (ID EIK_KB014-01-T-206-712)
 1 FAMC @FA0020@
@@ -38475,6 +38523,10 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=34 (ID HOR_KB003-034-12)
 1 NOTE Taufeintrag unsicher: Pate1
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Hasselberg-45
+1 NOTE Identifizierung: Christopher Bork, Holzschuhmacher, Sohn des Ackersmanns Wilhelm Bork zu Hachhausen und der Catharina Sontag, heiratete am 12.11.1837 in Horneburg Maria Francisca Hasselberg, Tochter d
+2 CONC es Schreiners Georg Hasselberg und der Sibilla Seidenpfennig (HOR_KB006_2-004-06). Das Paar lebte danach in Datteln und ließ dort vier Kinder taufen: Wilhelm 1840 (DAT_KB022-010-05), Elisabeth 1854 (D
+2 CONC AT_KB024-006-10), Anna Maria Gertrud 1855 (DAT_KB024-013-08) und Maria Francisca 1858 (DAT_KB024-040-01). In allen vier Einträgen heißen die Eltern Christoph(er) Bork (Borck) und Francisca Hasselberg 
+2 CONC (Hesselberg, Haßelberg), der Vater ist Holzschuhmacher (1840 Schuhmachergeselle?), wie der Bräutigam von 1837. Ein anderes Paar mit diesen Namen gibt es in Datteln nicht. Entscheidung Jörg 12/2026.
 1 FAMC @F01200@
 1 FAMS @F01396@
 0 @I04247@ INDI
@@ -47546,6 +47598,10 @@
 0 @I04873@ INDI
 1 NAME Christopher /Bork/
 1 SEX M
+1 NOTE Identifizierung: Christopher Bork, Holzschuhmacher, Sohn des Ackersmanns Wilhelm Bork zu Hachhausen und der Catharina Sontag, heiratete am 12.11.1837 in Horneburg Maria Francisca Hasselberg, Tochter d
+2 CONC es Schreiners Georg Hasselberg und der Sibilla Seidenpfennig (HOR_KB006_2-004-06). Das Paar lebte danach in Datteln und ließ dort vier Kinder taufen: Wilhelm 1840 (DAT_KB022-010-05), Elisabeth 1854 (D
+2 CONC AT_KB024-006-10), Anna Maria Gertrud 1855 (DAT_KB024-013-08) und Maria Francisca 1858 (DAT_KB024-040-01). In allen vier Einträgen heißen die Eltern Christoph(er) Bork (Borck) und Francisca Hasselberg 
+2 CONC (Hesselberg, Haßelberg), der Vater ist Holzschuhmacher (1840 Schuhmachergeselle?), wie der Bräutigam von 1837. Ein anderes Paar mit diesen Namen gibt es in Datteln nicht. Entscheidung Jörg 12/2026.
 1 FAMS @F01396@
 0 @I04874@ INDI
 1 NAME Christina Elisabeth /Beermann/
@@ -51594,7 +51650,7 @@
 1 CHR
 2 DATE 22 MAR 1816
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA6@
+2 SOUR @SA8@
 3 PAGE KB011-02-T, Bild 590, Nr. 31: den 21. März [1816] Nachts 11 Uhr geboren, den 22. getauft
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/?pg=590 (ID BRI_KB011-02-T-590-31)
 1 NOTE Identifizierung: Brautmutter in Eickel 1869 Gertrud Habbel (EIK_KB006-01-H-042-04) = Mutter der Taufe Angela Augusta 1847 (HOR_KB006_1-022-04).
@@ -52369,7 +52425,7 @@
 1 CHR
 2 DATE 1 JAN 1827
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA7@
+2 SOUR @SA9@
 3 PAGE KB015-02-T, Bild 13, Nr. 1: 1827, geb. 31 December vorigen Jahrs [1826] Nachmittags 3 Uhr, get. 1. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=13 (ID BRI_KB015-02-T-013-01)
 1 NOTE Identifizierung: Maria Anna Isenberg wurde am 31.12.1826 in Brilon geboren, am 1.1.1827 in Brilon St. Petrus und Andreas unehelich getauft und durch die Ehe ihrer Eltern Friderich Isenberg und Elisabe
@@ -57401,7 +57457,7 @@
 1 CHR
 2 DATE 28 SEP 1829
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA7@
+2 SOUR @SA9@
 3 PAGE KB015-02-T, Bild 56, Nr. 93: 1829, geb. 27 September Nachmittags 3 Uhr, get. 28 September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=56 (ID BRI_KB015-02-T-056-93)
 1 NOTE Identifizierung: Theresia Isenberg wurde am 27.9.1829 in Brilon geboren und am 28.9.1829 in Brilon St. Petrus und Andreas getauft, Tochter von Friedrich Isenberg und Elisabeth geb. Habbel (BRI_KB015-0
@@ -65940,7 +65996,7 @@
 1 CHR
 2 DATE 15 JAN 1854
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA2@
+2 SOUR @SA3@
 3 PAGE 2-02, Bild 169, Nr. 6: 1854, geb. dreizehnten Januar sieben Uhr Abends, get. 15. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-02/?pg=169 (ID HUE_2-02-169-06)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Kalb-208
@@ -69244,7 +69300,7 @@
 1 CHR
 2 DATE 6 FEB 1872
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA8@
+2 SOUR @SA10@
 3 PAGE 2-03, Bild 19, Nr. 121: 1872, geb. fünfter Februar 5 1/2 Uhr Morgens, get. 6. Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=19 (ID HUE_2-03-019-121)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-1987
@@ -71492,7 +71548,7 @@
 1 CHR
 2 DATE 6 DEC 1873
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA9@
+2 SOUR @SA5@
 3 PAGE KB024, Bild 196, Nr. 110: 6. [Dezember 1873]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB024/?pg=196 (ID DAT_KB024-196-02)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Michels-1090
@@ -72100,7 +72156,7 @@
 1 CHR
 2 DATE 8 FEB 1871
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA4@
+2 SOUR @SA6@
 3 PAGE KB005-01-T, Bild 176, Nr. 16: 1871, geb. 6. Februar 2 Uhr nachmittags, get. 8. Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB005-01-T/?pg=176 (ID EIK_KB005-01-T-176-16)
 1 NOTE Identifizierung: Maria Louise Rothe, geb. 6.2.1871 in Eickel, Tochter des Bergmanns Ernst Rothe und der Friederike Waterkotte, heiratete am 9.11.1897 den Witwer Theodor Idelmann gt. Schönebeck (HOR_KB
@@ -76052,7 +76108,7 @@
 1 CHR
 2 DATE 12 JAN 1879
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA8@
+2 SOUR @SA10@
 3 PAGE 2-03, Bild 62, Nr. 434: 1879, geb. zehnter Januar 3 Uhr Morgens, get. 12. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=62 (ID HUE_2-03-062-434)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-2266
@@ -80646,7 +80702,7 @@
 1 CHR
 2 DATE 21 MAY 1885
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA10@
+2 SOUR @SA11@
 3 PAGE KB010-01-T, Bild 124, Nr. 211: 1885, geb. 19. Mai 8 Uhr morgens, get. 21. Mai
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=124 (ID EIK_KB010-01-T-124-211)
 1 NOTE Identifizierung: Friederike, geboren am 19.5.1885 in Eickel, Tochter von Ernst Rothe und Friederica Waterkotte, getauft am 21.5.1885 in Eickel St. Marien, Randvermerk „getraut 19/5 1908 in Horneburg“ 
@@ -81551,7 +81607,7 @@
 1 CHR
 2 DATE 2 AUG 1882
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA11@
+2 SOUR @SA12@
 3 PAGE KB028, Bild 54, Nr. 77: 2. [August 1882]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/?pg=54 (ID DAT_KB028-054-07)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Michels-1212
@@ -83238,7 +83294,7 @@
 1 CHR
 2 DATE 23 SEP 1888
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA10@
+2 SOUR @SA11@
 3 PAGE KB010-01-T, Bild 319, Nr. 483: 1888, geb. 17. September 9 Uhr abends, get. 23. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=319 (ID EIK_KB010-01-T-319-483)
 1 NOTE Identifizierung: Anna Maria, geboren am 17.9.1888 in Eickel, Tochter von Friedrich Waterkotte und Friederike Kohlenberg, getauft am 23.9.1888 in Eickel St. Marien, Randvermerk „getraut in Horneburg am
@@ -87717,7 +87773,7 @@
 1 CHR
 2 DATE 29 JUN 1893
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA10@
+2 SOUR @SA11@
 3 PAGE KB010-01-T, Bild 591, Nr. 236: 1893, geb. dreiundzwanzigsten (23) Juni zwölf (12) Uhr vorm., get. 29. Juni
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=591 (ID EIK_KB010-01-T-591-236)
 1 NOTE Identifizierung: Elisabeth, geboren 23.6.1893 in Eickel als Tochter des Bergmanns Friedrich Watercotte und der Friederike Kohlenberg (EIK_KB010-01-T-591-236), heiratete am 16.10.1917 in Horneburg Wilh
@@ -100798,6 +100854,10 @@
 2 SOUR @S80@
 3 PAGE KB006_2, Bild 4, S. 2: den Zwölften November, d. 12ten Nov. [1837]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_2/?pg=4 (ID HOR_KB006_2-004-06)
+1 CHIL @A00005@
+1 CHIL @A00012@
+1 CHIL @A00013@
+1 CHIL @A00015@
 0 @F01397@ FAM
 1 HUSB @I04891@
 1 WIFE @I04892@
@@ -101307,7 +101367,7 @@
 2 DATE 28 JAN 1844
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Hanau?, Henrich Brauckmann
-2 SOUR @SA12@
+2 SOUR @SA13@
 3 PAGE KB020, Bild 74, Nr. 2: 1844 Januar acht und zwanzigsten 28ten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=74 (ID DAT_KB020-074-02)
 1 CHIL @I05185@
@@ -104624,7 +104684,7 @@
 2 DATE 16 NOV 1895
 2 PLAC Ahsen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilh. Bomholt, Bern. Bomholt
-2 SOUR @SA13@
+2 SOUR @SA14@
 3 PAGE KB019, Bild 15, Nr. 3: 1895, November d. 16. sechszehnten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/?pg=15 (ID AHS_KB019-015-03)
 1 CHIL @I06490@
@@ -106815,7 +106875,7 @@
 2 DATE 27 APR 1909
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Hugo Hoppmann, Theodor Michels
-2 SOUR @SA14@
+2 SOUR @SA15@
 3 PAGE KB031, Bild 86, Nr. 10: siebenundzwanzigsten (27.) April [1909]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/?pg=86 (ID DAT_KB031-086-10)
 0 @F01962@ FAM
@@ -108259,7 +108319,7 @@
 1 MARR
 2 DATE 26 APR 1828
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA15@
+2 SOUR @SA16@
 3 PAGE KB016-01-H, Bild 11, Nr. b: unter dem 26ten April [1828] an Hr. Pastorn zu Thülen Dimittirt
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/?pg=11 (ID BRI_KB016-01-H-011-04)
 1 _AUSW J
@@ -108267,26 +108327,26 @@
 1 CHIL @I05231@
 1 CHIL @I05575@
 0 @FA0003@ FAM
-1 HUSB @A00007@
-1 WIFE @A00006@
+1 HUSB @A00008@
+1 WIFE @A00007@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00005@
+1 CHIL @A00006@
 1 CHIL @I06105@
 0 @FA0004@ FAM
-1 HUSB @A00010@
-1 WIFE @A00009@
+1 HUSB @A00011@
+1 WIFE @A00010@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00008@
-1 CHIL @A00011@
+1 CHIL @A00009@
+1 CHIL @A00014@
 0 @FA0005@ FAM
-1 HUSB @A00012@
-1 WIFE @A00005@
+1 HUSB @A00016@
+1 WIFE @A00006@
 1 MARR
 2 DATE 1 AUG 1867
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA16@
+2 SOUR @SA17@
 3 PAGE 3-02, Bild 109, Nr. 439: am ersten August [1867]
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/?pg=109 (ID HUE_3-02-109-439)
 1 _AUSW J
@@ -108294,99 +108354,99 @@
 1 CHIL @I06327@
 1 CHIL @I06863@
 0 @FA0006@ FAM
-1 HUSB @A00014@
-1 WIFE @A00013@
+1 HUSB @A00018@
+1 WIFE @A00017@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00012@
+1 CHIL @A00016@
 0 @FA0007@ FAM
-1 HUSB @A00015@
+1 HUSB @A00019@
 1 WIFE @I05233@
 1 MARR
 2 DATE 6 FEB 1869
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Johann Schweden, Gertrud Schwartzhoff
-2 SOUR @SA17@
+2 SOUR @SA18@
 3 PAGE KB006-01-H, Bild 42, Nr. 4: 1869 (neun und sechzig), den sechsten (6) Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=42 (ID EIK_KB006-01-H-042-04)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00023@
+1 CHIL @A00027@
 0 @FA0008@ FAM
-1 HUSB @A00017@
-1 WIFE @A00016@
+1 HUSB @A00021@
+1 WIFE @A00020@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00015@
+1 CHIL @A00019@
 0 @FA0009@ FAM
-1 HUSB @A00018@
-1 WIFE @A00008@
+1 HUSB @A00022@
+1 WIFE @A00009@
 1 MARR
 2 DATE 4 NOV 1871
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Lamm?, Bertha Waterkotte
-2 SOUR @SA17@
+2 SOUR @SA18@
 3 PAGE KB006-01-H, Bild 58, Nr. 28: den vierten (4) November 1871
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=58 (ID EIK_KB006-01-H-058-28)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00022@
+1 CHIL @A00026@
 1 CHIL @I06532@
 1 CHIL @I07316@
 0 @FA0010@ FAM
-1 WIFE @A00019@
+1 WIFE @A00023@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00018@
+1 CHIL @A00022@
 0 @FA0011@ FAM
-1 HUSB @A00020@
+1 HUSB @A00024@
 1 WIFE @I05168@
 1 MARR
 2 DATE 9 JUL 1872
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Schmidt, Hermann Sträterhoff
-2 SOUR @SA18@
+2 SOUR @SA19@
 3 PAGE KB025, Bild 47, Nr. 15: neunten – 9. – Juli [1872]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=47 (ID DAT_KB025-047-15)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 CHIL @I06486@
 0 @FA0012@ FAM
-1 HUSB @A00021@
+1 HUSB @A00025@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00020@
+1 CHIL @A00024@
 0 @FA0013@ FAM
-1 HUSB @A00024@
-1 WIFE @A00025@
+1 HUSB @A00028@
+1 WIFE @A00029@
 1 MARR
 2 DATE 4 SEP 1877
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Michels, Caspar Schröder
-2 SOUR @SA18@
+2 SOUR @SA19@
 3 PAGE KB025, Bild 74, Nr. 13: vierten – 4. – September [1877]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=74 (ID DAT_KB025-074-13)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 CHIL @I07380@
 0 @FA0014@ FAM
-1 HUSB @A00021@
+1 HUSB @A00025@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00024@
+1 CHIL @A00028@
 0 @FA0015@ FAM
-1 HUSB @A00026@
+1 HUSB @A00030@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00025@
+1 CHIL @A00029@
 0 @FA0016@ FAM
-1 HUSB @A00011@
-1 WIFE @A00027@
+1 HUSB @A00014@
+1 WIFE @A00031@
 1 MARR
 2 DATE 23 FEB 1884
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Heinr. Waterkotte, Wilhelm ?
-2 SOUR @SA17@
+2 SOUR @SA18@
 3 PAGE KB006-01-H, Bild 207, Nr. 13: den drei und zwanzigsten (23) Februar 1884
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=207 (ID EIK_KB006-01-H-207-13)
 1 _AUSW J
@@ -108394,38 +108454,38 @@
 1 CHIL @I07514@
 1 CHIL @I07826@
 0 @FA0017@ FAM
-1 HUSB @A00029@
-1 WIFE @A00028@
+1 HUSB @A00033@
+1 WIFE @A00032@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00027@
+1 CHIL @A00031@
 0 @FA0018@ FAM
-1 HUSB @A00031@
-1 WIFE @A00030@
+1 HUSB @A00035@
+1 WIFE @A00034@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 CHIL @I06326@
 1 CHIL @I06448@
 1 CHIL @I07322@
 0 @FA0019@ FAM
-1 HUSB @A00033@
-1 WIFE @A00032@
+1 HUSB @A00037@
+1 WIFE @A00036@
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 CHIL @I06449@
 0 @FA0020@ FAM
-1 HUSB @A00022@
-1 WIFE @A00023@
+1 HUSB @A00026@
+1 WIFE @A00027@
 1 MARR
 2 DATE 24 SEP 1896
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Joseph Kohlenberg, Franz Schweden
-2 SOUR @SA19@
+2 SOUR @SA20@
 3 PAGE KB019-01-H, Bild 105, Nr. 65: vierundzwanzigste (24) September 1896
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/?pg=105 (ID EIK_KB019-01-H-105-65)
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
-1 CHIL @A00034@
+1 CHIL @A00038@
 0 @FA0021@ FAM
 1 _AUSW J
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
@@ -108847,57 +108907,60 @@
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB008-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB008-02-T/
 0 @SA2@ SOUR
+1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB022
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB022/
+0 @SA3@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 2-02
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-02/
-0 @SA3@ SOUR
+0 @SA4@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB004-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB004-01-T/
-0 @SA4@ SOUR
-1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB005-01-T
-1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB005-01-T/
 0 @SA5@ SOUR
-1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB014-01-T
-1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB014-01-T/
-0 @SA6@ SOUR
-1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB011-02-T
-1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/
-0 @SA7@ SOUR
-1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB015-02-T
-1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/
-0 @SA8@ SOUR
-1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 2-03
-1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/
-0 @SA9@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB024
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB024/
+0 @SA6@ SOUR
+1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB005-01-T
+1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB005-01-T/
+0 @SA7@ SOUR
+1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB014-01-T
+1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB014-01-T/
+0 @SA8@ SOUR
+1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB011-02-T
+1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/
+0 @SA9@ SOUR
+1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB015-02-T
+1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/
 0 @SA10@ SOUR
+1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 2-03
+1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/
+0 @SA11@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB010-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/
-0 @SA11@ SOUR
+0 @SA12@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB028
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/
-0 @SA12@ SOUR
+0 @SA13@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB020
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/
-0 @SA13@ SOUR
+0 @SA14@ SOUR
 1 TITL Kath. Kirchenbuch Ahsen, St. Marien, KB019
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
-0 @SA14@ SOUR
+0 @SA15@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB031
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/
-0 @SA15@ SOUR
+0 @SA16@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB016-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/
-0 @SA16@ SOUR
+0 @SA17@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 3-02
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/
-0 @SA17@ SOUR
+0 @SA18@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB006-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/
-0 @SA18@ SOUR
+0 @SA19@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB025
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/
-0 @SA19@ SOUR
+0 @SA20@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB019-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/
 0 TRLR
