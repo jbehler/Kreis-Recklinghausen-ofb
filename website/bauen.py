@@ -821,6 +821,19 @@ def familiennetz(ziel, namen):
         daten = json.loads((Path(tmp) / "horneburg-familiennetz.json").read_text(encoding="utf-8"))
     daten["gruppen"] = netz_gruppen(daten["knoten"], namen)
     daten["kurz"] = netz_kurznamen(daten["knoten"])
+    # Beschriftungen: Schreibvarianten aus namensgruppen.csv (Ort Horneburg) auf den Hauptnamen setzen
+    var = {}
+    for z in lies(WEB / "namensgruppen.csv"):
+        if z["Ort"] == "Horneburg":
+            for v in z["Varianten"].split("|"):
+                if v.strip():
+                    var[v.strip()] = z["Hauptname"]
+    if var:
+        rx = re.compile(r"(?<!\w)(" + "|".join(map(re.escape, sorted(var, key=len, reverse=True))) + r")(?!\w)")
+        ers = lambda t: rx.sub(lambda m: var[m[1]], t) if isinstance(t, str) else t
+        for k in daten["knoten"]:
+            k[1] = ers(k[1])
+        daten["kurz"] = [ers(t) for t in daten["kurz"]]
     # Ohne Traueintrag belegt ein gemeinsames Kind nur die Elternschaft.
     daten["heiraten"] = {}
     for f in lies(HOR / "ofb_familien.csv"):
