@@ -1080,6 +1080,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       const netz = knoten.map(() => new Map());
       const elternVon = knoten.map(() => new Map());
       const kinderJeElternteil = new Map();
+      const paare = new Map();
       function verbinden(a, b, zwischen, hin, zurueck = hin) {
         if (a === b || netz[a].has(b)) return;
         netz[a].set(b, {von: a, bis: b, art: hin, zwischen});
@@ -1094,6 +1095,10 @@ body.netz-vollbild-offen { overflow: hidden; }
         const kinderDerFamilie = mitglieder.filter(i => kinder.has(f + '/' + i));
         paareInFamilie(eltern, f, 'Partner/-in');
         for (const e of eltern) {
+          if (!paare.has(e)) paare.set(e, []);
+          const partner = eltern.find(i => i !== e);
+          const heirat = daten.heiraten?.[knoten[f][0]];
+          if (partner !== undefined) paare.get(e).push({familie: f, partner, heirat});
           if (!kinderJeElternteil.has(e)) kinderJeElternteil.set(e, new Map());
           for (const k of kinderDerFamilie) {
             verbinden(e, k, [f], 'Kind', 'Elternteil');
@@ -1109,7 +1114,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         eintraege.forEach(([a, fa], i) => eintraege.slice(i + 1).forEach(([b, fb]) =>
           verbinden(a, b, [fa, e, fb], 'Geschwister')));
       }
-      return {netz, elternVon, kinderJeElternteil};
+      return {netz, elternVon, kinderJeElternteil, paare};
     }
     function kuerzesteVerbindung(netz, von, bis, ohnePartner) {
       const vorgaenger = new Map([[von, null]]);
@@ -1213,11 +1218,10 @@ body.netz-vollbild-offen { overflow: hidden; }
       if (i === null || knoten[i][4]) return;
       beziehungen ??= beziehungenAufbauen();
       const aufwaerts = art === 'vorfahren';
-      const direkte = id => aufwaerts ? beziehungen.elternVon[id] : beziehungen.kinderJeElternteil.get(id);
       const karte = vorlage.cloneNode(true);
       const teil = name => name === 'belege' ? karte : karte.querySelector('[data-n="' + name + '"]');
       const info = personenbelege(teil, datumText);
-      const dialog = window.stammbaum(ansicht, daten, i, direkte, aufwaerts, person => {
+      const dialog = window.stammbaum(ansicht, daten, i, beziehungen, aufwaerts, person => {
         const [id, name] = knoten[person];
         info.zeigen(id, name, daten.lebensdaten?.[id]?.[0]);
         for (const richtung of ['vorfahren', 'nachfahren']) {
