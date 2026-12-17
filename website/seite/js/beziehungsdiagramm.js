@@ -7,7 +7,7 @@
     return {akzent: wert('akzent'), grau: wert('color-fg-muted'), schrift: wert('color-fg'),
       linie: wert('color-border-line'), panel: wert('color-panel'), hell: wert('hell'), grund: wert('color-bg')};
   }
-  const breite = 168, spalte = 348;
+  const breite = 168, spalte = 348, paarAbstand = breite + 84;
   const messung = document.createElement('canvas').getContext('2d');
   function zeilen(text, platz, font) {
     messung.font = font;
@@ -123,24 +123,66 @@
       k.zeilen = zeilen(name, breite - 20, 'bold 14px Arial');
     }
     const hoehe = 96 + Math.max(2, ...karten.map(k => k.zeilen.length)) * 17;
-    const reihe = hoehe + 90;
+    const reihe = hoehe + (layout.paare?.length ? 112 : 90);
     const x0 = d3.min(karten, k => k.x) - breite / 2 - 22;
-    const y0 = d3.min(karten, k => k.y) * reihe - hoehe / 2 - 22;
+    const platzOben = layout.paare?.some(p => p.versatz > 1) ? 54 : 22;
+    const y0 = d3.min(karten, k => k.y) * reihe - hoehe / 2 - platzOben;
     const w = d3.max(karten, k => k.x) + breite / 2 + 22 - x0;
     const h = d3.max(karten, k => k.y) * reihe + hoehe / 2 + 22 - y0;
     const inhalt = d3.create('svg:g').attr('font-family', 'Arial, sans-serif').attr('text-anchor', 'middle');
     const bild = inhalt.append('g').attr('transform', 'translate(' + (-x0) + ',' + (-y0) + ')');
     function linie(punkte, farbe, dicke) {
       bild.append('path').attr('d', d3.line()(punkte)).attr('fill', 'none')
-        .attr('stroke', farbe).attr('stroke-width', dicke).attr('stroke-linejoin', 'round');
+        .attr('stroke', farbe).attr('stroke-width', dicke).attr('stroke-linejoin', 'miter');
     }
     function text(gruppe, x, y, wert, groesse, farbe, fett = false) {
       return gruppe.append('text').attr('x', x).attr('y', y).attr('font-size', groesse)
         .attr('font-weight', fett ? 'bold' : 'normal').attr('fill', farbe).text(wert);
     }
-    for (const {source, target} of aeste) {
-      const ast = (source.y + target.y) * reihe / 2;
-      linie([[source.x, source.y * reihe], [source.x, ast], [target.x, ast], [target.x, target.y * reihe]], akzent, 2);
+    for (const {person, partner, heirat, versatz} of layout.paare ?? []) {
+      const y = person.y * reihe;
+      const mitte = (person.x + partner.x) / 2;
+      const label = heirat ? (heirat === '?' ? 'Ehe' : '⚭ ' + heirat) : 'Elternpaar';
+      // Ab der dritten Partnerschaft führt die Paarlinie oberhalb der anderen Karten entlang.
+      const oben = y - hoehe / 2 - 26;
+      if (versatz > 1) {
+        const x = person.x + 36;
+        linie([[x, y], [x, oben], [partner.x, oben], [partner.x, y]], grau, 1.6);
+      } else linie([[person.x, y], [partner.x, y]], grau, 1.6);
+      text(bild, mitte, (versatz > 1 ? oben : y) + 4, label, 13, akzent, true)
+        .attr('stroke', grund).attr('stroke-width', 5).attr('paint-order', 'stroke');
+    }
+    // Eine waagerechte Linie je Geschwistergruppe. Überlappende Äste
+    // verschiedener Paare liegen versetzt, damit sie nicht zusammenlaufen.
+    for (const [ebene, generation] of d3.group(aeste, a => a.source.y)) {
+      const y = ebene * reihe;
+      const gruppen = d3.group(generation, a => a.source, a => layout.paare ? a.target.data.familie : null);
+      const zweige = [];
+      for (const [person, gruppenJePerson] of gruppen) {
+        for (const [familie, kinder] of gruppenJePerson) {
+          const paar = person.paare.find(p => p.familie === familie);
+          const x = !paar ? person.x : paar.versatz > 1 ? paar.partner.x : (person.x + paar.partner.x) / 2;
+          const ziele = kinder.map(a => a.target.x);
+          zweige.push({x, ziele, start: paar && paar.versatz <= 1 ? y + 10 : y,
+            links: Math.min(x, ...ziele), rechts: Math.max(x, ...ziele), spur: 0});
+        }
+      }
+      zweige.sort((a, b) => a.x - b.x);
+      for (let i = 1; i < zweige.length; i++) {
+        if (zweige[i].links <= zweige[i - 1].x) zweige[i].spur = zweige[i - 1].spur + 1;
+      }
+      for (let i = zweige.length - 2; i >= 0; i--) {
+        if (zweige[i].rechts >= zweige[i + 1].x) zweige[i].spur = zweige[i + 1].spur + 1;
+      }
+      const zielY = generation[0].target.y * reihe;
+      const mitte = (y + zielY) / 2;
+      const max = d3.max(zweige, z => z.spur);
+      for (const ast of zweige) {
+        const knick = mitte + (ast.spur - max / 2) * Math.min(14, 48 / (max || 1));
+        for (const ziel of ast.ziele) {
+          linie([[ast.x, ast.start], [ast.x, knick], [ziel, knick], [ziel, zielY]], akzent, 2);
+        }
+      }
     }
     for (const {start, rechts, eltern, wende} of familien) {
       const oben = (start.y - 1) * reihe;
@@ -166,6 +208,7 @@
     for (const k of karten) {
       const ende = enden.has(k.id);
       const karte = bild.append('g').datum(k.id).attr('class', 'baum-person').attr('transform', 'translate(' + k.x + ',' + (k.y * reihe - hoehe / 2) + ')');
+      if (k.partner) karte.classed('baum-partner', true);
       function rahmen(y, farbe) {
         return karte.append('rect').attr('x', -breite / 2).attr('y', y).attr('width', breite)
           .attr('height', hoehe).attr('rx', 10).attr('fill', farbe);
@@ -173,7 +216,8 @@
       rahmen(3, palette.linie);
       rahmen(0, ende ? hell : panel).attr('stroke', ende ? akzent : palette.linie)
         .attr('stroke-width', ende ? 2.5 : 1).attr('stroke-dasharray', daten.knoten[k.id][8] ? '5 3' : null);
-      karte.append('circle').attr('cy', 28).attr('r', 18).attr('fill', ende ? panel : hell);
+      karte.append('circle').attr('cy', 28).attr('r', 18).attr('fill', ende || k.partner ? panel : hell)
+        .attr('stroke', k.partner ? grau : 'none');
       karte.append('path').attr('d', 'M-12 38 Q-12 23 0 29 Q12 23 12 38 Q0 49 -12 38 M-6 22 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0')
         .attr('fill', ende ? akzent : grau);
       const versatz = (hoehe - 96 - 17 * k.zeilen.length) / 2;
@@ -225,31 +269,62 @@
     anzeigen(ansicht, baum, 'Beziehungsdiagramm', kopf, [name(von), ...schritte.map(s => s.label + ' ' + name(s.bis))]);
   };
 
-  window.stammbaum = (ansicht, daten, start, direkte, aufwaerts, auswahl) => {
-    // Gleiche Personen dürfen in mehreren Zweigen vorkommen. Nur Zyklen im eigenen Zweig stoppen.
-    function zweig(id, pfad) {
+  window.stammbaum = (ansicht, daten, start, beziehungen, aufwaerts, auswahl) => {
+    // Ehepartner sind Orientierungskarten. Nur die direkte Linie wird weiterverfolgt.
+    function zweig(id, pfad, familie) {
       pfad.add(id);
       const children = [];
-      for (const ziel of direkte(id)?.keys() ?? []) {
-        if (!pfad.has(ziel)) children.push(zweig(ziel, pfad));
+      const direkte = aufwaerts ? beziehungen.elternVon[id] : beziehungen.kinderJeElternteil.get(id);
+      const paare = aufwaerts ? [] : beziehungen.paare.get(id) ?? [];
+      const gruppen = paare.map((paar, nr) => ({
+        ...paar, versatz: paare.length === 1 ? 1 : nr === 0 ? -1 : nr
+      }));
+      for (const [ziel, f] of direkte ?? []) {
+        if (!pfad.has(ziel)) children.push(zweig(ziel, pfad, f));
       }
+      const platz = kind => gruppen.find(p => p.familie === kind.familie)?.versatz ?? 0;
+      children.sort((a, b) => platz(a) - platz(b));
       pfad.delete(id);
-      return {id, children};
+      return {id, children, gruppen, familie};
     }
     const wurzel = d3.hierarchy(zweig(start, new Set()));
-    d3.tree().nodeSize([breite + 22, aufwaerts ? -1 : 1]).separation((a, b) => a.parent === b.parent ? 1 : 1.25)(wurzel);
-    const karten = wurzel.descendants();
-    for (const k of karten) k.id = k.data.id;
-    const personen = new Set(karten.map(k => k.id));
+    const ausdehnung = k => breite + k.data.gruppen.length * paarAbstand;
+    d3.tree().nodeSize([1, aufwaerts ? -1 : 1])
+      .separation((a, b) => (ausdehnung(a) + ausdehnung(b)) / 2 + (a.parent === b.parent ? 22 : 70))(wurzel);
+    const direkteLinie = wurzel.descendants();
+    const karten = [...direkteLinie];
+    const personen = new Set(direkteLinie.map(k => k.data.id));
+    const mehrfach = personen.size < direkteLinie.length;
+    const paare = [];
+    for (const k of direkteLinie) {
+      k.id = k.data.id;
+      const gruppe = k.data.gruppen;
+      // Eine Ehe rechts, zwei Ehen beidseits der Person. Den gesamten Block zentrieren.
+      const links = gruppe.length > 1 ? 1 : 0;
+      k.x += (links - gruppe.length / 2) * paarAbstand;
+      k.paare = gruppe.map(({familie, partner: id, heirat, versatz}) => {
+        const partner = {id, x: k.x + versatz * paarAbstand, y: k.y, partner: true};
+        karten.push(partner);
+        return {person: k, partner, familie, heirat, versatz};
+      });
+      paare.push(...k.paare);
+    }
     const anzahl = personen.size - 1;
     const titel = aufwaerts ? 'Vorfahren' : 'Nachfahren';
     const name = daten.knoten[start][1];
-    const info = anzahl ? anzahl + (anzahl === 1 ? ' Person' : ' Personen') + ' · ' + wurzel.height +
+    const einheit = aufwaerts ? (anzahl === 1 ? ' Person' : ' Personen') : (anzahl === 1 ? ' Nachkomme' : ' Nachkommen');
+    const info = anzahl ? anzahl + einheit + ' · ' + wurzel.height +
       (wurzel.height === 1 ? ' Generation' : ' Generationen') +
-      (personen.size < karten.length ? ' · Einzelne Personen erscheinen in mehreren Zweigen.' : '')
+      (mehrfach ? ' · Einzelne Personen erscheinen in mehreren Zweigen.' : '')
       : 'Keine ' + titel + ' im Ortsfamilienbuch belegt.';
-    const baum = zeichneBaum(daten, {karten, aeste: wurzel.links()}, new Set([start]));
-    const dialog = anzeigen(ansicht, baum, titel, [name, titel, info], [...personen].map(i => daten.knoten[i][1]));
+    const layout = {karten, aeste: wurzel.links()};
+    if (!aufwaerts) layout.paare = paare;
+    const baum = zeichneBaum(daten, layout, new Set([start]));
+    // Beim Öffnen auch auf dem Smartphone die Partner der Ausgangsperson zeigen.
+    baum.startX -= wurzel.x;
+    baum.startBreite = ausdehnung(wurzel) + 32;
+    const namen = new Set(karten.map(k => k.id));
+    const dialog = anzeigen(ansicht, baum, titel, [name, titel, info], [...namen].map(i => daten.knoten[i][1]));
     dialog.querySelector('.baum-flaeche').setAttribute('role', 'group');
     baum.inhalt.selectAll('.baum-person')
       .attr('tabindex', 0).attr('role', 'button')
@@ -321,7 +396,7 @@
       const k = Math.min(width / baum.w, height / baum.h, 1.4);
       zoom.scaleExtent([k / 2, 5]);
       if (startansicht && k < 0.44) {
-        const faktor = 0.78;
+        const faktor = Math.min(0.78, width / (baum.startBreite ?? breite));
         const position = (platz, laenge, start) => laenge * faktor < platz
           ? (platz - laenge * faktor) / 2
           : Math.min(0, Math.max(platz - laenge * faktor, platz / 2 - start * faktor));

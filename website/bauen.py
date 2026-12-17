@@ -821,6 +821,12 @@ def familiennetz(ziel, namen):
         daten = json.loads((Path(tmp) / "horneburg-familiennetz.json").read_text(encoding="utf-8"))
     daten["gruppen"] = netz_gruppen(daten["knoten"], namen)
     daten["kurz"] = netz_kurznamen(daten["knoten"])
+    # Ohne Traueintrag belegt ein gemeinsames Kind nur die Elternschaft.
+    daten["heiraten"] = {}
+    for f in lies(HOR / "ofb_familien.csv"):
+        if f["Heirat"]:
+            jahr = re.match(r"\d{4}", f["Heirat"])
+            daten["heiraten"][f["FID"]] = jahr[0] if jahr else "?"
     daten["lebensdaten"] = netz_lebensdaten()
     daten["lebensjahre"] = personenbelege(ziel, daten["lebensdaten"])
     daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
