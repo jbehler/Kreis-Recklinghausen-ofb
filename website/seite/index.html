@@ -339,6 +339,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     </div>
     <div class="n-buehne">
     <div class="n-bild">
+      <span class="n-suchinfo" data-n="suchinfo" role="status" hidden></span>
       <canvas class="n-netzbild" role="img" aria-label="Netz aus Personen und Familien, verbunden über Eltern, Partner und Kinder"></canvas>
       <canvas class="n-puls" data-n="puls" aria-hidden="true" hidden></canvas>
       <aside class="n-belege" data-n="belege" aria-label="Person und Quellen" hidden>
@@ -444,6 +445,18 @@ body.netz-vollbild-offen { overflow: hidden; }
     const zustand = {ansicht: {art: 'gruppe', gruppe: 'g1'}, auswahl: null, sichtbar: komponenten.get(1) || alle, hervor: null, verbindung: null,
       kanten, position: null, zoom: 1, x: 0, y: 0, etiketten: [], merklisteImBlick: false};
     const gemerkt = new Set();
+    const suchinfo = feld('suchinfo');
+    let vorschau = null;
+    function punktImBild(i) {
+      const [x, y] = bildpunkt(i);
+      return x >= 0 && x <= breite && y >= 0 && y <= hoehe;
+    }
+    function vorschauBeenden() {
+      if (!vorschau) return;
+      vorschau = null;
+      suchinfo.hidden = true;
+      zeichnen();
+    }
     let breite = 0, hoehe = 0, grundmassstab = 1, mitteX = 0, mitteY = 0, start = null, palette = {}, bereit = false, eigeneSchritte = 0;
     const farbtest = document.createElement('span');
     farbtest.hidden = true;
@@ -486,6 +499,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       jahrSetzen(zeitjahr);
     };
     function werkzeug(id) {
+      vorschauBeenden();
       feld('bedienung').hidden = !id;
       for (const knopf of werkzeuge) {
         const ziel = knopf.getAttribute('aria-controls');
@@ -598,8 +612,9 @@ body.netz-vollbild-offen { overflow: hidden; }
     }
     const imBild = (b) => b.r >= 0 && b.l <= breite && b.u >= 0 && b.o <= hoehe;
     function knotenFarbe(i) {
-      if (zeitAktiv) return lebt(i) ? palette.zeit : palette.neutral;
       const a = zustand.ansicht.art, t = knoten[i][6];
+      if (vorschau) return vorschau.has(i) ? (t ? teilFarbe(t) : palette.serie) : '#92989c';
+      if (zeitAktiv) return lebt(i) ? palette.zeit : palette.neutral;
       if (zustand.verbindung) return zustand.verbindung.knoten.has(i) ? palette.serie : palette.neutral;
       if (i === zustand.auswahl) return palette.schrift;
       if (t) return teilFarbe(t);
@@ -659,10 +674,13 @@ body.netz-vollbild-offen { overflow: hidden; }
       const kandidaten = [];
       for (const [i, [x, y]] of punkte) {
         const markiert = gemerkt.has(i);
-        if (x < 0 || y < 0 || x > breite || y > hoehe || (!markiert && hervor && !hervor.has(i))) continue;
+        if (x < 0 || y < 0 || x > breite || y > hoehe) continue;
+        if (vorschau ? !vorschau.has(i) : !markiert && hervor && !hervor.has(i)) continue;
         const familie = knoten[i][4];
         let stufe;
-        if (markiert) {
+        if (vorschau) {
+          stufe = 0;
+        } else if (markiert) {
           stufe = -1;
         } else if (verbindung) {
           if (familie || !verbindung.knoten.has(i)) continue;
@@ -680,20 +698,20 @@ body.netz-vollbild-offen { overflow: hidden; }
         kandidaten.push([stufe, -nachbarn[i].length, i, x, y]);
       }
       kandidaten.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]);
-      const zeitUebersicht = zeitAktiv && !detail && !verbindung && zustand.zoom < 1.5;
+      const zeitUebersicht = !vorschau && zeitAktiv && !detail && !verbindung && zustand.zoom < 1.5;
       const grenze = zeitUebersicht ? (breite < 600 ? 6 : 16) : 600;
       for (const [stufe, , i, x, y] of kandidaten.slice(0, grenze)) {
         const familie = knoten[i][4], sel = i === zustand.auswahl;
         const markiert = gemerkt.has(i);
         // Familien stehen immer mit den Familiennamen da, die vollen Namen tragen die Partner selbst
-        const voll = markiert || verbindung || sel || (!familie && (detail ? stufe < 2 : f >= VOLLE_NAMEN));
+        const voll = vorschau || markiert || verbindung || sel || (!familie && (detail ? stufe < 2 : f >= VOLLE_NAMEN));
         const text = kuerzen(voll || !kurz[i] ? knoten[i][1] : kurz[i], 40);
         const schrift = (sel || markiert ? '600 13px ' : familie ? '500 11px ' : '11px ') + schriftart;
         const farbe = zeitAktiv && lebt(i) ? palette.zeit : markiert ? palette.merkfarbe : familie || sel || verbindung ? palette.schrift : palette.neutral;
         const klickZiel = {art: 'person', person: i};
         const abstand = markiert ? 19 : verbindung ? 16 : 11;
         const passt = etikett(text, x, familie ? y + 13 : y - abstand, schrift, farbe, 1, klickZiel, false);
-        if ((markiert || verbindung) && !passt) etikett(text, x, y + abstand, schrift, farbe, 1, klickZiel, false);
+        if ((vorschau || markiert || verbindung) && !passt) etikett(text, x, y + abstand, schrift, farbe, 1, klickZiel, false);
       }
     }
     function stufeZeigen() {
@@ -728,9 +746,18 @@ body.netz-vollbild-offen { overflow: hidden; }
       ctx.clearRect(0, 0, breite, hoehe);
       const detail = zustand.ansicht.art === 'person';
       const hervor = zustand.hervor;
-      const verbindung = zustand.verbindung;
+      const verbindung = vorschau ? null : zustand.verbindung;
+      puls.hidden = !verbindung;
       let knotenfolge = verbindung ? [...zustand.sichtbar.filter(i => !verbindung.knoten.has(i)), ...verbindung.knoten] : zustand.sichtbar;
-      if (zeitAktiv) {
+      if (vorschau) {
+        // Treffer zuletzt zeichnen, damit sie auch in dichten Gruppen sichtbar bleiben.
+        const treffer = knotenfolge.filter(i => vorschau.has(i));
+        knotenfolge = [...knotenfolge.filter(i => !vorschau.has(i)), ...treffer];
+        const sichtbar = treffer.filter(punktImBild).length;
+        const info = 'Vorschläge im Bild · ' + sichtbar + ' von ' + vorschau.size;
+        if (suchinfo.textContent !== info) suchinfo.textContent = info;
+        suchinfo.hidden = false;
+      } else if (zeitAktiv) {
         const aktiv = knotenfolge.filter(lebt);
         const info = format(aktiv.length) + ' von ' + format(knotenfolge.filter(i => !knoten[i][4]).length) +
           ' Personenknoten im Jahr ' + zeitjahr;
@@ -749,7 +776,7 @@ body.netz-vollbild-offen { overflow: hidden; }
           }
           ctx.setLineDash(gestrichelt ? [4, 3] : []);
           ctx.strokeStyle = palette.neutral;
-          ctx.globalAlpha = verbindung ? 0.14 : stark ? (detail ? 0.62 : hervor ? 0.5 : 0.28) : 0.1;
+          ctx.globalAlpha = vorschau || verbindung ? 0.14 : stark ? (detail ? 0.62 : hervor ? 0.5 : 0.28) : 0.1;
           ctx.lineWidth = detail ? 1.15 : hervor && stark ? 1 : 0.75;
           ctx.stroke();
         }
@@ -771,24 +798,33 @@ body.netz-vollbild-offen { overflow: hidden; }
         const familie = knoten[i][4], sel = i === zustand.auswahl;
         const gross = detail || hervor;
         const amPfad = verbindung?.knoten.has(i);
-        const aktuell = zeitAktiv && lebt(i);
-        const r = amPfad ? (verbindung.enden.has(i) ? 8 : 5) : sel ? 7 : aktuell ? 4 : gross ? (familie ? 5 : 3.8)
+        const aktuell = !vorschau && zeitAktiv && lebt(i);
+        const r = vorschau?.has(i) ? 5 : amPfad ? (verbindung.enden.has(i) ? 8 : 5) : sel ? 7 : aktuell ? 4 : gross ? (familie ? 5 : 3.8)
           : Math.min(familie ? 4.8 : 3.3, (familie ? 2 : 1.15) * Math.sqrt(Math.max(1, massstab())));
         ctx.fillStyle = knotenFarbe(i);
-        ctx.globalAlpha = zeitAktiv ? (aktuell || sel || amPfad ? 1 : 0.26) : verbindung ? (amPfad ? 1 : 0.35) : hervor && !hervor.has(i) ? 0.15 : knoten[i][6] || detail || hervor ? 1 : 0.66;
+        if (vorschau) ctx.globalAlpha = vorschau.has(i) ? 1 : 0.35;
+        else ctx.globalAlpha = zeitAktiv ? (aktuell || sel || amPfad ? 1 : 0.26) : verbindung ? (amPfad ? 1 : 0.35) : hervor && !hervor.has(i) ? 0.15 : knoten[i][6] || detail || hervor ? 1 : 0.66;
         ctx.beginPath();
         if (familie) { ctx.moveTo(x, y - r); ctx.lineTo(x + r, y); ctx.lineTo(x, y + r); ctx.lineTo(x - r, y); ctx.closePath(); }
         else ctx.arc(x, y, r, 0, Math.PI * 2);
         if (aus(i)) {   // auswärtig: hohl mit gestricheltem Rand
           ctx.fillStyle = palette.hintergrund; ctx.fill();
           ctx.setLineDash([2, 2]); ctx.lineWidth = 1.2; ctx.strokeStyle = knotenFarbe(i); ctx.stroke(); ctx.setLineDash([]);
-        } else ctx.fill();
+        } else {
+          ctx.fill();
+          if (vorschau?.has(i)) {
+            ctx.strokeStyle = palette.hintergrund;
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        }
       }
       ctx.globalAlpha = 1;
       ctx.strokeStyle = palette.merkfarbe;
       ctx.lineWidth = 2.5;
       ctx.beginPath();
       for (const i of gemerkt) {
+        if (vorschau && !vorschau.has(i)) continue;
         const punkt = punkte.get(i);
         if (!punkt) continue;
         const [x, y] = punkt;
@@ -799,7 +835,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = 4;
       belegt = [];
       zustand.etiketten = [];
-      if (!zeitAktiv && !detail && !verbindung && !zustand.merklisteImBlick) gruppenEtiketten(schriftart);
+      if (!vorschau && !zeitAktiv && !detail && !verbindung && !zustand.merklisteImBlick) gruppenEtiketten(schriftart);
       knotenEtiketten(punkte, schriftart);
       stufeZeigen();
     }
@@ -878,6 +914,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       belege.zeigen(id, name, daten.lebensdaten?.[id]?.[0]);
     }
     function anwenden(v) {
+      vorschauBeenden();
       personAnzeigen(v);
       hervorhebungBeenden();
       zustand.merklisteImBlick = false;
@@ -930,6 +967,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     }
     function gehe(v, push = true) {
       if (ansichtText(v) === ansichtText(zustand.ansicht) && bereit && !zustand.verbindung && !zustand.merklisteImBlick) {
+        vorschauBeenden();
         personAnzeigen(v);
         return;
       }
@@ -957,11 +995,25 @@ body.netz-vollbild-offen { overflow: hidden; }
     const personen = alle.filter(i => !knoten[i][4]);
     function personensuche(input, kandidaten, beiEingabe) {
       const treffer = (s) => s ? kandidaten.filter(i => suchtext[i].includes(s) || alteSuchtexte[i].includes(s)) : [];
+      function vorschlaegeZeigen() {
+        const passend = treffer(klein(input.value.trim()));
+        // Die begrenzte Liste zuerst mit Treffern im sichtbaren Ausschnitt füllen.
+        // Die eindeutige Auswahl beim Absenden prüft weiterhin alle Kandidaten.
+        if (passend.length > 30) {
+          const sichtbar = new Set(zustand.sichtbar.filter(punktImBild));
+          passend.sort((a, b) => Number(sichtbar.has(b)) - Number(sichtbar.has(a)));
+        }
+        const liste = passend.slice(0, 30);
+        input.list.replaceChildren(...liste.map(i => option(vorschlaege[i], '')));
+        if (!liste.length) return vorschauBeenden();
+        vorschau = new Set(liste);
+        zeichnen();
+      }
       input.addEventListener('input', () => {
         beiEingabe();
-        input.list.replaceChildren(...treffer(klein(input.value.trim())).slice(0, 30)
-          .map(i => option(vorschlaege[i], '')));
+        vorschlaegeZeigen();
       });
+      input.addEventListener('focus', vorschlaegeZeigen);
       return () => {
         const s = klein(input.value.trim());
         const passend = treffer(s);
@@ -1056,6 +1108,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         return;
       }
       fehler.hidden = true;
+      vorschauBeenden();
       eingabe.value = vorschlaege[id];
       if (gemerkt.has(id)) {
         merkstatus.textContent = knoten[id][1] + ' steht bereits auf der Merkliste.';
@@ -1284,6 +1337,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         return;
       }
       const [von, bis] = treffer.map(({id}) => id);
+      vorschauBeenden();
       endpunkte.forEach(({input}, i) => { input.value = vorschlaege[treffer[i].id]; });
       if (von === bis) {
         verbindungStatus.textContent = 'Bitte zwei verschiedene Personen auswählen.';

@@ -116,6 +116,12 @@
 #netz .n-pfad { gap: 10px; }
 #netz .n-pfad ol { flex: 1; }
 #netz .n-bild { min-width: 0; }
+#netz .n-suchinfo {
+  position: absolute; z-index: 1; bottom: 8px; left: 8px; pointer-events: none;
+  padding: 5px 10px; background: var(--color-panel); color: var(--color-fg);
+  border: 1px solid var(--color-border-line); border-radius: 8px; font-size: 13px;
+}
+#netz .n-bild:has(.n-suchinfo:not([hidden])) .n-belege { display: none; }
 #netz .n-belege:not([hidden]) {
   position: absolute; z-index: 1; bottom: 10px; right: 10px; width: min(350px, 42%);
   max-height: calc(100% - 70px); display: flex; flex-direction: column;
