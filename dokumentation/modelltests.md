@@ -7,6 +7,7 @@ Der [Testbericht zu GPT-6.2 Sol mit mittlerem Denkaufwand](../modelltest/auswert
 ## Stand (Dezember 2026)
 
 - Claude-Blindtest der Kurzform in zwei Varianten (Codex-Kacheln gegen Originalauflösung, `--nativ`): `modelltest/ANLEITUNG_CLAUDE_KURZ.md`. Je Variante eine frische Sitzung, Auswertung erst danach.
+- Ergebnis 18.12.2026 ([Bericht](../modelltest/auswertung_claude-opus-5.5-mittel.md)): Claude Opus 5.5 mittel 95,7 % (std) bzw. 95,0 % (nativ), GPT-6.2 Sol 94,2 %. Volle Auflösung ohne gesicherten Qualitätsgewinn, aber weniger unmarkierte Fehler (11 statt 17) bei rund dreifachen Bildtokens. Standardkacheln bleiben Vorgabe.
 
 - Test lokaler Modelle (Open WebUI, „Inkling 2 Mini“) für Kurrent-Rohlesung läuft separat; Referenz: 30 geprüfte Zeilen aus KB028.
 
