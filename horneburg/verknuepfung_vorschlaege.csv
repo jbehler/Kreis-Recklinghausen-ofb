@@ -88,9 +88,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-029-04:M;80;Ehefrau von Adolphus Schulte
 ;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-010-01:K;60;"Taufe 1785, Geburtsjahr lt. Alter ≈1785; alle Vornamen / Rufname gleich"
 ;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-007-08:K;45;Taufe 1782, Geburtsjahr lt. Alter ≈1785
-;Tod->Person;HOR_KB006_3-006-10;H:HOR_KB004-013-08:F;80;"Ehefrau von Johann Müller; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;HOR_KB006_3-006-10;T:HOR_KB002_1-048-06:K;65;"Taufe 1773, Geburtsjahr lt. Alter ≈1773; alle Vornamen / Rufname gleich; Vornamen exakt gleich; andere Kandidaten haben bereits einen Sterbeeintrag"
-;Tod->Person;HOR_KB006_3-006-10;H:HOR_KB004-010-05:F;50;"Ehefrau von Johann Joseph Werner Möller; Geburtsname abweichend (Fleitmann / Sterman); andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-043-05:V;80;Ehemann von Maria Elisabeth Havermann
 ;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-017-09:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
 ;Tod->Person;HOR_KB006_3-025-05;H:HOR_KB006_2-004-02:F;80;Ehefrau von Theodor Spörckel
@@ -214,7 +211,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB006_3-011-02;T:HOR_KB003-023-04:K;45;"Taufe 1800, Geburtsjahr lt. Alter ≈1800; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB006_3-014-04;T:HOR_KB002_1-052-04:K;45;Taufe 1776, Geburtsjahr lt. Alter ≈1777
 ;Tod->Person;HOR_KB006_3-018-05;T:HOR_KB003-006-12:K;45;Taufe 1780, Geburtsjahr lt. Alter ≈1781
-;Tod->Person;HOR_KB006_3-019-07;T:HOR_KB002_1-043-04:K;45;Taufe 1767, Geburtsjahr lt. Alter ≈1768
 ;Tod->Person;HOR_KB006_3-022-01;T:HOR_KB003-012-05:K;45;Taufe 1787, Geburtsjahr lt. Alter ≈1787
 ;Tod->Person;HOR_KB006_3-025-08;T:HOR_KB002_1-046-06:K;45;Taufe 1771, Geburtsjahr lt. Alter ≈1770
 ;Tod->Person;HOR_KB006_3-026-09;T:HOR_KB003-042-06:K;45;Taufe 1819, Geburtsjahr lt. Alter ≈1819
@@ -465,7 +461,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB002_2-022-04:F;HOR_KB002_1-023-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB002_2-022-06:B;HOR_KB002_1-024-02;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-022-07:B;HOR_KB002_1-018-12;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;HOR_KB002_2-022-08:B;HOR_KB002_1-018-06;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-023-02:B;HOR_KB002_1-011-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB002_2-023-04:F;HOR_KB002_1-023-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB002_2-023-07:B;HOR_KB002_1-021-06;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
