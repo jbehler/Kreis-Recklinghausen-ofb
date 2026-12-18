@@ -119,6 +119,18 @@ class Bestandstest(unittest.TestCase):
             ausschnitte(p, ordner, layout)
             self.assertEqual(len(list(ordner.glob("*.jpg"))), n)
 
+    def test_nativ(self):
+        p = self.basis / "gross.jpg"
+        Image.new("RGB", (3000, 2400)).save(p)
+        for nativ, breite in [(False, 900), (True, 1560)]:
+            ordner = self.basis / f"n{nativ}"
+            ausschnitte(p, ordner, False, nativ=nativ)
+            with Image.open(ordner / "L1.jpg") as im:
+                self.assertEqual(im.width, breite)
+        ausschnitte(p, self.basis / "d", False, [0.1, 0.1, 0.2, 0.15], nativ=True)
+        with Image.open(self.basis / "d" / "detail.jpg") as im:
+            self.assertEqual(im.width, 1450)
+
 
 if __name__ == "__main__":
     unittest.main()
