@@ -48,14 +48,22 @@ Bei den sechs Bildern mit unterschiedlicher Auflösung:
 
 Laut eigenem Protokoll brauchten std 433 s und nativ 467 s für zehn Bilder, GPT 405 s. Beide Claude-Sitzungen brauchten je eine Zusatzansicht. Die nativ-Sitzung hält ihre Zeitangaben selbst für zu niedrig. Die Zeiten taugen nur als grobe Größenordnung.
 
-Die Bildtokens sind gerechnet, nicht gemessen. Je Tabellenbild sind es bei nativ etwa 10.600–13.700 statt 3.400–3.500, also rund das Dreifache. Der tatsächliche Verbrauch der Sitzungen ist unbekannt.
+Die Bildtokens sind gerechnet: Je Tabellenbild sind es bei nativ etwa 10.600–13.700 statt 3.400–3.500, also rund das Dreifache. Den Gesamtverbrauch der beiden Lesesitzungen meldet die Sitzungsverwaltung:
+
+| | std | nativ |
+|---|---:|---:|
+| Ausgabetokens | 50.970 | 54.170 |
+| Cache-Lesetokens | 6,51 Mio. | 8,32 Mio. |
+| Kosten zu API-Preisen | 3,33 USD | 4,12 USD |
+
+Je Sitzung zählen dazu auch Einlesen der Anleitung, Prüfungen und Commits. Die ganze Sitzung kostet bei nativ also rund 24 % mehr, nicht das Dreifache. Die Bilder bleiben im Gesprächsverlauf und werden bei jedem weiteren Schritt aus dem Cache erneut gelesen. Deshalb steigen die Cache-Lesetokens. Bei einem Abonnement gilt statt des Preises das Nutzungslimit. Die Werte zeigen nur das Verhältnis.
 
 ## Einordnung
 
 - Claude Opus 5.5 liest die Kurzform mindestens so gut wie GPT-6.2 Sol. Bei den frühen Handschriften ist der Abstand am deutlichsten. Bei zehn Bildern sind Unterschiede von ein bis zwei Prozentpunkten aber unsicher.
 - Ein Teil der Referenz stammt aus früheren Claude-Sitzungen, die Jörg geprüft hat. Ein kleiner Heimvorteil ist möglich.
 - Bei HOR_KB003_049 korrigierte std nach der Formatprüfung einen eigenen Tippfehler beim Geschlecht. Laut Protokoll war das kein Prüfhinweis.
-- Empfehlung: Für die Erfassung mit Claude die Standardkacheln behalten. Die volle Auflösung kostet etwa dreimal so viele Bildtokens und bringt keinen gesicherten Gewinn. Für unsichere Stellen ist `--detail` der günstigere Weg.
+- Empfehlung: Für die Erfassung mit Claude die Standardkacheln behalten. Die volle Auflösung kostet etwa dreimal so viele Bildtokens, in der ganzen Sitzung rund ein Viertel mehr, und bringt keinen gesicherten Gewinn. Für unsichere Stellen ist `--detail` der günstigere Weg.
 
 Erneut auswerten:
 
