@@ -32,6 +32,8 @@ def main():
     parser.add_argument("--bild", type=int, help="Einzelbild, auch für den Blindtest")
     parser.add_argument("--blind", action="store_true", help="Ohne Bestandszugriff oder Übernahme")
     parser.add_argument("--layout", choices=["text", "tabelle"])
+    parser.add_argument("--nativ", action="store_true",
+                        help="Ausschnitte in Originalauflösung unter tiles/erfassung_nativ/ (nur Blindtest)")
     parser.add_argument("--kontrolle", action="store_true", help="Bei --pruefen nur markierte Zeilen als Detailbilder vorbereiten")
     parser.add_argument("--luecke", help="Belegte Lücke trotz Nummernprüfung übernehmen, mit Quellenhinweis")
     gruppe = parser.add_mutually_exclusive_group()
@@ -47,10 +49,13 @@ def main():
         parser.error("--bild erforderlich")
     if args.speichern and (args.blind or args.ort == "horneburg"):
         parser.error("Keine Übernahme bei Blindtests oder im direkt gepflegten Horneburger Bestand")
+    if args.nativ and not args.blind:
+        parser.error("--nativ nur mit --blind")
     if args.kontrolle and not args.pruefen:
         parser.error("--kontrolle benötigt --pruefen")
     if args.luecke is not None and (not args.speichern or not args.luecke.strip() or "|" in args.luecke or "\n" in args.luecke):
         parser.error("--luecke benötigt --speichern und einen einzeiligen Quellenhinweis ohne |")
+    kacheln = ROOT / "tiles" / ("erfassung_nativ" if args.nativ else "erfassung")
     ort = ROOT / args.ort
     buch = ORTE[args.ort] + "_" + sig
     scans = ort / "scans" / sig
@@ -101,7 +106,7 @@ def main():
             quelle = original(scans, index[args.bild], ROOT / "modelltest" / "bilder" / (test+".jpg") if args.blind else None)
             for r in gelesen.eintraege + gelesen.sonstiges:
                 if r["ID"] and r["Ausschnitt"] and any(h.startswith(r["ID"]+" ") for h in gelesen.hinweise):
-                    ziel = ROOT / "tiles" / "erfassung" / test / r["ID"]
+                    ziel = kacheln / test / r["ID"]
                     ausschnitte(quelle, ziel, False, list(map(float, r["Ausschnitt"].split())), originalgroesse=True)
                     print(ziel / "detail.jpg")
         if args.speichern:
@@ -126,8 +131,8 @@ def main():
     for bild in paket:
         test = f"{buch}_{bild:03d}"
         quelle = original(scans, index[bild], ROOT / "modelltest" / "bilder" / (test+".jpg") if args.blind else None)
-        ziel = ROOT / "tiles" / "erfassung" / test
-        ausschnitte(quelle, ziel, text, args.detail)
+        ziel = kacheln / test
+        ausschnitte(quelle, ziel, text, args.detail, nativ=args.nativ)
         print(ziel, index[bild]["Matricula_Link"])
     if not args.detail:
         auftrag(buch, paket[0], art, text, args.blind)
