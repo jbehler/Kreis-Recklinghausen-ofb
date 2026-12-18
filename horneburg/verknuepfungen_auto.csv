@@ -1094,6 +1094,7 @@
 ;Taufe->Heirat;HOR_KB003-044-07;HOR_KB004-018-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-044-08;HOR_KB004-018-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-044-09;HOR_KB004-020-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB003-044-10;HOR_KB004-019-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-045-01;HOR_KB004-015-12;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-045-02;HOR_KB004-015-12;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-045-04;HOR_KB004-020-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1120,6 +1121,7 @@
 ;Taufe->Heirat;HOR_KB003-048-05;HOR_KB004-022-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-048-06;HOR_KB004-022-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-048-07;HOR_KB004-017-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB003-048-08;HOR_KB004-019-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-049-01;HOR_KB004-017-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-049-02;HOR_KB004-016-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-049-03;HOR_KB004-022-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1145,6 +1147,7 @@
 ;Taufe->Heirat;HOR_KB003-052-03;HOR_KB004-020-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-052-04;HOR_KB004-020-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-052-05;HOR_KB004-023-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB003-052-06;HOR_KB004-019-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-052-07;HOR_KB004-023-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-052-09;HOR_KB004-021-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-053-01;HOR_KB004-022-07;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1172,6 +1175,7 @@
 ;Taufe->Heirat;HOR_KB003-057-03;HOR_KB004-023-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-057-07;HOR_KB004-021-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-057-09;HOR_KB004-024-10;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB003-057-10;HOR_KB004-019-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-057-11;HOR_KB004-023-06;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-058-03;HOR_KB004-022-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB003-058-04;HOR_KB004-022-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -2587,7 +2591,7 @@
 ;Tod->Person;HOR_KB006_3-019-02;T:HOR_KB003-048-07:M;Ehefrau von Henrich Schulte
 ;Tod->Person;HOR_KB006_3-019-05;H:HOR_KB006_2-007-03:F;Ehefrau von Johannes Joseph Buerbaum
 ;Tod->Person;HOR_KB006_3-019-10;T:HOR_KB003-048-03:V;Ehemann von Wilhelmina Fleitmann
-;Tod->Person;HOR_KB006_3-020-02;T:HOR_KB003-044-10:M;Ehefrau von Wilhelm Möller
+;Tod->Person;HOR_KB006_3-020-02;T:HOR_KB003-041-08:M;Ehefrau von Johann Wilhelm Bernard Möller
 ;Tod->Person;HOR_KB006_3-020-04;H:HOR_KB004-023-08:F;Ehefrau von Johann Henrich Bäcker
 ;Tod->Person;HOR_KB006_3-020-08;T:HOR_KB003-056-01:M;Ehefrau von Adolph Peveling
 ;Tod->Person;HOR_KB006_3-021-01;T:HOR_KB006_1-017-02:M;"Ehefrau von Johann Adolph Schwalvenberg; andere Kandidaten haben bereits einen Sterbeeintrag"
@@ -2600,7 +2604,7 @@
 ;Tod->Person;HOR_KB006_3-024-02;T:HOR_KB003-043-05:M;Ehefrau von Henrich Wegmann
 ;Tod->Person;HOR_KB006_3-024-04;T:HOR_KB006_1-003-06:M;Ehefrau von Johann Bernard Hustert
 ;Tod->Person;HOR_KB006_3-026-03;T:HOR_KB006_1-010-07:M;Ehefrau von Carl Ferdinand Müschenborn
-;Tod->Person;HOR_KB006_3-026-07;T:HOR_KB006_1-008-02:M;Ehefrau von Franz Bergforth
+;Tod->Person;HOR_KB006_3-026-07;T:HOR_KB003-057-04:M;Ehefrau von Franz Bergfort
 ;Tod->Person;HOR_KB006_3-026-08;T:HOR_KB003-047-10:V;Ehemann von Agnes Dortland
 ;Tod->Person;HOR_KB006_3-027-04;T:HOR_KB006_1-012-10:M;Ehefrau von Joseph Benke
 ;Tod->Person;HOR_KB006_3-028-01;T:HOR_KB003-047-06:M;Ehefrau von Georg Rombeck
