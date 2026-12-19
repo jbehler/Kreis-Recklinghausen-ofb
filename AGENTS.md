@@ -19,7 +19,7 @@ Lies diese Datei vollständig, bevor du etwas änderst.
 ## IDs (seit Dezember 2026 mit Ortskürzel)
 - Kirchenbuch-Einträge: `<ORT>_<Signatur>-<Bild dreistellig>-<Nr. zweistellig>`, Ortskürzel `HOR_` Horneburg, `DAT_` Datteln, `WAL_` Waltrop, `AHS_` Ahsen (z. B. `HOR_KB007-046-03`, `DAT_KB024-071-05`, `WAL_KB022_1-062-11`). Die Spalte `Signatur` und die Ordner `scans/<Signatur>/` bleiben ohne Kürzel (Matricula-Signatur, daraus entstehen die Links).
 - Auswärtige Einträge (nur als Verbindung im Horneburger Familiennetz, `horneburg/auswaertige_eintraege.csv`): `EIK_` Eickel St. Marien (Erzbistum Paderborn) mit der Matricula-Signatur, z. B. `EIK_KB010-01-T-319-483` (Bild dreistellig, dann Nr.).
-- Einwohnerbuch Amt Waltrop 1939 (DigiBib CompGen): `ADB1939_<Bild dreistellig>-<Nr. zweistellig>`, Nr. = laufende Person auf dem Bild (`horneburg/einwohnerbuch_1939.csv`).
+- Einwohnerbuch Amt Waltrop 1939 (DigiBib CompGen): `ADB1939_<Bild dreistellig>-<Nr. zweistellig>`, Nr. = laufende Person auf dem Bild (Straßenverzeichnis Bilder 110–111 `horneburg/einwohnerbuch_1939.csv`, Einwohnerverzeichnis Bilder 71–74 `horneburg/einwohnerbuch_1939_einwohner.csv`).
 - Standesamt: `STA_H_<Jahr>-<Nr>`, `STA_S_<Jahr>-<Nr>` ohne Ortskürzel (Register Standesamt Waltrop, gilt für alle Orte des Amts).
 - Zuordnung alte → neue IDs: `id_umstellung_2026-12.csv`.
 - `horneburg/taufen.csv` wird direkt gepflegt; `erfassung2csv.py` nicht mehr ohne Not ausführen (überschreibt Lesungskorrekturen, deshalb nur mit `--erzwingen`).
