@@ -24,5 +24,6 @@ Ausgenommen sind Inhalte Dritter:
 - **Landesarchiv NRW Abteilung Ostwestfalen-Lippe** (LAV NRW OWL), P 9/13, Standesamt Waltrop: Digitalisate CC BY-SA, Erschließungsinformationen CC0. Bei jeder Verwendung die Archivsignatur nennen, im Internet zusätzlich den beständigen Verweis aus dem Findmittel.
 - **Deutsches Zeitungsportal** – Powered by Deutsche Digitale Bibliothek; Rechte je Ausgabe beim Datenpartner.
 - **Einwohnerbuch für den Amtsbezirk Waltrop 1939** (Verlag F. Sauer, Recklinghausen), Digitalisat in der DigiBib des Vereins für Computergenealogie (CompGen), PID 88080226X_1939: laut METS Public Domain Mark. Im Repository nur die Abschrift (`horneburg/einwohnerbuch_1939.csv`) und Links, keine Bilder.
+- **GeoBasis NRW** (opengeodata.nrw.de, wms.nrw.de): Gebäudereferenzen (heutige Adressen mit Koordinaten) und historische Karten (Uraufnahme, Neuaufnahme, TK25 1936–1945, DGK5), Datenlizenz Deutschland – Zero – Version 2.0 (dl-de/zero-2-0). Im Repository nur der Horneburger Auszug `horneburg/adressen_heute.csv`, Karten nur als Dienst-Link.
 
 Scans sind nicht enthalten; die Bildlisten (`scans/*/index.csv`) verweisen auf die Originale.

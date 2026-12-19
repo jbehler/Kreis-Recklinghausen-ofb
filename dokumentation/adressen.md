@@ -6,7 +6,7 @@ Ziel (mit Jörg abgestimmt, Dez. 2026): Übersicht, wer an welcher Adresse gewoh
 - Umfang: Horneburg, Hausnummern und Straßen, dazu Höfe, Bauerschaften und Ortsteile aus den Kirchenbüchern als eigene, gröbere Ebene.
 - Alte Hausnummern (vor 1910, „Horneburg Nr. 40“, KB005 „No. domus“) und Straßenadressen (ab 1910) bleiben vorerst getrennt, keine Konkordanz.
 - Ausgabe: CSV im Repository und eine Seite auf der Website.
-- Karte: historische Karte, Quelle noch offen (Lizenz vor Verwendung prüfen).
+- Karte: historische Karte, Quelle noch offen (Lizenz vor Verwendung prüfen), Vorschlag siehe Kartenbasis.
 
 ## Quellen mit Adressen
 | Quelle | Zeitraum | Art der Angabe |
@@ -47,6 +47,23 @@ Ergebnis `horneburg/einwohnerbuch_1939_vorschlaege.csv`, eine Zeile je Person vo
 - Einschätzung `eindeutig`: genau ein Kandidat, voller Vorname, gleiche Adresse, Kandidat passt zu keiner anderen Person von 1939. `vorschlag`: ein Kandidat ohne diese Belege. `mehrdeutig`: mehrere Kandidaten (meist Vater und Sohn gleichen Namens oder nicht zusammengeführte Väter-Einträge im OFB).
 - Hinweise in `Grund`: Haustochter oder Student über 40 bzw. verheiratet, Witwe ohne Ehe im OFB, Invalide/Witwe unter 50.
 - Stand 19.12.2026: 324 Personen 1939, 121 mit Kandidaten, davon 8 eindeutig, 47 Vorschlag, 66 mehrdeutig (247 Zeilen).
+
+## Kartenbasis (Vorschlag 19.12.2026, noch nicht von Jörg entschieden)
+GeoBasis NRW stellt historische Karten und die heutigen Adressen frei bereit (Datenlizenz Deutschland – Zero 2.0, laut GetCapabilities der Dienste und opengeodata.nrw.de, verträglich mit CC0):
+| Karte | Dienst (WMS, `https://www.wms.nrw.de/geobasis/…`) | Stand | Nutzen |
+|---|---|---|---|
+| Preußische Uraufnahme 1:25 000 | `wms_nw_uraufnahme`, Ebene `nw_uraufnahme_rw` | 1836–1850 | Zeit der Kirchenbuch-Hausnummern |
+| Neuaufnahme 1:25 000 | `wms_nw_neuaufnahme`, Ebene `nw_neuaufnahme` | 1891–1912 | Zeit der Standesamts-Hausnummern |
+| TK25 1936–1945 | `wms_nw_tk25_1936-1945`, Ebene `nw_tk25_1936-1945` | 1936–1945 | Zeit des Einwohnerbuchs 1939 |
+| DGK5 1:5 000 | `wms_nw_dgk5`, Ebene `nw_dgk5_grundriss` | bis 2016 | Hausgrundrisse, Bezug zu heute |
+- Heutige Adressen mit Koordinaten: `horneburg/gebref_horneburg.py` liest die Gebäudereferenzen NRW (`opengeodata.nrw.de/produkte/geobasis/lk/akt/gebref_txt/`, gesamt NRW 90 MB, nicht eingecheckt) und schreibt `horneburg/adressen_heute.csv` (Datteln im Umkreis 1,2 km um Im Ort, 605 Adressen, Stand 2026-10-01, UTM32 und WGS84). Probe: die Punkte liegen auf der TK25 1936–1945 passgenau auf den Häusern.
+- Maßstab 1:25 000 zeigt Häuser nur grob. Hausgenau wäre das Urkataster (Flurkarten und Mutterrollen, Landesarchiv NRW bzw. Katasteramt Kreis Recklinghausen), Bestand für Horneburg noch nicht geprüft.
+
+## Alte Nummern → Straßen → heutige Straßen (Vorschlag, offen)
+- Die Quellen wechseln um 1910 von „Horneburg Nr. …“ zu Straße und Hausnummer (`adressen.csv`: Hausnummern bis 1909, Straßen ab 1910). Die alten Nummern laufen durch den ganzen Ort (z. B. Nr. 4/6/8 → Hauptstraße, Nr. 9–15 → Kreuzstraße).
+- Weg 1 (Daten): dieselbe Person bzw. Familie vor 1910 mit Nummer und danach mit Straße. Probe 19.12.2026: Familiennamen an Nr. 1895–1909 gegen Straßenadressen 1910–1924 ergeben für etwa 35 alte Nummern einen Kandidaten, mehrere eindeutig wirkend (Nr. 10/11 Bergforth gt. Küper → Kreuzstraße 3, Nr. 53 Fischer → Am breiten Teich 58, Nr. 65 Brüning → Am breiten Teich 55, Nr. 57 Brinkmöller → Hagemer Straße 14, Nr. 33 Gellenbeck → Schulstraße 5). Umzüge und Familien mit mehreren Häusern machen daraus nur Vorschläge J/N.
+- Weg 2 (Quellen): amtliche Umnummerierungsliste um 1910 (Amt Waltrop), Urkataster/Mutterrolle mit Hausnummern, Adressbücher vor und nach 1910. Ob es sie gibt, ist offen.
+- Heutige Namen: nach der Eingemeindung nach Datteln (1975) wurden Straßen umbenannt (z. B. heute Horneburger Straße, Schloßstraße, Magdalenenstraße, Im Ort, Alte Freiheit). Welche alte Straße welcher heutigen entspricht und ob die Hausnummern mitgenommen wurden, braucht eine Quelle (Ratsbeschluss bzw. Umbenennungsliste der Stadt Datteln, Adressbuch nach 1975). Lage-Vergleich TK25 1936–1945 mit `adressen_heute.csv` hilft nur bei der Straße, nicht bei der Nummer.
 
 ## Offen
 - Abweichungen aus `einwohnerbuch_1939_abgleich.csv` mit dem OFB (Kirchenbuch, Standesamt) prüfen, welche Namensform stimmt, für die Verknüpfung, nicht für die Abschrift.
