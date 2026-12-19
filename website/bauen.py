@@ -897,6 +897,15 @@ def personenbelege(ziel, lebensdaten):
 
     personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
     familien = {f["FID"]: f for f in lies(HOR / "ofb_familien.csv")}
+    # Tauf-IDs bleiben auch bei einer Neunummerierung der Personen stabil.
+    getaufte = {p["Taufe_ID"]: pid for pid, p in personen.items() if p["Taufe_ID"]}
+    akten = defaultdict(list)
+    for zeile in lies(HOR / "entnazifizierung.csv"):
+        pid = getaufte[zeile["Taufe_ID"]]
+        if lebensdaten[pid][0] != zeile["Geburt"]:
+            raise ValueError(f"Geburtsdatum der Entnazifizierungsakte prüfen: {zeile['Taufe_ID']}")
+        akten[pid].append(dict(text=zeile["Text"], signatur=zeile["Signatur"],
+                               bilder=zeile["Bilder"], link=zeile["Link"]))
     pakete = defaultdict(dict)
     zeitraeume = {}
     for pid, p in personen.items():
@@ -925,6 +934,10 @@ def personenbelege(ziel, lebensdaten):
         ids = sorted(set(eigene) | weitere.keys() | refs)
         pakete[pid[:-2]][pid] = dict(eigene=eigene, weitere=weitere, texte=texte[pid],
                                        quellen={i: quellen[i] for i in ids})
+        if pid in akten:
+            pakete[pid[:-2]][pid]["akten"] = akten[pid]
+        if p["WikiTree_ID"]:
+            pakete[pid[:-2]][pid]["wikitree"] = p["WikiTree_ID"].split(", ")
     ordner = ziel / "personen"
     ordner.mkdir(exist_ok=True)
     for gruppe, paket in pakete.items():
