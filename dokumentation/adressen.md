@@ -46,7 +46,9 @@ Ergebnis `horneburg/einwohnerbuch_1939_vorschlaege.csv`, eine Zeile je Person vo
 - Adressbeleg 1900–1938 aus `adressen.csv`: die Person selbst, ihre Familie (Eltern, Geschwister, Ehepartner, Kinder) oder eine Todesanzeige unter ihrem Namen, wenn sie dabei mindestens 18 war. Der Name des Anzeigenden unterscheidet Vater und Sohn gleichen Namens nicht.
 - Einschätzung `eindeutig`: genau ein Kandidat, voller Vorname, gleiche Adresse, Kandidat passt zu keiner anderen Person von 1939. `vorschlag`: ein Kandidat ohne diese Belege. `mehrdeutig`: mehrere Kandidaten (meist Vater und Sohn gleichen Namens oder nicht zusammengeführte Väter-Einträge im OFB).
 - Hinweise in `Grund`: Haustochter oder Student über 40 bzw. verheiratet, Witwe ohne Ehe im OFB, Invalide/Witwe unter 50.
-- Stand 19.12.2026: 324 Personen 1939, 121 mit Kandidaten, davon 8 eindeutig, 47 Vorschlag, 66 mehrdeutig (247 Zeilen).
+- Verheiratete Frauen, die nur über den Geburtsnamen passen und deren Ehemann im OFB anders heißt, bekommen einen Abzug und den Hinweis „1939 wäre der Ehename zu erwarten“.
+- Stand 19.12.2026: 324 Personen 1939, 121 mit Kandidaten, davon 7 eindeutig, 48 Vorschlag, 66 mehrdeutig (247 Zeilen).
+- Entscheidungsseite (STANDARD.md): `horneburg/einwohnerbuch_1939_paket.py <paket> <zielordner>` baut die Seite (Kennung `einwohnerbuch1939`, je Person ein Fall, je Kandidat ein Feld = PID, Knöpfe Ja/Nein/Anders/Später). Paket 1 = Einwohnerverzeichnis Bild 71 Nr. 1–31 (Auverkamp bis Bergforth). Ausschnitte sind Public Domain, verlinkte Belege Matricula/LAV nur als Link.
 
 ## Kartenbasis (Vorschlag 19.12.2026, noch nicht von Jörg entschieden)
 GeoBasis NRW stellt historische Karten und die heutigen Adressen frei bereit (Datenlizenz Deutschland – Zero 2.0, laut GetCapabilities der Dienste und opengeodata.nrw.de, verträglich mit CC0):

@@ -252,10 +252,24 @@ def main():
             b = belege(pid, z, geb)
             gleich = sorted({(e[2], e[3], e[6]) for e in b if (e[0], e[1]) in adressen})
             nur_str = sorted({(e[2], e[3], e[4], e[5]) for e in b if e[0] in strassen and (e[0], e[1]) not in adressen})
-            punkte = (40 if nstufe == 2 else 25) + {2: 30, 1: 20, 0.5: 5}[vst] + (40 if gleich else 0) \
+            # verheiratete Frau: 1939 steht sie unter dem Namen des (letzten) Ehemanns
+            andere_ehe = []
+            if z["Geschlecht"] == "w":
+                n1939 = {nn(x) for x in nachnamen}
+                for f in (ofb.get(pid, {}).get("Ehe_Familien") or "").split(","):
+                    m = fam.get(f.strip(), {}).get("Mann", "")
+                    if not m:
+                        continue
+                    mnamen = {nn(x) for x in zs.get(m, {}).get("Suchnamen", "").split(",") if x.strip()}
+                    mnamen |= {nn(fam[f.strip()]["Mann_Name"].split()[-1])} if fam[f.strip()]["Mann_Name"] else set()
+                    if n1939 & mnamen:
+                        andere_ehe = []
+                        break
+                    andere_ehe.append(fam[f.strip()]["Mann_Name"])
+            punkte = -20 * bool(andere_ehe) + (40 if nstufe == 2 else 25) + {2: 30, 1: 20, 0.5: 5}[vst] + (40 if gleich else 0) \
                 + (10 if nur_str and not gleich else 0) + (5 if geb else 0)
             k.append({"pid": pid, "z": z, "geb": geb, "nstufe": nstufe, "vst": vst, "gleich": gleich,
-                      "nur_str": nur_str, "punkte": punkte})
+                      "nur_str": nur_str, "punkte": punkte, "andere_ehe": andere_ehe})
         k.sort(key=lambda c: -c["punkte"])
         for c in k:
             treffer_je_pid[c["pid"]] += 1
@@ -273,7 +287,7 @@ def main():
             z = c["z"]
             if len(k) > 1:
                 einsch = "mehrdeutig"
-            elif c["vst"] == 2 and c["gleich"] and c["nstufe"] == 2 and treffer_je_pid[c["pid"]] == 1:
+            elif c["vst"] == 2 and c["gleich"] and c["nstufe"] == 2 and treffer_je_pid[c["pid"]] == 1 and not c["andere_ehe"]:
                 einsch = "eindeutig"
             else:
                 einsch = "vorschlag"
@@ -293,10 +307,12 @@ def main():
             alter = 1939 - c["geb"] if c["geb"] else None
             if alter and re.search(r"haustochter|student", beruf.lower()) and (alter > 40 or z["Ehepartner"]):
                 gr.append(f"Achtung: 1939 {beruf}, Kandidat aber {alter} Jahre" + (" und verheiratet" if z["Ehepartner"] else ""))
-            if alter and re.search(r"witwe", beruf.lower()) and not z["Ehepartner"]:
+            if alter and re.search(r"witwe", beruf.lower()) and not z["Ehepartner"] and not ofb.get(c["pid"], {}).get("Ehe_Familien"):
                 gr.append("Achtung: 1939 Witwe, im OFB keine Ehe")
             if alter and alter < 50 and re.search(r"invalid|inv\.|rentner|witwe", beruf.lower()):
                 gr.append(f"Hinweis: 1939 {beruf} mit {alter} Jahren")
+            if c["andere_ehe"]:
+                gr.append("Achtung: im OFB verheiratet mit " + " / ".join(c["andere_ehe"]) + ", 1939 wäre der Ehename zu erwarten")
             if treffer_je_pid[c["pid"]] > 1:
                 gr.append(f"Kandidat passt zu {treffer_je_pid[c['pid']]} Einträgen von 1939")
             zeilen.append({

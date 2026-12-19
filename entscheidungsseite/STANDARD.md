@@ -109,5 +109,6 @@ Pflicht: `titel`, `kennung`, `pakete`, je Eintrag `id`, `k`, `felder`, je Feld `
 | Thema | Kennung | Vorschlags-CSV | Ort der Seite | Stand |
 |---|---|---|---|---|
 | P 7 Gegenlesung Horneburg | `p7gegenlesung` | `horneburg/p7_gegenlesung.csv` | privates Claude-Artefakt „P 7 Gegenlesung Horneburg“ (Slug `b265a65e-e660-4699-bf8e-0c9b11a66ad4`) | Paket 1 (Taufen 1779–1781) entschieden und übernommen 14.12.2026 |
+| Einwohnerbuch 1939 → OFB Horneburg | `einwohnerbuch1939` | `horneburg/einwohnerbuch_1939_vorschlaege.csv` (Paket-Skript `horneburg/einwohnerbuch_1939_paket.py`) | privates Claude-Artefakt „Einwohnerbuch 1939 → OFB Horneburg“ (Slug `72770104-e59e-4942-a17f-4da02c84cd5b`) | Paket 1 (Bild 71 Nr. 1–31, 17 Personen, 31 Felder) bereitgestellt 19.12.2026 |
 
 Die Seite von Paket 1 entstand vor diesem Standard (Daten noch mit `bisher`/`p7` statt `werte`); ab Paket 2 wird sie mit `vorlage.html` gebaut, die Speicherschlüssel bleiben gleich.
