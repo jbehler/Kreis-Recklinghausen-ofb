@@ -23,5 +23,6 @@ Ausgenommen sind Inhalte Dritter:
 - **Matricula** (Bistumsarchiv Münster): Bilder CC BY-NC-ND 2.0, deshalb nicht im Repository, nur Links. Daten dürfen nur nach Personenstands- und Datenschutzrecht genutzt werden; Veröffentlichungen sind dem Archiv bzw. Bistum mitzuteilen, bei Online-Veröffentlichungen genügt der Link ([Nutzungsbedingungen](https://data.matricula-online.eu/de/nutzungsbedingungen/)).
 - **Landesarchiv NRW Abteilung Ostwestfalen-Lippe** (LAV NRW OWL), P 9/13, Standesamt Waltrop: Digitalisate CC BY-SA, Erschließungsinformationen CC0. Bei jeder Verwendung die Archivsignatur nennen, im Internet zusätzlich den beständigen Verweis aus dem Findmittel.
 - **Deutsches Zeitungsportal** – Powered by Deutsche Digitale Bibliothek; Rechte je Ausgabe beim Datenpartner.
+- **Einwohnerbuch für den Amtsbezirk Waltrop 1939** (Verlag F. Sauer, Recklinghausen), Digitalisat in der DigiBib des Vereins für Computergenealogie (CompGen), PID 88080226X_1939: laut METS Public Domain Mark. Im Repository nur die Abschrift (`horneburg/einwohnerbuch_1939.csv`) und Links, keine Bilder.
 
 Scans sind nicht enthalten; die Bildlisten (`scans/*/index.csv`) verweisen auf die Originale.

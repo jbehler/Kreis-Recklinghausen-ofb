@@ -19,6 +19,7 @@ Lies diese Datei vollständig, bevor du etwas änderst.
 ## IDs (seit Dezember 2026 mit Ortskürzel)
 - Kirchenbuch-Einträge: `<ORT>_<Signatur>-<Bild dreistellig>-<Nr. zweistellig>`, Ortskürzel `HOR_` Horneburg, `DAT_` Datteln, `WAL_` Waltrop, `AHS_` Ahsen (z. B. `HOR_KB007-046-03`, `DAT_KB024-071-05`, `WAL_KB022_1-062-11`). Die Spalte `Signatur` und die Ordner `scans/<Signatur>/` bleiben ohne Kürzel (Matricula-Signatur, daraus entstehen die Links).
 - Auswärtige Einträge (nur als Verbindung im Horneburger Familiennetz, `horneburg/auswaertige_eintraege.csv`): `EIK_` Eickel St. Marien (Erzbistum Paderborn) mit der Matricula-Signatur, z. B. `EIK_KB010-01-T-319-483` (Bild dreistellig, dann Nr.).
+- Einwohnerbuch Amt Waltrop 1939 (DigiBib CompGen): `ADB1939_<Bild dreistellig>-<Nr. zweistellig>`, Nr. = laufende Person auf dem Bild (`horneburg/einwohnerbuch_1939.csv`).
 - Standesamt: `STA_H_<Jahr>-<Nr>`, `STA_S_<Jahr>-<Nr>` ohne Ortskürzel (Register Standesamt Waltrop, gilt für alle Orte des Amts).
 - Zuordnung alte → neue IDs: `id_umstellung_2026-12.csv`.
 - `horneburg/taufen.csv` wird direkt gepflegt; `erfassung2csv.py` nicht mehr ohne Not ausführen (überschreibt Lesungskorrekturen, deshalb nur mit `--erzwingen`).
@@ -35,6 +36,7 @@ Scans werden deshalb **nicht** eingecheckt; sie lassen sich mit den Download-Skr
 
 - Kirchenbücher erfassen mit `python erfassung/paket.py <ort> <Signatur>`. Es gelten die Buchregeln im ausgegebenen Auftrag und [die Anleitung](erfassung/README.md). Je Bild prüfen und speichern, danach erst die Fertigmeldung. Bei vereinbarten Buchpaketen deren Größe einhalten, z. B. Datteln KB006 drei, KB022 fünf, Waltrop KB028 fünf. Fortschritt gezielt abfragen, große Dateien filtern.
 - [Aufbau und bisherige Abläufe](dokumentation/aufbau.md), [Buchbesonderheiten, Querverweise und P 7](dokumentation/projektstand.md), [Familienforschung](dokumentation/familienforschung.md). Für den aktuellen Stand gelten die Dateien vor historischen Notizen.
+- [Adressen und Einwohner](dokumentation/adressen.md) vor Arbeiten an Adressübersicht oder Karte lesen.
 - [Verknüpfungen](dokumentation/verknuepfungen.md) vor Änderungen am OFB lesen. Bei Änderungen an `ofb_link.py` mit `PYTHONHASHSEED=0` vorher und nachher vergleichen und `pruefe.py` ausführen.
 - Website nach [Arbeitsablauf](dokumentation/website.md) und `website/LIESMICH.md` bearbeiten. Bauen, lokal prüfen und Pull Request auf main erstellen.
 - [Modelltests](dokumentation/modelltests.md) und `modelltest/ANLEITUNG_AGENT.md` beachten. Bei Blindlesungen keine vorhandenen Lesungen, Beispielzeilen oder Ergebnisse einsehen.
