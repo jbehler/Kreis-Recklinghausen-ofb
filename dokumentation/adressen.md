@@ -40,8 +40,16 @@ Regeln:
 - PID nur, wo das OFB den Eintrag schon einer Person zuordnet (Verstorbene, Brautleute, Vater über die Familie des Täuflings, Ehepartner nur bei genau einer Ehe). Anzeigende, Zeugen und Eltern nur mit Namen laut Quelle. Einwohnerbuch 1939 noch ohne PID.
 - Rollen „Sterbeort“ und „Geburtsort“ sind Aufenthaltsorte, nicht unbedingt der Wohnsitz. Bei Geburtsort ist das Jahr das Geburtsjahr, sofern angegeben.
 
+## Verknüpfung Einwohnerbuch 1939 → OFB (`horneburg/einwohnerbuch_1939_verknuepfung.py`)
+Ergebnis `horneburg/einwohnerbuch_1939_vorschlaege.csv`, eine Zeile je Person von 1939 und OFB-Kandidat (Personen aus beiden Verzeichnissen über den Abgleich zusammengeführt). `Entscheidung` bleibt leer bis Jörg J/N wählt, das OFB wird nicht verändert.
+- Kandidat: Familien-, Geburts-, Ehe- oder genannt-Name (`Suchnamen`) gleich bzw. sehr ähnlich, Vorname gleich, Kurzform (`vornamen_kurzformen.csv` und Liste im Skript) oder Abkürzung mit Punkt, Geschlecht des Vornamens passt, kein Sterbeeintrag, geboren 1845–1925 (ohne Geburt: erstes Ereignis ab 1868).
+- Adressbeleg 1900–1938 aus `adressen.csv`: die Person selbst, ihre Familie (Eltern, Geschwister, Ehepartner, Kinder) oder eine Todesanzeige unter ihrem Namen, wenn sie dabei mindestens 18 war. Der Name des Anzeigenden unterscheidet Vater und Sohn gleichen Namens nicht.
+- Einschätzung `eindeutig`: genau ein Kandidat, voller Vorname, gleiche Adresse, Kandidat passt zu keiner anderen Person von 1939. `vorschlag`: ein Kandidat ohne diese Belege. `mehrdeutig`: mehrere Kandidaten (meist Vater und Sohn gleichen Namens oder nicht zusammengeführte Väter-Einträge im OFB).
+- Hinweise in `Grund`: Haustochter oder Student über 40 bzw. verheiratet, Witwe ohne Ehe im OFB, Invalide/Witwe unter 50.
+- Stand 19.12.2026: 324 Personen 1939, 121 mit Kandidaten, davon 8 eindeutig, 47 Vorschlag, 66 mehrdeutig (247 Zeilen).
+
 ## Offen
 - Abweichungen aus `einwohnerbuch_1939_abgleich.csv` mit dem OFB (Kirchenbuch, Standesamt) prüfen, welche Namensform stimmt, für die Verknüpfung, nicht für die Abschrift.
 - Prüfliste `adressen_ort_offen.csv` und `ortsteile.csv` mit Jörg durchgehen (Hagen = Hagem? Beckem? Steinrapen).
-- Einwohnerbuch 1939 mit dem OFB verknüpfen (nur Vorschläge J/N).
+- Vorschläge `einwohnerbuch_1939_vorschlaege.csv` mit Jörg entscheiden (Entscheidungsseite in Paketen). Noch nicht genutzt: Haushalte (Ehepartner und Kinder an derselben Adresse 1939) zur Trennung von Vater und Sohn.
 - Website-Seite, danach Kartenbasis klären.
