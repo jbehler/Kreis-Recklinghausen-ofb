@@ -27,7 +27,21 @@ Ziel (mit Jörg abgestimmt, Dez. 2026): Übersicht, wer an welcher Adresse gewoh
 - Abweichende Namensformen beider Verzeichnisse (beide Drucke deutlich, nicht verbessert): Tübing/Fübing, Balau/Balan, Bongart/Bongartz, Kujawo/Kujawa, Kenziora/Kedziora, Sendked/Sendker, Symomski/Symanski, Laskovski/Laskowski, Ohsege/Oßege, Schvalvenberg/Schwalvenberg, Fittko/Tittko, Stimberg/Stimmberg, Sträterhof/Sträterhoff, Kapischka/Kapischke, Nottenkämper/Nottenkemper, Hesse/Heße, Greve/Grewe, Lukas/Lucas, Sindern/Sinder (das Einwohnerverzeichnis führt August, Elisabeth, Friederike, Josef unter „Sinder“, Josef Bäcker unter „Sindern“). „Fimpeer?“ im Straßenverzeichnis ist beschädigt, das Einwohnerverzeichnis hat Fimpler.
 - Der Bildserver hat einen Bot-Schutz für Originalauflösung, Abruf mit `/full/1370,/0/default.jpg` funktioniert.
 
+## Adressübersicht (`horneburg/adressen.py`)
+`python3 horneburg/adressen.py` (nach jedem `ofb_link.py`-Lauf und nach Änderungen an den Quellen neu ausführen) schreibt:
+- `horneburg/adressen.csv`: eine Zeile je Nennung einer Wohnadresse mit Ebene, Ort, Straße, Hausnummer, Jahr, Quelle, Rolle, Name laut Quelle, PID/FID aus dem OFB, Adresse wörtlich, Link und Ausschnitt. Stand 19.12.2026: 5.149 Nennungen.
+- `horneburg/adressen_haeuser.csv`: eine Zeile je Adresse mit Zeitraum, Zahl der Nennungen und Familiennamen mit Jahren (242 Adressen).
+- `horneburg/adressen_ort_offen.csv`: Ortsangaben aus den Kirchenbüchern ohne Zuordnung (Prüfliste, z. B. Hagen, Steinrapen, Hofnamen des 17. Jh.).
+
+Regeln:
+- Ebenen getrennt: `No. domus` (KB005 1808–1815), `Hausnummer` (Standesamt „Horneburg Nr. …“), `Straße` (Standesamt ab 1910, Einwohnerbuch 1939), `Ortsteil`.
+- Straßen zählen nur mit „Horneburg“ im selben Textabschnitt (nicht „Waltrop, Hochstraße“, „Datteln, Hafenstraße“). Bemerkungsspalten werden nicht ausgewertet. KB014 ist ausgeschlossen.
+- Ortsteile nur über `horneburg/ortsteile.csv` (Muster → Ortsteil, Vorschlag zur Prüfung durch Jörg). „Horneburg“ in Abschnitten mit Pfarre/Pfarrkind/parochia/Kirchspiel zählt nicht (Pfarrei statt Dorf). Kirchenbuch-Heiraten nennen die Herkunft, nicht sicher den Wohnort (Rolle „Herkunft“).
+- PID nur, wo das OFB den Eintrag schon einer Person zuordnet (Verstorbene, Brautleute, Vater über die Familie des Täuflings, Ehepartner nur bei genau einer Ehe). Anzeigende, Zeugen und Eltern nur mit Namen laut Quelle. Einwohnerbuch 1939 noch ohne PID.
+- Rollen „Sterbeort“ und „Geburtsort“ sind Aufenthaltsorte, nicht unbedingt der Wohnsitz. Bei Geburtsort ist das Jahr das Geburtsjahr, sofern angegeben.
+
 ## Offen
 - Abweichungen aus `einwohnerbuch_1939_abgleich.csv` mit dem OFB (Kirchenbuch, Standesamt) prüfen, welche Namensform stimmt, für die Verknüpfung, nicht für die Abschrift.
-- `horneburg/adressen.csv` aus Kirchenbuch und Standesamt, mit Personen-ID aus dem OFB.
+- Prüfliste `adressen_ort_offen.csv` und `ortsteile.csv` mit Jörg durchgehen (Hagen = Hagem? Beckem? Steinrapen).
+- Einwohnerbuch 1939 mit dem OFB verknüpfen (nur Vorschläge J/N).
 - Website-Seite, danach Kartenbasis klären.
