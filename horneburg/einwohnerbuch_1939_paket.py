@@ -50,7 +50,8 @@ HINWEIS = (
 LIZENZ = (
     "Einwohnerbuch für den Amtsbezirk Waltrop 1939, Digitalisat DigiBib des Vereins für Computergenealogie "
     "(PID 88080226X_1939), Public Domain Mark. Verlinkte Quellen: Matricula (Bistumsarchiv Münster, CC BY-NC-ND), "
-    "Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 9/13 (CC BY-SA 4.0). Private Arbeitsseite, nicht teilen."
+    "Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 9/13 (CC BY-SA 4.0). Bei nur ähnlicher Schreibweise zeigt die Seite "
+    "Ausschnitte dieser Quellen (Matricula CC BY-NC-ND, nur auf dieser privaten Arbeitsseite). Private Arbeitsseite, nicht teilen."
 )
 OPTIONEN = [{"w": "J", "text": "Ja, verknüpfen"}, {"w": "N", "text": "Nein"},
             {"w": "E", "text": "Anders", "eingabe": True}, {"w": "S", "text": "Später"}]
@@ -70,6 +71,54 @@ def links():
             if r.get("ID") and r.get("Link"):
                 m[r["ID"]] = r["Link"]
     return m
+
+
+def quellen():
+    """ID → Angaben zum Bildausschnitt der OFB-Quelle (Kirchenbuch über Matricula, Standesamt über LAV NRW)."""
+    index = {}
+
+    def bild_url(ordner, nr):
+        if ordner not in index:
+            pfad = HIER / "scans" / ordner / "index.csv"
+            index[ordner] = {}
+            if pfad.exists():
+                for r in lies(pfad.relative_to(HIER).as_posix()):
+                    index[ordner][int(r.get("pg") or r.get("Bild"))] = r["Bild_URL"]
+        return index[ordner].get(nr)
+
+    m = {}
+    for name, art in (("taufen.csv", "Taufe"), ("sterbefaelle.csv", "Sterbefall"), ("heiraten.csv", "Heirat"),
+                      ("standesamt_heiraten.csv", "Standesamt Heirat"),
+                      ("standesamt_sterbefaelle.csv", "Standesamt Sterbefall")):
+        for r in lies(name):
+            if not r.get("ID") or not r.get("Ausschnitt"):
+                continue
+            if r.get("Band"):
+                ordner, nr = f"LAV_P9-13_0{r['Band']}", int(re.match(r"\d+", r["Bild"]).group())
+                titel = f"LAV NRW OWL, P 9/13 Nr. {r['Band']}, Bild {nr}"
+            else:
+                ordner, nr = r["Signatur"], int(re.match(r"\d+", r.get("Matricula_Bild") or r.get("Bild")).group())
+                titel = f"Matricula Horneburg {r['Signatur']}, Bild {nr}"
+            url = bild_url(ordner, nr)
+            if url:
+                datum = r.get("Datum_ISO") or r.get("Datum_Tod_ISO") or r.get("Datum_Tod") or ""
+                m[r["ID"]] = {"url": url, "datei": f"{ordner}_{nr:03d}.jpg", "box": r["Ausschnitt"].lstrip("~"),
+                              "link": r.get("Link", ""), "titel": f"{art}, {titel}", "datum": datum}
+    return m
+
+
+def scan(q, ordner):
+    ziel = Path(ordner) / q["datei"]
+    if not ziel.exists():
+        ziel.parent.mkdir(parents=True, exist_ok=True)
+        req = urllib.request.Request(q["url"], headers={"User-Agent": "OFB-Horneburg (private Familienforschung)"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            daten = r.read()
+        if not daten.startswith(b"\xff\xd8"):
+            raise SystemExit(f"{q['url']}: keine JPEG-Datei erhalten")
+        ziel.write_bytes(daten)
+        time.sleep(2)
+    return ziel
 
 
 def bild(nr, ordner):
@@ -110,6 +159,8 @@ def main():
             haus[(r["Strasse"], r["Hausnr"].lower())].append(r)
     ofb = {r["PID"]: r for r in lies("ofb_personen.csv")}
     lk = links()
+    qu = quellen()
+    scanordner = bildordner.parent / "ofb_scans"
 
     je_person = defaultdict(list)
     for r in vorschlaege:
@@ -156,6 +207,18 @@ def main():
                 belege += re.findall(r"\(((?:HOR|STA)_[^)]+)\)", o.get("Heiraten", ""))
                 belege += re.findall(r"\[\[([^\]]+)\]\]", c["Grund"])[:3]
                 belege = [b for b in dict.fromkeys(belege) if b and not b.startswith("ADB1939")]
+                if c["Grund"].startswith("Nachname ähnlich"):
+                    # Schreibweise prüfen: Ausschnitte der Kirchenbuch-/Standesamtsstellen der OFB-Person
+                    anker = c["Ziel"].split(":")[1]
+                    weitere = [x.strip() for x in c.get("OFB_Quellen", "").split(",") if x.strip() in qu and x.strip() != anker]
+                    weitere.sort(key=lambda x: qu[x]["datum"], reverse=True)
+                    for b in ([anker] if anker in qu else []) + weitere[:3 - (anker in qu)]:
+                        q = qu[b]
+                        datei = f"img/q_{b}.jpg"
+                        ausschnitt(scan(q, scanordner), box(q["box"], rand=0.01), ziel / datei)
+                        bilder.append({"quelle": f"Schreibweise prüfen, {c['OFB_Name']}: {q['titel']}, {b}",
+                                       "datei": datei, "link": q["link"] or lk.get(b, ""), "linktext": "Original",
+                                       "farbe": "c"})
                 for b in belege:
                     if lk.get(b) and not any(x["link"] == lk[b] for x in bilder):
                         bilder.append({"quelle": f"Beleg zu {c['OFB_Name']}: {b}", "link": lk[b],

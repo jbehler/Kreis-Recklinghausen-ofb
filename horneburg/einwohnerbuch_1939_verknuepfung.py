@@ -391,6 +391,7 @@ def main():
                 "OFB_Lebensdaten": z["Ereignisse_von_bis"],
                 "OFB_Geburt": z["Taufe"] or z["Geburt_lt_Angabe"],
                 "OFB_Ehepartner": z["Ehepartner"], "OFB_Eltern": z["Eltern"],
+                "OFB_Quellen": z["Quellen_IDs"],
                 "Grund": ", ".join(gr), "Link_1939": links, "Ausschnitt_1939": e0["Ausschnitt"],
             })
     for r in zeilen:
