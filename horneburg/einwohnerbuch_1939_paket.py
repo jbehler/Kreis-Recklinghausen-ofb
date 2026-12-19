@@ -9,7 +9,7 @@ Aufruf: python3 einwohnerbuch_1939_paket.py <paket> <zielordner> [<bildordner>]
 Die Seitenbilder werden nach <bildordner> geladen (Standard: <zielordner>/../adb_bilder).
 
 Je Person von 1939 ein Fall (k = erste ID des Einwohnerverzeichnisses bzw. Straßenverzeichnisses),
-je OFB-Kandidat ein Feld (feld = PID). Paket, k und feld nie ändern, wenn die Seite benutzt wurde.
+je OFB-Kandidat ein Feld (feld = dauerhafter Erwähnungsschlüssel aus Spalte Ziel, z. B. T:HOR_KB007-020-02:K). Paket, k und feld nie ändern, wenn die Seite benutzt wurde.
 """
 import csv
 import json
@@ -34,13 +34,18 @@ PAKETE = {
 HINWEIS = (
     "Je Person aus dem Einwohnerbuch 1939 (oben der Ausschnitt, rot Einwohnerverzeichnis, blau Straßenverzeichnis) "
     "stehen die möglichen Personen aus dem OFB. Für jeden Kandidaten: Ja = diese OFB-Person ist die Person von 1939, "
-    "Nein = ist sie nicht, Anders = andere PID oder Hinweis eintragen, Später = offen lassen.\n"
+    "Nein = ist sie nicht, Anders = andere OFB-Person (Schlüssel oder Name) oder Hinweis eintragen, Später = offen lassen.\n"
     "Einschätzung: eindeutig = ein Kandidat mit vollem Vornamen und Adressbeleg 1900–1938, vorschlag = ein Kandidat "
     "ohne diese Belege, mehrdeutig = mehrere Kandidaten (meist Vater und Sohn gleichen Namens oder im OFB nicht "
     "zusammengeführte Väter). Bei mehrdeutig höchstens einen Kandidaten mit Ja wählen.\n"
     "Das OFB reicht bei Sterbefällen bis 1938, Lebende von 1939 haben dort keinen Tod. Ein Adressbeleg über eine "
     "Todesanzeige nennt nur den Namen des Anzeigenden und unterscheidet Vater und Sohn nicht.\n"
-    "„Im Haus 1939“ nennt die übrigen Bewohner derselben Adresse laut Einwohnerverzeichnis."
+    "„Im Haus 1939“ nennt die übrigen Bewohner derselben Adresse laut Einwohnerverzeichnis. „Haushalt 1939 passt“: "
+    "ein OFB-Angehöriger des Kandidaten (Ehepartner, Kind, Elternteil, Geschwister) ist Kandidat für eine andere Person "
+    "derselben Adresse (+25 Punkte). „Angehörige nur an anderer Adresse“ ist nur ein Vermerk, erwachsene Kinder "
+    "wohnen oft getrennt.\n"
+    "Die Kennung über jedem Kandidaten (z. B. T:HOR_KB007-027-04:K = Täufling dieser Taufe, H:…:B/F = Bräutigam/Braut) "
+    "ist der dauerhafte Schlüssel der OFB-Person, die PIDs ändern sich bei jedem Lauf."
 )
 LIZENZ = (
     "Einwohnerbuch für den Amtsbezirk Waltrop 1939, Digitalisat DigiBib des Vereins für Computergenealogie "
@@ -146,14 +151,14 @@ def main():
                 text += " Im Haus 1939: " + ", ".join(mitbewohner) + "."
             felder = []
             for c in kand:
-                o = ofb.get(c["Ziel"], {})
-                belege = [o.get("Taufe_ID", "")] + re.findall(r"\(([A-Z]{3}_[^)]+|STA_[HS]_\d{4}-\d+)\)", c["OFB_Geburt"])
+                o = ofb.get(c["PID_Stand"], {})
+                belege = [c["Ziel"].split(":")[1], o.get("Taufe_ID", "")] + re.findall(r"\(([A-Z]{3}_[^)]+|STA_[HS]_\d{4}-\d+)\)", c["OFB_Geburt"])
                 belege += re.findall(r"\(((?:HOR|STA)_[^)]+)\)", o.get("Heiraten", ""))
                 belege += re.findall(r"\[\[([^\]]+)\]\]", c["Grund"])[:3]
-                belege = [b for b in dict.fromkeys(belege) if b]
+                belege = [b for b in dict.fromkeys(belege) if b and not b.startswith("ADB1939")]
                 for b in belege:
                     if lk.get(b) and not any(x["link"] == lk[b] for x in bilder):
-                        bilder.append({"quelle": f"Beleg zu {c['Ziel']}: {b}", "link": lk[b],
+                        bilder.append({"quelle": f"Beleg zu {c['OFB_Name']}: {b}", "link": lk[b],
                                        "linktext": "Original", "farbe": "c"})
                 ofb_text = c["OFB_Name"]
                 if c["OFB_Geburt"]:

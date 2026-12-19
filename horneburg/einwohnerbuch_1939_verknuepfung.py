@@ -3,8 +3,10 @@
 
 Liest die beiden Verzeichnisse des Einwohnerbuchs 1939 (einwohnerbuch_1939.csv,
 einwohnerbuch_1939_einwohner.csv, zusammengeführt über einwohnerbuch_1939_abgleich.csv)
-und sucht für jede genannte Person Kandidaten im OFB (personen_zeitungssuche.csv,
-ofb_personen.csv). Schreibt einwohnerbuch_1939_vorschlaege.csv.
+und sucht für jede genannte Person Kandidaten im OFB (frische Personenliste aus
+ofb_stand.py, ofb_personen.csv). Schreibt einwohnerbuch_1939_vorschlaege.csv.
+Ziel ist der dauerhafte Erwähnungsschlüssel der OFB-Person (z. B. T:HOR_KB007-020-02:K),
+PID_Stand nur die PID dieses Laufs (PIDs ändern sich bei jedem Lauf von ofb_link.py).
 
 Kandidat ist eine OFB-Person,
 - deren Familienname, Geburtsname, Ehename oder genannt-Name (Spalte Suchnamen) dem
@@ -28,6 +30,8 @@ import difflib
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
+
+import ofb_stand
 
 HIER = Path(__file__).resolve().parent
 TAUFNAMEN_ZUSATZ = {"johann", "johannes", "joh", "maria", "anna"}
@@ -128,7 +132,9 @@ def jahr(s):
 
 
 def main():
-    zs = {r["PID"]: r for r in lies("personen_zeitungssuche.csv")}
+    # frischer OFB-Stand: die eingecheckte personen_zeitungssuche.csv kann ältere PIDs haben
+    personen_frisch, _, anker = ofb_stand.stand()
+    zs = {r["PID"]: r for r in personen_frisch}
     ofb = {r["PID"]: r for r in lies("ofb_personen.csv")}
     fam = {r["FID"]: r for r in lies("ofb_familien.csv")}
 
@@ -275,6 +281,61 @@ def main():
             treffer_je_pid[c["pid"]] += 1
         ergebnis.append((eintraege, ids, beruf, k))
 
+    # Haushalt: wohnt ein OFB-Angehöriger des Kandidaten (Ehepartner, Kind, Elternteil,
+    # Geschwister) 1939 an derselben Adresse, d. h. ist er Kandidat einer anderen Person
+    # derselben Adresse? Wohnen Angehörige 1939 woanders, wird das nur vermerkt.
+    def pids(text):
+        return [x.strip() for x in (text or "").split(",") if x.strip()]
+
+    def angehoerige(pid):
+        o = ofb.get(pid, {})
+        rel = {}
+        for f in pids(o.get("Ehe_Familien")):
+            fr = fam.get(f, {})
+            for x in (fr.get("Mann"), fr.get("Frau")):
+                if x and x != pid:
+                    rel[x] = "Ehepartner"
+            for x in pids(fr.get("Kinder")):
+                rel.setdefault(x, "Kind")
+        fr = fam.get(o.get("Eltern_Familie", ""), {})
+        for x in (fr.get("Mann"), fr.get("Frau")):
+            if x:
+                rel.setdefault(x, "Elternteil")
+        for x in pids(fr.get("Kinder")):
+            if x != pid:
+                rel.setdefault(x, "Geschwister")
+        return rel
+
+    adr_person = []
+    for eintraege, ids, beruf, k in ergebnis:
+        adr_person.append({(strasse_norm(e["Strasse"]), e["Hausnr"].lower()) for e in eintraege if e["Strasse"]})
+    kandidat_von = defaultdict(list)  # PID -> [(Index der Person 1939)]
+    for i, (_, _, _, k) in enumerate(ergebnis):
+        for c in k:
+            kandidat_von[c["pid"]].append(i)
+    for i, (eintraege, ids, beruf, k) in enumerate(ergebnis):
+        for c in k:
+            c["haushalt"], c["woanders"] = [], []
+            for rpid, art in angehoerige(c["pid"]).items():
+                for j in kandidat_von.get(rpid, []):
+                    if j == i:
+                        continue
+                    e2 = ergebnis[j][0][0]
+                    name2 = f"{e2['Vorname']} {e2['Nachname']}"
+                    rz = zs.get(rpid, {})
+                    rname = f"{rz.get('Vornamen', '')} {rz.get('Familienname', '')}".strip()
+                    rgeb = jahr(rz.get("Taufe")) or jahr(rz.get("Geburt_lt_Angabe"))
+                    rname += f" (* {rgeb})" if rgeb else ""
+                    if adr_person[i] & adr_person[j]:
+                        c["haushalt"].append(f"{art} {rname} als Kandidat für {name2} [[{ergebnis[j][1].split(' + ')[-1]}]]")
+                    else:
+                        c["woanders"].append(f"{art} {rname} als Kandidat für {name2}, {e2['Strasse']} {e2['Hausnr']}")
+            c["haushalt"] = list(dict.fromkeys(c["haushalt"]))
+            c["woanders"] = list(dict.fromkeys(c["woanders"]))
+            if c["haushalt"]:
+                c["punkte"] += 25
+        k.sort(key=lambda c: -c["punkte"])
+
     zeilen = []
     for eintraege, ids, beruf, k in ergebnis:
         e0 = eintraege[0]
@@ -313,10 +374,18 @@ def main():
                 gr.append(f"Hinweis: 1939 {beruf} mit {alter} Jahren")
             if c["andere_ehe"]:
                 gr.append("Achtung: im OFB verheiratet mit " + " / ".join(c["andere_ehe"]) + ", 1939 wäre der Ehename zu erwarten")
+            if c["haushalt"]:
+                gr.append("Haushalt 1939 passt: " + ", ".join(c["haushalt"][:4]))
+                andere = [x for x in k if x is not c]
+                if andere and not any(x["haushalt"] for x in andere):
+                    gr.append("nur dieser Kandidat lebt 1939 mit OFB-Angehörigen zusammen")
+            elif c["woanders"]:
+                gr.append("Angehörige 1939 nur an anderer Adresse: " + ", ".join(c["woanders"][:3]))
             if treffer_je_pid[c["pid"]] > 1:
                 gr.append(f"Kandidat passt zu {treffer_je_pid[c['pid']]} Einträgen von 1939")
             zeilen.append({
-                "Entscheidung": "", "Einschaetzung": einsch, "Quelle": ids, "Ziel": c["pid"],
+                "Entscheidung": "", "Einschaetzung": einsch, "Quelle": ids, "Ziel": anker[c["pid"]],
+                "PID_Stand": c["pid"],
                 "Punkte": str(c["punkte"]), "Name_1939": name1939, "Beruf_1939": beruf,
                 "Adresse_1939": adr1939, "OFB_Name": f"{z['Vornamen']} {z['Familienname']}".strip(),
                 "OFB_Lebensdaten": z["Ereignisse_von_bis"],
