@@ -169,14 +169,15 @@
       bild.append(img);
     }
     for (const name of namen.sort((a, b) => a.localeCompare(b, 'de'))) {
-      const url = pfad + encodeURIComponent(name);
-      auswahl.add(new Option(name, url));
-      if (!positionen?.[name]) continue;
-      const [x, y, w, h] = positionen[name];
+      auswahl.add(new Option(name, pfad + encodeURIComponent(name)));
+    }
+    // Die Wortwolke setzt spätere Wörter in die freien Flächen früherer Wörter.
+    // Ihre Links müssen deshalb auch bei überlappenden Rechtecken oben liegen.
+    for (const [name, [x, y, w, h]] of Object.entries(positionen || {})) {
       const a = element('a');
       // Für die Tastatur steht die alphabetische Namensauswahl bereit.
       a.tabIndex = -1;
-      a.href = url;
+      a.href = pfad + encodeURIComponent(name);
       a.title = name;
       a.setAttribute('aria-label', name);
       Object.assign(a.style, {left: x*100+'%', top: y*100+'%', width: w*100+'%', height: h*100+'%'});

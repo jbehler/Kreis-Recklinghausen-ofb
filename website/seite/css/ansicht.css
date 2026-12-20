@@ -259,8 +259,8 @@ body:has(.wortvoll) { overflow: hidden; }
   .wortwerkzeuge button { font-size: 13px; padding-inline: 5px; min-width: 35px; }
 }
 /* Die Klickflächen skalieren mit dem Wortwolkenbild. */
-.wortbild a { position: absolute; border-radius: 3px; }
-.wortbild a:is(:hover, :focus-visible) { outline: 2px solid #11695c; background: #11695c22; z-index: 1; }
+.wortbild a { position: absolute; }
+.wortbild a:is(:hover, :focus-visible) { outline: 2px solid #11695c; background: #11695c22; }
 .wortkopf, #netz [data-n=namensfilter] { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .wortkopf { margin: 12px 0; }
 .wortkopf > :first-child, #netz [data-n=namensfilter] strong { flex: 1 1 240px; margin: 0; }
