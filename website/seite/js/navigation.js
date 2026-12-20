@@ -15,7 +15,7 @@
   const links = document.querySelectorAll('[data-seite]');
   const abschnitte = document.querySelectorAll('.ofb > section, #methode');
   for (const abschnitt of abschnitte) {
-    if (['netz', 'jahre', 'stand', 'methode'].includes(abschnitt.id)) continue;
+    if (['netz', 'jahre', 'quellzeit', 'stand', 'methode'].includes(abschnitt.id)) continue;
     const hinweise = abschnitt.querySelectorAll(':scope > p.ofb-note');
     if (!hinweise.length) continue;
     const details = document.createElement('details');
@@ -62,7 +62,7 @@
     const sichtbar = aktiv ? [aktiv[0]]
       : seite === 'quellen' ? ['stand', 'methode']
       : seite === 'netz' ? ['netz']
-      : ['jahre', mitNetz ? 'netz' : 'monate'];
+      : ['jahre', 'quellzeit', mitNetz ? 'netz' : 'monate'];
     for (const abschnitt of abschnitte) {
       abschnitt.hidden = !sichtbar.includes(abschnitt.id);
       if (!abschnitt.hidden) {

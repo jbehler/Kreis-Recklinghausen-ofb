@@ -55,6 +55,25 @@
 .ofb-tab .ofb-num { text-align: right; }
 .ofb details { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
 .ofb details p { max-width: 60em; }
+.qz { position: relative; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.qz-zeile { display: grid; grid-template-columns: minmax(7em, min(18em, 40%)) 1fr; align-items: center; min-height: 24px; border-bottom: 1px solid var(--color-border-line); }
+.qz-achse { border-bottom: 1px solid var(--cds-chart-axis); min-height: 20px; color: var(--cds-text-secondary); }
+.qz-name { display: flex; align-items: baseline; gap: 4px; min-width: 0; padding: 2px 8px 2px calc(var(--qz-ebene, 0) * 1.1em); font: inherit; color: var(--color-fg); text-align: left; background: none; border: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+button.qz-name { cursor: pointer; }
+button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline; }
+.qz-name a { color: inherit; overflow: hidden; text-overflow: ellipsis; }
+.qz-name small { color: var(--color-fg-muted); font-size: inherit; overflow: hidden; text-overflow: ellipsis; }
+.qz-pfeil { display: inline-block; width: 1em; flex: none; color: var(--color-fg-muted); }
+.qz-kat .qz-name { font-weight: var(--cds-font-weight-medium); }
+.qz-bahn { position: relative; height: 100%; min-height: 22px; }
+.qz-gitter { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--cds-chart-grid); }
+.qz-tick { position: absolute; top: 3px; transform: translateX(-50%); white-space: nowrap; }
+.qz-lane { position: absolute; left: 0; right: 0; }
+.qz-span { position: absolute; top: 0; bottom: 0; border-radius: 2px; }
+.qz-hell { opacity: 0.28; }
+.qz-arbeit { background-image: repeating-linear-gradient(135deg, transparent 0 3px, rgba(255,255,255,0.55) 3px 6px) !important; }
+.qz-ohne { position: absolute; left: 4px; top: 50%; transform: translateY(-50%); color: var(--color-fg-muted); white-space: nowrap; }
+.qz-sw-hell { opacity: 0.28; }
 </style>
 <div class="ofb">
   <header id="kopf">
@@ -109,6 +128,23 @@ window.ofbZeige = () => {
     <p class="ofb-note" data-ort="Datteln" hidden>Erfasst sind die Taufbücher KB028 (1878–1898) und KB024 (1854–1877) sowie die Anfänge von KB022 (ab 1840) und KB006 (ab 1695). Den genauen Stand zeigt der Bereich „Quellen“.</p>
     <p class="ofb-note" data-ort="Waltrop" hidden>Den Bearbeitungsstand der Tauf- und Sterbebücher zeigt der Bereich „Quellen“.</p>
     <p class="ofb-note" data-ort="Ahsen" hidden>Alle 7 Taufbücher (1715–1901, Dubletten der Parallelbücher KB003/KB004/KB005_1 zusammengeführt), die Heiratsbücher KB007, KB010, KB013 und KB019 (1784–1924) sowie die Sterbebücher KB014, KB016 und KB017 (1846–1918) sind erfasst. Die älteren Heirats- und Sterbebücher folgen; den Stand zeigt der Bereich „Quellen“.</p>
+    </details>
+  </section>
+
+  <section class="ofb-card" id="quellzeit">
+    <h2>Quellen im Zeitverlauf</h2>
+    <div class="ofb-legend">
+      <span><i class="ofb-sw ofb-sw-dick" data-serie="0"></i>Taufen</span>
+      <span><i class="ofb-sw ofb-sw-dick" data-serie="1"></i>Heiraten</span>
+      <span><i class="ofb-sw ofb-sw-dick" data-serie="2"></i>Sterbefälle</span>
+      <span><i class="ofb-sw ofb-sw-dick qz-sw-hell" data-serie="5"></i>Laufzeit laut Archiv</span>
+      <span><i class="ofb-sw ofb-sw-dick" data-serie="5"></i>Jahre der erfassten Einträge</span>
+      <span><i class="ofb-sw ofb-sw-dick qz-arbeit" data-serie="5"></i>in Arbeit</span>
+    </div>
+    <div class="ofb-chart dash-skeleton" data-draw="quellzeit" data-source="quellen_zeit"></div>
+    <details class="hinweise"><summary>Hinweise zu den Quellen</summary>
+      <p>Gezeigt sind nur erfasste Bücher und Bücher in Arbeit; alle Bücher der Pfarrei stehen im Bereich „Quellen“. Ein Klick auf eine Kategorie oder einen Band klappt ihn auf. Mischbücher (z. B. KB001_1 Taufen, KB001_2 Heiraten, KB001_3 Sterbefälle) sind als ein Band zusammengefasst. Zugeklappte Zeilen zeigen je Ereignisart eine schmale Spur.</p>
+      <p>Der helle Balken ist die Laufzeit laut Matricula bzw. Register, der kräftige die Jahre der erfassten Einträge. Beide können voneinander abweichen, etwa durch Nachträge oder Teile unter Schutzfrist. Bei auswärtigen Kirchenbüchern sind nur einzelne Einträge erfasst, die Horneburger Familien verbinden. Bei den Entnazifizierungsakten ist die Laufzeit nicht erfasst.</p>
     </details>
   </section>
 
@@ -2569,6 +2605,134 @@ dash.draw('berufchart', (el) => {
     const vor = sm((r) => r.dz < dek[0]), m_ = sm((r) => r.s === 'm' && dek.includes(r.dz)), w_ = sm((r) => r.s === 'w' && dek.includes(r.dz));
     st.textContent = `Gezeigt sind die Jahrzehnte ${dek[0]}–${dek[dek.length - 1] + 9} mit ${window.ofbZahl(m_)} Berufsangaben von Männern und ${window.ofbZahl(w_)} von Frauen (Person je Jahrzehnt); aus der Zeit davor gibt es nur ${window.ofbZahl(vor)}.`;
   }
+});
+
+// Quellen im Zeitverlauf: aufklappbares Gantt-Diagramm (Kategorie -> Band -> Teil), Wunsch Jörg 12/2026
+window.qzOffen = new Set(['Kirchenbücher']);
+window.qzFarbe = (art) => ({Taufen: 0, Heiraten: 1, 'Sterbefälle': 2})[art] ?? 5;
+dash.draw('quellzeit', (el) => {
+  const d = dash.data('quellen_zeit');
+  if (!window.ofbStatus(el, d.status)) return;
+  const fokus = document.activeElement?.closest?.('.qz') ? document.activeElement.dataset.key : null;
+  el.replaceChildren();
+  const rows = window.ofbF(d.data);
+  if (!rows.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' ist noch keine Quelle erfasst.'); return; }
+  const spannen = (s) => (s || '').split(',').filter(Boolean).map((t) => t.split('-').map(Number));
+  const vereinen = (liste) => {
+    const a = liste.filter((x) => x && x[0]).sort((p, q) => p[0] - q[0]), r = [];
+    for (const [v, b] of a) { if (r.length && v <= r[r.length - 1][1] + 1) r[r.length - 1][1] = Math.max(r[r.length - 1][1], b); else r.push([v, b]); }
+    return r;
+  };
+  const blatt = (r) => ({
+    key: r.Kategorie + '/' + r.Band + '/' + r.Signatur + '/' + r.Art, name: r.Signatur, zusatz: r.Art, link: r.Link, r,
+    arten: [r.Art], hell: spannen(r.Spannen), kraeftig: r.Von ? [[+r.Von, +r.Bis]] : [], arbeit: r.Stand.startsWith('in Arbeit')
+  });
+  const gruppe = (key, name, zusatz, kinder) => ({
+    key, name, zusatz, kinder,
+    arten: [...new Set(kinder.flatMap((k) => k.arten))],
+    hell: vereinen(kinder.flatMap((k) => k.hell)), kraeftig: vereinen(kinder.flatMap((k) => k.kraeftig)),
+    arbeit: false, blaetter: kinder.flatMap((k) => k.blaetter || [k])
+  });
+  const start = (k) => d3.min([...k.hell, ...k.kraeftig], (s) => s[0]) ?? 9999;
+  const artFolge = ['Taufen', 'Heiraten', 'Sterbefälle'];
+  const katFolge = ['Kirchenbücher', 'Standesamt', 'Zivilstandsregister', 'Register', 'Abschriften', 'Auswärtige Kirchenbücher', 'Entnazifizierungsakten'];
+  const baum = d3.groups(rows, (r) => r.Kategorie).map(([kat, kr]) => {
+    const baende = d3.groups(kr, (r) => r.Band).map(([band, br]) => {
+      const rang = (k) => artFolge.includes(k.r.Art) ? artFolge.indexOf(k.r.Art) : 9;
+      const teile = br.map(blatt).sort((a, b) => rang(a) - rang(b) || start(a) - start(b));
+      if (teile.length === 1 && kat !== 'Auswärtige Kirchenbücher') return teile[0];
+      const g = gruppe(kat + '/' + band, band, '', teile);
+      g.zusatz = g.arten.join(', ');
+      return g;
+    }).sort((a, b) => start(a) - start(b) || d3.ascending(a.name, b.name));
+    const g = gruppe(kat, kat, '', baende);
+    g.zusatz = g.blaetter.length + (kat === 'Entnazifizierungsakten' ? ' Akten' : g.blaetter.length === 1 ? ' Buch' : ' Bücher');
+    return g;
+  }).sort((a, b) => (katFolge.indexOf(a.name) + 99) % 99 - (katFolge.indexOf(b.name) + 99) % 99);
+
+  const alle = baum.flatMap((k) => [...k.hell, ...k.kraeftig]);
+  const x0 = d3.min(alle, (s) => s[0]), x1 = d3.max(alle, (s) => s[1]) + 1;
+  const pos = (j) => ((j - x0) / (x1 - x0) * 100) + '%';
+  const breite = (v, b) => ((b + 1 - v) / (x1 - x0) * 100) + '%';
+  const ticks = d3.scaleLinear().domain([x0, x1]).ticks(Math.max(3, Math.floor((el.clientWidth - 160) / 70)));
+  const box = document.createElement('div'); box.className = 'qz'; el.append(box);
+  const tip = window.ofbTip(el);
+  const neu = (tag, cls, eltern) => { const e = document.createElement(tag); if (cls) e.className = cls; eltern?.append(e); return e; };
+  const gitter = (bahn, mitText) => {
+    for (const t of ticks) {
+      const g = neu('i', mitText ? 'qz-tick' : 'qz-gitter', bahn); g.style.left = pos(t);
+      if (mitText) g.textContent = t;
+    }
+  };
+  const achse = neu('div', 'qz-zeile qz-achse', box);
+  neu('span', '', achse); gitter(neu('div', 'qz-bahn', achse), true);
+  if (!alle.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' ist keine Laufzeit erfasst.'); return; }
+
+  const jahre = (liste) => liste.map(([v, b]) => v === b ? v : v + '–' + b).join(', ');
+  const tipZeilen = (k) => {
+    const z = [[k.kinder ? k.name : k.name + ' ' + k.zusatz]];
+    if (k.kinder) {
+      z.push([k.zusatz]);
+      const n = d3.sum(k.blaetter, (b) => +b.r.Eintraege || 0);
+      if (n) z.push([k.blaetter.every((b) => b.r.Kategorie === 'Entnazifizierungsakten') ? 'Personen' : 'Einträge', window.ofbZahl(n)]);
+    } else {
+      z.push(['Stand', k.r.Stand]);
+      if (k.r.Kategorie === 'Entnazifizierungsakten') z.push(['Personen', k.r.Eintraege]);
+      else z.push(['erfasste Einträge', k.r.Eintraege ? window.ofbZahl(+k.r.Eintraege) : 'keine eigenen']);
+    }
+    if (k.hell.length) z.push(['Laufzeit', jahre(k.hell)]);
+    if (k.kraeftig.length) z.push(['erfasste Jahre', jahre(k.kraeftig)]);
+    if (!k.hell.length && !k.kraeftig.length) z.push(['Laufzeit nicht erfasst']);
+    return z;
+  };
+  const balken = (bahn, k) => {
+    const arten = k.kinder ? artFolge.filter((a) => k.arten.includes(a)).concat(k.arten.filter((a) => !artFolge.includes(a)).length ? ['sonst'] : []) : [k.arten[0]];
+    const n = arten.length, h = k.kinder && n > 1 ? 16 / n : 14;
+    arten.forEach((art, i) => {
+      const quelle = k.kinder ? k.blaetter.filter((b) => art === 'sonst' ? !artFolge.includes(b.r.Art) : b.r.Art === art) : [k];
+      const lane = neu('div', 'qz-lane', bahn);
+      lane.style.top = `calc(50% - ${n * h / 2}px + ${i * h}px)`; lane.style.height = (h - (n > 1 ? 1 : 0)) + 'px';
+      const farbe = dash.colors[window.qzFarbe(art)];
+      const mal = (liste, cls) => { for (const [v, b] of liste) { const s = neu('i', 'qz-span ' + cls, lane); s.style.left = pos(v); s.style.width = breite(v, b); s.style.background = farbe; } };
+      mal(vereinen(quelle.flatMap((b) => b.hell)), 'qz-hell');
+      for (const b of quelle) {
+        for (const [v, bis] of b.kraeftig) {
+          const s = neu('i', 'qz-span' + (b.arbeit ? ' qz-arbeit' : ''), lane);
+          s.style.left = pos(v); s.style.width = breite(v, bis); s.style.backgroundColor = farbe;
+        }
+      }
+    });
+    if (!k.hell.length && !k.kraeftig.length) neu('span', 'qz-ohne', bahn).textContent = 'Laufzeit nicht erfasst';
+  };
+  const zeile = (k, ebene) => {
+    const z = neu('div', 'qz-zeile' + (ebene === 0 ? ' qz-kat' : ''), box);
+    let name;
+    if (k.kinder) {
+      const auf = window.qzOffen.has(k.key);
+      name = neu('button', 'qz-name', z); name.type = 'button'; name.dataset.key = k.key;
+      name.setAttribute('aria-expanded', auf);
+      neu('span', 'qz-pfeil', name).textContent = auf ? '▾' : '▸';
+      neu('span', '', name).textContent = k.name;
+      name.addEventListener('click', () => { window.qzOffen.has(k.key) ? window.qzOffen.delete(k.key) : window.qzOffen.add(k.key); dash.draw('quellzeit'); });
+    } else {
+      name = neu('span', 'qz-name', z);
+      neu('span', 'qz-pfeil', name);
+      if (k.link) { const a = neu('a', '', name); a.href = k.link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = k.name; a.dataset.key = k.key; }
+      else neu('span', '', name).textContent = k.name;
+    }
+    name.style.setProperty('--qz-ebene', ebene);
+    name.title = k.name + (k.zusatz ? ' – ' + k.zusatz : '');
+    if (k.zusatz && !(ebene === 0)) neu('small', '', name).textContent = k.zusatz;
+    if (ebene === 0) neu('small', '', name).textContent = '(' + k.zusatz + ')';
+    const bahn = neu('div', 'qz-bahn', z);
+    gitter(bahn, false); balken(bahn, k);
+    const zeig = (ev) => { const [px, py] = d3.pointer(ev, el); tip.zeige(px, py, tipZeilen(k)); };
+    bahn.addEventListener('pointermove', zeig); bahn.addEventListener('pointerdown', zeig);
+    bahn.addEventListener('pointerleave', () => tip.weg());
+    if (k.kinder && window.qzOffen.has(k.key)) for (const c of k.kinder) zeile(c, ebene + 1);
+  };
+  for (const k of baum) zeile(k, 0);
+  if (fokus) box.querySelector(`[data-key="${CSS.escape(fokus)}"]`)?.focus();
 });
 
 document.querySelectorAll('#qfilter').forEach((s) => s.addEventListener('change', () => dash.draw('quellentab')));
