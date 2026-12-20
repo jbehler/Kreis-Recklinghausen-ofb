@@ -953,7 +953,7 @@ def familiennetz(ziel, namen, netznamen):
             jahr = re.match(r"\d{4}", f["Heirat"])
             daten["heiraten"][f["FID"]] = jahr[0] if jahr else "?"
     daten["lebensdaten"] = netz_lebensdaten()
-    daten["lebensjahre"], daten["quellenanzahl"] = personenbelege(ziel, daten["lebensdaten"])
+    daten["lebensjahre"], daten["quellenanzahl"], daten["wikitree"] = personenbelege(ziel, daten["lebensdaten"])
     daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
                            if p["Geschlecht"] in ("m", "w")}
     (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -1034,6 +1034,7 @@ def personenbelege(ziel, lebensdaten):
     pakete = defaultdict(dict)
     zeitraeume = {}
     quellenanzahl = {}
+    wikitree = {}
     for pid, p in personen.items():
         eigene = [p["Taufe_ID"], *re.findall(r"\(([^)]+)\)", p["Heiraten"]), *p["Tod_ID"].split(", ")]
         eigene.extend(eigene_taufen[pid])
@@ -1065,13 +1066,14 @@ def personenbelege(ziel, lebensdaten):
         if pid in akten:
             pakete[pid[:-2]][pid]["akten"] = akten[pid]
         if p["WikiTree_ID"]:
-            pakete[pid[:-2]][pid]["wikitree"] = p["WikiTree_ID"].split(", ")
+            wikitree[pid] = p["WikiTree_ID"].split(", ")
+            pakete[pid[:-2]][pid]["wikitree"] = wikitree[pid]
     ordner = ziel / "personen"
     ordner.mkdir(exist_ok=True)
     for gruppe, paket in pakete.items():
         (ordner / (gruppe + ".json")).write_text(
             json.dumps(paket, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    return zeitraeume, quellenanzahl
+    return zeitraeume, quellenanzahl, wikitree
 
 
 def netz_lebensdaten():

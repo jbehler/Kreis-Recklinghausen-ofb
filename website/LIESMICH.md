@@ -96,6 +96,9 @@ die darin enthaltenen „Weiteren Familienbelege“ aus der Personenkarte.
 Beide Werte stehen in `quellenanzahl[PID] = [gesamt, familienbelege]`.
 Eigene Einträge, weitere Familienbelege und Verweise in Zuordnungsnotizen zählen zusammen
 einmal je Quellen-ID. Archivakten zählen einmal je Signatur. WikiTree-Profillinks zählen nicht mit.
+Die Personenkarte zeigt alle zugeordneten WikiTree-Profile unter der OFB-ID. In der Vorfahren-
+und Nachfahrenansicht führt das Logo zum ersten hinterlegten Profil. Die Grafik stammt aus
+den [zur Verwendung freigegebenen WikiTree-Logos](https://www.wikitree.com/wiki/Space:WikiTree_Images_New).
 
 **Verbindung** – Die dritte Person ist optional. Bei drei Personen wird die gewählte
 Suchart auf jedes Paar einzeln angewendet. Das Netz hebt die gefundenen Wege gemeinsam
