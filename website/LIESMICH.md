@@ -35,6 +35,11 @@ unter `daten/personen/`. Die Karte lädt beim Anklicken nur die Gruppe der jewei
 Eigene Einträge und weitere Familienbelege bleiben getrennt. Bei Änderungen der Verknüpfungen müssen
 Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen.
 
+**WikiTree-Links** – Unter „Namen“ stehen die verknüpften Profile des OFB Horneburg.
+Die Liste gruppiert nach dem OFB-Familiennamen oder sortiert nach Nachname und Vorname
+bzw. nach WikiTree-ID. Bei gleicher WikiTree-ID zeigt die ID-Ansicht alle zugeordneten
+OFB-Namen neben einem gemeinsamen Link. Die Daten erzeugt `ds_wikitree()` aus der OFB-Personenliste.
+
 **Wortwolke** – Die Positionen in `wortpositionen.json` folgen der Zeichenreihenfolge
 der PNG-Dateien. Diese Reihenfolge für die Klickflächen beibehalten, damit Namen in
 Buchstabenlücken erreichbar bleiben. Nur die Auswahlliste alphabetisch sortieren.
