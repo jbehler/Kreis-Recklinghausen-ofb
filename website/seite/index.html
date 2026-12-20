@@ -287,10 +287,12 @@ body.netz-vollbild-offen { overflow: hidden; }
     </div>
     <div id="netz-suche" hidden>
       <form class="n-ctrl" data-n="suche">
-        <label>Person oder Familie
-          <input data-n="eingabe" list="ofb-netz-treffer" autocomplete="off" placeholder="Name oder GEDCOM-ID">
+        <div class="n-suchfeld">
+          <label for="ofb-netz-eingabe">Person oder Familie</label>
+          <input id="ofb-netz-eingabe" data-n="eingabe" list="ofb-netz-treffer" autocomplete="off" placeholder="Name oder GEDCOM-ID">
+          <button type="button" data-n="suche-leeren" aria-label="Suchfeld leeren" title="Suchfeld leeren">×</button>
           <datalist id="ofb-netz-treffer"></datalist>
-        </label>
+        </div>
         <button class="n-btn" type="submit">Umfeld zeigen</button>
         <button class="n-btn" type="button" data-n="merken">Person merken</button>
       </form>
@@ -1087,6 +1089,11 @@ body.netz-vollbild-offen { overflow: hidden; }
       };
     }
     const findeUmfeld = personensuche(eingabe, alle, () => { feld('fehler').hidden = true; });
+    feld('suche-leeren').addEventListener('click', () => {
+      eingabe.value = '';
+      eingabe.dispatchEvent(new Event('input', {bubbles: true}));
+      eingabe.focus();
+    });
     const suchfehler = (anzahl) => anzahl
       ? format(anzahl) + ' Treffer. Bitte einen Vorschlag oder die GEDCOM-ID auswählen.'
       : 'Kein Treffer für diese Eingabe.';
