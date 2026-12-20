@@ -42,6 +42,8 @@ Die Quellenliste öffnet sich nach Personen gruppiert, sobald Zuordnungen vorlie
 Die Personen lassen sich nach erster Nennung (älteste zuerst), angezeigtem Namen
 (A–Z) oder Anzahl der Nennungen (meiste zuerst) sortieren. Bei Gleichstand gilt
 die Reihenfolge der ersten Nennung. Die Quellen je Person bleiben chronologisch.
+Bei Personen mit Horneburger Netz-ID führen „Nachfahren“, „Vorfahren“ und
+„Familiennetz“ vor der ersten Quellenzeile direkt zur ausgewählten Person.
 In Horneburg zählt die PID, in Ahsen die verknüpfte eigene Taufe oder die Rolle in
 einer bestimmten Ehe aus `ofb_familien.csv`. Die Zeitspanne bezeichnet die Jahre
 der Nennungen. Einträge ohne Zuordnung stehen separat. „Chronologisch“ zeigt dieselben

@@ -1057,11 +1057,24 @@ body.netz-vollbild-offen { overflow: hidden; }
     }
     feld('ebene-hoeher').addEventListener('click', () => eineEbeneHoeher(true));
     for (const knopf of zurueckKnoepfe) knopf.addEventListener('click', imNetzZurueck);
-    const ausAdresse = () => ausText(decodeURIComponent(location.hash.slice(1)).split('/netz/')[1]);
+    function adresseAnzeigen() {
+      const pfad = decodeURIComponent(location.hash.slice(1)).split('/netz/')[1];
+      const v = ausText(pfad) || {art: 'gruppe', gruppe: 'g1'};
+      anwenden(v);
+      const richtung = pfad?.split('/')[1];
+      if (v.art === 'person' && !knoten[v.person][4] && ['vorfahren', 'nachfahren'].includes(richtung)) {
+        const adresse = location.hash;
+        const dialog = baumZeigen(v.person, richtung);
+        dialog.addEventListener('close', () => {
+          if (location.hash === adresse) adresseSchreiben(false);
+        }, {once: true});
+      }
+    }
     const beiZurueck = () => {
+      root.querySelector('dialog.baum[open]')?.close();
       if (!location.hash.includes('/netz/') && !['', '#Horneburg', '#Horneburg/netz'].includes(location.hash)) return;
       if (eigeneSchritte > 0) eigeneSchritte--;
-      anwenden(ausAdresse() || {art: 'gruppe', gruppe: 'g1'});
+      if (bereit) requestAnimationFrame(adresseAnzeigen);
     };
     window.addEventListener('popstate', beiZurueck);
 
@@ -1408,6 +1421,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         };
         dialog.querySelector('.baum-leiste strong').before(zurueck);
       }
+      return dialog;
     }
     for (const art of ['vorfahren', 'nachfahren']) {
       feld(art).onclick = () => baumZeigen(zustand.auswahl, art);
@@ -1692,10 +1706,9 @@ body.netz-vollbild-offen { overflow: hidden; }
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       pulsCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
       if (breite && !bereit) {
-        const ausLink = ausAdresse();
-        anwenden(ausLink || {art: 'gruppe', gruppe: 'g1'});
+        adresseAnzeigen();
         bereit = true;
-        } else if (breite) einpassen(!zoomBild);
+      } else if (breite) einpassen(!zoomBild);
     });
     ro.observe(canvas);
     const mo = new MutationObserver(aktualisiereFarben);

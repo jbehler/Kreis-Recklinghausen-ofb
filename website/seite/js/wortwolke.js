@@ -40,7 +40,18 @@
         element('span', anzahl + (anzahl === 1 ? ' Nennung' : ' Nennungen')));
       const liste = element('ol', '', 'wortliste');
       listen.set(id, liste);
-      details.append(kopf, liste);
+      details.append(kopf);
+      if (eintraege[0].pid) {
+        const aktionen = element('div', '', 'wortaktionen');
+        const ziel = '#Horneburg/netz/' + encodeURIComponent(id);
+        for (const [text, pfad] of [['Nachfahren', '/nachfahren'], ['Vorfahren', '/vorfahren'], ['Familiennetz', '']]) {
+          const link = element('a', text);
+          link.href = ziel + pfad;
+          aktionen.append(link);
+        }
+        details.append(aktionen);
+      }
+      details.append(liste);
       if (id) reihenfolge.push({details, titel, anzahl});
       else gruppiert.append(details);
     }
