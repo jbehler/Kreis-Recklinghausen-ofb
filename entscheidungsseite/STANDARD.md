@@ -109,6 +109,6 @@ Pflicht: `titel`, `kennung`, `pakete`, je Eintrag `id`, `k`, `felder`, je Feld `
 | Thema | Kennung | Vorschlags-CSV | Ort der Seite | Stand |
 |---|---|---|---|---|
 | P 7 Gegenlesung Horneburg | `p7gegenlesung` | `horneburg/p7_gegenlesung.csv` | privates Claude-Artefakt „P 7 Gegenlesung Horneburg“ (Slug `b265a65e-e660-4699-bf8e-0c9b11a66ad4`) | Paket 1 (Taufen 1779–1781) entschieden und übernommen 14.12.2026 |
-| Fimpler/Templer Horneburg (Taufe 1900 = Familie Fimpler × Schulte?) | `fimpler_templer` | `horneburg/fimpler_templer_vorschlaege.csv` | privates Claude-Artefakt „Fimpler Templer Horneburg“ (Slug `Hzn9fxJRfRGq7xMrvxRr8X`) | Paket 1 (3 Felder) wartet auf Jörg, 20.12.2026 |
+| Fimpler/Templer Horneburg (Taufe 1900 = Familie Fimpler × Schulte?) | `fimpler_templer` | `horneburg/fimpler_templer_vorschlaege.csv` | privates Claude-Artefakt „Fimpler Templer Horneburg“ (Slug `Hzn9fxJRfRGq7xMrvxRr8X`) | Paket 1 (3 Felder) entschieden (alle J) und übernommen 20.12.2026 |
 
 Die Seite von Paket 1 entstand vor diesem Standard (Daten noch mit `bisher`/`p7` statt `werte`); ab Paket 2 wird sie mit `vorlage.html` gebaut, die Speicherschlüssel bleiben gleich.

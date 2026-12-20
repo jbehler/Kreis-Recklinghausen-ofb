@@ -56270,6 +56270,9 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02208%2Fmets.xml&tx_dlf[page]=101 (ID STA_S_1929-082)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg, Hauptstraße 25; † Horneburg, Hauptstraße 25
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: Ehefrau des Invaliden Heinrich Josef Fimpler
+1 NOTE Identifizierung: Maria Schulte, getauft 1858 (HOR_KB006_1-039-02), Tochter des Bäckers Wilhelm Schulte und der Elisabeth Schulte Meckinghoven, heiratete 1877 Heinrich Joseph Fimpler (STA_H_1877-021) (
+2 CONC HOR_KB008_1-004-04). Sie ist die Mutter der am 5.2.1900 getauften Bertha Henriette Fimpler (HOR_KB007-069-07), das Standesamt nennt beim Tod des Kindes 1903 die Mutter Maria geb. Schulte (STA_S_1903-1
+2 CONC 30). Sie starb am 12.7.1929 in Horneburg als Ehefrau des Invaliden Heinrich Josef Fimpler (STA_S_1929-082). (von Jörg bestätigt 12/2026)
 1 FAMC @F01504@
 1 FAMS @F01610@
 0 @I05467@ INDI
@@ -63123,6 +63126,11 @@
 0 @I05906@ INDI
 1 NAME Joseph Heinrich /Fimpler/
 1 SEX M
+1 NOTE Identifizierung: Heinrich Joseph Fimpler, geb. 3.4.1850 in Hagem (Kirchspiel Datteln), Musikus, heiratete am 15.10.1877 standesamtlich und am 16.10.1877 kirchlich Maria Schulte (STA_H_1877-021) (HOR_K
+2 CONC B008_1-004-04). Als Heinrich Fimpler, Bergmann, ließ er am 5.2.1900 mit Maria Schulte die Tochter Bertha Henriette taufen (HOR_KB007-069-07), dort früher Templer? gelesen, im Bild steht wie in den übr
+2 CONC igen Taufen derselben Hand Fimpler (vgl. Elisabeth 1897, Vater ebenfalls Bergmann (HOR_KB007-065-03)). Bertha Henriette starb am 30.8.1903 mit 3 Jahren 7 Monaten als Tochter des Heinrich Fimpler und d
+2 CONC er Maria geb. Schulte in Horneburg Nr. 35 (STA_S_1903-130) (HOR_KB008_2-060-08), der Wohnung der Familie Fimpler seit 1880 (STA_S_1880-034). Eine andere Familie Heinrich und Maria Schulte gibt es zu d
+2 CONC ieser Zeit in Horneburg nicht. (von Jörg bestätigt 12/2026)
 1 FAMS @F01610@
 0 @I05907@ INDI
 1 NAME Ferdinand /Lucas/
@@ -73551,26 +73559,6 @@
 1 NAME Anna /Goos/
 1 SEX F
 1 FAMS @F01770@
-0 @I06603@ INDI
-1 NAME Bertha Henriette /Templer/
-1 SEX F
-1 CHR
-2 DATE 5 FEB 1900
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Heinrich Brinkert?, Elisabeth Brune
-2 SOUR @S57@
-3 PAGE KB007, Bild 69, S. 67: 5. Februar [1900]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=69 (ID HOR_KB007-069-07)
-1 NOTE Taufeintrag unsicher: Vater_NN, Pate1
-1 FAMC @F01758@
-0 @I06604@ INDI
-1 NAME Heinrich /Templer/
-1 SEX M
-1 FAMS @F01758@
-0 @I06605@ INDI
-1 NAME Maria /Schulte/
-1 SEX F
-1 FAMS @F01758@
 0 @I06606@ INDI
 1 NAME Joseph Heinrich /Teigeler/
 1 SEX M
@@ -76706,6 +76694,14 @@
 0 @I06886@ INDI
 1 NAME Bertha Henriette /Fimpler/
 1 SEX F
+1 CHR
+2 DATE 5 FEB 1900
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Heinrich Brinkert?, Elisabeth Brune
+2 SOUR @S57@
+3 PAGE KB007, Bild 69, S. 67: 5. Februar [1900]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=69 (ID HOR_KB007-069-07)
+1 NOTE Taufeintrag unsicher: Pate1
 1 DEAT
 2 DATE 30 AUG 1903
 2 CAUS Krämpfe
@@ -76728,6 +76724,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=133 (ID STA_S_1903-130)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 35; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Anzeigenden (Maschinist Heinrich Fimpler) und seiner Ehefrau Maria geb. Schulte; Ehe: -
+1 FAMC @F01610@
 0 @I06887@ INDI
 1 NAME Friedrich Wilhelm /Heitfeld/
 1 SEX M
@@ -103134,6 +103131,7 @@
 1 CHIL @I06372@
 1 CHIL @I06449@
 1 CHIL @I06508@
+1 CHIL @I06886@
 0 @F01611@ FAM
 1 HUSB @I05063@
 1 WIFE @I05404@
@@ -105130,10 +105128,6 @@
 1 HUSB @I06598@
 1 WIFE @I06599@
 1 CHIL @I06597@
-0 @F01758@ FAM
-1 HUSB @I06604@
-1 WIFE @I06605@
-1 CHIL @I06603@
 0 @F01759@ FAM
 1 HUSB @I06614@
 1 WIFE @I06615@
