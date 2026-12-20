@@ -63148,6 +63148,8 @@
 2 CONC pler und Catharina geb. Kottmann, wohnhaft in Horneburg (STA_H_1877-021), das Kirchenbuch den Vater Fimpeler, Musikant (HOR_KB008_1-004-04). Wilhelm Fimpler, Musikus, und Maria Catharina Kottmann ließ
 2 CONC en 1867 in Horneburg die Tochter Josephine taufen (HOR_KB007-011-07). Catharina Fimpler geb. Kottmann starb 1884 in Horneburg Nr. 35, den Tod zeigte ihr Sohn Heinrich an (STA_S_1884-010), Wilhelm Fimp
 2 CONC ler starb 1897 als Witwer in Horneburg Nr. 35, Anzeigender Heinrich Fimpler (STA_S_1897-051). (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Am 28.1.1902 brachte Maria Fimpler geb. Schulte, Ehefrau des Bergmanns Heinrich Fimpler, in der Wohnung Horneburg Nr. 35 ein totes Mädchen zur Welt (STA_S_1902-012). Die Eltern sind H
+2 CONC einrich Joseph Fimpler und Maria Schulte, verheiratet 1877 (HOR_KB008_1-004-04), die von 1880 bis 1905 in Horneburg Nr. 35 wohnten. (von Jörg bestätigt 12/2026)
 1 FAMC @F01565@
 1 FAMS @F01610@
 0 @I05907@ INDI
@@ -75275,6 +75277,9 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02181%2Fmets.xml&tx_dlf[page]=15 (ID STA_S_1902-012)
 1 NOTE Sterbeeintrag Standesamt: totgeboren; Horneburg Nr. 35; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: ; Eltern: Tochter des Bergmanns Heinrich Fimpler und seiner Ehefrau Maria geb. Schulte, beide kath., zu Horneburg Nr. 35; Ehe: -
+1 NOTE Identifizierung: Am 28.1.1902 brachte Maria Fimpler geb. Schulte, Ehefrau des Bergmanns Heinrich Fimpler, in der Wohnung Horneburg Nr. 35 ein totes Mädchen zur Welt (STA_S_1902-012). Die Eltern sind H
+2 CONC einrich Joseph Fimpler und Maria Schulte, verheiratet 1877 (HOR_KB008_1-004-04), die von 1880 bis 1905 in Horneburg Nr. 35 wohnten. (von Jörg bestätigt 12/2026)
+1 FAMC @F01610@
 0 @I06756@ INDI
 1 NAME Franz /Render/
 1 SEX M
@@ -103141,6 +103146,7 @@
 1 CHIL @I06372@
 1 CHIL @I06449@
 1 CHIL @I06508@
+1 CHIL @I06755@
 1 CHIL @I06886@
 0 @F01611@ FAM
 1 HUSB @I05063@
