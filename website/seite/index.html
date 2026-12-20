@@ -1097,10 +1097,14 @@ body.netz-vollbild-offen { overflow: hidden; }
       const pfad = decodeURIComponent(location.hash.slice(1)).split('/netz/')[1];
       const v = ausText(pfad) || {art: 'gruppe', gruppe: 'g1'};
       anwenden(v);
-      const richtung = pfad?.split('/')[1];
-      if (v.art === 'person' && !knoten[v.person][4] && ['vorfahren', 'nachfahren'].includes(richtung)) {
+      if (v.art !== 'person' || knoten[v.person][4]) return;
+      const aktion = pfad?.split('/')[1];
+      if (aktion === 'merken') {
+        if (personMerken(v.person)) zeichnen();
+        adresseSchreiben(false);
+      } else if (['vorfahren', 'nachfahren'].includes(aktion)) {
         const adresse = location.hash;
-        const dialog = baumZeigen(v.person, richtung);
+        const dialog = baumZeigen(v.person, aktion);
         dialog.addEventListener('close', () => {
           if (location.hash === adresse) adresseSchreiben(false);
         }, {once: true});
@@ -1226,6 +1230,16 @@ body.netz-vollbild-offen { overflow: hidden; }
       alleGemerktenZeigen();
       canvas.scrollIntoView({block: 'nearest'});
     });
+    function personMerken(id) {
+      if (gemerkt.has(id)) {
+        merkstatus.textContent = knoten[id][1] + ' steht bereits auf der Merkliste.';
+        return false;
+      }
+      gemerkt.add(id);
+      merkeInListe(id);
+      merkstatus.textContent = knoten[id][1] + ' gemerkt.';
+      return true;
+    }
     merken.addEventListener('click', () => {
       const {id, anzahl} = findeUmfeld();
       const fehler = feld('fehler');
@@ -1238,13 +1252,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       fehler.hidden = true;
       vorschauBeenden();
       eingabe.value = vorschlaege[id];
-      if (gemerkt.has(id)) {
-        merkstatus.textContent = knoten[id][1] + ' steht bereits auf der Merkliste.';
-        return;
-      }
-      gemerkt.add(id);
-      merkeInListe(id);
-      merkstatus.textContent = knoten[id][1] + ' gemerkt.';
+      if (!personMerken(id)) return;
       if (zustand.merklisteImBlick) {
         alleGemerktenZeigen();
       } else {
