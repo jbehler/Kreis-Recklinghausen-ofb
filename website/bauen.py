@@ -877,6 +877,49 @@ def ds_quellen(ziel):
                        min(jj) if jj else "", max(jj) if jj else "", stand, z["Bemerkung"], z["Link"]])
     schreib(ziel / "quellen.csv",
             ["Ort", "Signatur", "Art", "Zeitraum", "Bilder", "Eintraege", "Von", "Bis", "Stand", "Bemerkung", "Link"], zeilen)
+    return zeilen
+
+
+def spannen(zeitraum):
+    """Zeitraum laut Matricula als Jahresspannen, z. B. "1734 - 1762 1769 - 1779" -> "1734-1762,1769-1779",
+    "1739, 1754" -> "1739-1739,1754-1754"; "ohne Datum" -> ""."""
+    return ",".join(f"{a}-{b or a}" for a, b in re.findall(r"(\d{4})(?:\s*-\s*(\d{4}))?", zeitraum or ""))
+
+
+def ds_quellen_zeit(ziel, quellen):
+    """Zeitleiste der Quellen für die Übersicht: nur erfasste Bücher und Bücher in Arbeit (Wunsch Jörg 12/2026),
+    gegliedert nach Quellenart -> Band -> Teil. Mischbücher (KB001_1, KB001_2 …) bilden einen Band KB001.
+    Spannen = Zeitraum laut Matricula bzw. Register, Von/Bis = Jahre der erfassten Einträge."""
+    zeilen = []
+    for ort, sig, art, zeitraum, _bilder, anzahl, von, bis, stand, _bem, link in quellen:
+        if not (stand == "erfasst" or stand.startswith("in Arbeit")):
+            continue
+        if sig.startswith("Standesamt"):
+            kat, band = "Standesamt", sig
+        else:
+            kat = ("Abschriften" if sig.startswith("AS") else "Zivilstandsregister" if sig.startswith("ZR")
+                   else "Register" if sig.startswith("R") else "Kirchenbücher")
+            band = re.sub(r"_\d+$", "", sig)
+        zeilen.append([ort, kat, band, sig, art, zeitraum, spannen(zeitraum), von, bis, anzahl, stand, link])
+    # Einzelne Einträge aus Kirchenbüchern anderer Pfarreien, die Horneburger Teilbäume verbinden.
+    ausw = defaultdict(list)
+    for z in lies(HOR / "auswaertige_eintraege.csv"):
+        ausw[(f"{z['Ort']} {z['Pfarrei']}", z["Signatur"])].append(z)
+    for (pfarrei, sig), ee in sorted(ausw.items()):
+        jj = [j for j in (jahr(e["Datum_ISO"]) for e in ee) if j]
+        arten = ", ".join(dict.fromkeys({"Taufe": "Taufen", "Heirat": "Heiraten"}.get(e["Art"], e["Art"]) for e in ee))
+        link = ee[0]["Link"].split("?")[0]
+        zeilen.append(["Horneburg", "Auswärtige Kirchenbücher", pfarrei, sig, arten, "", "",
+                       min(jj) if jj else "", max(jj) if jj else "", len(ee), "erfasst", link])
+    # Entnazifizierungs- und NS-Akten: Laufzeit der Akten ist nicht erfasst, deshalb ohne Spanne.
+    akten = defaultdict(list)
+    for z in lies(HOR / "entnazifizierung.csv"):
+        akten[z["Signatur"]].append(z)
+    for sig, ee in akten.items():
+        zeilen.append(["Horneburg", "Entnazifizierungsakten", sig, sig, "Akte", "", "", "", "",
+                       len({e["Taufe_ID"] for e in ee}), "erfasst", ee[0]["Link"]])
+    schreib(ziel / "quellen_zeit.csv", ["Ort", "Kategorie", "Band", "Signatur", "Art", "Zeitraum", "Spannen",
+                                        "Von", "Bis", "Eintraege", "Stand", "Link"], zeilen)
 
 
 NETZ_MIN_PERSONEN = 5   # kleinere getrennte Gruppen stehen nicht in der Auswahlliste (nur über die Suche)
@@ -1179,7 +1222,7 @@ def main():
     ds_mutter_kind(daten)
     ds_berufe(daten)
     ds_entscheidungen(daten)
-    ds_quellen(daten)
+    ds_quellen_zeit(daten, ds_quellen(daten))
     if not a.ohne_netz:
         familiennetz(daten, namen, netznamen)
     wortwolken(wolke, bilder, daten)

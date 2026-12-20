@@ -30,6 +30,7 @@ window.dash = (() => {
     berufe: 'daten/berufe.csv',
     vornamen: 'daten/vornamen.csv',
     quellen: 'daten/quellen.csv',
+    quellen_zeit: 'daten/quellen_zeit.csv',
     entscheidungen: 'daten/entscheidungen.csv'
   };
   const zustand = {};

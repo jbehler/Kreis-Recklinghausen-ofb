@@ -20,6 +20,13 @@ website/
 ```
 `website/_site/` wird **nicht** eingecheckt. Bei jedem Push auf `main` baut GitHub Actions (`.github/workflows/website.yml`) die Seite neu und veröffentlicht sie mit GitHub Pages.
 
+**Quellen im Zeitverlauf** (Übersicht, unter „Ereignisse im Zeitverlauf“) – `ds_quellen_zeit()` in `bauen.py` schreibt
+`daten/quellen_zeit.csv`: nur erfasste Bücher und Bücher in Arbeit (Wunsch Jörg 12/2026), gegliedert nach
+Kategorie → Band → Teil. Mischbücher (`KB001_1`, `KB001_2` …) bilden einen Band `KB001`. Dazu kommen die auswärtigen
+Kirchenbücher aus `horneburg/auswaertige_eintraege.csv` (je Pfarrei) und die Akten aus `horneburg/entnazifizierung.csv`.
+Heller Balken = Laufzeit laut Matricula/Register (`Zeitraum` in `quellen_stamm.csv`), kräftiger Balken = Jahre der
+erfassten Einträge, schraffiert = in Arbeit. Die Laufzeit der Entnazifizierungsakten ist nicht erfasst.
+
 **Personenkarte im Familiennetz** – `personenbelege()` in `bauen.py` erzeugt aus Personen, Familien,
 Originaleinträgen und den Identifizierungsnotizen des zugehörigen GEDCOM-Exports kleine JSON-Dateien
 unter `daten/personen/`. Die Karte lädt beim Anklicken nur die Gruppe der jeweiligen Personen-ID.
