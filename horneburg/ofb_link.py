@@ -1061,54 +1061,62 @@ if os.path.exists(P("wikitree_ids_manuell.csv")):
 def sortkey(k):
     q = info[k]["q"]
     return q.get("Datum_ISO") or q.get("Datum_Tod") or q.get("Datum_Begraebnis") or "9999"
-# PIDs sind feste Schlüssel der Personen (mit Jörg abgestimmt 12/2026): pid_register.csv hält für jede Erwähnung
-# die PID ihrer Person. Eine Person behält die PID, die die meisten ihrer Erwähnungen schon tragen. Werden zwei
-# Personen zusammengeführt, bleibt die PID mit mehr Erwähnungen (bei Gleichstand die kleinere), die andere steht
-# in pid_verlauf.csv mit ihrem Nachfolger. Wird eine Person getrennt, behält der Teil mit mehr Erwähnungen die
-# PID. Neue Personen bekommen die nächste freie Nummer (nach Datum sortiert). Eine PID wird nie neu vergeben.
-# Horneburger Personen I…, Personen nur aus auswärtigen Einträgen A… (eigene Zählung).
+# Feste Schlüssel (mit Jörg abgestimmt 12/2026): Ein Register hält für jeden Schlüssel (Personen: Erwähnung,
+# Familien: Heirat/Taufe/auswärtiger Eintrag) die ID seiner Gruppe fest. Eine Gruppe behält die ID, die die meisten
+# ihrer Schlüssel schon tragen. Werden zwei Gruppen zusammengeführt, bleibt die ID mit mehr Schlüsseln (bei
+# Gleichstand die kleinere), die andere steht mit Nachfolger im Verlauf. Wird eine Gruppe getrennt, behält der Teil
+# mit mehr Schlüsseln die ID. Neue Gruppen bekommen die nächste freie Nummer (in der Reihenfolge `ordnung`).
+# Eine ID wird nie neu vergeben.
+def feste_ids(gruppen, praefixe, ordnung, stellen, register, verlauf_datei, schluessel_spalte, id_spalte):
+    reg = {z[schluessel_spalte]: z[id_spalte] for z in L(register)} if os.path.exists(P(register)) else {}
+    verlauf = L(verlauf_datei) if os.path.exists(P(verlauf_datei)) else []
+    pf_von = lambda x: re.match(r"[A-Z]*", x).group()
+    zaehl = []   # (Anzahl Schlüssel mit dieser ID, ID, Gruppe)
+    for i, g in enumerate(gruppen):
+        c = defaultdict(int)
+        for k in g:
+            if k in reg and pf_von(reg[k]) == praefixe[i]:
+                c[reg[k]] += 1
+        zaehl += [(n_, x, i) for x, n_ in c.items()]
+    ids, vergeben = {}, set()
+    for n_, x, i in sorted(zaehl, key=lambda z: (-z[0], z[1], z[2])):
+        if i not in ids and x not in vergeben:
+            ids[i] = x; vergeben.add(x)
+    benutzt = set(reg.values()) | {z[id_spalte] for z in verlauf} | {z["Nachfolger"] for z in verlauf}
+    naechste = {pf: max([int(x[len(pf):]) for x in benutzt if x and pf_von(x) == pf] or [0]) + 1 for pf in stellen}
+    for i in sorted((i for i in range(len(gruppen)) if i not in ids), key=lambda i: ordnung[i]):
+        pf = praefixe[i]
+        ids[i] = f"{pf}{naechste[pf]:0{stellen[pf]}d}"; naechste[pf] += 1
+    neu = {k: ids[i] for i, g in enumerate(gruppen) for k in g}
+    # IDs, die verschwinden: Nachfolger ist die ID, bei der die meisten ihrer Schlüssel jetzt stehen
+    alt = defaultdict(lambda: defaultdict(int))
+    for k, x in reg.items():
+        if k in neu:
+            alt[x][neu[k]] += 1
+    bekannt = {z[id_spalte] for z in verlauf}
+    heute = datetime.date.today().isoformat()
+    for x in sorted(set(reg.values()) - set(neu.values()) - bekannt):
+        nf = max(alt[x].items(), key=lambda z: (z[1], z[0]))[0] if alt[x] else ""
+        verlauf.append({id_spalte: x, "Nachfolger": nf, "Datum": heute,
+                        "Grund": "zusammengeführt" if nf else "kein Eintrag mehr"})
+    with open(P(register), "w", encoding="utf-8-sig", newline="") as f_:
+        w_ = csv.writer(f_, delimiter=";"); w_.writerow([schluessel_spalte, id_spalte])
+        w_.writerows(sorted(neu.items(), key=lambda z: (z[1], z[0])))
+    if verlauf:
+        with open(P(verlauf_datei), "w", encoding="utf-8-sig", newline="") as f_:
+            w_ = csv.DictWriter(f_, [id_spalte, "Nachfolger", "Datum", "Grund"], delimiter=";")
+            w_.writeheader(); w_.writerows(verlauf)
+    return [ids[i] for i in range(len(gruppen))]
+
+# Personen: Horneburger Personen I…, Personen nur aus auswärtigen Einträgen A… (eigene Zählung);
+# Register pid_register.csv (Erwähnung -> PID), Verlauf pid_verlauf.csv
 ist_aus = lambda k: k.startswith("A:")
-REGISTER, VERLAUF = "pid_register.csv", "pid_verlauf.csv"
-reg = {z["Erwaehnung"]: z["PID"] for z in L(REGISTER)} if os.path.exists(P(REGISTER)) else {}
-verlauf = L(VERLAUF) if os.path.exists(P(VERLAUF)) else []
 gruppen = list(gruppen_p.values())
-praefix = lambda g: "A" if all(map(ist_aus, g)) else "I"
-zaehl = []   # (Anzahl Erwähnungen mit dieser PID, PID, Gruppe)
-for i, g in enumerate(gruppen):
-    c = defaultdict(int)
-    for k in g:
-        if reg.get(k, "")[:1] == praefix(g):
-            c[reg[k]] += 1
-    zaehl += [(n_, p_, i) for p_, n_ in c.items()]
-pid_g, vergeben = {}, set()
-for n_, p_, i in sorted(zaehl, key=lambda x: (-x[0], x[1], x[2])):
-    if i not in pid_g and p_ not in vergeben:
-        pid_g[i] = p_; vergeben.add(p_)
-benutzt = set(reg.values()) | {z["PID"] for z in verlauf} | {z["Nachfolger"] for z in verlauf}
-naechste = {pf: max([int(x[1:]) for x in benutzt if x[:1] == pf and x[1:].isdigit()] or [0]) + 1 for pf in "IA"}
-gkey = lambda i: ((min(sortkey(k) for k in gruppen[i] if not ist_aus(k)), "") if praefix(gruppen[i]) == "I"
-                  else (min(sortkey(k) for k in gruppen[i]), min(gruppen[i])))
-for i in sorted((i for i in range(len(gruppen)) if i not in pid_g), key=gkey):
-    pf = praefix(gruppen[i])
-    pid_g[i] = f"{pf}{naechste[pf]:05d}"; naechste[pf] += 1
-pid = {k: pid_g[i] for i, g in enumerate(gruppen) for k in g}
-# PIDs, die verschwinden: Nachfolger ist die PID, bei der die meisten ihrer Erwähnungen jetzt stehen
-_alt = defaultdict(lambda: defaultdict(int))
-for k, p_ in reg.items():
-    if k in pid:
-        _alt[p_][pid[k]] += 1
-_bekannt = {z["PID"] for z in verlauf}
-_heute = datetime.date.today().isoformat()
-for p_ in sorted(set(reg.values()) - set(pid.values()) - _bekannt):
-    nf = max(_alt[p_].items(), key=lambda x: (x[1], x[0]))[0] if _alt[p_] else ""
-    verlauf.append({"PID": p_, "Nachfolger": nf, "Datum": _heute,
-                    "Grund": "zusammengeführt" if nf else "keine Erwähnung mehr"})
-with open(P(REGISTER), "w", encoding="utf-8-sig", newline="") as f_:
-    w_ = csv.writer(f_, delimiter=";"); w_.writerow(["Erwaehnung", "PID"])
-    w_.writerows(sorted(pid.items(), key=lambda x: (x[1], x[0])))
-if verlauf:
-    with open(P(VERLAUF), "w", encoding="utf-8-sig", newline="") as f_:
-        w_ = csv.DictWriter(f_, ["PID", "Nachfolger", "Datum", "Grund"], delimiter=";"); w_.writeheader(); w_.writerows(verlauf)
+_pf = ["A" if all(map(ist_aus, g)) else "I" for g in gruppen]
+_ord = [((min(sortkey(k) for k in g if not ist_aus(k)), "") if pf == "I" else (min(sortkey(k) for k in g), min(g)))
+        for g, pf in zip(gruppen, _pf)]
+_ids = feste_ids(gruppen, _pf, _ord, {"I": 5, "A": 5}, "pid_register.csv", "pid_verlauf.csv", "Erwaehnung", "PID")
+pid = {k: _ids[i] for i, g in enumerate(gruppen) for k in g}
 
 # Familien: jede fam_uf-Wurzel mit Mann/Frau-Personen
 familien = {}
@@ -1163,6 +1171,7 @@ for z, mm, fm, km, ist_heirat in _einheiten:
         f = aus_fam.setdefault(schl, {"mann": mann, "frau": frau, "heirat": [], "taufen": [], "auswaertig": True,
                                       "aus_heirat": [], "aus_kinder": set(), "aus": []})
         f["aus"].append(z)
+    f.setdefault("anker", []).append("A:" + (mm or fm))   # Schlüssel für die feste FID
     if ist_heirat:
         f["aus_heirat"].append(z)
     if km:
@@ -1339,7 +1348,7 @@ for (t_, q_, z_) in sorted(ERZWUNGEN):
         ziel_f = fam_nach_fid[ef[0]]
     else:
         fid_g = f"FA_G{geschw_n + 1:04d}"
-        ziel_f = {"id": fid_g, "mann": "", "frau": "", "heirat": [], "taufen": [], "auswaertig": True,
+        ziel_f = {"id": fid_g, "anker": [f"G:{q_}|{z_}"], "mann": "", "frau": "", "heirat": [], "taufen": [], "auswaertig": True,
                   "aus_heirat": [], "aus_kinder": set(), "aus": [], "tod_kinder": set(), "man_kinder": set()}
         familien[f"GESCHW:{geschw_n + 1}"] = ziel_f
         fam_nach_fid[fid_g] = ziel_f
@@ -1364,7 +1373,14 @@ for p in [p for p in personen if p.startswith("A") and _auf.f(p) not in _mit_hor
     del personen[p]
 for r in [r for r, f in familien.items() if f["auswaertig"] and _auf.f("FAM:" + f["id"]) not in _mit_hor]:
     del familien[r]
-_neu = {f["id"]: f"FA{n:04d}" for n, f in enumerate(sorted((f for f in familien.values() if f["auswaertig"]), key=lambda f: f["id"]), 1)}
+# Feste FIDs (wie die PIDs, mit Jörg abgestimmt 12/2026): Schlüssel einer Familie sind ihre Heiraten (H:<ID>),
+# Taufen (T:<ID>), auswärtigen Einträge (A:<Erwähnung des Elternteils>) und Geschwister-Entscheidungen (G:…).
+# Register fid_register.csv, Verlauf fid_verlauf.csv. Neue Familien in der Reihenfolge der vorläufigen IDs.
+_fl = sorted(familien.values(), key=lambda f: f["id"])
+_fg = [[f"H:{h['ID']}" for h in f["heirat"]] + [f"T:{t['ID']}" for t in f["taufen"]] + f.get("anker", []) for f in _fl]
+_fids = feste_ids(_fg, ["FA" if f["auswaertig"] else "F" for f in _fl], [f["id"] for f in _fl], {"F": 5, "FA": 4},
+                  "fid_register.csv", "fid_verlauf.csv", "Schluessel", "FID")
+_neu = {f["id"]: x for f, x in zip(_fl, _fids)}
 for f in familien.values():
     f["id"] = _neu.get(f["id"], f["id"])
 for d in personen.values():
