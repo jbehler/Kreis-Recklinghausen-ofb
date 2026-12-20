@@ -51,6 +51,14 @@
 #themen a, .netz-link { color: var(--akzent); padding: 6px 12px; min-height: 36px; border-radius: 9px; font-size: 14px; }
 #themen a:hover, .netz-link { background: var(--hell); }
 #themen a[aria-current], .netz-link:hover { background: var(--akzent); color: var(--color-panel); }
+#wikitree ul { list-style: none; margin: 0; padding: 0; }
+#wikitree li {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  column-gap: 1.25rem; padding: 6px 0; border-bottom: 1px solid var(--color-border-line);
+  overflow-wrap: anywhere;
+}
+#wikitree li span:last-child { display: flex; flex-wrap: wrap; column-gap: .85rem; }
+#wikitree li a { color: var(--akzent); text-decoration: underline; text-underline-offset: 3px; }
 .titelzeile { justify-content: flex-start; align-items: baseline; margin-top: 8px; gap: 18px; }
 #kopf + .titelzeile h1 { font: 400 clamp(32px, 4vw, 46px)/1.1 Georgia, serif; letter-spacing: -.035em; color: var(--tinte); }
 #zeitraum { color: var(--color-fg-muted); font-size: 17px; font-variant-numeric: tabular-nums; }

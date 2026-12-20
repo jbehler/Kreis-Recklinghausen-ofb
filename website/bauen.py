@@ -937,7 +937,20 @@ def ds_quellen_zeit(ziel, quellen):
 NETZ_MIN_PERSONEN = 5   # kleinere getrennte Gruppen stehen nicht in der Auswahlliste (nur über die Suche)
 
 
-def familiennetz(ziel, namen, netznamen):
+def ds_wikitree(ziel):
+    """Profildaten nur aus den OFB-Namen und den dort hinterlegten WikiTree-IDs erzeugen."""
+    personen = []
+    nach_pid = {}
+    for p in lies(HOR / "ofb_personen.csv"):
+        ids = list(dict.fromkeys(i.strip() for i in p["WikiTree_ID"].split(",") if i.strip()))
+        if ids:
+            nach_pid[p["PID"]] = ids
+            personen.append(dict(nachname=p["Familienname"], vorname=p["Vorname"], profile=ids))
+    (ziel / "wikitree.json").write_text(json.dumps(personen, ensure_ascii=False), encoding="utf-8")
+    return nach_pid
+
+
+def familiennetz(ziel, namen, netznamen, wikitree):
     with tempfile.TemporaryDirectory() as tmp:
         r = subprocess.run([sys.executable, str(HOR / "netzwerk.py"), tmp], capture_output=True, text=True)
         if r.returncode:
@@ -953,7 +966,8 @@ def familiennetz(ziel, namen, netznamen):
             jahr = re.match(r"\d{4}", f["Heirat"])
             daten["heiraten"][f["FID"]] = jahr[0] if jahr else "?"
     daten["lebensdaten"] = netz_lebensdaten()
-    daten["lebensjahre"], daten["quellenanzahl"] = personenbelege(ziel, daten["lebensdaten"])
+    daten["lebensjahre"], daten["quellenanzahl"] = personenbelege(ziel, daten["lebensdaten"], wikitree)
+    daten["wikitree"] = wikitree
     daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
                            if p["Geschlecht"] in ("m", "w")}
     (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -973,7 +987,7 @@ def belegte_jahre(geburt, eintraege):
     return [min(jahre), max(jahre)] if jahre else None
 
 
-def personenbelege(ziel, lebensdaten):
+def personenbelege(ziel, lebensdaten, wikitree):
     """Personendetails getrennt vom Netz laden, je Datei höchstens 100 Personen."""
     quellen = {}
     for datei, art in (("taufen", "Taufe"), ("heiraten", "Heirat"), ("sterbefaelle", "Tod"),
@@ -1064,8 +1078,8 @@ def personenbelege(ziel, lebensdaten):
                                        quellen={i: quellen[i] for i in ids})
         if pid in akten:
             pakete[pid[:-2]][pid]["akten"] = akten[pid]
-        if p["WikiTree_ID"]:
-            pakete[pid[:-2]][pid]["wikitree"] = p["WikiTree_ID"].split(", ")
+        if pid in wikitree:
+            pakete[pid[:-2]][pid]["wikitree"] = wikitree[pid]
     ordner = ziel / "personen"
     ordner.mkdir(exist_ok=True)
     for gruppe, paket in pakete.items():
@@ -1239,8 +1253,9 @@ def main():
     ds_berufe(daten)
     ds_entscheidungen(daten)
     ds_quellen_zeit(daten, ds_quellen(daten))
+    wikitree = ds_wikitree(daten)
     if not a.ohne_netz:
-        familiennetz(daten, namen, netznamen)
+        familiennetz(daten, namen, netznamen, wikitree)
     wortwolken(wolke, bilder, daten)
     (daten / "stand.json").write_text(json.dumps({"erzeugt": date.today().isoformat()}), encoding="utf-8")
     versionieren(ziel)

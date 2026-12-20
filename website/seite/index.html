@@ -193,6 +193,18 @@ window.ofbZeige = () => {
     <div class="ofb-wolke" data-draw="wolke" data-source="nachnamen"></div>
   </section>
 
+  <section class="ofb-card" id="wikitree">
+    <div class="diagrammkopf">
+      <h2>WikiTree-Links</h2>
+      <select class="dash-select" id="wikitree-ansicht" aria-label="Ansicht der WikiTree-Links">
+        <option value="familien">Nach Familien gruppiert</option>
+        <option value="namen">Nach Nachname und Vorname</option>
+        <option value="id">Nach WikiTree-ID</option>
+      </select>
+    </div>
+    <div data-draw="wikitree" data-source="wikitree" data-ort="Horneburg"></div>
+  </section>
+
   <section class="ofb-card" id="netz">
     <div class="diagrammkopf">
       <h2>Familiennetz</h2>
@@ -2896,6 +2908,7 @@ fetch('daten/stand.json').then((r) => r.json()).then((s) => {
 }).catch(() => {});
 </script>
 </main>
+<script src="js/wikitree.js"></script>
 <script src="js/navigation.js"></script>
 </body>
 </html>

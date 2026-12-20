@@ -128,7 +128,7 @@
     return {karten, pfeile, familien, grade};
   }
 
-  function zeichneBaum(daten, layout, enden) {
+  function zeichneBaum(daten, layout, enden, mitWikiTree = false) {
     const {karten, pfeile = [], familien = [], grade = [], aeste = []} = layout;
     const palette = farben();
     const {akzent, grau, schrift, panel, hell, grund} = palette;
@@ -236,14 +236,28 @@
       rahmen(3, palette.linie);
       rahmen(0, ende ? hell : panel).attr('stroke', k.rahmen ?? (ende ? akzent : palette.linie))
         .attr('stroke-width', k.rahmen ? 3 : ende ? 2.5 : 1).attr('stroke-dasharray', daten.knoten[k.id][8] ? '5 3' : null);
-      karte.append('circle').attr('cy', 28).attr('r', 18).attr('fill', ende || k.partner ? panel : hell)
-        .attr('stroke', k.partner ? grau : 'none');
-      karte.append('path').attr('d', 'M-12 38 Q-12 23 0 29 Q12 23 12 38 Q0 49 -12 38 M-6 22 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0')
-        .attr('fill', ende ? akzent : grau);
+      const [pid] = daten.knoten[k.id];
+      const wikiTreeId = mitWikiTree && daten.wikitree?.[pid]?.[0];
+      if (wikiTreeId) {
+        // Der Profillink liegt über der Karte und ist getrennt von deren Schaltfläche bedienbar.
+        const profil = bild.append('a').attr('class', 'baum-wikitree')
+          .attr('transform', karte.attr('transform'))
+          .attr('href', 'https://www.wikitree.com/wiki/' + encodeURIComponent(wikiTreeId))
+          .attr('target', '_blank').attr('rel', 'noopener noreferrer');
+        const titel = 'WikiTree-Profil öffnen · ' + wikiTreeId;
+        profil.attr('aria-label', titel).append('title').text(titel);
+        profil.append('image').attr('href', 'wikitree-logo.png')
+          .attr('x', -18).attr('y', 10).attr('width', 36).attr('height', 36);
+      } else {
+        karte.append('circle').attr('cy', 28).attr('r', 18).attr('fill', ende || k.partner ? panel : hell)
+          .attr('stroke', k.partner ? grau : 'none');
+        karte.append('path').attr('d', 'M-12 38 Q-12 23 0 29 Q12 23 12 38 Q0 49 -12 38 M-6 22 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0')
+          .attr('fill', ende ? akzent : grau);
+      }
       const versatz = (namenshoehe - 17 * k.zeilen.length) / 2;
       k.zeilen.forEach((name, i) => text(karte, 0, 66 + versatz + 17 * i, name, 14, schrift, true));
       text(karte, 0, hoehe - 15, k.daten, 13, grau);
-      const [gesamt, familie] = daten.quellenanzahl[daten.knoten[k.id][0]];
+      const [gesamt, familie] = daten.quellenanzahl[pid];
       const zahlen = karte.append('g').attr('transform', 'translate(' + (breite / 2 - 22) + ',0)');
       zahlen.append('title').text('Quellen insgesamt: ' + gesamt + ', davon Familienbelege: ' + familie);
       text(zahlen, 0, 22, gesamt, 14, schrift, true);
@@ -275,6 +289,20 @@
     svg.attr('width', canvas.width).attr('height', canvas.height).attr('viewBox', '0 0 ' + w + ' ' + h);
     const kopie = baum.inhalt.node().cloneNode(true);
     kopie.querySelectorAll('.baum-merken').forEach(feld => feld.remove());
+    const logos = kopie.querySelectorAll('.baum-wikitree image');
+    if (logos.length) {
+      // Das exportierte SVG wird als Bild geladen und benötigt eingebettete Grafiken.
+      const antwort = await fetch(logos[0].getAttribute('href'));
+      if (!antwort.ok) throw new Error('Das WikiTree-Logo konnte nicht geladen werden.');
+      const grafik = await antwort.blob();
+      const eingebettet = await new Promise((resolve, reject) => {
+        const leser = new FileReader();
+        leser.onload = () => resolve(leser.result);
+        leser.onerror = () => reject(leser.error);
+        leser.readAsDataURL(grafik);
+      });
+      logos.forEach(logo => logo.setAttribute('href', eingebettet));
+    }
     kopie.setAttribute('transform', 'translate(' + ((w - baum.w) / 2) + ',' + (y + 16) + ')');
     svg.node().append(kopie);
     const bild = new Image();
@@ -353,7 +381,7 @@
       paarfarben(paare);
       layout.paare = paare;
     }
-    const baum = zeichneBaum(daten, layout, new Set([start]));
+    const baum = zeichneBaum(daten, layout, new Set([start]), true);
     // Beim Öffnen auch auf dem Smartphone die Partner der Ausgangsperson zeigen.
     baum.startX -= wurzel.x;
     baum.startBreite = ausdehnung(wurzel) + 32;

@@ -48,10 +48,12 @@ function personenbelege(feld, datumText) {
     }
     const sterbedaten = new Set(eigene.map(id => quellen[id]).filter(q => q.art === 'Tod' && q.datum).map(q => datumText(q.datum)));
     if (sterbedaten.size) inhalt.firstChild.append(' · † ' + [...sterbedaten].join(' / '));
-    if (sterbedaten.size > 1) inhalt.append(element('small', 'Die Quellen nennen unterschiedliche Sterbedaten.'));
     for (const id of wikitree) {
-      inhalt.append(verweis('WikiTree · ' + id, 'https://www.wikitree.com/wiki/' + encodeURIComponent(id), 'Profil öffnen'));
+      const zeile = element('div', '');
+      zeile.append(verweis('WikiTree · ' + id, 'https://www.wikitree.com/wiki/' + encodeURIComponent(id), 'Profil auf WikiTree öffnen'));
+      inhalt.append(zeile);
     }
+    if (sterbedaten.size > 1) inhalt.append(element('small', 'Die Quellen nennen unterschiedliche Sterbedaten.'));
     if (akten.length) {
       inhalt.append(element('h4', 'NS-Zeit und Entnazifizierung'));
       for (const akte of akten) {

@@ -4,7 +4,7 @@
   const themen = document.querySelector('#themen');
   const seiten = {
     namen: [
-      ['wolke', 'Wortwolke'], ['familien', 'Familiennamen'], ['vornamen', 'Vornamen']
+      ['wolke', 'Wortwolke'], ['wikitree', 'WikiTree-Links'], ['familien', 'Familiennamen'], ['vornamen', 'Vornamen']
     ],
     auswertungen: [
       ['monate', 'Jahreslauf'], ['heiratsalter', 'Heiratsalter'], ['erstes-kind', 'Erstes Kind'],
