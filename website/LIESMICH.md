@@ -26,8 +26,12 @@ unter `daten/personen/`. Die Karte lädt beim Anklicken nur die Gruppe der jewei
 Eigene Einträge und weitere Familienbelege bleiben getrennt. Bei Änderungen der Verknüpfungen müssen
 Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen.
 
-**Wortwolke** – Die Positionen in `wortpositionen.json` stammen aus dem Layout der
-PNG-Dateien. Die alphabetische Auswahl funktioniert auch ohne das Paket wordcloud.
+**Wortwolke** – Die Positionen in `wortpositionen.json` folgen der Zeichenreihenfolge
+der PNG-Dateien. Diese Reihenfolge für die Klickflächen beibehalten, damit Namen in
+Buchstabenlücken erreichbar bleiben. Nur die Auswahlliste alphabetisch sortieren.
+Sie funktioniert auch ohne das Paket wordcloud.
+Bei einer Auswahl bleibt die Wolke über der Quellenliste sichtbar. Nur der gewählte
+Name bleibt farbig, auch wenn weitere Namen in seinen Buchstabenlücken stehen.
 Die Liste lädt nur die Datei des ausgewählten Namens unter `daten/nennungen/`.
 Sie verwendet dieselben Rollen und Schreibvarianten wie die Familiennamenauswertung.
 In Horneburg ordnen Quellen-ID und Rolle die Nennungen den Personen zu. Weitere
