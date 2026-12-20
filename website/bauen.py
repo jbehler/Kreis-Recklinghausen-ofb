@@ -1181,15 +1181,16 @@ def wortwolken(wolke, ziel, daten):
         if not haeuf:
             continue
         wc = WordCloud(width=1600, height=900, background_color="white", random_state=7, prefer_horizontal=0.9,
-                       max_words=250, collocations=False,
+                       max_words=250, collocations=False, scale=4,
                        color_func=lambda word, **kw: farben[sum(map(ord, word)) % len(farben)])
         wc.generate_from_frequencies(haeuf).to_file(str(ziel / f"wolke_{ort.lower()}.png"))
         # Die Klickflächen aus derselben Schrift, Drehung und Position wie das PNG ableiten.
         positionen[ort] = {}
         for (wort, _), groesse, (y, x), drehung, _ in wc.layout_:
-            font = ImageFont.TransposedFont(ImageFont.truetype(wc.font_path, groesse), orientation=drehung)
+            font = ImageFont.TransposedFont(ImageFont.truetype(wc.font_path, groesse * wc.scale), orientation=drehung)
             _, _, w, h = font.getbbox(wort)
-            positionen[ort][wort] = [int(x) / wc.width, int(y) / wc.height, w / wc.width, h / wc.height]
+            positionen[ort][wort] = [int(x) / wc.width, int(y) / wc.height,
+                                     w / (wc.width * wc.scale), h / (wc.height * wc.scale)]
     (daten / "wortpositionen.json").write_text(json.dumps(positionen, ensure_ascii=False), encoding="utf-8")
 
 

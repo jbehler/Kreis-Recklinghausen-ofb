@@ -69,6 +69,9 @@ der Nennungen. Einträge ohne Zuordnung stehen separat. „Chronologisch“ zeig
 Nennungen in zeitlicher Folge und ist ohne Zuordnungen die einzige Ansicht.
 
 Die Wortwolke lässt sich bis auf 400 % vergrößern und durch Ziehen verschieben.
+Die Anordnung entsteht auf 1600 × 900 Punkten, die PNG-Datei mit 6400 × 3600 Pixeln.
+Beim Wechsel des Familiennamens im selben Ort bleiben Scrollposition, Ausschnitt
+und Vollbild erhalten. „Zur Quellenliste“ springt gezielt zu den Nennungen.
 Zum Zoomen dienen Plus und Minus, zwei Finger oder Strg/⌘ mit Mausrad.
 Ein Finger scrollt die Seite auch über der vergrößerten Wolke. Zwei Finger verschieben
 den Ausschnitt. Im Vollbild genügen ein Finger zum Verschieben und das Mausrad zum Zoomen.

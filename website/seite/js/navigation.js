@@ -79,6 +79,13 @@
     window.scrollTo(0, 0);
   });
   window.addEventListener('hashchange', ev => {
+    // „Namen“ öffnet standardmäßig die Wortwolke, auch ohne eigenes Thema im Link.
+    const wolkenort = url => new URL(url).hash.match(/^#([^/]+)\/namen(?:\/wolke(?:\/.*)?)?$/)?.[1];
+    const ort = wolkenort(ev.newURL);
+    if (ort && ort === wolkenort(ev.oldURL)) {
+      dash.draw('wolke');
+      return;
+    }
     anzeigen();
     if (!location.hash.includes('/netz/') || ev.oldURL.includes('/namen/')) window.scrollTo(0, 0);
   });

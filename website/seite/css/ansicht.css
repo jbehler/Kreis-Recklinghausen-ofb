@@ -332,7 +332,10 @@ body:has(.wortvoll) { overflow: hidden; }
 .wortgewaehlt a:is(:hover, :focus-visible) { outline-color: #555; background: transparent; }
 .wortkopf, #netz [data-n=namensfilter] { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .wortkopf { margin: 12px 0; }
-.wortkopf > :first-child, #netz [data-n=namensfilter] strong { flex: 1 1 240px; margin: 0; }
+.wortaktion, #netz [data-n=namensfilter] strong { flex: 1 1 240px; margin: 0; }
+/* Hinweis und Quellenbutton teilen sich den Platz, damit die Wolke beim Wechsel stehen bleibt. */
+.wortaktion { display: grid; align-items: center; justify-items: start; }
+.wortaktion > * { grid-area: 1 / 1; }
 .wortkopf button { background: var(--akzent); color: var(--color-panel); font: inherit; border: 0; border-radius: 8px; padding: 10px 14px; cursor: pointer; }
 .wortkopf select { max-width: 100%; }
 .ofb-wolke a { color: var(--akzent); }
