@@ -12,7 +12,7 @@ KB014 (vermutlich Aldekerk) wird nicht verknüpft und nicht ins GEDCOM übernomm
 Paten und Trauzeugen stehen als Text am Ereignis, nicht als eigene Personen.
 """
 import csv, os, re, sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, D)
@@ -1386,12 +1386,28 @@ for f in familien.values():
 for d in personen.values():
     d["eltern_fam"] = {_neu.get(x, x) for x in d["eltern_fam"]}
     d["ehe_fam"] = {_neu.get(x, x) for x in d["ehe_fam"]}
-print(f"Auswärtige: {sum(p.startswith('A') for p in personen)} Personen, {len(_neu)} Familien als Verbindung im Netz")
+print(f"Auswärtige: {sum(p.startswith('A') for p in personen)} Personen, {sum(f['auswaertig'] for f in familien.values())} Familien als Verbindung im Netz")
+
+GEBURTSZUSATZ = re.compile(r"(?:^|\s+)(?:geb\.?|geborene|geborne|nata)\s+(?=\S)", re.I)
+
+def haeufigster_familienname(d):
+    namen = [n for n in d["nn"] if n]
+    ausdruecklich = set()
+    if d["g"] == {"w"}:
+        # „Kleinalstedde geb. Rombeck“ zählt als eine Nennung von Rombeck.
+        teile = [GEBURTSZUSATZ.split(n, maxsplit=1) for n in namen]
+        ehenamen = {t[0] for t in teile if len(t) == 2}
+        ausdruecklich = {t[1] for t in teile if len(t) == 2 and any(c.isalpha() for c in t[1])}
+        # Bei „geb. …“ ohne weiteren Beleg bleibt die bisherige Angabe erhalten.
+        namen = [t[-1] for t in teile if t[-1] in ausdruecklich
+                 or (len(t) == 1 and t[0] not in ehenamen)] or namen
+    anzahl = Counter(namen)
+    return max(anzahl, key=lambda n: (anzahl[n], n in ausdruecklich, len(n)), default="")
 
 def bester_name(d):
     # Taufname bevorzugen, sonst längster
     vn = d["taufe"][0]["Kind_Vorname"] if d["taufe"] else max(d["vn"], key=len)
-    nn = max([n for n in d["nn"] if n], key=lambda n: (d["nn"].count(n), len(n)), default="")
+    nn = haeufigster_familienname(d)
     return sauber(vn), sauber(GEN.sub("", nn)) or sauber(nn), nn
 konflikte = []
 for p, d in personen.items():
@@ -1546,7 +1562,6 @@ G.append("0 TRLR")
 with open(P("horneburg_ofb.ged"), "w", encoding="utf-8", newline="\r\n") as f:
     f.write("\n".join(G) + "\n")
 
-from collections import Counter
 print(f"Erwähnungen {len(info)} -> Personen {len(personen)}, Familien {len(familien)}")
 print("Auto:", Counter(a['Typ'] for a in AUTO), "Vorschläge:", Counter(v['Typ'] for v in VORSCHLAG))
 print("Personen mit Taufe+Tod:", sum(1 for d in personen.values() if d['taufe'] and d['tod']),

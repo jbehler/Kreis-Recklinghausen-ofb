@@ -88,22 +88,30 @@
 #netz [data-n=suche] { flex: 2 1 510px; }
 #netz .n-suchfeld, #netz .n-verbindung label { flex: 1 1 220px; min-width: 0; }
 #netz input { width: 100%; }
+#netz input[data-merkpid] {
+  width: 22px; height: 22px; min-height: 0; padding: 0; margin: 3px;
+  accent-color: var(--akzent); cursor: pointer;
+}
+#netz [data-n=personenmerkfeld] { display: flex; }
+#netz .n-kette li { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 5px; }
+#netz .n-kette .n-beziehung { grid-column: 2; }
+#netz [data-n=speicherhinweis] { display: block; margin-block: 6px; color: var(--color-fg-muted); }
 #netz .n-suchfeld { position: relative; display: grid; gap: 4px; grid-template-columns: minmax(0, 1fr); }
 #netz .n-suchfeld input:not(:placeholder-shown) { padding-right: 42px; }
 #netz .n-suchfeld input:placeholder-shown + button { display: none; }
-#netz [data-n=suche-leeren] {
+#netz .n-suchfeld > button {
   position: absolute; right: 2px; bottom: 1px; width: 38px; height: 38px;
   background: transparent; color: var(--color-fg-muted); border: 0; border-radius: 8px;
   font: 22px/1 system-ui; cursor: pointer;
 }
-#netz [data-n=suche-leeren]:is(:hover, :focus-visible) { background: var(--hell); color: var(--akzent); }
+#netz .n-suchfeld > button:is(:hover, :focus-visible) { background: var(--hell); color: var(--akzent); }
 #netz .n-werkzeuge { display: flex; gap: 6px; }
 #netz .n-werkzeuge button {
   display: flex; align-items: center; justify-content: center; gap: 8px; position: relative;
   color: var(--akzent); background: var(--hell); border-color: transparent; padding: 10px 16px;
   min-height: 44px; font-size: 15px; font-weight: 600;
 }
-#netz .n-werkzeuge svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+#netz .n-werkzeuge svg, #netz .n-merkliste svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
 #netz .n-werkzeuge button:is([aria-expanded=true], [aria-pressed=true]) { background: var(--akzent); color: var(--color-panel); }
 #netz .n-zeit { font-size: 13px; color: var(--color-fg-muted); }
 #netz .n-jahr, #netz .n-zeitinfo { display: flex; align-items: center; gap: 6px; }
@@ -275,6 +283,12 @@ body:has(.wortvoll) { overflow: hidden; }
 .wortgewaehlt canvas { display: block; width: 100%; height: 100%; pointer-events: none; filter: saturate(2.5); }
 .wortquellen { scroll-margin-top: 12px; }
 .wortansichten { display: flex; flex-wrap: wrap; gap: 4px; margin: 14px 0; }
+.wortansichten label { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin-left: auto; font-size: 14px; min-width: 0; }
+.wortansichten select { min-width: 0; max-width: 100%; }
+@media (max-width: 740px) {
+  .wortansichten label { flex-basis: 100%; margin-top: 8px; }
+  .wortansichten select { flex: 1 1 260px; }
+}
 .wortansichten button {
   font: inherit; font-size: 15px; padding: 8px 12px; border-radius: 8px; cursor: pointer;
   background: var(--color-bg); color: var(--color-fg); border: 1px solid var(--color-border-line);
@@ -287,12 +301,28 @@ body:has(.wortvoll) { overflow: hidden; }
   overflow-wrap: anywhere; font-size: 15px;
 }
 .wortpersonen summary::-webkit-details-marker { display: none; }
+.wortpersonen summary:has([data-merkpid]) { position: relative; padding-inline-start: 36px; }
+.wortpersonen [data-merkpid] {
+  position: absolute; left: 7px; top: 11px; margin: 0; width: 21px; height: 21px;
+  accent-color: var(--akzent); cursor: pointer;
+}
 .wortpersonen summary::before { content: '›'; color: var(--akzent); font-size: 22px; line-height: 1; text-align: center; }
 .wortpersonen details[open] summary::before { transform: rotate(90deg); }
 .wortpersonen details[open] summary, .wortpersonen summary:hover { background: var(--hell); }
 .wortpersonen summary small { font-size: 14px; color: var(--color-fg-muted); }
 .wortpersonen summary span { color: var(--akzent); font-size: 14px; }
 .wortpersonen .wortliste { margin: 0 8px 12px; }
+.wortaktionen { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; }
+.wortaktionen a {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 40px;
+  padding: 4px 12px; border: 1px solid var(--color-border-line); border-radius: 8px;
+  font-weight: 600; text-decoration: none; background: var(--color-bg);
+}
+.wortaktionen a:is(:hover, :focus-visible) { background: var(--hell); border-color: var(--akzent); }
+@media (max-width: 480px) {
+  .wortaktionen { padding-inline: 0; gap: 4px; }
+  .wortaktionen a { flex: 1 1 auto; padding-inline: 4px; font-size: 13px; }
+}
 @media (max-width: 740px) {
   .wortpersonen summary { grid-template-columns: 1em minmax(0, 1fr) auto; gap: 2px 6px; padding-inline: 2px; }
   .wortpersonen summary small { grid-area: 2 / 2 / 3 / 4; }
@@ -302,7 +332,10 @@ body:has(.wortvoll) { overflow: hidden; }
 .wortgewaehlt a:is(:hover, :focus-visible) { outline-color: #555; background: transparent; }
 .wortkopf, #netz [data-n=namensfilter] { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .wortkopf { margin: 12px 0; }
-.wortkopf > :first-child, #netz [data-n=namensfilter] strong { flex: 1 1 240px; margin: 0; }
+.wortaktion, #netz [data-n=namensfilter] strong { flex: 1 1 240px; margin: 0; }
+/* Hinweis und Quellenbutton teilen sich den Platz, damit die Wolke beim Wechsel stehen bleibt. */
+.wortaktion { display: grid; align-items: center; justify-items: start; }
+.wortaktion > * { grid-area: 1 / 1; }
 .wortkopf button { background: var(--akzent); color: var(--color-panel); font: inherit; border: 0; border-radius: 8px; padding: 10px 14px; cursor: pointer; }
 .wortkopf select { max-width: 100%; }
 .ofb-wolke a { color: var(--akzent); }

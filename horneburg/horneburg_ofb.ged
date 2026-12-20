@@ -347,6 +347,12 @@
 3 PAGE KB014-01-T, Bild 206, Nr. 712: 1900, geb. 10. September 7 1/2 Uhr nachmittags, get. 16. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB014-01-T/?pg=206 (ID EIK_KB014-01-T-206-712)
 1 FAMC @FA0020@
+0 @A00039@ INDI
+1 NAME Joes Theod. /Hubbert/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0023@
 0 @I00001@ INDI
 1 NAME Wernerus /Wulf/
 1 SEX M
@@ -17508,11 +17514,19 @@
 0 @I02246@ INDI
 1 NAME Bernardus Henricus /Behlers/
 1 SEX M
+1 DEAT
+2 DATE 10 MAR 1767
+2 SOUR @S3@
+3 PAGE KB002_3, Bild 26, S. 99 li: 10ma Martii [1767]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_3/?pg=26 (ID HOR_KB002_3-026-07)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Behler-122
 1 NOTE Identifizierung: Bernardus Henricus Peler heiratete am 24.4.1736 in Horneburg Anna Margaretha Gysenberg; er legte ein Entlassungsschreiben seiner Heimatpfarrei vor, die nicht genannt wird (HOR_KB002_2
 2 CONC -009-07). Das Paar ließ in Horneburg Kinder taufen, zuletzt am 17.6.1745 Catharina Elisabetha, Tochter von Joannes Bernardus Belers und Anna Margaretha Gysenberg (HOR_KB002_1-021-05). Die Mutter starb
 2 CONC  am 14.7.1745 als „Anna Margaretha Gysenbergs conducta Belers“ (HOR_KB002_3-014-06). Am 14.3.1747 heiratete Joannes Bernardus Behler in Horneburg Maria Catharina Schulte (HOR_KB002_2-013-04). Dass es 
 2 CONC derselbe Mann ist, zeigt der Tod der Tochter aus erster Ehe am 16.9.1747: Ihre Eltern heißen dort Bernardus Behlers und Anna Margaretha Gysenbergs (HOR_KB002_3-015-09). (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Bernardus Henricus Peler (Behler) heiratete am 24.4.1736 Anna Margaretha Gysenberg (HOR_KB002_2-009-07) und nach ihrem Tod 1745 am 14.3.1747 als Joannes Bernardus Behler Maria Cathari
+2 CONC na Schulte (HOR_KB002_2-013-04). Am 10.3.1767 starb Joannes Bernardus Behlers (HOR_KB002_3-026-07). Der Eintrag nennt kein Alter, ein Sohn dieses Namens ist in Horneburg nicht getauft, die letzte Tauf
+2 CONC e eines Kindes war 1758. Entscheidung Jörg 12/2026 (Entscheidungsseite Behler, K01).
 1 FAMS @F00820@
 1 FAMS @F00878@
 0 @I02247@ INDI
@@ -24601,14 +24615,6 @@
 3 PAGE KB002_3, Bild 26, S. 99 li: 4ta Martii [1767]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_3/?pg=26 (ID HOR_KB002_3-026-06)
 1 FAMC @F00979@
-0 @I03005@ INDI
-1 NAME Joannes Bernardus /Behlers/
-1 SEX M
-1 DEAT
-2 DATE 10 MAR 1767
-2 SOUR @S3@
-3 PAGE KB002_3, Bild 26, S. 99 li: 10ma Martii [1767]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_3/?pg=26 (ID HOR_KB002_3-026-07)
 0 @I03006@ INDI
 1 NAME Joanna Catharina Wilhelmina /Spörckels/
 1 SEX F
@@ -25479,6 +25485,22 @@
 0 @I03078@ INDI
 1 NAME Catharina Elisabetha /Stirmans/
 1 SEX F
+1 DEAT
+2 DATE 1 APR 1835
+2 CAUS Altersschwäche
+2 AGE 83 J.
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 5, S. 3: 1. April 1835 8 Uhr abends; begr. 4. April
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=5 (ID HOR_KB006_3-005-06)
+1 BURI
+2 DATE 4 APR 1835
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 5, S. 3: 1. April 1835 8 Uhr abends; begr. 4. April
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=5 (ID HOR_KB006_3-005-06)
+1 NOTE Sterbeeintrag: Witwe
+1 NOTE Identifizierung: Johann Christoph Behler heiratete am 13.6.1771 Catharina Elisabeth Stirman (HOR_KB002_2-024-04). Er starb 1817 (HOR_KB005-020-04). Am 1.4.1835 starb Catharina Elisabeth Behler geb. St
+2 CONC iermann, Witwe, 83 Jahre alt, und hinterließ zwei großjährige Kinder (HOR_KB006_3-005-06). Das Alter ergibt eine Geburt um 1752. Entscheidung Jörg 12/2026 (Entscheidungsseite Behler, K09).
 1 FAMS @F01001@
 0 @I03079@ INDI
 1 NAME Elisabetha /Kemblau/
@@ -28134,6 +28156,19 @@
 3 PAGE KB003, Bild 8, S. 7: 12 Augusti [1783]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=8 (ID HOR_KB003-008-09)
 1 NOTE Taufeintrag unsicher: Mutter_NN, Pate1
+1 DEAT
+2 DATE 21 APR 1792
+2 SOUR @S5@
+3 PAGE KB005, Bild 8, S. 7: 21ma April 1792, 22 ejusd. sepulta
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=8 (ID HOR_KB005-008-24)
+1 BURI
+2 DATE 22 APR 1792
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 8, S. 7: 21ma April 1792, 22 ejusd. sepulta
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=8 (ID HOR_KB005-008-24)
+1 NOTE Identifizierung: Anna Maria Elisabetha Adolphina, Tochter von Johann Christoph Behler und Catharina Elisabeth Stirman, wurde am 12.8.1783 getauft (HOR_KB003-008-09). Am 21.4.1792 starb Maria Adolphina
+2 CONC  Behler (HOR_KB005-008-24) (ohne Altersangabe). Sie ist die einzige getaufte Adolphina Behler. Entscheidung Jörg 12/2026 (Entscheidungsseite Behler, K06).
 1 FAMC @F01001@
 0 @I03353@ INDI
 1 NAME Maria Wilhelmina /Bencke/
@@ -31075,7 +31110,20 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 18, S. 26: 1ma Martij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=18 (ID HOR_KB003-018-04)
+1 DEAT
+2 DATE 14 SEP 1792
+2 SOUR @S5@
+3 PAGE KB005, Bild 8, S. 7: 14 Septemb 1792, 16 ejusd. sepult.
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=8 (ID HOR_KB005-008-31)
+1 BURI
+2 DATE 16 SEP 1792
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 8, S. 7: 14 Septemb 1792, 16 ejusd. sepult.
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=8 (ID HOR_KB005-008-31)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Behler-167
+1 NOTE Identifizierung: Joannes Vincentius Josephus, Sohn von Johann Christoph Behler und Catharina Elisabeth Stirman, wurde am 1.3.1792 getauft (HOR_KB003-018-04) und starb am 14.9.1792 (HOR_KB005-008-31). 
+2 CONC Entscheidung Jörg 12/2026 (Entscheidungsseite Behler, K07).
 1 FAMC @F01001@
 0 @I03632@ INDI
 1 NAME Joannes Henricus Wilhelmus /Hake/
@@ -31211,20 +31259,6 @@
 2 SOUR @S5@
 3 PAGE KB005, Bild 8, S. 7: 14ta April 1792, 15 ejusd. sepulta
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=8 (ID HOR_KB005-008-23)
-0 @I03648@ INDI
-1 NAME Maria Adolphina /Behler/
-1 SEX F
-1 DEAT
-2 DATE 21 APR 1792
-2 SOUR @S5@
-3 PAGE KB005, Bild 8, S. 7: 21ma April 1792, 22 ejusd. sepulta
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=8 (ID HOR_KB005-008-24)
-1 BURI
-2 DATE 22 APR 1792
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 8, S. 7: 21ma April 1792, 22 ejusd. sepulta
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=8 (ID HOR_KB005-008-24)
 0 @I03649@ INDI
 1 NAME Joannes Wilhelmus /Bencke/
 1 SEX M
@@ -31346,20 +31380,6 @@
 3 PAGE KB005, Bild 8, S. 7: 1ma Septemb 1792, 3 sepulta
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=8 (ID HOR_KB005-008-32)
 1 NOTE Sterbeeintrag: genannt Hesterman
-0 @I03659@ INDI
-1 NAME Joannes Vincentius Josephus /Behler/
-1 SEX M
-1 DEAT
-2 DATE 14 SEP 1792
-2 SOUR @S5@
-3 PAGE KB005, Bild 8, S. 7: 14 Septemb 1792, 16 ejusd. sepult.
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=8 (ID HOR_KB005-008-31)
-1 BURI
-2 DATE 16 SEP 1792
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 8, S. 7: 14 Septemb 1792, 16 ejusd. sepult.
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=8 (ID HOR_KB005-008-31)
 0 @I03660@ INDI
 1 NAME Anna Maria Bernardina /Wesener/
 1 SEX F
@@ -36530,6 +36550,8 @@
 3 PAGE KB008_2, Bild 9, S. 7: 1869 Nr.4: Tod 24. März abends 8 Uhr; Begr. 27. März
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=9 (ID HOR_KB008_2-009-01)
 1 NOTE Sterbeeintrag: Ehemann, Faßbinder, Horneburg
+1 NOTE Identifizierung: Der Fassbinder Theodor Behler heiratete am 5.6.1836 Gertrud Hubbert (HOR_KB006_2-004-01). Am 7.3.1841 wurde ein Knäbchen des Fassbinders Theodor Behler und der Gertrud Hubbert beerdig
+2 CONC t, das gleich bei der Geburt gestorben war (HOR_KB006_3-013-04). Entscheidung Jörg 12/2026 (Entscheidungsseite Behler, K10).
 1 FAMC @F01187@
 1 FAMS @F01382@
 0 @I04091@ INDI
@@ -45799,8 +45821,7 @@
 2 CONC 051-04), 1830 seine Halbschwester Bernardina Möller (HOR_KB003-056-05). Christina und Catharina bezeichnen dieselbe Ehefrau. Entscheidung Jörg 12/2026.
 1 FAMC @F01320@
 0 @I04715@ INDI
-1 NAME Anna Maria /Mues/
-2 NICK Mues geb. Sternemann
+1 NAME Anna Maria /Sternemann/
 1 SEX F
 1 DEAT
 2 DATE 18 APR 1833
@@ -46045,8 +46066,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=3 (ID HOR_KB006_3-003-05)
 1 NOTE Sterbeeintrag: Ehemann; Wollspinner?
 0 @I04730@ INDI
-1 NAME Elisabeth /Spörkel/
-2 NICK Spörkel geb. Kock
+1 NAME Elisabeth /Kock/
 1 SEX F
 1 DEAT
 2 DATE 13 NOV 1833
@@ -46358,8 +46378,7 @@
 1 NOTE Sterbeeintrag: Ehefrau
 1 FAMS @F01365@
 0 @I04757@ INDI
-1 NAME Angela Elisabeth /Grollmann/
-2 NICK Grollmann geb. Niche
+1 NAME Angela Elisabeth /Niche/
 1 SEX F
 1 DEAT
 2 DATE 29 NOV 1834
@@ -46623,24 +46642,6 @@
 3 PAGE KB006_3, Bild 5, S. 3: 1. April 1835 2 Uhr morgens; begr. 4. April
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=5 (ID HOR_KB006_3-005-05)
 1 NOTE Sterbeeintrag: Witwer; Schenkwirt
-0 @I04784@ INDI
-1 NAME Catharina Elisabeth /Behler/
-2 NICK Behler geb. Stiermann
-1 SEX F
-1 DEAT
-2 DATE 1 APR 1835
-2 CAUS Altersschwäche
-2 AGE 83 J.
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 5, S. 3: 1. April 1835 8 Uhr abends; begr. 4. April
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=5 (ID HOR_KB006_3-005-06)
-1 BURI
-2 DATE 4 APR 1835
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 5, S. 3: 1. April 1835 8 Uhr abends; begr. 4. April
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=5 (ID HOR_KB006_3-005-06)
-1 NOTE Sterbeeintrag: Witwe
 0 @I04785@ INDI
 1 NAME Angela /Buerstedde/
 1 SEX F
@@ -47214,6 +47215,42 @@
 0 @I04828@ INDI
 1 NAME Gertrud /Hubbert/
 1 SEX F
+1 DEAT
+2 DATE 2 MAR 1882
+2 CAUS Abzehrungs-Krankheit
+2 AGE 68 J.
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 34, S. 32: 1882 Nr.2: Tod 2. März 11 Uhr nachmittags; Begr. 6. März
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=34 (ID HOR_KB008_2-034-03)
+1 BURI
+2 DATE 6 MAR 1882
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 34, S. 32: 1882 Nr.2: Tod 2. März 11 Uhr nachmittags; Begr. 6. März
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=34 (ID HOR_KB008_2-034-03)
+1 NOTE Sterbeeintrag: Witwe
+1 DEAT
+2 DATE 2 MAR 1882
+2 AGE 71 Jahre
+2 SOUR @S23@
+3 PAGE STA_S_2161, Bild 27, Nr. 24: am zweiten März 1882 Nachmittags um elf einhalb Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02161%2Fmets.xml&tx_dlf[page]=27 (ID STA_S_1882-024)
+1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg Haus Nr. 51/1; † Horneburg, in seiner (des Anzeigenden) Wohnung
+1 NOTE Standesamt: geb. zu Kirchspiel Datteln; Eltern: Namen der Eltern unbekannt; Ehe: Witwe des † Faßbinders Theodor Behler zu Horneburg
+1 CHR
+2 DATE 29 JAN 1811
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA8@
+3 PAGE KB016, Bild 111, Nr. 29: 29 Jan [1811]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB016/?pg=111 (ID DAT_KB016-111-29)
+1 NOTE Identifizierung: Der Fassbinder Theodor Behler heiratete am 5.6.1836 Gertrud Hubbert, 26 Jahre, Vater Johann Theodor Hubbert, Mutter Angela Schneider zu Meckinghoven (HOR_KB006_2-004-01). Theodor Behl
+2 CONC er starb 1869 und hinterließ sie als Ehefrau (HOR_KB008_2-009-01). Am 2.3.1882 starb Gertrud Behler geb. Schneider, Witwe des Fassbinders Theodor Behler, geboren im Kirchspiel Datteln, angezeigt von i
+2 CONC hrem Sohn Gottfried (STA_S_1882-024) (HOR_KB008_2-034-03). Sie war die uneheliche Tochter der Angela Schneider (Taufe Datteln 29.1.1811 (DAT_KB016-111-29), Tod der Mutter 1851 (HOR_KB006_3-023-07)) un
+2 CONC d trug amtlich deren Namen. Eine andere Gertrud Schneider und ein anderer Sterbeeintrag der Gertrud Hubbert gibt es in Horneburg nicht. Entscheidung Jörg 12/2026 (Entscheidungsseite Behler, K11).
+1 NOTE Identifizierung: Am 29.1.1811 wurde in Datteln Maria Gertrud unehelich getauft, Vater nach eigenem Geständnis gegenüber dem Pfarrer Johann Theodor Hubbert, Mutter Angela Schneider, Randname Hubbert (D
+2 CONC AT_KB016-111-29). Bei ihrer Heirat mit Theodor Behler am 5.6.1836 heißt die Braut Gertrud Hubbert, 26 Jahre, Vater Johann Theodor Hubbert, Mutter Angela Schneider zu Meckinghoven (HOR_KB006_2-004-01).
+2 CONC  Das Alter passt auch zum Tod 1882 mit 71 Jahren, geboren im Kirchspiel Datteln (STA_S_1882-024). Entscheidung Jörg 12/2026.
+1 FAMC @FA0023@
 1 FAMS @F01382@
 0 @I04829@ INDI
 1 NAME Johann Hermann /Buse/
@@ -47371,8 +47408,7 @@
 1 NOTE Sterbeeintrag: Kind
 1 FAMC @F01382@
 0 @I04840@ INDI
-1 NAME Anna Catharina /Hockenbrink/
-2 NICK Hockenbrink geb. Lechtenfeld
+1 NAME Anna Catharina /Lechtenfeld/
 1 SEX F
 1 DEAT
 2 DATE 25 FEB 1837
@@ -48718,8 +48754,7 @@
 1 NOTE Sterbeeintrag: Kind
 1 FAMC @F01328@
 0 @I04935@ INDI
-1 NAME Catharina /Buse/
-2 NICK Buse geb. Benterbusch
+1 NAME Catharina /Benterbusch/
 1 SEX F
 1 DEAT
 2 DATE 14 DEC 1839
@@ -48760,8 +48795,7 @@
 1 NOTE Sterbeeintrag: Landwirt Rapen
 1 FAMC @F01358@
 0 @I04937@ INDI
-1 NAME Maria Francisca /Rombeck/
-2 NICK Rombeck geb. Langenstück
+1 NAME Maria Francisca /Langenstück/
 1 SEX F
 1 DEAT
 2 DATE 15 DEC 1839
@@ -49409,6 +49443,9 @@
 3 PAGE KB006_3, Bild 13, S. 11: Am 7ten März 1841 beerdigt (Freitextvermerk ohne Nummer)
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=13 (ID HOR_KB006_3-013-04)
 1 NOTE Sterbeeintrag: Kind (Knäbchen)
+1 NOTE Identifizierung: Der Fassbinder Theodor Behler heiratete am 5.6.1836 Gertrud Hubbert (HOR_KB006_2-004-01). Am 7.3.1841 wurde ein Knäbchen des Fassbinders Theodor Behler und der Gertrud Hubbert beerdig
+2 CONC t, das gleich bei der Geburt gestorben war (HOR_KB006_3-013-04). Entscheidung Jörg 12/2026 (Entscheidungsseite Behler, K10).
+1 FAMC @F01382@
 0 @I05004@ INDI
 1 NAME Franz /Beckmann/
 1 SEX M
@@ -49607,8 +49644,7 @@
 1 NOTE Sterbeeintrag: Kind; Horneburg (Idem)
 1 FAMC @F01391@
 0 @I05014@ INDI
-1 NAME Anna Maria /Stöve/
-2 NICK Stöve geb. Class
+1 NAME Anna Maria /Class/
 1 SEX F
 1 DEAT
 2 DATE 9 OCT 1841
@@ -50274,8 +50310,7 @@
 1 NOTE Taufeintrag unsicher: Vater_Ort_Hof
 1 FAMC @F01398@
 0 @I05062@ INDI
-1 NAME Maria Elisabeth /Nierhoff/
-2 NICK Nierhoff geb. Haumann
+1 NAME Maria Elisabeth /Haumann/
 1 SEX F
 1 CHR
 2 DATE 27 SEP 1842
@@ -51155,8 +51190,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=68 (ID HOR_KB003-068-11)
 1 FAMC @F01354@
 0 @I05131@ INDI
-1 NAME Bernadina /Stöve/
-2 NICK Stöve geb. Postkemper
+1 NAME Bernadina /Postkemper/
 1 SEX F
 1 DEAT
 2 DATE 23 JUN 1844
@@ -51279,8 +51313,7 @@
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Faßbinders Hermann Westhoff und der verstorbenen Christina geb. Wittenberg, zu Horneburg Nr. 3; Ehe: ledig
 1 FAMC @F01391@
 0 @I05138@ INDI
-1 NAME Sybilla /Lettmann/
-2 NICK Lettmann geb. Inkmann
+1 NAME Sybilla /Inkmann/
 1 SEX F
 1 CHR
 2 DATE 22 OCT 1844
@@ -51670,7 +51703,7 @@
 1 CHR
 2 DATE 22 MAR 1816
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA8@
+2 SOUR @SA9@
 3 PAGE KB011-02-T, Bild 590, Nr. 31: den 21. März [1816] Nachts 11 Uhr geboren, den 22. getauft
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/?pg=590 (ID BRI_KB011-02-T-590-31)
 1 NOTE Identifizierung: Brautmutter in Eickel 1869 Gertrud Habbel (EIK_KB006-01-H-042-04) = Mutter der Taufe Angela Augusta 1847 (HOR_KB006_1-022-04).
@@ -52428,7 +52461,7 @@
 1 CHR
 2 DATE 1 JAN 1827
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA9@
+2 SOUR @SA10@
 3 PAGE KB015-02-T, Bild 13, Nr. 1: 1827, geb. 31 December vorigen Jahrs [1826] Nachmittags 3 Uhr, get. 1. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=13 (ID BRI_KB015-02-T-013-01)
 1 NOTE Identifizierung: Maria Anna Isenberg wurde am 31.12.1826 in Brilon geboren, am 1.1.1827 in Brilon St. Petrus und Andreas unehelich getauft und durch die Ehe ihrer Eltern Friderich Isenberg und Elisabe
@@ -53483,8 +53516,7 @@
 1 NOTE Taufeintrag unsicher: Vater_Ort_Hof
 1 FAMC @F01458@
 0 @I05279@ INDI
-1 NAME Anna Catharina Francisca /Fleitmann/
-2 NICK Fleitmann geb. Hubbert
+1 NAME Anna Catharina Francisca /Hubbert/
 1 SEX F
 1 DEAT
 2 DATE 25 DEC 1850
@@ -53636,13 +53668,16 @@
 3 PAGE KB006_3, Bild 23, S. 21: 1851 Nr. 1: den 8ten April 1851 abends sieben Uhr; begr. den 11ten April
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=23 (ID HOR_KB006_3-023-07)
 1 NOTE Sterbeeintrag: unverehelicht
+1 NOTE Identifizierung: Angela Schneider ist Mutter der 1811 in Datteln unehelich getauften Maria Gertrud (DAT_KB016-111-29). Am 8.4.1851 starb in Horneburg Angela Maria Schnieders, 71 Jahre, unverehelicht, 
+2 CONC und hinterließ eine majorenne Tochter Gertrud Hubbert gen. Behler (HOR_KB006_3-023-07). Bei der Heirat der Tochter 1836 heißt sie Angela Schneider zu Meckinghoven (HOR_KB006_2-004-01), 1837 ist sie Pa
+2 CONC tin beim Enkel Wilhelm Behler (HOR_KB006_1-008-01). Entscheidung Jörg 12/2026.
+1 FAMS @FA0023@
 0 @I05286@ INDI
 1 NAME Wilhelm /Ketteler/
 1 SEX M
 1 FAMS @F01483@
 0 @I05287@ INDI
-1 NAME Catharina /Hülsmann/
-2 NICK Hülsmann geb. Lakus
+1 NAME Catharina /Lakus/
 1 SEX F
 1 DEAT
 2 DATE 17 MAY 1851
@@ -53819,8 +53854,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=28 (ID HOR_KB006_1-028-01)
 1 FAMC @F01479@
 0 @I05297@ INDI
-1 NAME Maria Elisabeth Wilhelmina /Beisinghoff/
-2 NICK Beisinghoff geb. Jäger
+1 NAME Maria Elisabeth Wilhelmina /Jäger/
 1 SEX F
 1 DEAT
 2 DATE 17 JAN 1852
@@ -54146,7 +54180,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=25 (ID HOR_KB006_3-025-08)
 1 NOTE Sterbeeintrag: Herr Postmeister, Ehemann?, Ritter des rothen Adler Ordens 4ter Klasse; Horneburg
 0 @I05324@ INDI
-1 NAME Elisabeth /Schültken/
+1 NAME Elisabeth /Schülken/
 1 SEX F
 1 DEAT
 2 DATE 1 OCT 1891
@@ -56989,8 +57023,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=42 (ID HOR_KB006_1-042-10)
 1 FAMC @F01463@
 0 @I05521@ INDI
-1 NAME Anna Maria Elisabeth /Kleinalstedde/
-2 NICK Kleinalstedde geb. Rombeck
+1 NAME Anna Maria Elisabeth /Rombeck/
 1 SEX F
 1 CHR
 2 DATE 11 JUL 1859
@@ -57459,7 +57492,7 @@
 1 CHR
 2 DATE 28 SEP 1829
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA9@
+2 SOUR @SA10@
 3 PAGE KB015-02-T, Bild 56, Nr. 93: 1829, geb. 27 September Nachmittags 3 Uhr, get. 28 September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=56 (ID BRI_KB015-02-T-056-93)
 1 NOTE Identifizierung: Theresia Isenberg wurde am 27.9.1829 in Brilon geboren und am 28.9.1829 in Brilon St. Petrus und Andreas getauft, Tochter von Friedrich Isenberg und Elisabeth geb. Habbel (BRI_KB015-0
@@ -58752,8 +58785,7 @@
 1 SEX M
 1 FAMS @F01555@
 0 @I05635@ INDI
-1 NAME Josephine /Borgmann/
-2 NICK Borgmann geb. Schulz
+1 NAME Josephine /Schulz/
 1 SEX F
 1 DEAT
 2 DATE 26 JUL 1892
@@ -59804,8 +59836,7 @@
 1 NOTE Standesamt: geb. zu Datteln; Eltern: Eltern des Verstorbenen unbekannt; Ehe: verheiratet gewesen mit der bereits verstorbenen Catharina geb. Hortmann?
 1 FAMS @F01565@
 0 @I05700@ INDI
-1 NAME Maria Catharina /Fimpler/
-2 NICK Fimpler geb. Kottmann
+1 NAME Maria Catharina /Kottmann/
 1 SEX F
 1 DEAT
 2 DATE 6 FEB 1884
@@ -61334,6 +61365,30 @@
 0 @I05798@ INDI
 1 NAME Anna Maria Elis. /Wesener/
 1 SEX F
+1 DEAT
+2 DATE 2 DEC 1920
+2 AGE 72 J.
+2 SOUR @S26@
+3 PAGE KB009_2, Bild 61, S. 81: 1920 Nr. 16; 2. Dezember 8 Uhr nachmittags; begr. 5. Dezember Reihe XVI No 204
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=61 (ID HOR_KB009_2-061-04)
+1 BURI
+2 DATE 5 DEC 1920
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S26@
+3 PAGE KB009_2, Bild 61, S. 81: 1920 Nr. 16; 2. Dezember 8 Uhr nachmittags; begr. 5. Dezember Reihe XVI No 204
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=61 (ID HOR_KB009_2-061-04)
+1 NOTE Sterbeeintrag: Witwe in Horneburg
+1 DEAT
+2 DATE 2 DEC 1920
+2 AGE 72 Jahre
+2 SOUR @S44@
+3 PAGE STA_S_2199, Bild 176, Nr. 172: am zweiten Dezember 1920 nachmittags um acht Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02199%2Fmets.xml&tx_dlf[page]=176 (ID STA_S_1920-172)
+1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Im Ort 6; † Horneburg, in seiner (des Anzeigenden) Wohnung
+1 NOTE Standesamt: geb. zu Henrichenburg; Eltern: Eltern nicht angegeben; Ehe: Witwe (Ehemann nicht genannt)
+1 NOTE Identifizierung: Joseph Behler heiratete am 10.5.1873 Anna Maria Elis. Wesener, geb. 28.5.1849, Tochter von Caspar Wilh. Wesener in Henrichenburg (HOR_KB006_2-024-03). Joseph Adolph Behler starb 1916 
+2 CONC (HOR_KB009_2-051-01). Am 2.12.1920 starb die Witwe Elisabeth Behler geb. Wesener, 72 Jahre, geboren in Henrichenburg, wohnhaft Im Ort 6 (STA_S_1920-172) (HOR_KB009_2-061-04). Entscheidung Jörg 12/2026
+2 CONC  (Entscheidungsseite Behler, K14).
 1 FAMS @F01588@
 0 @I05799@ INDI
 1 NAME Anna Antonette /Pflips/
@@ -62193,8 +62248,7 @@
 1 SEX F
 1 FAMS @F01601@
 0 @I05853@ INDI
-1 NAME Elisabeth /Hardewig/
-2 NICK Hardewig geb. Beckmann
+1 NAME Elisabeth /Beckmann/
 1 SEX F
 1 DEAT
 2 DATE 14 JUN 1875
@@ -62490,8 +62544,7 @@
 1 NOTE Standesamt: geb. 29.4.1876 zu Horneburg; Eltern: Tochter des Müllers Leonard Abenath (augenblicklich Soldat in Hannover) und der Lina Abenath geb. Stöwe; Ehe: ledig
 1 FAMC @F01589@
 0 @I05873@ INDI
-1 NAME Elisabeth /Stoltebauer/
-2 NICK Stoltebauer geb. Reinert
+1 NAME Elisabeth /Reinert/
 1 SEX F
 1 DEAT
 2 DATE 29 MAY 1876
@@ -62804,8 +62857,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=25 (ID HOR_KB008_2-025-06)
 1 NOTE Sterbeeintrag: Ehefrau Peveling?
 0 @I05889@ INDI
-1 NAME Elisabeth /Peveling/
-2 NICK Peveling geborene Schülken
+1 NAME Elisabeth /Schülken/
 1 SEX F
 1 DEAT
 2 DATE 20 DEC 1876
@@ -63120,6 +63172,16 @@
 2 SOUR @S57@
 3 PAGE KB007, Bild 29, S. 27: 3 October 1877
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=29 (ID HOR_KB007-029-02)
+1 NOTE Identifizierung: Theodor Behler, Bergmann, Sohn des Tagelöhners Joseph Behler, und Antonia Johanna Schmülling heirateten am 14.5.1902 in Horneburg (HOR_KB008_1-018-07). Ihre Tochter Bernardina starb a
+2 CONC m 15.10.1906 im Alter von einem Jahr, laut Standesamt Tochter der Eheleute Bergmann Theodor Behler und Johanna geb. Schmülling, angezeigt von Joseph Behler, Tagelöhner (STA_S_1906-135). Das Kirchenbuc
+2 CONC h nennt nur Kind des Bergmanns Behler, 1 J. 5 M. (HOR_KB009_2-010-01) – das allein würde auch auf Theodors Bruder? Joseph Franz Behler, Bergmann, ⚭ 1901 Maria Gertrud Schmülling, passen (HOR_KB008_1-0
+2 CONC 17-12). Entscheidend ist der Standesamtseintrag. Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Theodor Behler und Antonia Johanna Schmülling heirateten am 14.5.1902 (HOR_KB008_1-018-07). Am 23.5.1915 starb ihre Tochter Anna Henriette, 15 Wochen alt, laut Standesamt Tochter des 
+2 CONC zur mobilen Armee einberufenen Bergmanns Theodor Hubert Behler und seiner Ehefrau Johanna geb. Schmülling (STA_S_1915-109) (HOR_KB009_2-047-04). Entscheidung Jörg 12/2026 (Entscheidungsseite Behler, K
+2 CONC 12).
+1 NOTE Identifizierung: Theodor Behler und Antonia Johanna Schmülling heirateten am 14.5.1902 (HOR_KB008_1-018-07). Am 15.7.1915 starb ihr Sohn Theodor Bernhard, 5 Monate alt, laut Standesamt Sohn des zur mo
+2 CONC bilen Armee einberufenen Bergmanns Theodor Hubert Behler und der Johanna geb. Schmülling (STA_S_1915-150) (HOR_KB009_2-048-05), wohl Zwilling von Anna Henriette († 23.5.1915). Entscheidung Jörg 12/202
+2 CONC 6 (Entscheidungsseite Behler, K13).
 1 FAMC @F01588@
 1 FAMS @F01802@
 0 @I05906@ INDI
@@ -63427,8 +63489,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=29 (ID HOR_KB008_2-029-01)
 1 NOTE Sterbeeintrag: Witwe
 0 @I05923@ INDI
-1 NAME Elisabeth /Uhland/
-2 NICK Uhland geb. Bilke
+1 NAME Elisabeth /Bilke/
 1 SEX F
 1 DEAT
 2 DATE 29 JUL 1878
@@ -63534,8 +63595,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 30; † Horneburg Nr. 30, in ihrer (der Anzeigenden) Gegenwart
 1 NOTE Standesamt: geb. zu Horneburg Nr. 30; Eltern: Sohn der Witwe des am 26. Juli 1876 verstorbenen Schmieds Hermann Plessmann, Gertrud geb. Schwarzhoff, zu Horneburg Nr. 30; Ehe: ledig
 0 @I05930@ INDI
-1 NAME Anna Maria Gertrud /Plesmann/
-2 NICK Plesmann geb. Schwarzhoff
+1 NAME Anna Maria Gertrud /Schwarzhoff/
 1 SEX F
 1 FAMS @F01618@
 0 @I05931@ INDI
@@ -64160,8 +64220,7 @@
 2 CONC  Gottfried und Friedrich sind also derselbe Mann (von Jörg 12/2026 bestätigt), die Herkunft des Namens Gottfried ist nicht belegt.
 1 FAMC @F01596@
 0 @I05970@ INDI
-1 NAME Catharina /Pflips/
-2 NICK Pflips geb. Ketteler
+1 NAME Catharina /Ketteler/
 1 SEX F
 1 DEAT
 2 DATE 14 NOV 1880
@@ -64190,8 +64249,7 @@
 1 SEX F
 1 FAMS @F01626@
 0 @I05972@ INDI
-1 NAME Franziska /Wieland/
-2 NICK Wieland geb. Reinhard
+1 NAME Franziska /Reinhard/
 1 SEX F
 1 DEAT
 2 DATE 5 DEC 1880
@@ -64400,8 +64458,7 @@
 1 FAMC @F01562@
 1 FAMS @F01876@
 0 @I05983@ INDI
-1 NAME Gertrud /Nethövel/
-2 NICK Nethövel geb. Störbrock
+1 NAME Gertrud /Störbrock/
 1 SEX F
 1 DEAT
 2 DATE 14 AUG 1881
@@ -64527,7 +64584,6 @@
 1 FAMS @F01627@
 0 @I05990@ INDI
 1 NAME Gertrud /Hans/
-2 NICK Hans gt. Heinkolt
 1 SEX F
 1 DEAT
 2 DATE 31 OCT 1918
@@ -64581,32 +64637,6 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02161%2Fmets.xml&tx_dlf[page]=20 (ID STA_S_1882-017)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Haus Nr. 11/1; † Horneburg, in seiner (des Anzeigenden) Wohnung
 1 NOTE Standesamt: geb. 11.2.1882 zu Horneburg; Eltern: Sohn des Tagelöhners Joseph Töns und der Gertrud geb. Schäfers, zu Horneburg Haus Nr. 11/1; Ehe: ledig
-0 @I05993@ INDI
-1 NAME Gertrud /Behler/
-2 NICK Behler geb. Schneider
-1 SEX F
-1 DEAT
-2 DATE 2 MAR 1882
-2 CAUS Abzehrungs-Krankheit
-2 AGE 68 J.
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 34, S. 32: 1882 Nr.2: Tod 2. März 11 Uhr nachmittags; Begr. 6. März
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=34 (ID HOR_KB008_2-034-03)
-1 BURI
-2 DATE 6 MAR 1882
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 34, S. 32: 1882 Nr.2: Tod 2. März 11 Uhr nachmittags; Begr. 6. März
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=34 (ID HOR_KB008_2-034-03)
-1 NOTE Sterbeeintrag: Witwe
-1 DEAT
-2 DATE 2 MAR 1882
-2 AGE 71 Jahre
-2 SOUR @S23@
-3 PAGE STA_S_2161, Bild 27, Nr. 24: am zweiten März 1882 Nachmittags um elf einhalb Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02161%2Fmets.xml&tx_dlf[page]=27 (ID STA_S_1882-024)
-1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg Haus Nr. 51/1; † Horneburg, in seiner (des Anzeigenden) Wohnung
-1 NOTE Standesamt: geb. zu Kirchspiel Datteln; Eltern: Namen der Eltern unbekannt; Ehe: Witwe des † Faßbinders Theodor Behler zu Horneburg
 0 @I05994@ INDI
 1 NAME (ohne Vornamen) /Lettmann/
 1 SEX M
@@ -65053,8 +65083,7 @@
 1 NOTE Taufeintrag unsicher: Pate2, Bemerkung
 1 FAMC @F01566@
 0 @I06020@ INDI
-1 NAME Catharina Gertrud /Elfert/
-2 NICK Elfert geb. Papenhoff
+1 NAME Catharina Gertrud /Papenhoff/
 1 SEX F
 1 DEAT
 2 DATE 1 DEC 1882
@@ -65854,8 +65883,7 @@
 1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F01645@
 0 @I06069@ INDI
-1 NAME Elisabeth /Jelmann/
-2 NICK Jelmann geb. Sieger
+1 NAME Elisabeth /Sieger/
 1 SEX F
 1 DEAT
 2 DATE 15 AUG 1885
@@ -66129,8 +66157,7 @@
 1 NOTE Standesamt: geb. zu Bruch bei Recklinghausen; Eltern: Sohn des Bergmanns Heinrich Deitermann und dessen Ehefrau Josephina geb. Neuhaus, zu Horneburg Nr. 58; Ehe: ledig
 1 FAMC @F01646@
 0 @I06088@ INDI
-1 NAME Anna Maria /Schulte/
-2 NICK Schulte geb. Schönlau
+1 NAME Anna Maria /Schönlau/
 1 SEX F
 1 DEAT
 2 DATE 24 DEC 1885
@@ -66766,13 +66793,11 @@
 1 NOTE Taufeintrag unsicher: Mutter_NN, Pate2, Bemerkung
 1 FAMC @F01659@
 0 @I06127@ INDI
-1 NAME Agnes /Feigeler/
-2 NICK Feigeler geb. Ketteler
+1 NAME Agnes /Ketteler/
 1 SEX F
 1 FAMS @F01659@
 0 @I06128@ INDI
-1 NAME Elisabeth /Idelmann/
-2 NICK Idelmann geb. Schönebeck
+1 NAME Elisabeth /Schönebeck/
 1 SEX F
 1 DEAT
 2 DATE 11 MAY 1887
@@ -66803,8 +66828,7 @@
 2 CONC 56 mit 65 Jahren, verheiratet mit Maria geb. Rhote (STA_S_1904-160) (HOR_KB009_2-004-09). Seine Mutter starb 1887 mit 84 Jahren, das Kirchenbuch nennt sie Elisabeth Idelmann geb. Schönebeck (HOR_KB008
 2 CONC _2-040-06), das Sterberegister abweichend Julia geb. Weiß (STA_S_1887-048).
 0 @I06129@ INDI
-1 NAME Clara /Wiriger/
-2 NICK Wiriger geb. Lugge
+1 NAME Clara /Lugge/
 1 SEX F
 1 DEAT
 2 DATE 11 MAY 1887
@@ -67727,8 +67751,7 @@
 1 NOTE Sterbeeintrag Standesamt: Schmied; Horneburg Nr. 22?; † Horneburg Nr. 22?, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der † Eheleute Schmied Joseph Elfert und Sybilla geb. Bröß?; Ehe: unverheiratet
 0 @I06192@ INDI
-1 NAME Christine /Schülken/
-2 NICK Schülken geb. Dickhäuver
+1 NAME Christine /Dickhäuver/
 1 SEX F
 1 DEAT
 2 DATE 31 DEC 1889
@@ -68628,8 +68651,7 @@
 1 SEX F
 1 FAMS @F01676@
 0 @I06257@ INDI
-1 NAME Maria /Müller/
-2 NICK Müller geb. Schulte
+1 NAME Maria /Schulte/
 1 SEX F
 1 DEAT
 2 DATE 29 DEC 1891
@@ -69356,7 +69378,7 @@
 1 CHR
 2 DATE 6 FEB 1872
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA10@
+2 SOUR @SA11@
 3 PAGE 2-03, Bild 19, Nr. 121: 1872, geb. fünfter Februar 5 1/2 Uhr Morgens, get. 6. Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=19 (ID HUE_2-03-019-121)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-1987
@@ -70482,8 +70504,7 @@
 1 SEX M
 1 FAMS @F01712@
 0 @I06381@ INDI
-1 NAME Anna Gertrud /Kleinübbing/
-2 NICK Kleinübbing geb. Dreiskemper
+1 NAME Anna Gertrud /Dreiskemper/
 1 SEX F
 1 FAMS @F01712@
 0 @I06382@ INDI
@@ -70682,8 +70703,7 @@
 1 NOTE Standesamt: geb. zu Datteln; Eltern: Sohn der zu Meckinghoven verstorbenen Eheleute Leinenweber Ignatz Schülken und Anna Maria geb. Sträterhoff; Ehe: verheiratet mit Elisabeth geb. Ifland?, wohnhaft zu Horneburg
 1 FAMS @F01715@
 0 @I06394@ INDI
-1 NAME Elisabeth Gertrud /Havermann/
-2 NICK Havermann geb. Iffland
+1 NAME Elisabeth Gertrud /Iffland/
 1 SEX F
 1 FAMS @F01715@
 0 @I06395@ INDI
@@ -71281,8 +71301,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=50 (ID HOR_KB008_2-050-11)
 1 NOTE Sterbeeintrag: Witwe aus Warendorf, wohnhaft bei ihrem Sohn Pfarrer Steine in Horneburg
 0 @I06438@ INDI
-1 NAME Theresia /Stiene/
-2 NICK Stiene geb. Leder
+1 NAME Theresia /Leder/
 1 SEX F
 1 DEAT
 2 DATE 21 DEC 1895
@@ -71378,8 +71397,7 @@
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der Eheleute Bergmann Karl Hüttner und Maria geb. van Henen?, wohnhaft in Esch-Alzette; Ehe: ledig
 1 FAMC @F01721@
 0 @I06446@ INDI
-1 NAME Gertrud /Lindken/
-2 NICK Lindken geb. Goßmann
+1 NAME Gertrud /Goßmann/
 1 SEX F
 1 DEAT
 2 DATE 29 JAN 1896
@@ -71729,8 +71747,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=63 (ID HOR_KB007-063-07)
 1 FAMC @F01665@
 0 @I06474@ INDI
-1 NAME Helena /Hannemann/
-2 NICK Hannemann geb. Voss
+1 NAME Helena /Voss/
 1 SEX F
 1 FAMS @F01732@
 0 @I06475@ INDI
@@ -71746,8 +71763,7 @@
 1 NOTE Taufeintrag unsicher: Bemerkung
 1 FAMC @F01709@
 0 @I06476@ INDI
-1 NAME Elisabeth /Abeer/
-2 NICK Abeer geb. Frerich
+1 NAME Elisabeth /Frerich/
 1 SEX F
 1 DEAT
 2 DATE 12 DEC 1896
@@ -72614,8 +72630,7 @@
 1 NOTE Taufeintrag unsicher: Vater_NN, Pate2
 1 FAMC @F01665@
 0 @I06533@ INDI
-1 NAME Elisabeth /Bußmann/
-2 NICK Bußmann geb. Schmülling
+1 NAME Elisabeth /Schmülling/
 1 SEX F
 1 DEAT
 2 DATE 16 OCT 1898
@@ -72640,8 +72655,7 @@
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Siepen, Kreis Recklinghausen; † Horneburg, in der Wohnung des Anzeigenden (Vater)
 1 NOTE Standesamt: geb. zu Erkenschwick; Eltern: Tochter des Anzeigenden (Tagelöhner Hermann Schmülling) und seiner Ehefrau Helena geb. Melcher; Ehe: verheiratet mit Ackerer Heinrich Bußmann zu Siepen
 0 @I06534@ INDI
-1 NAME Mar. Elisabeth /Renke/
-2 NICK Renke geb. Mangels
+1 NAME Mar. Elisabeth /Mangels/
 1 SEX F
 1 DEAT
 2 DATE 27 OCT 1898
@@ -72833,8 +72847,7 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Wegmann-102
 1 FAMC @F01693@
 0 @I06547@ INDI
-1 NAME Gertr. Josephina /Stratmann/
-2 NICK Stratmann geb. Disselkamp
+1 NAME Gertr. Josephina /Disselkamp/
 1 SEX F
 1 DEAT
 2 DATE 4 APR 1899
@@ -72921,8 +72934,7 @@
 1 FAMC @F01692@
 1 FAMS @F02074@
 0 @I06552@ INDI
-1 NAME Maria /Kalkhoff/
-2 NICK Kalkhoff geb. Köster
+1 NAME Maria /Köster/
 1 SEX F
 1 DEAT
 2 DATE 13 JUN 1899
@@ -73362,8 +73374,7 @@
 1 NOTE Taufeintrag unsicher: Mutter_NN, Pate2
 1 FAMC @F01749@
 0 @I06581@ INDI
-1 NAME Anna /Metz/
-2 NICK Metz geb. Pothe
+1 NAME Anna /Pothe/
 1 SEX F
 1 FAMS @F01749@
 0 @I06582@ INDI
@@ -74484,8 +74495,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=56 (ID HOR_KB008_2-056-06)
 1 NOTE Sterbeeintrag: Ehefrau in Horneburg
 0 @I06681@ INDI
-1 NAME Maria /Hölken/
-2 NICK Hölken geb. Denninghaus
+1 NAME Maria /Denninghaus/
 1 SEX F
 1 DEAT
 2 DATE 3 APR 1901
@@ -75527,8 +75537,7 @@
 1 NOTE Taufeintrag unsicher: Vater_NN, Pate1
 1 FAMC @F01797@
 0 @I06778@ INDI
-1 NAME Clementina /Sinder/
-2 NICK Sinder geborene Müller
+1 NAME Clementina /Müller/
 1 SEX F
 1 DEAT
 2 DATE 13 DEC 1926
@@ -76127,8 +76136,7 @@
 1 SEX F
 1 FAMS @F01829@
 0 @I06839@ INDI
-1 NAME Anna Katharina /Lenert/
-2 NICK Lenert geb. Rombeck
+1 NAME Anna Katharina /Rombeck/
 1 SEX F
 1 DEAT
 2 DATE 12 FEB 1903
@@ -76153,7 +76161,7 @@
 1 CHR
 2 DATE 12 JAN 1879
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA10@
+2 SOUR @SA11@
 3 PAGE 2-03, Bild 62, Nr. 434: 1879, geb. zehnter Januar 3 Uhr Morgens, get. 12. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=62 (ID HUE_2-03-062-434)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-2266
@@ -76286,8 +76294,7 @@
 1 SEX M
 1 FAMS @F01831@
 0 @I06851@ INDI
-1 NAME Maria Agnes /Hölken/
-2 NICK Hölken geb. Kleine Holtforth
+1 NAME Maria Agnes /Kleine Holtforth/
 1 SEX F
 1 DEAT
 2 DATE 16 MAY 1921
@@ -77320,8 +77327,7 @@
 1 SEX M
 1 FAMS @F01866@
 0 @I06944@ INDI
-1 NAME Bernardine /Dingemann/
-2 NICK Dingemann geb. Buermann
+1 NAME Bernardine /Buermann/
 1 SEX F
 1 FAMS @F01866@
 0 @I06945@ INDI
@@ -78587,8 +78593,7 @@
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg Nr. 14; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: ; Eltern: Kind des Schreiners Heinrich Gremm und dessen Ehefrau Alwine? geb. Claus, beide kath., Horneburg Nr. 14; Ehe: -
 0 @I07074@ INDI
-1 NAME Elisabeth /Koch/
-2 NICK Koch geb. Sindern
+1 NAME Elisabeth /Sindern/
 1 SEX F
 1 DEAT
 2 DATE 10 JAN 1905
@@ -78898,8 +78903,7 @@
 1 SEX F
 1 FAMS @F01890@
 0 @I07108@ INDI
-1 NAME Bernhardina /Otte/
-2 NICK Otte geb. Kurich
+1 NAME Bernhardina /Kurich/
 1 SEX F
 1 DEAT
 2 DATE 8 NOV 1905
@@ -79435,7 +79439,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Anzeigenden (Bergmann Bernard Gröning) und seiner Ehefrau Maria geb. Lechtenfeld; Ehe: ledig
 0 @I07159@ INDI
-1 NAME Leonardina /Behler/
+1 NAME Bernardina /Behler/
 1 SEX F
 1 DEAT
 2 DATE 15 OCT 1906
@@ -79451,9 +79455,6 @@
 3 PAGE KB009_2, Bild 10, S. 32: 1906 Nr. 23; 15. fünfzehnten Oktober 4 Uhr vormittags; begr. 18. Oktober 1906 (aus August korr.) III Reihe No 46
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=10 (ID HOR_KB009_2-010-01)
 1 NOTE Sterbeeintrag: Kind; Horneburg
-0 @I07160@ INDI
-1 NAME Bernardina /Behler/
-1 SEX F
 1 DEAT
 2 DATE 15 OCT 1906
 2 AGE 1 Jahr
@@ -79462,6 +79463,14 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02185%2Fmets.xml&tx_dlf[page]=138 (ID STA_S_1906-135)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 14; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter der Eheleute Bergmann Theodor Behler und Johanna geb. Schmülling; Ehe: ledig
+1 NOTE Identifizierung: Bernardina Behler, Tochter des Bergmanns Theodor Behler und der Johanna geb. Schmülling, starb am 15.10.1906 um 4 Uhr vormittags in Horneburg im Alter von einem Jahr (STA_S_1906-135).
+2 CONC  Das Kirchenbuch verzeichnet denselben Tod (15.10.1906, 4 Uhr vormittags, Kind des Bergmanns Behler, 1 J. 5 M., begraben 18.10.1906) (HOR_KB009_2-010-01). Der dort zuerst als Leonardina? gelesene Vorn
+2 CONC ame ist Bernardina (Lesung Jörg 12/2026).
+1 NOTE Identifizierung: Theodor Behler, Bergmann, Sohn des Tagelöhners Joseph Behler, und Antonia Johanna Schmülling heirateten am 14.5.1902 in Horneburg (HOR_KB008_1-018-07). Ihre Tochter Bernardina starb a
+2 CONC m 15.10.1906 im Alter von einem Jahr, laut Standesamt Tochter der Eheleute Bergmann Theodor Behler und Johanna geb. Schmülling, angezeigt von Joseph Behler, Tagelöhner (STA_S_1906-135). Das Kirchenbuc
+2 CONC h nennt nur Kind des Bergmanns Behler, 1 J. 5 M. (HOR_KB009_2-010-01) – das allein würde auch auf Theodors Bruder? Joseph Franz Behler, Bergmann, ⚭ 1901 Maria Gertrud Schmülling, passen (HOR_KB008_1-0
+2 CONC 17-12). Entscheidend ist der Standesamtseintrag. Entscheidung Jörg 12/2026.
+1 FAMC @F01802@
 0 @I07161@ INDI
 1 NAME Heinrich /Degener/
 1 SEX M
@@ -79815,8 +79824,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=11 (ID HOR_KB009_2-011-08)
 1 NOTE Sterbeeintrag: Kind; Rapen
 0 @I07204@ INDI
-1 NAME Anna /Rakova/
-2 NICK Rakova geb. Kroupa
+1 NAME Anna /Kroupa/
 1 SEX F
 1 DEAT
 2 DATE 19 JUN 1907
@@ -80742,7 +80750,7 @@
 1 CHR
 2 DATE 21 MAY 1885
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA11@
+2 SOUR @SA12@
 3 PAGE KB010-01-T, Bild 124, Nr. 211: 1885, geb. 19. Mai 8 Uhr morgens, get. 21. Mai
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=124 (ID EIK_KB010-01-T-124-211)
 1 NOTE Identifizierung: Friederike, geboren am 19.5.1885 in Eickel, Tochter von Ernst Rothe und Friederica Waterkotte, getauft am 21.5.1885 in Eickel St. Marien, Randvermerk „getraut 19/5 1908 in Horneburg“ 
@@ -80775,8 +80783,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 22; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Maschinenbauers Wilhelm Elfert und seiner Ehefrau Anna Auguste geb. Finster, Horneburg Nr. 22; Ehe: -
 0 @I07296@ INDI
-1 NAME Emma /Stratmann/
-2 NICK Stratmann geb. Leupold
+1 NAME Emma /Leupold/
 1 SEX F
 1 DEAT
 2 DATE 20 DEC 1930
@@ -80904,8 +80911,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=16 (ID HOR_KB009_2-016-07)
 1 NOTE Sterbeeintrag: Kind; Erkenschwick
 0 @I07307@ INDI
-1 NAME Caroline /Fischer/
-2 NICK Fischer geb. Hildebrand
+1 NAME Caroline /Hildebrand/
 1 SEX F
 1 DEAT
 2 DATE 18 JUL 1908
@@ -81647,7 +81653,7 @@
 1 CHR
 2 DATE 2 AUG 1882
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA12@
+2 SOUR @SA13@
 3 PAGE KB028, Bild 54, Nr. 77: 2. [August 1882]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/?pg=54 (ID DAT_KB028-054-07)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Michels-1212
@@ -82104,8 +82110,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=22 (ID HOR_KB009_2-022-09)
 1 NOTE Sterbeeintrag: Witwe; Horneburg; geb. Stoltenberg?
 0 @I07393@ INDI
-1 NAME Gertrud /Kuvig/
-2 NICK Kuvig geb. Stoltebur
+1 NAME Gertrud /Stoltebur/
 1 SEX F
 1 DEAT
 2 DATE 4 DEC 1909
@@ -83331,7 +83336,7 @@
 1 CHR
 2 DATE 23 SEP 1888
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA11@
+2 SOUR @SA12@
 3 PAGE KB010-01-T, Bild 319, Nr. 483: 1888, geb. 17. September 9 Uhr abends, get. 23. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=319 (ID EIK_KB010-01-T-319-483)
 1 NOTE Identifizierung: Anna Maria, geboren am 17.9.1888 in Eickel, Tochter von Friedrich Waterkotte und Friederike Kohlenberg, getauft am 23.9.1888 in Eickel St. Marien, Randvermerk „getraut in Horneburg am
@@ -84838,8 +84843,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=36 (ID HOR_KB009_2-036-05)
 1 NOTE Sterbeeintrag: Kind; Rapen
 0 @I07597@ INDI
-1 NAME Henrika Maria Sibilla /Benke/
-2 NICK Benke geb. Strathaus
+1 NAME Henrika Maria Sibilla /Strathaus/
 1 SEX F
 1 DEAT
 2 DATE 5 DEC 1912
@@ -85106,8 +85110,7 @@
 1 SEX M
 1 FAMS @F02008@
 0 @I07616@ INDI
-1 NAME Josepha /Kuzlan/
-2 NICK Kuzlan geb. Jankowiak
+1 NAME Josepha /Jankowiak/
 1 SEX F
 1 DEAT
 2 DATE 5 MAY 1914
@@ -85485,8 +85488,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=39 (ID HOR_KB009_2-039-09)
 1 NOTE Sterbeeintrag: Kind; Erkenschwick
 0 @I07646@ INDI
-1 NAME Gertrud /Tönnes/
-2 NICK Tönnes geb. Schäpers
+1 NAME Gertrud /Schäpers/
 1 SEX F
 1 DEAT
 2 DATE 25 NOV 1913
@@ -85526,8 +85528,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=40 (ID HOR_KB009_2-040-02)
 1 NOTE Sterbeeintrag: Witwe; Horneburg; geb. Maas
 0 @I07648@ INDI
-1 NAME Agnes /Averkamp/
-2 NICK Averkamp geb. Maaß
+1 NAME Agnes /Maaß/
 1 SEX F
 1 DEAT
 2 DATE 31 DEC 1913
@@ -85656,8 +85657,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=40 (ID HOR_KB009_2-040-08)
 1 NOTE Sterbeeintrag: Kind; Rapen
 0 @I07658@ INDI
-1 NAME Anna Gertrud /Lettmann/
-2 NICK Lettmann geb. Strotmann
+1 NAME Anna Gertrud /Strotmann/
 1 SEX F
 1 DEAT
 2 DATE 16 MAR 1914
@@ -86498,6 +86498,10 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=113 (ID STA_S_1915-109)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Im Ort 6; † Horneburg, Im Ort 6
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des zur mobilen Armee einberufenen Bergmanns Theodor Hubert Behler und seiner Ehefrau Johanna geb. Schmülling, wohnhaft in Horneburg; Ehe: ledig
+1 NOTE Identifizierung: Theodor Behler und Antonia Johanna Schmülling heirateten am 14.5.1902 (HOR_KB008_1-018-07). Am 23.5.1915 starb ihre Tochter Anna Henriette, 15 Wochen alt, laut Standesamt Tochter des 
+2 CONC zur mobilen Armee einberufenen Bergmanns Theodor Hubert Behler und seiner Ehefrau Johanna geb. Schmülling (STA_S_1915-109) (HOR_KB009_2-047-04). Entscheidung Jörg 12/2026 (Entscheidungsseite Behler, K
+2 CONC 12).
+1 FAMC @F01802@
 0 @I07722@ INDI
 1 NAME Wilhelm /Winkelmann/
 2 NICK Winkelmann gnt. Buerstedde
@@ -86693,6 +86697,10 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=154 (ID STA_S_1915-150)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Im Ort 6; † Horneburg, Im Ort 6
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des zur mobilen Armee einberufenen Bergmanns Theodor Hubert Behler und seiner Ehefrau Johanna geb. Schmülling, wohnhaft in Horneburg; Ehe: ledig
+1 NOTE Identifizierung: Theodor Behler und Antonia Johanna Schmülling heirateten am 14.5.1902 (HOR_KB008_1-018-07). Am 15.7.1915 starb ihr Sohn Theodor Bernhard, 5 Monate alt, laut Standesamt Sohn des zur mo
+2 CONC bilen Armee einberufenen Bergmanns Theodor Hubert Behler und der Johanna geb. Schmülling (STA_S_1915-150) (HOR_KB009_2-048-05), wohl Zwilling von Anna Henriette († 23.5.1915). Entscheidung Jörg 12/202
+2 CONC 6 (Entscheidungsseite Behler, K13).
+1 FAMC @F01802@
 0 @I07734@ INDI
 1 NAME Martin /Paul/
 1 SEX M
@@ -87254,8 +87262,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=51 (ID HOR_KB009_2-051-04)
 1 NOTE Sterbeeintrag: Kind in Rapen
 0 @I07764@ INDI
-1 NAME Emilie /Streiker/
-2 NICK Streiker geb. Herzberg
+1 NAME Emilie /Herzberg/
 1 SEX F
 1 DEAT
 2 DATE 21 MAR 1916
@@ -87279,8 +87286,7 @@
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg, Kreuzstraße 50; † Horneburg, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Gernrode, Kreis Worbis; Eltern: Tochter des Schneidermeisters Robert Herzberg, wohnhaft in Gernrode, und seiner verstorbenen Ehefrau Maria geb. Rosendahl, wohnhaft in Gernrode; Ehe: verheiratet mit Bergmann Karl Strecker
 0 @I07765@ INDI
-1 NAME Antoinette Friederike Berta /Ebbinghaus/
-2 NICK Ebbinghaus geb. Hahne
+1 NAME Antoinette Friederike Berta /Hahne/
 1 SEX F
 1 DEAT
 2 DATE 11 APR 1916
@@ -87501,8 +87507,7 @@
 1 NOTE Sterbeeintrag Standesamt: Musketier der 3. Kompagnie des Infanterie-Regiments 57 (Steiger?); Esch an der Alzette in Luxemburg; † in den Kämpfen vor Verdun infolge Verwundung
 1 NOTE Standesamt: geb. zu Horneburg, Kreis Recklinghausen; Eltern: Sohn der Eheleute Bergmann Karl Hüttner und Maria geb. van Neuen?, wohnhaft in Esch; Ehe: ledig
 0 @I07783@ INDI
-1 NAME Elisabeth Marie /Meyer/
-2 NICK Meyer geb. Sindern
+1 NAME Elisabeth Marie /Sindern/
 1 SEX F
 1 DEAT
 2 DATE 29 DEC 1916
@@ -87602,8 +87607,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=53 (ID HOR_KB009_2-053-05)
 1 NOTE Sterbeeintrag: Bergmann in Horneburg
 0 @I07789@ INDI
-1 NAME Maria /Brüning/
-2 NICK Brüning geb. Rüter
+1 NAME Maria /Rüter/
 1 SEX F
 1 DEAT
 2 DATE 15 FEB 1917
@@ -87684,8 +87688,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=54 (ID HOR_KB009_2-054-01)
 1 NOTE Sterbeeintrag: Haustochter in Rapen
 0 @I07795@ INDI
-1 NAME Marianna /Malek/
-2 NICK Malek geb. Ladkowska
+1 NAME Marianna /Ladkowska/
 1 SEX F
 1 DEAT
 2 DATE 4 MAY 1917
@@ -87741,8 +87744,7 @@
 1 SEX M
 1 FAMS @F02034@
 0 @I07800@ INDI
-1 NAME Catharina /Paul/
-2 NICK Paul geb. Janas
+1 NAME Catharina /Janas/
 1 SEX F
 1 FAMS @F02034@
 0 @I07801@ INDI
@@ -87810,7 +87812,7 @@
 1 CHR
 2 DATE 29 JUN 1893
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA11@
+2 SOUR @SA12@
 3 PAGE KB010-01-T, Bild 591, Nr. 236: 1893, geb. dreiundzwanzigsten (23) Juni zwölf (12) Uhr vorm., get. 29. Juni
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=591 (ID EIK_KB010-01-T-591-236)
 1 NOTE Identifizierung: Elisabeth, geboren 23.6.1893 in Eickel als Tochter des Bergmanns Friedrich Watercotte und der Friederike Kohlenberg (EIK_KB010-01-T-591-236), heiratete am 16.10.1917 in Horneburg Wilh
@@ -87835,8 +87837,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=54 (ID HOR_KB009_2-054-09)
 1 NOTE Sterbeeintrag: Kind in Rapen
 0 @I07806@ INDI
-1 NAME Anna /Teismann/
-2 NICK Teismann geb. Sismann
+1 NAME Anna /Sismann/
 1 SEX F
 1 DEAT
 2 DATE 30 OCT 1917
@@ -87868,8 +87869,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=54 (ID HOR_KB009_2-054-07)
 1 NOTE Sterbeeintrag: Kind in Rapen
 0 @I07808@ INDI
-1 NAME Julianna /Stiller/
-2 NICK Stiller geb. Schade
+1 NAME Julianna /Schade/
 1 SEX F
 1 DEAT
 2 DATE 20 NOV 1917
@@ -88048,8 +88048,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=56 (ID HOR_KB009_2-056-02)
 1 NOTE Sterbeeintrag: Kind in Rapen
 0 @I07820@ INDI
-1 NAME Ludowika /Stezki/
-2 NICK Stezki geb. Paninski
+1 NAME Ludowika /Paninski/
 1 SEX F
 1 DEAT
 2 DATE 10 MAY 1918
@@ -88081,8 +88080,7 @@
 1 SEX F
 1 FAMS @F02037@
 0 @I07823@ INDI
-1 NAME Anna /Gössling/
-2 NICK Gössling geb. Sommer
+1 NAME Anna /Sommer/
 1 SEX F
 1 DEAT
 2 DATE 2 JUN 1918
@@ -88106,8 +88104,7 @@
 1 SEX F
 1 FAMS @F02038@
 0 @I07826@ INDI
-1 NAME Helena /Schmülling/
-2 NICK Schmülling geb. Melchers
+1 NAME Helena /Melchers/
 1 SEX F
 1 DEAT
 2 DATE 5 JUL 1918
@@ -88142,8 +88139,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=56 (ID HOR_KB009_2-056-06)
 1 NOTE Sterbeeintrag: Kind in Rapen
 0 @I07830@ INDI
-1 NAME Antonette /Gössling/
-2 NICK Gössling geb. Eikelkamp
+1 NAME Antonette /Eikelkamp/
 1 SEX F
 1 DEAT
 2 DATE 27 SEP 1918
@@ -88675,8 +88671,7 @@
 1 SEX F
 1 FAMS @F02049@
 0 @I07870@ INDI
-1 NAME Sybilla /Beckmann/
-2 NICK Beckmann geb. Grötken
+1 NAME Sybilla /Grötken/
 1 SEX F
 1 DEAT
 2 DATE ABT 1920
@@ -88973,8 +88968,7 @@
 1 SEX F
 1 FAMS @F02062@
 0 @I07902@ INDI
-1 NAME Gertrud /Bergmann/
-2 NICK Bergmann geb. Lindemann
+1 NAME Gertrud /Lindemann/
 1 SEX F
 1 DEAT
 2 DATE 19 JUL 1920
@@ -89083,31 +89077,6 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02199%2Fmets.xml&tx_dlf[page]=159 (ID STA_S_1920-155)
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg, Grenzstraße 36; † Horneburg, Grenzstraße 36
 1 NOTE Standesamt: totgeboren; Eltern: Mutter: unverehelichte Ida Koszarski, ohne Beruf, Horneburg, Grenzstraße 36; Ehe: -
-0 @I07915@ INDI
-1 NAME Elisabeth /Behler/
-2 NICK Behler geb. Wesener
-1 SEX F
-1 DEAT
-2 DATE 2 DEC 1920
-2 AGE 72 J.
-2 SOUR @S26@
-3 PAGE KB009_2, Bild 61, S. 81: 1920 Nr. 16; 2. Dezember 8 Uhr nachmittags; begr. 5. Dezember Reihe XVI No 204
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=61 (ID HOR_KB009_2-061-04)
-1 BURI
-2 DATE 5 DEC 1920
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S26@
-3 PAGE KB009_2, Bild 61, S. 81: 1920 Nr. 16; 2. Dezember 8 Uhr nachmittags; begr. 5. Dezember Reihe XVI No 204
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=61 (ID HOR_KB009_2-061-04)
-1 NOTE Sterbeeintrag: Witwe in Horneburg
-1 DEAT
-2 DATE 2 DEC 1920
-2 AGE 72 Jahre
-2 SOUR @S44@
-3 PAGE STA_S_2199, Bild 176, Nr. 172: am zweiten Dezember 1920 nachmittags um acht Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02199%2Fmets.xml&tx_dlf[page]=176 (ID STA_S_1920-172)
-1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Im Ort 6; † Horneburg, in seiner (des Anzeigenden) Wohnung
-1 NOTE Standesamt: geb. zu Henrichenburg; Eltern: Eltern nicht angegeben; Ehe: Witwe (Ehemann nicht genannt)
 0 @I07916@ INDI
 1 NAME Karl /Haffkemeyer/
 1 SEX M
@@ -89157,8 +89126,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=61 (ID HOR_KB009_2-061-06)
 1 NOTE Sterbeeintrag: Kind in Datteln
 0 @I07920@ INDI
-1 NAME Bernhardine /Saarmann/
-2 NICK Saarmann geb. Weß
+1 NAME Bernhardine /Weß/
 1 SEX F
 1 DEAT
 2 DATE 27 DEC 1920
@@ -89597,8 +89565,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 23; † Horneburg, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Eltern nicht genannt; Ehe: -
 0 @I07972@ INDI
-1 NAME Maria Anna /Kötter/
-2 NICK Kötter geb. Hubbert
+1 NAME Maria Anna /Hubbert/
 1 SEX F
 1 DEAT
 2 DATE 14 DEC 1921
@@ -89722,8 +89689,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Am breiten Teich 60 (bei dem Anzeigenden); † Horneburg, Am breiten Teich 60, in seiner (des Anzeigenden) Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bergmanns Gustav Pirks?, Horneburg (Mutter nicht genannt); Ehe: -
 0 @I07982@ INDI
-1 NAME Gertrud /Kalb/
-2 NICK Kalb geb. Spellbrink
+1 NAME Gertrud /Spellbrink/
 1 SEX F
 1 DEAT
 2 DATE 3 JUN 1922
@@ -89866,8 +89832,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=64 (ID HOR_KB009_2-064-05)
 1 NOTE Sterbeeintrag: Landwirt Rapen
 0 @I07989@ INDI
-1 NAME Theresia /Schulte-Havermann/
-2 NICK Schulte-Havermann geb. Hötting
+1 NAME Theresia /Hötting/
 1 SEX F
 1 DEAT
 2 DATE 1 OCT 1922
@@ -89923,8 +89888,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=65 (ID HOR_KB009_2-065-01)
 1 NOTE Sterbeeintrag: Witwe Horneburg
 0 @I07992@ INDI
-1 NAME Viktoria /Prikus/
-2 NICK Prikus geb. Michalak
+1 NAME Viktoria /Michalak/
 1 SEX F
 1 DEAT
 2 DATE 25 DEC 1922
@@ -90063,8 +90027,7 @@
 1 NOTE Sterbeeintrag Standesamt: Haushälterin; Horneburg, Hauptstraße 21; † Horneburg, Hauptstraße 21
 1 NOTE Standesamt: geb. zu Recke, Kreis Tecklenburg; Eltern: -; Ehe: ledig
 0 @I07999@ INDI
-1 NAME Katharina /Küper/
-2 NICK Küper geb. Otte
+1 NAME Katharina /Otte/
 1 SEX F
 1 DEAT
 2 DATE 7 NOV 1923
@@ -90088,8 +90051,7 @@
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Kreuzstraße 3; † Horneburg, in seiner (des Anzeigenden) Wohnung (Kreuzstraße 3)
 1 NOTE Standesamt: geb. zu Oer, Kreis Recklinghausen; Eltern: -; Ehe: Witwe (Ehemann nicht genannt)
 0 @I08000@ INDI
-1 NAME Maria Elisabeth /Lukas/
-2 NICK Lukas geb. Liebing
+1 NAME Maria Elisabeth /Liebing/
 1 SEX F
 1 DEAT
 2 DATE 11 NOV 1923
@@ -90235,8 +90197,7 @@
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg, Grenzstraße 38; † Horneburg, in seiner Wohnung (Grenzstraße 38)
 1 NOTE Standesamt: geb. zu Horneburg (tot); Eltern: Tochter des Bergmanns Otto Franz Gustav Kranz und der Mina geb. Schwarze, Horneburg, Grenzstraße 38; Ehe: -
 0 @I08007@ INDI
-1 NAME Elisabeth /Schulte Hubbert/
-2 NICK Schulte Hubbert geb. Uhlenbrock
+1 NAME Elisabeth /Uhlenbrock/
 1 SEX F
 1 DEAT
 2 DATE 5 SEP 1924
@@ -90325,8 +90286,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 13; † Horneburg, Hauptstraße 13
 1 NOTE Standesamt: geb. zu Horneburg, Kreis Recklinghausen; Eltern: Sohn des Bergmanns Johann Kalb, Horneburg, Hauptstraße 13; Ehe: -
 0 @I08013@ INDI
-1 NAME Anna Maria /Bergforth/
-2 NICK Bergforth genannt Küper geborene Bergmann
+1 NAME Anna Maria /Bergmann/
 1 SEX F
 1 DEAT
 2 DATE 7 JAN 1926
@@ -90348,8 +90308,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Kreuzstraße 17; † Horneburg, in letztgenannter Wohnung (Kreuzstraße 17)
 1 NOTE Standesamt: geb. zu Horneburg, Kreis Recklinghausen; Eltern: Sohn der Ehefrau Johanna Roßlöster? geborene Röffe?; Ehe: -
 0 @I08015@ INDI
-1 NAME Pauline /Brennkamp/
-2 NICK Brennkamp geborene Ryzek
+1 NAME Pauline /Ryzek/
 1 SEX F
 1 DEAT
 2 DATE 1 JUL 1926
@@ -90414,8 +90373,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Grenzstraße 38; † Horneburg, in letztgenannter Wohnung (Grenzstraße 38)
 1 NOTE Standesamt: geb. zu Recklinghausen; Eltern: -; Ehe: -
 0 @I08021@ INDI
-1 NAME Maria /Tillmann/
-2 NICK Tillmann geb. Pflips
+1 NAME Maria /Pflips/
 1 SEX F
 1 DEAT
 2 DATE 12 MAR 1927
@@ -90459,8 +90417,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, beim Anzeigenden (Hauptstraße 19); † Horneburg, in letztgenannter Wohnung (beim Anzeigenden, Hauptstraße 19)
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Kind des Maurers Josef Anton Lettmann, Horneburg; Ehe: -
 0 @I08025@ INDI
-1 NAME Emma Luise /Dietsch/
-2 NICK Dietsch geb. Beilig
+1 NAME Emma Luise /Beilig/
 1 SEX F
 1 DEAT
 2 DATE 18 JUL 1927
@@ -90537,8 +90494,7 @@
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg, Hauptstraße 25 (bei ihm); † Horneburg, Hauptstraße 25
 1 NOTE Standesamt: geb. 28.8.1928 zu Horneburg; Eltern: Sohn des Bergmanns Bernard Rudolf Paul und der Elisabeth geb. Schulte, zu Horneburg, Hauptstraße 25; Ehe: -
 0 @I08032@ INDI
-1 NAME Elisabeth Gertrud /Schülken/
-2 NICK Schülken geb. Ifland
+1 NAME Elisabeth Gertrud /Ifland/
 1 SEX F
 1 DEAT
 2 DATE 27 DEC 1928
@@ -90549,8 +90505,7 @@
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Hauptstraße 29; † Horneburg, in des Anzeigenden Wohnung (Hauptstraße 29)
 1 NOTE Standesamt: geb. zu Erkenschwick, Landkreis Recklinghausen; Eltern: -; Ehe: Witwe (Ehemann nicht genannt)
 0 @I08033@ INDI
-1 NAME Maria Josephine /Rupieper/
-2 NICK Rupieper geb. Böcker
+1 NAME Maria Josephine /Böcker/
 1 SEX F
 1 DEAT
 2 DATE 5 MAR 1929
@@ -90572,8 +90527,7 @@
 1 NOTE Sterbeeintrag Standesamt: Berginvalide; Horneburg, Am breiten Teich 57; † Horneburg, Am breiten Teich 57
 1 NOTE Standesamt: geb. zu Thurau?, Kreis Neidenburg; Eltern: -; Ehe: Witwer
 0 @I08035@ INDI
-1 NAME Antonette /Elfert/
-2 NICK Elfert geb. Neveling
+1 NAME Antonette /Neveling/
 1 SEX F
 1 DEAT
 2 DATE 30 JUL 1929
@@ -90726,8 +90680,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 13; † Horneburg, in seiner (des Anzeigenden) Wohnung (Hauptstraße 13)
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Bergmanns Ludwig Schmidt, Horneburg, Hauptstraße 13; Ehe: -
 0 @I08049@ INDI
-1 NAME Maria /Saarmann/
-2 NICK Saarmann geb. Lipperheide
+1 NAME Maria /Lipperheide/
 1 SEX F
 1 DEAT
 2 DATE 28 SEP 1932
@@ -90763,8 +90716,7 @@
 2 CONC 32-103). Friedrich Wilhelm Bergforth gt. Küper (* 1887 (HOR_KB007-046-01)) hatte am 4.2.1920 Anna Wehlmann geheiratet (HOR_KB009_1-021-07), was zeitlich genau zu dem um 1921 geborenen Sohn passt.
 1 FAMC @F02050@
 0 @I08052@ INDI
-1 NAME Maria Katharina /Bußmann/
-2 NICK Bußmann geb. Behlert
+1 NAME Maria Katharina /Behlert/
 1 SEX F
 1 DEAT
 2 DATE 20 NOV 1932
@@ -90797,8 +90749,7 @@
 1 NOTE Sterbeeintrag Standesamt: ohne Beruf; Horneburg, Hauptstraße 29; † Horneburg, Hauptstraße 29
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: ledig
 0 @I08056@ INDI
-1 NAME Wilhelmine /Hüning/
-2 NICK Hüning geb. Hünsinger
+1 NAME Wilhelmine /Hünsinger/
 1 SEX F
 1 DEAT
 2 DATE 22 MAY 1933
@@ -90853,8 +90804,7 @@
 1 NOTE Sterbeeintrag Standesamt: Landwirt; Horneburg, Kreuzstraße 4; † Horneburg, Kreuzstraße 4
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: ledig
 0 @I08061@ INDI
-1 NAME Auguste /Elfert/
-2 NICK Elfert geb. Finster
+1 NAME Auguste /Finster/
 1 SEX F
 1 DEAT
 2 DATE 29 JUN 1934
@@ -90865,8 +90815,7 @@
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Hauptstraße 32; † Horneburg, Hauptstraße 32 (im Bett tot aufgefunden)
 1 NOTE Standesamt: geb. zu Medebach; Eltern: -; Ehe: verwitwet
 0 @I08062@ INDI
-1 NAME Anna Josefina /Schänzer/
-2 NICK Schänzer geb. Fischer
+1 NAME Anna Josefina /Fischer/
 1 SEX F
 1 DEAT
 2 DATE 7 JUL 1934
@@ -90899,8 +90848,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 23; † Horneburg, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: -
 0 @I08065@ INDI
-1 NAME Josefa /Wegmann/
-2 NICK Wegmann geb. Inkmann
+1 NAME Josefa /Inkmann/
 1 SEX F
 1 DEAT
 2 DATE 9 JAN 1935
@@ -90922,8 +90870,7 @@
 1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Kreuzstraße 3; † Horneburg, Kreuzstraße 3
 1 NOTE Standesamt: geb. zu Rapen jetzt Oer-Erkenschwick; Eltern: -; Ehe: ledig
 0 @I08067@ INDI
-1 NAME Maria /Jaschk/
-2 NICK Jaschk geb. Kucharczak
+1 NAME Maria /Kucharczak/
 1 SEX F
 1 DEAT
 2 DATE 28 FEB 1935
@@ -90978,8 +90925,7 @@
 1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Kreuzstraße 36; † Horneburg, Kreuzstraße 36
 1 NOTE Standesamt: geb. zu Waltrop; Eltern: -; Ehe: Ehemann der Lina Jücker geb. Schwarze
 0 @I08072@ INDI
-1 NAME Elisabeth Bernardine /Sendker/
-2 NICK Sendker geb. Möllmann
+1 NAME Elisabeth Bernardine /Möllmann/
 1 SEX F
 1 DEAT
 2 DATE 21 OCT 1936
@@ -91001,8 +90947,7 @@
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg, Kreuzstraße 36 (bei den Eltern); † Horneburg, in seiner (des Vaters) Wohnung
 1 NOTE Standesamt: ; Eltern: Eltern: Bergmann Josef Anton Nottenkemper und Bernardine geb. Kostedde, Horneburg, Kreuzstraße 36; Ehe: -
 0 @I08074@ INDI
-1 NAME Anna Maria Elisabeth /Kalfhaus/
-2 NICK Kalfhaus geb. Westhoff
+1 NAME Anna Maria Elisabeth /Westhoff/
 1 SEX F
 1 DEAT
 2 DATE 10 DEC 1937
@@ -91013,8 +90958,7 @@
 1 NOTE Sterbeeintrag Standesamt: ohne Beruf, Ehefrau; Horneburg, Hagemerweg 6; † Horneburg, Hagemerweg 6
 1 NOTE Standesamt: geb. zu Datteln; Eltern: nicht angegeben; Ehe: Ehefrau des Invaliden Franz Josef Kalfhaus
 0 @I08075@ INDI
-1 NAME Elisabeth Josefina /Meer/
-2 NICK Meer geb. Schülken
+1 NAME Elisabeth Josefina /Schülken/
 1 SEX F
 1 DEAT
 2 DATE 29 MAY 1938
@@ -92548,10 +92492,10 @@
 2 DATE 8 DEC 1673
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilhelmus Plankerman, Petrus Liphaus, Custos
-2 NOTE praemissis tribus proclamationibus in dieser Kirche copuliert („me Custode Liphaus“)
+2 NOTE praemissis tribus proclamationibus in dieser Kirche copuliert („me Custode Liphaus“), Br_NN 12/2026 korrigiert (vorher Schmidt)
 2 SOUR @S77@
 3 PAGE KB001_2, Bild 10, S. 126: Anno 1673 den 8 Xbris copulirt
-3 NOTE 0.08 0.05 0.50 0.30 (ID HOR_KB001_2-010-01)
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_2/?pg=10 (ID HOR_KB001_2-010-01)
 0 @F00306@ FAM
 1 HUSB @I00737@
 1 CHIL @I00736@
@@ -96079,10 +96023,10 @@
 2 DATE 14 MAR 1747
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: D. Henricus Adolphus Plankerman, Joannes Christophorus Overdick
-2 NOTE von Aufgeboten dispensiert
+2 NOTE von Aufgeboten dispensiert, Dispens in bannis et tempore clauso durch den Generalvikar Köln am 16.2.1747 (GVP080 Bl. 37, Bild 66: „Joe Bernardo Behlers et Maria Catharina Schülte parochiae Horneburgensis, desponsatis“), siehe quellen/gvp/ve
 2 SOUR @S78@
 3 PAGE KB002_2, Bild 13, S. 119 (61): 1747 14ta Martij
-3 NOTE 0.49 0.69 0.93 0.95 (ID HOR_KB002_2-013-04)
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=13 (ID HOR_KB002_2-013-04)
 1 CHIL @I02550@
 1 CHIL @I02589@
 1 CHIL @I02633@
@@ -100753,6 +100697,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_2/?pg=4 (ID HOR_KB006_2-004-01)
 1 CHIL @I04839@
 1 CHIL @I04899@
+1 CHIL @I05003@
 1 CHIL @I05047@
 1 CHIL @I05164@
 1 CHIL @I05203@
@@ -101385,7 +101330,7 @@
 2 DATE 28 JAN 1844
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Hanau?, Henrich Brauckmann
-2 SOUR @SA13@
+2 SOUR @SA14@
 3 PAGE KB020, Bild 74, Nr. 2: 1844 Januar acht und zwanzigsten 28ten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=74 (ID DAT_KB020-074-02)
 1 CHIL @I05166@
@@ -104706,7 +104651,7 @@
 2 DATE 16 NOV 1895
 2 PLAC Ahsen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilh. Bomholt, Bern. Bomholt
-2 SOUR @SA14@
+2 SOUR @SA15@
 3 PAGE KB019, Bild 15, Nr. 3: 1895, November d. 16. sechszehnten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/?pg=15 (ID AHS_KB019-015-03)
 1 CHIL @I06468@
@@ -105461,6 +105406,9 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_1/?pg=18 (ID HOR_KB008_1-018-07)
 1 CHIL @I06858@
 1 CHIL @I06980@
+1 CHIL @I07159@
+1 CHIL @I07721@
+1 CHIL @I07733@
 0 @F01803@ FAM
 1 HUSB @I06817@
 1 WIFE @I05926@
@@ -106893,7 +106841,7 @@
 2 DATE 27 APR 1909
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Hugo Hoppmann, Theodor Michels
-2 SOUR @SA15@
+2 SOUR @SA16@
 3 PAGE KB031, Bild 86, Nr. 10: siebenundzwanzigsten (27.) April [1909]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/?pg=86 (ID DAT_KB031-086-10)
 0 @F01959@ FAM
@@ -108337,7 +108285,7 @@
 1 MARR
 2 DATE 26 APR 1828
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA16@
+2 SOUR @SA17@
 3 PAGE KB016-01-H, Bild 11, Nr. b: unter dem 26ten April [1828] an Hr. Pastorn zu Thülen Dimittirt
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/?pg=11 (ID BRI_KB016-01-H-011-04)
 1 _AUSW J
@@ -108364,7 +108312,7 @@
 1 MARR
 2 DATE 1 AUG 1867
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA17@
+2 SOUR @SA18@
 3 PAGE 3-02, Bild 109, Nr. 439: am ersten August [1867]
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/?pg=109 (ID HUE_3-02-109-439)
 1 _AUSW J
@@ -108384,7 +108332,7 @@
 2 DATE 6 FEB 1869
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Johann Schweden, Gertrud Schwartzhoff
-2 SOUR @SA18@
+2 SOUR @SA19@
 3 PAGE KB006-01-H, Bild 42, Nr. 4: 1869 (neun und sechzig), den sechsten (6) Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=42 (ID EIK_KB006-01-H-042-04)
 1 _AUSW J
@@ -108403,7 +108351,7 @@
 2 DATE 4 NOV 1871
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Lamm?, Bertha Waterkotte
-2 SOUR @SA18@
+2 SOUR @SA19@
 3 PAGE KB006-01-H, Bild 58, Nr. 28: den vierten (4) November 1871
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=58 (ID EIK_KB006-01-H-058-28)
 1 _AUSW J
@@ -108423,7 +108371,7 @@
 2 DATE 9 JUL 1872
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Schmidt, Hermann Sträterhoff
-2 SOUR @SA19@
+2 SOUR @SA20@
 3 PAGE KB025, Bild 47, Nr. 15: neunten – 9. – Juli [1872]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=47 (ID DAT_KB025-047-15)
 1 _AUSW J
@@ -108441,7 +108389,7 @@
 2 DATE 4 SEP 1877
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Michels, Caspar Schröder
-2 SOUR @SA19@
+2 SOUR @SA20@
 3 PAGE KB025, Bild 74, Nr. 13: vierten – 4. – September [1877]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=74 (ID DAT_KB025-074-13)
 1 _AUSW J
@@ -108464,7 +108412,7 @@
 2 DATE 23 FEB 1884
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Heinr. Waterkotte, Wilhelm ?
-2 SOUR @SA18@
+2 SOUR @SA19@
 3 PAGE KB006-01-H, Bild 207, Nr. 13: den drei und zwanzigsten (23) Februar 1884
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=207 (ID EIK_KB006-01-H-207-13)
 1 _AUSW J
@@ -108498,7 +108446,7 @@
 2 DATE 24 SEP 1896
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Joseph Kohlenberg, Franz Schweden
-2 SOUR @SA20@
+2 SOUR @SA21@
 3 PAGE KB019-01-H, Bild 105, Nr. 65: vierundzwanzigste (24) September 1896
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/?pg=105 (ID EIK_KB019-01-H-105-65)
 1 _AUSW J
@@ -108514,6 +108462,12 @@
 1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 CHIL @I03789@
 1 CHIL @I03839@
+0 @FA0023@ FAM
+1 HUSB @A00039@
+1 WIFE @I05285@
+1 _AUSW J
+1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHIL @I04828@
 0 @S1@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB001_1
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/
@@ -108943,42 +108897,45 @@
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB014-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB014-01-T/
 0 @SA8@ SOUR
+1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB016
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB016/
+0 @SA9@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB011-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/
-0 @SA9@ SOUR
+0 @SA10@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB015-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/
-0 @SA10@ SOUR
+0 @SA11@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 2-03
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/
-0 @SA11@ SOUR
+0 @SA12@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB010-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/
-0 @SA12@ SOUR
+0 @SA13@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB028
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/
-0 @SA13@ SOUR
+0 @SA14@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB020
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/
-0 @SA14@ SOUR
+0 @SA15@ SOUR
 1 TITL Kath. Kirchenbuch Ahsen, St. Marien, KB019
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
-0 @SA15@ SOUR
+0 @SA16@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB031
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/
-0 @SA16@ SOUR
+0 @SA17@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB016-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/
-0 @SA17@ SOUR
+0 @SA18@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 3-02
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/
-0 @SA18@ SOUR
+0 @SA19@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB006-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/
-0 @SA19@ SOUR
+0 @SA20@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB025
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/
-0 @SA20@ SOUR
+0 @SA21@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB019-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/
 0 TRLR
