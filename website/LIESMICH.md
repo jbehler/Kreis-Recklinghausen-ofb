@@ -40,8 +40,10 @@ vereinigten Personen-IDs einmalig und unabhängig von der Merkliste.
 
 Die Wortwolke lässt sich bis auf 400 % vergrößern und durch Ziehen verschieben.
 Zum Zoomen dienen Plus und Minus, zwei Finger oder Strg/⌘ mit Mausrad.
-Im Vollbild genügt das Mausrad. „Einpassen“ zeigt wieder das ganze Bild.
-Bei fokussierter Wortwolke bewegen die Pfeiltasten den Ausschnitt, 0 passt ihn ein.
+Ein Finger scrollt die Seite auch über der vergrößerten Wolke. Zwei Finger verschieben
+den Ausschnitt. Im Vollbild genügen ein Finger zum Verschieben und das Mausrad zum Zoomen.
+Bei fokussierter Wolke verschieben Umschalt- und Pfeiltasten den Ausschnitt.
+„Einpassen“ oder die Taste 0 zeigt wieder das ganze Bild.
 
 **Zeitstrahl und Stammbäume** – Das Familiennetz erhält für jede Person mit datierten eigenen
 Ereignissen den Zeitraum `lebensjahre[PID] = [erstes Jahr, letztes Jahr]`. Beide Grenzen zählen.
