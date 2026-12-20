@@ -111,7 +111,7 @@
   color: var(--akzent); background: var(--hell); border-color: transparent; padding: 10px 16px;
   min-height: 44px; font-size: 15px; font-weight: 600;
 }
-#netz .n-werkzeuge svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+#netz .n-werkzeuge svg, #netz .n-merkliste svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
 #netz .n-werkzeuge button:is([aria-expanded=true], [aria-pressed=true]) { background: var(--akzent); color: var(--color-panel); }
 #netz .n-zeit { font-size: 13px; color: var(--color-fg-muted); }
 #netz .n-jahr, #netz .n-zeitinfo { display: flex; align-items: center; gap: 6px; }
