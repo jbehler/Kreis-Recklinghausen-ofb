@@ -337,7 +337,8 @@ body.netz-vollbild-offen { overflow: hidden; }
       <span class="n-merkstatus" data-n="merkstatus" role="status"></span>
     </div>
     <div id="netz-merkliste" hidden>
-    <p data-n="leer">Noch keine Personen gemerkt. Nutze „Person merken“ in der Suche oder die Kästchen im Stammbaum und in der Quellenliste der Wortwolke.</p>
+    <p data-n="leer">Noch keine Personen gemerkt. Nutze „Person merken“ in der Suche oder die Kästchen bei den Personen.</p>
+    <small data-n="speicherhinweis" role="status"></small>
     <div class="n-merkliste" data-n="merkliste" hidden>
       <div class="n-row">
         <h3>Gemerkte Personen</h3>
@@ -403,6 +404,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       <canvas class="n-puls" data-n="puls" aria-hidden="true" hidden></canvas>
       <aside class="n-belege" data-n="belege" aria-label="Person und Quellen" hidden>
         <div class="n-kopf">
+          <span data-n="personenmerkfeld"></span>
           <strong data-n="personentitel"></strong>
           <button type="button" class="n-btn" data-n="mehr" aria-expanded="false" aria-label="Quellenansicht vergrößern">⤢</button>
           <button type="button" class="n-btn" data-n="schliessen" aria-label="Personendaten schließen">×</button>
@@ -1210,6 +1212,12 @@ body.netz-vollbild-offen { overflow: hidden; }
       li.append(zeigen, entfernen);
       gemerkteListe.append(li);
     }
+    function speicherhinweis() {
+      feld('speicherhinweis').textContent = ofbMerkliste.dauerhaft
+        ? 'Die Merkliste bleibt in diesem Browser gespeichert. Mit × entfernst du einzelne Personen.'
+        : 'Speichern ist nicht möglich. Die Merkliste gilt nur für die geöffnete Seite.';
+    }
+    speicherhinweis();
     const merkenBeenden = ofbMerkliste.beobachten((pid, aktiv) => {
       const i = nachId.get(pid);
       if (i === undefined || knoten[i][4]) return;
@@ -1221,6 +1229,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         gemerkteListe.querySelector('[data-pid="' + CSS.escape(pid) + '"]')?.remove();
       }
       merkzahl();
+      speicherhinweis();
       feld('merklegende').hidden = !gemerkt.size;
       merkstatus.textContent = knoten[i][1] + (aktiv ? ' gemerkt.' : ' aus der Merkliste entfernt.');
       if (zustand.merklisteImBlick) {
@@ -1583,7 +1592,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         b.type = 'button';
         b.textContent = vorschlaege[i];
         b.addEventListener('click', () => gehe({art: 'person', person: i}));
-        li.append(b);
+        li.append(ofbMerkliste.kaestchen(knoten[i][0], knoten[i][1]), b);
         kette.append(li);
       });
       const knopf = drei ? document.createElement('button') : feld('diagramm');

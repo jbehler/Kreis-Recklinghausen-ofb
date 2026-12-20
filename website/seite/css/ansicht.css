@@ -88,6 +88,14 @@
 #netz [data-n=suche] { flex: 2 1 510px; }
 #netz .n-suchfeld, #netz .n-verbindung label { flex: 1 1 220px; min-width: 0; }
 #netz input { width: 100%; }
+#netz input[data-merkpid] {
+  width: 22px; height: 22px; min-height: 0; padding: 0; margin: 3px;
+  accent-color: var(--akzent); cursor: pointer;
+}
+#netz [data-n=personenmerkfeld] { display: flex; }
+#netz .n-kette li { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 5px; }
+#netz .n-kette .n-beziehung { grid-column: 2; }
+#netz [data-n=speicherhinweis] { display: block; margin-block: 6px; color: var(--color-fg-muted); }
 #netz .n-suchfeld { position: relative; display: grid; gap: 4px; grid-template-columns: minmax(0, 1fr); }
 #netz .n-suchfeld input:not(:placeholder-shown) { padding-right: 42px; }
 #netz .n-suchfeld input:placeholder-shown + button { display: none; }

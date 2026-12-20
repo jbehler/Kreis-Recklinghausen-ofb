@@ -249,6 +249,7 @@
       text(zahlen, 0, 22, gesamt, 14, schrift, true);
       text(zahlen, 0, 39, '(' + familie + ')', 13, grau);
     }
+    merkfelder(inhalt, daten);
     return {inhalt, w, h, palette, startX: karten[0].x - x0, startY: karten[0].y * reihe - y0};
   }
 
@@ -358,9 +359,13 @@
     baum.startBreite = ausdehnung(wurzel) + 32;
     const namen = new Set(karten.map(k => k.id));
     const dialog = anzeigen(ansicht, baum, titel, [name, titel, info], [...namen].map(i => daten.knoten[i][1]));
-    dialog.querySelector('.baum-flaeche').setAttribute('role', 'group');
+    personenAuswahl(baum, daten, auswahl);
+    return dialog;
+  };
+
+  function merkfelder(inhalt, daten) {
     // Eigene Schaltfläche neben der Karte, damit das Merken keine Personendaten öffnet.
-    baum.inhalt.selectAll('.baum-person').each(function(id) {
+    inhalt.selectAll('.baum-person').each(function(id) {
       const [pid, name] = daten.knoten[id];
       const feld = d3.select(this.parentNode).insert('g', () => this.nextSibling)
         .attr('class', 'baum-merken').attr('role', 'checkbox').attr('tabindex', 0)
@@ -371,6 +376,9 @@
       feld.append('path').attr('d', 'M-6 0 L-2 5 L6 -5');
       ofbMerkliste.verbinden(feld.node(), pid, name);
     });
+  }
+
+  function personenAuswahl(baum, daten, auswahl) {
     baum.inhalt.selectAll('.baum-person')
       .attr('tabindex', 0).attr('role', 'button')
       .attr('aria-label', function(id) {
@@ -384,8 +392,7 @@
         ev.preventDefault();
         auswahl(id);
       });
-    return dialog;
-  };
+  }
 
   function anzeigen(ansicht, baum, titel, kopf, namen) {
     const dialog = document.createElement('dialog');
@@ -410,7 +417,7 @@
         <button hidden>Teilen</button>
         <span role="status"></span>
       </div>
-      <svg class="baum-flaeche" role="img"></svg>
+      <svg class="baum-flaeche" role="group"></svg>
       <div class="baum-zoom">
         <output></output>
         <button class="baum-symbol" aria-label="Vergrößern">+</button>

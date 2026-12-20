@@ -1,6 +1,17 @@
 // Die Wortwolke kann vor dem Netz geöffnet werden. Nur die PID ist in allen Ansichten gleich.
 window.ofbMerkliste = (() => {
-  const personen = new Set();
+  const schluessel = 'ofb.horneburg.merkliste.v1';
+  let dauerhaft = true;
+  function lesen() {
+    try {
+      const ids = JSON.parse(localStorage.getItem(schluessel) || '[]');
+      if (Array.isArray(ids)) return new Set(ids.filter(id => typeof id === 'string' && /^[IA]\d+$/.test(id)));
+    } catch (fehler) {
+      if (!(fehler instanceof SyntaxError)) dauerhaft = false;
+    }
+    return new Set();
+  }
+  const personen = lesen();
   const ereignisse = new EventTarget();
 
   function anzeigen(feld, aktiv) {
@@ -8,15 +19,42 @@ window.ofbMerkliste = (() => {
     else feld.setAttribute('aria-checked', String(aktiv));
   }
 
-  function setzen(pid, aktiv) {
+  function setzen(pid, aktiv, speichern = true) {
     if (personen.has(pid) === aktiv) return false;
     if (aktiv) personen.add(pid);
     else personen.delete(pid);
+    if (speichern) {
+      try {
+        if (personen.size) localStorage.setItem(schluessel, JSON.stringify([...personen]));
+        else localStorage.removeItem(schluessel);
+        dauerhaft = true;
+      } catch {
+        dauerhaft = false;
+      }
+    }
     for (const feld of document.querySelectorAll('[data-merkpid="' + CSS.escape(pid) + '"]')) {
       anzeigen(feld, aktiv);
     }
     ereignisse.dispatchEvent(new CustomEvent('wechsel', {detail: {pid, aktiv}}));
     return true;
+  }
+
+  // Änderungen aus anderen Tabs übernehmen, ohne sie zurückzuschreiben.
+  window.addEventListener('storage', ev => {
+    if (ev.key !== schluessel && ev.key !== null) return;
+    const neu = lesen();
+    if (!dauerhaft) return;
+    for (const pid of personen) if (!neu.has(pid)) setzen(pid, false, false);
+    for (const pid of neu) setzen(pid, true, false);
+  });
+
+  function kaestchen(pid, name) {
+    const feld = document.createElement('input');
+    feld.type = 'checkbox';
+    feld.autocomplete = 'off';
+    feld.title = 'Auf der Merkliste im Familiennetz';
+    verbinden(feld, pid, name);
+    return feld;
   }
 
   function verbinden(feld, pid, name) {
@@ -44,5 +82,5 @@ window.ofbMerkliste = (() => {
     ereignisse.addEventListener('wechsel', wechsel);
     return () => ereignisse.removeEventListener('wechsel', wechsel);
   }
-  return {setzen, verbinden, beobachten};
+  return {setzen, verbinden, beobachten, kaestchen, get dauerhaft() { return dauerhaft; }};
 })();

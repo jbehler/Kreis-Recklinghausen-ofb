@@ -97,6 +97,7 @@ function personenbelege(feld, datumText) {
   async function zeigen(id, name, geburt) {
     schliessen();
     karte.hidden = false;
+    feld('personenmerkfeld').replaceChildren(ofbMerkliste.kaestchen(id, name));
     feld('personentitel').textContent = name;
     inhalt.replaceChildren(element('small', id + (geburt ? ' · Geboren am ' + datumText(geburt) : '')));
     inhalt.scrollTop = 0;
