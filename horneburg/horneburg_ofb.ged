@@ -45821,8 +45821,7 @@
 2 CONC 051-04), 1830 seine Halbschwester Bernardina Möller (HOR_KB003-056-05). Christina und Catharina bezeichnen dieselbe Ehefrau. Entscheidung Jörg 12/2026.
 1 FAMC @F01320@
 0 @I04712@ INDI
-1 NAME Anna Maria /Mues/
-2 NICK Mues geb. Sternemann
+1 NAME Anna Maria /Sternemann/
 1 SEX F
 1 DEAT
 2 DATE 18 APR 1833
@@ -46067,8 +46066,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=3 (ID HOR_KB006_3-003-05)
 1 NOTE Sterbeeintrag: Ehemann; Wollspinner?
 0 @I04727@ INDI
-1 NAME Elisabeth /Spörkel/
-2 NICK Spörkel geb. Kock
+1 NAME Elisabeth /Kock/
 1 SEX F
 1 DEAT
 2 DATE 13 NOV 1833
@@ -46380,8 +46378,7 @@
 1 NOTE Sterbeeintrag: Ehefrau
 1 FAMS @F01365@
 0 @I04754@ INDI
-1 NAME Angela Elisabeth /Grollmann/
-2 NICK Grollmann geb. Niche
+1 NAME Angela Elisabeth /Niche/
 1 SEX F
 1 DEAT
 2 DATE 29 NOV 1834
@@ -47411,8 +47408,7 @@
 1 NOTE Sterbeeintrag: Kind
 1 FAMC @F01382@
 0 @I04836@ INDI
-1 NAME Anna Catharina /Hockenbrink/
-2 NICK Hockenbrink geb. Lechtenfeld
+1 NAME Anna Catharina /Lechtenfeld/
 1 SEX F
 1 DEAT
 2 DATE 25 FEB 1837
@@ -48758,8 +48754,7 @@
 1 NOTE Sterbeeintrag: Kind
 1 FAMC @F01328@
 0 @I04931@ INDI
-1 NAME Catharina /Buse/
-2 NICK Buse geb. Benterbusch
+1 NAME Catharina /Benterbusch/
 1 SEX F
 1 DEAT
 2 DATE 14 DEC 1839
@@ -48800,8 +48795,7 @@
 1 NOTE Sterbeeintrag: Landwirt Rapen
 1 FAMC @F01358@
 0 @I04933@ INDI
-1 NAME Maria Francisca /Rombeck/
-2 NICK Rombeck geb. Langenstück
+1 NAME Maria Francisca /Langenstück/
 1 SEX F
 1 DEAT
 2 DATE 15 DEC 1839
@@ -49650,8 +49644,7 @@
 1 NOTE Sterbeeintrag: Kind; Horneburg (Idem)
 1 FAMC @F01391@
 0 @I05010@ INDI
-1 NAME Anna Maria /Stöve/
-2 NICK Stöve geb. Class
+1 NAME Anna Maria /Class/
 1 SEX F
 1 DEAT
 2 DATE 9 OCT 1841
@@ -50317,8 +50310,7 @@
 1 NOTE Taufeintrag unsicher: Vater_Ort_Hof
 1 FAMC @F01398@
 0 @I05058@ INDI
-1 NAME Maria Elisabeth /Nierhoff/
-2 NICK Nierhoff geb. Haumann
+1 NAME Maria Elisabeth /Haumann/
 1 SEX F
 1 CHR
 2 DATE 27 SEP 1842
@@ -51198,8 +51190,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=68 (ID HOR_KB003-068-11)
 1 FAMC @F01354@
 0 @I05127@ INDI
-1 NAME Bernadina /Stöve/
-2 NICK Stöve geb. Postkemper
+1 NAME Bernadina /Postkemper/
 1 SEX F
 1 DEAT
 2 DATE 23 JUN 1844
@@ -51322,8 +51313,7 @@
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Faßbinders Hermann Westhoff und der verstorbenen Christina geb. Wittenberg, zu Horneburg Nr. 3; Ehe: ledig
 1 FAMC @F01391@
 0 @I05134@ INDI
-1 NAME Sybilla /Lettmann/
-2 NICK Lettmann geb. Inkmann
+1 NAME Sybilla /Inkmann/
 1 SEX F
 1 CHR
 2 DATE 22 OCT 1844
@@ -53526,8 +53516,7 @@
 1 NOTE Taufeintrag unsicher: Vater_Ort_Hof
 1 FAMC @F01458@
 0 @I05275@ INDI
-1 NAME Anna Catharina Francisca /Fleitmann/
-2 NICK Fleitmann geb. Hubbert
+1 NAME Anna Catharina Francisca /Hubbert/
 1 SEX F
 1 DEAT
 2 DATE 25 DEC 1850
@@ -53688,8 +53677,7 @@
 1 SEX M
 1 FAMS @F01483@
 0 @I05283@ INDI
-1 NAME Catharina /Hülsmann/
-2 NICK Hülsmann geb. Lakus
+1 NAME Catharina /Lakus/
 1 SEX F
 1 DEAT
 2 DATE 17 MAY 1851
@@ -53866,8 +53854,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=28 (ID HOR_KB006_1-028-01)
 1 FAMC @F01479@
 0 @I05293@ INDI
-1 NAME Maria Elisabeth Wilhelmina /Beisinghoff/
-2 NICK Beisinghoff geb. Jäger
+1 NAME Maria Elisabeth Wilhelmina /Jäger/
 1 SEX F
 1 DEAT
 2 DATE 17 JAN 1852
@@ -54193,7 +54180,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=25 (ID HOR_KB006_3-025-08)
 1 NOTE Sterbeeintrag: Herr Postmeister, Ehemann?, Ritter des rothen Adler Ordens 4ter Klasse; Horneburg
 0 @I05320@ INDI
-1 NAME Elisabeth /Schültken/
+1 NAME Elisabeth /Schülken/
 1 SEX F
 1 DEAT
 2 DATE 1 OCT 1891
@@ -57033,8 +57020,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=42 (ID HOR_KB006_1-042-10)
 1 FAMC @F01463@
 0 @I05517@ INDI
-1 NAME Anna Maria Elisabeth /Kleinalstedde/
-2 NICK Kleinalstedde geb. Rombeck
+1 NAME Anna Maria Elisabeth /Rombeck/
 1 SEX F
 1 CHR
 2 DATE 11 JUL 1859
@@ -58796,8 +58782,7 @@
 1 SEX M
 1 FAMS @F01555@
 0 @I05631@ INDI
-1 NAME Josephine /Borgmann/
-2 NICK Borgmann geb. Schulz
+1 NAME Josephine /Schulz/
 1 SEX F
 1 DEAT
 2 DATE 26 JUL 1892
@@ -59849,8 +59834,7 @@
 1 NOTE Standesamt: geb. zu Datteln; Eltern: Eltern des Verstorbenen unbekannt; Ehe: verheiratet gewesen mit der bereits verstorbenen Catharina geb. Hortmann?
 1 FAMS @F01565@
 0 @I05696@ INDI
-1 NAME Maria Catharina /Fimpler/
-2 NICK Fimpler geb. Kottmann
+1 NAME Maria Catharina /Kottmann/
 1 SEX F
 1 DEAT
 2 DATE 6 FEB 1884
@@ -62262,8 +62246,7 @@
 1 SEX F
 1 FAMS @F01601@
 0 @I05849@ INDI
-1 NAME Elisabeth /Hardewig/
-2 NICK Hardewig geb. Beckmann
+1 NAME Elisabeth /Beckmann/
 1 SEX F
 1 DEAT
 2 DATE 14 JUN 1875
@@ -62559,8 +62542,7 @@
 1 NOTE Standesamt: geb. 29.4.1876 zu Horneburg; Eltern: Tochter des Müllers Leonard Abenath (augenblicklich Soldat in Hannover) und der Lina Abenath geb. Stöwe; Ehe: ledig
 1 FAMC @F01589@
 0 @I05869@ INDI
-1 NAME Elisabeth /Stoltebauer/
-2 NICK Stoltebauer geb. Reinert
+1 NAME Elisabeth /Reinert/
 1 SEX F
 1 DEAT
 2 DATE 29 MAY 1876
@@ -62873,8 +62855,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=25 (ID HOR_KB008_2-025-06)
 1 NOTE Sterbeeintrag: Ehefrau Peveling?
 0 @I05885@ INDI
-1 NAME Elisabeth /Peveling/
-2 NICK Peveling geborene Schülken
+1 NAME Elisabeth /Schülken/
 1 SEX F
 1 DEAT
 2 DATE 20 DEC 1876
@@ -63470,8 +63451,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=29 (ID HOR_KB008_2-029-01)
 1 NOTE Sterbeeintrag: Witwe
 0 @I05919@ INDI
-1 NAME Elisabeth /Uhland/
-2 NICK Uhland geb. Bilke
+1 NAME Elisabeth /Bilke/
 1 SEX F
 1 DEAT
 2 DATE 29 JUL 1878
@@ -63577,8 +63557,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 30; † Horneburg Nr. 30, in ihrer (der Anzeigenden) Gegenwart
 1 NOTE Standesamt: geb. zu Horneburg Nr. 30; Eltern: Sohn der Witwe des am 26. Juli 1876 verstorbenen Schmieds Hermann Plessmann, Gertrud geb. Schwarzhoff, zu Horneburg Nr. 30; Ehe: ledig
 0 @I05926@ INDI
-1 NAME Anna Maria Gertrud /Plesmann/
-2 NICK Plesmann geb. Schwarzhoff
+1 NAME Anna Maria Gertrud /Schwarzhoff/
 1 SEX F
 1 FAMS @F01618@
 0 @I05927@ INDI
@@ -64203,8 +64182,7 @@
 2 CONC  Gottfried und Friedrich sind also derselbe Mann (von Jörg 12/2026 bestätigt), die Herkunft des Namens Gottfried ist nicht belegt.
 1 FAMC @F01596@
 0 @I05966@ INDI
-1 NAME Catharina /Pflips/
-2 NICK Pflips geb. Ketteler
+1 NAME Catharina /Ketteler/
 1 SEX F
 1 DEAT
 2 DATE 14 NOV 1880
@@ -64233,8 +64211,7 @@
 1 SEX F
 1 FAMS @F01626@
 0 @I05968@ INDI
-1 NAME Franziska /Wieland/
-2 NICK Wieland geb. Reinhard
+1 NAME Franziska /Reinhard/
 1 SEX F
 1 DEAT
 2 DATE 5 DEC 1880
@@ -64439,8 +64416,7 @@
 1 FAMC @F01562@
 1 FAMS @F01876@
 0 @I05979@ INDI
-1 NAME Gertrud /Nethövel/
-2 NICK Nethövel geb. Störbrock
+1 NAME Gertrud /Störbrock/
 1 SEX F
 1 DEAT
 2 DATE 14 AUG 1881
@@ -64566,7 +64542,6 @@
 1 FAMS @F01627@
 0 @I05986@ INDI
 1 NAME Gertrud /Hans/
-2 NICK Hans gt. Heinkolt
 1 SEX F
 1 DEAT
 2 DATE 31 OCT 1918
@@ -65055,8 +65030,7 @@
 1 NOTE Taufeintrag unsicher: Pate2, Bemerkung
 1 FAMC @F01566@
 0 @I06015@ INDI
-1 NAME Catharina Gertrud /Elfert/
-2 NICK Elfert geb. Papenhoff
+1 NAME Catharina Gertrud /Papenhoff/
 1 SEX F
 1 DEAT
 2 DATE 1 DEC 1882
@@ -65856,8 +65830,7 @@
 1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F01645@
 0 @I06064@ INDI
-1 NAME Elisabeth /Jelmann/
-2 NICK Jelmann geb. Sieger
+1 NAME Elisabeth /Sieger/
 1 SEX F
 1 DEAT
 2 DATE 15 AUG 1885
@@ -66131,8 +66104,7 @@
 1 NOTE Standesamt: geb. zu Bruch bei Recklinghausen; Eltern: Sohn des Bergmanns Heinrich Deitermann und dessen Ehefrau Josephina geb. Neuhaus, zu Horneburg Nr. 58; Ehe: ledig
 1 FAMC @F01646@
 0 @I06083@ INDI
-1 NAME Anna Maria /Schulte/
-2 NICK Schulte geb. Schönlau
+1 NAME Anna Maria /Schönlau/
 1 SEX F
 1 DEAT
 2 DATE 24 DEC 1885
@@ -66768,13 +66740,11 @@
 1 NOTE Taufeintrag unsicher: Mutter_NN, Pate2, Bemerkung
 1 FAMC @F01659@
 0 @I06122@ INDI
-1 NAME Agnes /Feigeler/
-2 NICK Feigeler geb. Ketteler
+1 NAME Agnes /Ketteler/
 1 SEX F
 1 FAMS @F01659@
 0 @I06123@ INDI
-1 NAME Elisabeth /Idelmann/
-2 NICK Idelmann geb. Schönebeck
+1 NAME Elisabeth /Schönebeck/
 1 SEX F
 1 DEAT
 2 DATE 11 MAY 1887
@@ -66805,8 +66775,7 @@
 2 CONC 56 mit 65 Jahren, verheiratet mit Maria geb. Rhote (STA_S_1904-160) (HOR_KB009_2-004-09). Seine Mutter starb 1887 mit 84 Jahren, das Kirchenbuch nennt sie Elisabeth Idelmann geb. Schönebeck (HOR_KB008
 2 CONC _2-040-06), das Sterberegister abweichend Julia geb. Weiß (STA_S_1887-048).
 0 @I06124@ INDI
-1 NAME Clara /Wiriger/
-2 NICK Wiriger geb. Lugge
+1 NAME Clara /Lugge/
 1 SEX F
 1 DEAT
 2 DATE 11 MAY 1887
@@ -67734,8 +67703,7 @@
 1 NOTE Sterbeeintrag Standesamt: Schmied; Horneburg Nr. 22?; † Horneburg Nr. 22?, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der † Eheleute Schmied Joseph Elfert und Sybilla geb. Bröß?; Ehe: unverheiratet
 0 @I06187@ INDI
-1 NAME Christine /Schülken/
-2 NICK Schülken geb. Dickhäuver
+1 NAME Christine /Dickhäuver/
 1 SEX F
 1 DEAT
 2 DATE 31 DEC 1889
@@ -68632,8 +68600,7 @@
 1 SEX F
 1 FAMS @F01676@
 0 @I06252@ INDI
-1 NAME Maria /Müller/
-2 NICK Müller geb. Schulte
+1 NAME Maria /Schulte/
 1 SEX F
 1 DEAT
 2 DATE 29 DEC 1891
@@ -70486,8 +70453,7 @@
 1 SEX M
 1 FAMS @F01712@
 0 @I06376@ INDI
-1 NAME Anna Gertrud /Kleinübbing/
-2 NICK Kleinübbing geb. Dreiskemper
+1 NAME Anna Gertrud /Dreiskemper/
 1 SEX F
 1 FAMS @F01712@
 0 @I06377@ INDI
@@ -70686,8 +70652,7 @@
 1 NOTE Standesamt: geb. zu Datteln; Eltern: Sohn der zu Meckinghoven verstorbenen Eheleute Leinenweber Ignatz Schülken und Anna Maria geb. Sträterhoff; Ehe: verheiratet mit Elisabeth geb. Ifland?, wohnhaft zu Horneburg
 1 FAMS @F01715@
 0 @I06389@ INDI
-1 NAME Elisabeth Gertrud /Havermann/
-2 NICK Havermann geb. Iffland
+1 NAME Elisabeth Gertrud /Iffland/
 1 SEX F
 1 FAMS @F01715@
 0 @I06390@ INDI
@@ -71285,8 +71250,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=50 (ID HOR_KB008_2-050-11)
 1 NOTE Sterbeeintrag: Witwe aus Warendorf, wohnhaft bei ihrem Sohn Pfarrer Steine in Horneburg
 0 @I06433@ INDI
-1 NAME Theresia /Stiene/
-2 NICK Stiene geb. Leder
+1 NAME Theresia /Leder/
 1 SEX F
 1 DEAT
 2 DATE 21 DEC 1895
@@ -71382,8 +71346,7 @@
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der Eheleute Bergmann Karl Hüttner und Maria geb. van Henen?, wohnhaft in Esch-Alzette; Ehe: ledig
 1 FAMC @F01721@
 0 @I06441@ INDI
-1 NAME Gertrud /Lindken/
-2 NICK Lindken geb. Goßmann
+1 NAME Gertrud /Goßmann/
 1 SEX F
 1 DEAT
 2 DATE 29 JAN 1896
@@ -71733,8 +71696,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=63 (ID HOR_KB007-063-07)
 1 FAMC @F01665@
 0 @I06469@ INDI
-1 NAME Helena /Hannemann/
-2 NICK Hannemann geb. Voss
+1 NAME Helena /Voss/
 1 SEX F
 1 FAMS @F01732@
 0 @I06470@ INDI
@@ -71750,8 +71712,7 @@
 1 NOTE Taufeintrag unsicher: Bemerkung
 1 FAMC @F01709@
 0 @I06471@ INDI
-1 NAME Elisabeth /Abeer/
-2 NICK Abeer geb. Frerich
+1 NAME Elisabeth /Frerich/
 1 SEX F
 1 DEAT
 2 DATE 12 DEC 1896
@@ -72618,8 +72579,7 @@
 1 NOTE Taufeintrag unsicher: Vater_NN, Pate2
 1 FAMC @F01665@
 0 @I06528@ INDI
-1 NAME Elisabeth /Bußmann/
-2 NICK Bußmann geb. Schmülling
+1 NAME Elisabeth /Schmülling/
 1 SEX F
 1 DEAT
 2 DATE 16 OCT 1898
@@ -72644,8 +72604,7 @@
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Siepen, Kreis Recklinghausen; † Horneburg, in der Wohnung des Anzeigenden (Vater)
 1 NOTE Standesamt: geb. zu Erkenschwick; Eltern: Tochter des Anzeigenden (Tagelöhner Hermann Schmülling) und seiner Ehefrau Helena geb. Melcher; Ehe: verheiratet mit Ackerer Heinrich Bußmann zu Siepen
 0 @I06529@ INDI
-1 NAME Mar. Elisabeth /Renke/
-2 NICK Renke geb. Mangels
+1 NAME Mar. Elisabeth /Mangels/
 1 SEX F
 1 DEAT
 2 DATE 27 OCT 1898
@@ -72837,8 +72796,7 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Wegmann-102
 1 FAMC @F01693@
 0 @I06542@ INDI
-1 NAME Gertr. Josephina /Stratmann/
-2 NICK Stratmann geb. Disselkamp
+1 NAME Gertr. Josephina /Disselkamp/
 1 SEX F
 1 DEAT
 2 DATE 4 APR 1899
@@ -72925,8 +72883,7 @@
 1 FAMC @F01692@
 1 FAMS @F02074@
 0 @I06547@ INDI
-1 NAME Maria /Kalkhoff/
-2 NICK Kalkhoff geb. Köster
+1 NAME Maria /Köster/
 1 SEX F
 1 DEAT
 2 DATE 13 JUN 1899
@@ -73366,8 +73323,7 @@
 1 NOTE Taufeintrag unsicher: Mutter_NN, Pate2
 1 FAMC @F01749@
 0 @I06576@ INDI
-1 NAME Anna /Metz/
-2 NICK Metz geb. Pothe
+1 NAME Anna /Pothe/
 1 SEX F
 1 FAMS @F01749@
 0 @I06577@ INDI
@@ -74509,8 +74465,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=56 (ID HOR_KB008_2-056-06)
 1 NOTE Sterbeeintrag: Ehefrau in Horneburg
 0 @I06676@ INDI
-1 NAME Maria /Hölken/
-2 NICK Hölken geb. Denninghaus
+1 NAME Maria /Denninghaus/
 1 SEX F
 1 DEAT
 2 DATE 3 APR 1901
@@ -75549,8 +75504,7 @@
 1 NOTE Taufeintrag unsicher: Vater_NN, Pate1
 1 FAMC @F01797@
 0 @I06773@ INDI
-1 NAME Clementina /Sinder/
-2 NICK Sinder geborene Müller
+1 NAME Clementina /Müller/
 1 SEX F
 1 DEAT
 2 DATE 13 DEC 1926
@@ -76149,8 +76103,7 @@
 1 SEX F
 1 FAMS @F01829@
 0 @I06834@ INDI
-1 NAME Anna Katharina /Lenert/
-2 NICK Lenert geb. Rombeck
+1 NAME Anna Katharina /Rombeck/
 1 SEX F
 1 DEAT
 2 DATE 12 FEB 1903
@@ -76308,8 +76261,7 @@
 1 SEX M
 1 FAMS @F01831@
 0 @I06846@ INDI
-1 NAME Maria Agnes /Hölken/
-2 NICK Hölken geb. Kleine Holtforth
+1 NAME Maria Agnes /Kleine Holtforth/
 1 SEX F
 1 DEAT
 2 DATE 16 MAY 1921
@@ -77333,8 +77285,7 @@
 1 SEX M
 1 FAMS @F01866@
 0 @I06939@ INDI
-1 NAME Bernardine /Dingemann/
-2 NICK Dingemann geb. Buermann
+1 NAME Bernardine /Buermann/
 1 SEX F
 1 FAMS @F01866@
 0 @I06940@ INDI
@@ -78600,8 +78551,7 @@
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg Nr. 14; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: ; Eltern: Kind des Schreiners Heinrich Gremm und dessen Ehefrau Alwine? geb. Claus, beide kath., Horneburg Nr. 14; Ehe: -
 0 @I07069@ INDI
-1 NAME Elisabeth /Koch/
-2 NICK Koch geb. Sindern
+1 NAME Elisabeth /Sindern/
 1 SEX F
 1 DEAT
 2 DATE 10 JAN 1905
@@ -78928,8 +78878,7 @@
 1 SEX F
 1 FAMS @F01890@
 0 @I07103@ INDI
-1 NAME Bernhardina /Otte/
-2 NICK Otte geb. Kurich
+1 NAME Bernhardina /Kurich/
 1 SEX F
 1 DEAT
 2 DATE 8 NOV 1905
@@ -79850,8 +79799,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=11 (ID HOR_KB009_2-011-08)
 1 NOTE Sterbeeintrag: Kind; Rapen
 0 @I07198@ INDI
-1 NAME Anna /Rakova/
-2 NICK Rakova geb. Kroupa
+1 NAME Anna /Kroupa/
 1 SEX F
 1 DEAT
 2 DATE 19 JUN 1907
@@ -80810,8 +80758,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 22; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Maschinenbauers Wilhelm Elfert und seiner Ehefrau Anna Auguste geb. Finster, Horneburg Nr. 22; Ehe: -
 0 @I07290@ INDI
-1 NAME Emma /Stratmann/
-2 NICK Stratmann geb. Leupold
+1 NAME Emma /Leupold/
 1 SEX F
 1 DEAT
 2 DATE 20 DEC 1930
@@ -80939,8 +80886,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=16 (ID HOR_KB009_2-016-07)
 1 NOTE Sterbeeintrag: Kind; Erkenschwick
 0 @I07301@ INDI
-1 NAME Caroline /Fischer/
-2 NICK Fischer geb. Hildebrand
+1 NAME Caroline /Hildebrand/
 1 SEX F
 1 DEAT
 2 DATE 18 JUL 1908
@@ -82139,8 +82085,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=22 (ID HOR_KB009_2-022-09)
 1 NOTE Sterbeeintrag: Witwe; Horneburg; geb. Stoltenberg?
 0 @I07387@ INDI
-1 NAME Gertrud /Kuvig/
-2 NICK Kuvig geb. Stoltebur
+1 NAME Gertrud /Stoltebur/
 1 SEX F
 1 DEAT
 2 DATE 4 DEC 1909
@@ -84877,8 +84822,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=36 (ID HOR_KB009_2-036-05)
 1 NOTE Sterbeeintrag: Kind; Rapen
 0 @I07591@ INDI
-1 NAME Henrika Maria Sibilla /Benke/
-2 NICK Benke geb. Strathaus
+1 NAME Henrika Maria Sibilla /Strathaus/
 1 SEX F
 1 DEAT
 2 DATE 5 DEC 1912
@@ -85145,8 +85089,7 @@
 1 SEX M
 1 FAMS @F02008@
 0 @I07610@ INDI
-1 NAME Josepha /Kuzlan/
-2 NICK Kuzlan geb. Jankowiak
+1 NAME Josepha /Jankowiak/
 1 SEX F
 1 DEAT
 2 DATE 5 MAY 1914
@@ -85524,8 +85467,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=39 (ID HOR_KB009_2-039-09)
 1 NOTE Sterbeeintrag: Kind; Erkenschwick
 0 @I07640@ INDI
-1 NAME Gertrud /Tönnes/
-2 NICK Tönnes geb. Schäpers
+1 NAME Gertrud /Schäpers/
 1 SEX F
 1 DEAT
 2 DATE 25 NOV 1913
@@ -85565,8 +85507,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=40 (ID HOR_KB009_2-040-02)
 1 NOTE Sterbeeintrag: Witwe; Horneburg; geb. Maas
 0 @I07642@ INDI
-1 NAME Agnes /Averkamp/
-2 NICK Averkamp geb. Maaß
+1 NAME Agnes /Maaß/
 1 SEX F
 1 DEAT
 2 DATE 31 DEC 1913
@@ -85695,8 +85636,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=40 (ID HOR_KB009_2-040-08)
 1 NOTE Sterbeeintrag: Kind; Rapen
 0 @I07652@ INDI
-1 NAME Anna Gertrud /Lettmann/
-2 NICK Lettmann geb. Strotmann
+1 NAME Anna Gertrud /Strotmann/
 1 SEX F
 1 DEAT
 2 DATE 16 MAR 1914
@@ -87301,8 +87241,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=51 (ID HOR_KB009_2-051-04)
 1 NOTE Sterbeeintrag: Kind in Rapen
 0 @I07758@ INDI
-1 NAME Emilie /Streiker/
-2 NICK Streiker geb. Herzberg
+1 NAME Emilie /Herzberg/
 1 SEX F
 1 DEAT
 2 DATE 21 MAR 1916
@@ -87326,8 +87265,7 @@
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg, Kreuzstraße 50; † Horneburg, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Gernrode, Kreis Worbis; Eltern: Tochter des Schneidermeisters Robert Herzberg, wohnhaft in Gernrode, und seiner verstorbenen Ehefrau Maria geb. Rosendahl, wohnhaft in Gernrode; Ehe: verheiratet mit Bergmann Karl Strecker
 0 @I07759@ INDI
-1 NAME Antoinette Friederike Berta /Ebbinghaus/
-2 NICK Ebbinghaus geb. Hahne
+1 NAME Antoinette Friederike Berta /Hahne/
 1 SEX F
 1 DEAT
 2 DATE 11 APR 1916
@@ -87548,8 +87486,7 @@
 1 NOTE Sterbeeintrag Standesamt: Musketier der 3. Kompagnie des Infanterie-Regiments 57 (Steiger?); Esch an der Alzette in Luxemburg; † in den Kämpfen vor Verdun infolge Verwundung
 1 NOTE Standesamt: geb. zu Horneburg, Kreis Recklinghausen; Eltern: Sohn der Eheleute Bergmann Karl Hüttner und Maria geb. van Neuen?, wohnhaft in Esch; Ehe: ledig
 0 @I07777@ INDI
-1 NAME Elisabeth Marie /Meyer/
-2 NICK Meyer geb. Sindern
+1 NAME Elisabeth Marie /Sindern/
 1 SEX F
 1 DEAT
 2 DATE 29 DEC 1916
@@ -87649,8 +87586,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=53 (ID HOR_KB009_2-053-05)
 1 NOTE Sterbeeintrag: Bergmann in Horneburg
 0 @I07783@ INDI
-1 NAME Maria /Brüning/
-2 NICK Brüning geb. Rüter
+1 NAME Maria /Rüter/
 1 SEX F
 1 DEAT
 2 DATE 15 FEB 1917
@@ -87731,8 +87667,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=54 (ID HOR_KB009_2-054-01)
 1 NOTE Sterbeeintrag: Haustochter in Rapen
 0 @I07789@ INDI
-1 NAME Marianna /Malek/
-2 NICK Malek geb. Ladkowska
+1 NAME Marianna /Ladkowska/
 1 SEX F
 1 DEAT
 2 DATE 4 MAY 1917
@@ -87788,8 +87723,7 @@
 1 SEX M
 1 FAMS @F02034@
 0 @I07794@ INDI
-1 NAME Catharina /Paul/
-2 NICK Paul geb. Janas
+1 NAME Catharina /Janas/
 1 SEX F
 1 FAMS @F02034@
 0 @I07795@ INDI
@@ -87882,8 +87816,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=54 (ID HOR_KB009_2-054-09)
 1 NOTE Sterbeeintrag: Kind in Rapen
 0 @I07800@ INDI
-1 NAME Anna /Teismann/
-2 NICK Teismann geb. Sismann
+1 NAME Anna /Sismann/
 1 SEX F
 1 DEAT
 2 DATE 30 OCT 1917
@@ -87915,8 +87848,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=54 (ID HOR_KB009_2-054-07)
 1 NOTE Sterbeeintrag: Kind in Rapen
 0 @I07802@ INDI
-1 NAME Julianna /Stiller/
-2 NICK Stiller geb. Schade
+1 NAME Julianna /Schade/
 1 SEX F
 1 DEAT
 2 DATE 20 NOV 1917
@@ -88095,8 +88027,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=56 (ID HOR_KB009_2-056-02)
 1 NOTE Sterbeeintrag: Kind in Rapen
 0 @I07814@ INDI
-1 NAME Ludowika /Stezki/
-2 NICK Stezki geb. Paninski
+1 NAME Ludowika /Paninski/
 1 SEX F
 1 DEAT
 2 DATE 10 MAY 1918
@@ -88128,8 +88059,7 @@
 1 SEX F
 1 FAMS @F02037@
 0 @I07817@ INDI
-1 NAME Anna /Gössling/
-2 NICK Gössling geb. Sommer
+1 NAME Anna /Sommer/
 1 SEX F
 1 DEAT
 2 DATE 2 JUN 1918
@@ -88153,8 +88083,7 @@
 1 SEX F
 1 FAMS @F02038@
 0 @I07820@ INDI
-1 NAME Helena /Schmülling/
-2 NICK Schmülling geb. Melchers
+1 NAME Helena /Melchers/
 1 SEX F
 1 DEAT
 2 DATE 5 JUL 1918
@@ -88189,8 +88118,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=56 (ID HOR_KB009_2-056-06)
 1 NOTE Sterbeeintrag: Kind in Rapen
 0 @I07824@ INDI
-1 NAME Antonette /Gössling/
-2 NICK Gössling geb. Eikelkamp
+1 NAME Antonette /Eikelkamp/
 1 SEX F
 1 DEAT
 2 DATE 27 SEP 1918
@@ -88722,8 +88650,7 @@
 1 SEX F
 1 FAMS @F02049@
 0 @I07864@ INDI
-1 NAME Sybilla /Beckmann/
-2 NICK Beckmann geb. Grötken
+1 NAME Sybilla /Grötken/
 1 SEX F
 1 DEAT
 2 DATE ABT 1920
@@ -89020,8 +88947,7 @@
 1 SEX F
 1 FAMS @F02062@
 0 @I07896@ INDI
-1 NAME Gertrud /Bergmann/
-2 NICK Bergmann geb. Lindemann
+1 NAME Gertrud /Lindemann/
 1 SEX F
 1 DEAT
 2 DATE 19 JUL 1920
@@ -89179,8 +89105,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=61 (ID HOR_KB009_2-061-06)
 1 NOTE Sterbeeintrag: Kind in Datteln
 0 @I07913@ INDI
-1 NAME Bernhardine /Saarmann/
-2 NICK Saarmann geb. Weß
+1 NAME Bernhardine /Weß/
 1 SEX F
 1 DEAT
 2 DATE 27 DEC 1920
@@ -89619,8 +89544,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 23; † Horneburg, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Eltern nicht genannt; Ehe: -
 0 @I07965@ INDI
-1 NAME Maria Anna /Kötter/
-2 NICK Kötter geb. Hubbert
+1 NAME Maria Anna /Hubbert/
 1 SEX F
 1 DEAT
 2 DATE 14 DEC 1921
@@ -89744,8 +89668,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Am breiten Teich 60 (bei dem Anzeigenden); † Horneburg, Am breiten Teich 60, in seiner (des Anzeigenden) Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bergmanns Gustav Pirks?, Horneburg (Mutter nicht genannt); Ehe: -
 0 @I07975@ INDI
-1 NAME Gertrud /Kalb/
-2 NICK Kalb geb. Spellbrink
+1 NAME Gertrud /Spellbrink/
 1 SEX F
 1 DEAT
 2 DATE 3 JUN 1922
@@ -89888,8 +89811,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=64 (ID HOR_KB009_2-064-05)
 1 NOTE Sterbeeintrag: Landwirt Rapen
 0 @I07982@ INDI
-1 NAME Theresia /Schulte-Havermann/
-2 NICK Schulte-Havermann geb. Hötting
+1 NAME Theresia /Hötting/
 1 SEX F
 1 DEAT
 2 DATE 1 OCT 1922
@@ -89945,8 +89867,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=65 (ID HOR_KB009_2-065-01)
 1 NOTE Sterbeeintrag: Witwe Horneburg
 0 @I07985@ INDI
-1 NAME Viktoria /Prikus/
-2 NICK Prikus geb. Michalak
+1 NAME Viktoria /Michalak/
 1 SEX F
 1 DEAT
 2 DATE 25 DEC 1922
@@ -90085,8 +90006,7 @@
 1 NOTE Sterbeeintrag Standesamt: Haushälterin; Horneburg, Hauptstraße 21; † Horneburg, Hauptstraße 21
 1 NOTE Standesamt: geb. zu Recke, Kreis Tecklenburg; Eltern: -; Ehe: ledig
 0 @I07992@ INDI
-1 NAME Katharina /Küper/
-2 NICK Küper geb. Otte
+1 NAME Katharina /Otte/
 1 SEX F
 1 DEAT
 2 DATE 7 NOV 1923
@@ -90110,8 +90030,7 @@
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Kreuzstraße 3; † Horneburg, in seiner (des Anzeigenden) Wohnung (Kreuzstraße 3)
 1 NOTE Standesamt: geb. zu Oer, Kreis Recklinghausen; Eltern: -; Ehe: Witwe (Ehemann nicht genannt)
 0 @I07993@ INDI
-1 NAME Maria Elisabeth /Lukas/
-2 NICK Lukas geb. Liebing
+1 NAME Maria Elisabeth /Liebing/
 1 SEX F
 1 DEAT
 2 DATE 11 NOV 1923
@@ -90257,8 +90176,7 @@
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg, Grenzstraße 38; † Horneburg, in seiner Wohnung (Grenzstraße 38)
 1 NOTE Standesamt: geb. zu Horneburg (tot); Eltern: Tochter des Bergmanns Otto Franz Gustav Kranz und der Mina geb. Schwarze, Horneburg, Grenzstraße 38; Ehe: -
 0 @I08000@ INDI
-1 NAME Elisabeth /Schulte Hubbert/
-2 NICK Schulte Hubbert geb. Uhlenbrock
+1 NAME Elisabeth /Uhlenbrock/
 1 SEX F
 1 DEAT
 2 DATE 5 SEP 1924
@@ -90347,8 +90265,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 13; † Horneburg, Hauptstraße 13
 1 NOTE Standesamt: geb. zu Horneburg, Kreis Recklinghausen; Eltern: Sohn des Bergmanns Johann Kalb, Horneburg, Hauptstraße 13; Ehe: -
 0 @I08006@ INDI
-1 NAME Anna Maria /Bergforth/
-2 NICK Bergforth genannt Küper geborene Bergmann
+1 NAME Anna Maria /Bergmann/
 1 SEX F
 1 DEAT
 2 DATE 7 JAN 1926
@@ -90370,8 +90287,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Kreuzstraße 17; † Horneburg, in letztgenannter Wohnung (Kreuzstraße 17)
 1 NOTE Standesamt: geb. zu Horneburg, Kreis Recklinghausen; Eltern: Sohn der Ehefrau Johanna Roßlöster? geborene Röffe?; Ehe: -
 0 @I08008@ INDI
-1 NAME Pauline /Brennkamp/
-2 NICK Brennkamp geborene Ryzek
+1 NAME Pauline /Ryzek/
 1 SEX F
 1 DEAT
 2 DATE 1 JUL 1926
@@ -90436,8 +90352,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Grenzstraße 38; † Horneburg, in letztgenannter Wohnung (Grenzstraße 38)
 1 NOTE Standesamt: geb. zu Recklinghausen; Eltern: -; Ehe: -
 0 @I08014@ INDI
-1 NAME Maria /Tillmann/
-2 NICK Tillmann geb. Pflips
+1 NAME Maria /Pflips/
 1 SEX F
 1 DEAT
 2 DATE 12 MAR 1927
@@ -90481,8 +90396,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, beim Anzeigenden (Hauptstraße 19); † Horneburg, in letztgenannter Wohnung (beim Anzeigenden, Hauptstraße 19)
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Kind des Maurers Josef Anton Lettmann, Horneburg; Ehe: -
 0 @I08018@ INDI
-1 NAME Emma Luise /Dietsch/
-2 NICK Dietsch geb. Beilig
+1 NAME Emma Luise /Beilig/
 1 SEX F
 1 DEAT
 2 DATE 18 JUL 1927
@@ -90559,8 +90473,7 @@
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg, Hauptstraße 25 (bei ihm); † Horneburg, Hauptstraße 25
 1 NOTE Standesamt: geb. 28.8.1928 zu Horneburg; Eltern: Sohn des Bergmanns Bernard Rudolf Paul und der Elisabeth geb. Schulte, zu Horneburg, Hauptstraße 25; Ehe: -
 0 @I08025@ INDI
-1 NAME Elisabeth Gertrud /Schülken/
-2 NICK Schülken geb. Ifland
+1 NAME Elisabeth Gertrud /Ifland/
 1 SEX F
 1 DEAT
 2 DATE 27 DEC 1928
@@ -90571,8 +90484,7 @@
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Hauptstraße 29; † Horneburg, in des Anzeigenden Wohnung (Hauptstraße 29)
 1 NOTE Standesamt: geb. zu Erkenschwick, Landkreis Recklinghausen; Eltern: -; Ehe: Witwe (Ehemann nicht genannt)
 0 @I08026@ INDI
-1 NAME Maria Josephine /Rupieper/
-2 NICK Rupieper geb. Böcker
+1 NAME Maria Josephine /Böcker/
 1 SEX F
 1 DEAT
 2 DATE 5 MAR 1929
@@ -90594,8 +90506,7 @@
 1 NOTE Sterbeeintrag Standesamt: Berginvalide; Horneburg, Am breiten Teich 57; † Horneburg, Am breiten Teich 57
 1 NOTE Standesamt: geb. zu Thurau?, Kreis Neidenburg; Eltern: -; Ehe: Witwer
 0 @I08028@ INDI
-1 NAME Antonette /Elfert/
-2 NICK Elfert geb. Neveling
+1 NAME Antonette /Neveling/
 1 SEX F
 1 DEAT
 2 DATE 30 JUL 1929
@@ -90748,8 +90659,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 13; † Horneburg, in seiner (des Anzeigenden) Wohnung (Hauptstraße 13)
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Bergmanns Ludwig Schmidt, Horneburg, Hauptstraße 13; Ehe: -
 0 @I08042@ INDI
-1 NAME Maria /Saarmann/
-2 NICK Saarmann geb. Lipperheide
+1 NAME Maria /Lipperheide/
 1 SEX F
 1 DEAT
 2 DATE 28 SEP 1932
@@ -90785,8 +90695,7 @@
 2 CONC 32-103). Friedrich Wilhelm Bergforth gt. Küper (* 1887 (HOR_KB007-046-01)) hatte am 4.2.1920 Anna Wehlmann geheiratet (HOR_KB009_1-021-07), was zeitlich genau zu dem um 1921 geborenen Sohn passt.
 1 FAMC @F02050@
 0 @I08045@ INDI
-1 NAME Maria Katharina /Bußmann/
-2 NICK Bußmann geb. Behlert
+1 NAME Maria Katharina /Behlert/
 1 SEX F
 1 DEAT
 2 DATE 20 NOV 1932
@@ -90830,8 +90739,7 @@
 1 NOTE Sterbeeintrag Standesamt: ohne Beruf; Horneburg, Hauptstraße 29; † Horneburg, Hauptstraße 29
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: ledig
 0 @I08049@ INDI
-1 NAME Wilhelmine /Hüning/
-2 NICK Hüning geb. Hünsinger
+1 NAME Wilhelmine /Hünsinger/
 1 SEX F
 1 DEAT
 2 DATE 22 MAY 1933
@@ -90886,8 +90794,7 @@
 1 NOTE Sterbeeintrag Standesamt: Landwirt; Horneburg, Kreuzstraße 4; † Horneburg, Kreuzstraße 4
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: ledig
 0 @I08054@ INDI
-1 NAME Auguste /Elfert/
-2 NICK Elfert geb. Finster
+1 NAME Auguste /Finster/
 1 SEX F
 1 DEAT
 2 DATE 29 JUN 1934
@@ -90898,8 +90805,7 @@
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Hauptstraße 32; † Horneburg, Hauptstraße 32 (im Bett tot aufgefunden)
 1 NOTE Standesamt: geb. zu Medebach; Eltern: -; Ehe: verwitwet
 0 @I08055@ INDI
-1 NAME Anna Josefina /Schänzer/
-2 NICK Schänzer geb. Fischer
+1 NAME Anna Josefina /Fischer/
 1 SEX F
 1 DEAT
 2 DATE 7 JUL 1934
@@ -90932,8 +90838,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 23; † Horneburg, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: -
 0 @I08058@ INDI
-1 NAME Josefa /Wegmann/
-2 NICK Wegmann geb. Inkmann
+1 NAME Josefa /Inkmann/
 1 SEX F
 1 DEAT
 2 DATE 9 JAN 1935
@@ -90955,8 +90860,7 @@
 1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Kreuzstraße 3; † Horneburg, Kreuzstraße 3
 1 NOTE Standesamt: geb. zu Rapen jetzt Oer-Erkenschwick; Eltern: -; Ehe: ledig
 0 @I08060@ INDI
-1 NAME Maria /Jaschk/
-2 NICK Jaschk geb. Kucharczak
+1 NAME Maria /Kucharczak/
 1 SEX F
 1 DEAT
 2 DATE 28 FEB 1935
@@ -91011,8 +90915,7 @@
 1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Kreuzstraße 36; † Horneburg, Kreuzstraße 36
 1 NOTE Standesamt: geb. zu Waltrop; Eltern: -; Ehe: Ehemann der Lina Jücker geb. Schwarze
 0 @I08065@ INDI
-1 NAME Elisabeth Bernardine /Sendker/
-2 NICK Sendker geb. Möllmann
+1 NAME Elisabeth Bernardine /Möllmann/
 1 SEX F
 1 DEAT
 2 DATE 21 OCT 1936
@@ -91034,8 +90937,7 @@
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg, Kreuzstraße 36 (bei den Eltern); † Horneburg, in seiner (des Vaters) Wohnung
 1 NOTE Standesamt: ; Eltern: Eltern: Bergmann Josef Anton Nottenkemper und Bernardine geb. Kostedde, Horneburg, Kreuzstraße 36; Ehe: -
 0 @I08067@ INDI
-1 NAME Anna Maria Elisabeth /Kalfhaus/
-2 NICK Kalfhaus geb. Westhoff
+1 NAME Anna Maria Elisabeth /Westhoff/
 1 SEX F
 1 DEAT
 2 DATE 10 DEC 1937
@@ -91046,8 +90948,7 @@
 1 NOTE Sterbeeintrag Standesamt: ohne Beruf, Ehefrau; Horneburg, Hagemerweg 6; † Horneburg, Hagemerweg 6
 1 NOTE Standesamt: geb. zu Datteln; Eltern: nicht angegeben; Ehe: Ehefrau des Invaliden Franz Josef Kalfhaus
 0 @I08068@ INDI
-1 NAME Elisabeth Josefina /Meer/
-2 NICK Meer geb. Schülken
+1 NAME Elisabeth Josefina /Schülken/
 1 SEX F
 1 DEAT
 2 DATE 29 MAY 1938

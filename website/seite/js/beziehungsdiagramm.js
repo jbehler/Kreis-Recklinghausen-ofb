@@ -140,7 +140,8 @@
       k.daten = anfang + '  ·  † ' + (tod ? jahr(tod) : '?');
       k.zeilen = zeilen(name, breite - 20, 'bold 14px Arial');
     }
-    const hoehe = 96 + Math.max(2, ...karten.map(k => k.zeilen.length)) * 17;
+    const namenshoehe = Math.max(2, ...karten.map(k => k.zeilen.length)) * 17;
+    const hoehe = 96 + namenshoehe;
     const reihe = hoehe + (layout.paare?.length ? 112 : 90);
     const x0 = d3.min(karten, k => k.x) - breite / 2 - 22;
     const platzOben = layout.paare?.some(p => p.versatz > 1) ? 54 : 22;
@@ -239,9 +240,14 @@
         .attr('stroke', k.partner ? grau : 'none');
       karte.append('path').attr('d', 'M-12 38 Q-12 23 0 29 Q12 23 12 38 Q0 49 -12 38 M-6 22 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0')
         .attr('fill', ende ? akzent : grau);
-      const versatz = (hoehe - 96 - 17 * k.zeilen.length) / 2;
+      const versatz = (namenshoehe - 17 * k.zeilen.length) / 2;
       k.zeilen.forEach((name, i) => text(karte, 0, 66 + versatz + 17 * i, name, 14, schrift, true));
       text(karte, 0, hoehe - 15, k.daten, 13, grau);
+      const [gesamt, familie] = daten.quellenanzahl[daten.knoten[k.id][0]];
+      const zahlen = karte.append('g').attr('transform', 'translate(' + (breite / 2 - 22) + ',0)');
+      zahlen.append('title').text('Quellen insgesamt: ' + gesamt + ', davon Familienbelege: ' + familie);
+      text(zahlen, 0, 22, gesamt, 14, schrift, true);
+      text(zahlen, 0, 39, '(' + familie + ')', 13, grau);
     }
     return {inhalt, w, h, palette, startX: karten[0].x - x0, startY: karten[0].y * reihe - y0};
   }
@@ -354,7 +360,9 @@
     dialog.querySelector('.baum-flaeche').setAttribute('role', 'group');
     baum.inhalt.selectAll('.baum-person')
       .attr('tabindex', 0).attr('role', 'button')
-      .attr('aria-label', id => daten.knoten[id][1] + ' · Personendaten öffnen')
+      .attr('aria-label', function(id) {
+        return daten.knoten[id][1] + ' · ' + this.querySelector('title').textContent + ' · Personendaten öffnen';
+      })
       .on('click', (ev, id) => {
         if (!ev.defaultPrevented) auswahl(id);
       })

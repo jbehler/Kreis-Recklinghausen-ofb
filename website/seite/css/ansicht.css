@@ -86,8 +86,17 @@
 #netz .n-ctrl { gap: 10px; min-width: 0; }
 #netz .n-wahl { flex: 1 1 250px; }
 #netz [data-n=suche] { flex: 2 1 510px; }
-#netz [data-n=suche] label, #netz .n-verbindung label { flex: 1 1 220px; min-width: 0; }
+#netz .n-suchfeld, #netz .n-verbindung label { flex: 1 1 220px; min-width: 0; }
 #netz input { width: 100%; }
+#netz .n-suchfeld { position: relative; display: grid; gap: 4px; grid-template-columns: minmax(0, 1fr); }
+#netz .n-suchfeld input:not(:placeholder-shown) { padding-right: 42px; }
+#netz .n-suchfeld input:placeholder-shown + button { display: none; }
+#netz [data-n=suche-leeren] {
+  position: absolute; right: 2px; bottom: 1px; width: 38px; height: 38px;
+  background: transparent; color: var(--color-fg-muted); border: 0; border-radius: 8px;
+  font: 22px/1 system-ui; cursor: pointer;
+}
+#netz [data-n=suche-leeren]:is(:hover, :focus-visible) { background: var(--hell); color: var(--akzent); }
 #netz .n-werkzeuge { display: flex; gap: 6px; }
 #netz .n-werkzeuge button {
   display: flex; align-items: center; justify-content: center; gap: 8px; position: relative;
@@ -148,13 +157,13 @@
 @media (max-height: 480px) {
   #netz .n-vollansicht [data-n=bild-zurueck] span { display: none; }
   #netz .n-vollansicht [data-n=bild-zurueck] { font-size: 21px; padding: 4px; }
-  #netz .n-vollansicht .n-belege:not([hidden]) { max-height: calc(100% - 12px); right: 102px; width: min(350px, calc(100% - 108px)); left: auto; }
+  #netz .n-vollansicht .n-belege:not([hidden]) { max-height: calc(100% - 12px); right: 148px; width: min(350px, calc(100% - 154px)); left: auto; }
 }
 #netz .n-belege.gross:not([hidden]) { width: min(620px, calc(100% - 12px)); left: auto; right: 6px; max-height: calc(100% - 62px); }
 #netz .n-netzbild { background: var(--color-bg); }
 #netz .n-zoominfo { display: flex; gap: 6px; flex: 1 1 260px; }
 #netz .n-buehne { gap: 12px; }
-#netz .n-vollbild, #netz [data-zoom] { font-size: 21px; padding: 4px; min-width: 40px; text-align: center; }
+#netz .n-vollbild, #netz [data-n=ebene-hoeher], #netz [data-zoom] { font-size: 21px; padding: 4px; min-width: 40px; text-align: center; }
 #netz .n-personinfo:has([data-n=auswahl]:empty) { display: none; }
 #netz .n-legende, #netz .n-personinfo { order: 2; gap: 8px; }
 #netz .n-ansicht:not(.n-vollansicht) [data-n=legende] { display: none; }
@@ -212,7 +221,7 @@ body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { heigh
   body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { height: clamp(350px, 56dvh, 620px); }
   #netz .n-ansicht:not(.n-vollansicht) .n-zoominfo { display: none; }
   #netz .n-ctrl, #netz [data-n=zoomleiste] { gap: 6px; }
-  #netz .n-wahl, #netz [data-n=suche] label { flex-basis: 100%; }
+  #netz .n-wahl, #netz .n-suchfeld { flex-basis: 100%; }
   #netz input, #netz select { font-size: 16px; }
   #netz .n-verbindung[open] { padding: 8px; }
   #netz .n-verbindung label { flex-basis: 100%; }
@@ -266,6 +275,12 @@ body:has(.wortvoll) { overflow: hidden; }
 .wortgewaehlt canvas { display: block; width: 100%; height: 100%; pointer-events: none; filter: saturate(2.5); }
 .wortquellen { scroll-margin-top: 12px; }
 .wortansichten { display: flex; flex-wrap: wrap; gap: 4px; margin: 14px 0; }
+.wortansichten label { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin-left: auto; font-size: 14px; min-width: 0; }
+.wortansichten select { min-width: 0; max-width: 100%; }
+@media (max-width: 740px) {
+  .wortansichten label { flex-basis: 100%; margin-top: 8px; }
+  .wortansichten select { flex: 1 1 260px; }
+}
 .wortansichten button {
   font: inherit; font-size: 15px; padding: 8px 12px; border-radius: 8px; cursor: pointer;
   background: var(--color-bg); color: var(--color-fg); border: 1px solid var(--color-border-line);
@@ -284,6 +299,17 @@ body:has(.wortvoll) { overflow: hidden; }
 .wortpersonen summary small { font-size: 14px; color: var(--color-fg-muted); }
 .wortpersonen summary span { color: var(--akzent); font-size: 14px; }
 .wortpersonen .wortliste { margin: 0 8px 12px; }
+.wortaktionen { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; }
+.wortaktionen a {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 40px;
+  padding: 4px 12px; border: 1px solid var(--color-border-line); border-radius: 8px;
+  font-weight: 600; text-decoration: none; background: var(--color-bg);
+}
+.wortaktionen a:is(:hover, :focus-visible) { background: var(--hell); border-color: var(--akzent); }
+@media (max-width: 480px) {
+  .wortaktionen { padding-inline: 0; gap: 4px; }
+  .wortaktionen a { flex: 1 1 auto; padding-inline: 4px; font-size: 13px; }
+}
 @media (max-width: 740px) {
   .wortpersonen summary { grid-template-columns: 1em minmax(0, 1fr) auto; gap: 2px 6px; padding-inline: 2px; }
   .wortpersonen summary small { grid-area: 2 / 2 / 3 / 4; }
