@@ -293,6 +293,11 @@ body:has(.wortvoll) { overflow: hidden; }
   overflow-wrap: anywhere; font-size: 15px;
 }
 .wortpersonen summary::-webkit-details-marker { display: none; }
+.wortpersonen summary:has([data-merkpid]) { position: relative; padding-inline-start: 36px; }
+.wortpersonen [data-merkpid] {
+  position: absolute; left: 7px; top: 11px; margin: 0; width: 21px; height: 21px;
+  accent-color: var(--akzent); cursor: pointer;
+}
 .wortpersonen summary::before { content: '›'; color: var(--akzent); font-size: 22px; line-height: 1; text-align: center; }
 .wortpersonen details[open] summary::before { transform: rotate(90deg); }
 .wortpersonen details[open] summary, .wortpersonen summary:hover { background: var(--hell); }

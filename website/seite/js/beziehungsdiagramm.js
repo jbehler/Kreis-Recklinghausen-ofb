@@ -273,6 +273,7 @@
     canvas.height = Math.round(h * faktor);
     svg.attr('width', canvas.width).attr('height', canvas.height).attr('viewBox', '0 0 ' + w + ' ' + h);
     const kopie = baum.inhalt.node().cloneNode(true);
+    kopie.querySelectorAll('.baum-merken').forEach(feld => feld.remove());
     kopie.setAttribute('transform', 'translate(' + ((w - baum.w) / 2) + ',' + (y + 16) + ')');
     svg.node().append(kopie);
     const bild = new Image();
@@ -358,6 +359,18 @@
     const namen = new Set(karten.map(k => k.id));
     const dialog = anzeigen(ansicht, baum, titel, [name, titel, info], [...namen].map(i => daten.knoten[i][1]));
     dialog.querySelector('.baum-flaeche').setAttribute('role', 'group');
+    // Eigene Schaltfläche neben der Karte, damit das Merken keine Personendaten öffnet.
+    baum.inhalt.selectAll('.baum-person').each(function(id) {
+      const [pid, name] = daten.knoten[id];
+      const feld = d3.select(this.parentNode).insert('g', () => this.nextSibling)
+        .attr('class', 'baum-merken').attr('role', 'checkbox').attr('tabindex', 0)
+        .attr('transform', this.getAttribute('transform') + ' translate(' + (20 - breite / 2) + ',20)');
+      feld.append('title').text(name + ' · Auf der Merkliste im Familiennetz');
+      feld.append('rect').attr('x', -18).attr('y', -18).attr('width', 36).attr('height', 36).attr('fill', 'transparent');
+      feld.append('rect').attr('x', -10).attr('y', -10).attr('width', 20).attr('height', 20).attr('rx', 4);
+      feld.append('path').attr('d', 'M-6 0 L-2 5 L6 -5');
+      ofbMerkliste.verbinden(feld.node(), pid, name);
+    });
     baum.inhalt.selectAll('.baum-person')
       .attr('tabindex', 0).attr('role', 'button')
       .attr('aria-label', function(id) {

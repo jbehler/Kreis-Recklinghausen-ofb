@@ -32,6 +32,14 @@ body:has(.baum[open]) { overflow: hidden; }
 .baum .baum-flaeche { flex: 1; min-height: 0; width: 100%; touch-action: none; cursor: grab; }
 .baum .baum-flaeche:active { cursor: grabbing; }
 .baum .baum-person[role=button] { cursor: pointer; }
+.baum-merken { cursor: pointer; }
+.baum-merken rect:last-of-type { fill: var(--color-panel); stroke: var(--color-fg-muted); stroke-width: 1.5; }
+.baum-merken:is(:hover, :focus-visible) rect:last-of-type { stroke: var(--akzent); stroke-width: 3; }
+.baum-merken path { display: none; }
+.baum-merken[aria-checked=true] rect:last-of-type { fill: var(--akzent); stroke: var(--akzent); }
+.baum-merken[aria-checked=true] path {
+  display: inline; fill: none; stroke: var(--color-panel); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round;
+}
 .baum .baum-person[role=button]:is(:hover, :focus-visible) rect:last-of-type {
   stroke-width: 4px;
 }
