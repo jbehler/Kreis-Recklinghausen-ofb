@@ -34,6 +34,11 @@ In Horneburg ordnen Quellen-ID und Rolle die Nennungen den Personen zu. Weitere
 Namensträger aus dem OFB stehen separat darunter. Das Familiennetz markiert die
 vereinigten Personen-IDs einmalig und unabhängig von der Merkliste.
 
+Die Wortwolke lässt sich bis auf 400 % vergrößern und durch Ziehen verschieben.
+Zum Zoomen dienen Plus und Minus, zwei Finger oder Strg/⌘ mit Mausrad.
+Im Vollbild genügt das Mausrad. „Einpassen“ zeigt wieder das ganze Bild.
+Bei fokussierter Wortwolke bewegen die Pfeiltasten den Ausschnitt, 0 passt ihn ein.
+
 **Zeitstrahl und Stammbäume** – Das Familiennetz erhält für jede Person mit datierten eigenen
 Ereignissen den Zeitraum `lebensjahre[PID] = [erstes Jahr, letztes Jahr]`. Beide Grenzen zählen.
 Bei widersprüchlichen Sterbejahren entfällt der Tod als Grenze. Begräbnisse und Erwähnungen als
