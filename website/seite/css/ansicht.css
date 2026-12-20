@@ -86,8 +86,17 @@
 #netz .n-ctrl { gap: 10px; min-width: 0; }
 #netz .n-wahl { flex: 1 1 250px; }
 #netz [data-n=suche] { flex: 2 1 510px; }
-#netz [data-n=suche] label, #netz .n-verbindung label { flex: 1 1 220px; min-width: 0; }
+#netz .n-suchfeld, #netz .n-verbindung label { flex: 1 1 220px; min-width: 0; }
 #netz input { width: 100%; }
+#netz .n-suchfeld { position: relative; display: grid; gap: 4px; grid-template-columns: minmax(0, 1fr); }
+#netz .n-suchfeld input:not(:placeholder-shown) { padding-right: 42px; }
+#netz .n-suchfeld input:placeholder-shown + button { display: none; }
+#netz [data-n=suche-leeren] {
+  position: absolute; right: 2px; bottom: 1px; width: 38px; height: 38px;
+  background: transparent; color: var(--color-fg-muted); border: 0; border-radius: 8px;
+  font: 22px/1 system-ui; cursor: pointer;
+}
+#netz [data-n=suche-leeren]:is(:hover, :focus-visible) { background: var(--hell); color: var(--akzent); }
 #netz .n-werkzeuge { display: flex; gap: 6px; }
 #netz .n-werkzeuge button {
   display: flex; align-items: center; justify-content: center; gap: 8px; position: relative;
@@ -212,7 +221,7 @@ body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { heigh
   body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { height: clamp(350px, 56dvh, 620px); }
   #netz .n-ansicht:not(.n-vollansicht) .n-zoominfo { display: none; }
   #netz .n-ctrl, #netz [data-n=zoomleiste] { gap: 6px; }
-  #netz .n-wahl, #netz [data-n=suche] label { flex-basis: 100%; }
+  #netz .n-wahl, #netz .n-suchfeld { flex-basis: 100%; }
   #netz input, #netz select { font-size: 16px; }
   #netz .n-verbindung[open] { padding: 8px; }
   #netz .n-verbindung label { flex-basis: 100%; }
