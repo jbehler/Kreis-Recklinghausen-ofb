@@ -29,3 +29,14 @@ Ergebnis: Keine Person aus dem Register hat ein eigenes WikiTree-Profil. Einzige
 - `horneburg/KB003_sonstiges.txt` (Bild 66, S. 119): Geburtsnotiz Moises Cosmann, Sohn von Moises Cosmann? und Helena Leser, geb. 10. Februar 1822 in Horneburg – fehlt in P 8 Nr. 30.
 - Ahsen KB003/KB004: jüdische Geburten in den katholischen Büchern, z. B. [[AHS_KB003-079-06]] Herz Cain 1818, [[AHS_KB003-089-05]] Jacob Cain 1821, [[AHS_KB003-088-02]] Hanna (Salomon Mendel) 1821, [[AHS_KB003-096-05]] / [[AHS_KB004-090-04]] Abraham Mendel 1824, [[AHS_KB003-104-02]] Carolina Cain 1825.
 - Standesamt Waltrop, Sterbefälle (`horneburg/agenten/STA_S_*_andere.txt`): u. a. Marcus? Rosenthal 1876 (89 J.), Bertha? Rosenthal geb. Heimann 1884 (81 J.), Regina Rosenthal 1890 (54 J. 3 M., passt zu [[JUD_P8-030-046-01]]), Salomon Rosenthal 1894 (68 J.), Philipp Rosenthal 1898 (73 J.).
+
+## Weitere Bände P 8 (Bildlisten seit 20.12.2026, noch nicht erfasst)
+
+| Signatur | Bilder | Inhalt (nach Deckel und ersten Bildern) |
+|---|---|---|
+| P 8 Nr. 112 | 32 | Geburtsregister der Juden, Recklinghausen Stadt und Land mit Recklinghausen, Ahsen, Horneburg, Waltrop, Datteln, 1847–1874, „Hauptbuch Nr. 16“, Protokolle des Gerichts in Fließtext |
+| P 8 Nr. 113 | 19 | Heiratsregister (Ehebündnisse) der Juden, gleiche Orte, 1851–1873, „Hauptbuch Nr. 17“ |
+| P 8 Nr. 124 | 219 | Abschriften für das Appellationsgericht Münster, Juden (G, H, T) 1847–1859 (1860), aus Kreisgericht II. Abt. Dorsten (Bottrop, Dorsten, Erle, Gladbeck, Lembeck, Marl, Osterfeld, Wulfen) und Kreisgerichtsdeputation Recklinghausen (Ahsen, Datteln, Horneburg, Recklinghausen, Waltrop), dazu Dissidenten 1851, 1853 |
+| P 8 Nr. 125 | 202 | wie Nr. 124, Jahrgänge 1860–1874 (1875) |
+
+Links: DFG-Viewer mit `…/P8/~001/00<Nr>/mets.xml`, Bildlisten in `scans/LAV_P8_00<Nr>/index.csv`.
