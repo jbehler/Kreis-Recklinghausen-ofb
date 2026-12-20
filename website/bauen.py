@@ -911,13 +911,25 @@ def ds_quellen_zeit(ziel, quellen):
         link = ee[0]["Link"].split("?")[0]
         zeilen.append(["Horneburg", "Auswärtige Kirchenbücher", pfarrei, sig, arten, "", "",
                        min(jj) if jj else "", max(jj) if jj else "", len(ee), "erfasst", link])
-    # Entnazifizierungs- und NS-Akten: Laufzeit der Akten ist nicht erfasst, deshalb ohne Spanne.
+    # Entnazifizierungs- und NS-Akten. Zeitraum der Entnazifizierung = erstes bis letztes Verfahrensdatum in den
+    # Texten (Fragebogen bzw. Bescheid „vom …“), gilt für alle Entnazifizierungsakten. NSDAP-Mitgliederkartei (NARA):
+    # Zeitraum 1927–1945 laut Jörg 12/2026. Kräftiger Balken = Jahre der datierten Vorgänge in der jeweiligen Akte.
+    datiert = re.compile(r"(?:Fragebogen|Bescheid|Antrag)\w* vom \d{1,2}\. \w+ (\d{4})")
     akten = defaultdict(list)
     for z in lies(HOR / "entnazifizierung.csv"):
         akten[z["Signatur"]].append(z)
+    def vorgaenge(ee):
+        return sorted({int(j) for e in ee for j in datiert.findall(e["Text"])})
+    verfahren = [j for sig, ee in akten.items() if not sig.startswith("NARA") for j in vorgaenge(ee)]
     for sig, ee in akten.items():
-        zeilen.append(["Horneburg", "Entnazifizierungsakten", sig, sig, "Akte", "", "", "", "",
-                       len({e["Taufe_ID"] for e in ee}), "erfasst", ee[0]["Link"]])
+        if sig.startswith("NARA"):
+            art, zeitraum = "NSDAP-Mitgliederkartei", "1927 - 1945"
+        else:
+            art, zeitraum = "Entnazifizierung", f"{min(verfahren)} - {max(verfahren)}" if verfahren else ""
+        jj = vorgaenge(ee)
+        zeilen.append(["Horneburg", "Entnazifizierungs- und NS-Akten", sig, sig, art, zeitraum, spannen(zeitraum),
+                       min(jj) if jj else "", max(jj) if jj else "", len({e["Taufe_ID"] for e in ee}), "erfasst",
+                       ee[0]["Link"]])
     schreib(ziel / "quellen_zeit.csv", ["Ort", "Kategorie", "Band", "Signatur", "Art", "Zeitraum", "Spannen",
                                         "Von", "Bis", "Eintraege", "Stand", "Link"], zeilen)
 

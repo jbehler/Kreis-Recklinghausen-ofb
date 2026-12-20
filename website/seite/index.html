@@ -144,7 +144,7 @@ window.ofbZeige = () => {
     <div class="ofb-chart dash-skeleton" data-draw="quellzeit" data-source="quellen_zeit"></div>
     <details class="hinweise"><summary>Hinweise zu den Quellen</summary>
       <p>Gezeigt sind nur erfasste Bücher und Bücher in Arbeit; alle Bücher der Pfarrei stehen im Bereich „Quellen“. Ein Klick auf eine Kategorie oder einen Band klappt ihn auf. Mischbücher (z. B. KB001_1 Taufen, KB001_2 Heiraten, KB001_3 Sterbefälle) sind als ein Band zusammengefasst. Zugeklappte Zeilen zeigen je Ereignisart eine schmale Spur.</p>
-      <p>Der helle Balken ist die Laufzeit laut Matricula bzw. Register, der kräftige die Jahre der erfassten Einträge. Beide können voneinander abweichen, etwa durch Nachträge oder Teile unter Schutzfrist. Bei auswärtigen Kirchenbüchern sind nur einzelne Einträge erfasst, die Horneburger Familien verbinden. Bei den Entnazifizierungsakten ist die Laufzeit nicht erfasst.</p>
+      <p>Der helle Balken ist die Laufzeit laut Matricula bzw. Register, der kräftige die Jahre der erfassten Einträge. Beide können voneinander abweichen, etwa durch Nachträge oder Teile unter Schutzfrist. Bei auswärtigen Kirchenbüchern sind nur einzelne Einträge erfasst, die Horneburger Familien verbinden. Bei den Entnazifizierungs- und NS-Akten gilt als Zeitraum der Entnazifizierung das erste bis letzte Verfahrensdatum in den erfassten Akten (Fragebogen, Bescheid), bei der NSDAP-Mitgliederkartei 1927–1945; der kräftige Balken zeigt die datierten Vorgänge der einzelnen Akte.</p>
     </details>
   </section>
 
@@ -2635,7 +2635,7 @@ dash.draw('quellzeit', (el) => {
   });
   const start = (k) => d3.min([...k.hell, ...k.kraeftig], (s) => s[0]) ?? 9999;
   const artFolge = ['Taufen', 'Heiraten', 'Sterbefälle'];
-  const katFolge = ['Kirchenbücher', 'Standesamt', 'Zivilstandsregister', 'Register', 'Abschriften', 'Auswärtige Kirchenbücher', 'Entnazifizierungsakten'];
+  const katFolge = ['Kirchenbücher', 'Standesamt', 'Zivilstandsregister', 'Register', 'Abschriften', 'Auswärtige Kirchenbücher', 'Entnazifizierungs- und NS-Akten'];
   const baum = d3.groups(rows, (r) => r.Kategorie).map(([kat, kr]) => {
     const baende = d3.groups(kr, (r) => r.Band).map(([band, br]) => {
       const rang = (k) => artFolge.includes(k.r.Art) ? artFolge.indexOf(k.r.Art) : 9;
@@ -2646,7 +2646,7 @@ dash.draw('quellzeit', (el) => {
       return g;
     }).sort((a, b) => start(a) - start(b) || d3.ascending(a.name, b.name));
     const g = gruppe(kat, kat, '', baende);
-    g.zusatz = g.blaetter.length + (kat === 'Entnazifizierungsakten' ? ' Akten' : g.blaetter.length === 1 ? ' Buch' : ' Bücher');
+    g.zusatz = g.blaetter.length + (kat === 'Entnazifizierungs- und NS-Akten' ? ' Akten' : g.blaetter.length === 1 ? ' Buch' : ' Bücher');
     return g;
   }).sort((a, b) => (katFolge.indexOf(a.name) + 99) % 99 - (katFolge.indexOf(b.name) + 99) % 99);
 
@@ -2674,10 +2674,10 @@ dash.draw('quellzeit', (el) => {
     if (k.kinder) {
       z.push([k.zusatz]);
       const n = d3.sum(k.blaetter, (b) => +b.r.Eintraege || 0);
-      if (n) z.push([k.blaetter.every((b) => b.r.Kategorie === 'Entnazifizierungsakten') ? 'Personen' : 'Einträge', window.ofbZahl(n)]);
+      if (n) z.push([k.blaetter.every((b) => b.r.Kategorie === 'Entnazifizierungs- und NS-Akten') ? 'Personen' : 'Einträge', window.ofbZahl(n)]);
     } else {
       z.push(['Stand', k.r.Stand]);
-      if (k.r.Kategorie === 'Entnazifizierungsakten') z.push(['Personen', k.r.Eintraege]);
+      if (k.r.Kategorie === 'Entnazifizierungs- und NS-Akten') z.push(['Personen', k.r.Eintraege]);
       else z.push(['erfasste Einträge', k.r.Eintraege ? window.ofbZahl(+k.r.Eintraege) : 'keine eigenen']);
     }
     if (k.hell.length) z.push(['Laufzeit', jahre(k.hell)]);
