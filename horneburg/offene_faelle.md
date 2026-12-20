@@ -54,7 +54,7 @@ Für B gibt es keine Taufe einer anderen Anna Maria Schwarzhoff um 1814/15 in Ho
 
 **Was helfen würde:** Heirat oder Tod eines Adolph Behler nach 1807 in den Nachbarpfarreien (Datteln, Recklinghausen, Waltrop, Oer) oder ein Hinweis in Akten zur Vaterschaft.
 
-## Fall 28 – Idelmann, Sinder(n) und Kalb über Rothe/Waterkotte aus Eickel (entschieden 12/2026, offen nur Kalb ⚭ 1923)
+## Fall 28 – Idelmann, Sinder(n) und Kalb über Rothe/Waterkotte aus Eickel (Zuordnungen belegt, 12/2026)
 
 Im Familiennetz sind Idelmann (14 Personen, mit Heimeier) und Kalb (13 Personen) eigene Teilbäume, Friederike Rothe hängt über Sinder an der größten Gruppe. Die Verwandtschaft läuft über Familien in Eickel (Erzbistum Paderborn, St. Marien), deren Einträge nicht im OFB stehen. Hinweis darauf von WikiTree (Rothe-404, Rothe-403, Rothe-392, Rothe-327, Watterkotte-1/-2/-4, Kalb-136); die Eickeler Einträge unten sind von uns im Original gelesen (Matricula, nur Links).
 
@@ -79,7 +79,7 @@ Im Familiennetz sind Idelmann (14 Personen, mit Heimeier) und Kalb (13 Personen)
 1. Rothe-Schwestern (Idelmann/Heimeier und Sinder): aus Horneburger Quellen allein belegt.
 2. Waterkotte-Schwestern (Kalb und Schulte 1917): aus Horneburger Quellen allein belegt.
 3. Kalb ↔ Idelmann über Waterkotte: Maria Waterkotte (Kalb) ist durch den Randvermerk der Eickeler Taufe 1888 sicher bestimmt. Ihr Vater Johann Friedrich und Friederica Waterkotte (Mutter von Maria Louise Rothe) haben laut beiden Eickeler Heiraten dieselben Eltern Wilhelm Waterkotte und Louise Loens, dazu die Taufen 1849 und 1857. Maria Waterkotte und Maria Louise Rothe sind damit Cousinen. Belegt, aber nur mit den Eickeler Einträgen.
-4. Kalb ↔ Idelmann über Rothe 1923: „Maria Rothe ex Eikel“ = Maria Ida, geb. 1900 Holsterhausen, Enkelin von Ernst Rothe, ist wahrscheinlich (Name, Herkunft Eickel, Taufpatin Ida Rothe), aber nicht durch einen Eintrag belegt. Die Heirat 1923 (Kirchenbuch nach 1922 oder Standesamt Waltrop 1923) würde es klären.
+4. Kalb ↔ Idelmann über Rothe 1923: Die Sterbeurkunde des Standesamts Datteln Nr. 28/1994 (ausgestellt am 24.1.1994, Scan von Jörg) nennt Maria Ida Kalb geb. Rothe, geboren am 10.9.1900 in „Holsterhausen jetzt Herne“, Witwe von Johann Kalb. Sie starb am 21.1.1994 um 7 Uhr in Datteln. Vollständiger Name, Geburtsdatum und Geburtsort entsprechen der Eickeler Taufe [[EIK_KB014-01-T-206-712]]. Der Name des Ehemanns verbindet sie mit der Braut im Horneburger Randvermerk [[HOR_KB007-052-10]], der die Trauung am 5.2.1923 in Horneburg belegt.
 
 Nachgelesen: Taufe Louise Maria Rothe, Eickel KB005-01-T Bild 176, 1871 Nr. 16: geb. 6.2.1871, getauft 8.2., Mutter Friederica Waterkotte, Vater Bergmann Ernst Rothe (hat sich als Vater bekannt, durch die nachfolgende Ehe legitimiert), Patin Ehefrau Louise Waterkotte. Taufe Friederike Rothe, KB010-01-T Bild 124, 1885 Nr. 211: geb. 19.5.1885, Eltern Bergmann Ernst Rothe und Friederica geb. Waterkotte, Randvermerk „getraut 19/5 1908 in Horneburg“.
 
@@ -90,7 +90,7 @@ Nachgelesen: Taufe Louise Maria Rothe, Eickel KB005-01-T Bild 176, 1871 Nr. 16: 
 4. Taufe 1849 Bernardina Friederica [[EIK_KB004-01-T-045-04]] = Braut Rothe 1871 [[EIK_KB006-01-H-058-28]]
 5. Taufe 1857 Johann Friedrich [[EIK_KB004-01-T-082-08]] = Bräutigam Waterkotte 1884 [[EIK_KB006-01-H-207-13]]
 6. Taufe 1872 Wilhelm Ernst [[EIK_KB005-01-T-228-198]] = Bräutigam Rothe 1896 [[EIK_KB019-01-H-105-65]]
-Mit 1–3 werden Idelmann und Kalb mit der größten Gruppe verbunden; 4–6 vermeiden nur Doppelpersonen in Eickel. Kalb ⚭ 1923 Maria Rothe ist nicht verknüpft (kein Eintrag, der Maria Ida belegt). **1–6 von Jörg bestätigt (J, 12/2026).**
+Mit 1–3 werden Idelmann und Kalb mit der größten Gruppe verbunden; 4–6 vermeiden nur Doppelpersonen in Eickel. **1–6 von Jörg bestätigt (J, 12/2026).** Die Ehe Kalb × Rothe vom 5.2.1923 verbindet Johannes Kalb im Familiennetz direkt mit Maria Ida Rothe und ihrer Eickeler Elternfamilie (Belege unter Punkt 4). Der Horneburger Randvermerk [[HOR_KB007-052-10-H]] und die Dattelner Sterbeurkunde [[DAT_STA_S_1994-028]] stehen als ergänzende Quellen in `auswaertige_eintraege.csv`. Der Sterbefall 1994 liegt außerhalb des Erfassungszeitraums.
 
 **Nachtrag 12/2026 (alle neun Entscheidungen von Jörg bestätigt, J 15.12.2026):**
 - Elisabeth Waterkotte ⚭ 1917 Wilhelm Schulte [[HOR_KB009_1-020-03]] = Taufe Eickel 23.6.1893 [[EIK_KB010-01-T-591-236]] (Alter 24 J. 3 M. 23 T. ergibt genau den Tag, gleiche Eltern). WikiTree: Watterkotte-15 ⚭ Schulte-1881.

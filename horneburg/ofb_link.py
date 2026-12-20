@@ -1002,7 +1002,7 @@ for src, rows in _tv.items():
 VORSCHLAG[:] = [r_ for r_ in VORSCHLAG if id(r_) not in _weg]
 
 # ------------------------------------------------------------ Auswärtige Einträge (auswaertige_eintraege.csv)
-# Kirchenbucheinträge anderer Pfarreien (z. B. Eickel), von uns im Original gelesen. Sie verbinden nur
+# Ergänzende Quellen (z. B. Eickeler Kirchenbucheinträge), von uns im Original gelesen. Sie verbinden nur
 # Teilbäume im Familiennetz und zählen in keiner Statistik (mit Jörg abgestimmt 12/2026). Erst hier, nach allen
 # automatischen Regeln, eingelesen: verknüpft werden sie nur über Person=Person-Entscheidungen (J) in
 # verknuepfungen_manuell.csv, nie automatisch. Erwähnungen A:<ID>:<Rolle>, Taufe K/V/M,
@@ -1024,6 +1024,9 @@ for z in AUSW:
         AUSW_EINHEITEN.append((z, m_a(z, "BV", z["Vater_VN"], z["Vater_NN"], "m"), m_a(z, "BM", z["Mutter_VN"], z["Mutter_NN"], "w"), b_, False))
         AUSW_EINHEITEN.append((z, m_a(z, "FV", z["Partner_Vater_VN"], z["Partner_Vater_NN"], "m"),
                                m_a(z, "FM", z["Partner_Mutter_VN"], z["Partner_Mutter_NN"], "w"), f_, False))
+    elif z["Art"] == "Sterbeurkunde":
+        # Beleg zur Identifizierung außerhalb des Erfassungszeitraums.
+        m_a(z, "D", z["VN"], z["NN"], z["Geschlecht"])
 # Innerhalb der auswärtigen Einträge Eindeutiges automatisch zusammenführen (wie bei den Horneburger Taufen):
 # gleiches Elternpaar (beide Vornamen ähnlich, z. B. Friederike/Friederica, beide Familiennamen gleich) = dieselben
 # Eltern, also eine Familie.
@@ -1482,6 +1485,9 @@ def sour_a(z):
     sk = (z["Ort"], z["Pfarrei"], z["Signatur"], z["Link"].split("?")[0])
     if sk not in QUELLEN_A:
         QUELLEN_A[sk] = f"SA{len(QUELLEN_A)+1}"
+    if z["Art"] == "Sterbeurkunde":
+        return [f"1 SOUR @{QUELLEN_A[sk]}@", f"2 PAGE Nr. {z['Nr']}",
+                f"2 NOTE {cl(z['Bemerkung'])} (ID {z['ID']})"]
     return [f"2 SOUR @{QUELLEN_A[sk]}@", f"3 PAGE {z['Signatur']}, Bild {z['Bild']}, Nr. {z['Nr']}: {cl(z['Datum_Quelle'])[:120]}",
             f"3 NOTE {z['Link']} (ID {z['ID']})"]
 # Begründungen aus verknuepfungen_manuell.csv den Personen zuordnen
@@ -1521,6 +1527,8 @@ for p, d in sorted(personen.items()):
     for z in d["aus"]:
         if z["Art"] == "Taufe" and pid.get(f"A:{z['ID']}:K") == p:   # eigene auswärtige Taufe
             G += ["1 CHR", f"2 DATE {gd(z['Datum_ISO'])}", f"2 PLAC {z['Ort']}, Westfalen, Deutschland"] + sour_a(z)
+        elif z["Art"] == "Sterbeurkunde":
+            G += sour_a(z)
     for w_ in sorted(d["wt"]): G.append(f"1 NOTE WikiTree: https://www.wikitree.com/wiki/{w_}")
     for b_ in BEGR.get(p, []):
         t_ = "Identifizierung: " + cl(re.sub(r"\s*\[\[([^\]]+)\]\]", r" (\1)", b_))
@@ -1546,7 +1554,7 @@ for r, f in sorted(familien.items(), key=lambda kv: kv[1]["id"]):
         if z["Paten_Zeugen"]: G.append(f"2 NOTE Zeugen: {cl(z['Paten_Zeugen'])}")
         G += sour_a(z)
     if f["auswaertig"]:
-        G += ["1 _AUSW J", "1 NOTE Auswärtige Familie (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik"]
+        G += ["1 _AUSW J", "1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik"]
     for k in sorted({pid[f"T:{t['ID']}:K"] for t in f["taufen"]} | f["tod_kinder"] | f["man_kinder"] | f["aus_kinder"]):
         G.append(f"1 CHIL @{k}@")
 for sig, sid in QUELLEN.items():
@@ -1557,7 +1565,10 @@ for sig, sid in QUELLEN.items():
     G += [f"0 @{sid}@ SOUR", f"1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, {sig}",
           f"1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/{sig}/"]
 for (ort, pfarrei, sig, url), sid in QUELLEN_A.items():
-    G += [f"0 @{sid}@ SOUR", f"1 TITL Kath. Kirchenbuch {ort}, {pfarrei}, {sig}", f"1 PUBL {url}"]
+    if sig == "Sterbeurkunde":
+        G += [f"0 @{sid}@ SOUR", f"1 TITL Standesamt {ort}, {sig}"]
+    else:
+        G += [f"0 @{sid}@ SOUR", f"1 TITL Kath. Kirchenbuch {ort}, {pfarrei}, {sig}", f"1 PUBL {url}"]
 G.append("0 TRLR")
 with open(P("horneburg_ofb.ged"), "w", encoding="utf-8", newline="\r\n") as f:
     f.write("\n".join(G) + "\n")

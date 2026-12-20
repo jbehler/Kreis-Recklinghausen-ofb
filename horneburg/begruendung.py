@@ -43,6 +43,8 @@ def inhalt(r):
 def zitat(i):
     r = Q[i]
     if r["_art"] == "A":
+        if r["Art"] == "Sterbeurkunde":
+            return f"Standesamt {r['Ort']}, Sterbeurkunde Nr. {r['Nr']}. {r['Bemerkung']}"
         return (f"Katholische Kirchengemeinde {r['Pfarrei']} {r['Ort']}, Kirchenbuch {r['Signatur']}, Bild {int(r['Bild'])} Nr. {r['Nr']}: "
                 f"{inhalt(r)}. Digitalisat: [{r['Link']} Matricula, Bild {int(r['Bild'])}]")
     if r.get("STA"):
