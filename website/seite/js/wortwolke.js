@@ -7,6 +7,8 @@
     return el;
   };
   const version = '?v=' + document.documentElement.dataset.version;
+  const alphabet = new Intl.Collator('de', {sensitivity: 'base'});
+  let sortierung = 'erste';
 
   function quellenansichten(el, belege, personen, chronik) {
     // Die Reihenfolge folgt der jeweils ersten Nennung. Namen sind keine Schlüssel.
@@ -26,6 +28,7 @@
     schalter.setAttribute('aria-label', 'Quellen anzeigen');
     const gruppiert = element('div', '', 'wortpersonen');
     const listen = new Map();
+    const reihenfolge = [];
     function gruppe(id, eintraege) {
       const details = element('details');
       const kopf = element('summary');
@@ -38,14 +41,35 @@
       const liste = element('ol', '', 'wortliste');
       listen.set(id, liste);
       details.append(kopf, liste);
-      gruppiert.append(details);
+      if (id) reihenfolge.push({details, titel, anzahl});
+      else gruppiert.append(details);
     }
     for (const [id, eintraege] of gruppen) if (id) gruppe(id, eintraege);
     if (gruppen.has('')) gruppe('', gruppen.get(''));
 
+    const sortierfeld = element('label', 'Sortieren nach');
+    const auswahl = element('select', '', 'dash-select');
+    auswahl.add(new Option('Erste Nennung (älteste zuerst)', 'erste'));
+    auswahl.add(new Option('Name (A–Z)', 'name'));
+    auswahl.add(new Option('Anzahl der Nennungen (meiste zuerst)', 'anzahl'));
+    auswahl.value = sortierung;
+    sortierfeld.append(auswahl);
+    function sortieren() {
+      sortierung = auswahl.value;
+      // Stabil sortieren, damit bei Gleichstand die erste Nennung entscheidet.
+      const sortiert = [...reihenfolge];
+      if (sortierung === 'name') sortiert.sort((a, b) => alphabet.compare(a.titel, b.titel));
+      if (sortierung === 'anzahl') sortiert.sort((a, b) => b.anzahl - a.anzahl);
+      // Der Block ohne eindeutige Zuordnung bleibt am Ende.
+      gruppiert.prepend(...sortiert.map(g => g.details));
+    }
+    auswahl.onchange = sortieren;
+    sortieren();
+
     // Dieselben Quellenzeilen in beiden Ansichten verwenden, offene Personen merken.
     const zeilen = [...chronik.children];
     function zeigen(nachPerson) {
+      sortierfeld.hidden = !nachPerson;
       gruppiert.hidden = !nachPerson;
       chronik.hidden = nachPerson;
       person.setAttribute('aria-pressed', String(nachPerson));
@@ -61,7 +85,7 @@
     person.type = zeit.type = 'button';
     person.onclick = () => zeigen(true);
     zeit.onclick = () => zeigen(false);
-    schalter.append(person, zeit);
+    schalter.append(person, zeit, sortierfeld);
     el.append(schalter, gruppiert, chronik);
     zeigen(true);
   }
