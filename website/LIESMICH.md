@@ -33,6 +33,10 @@ Elternteil zählen nicht als eigener Lebensbeleg. Auswärtige Taufen werden übe
 im GEDCOM-Export erkannt. Die Vorfahren- und Nachfahrenansicht nutzt dieselbe Personenkarte wie
 das Netz. Ein Wechsel der Ausgangsperson im Baum verändert die Auswahl im Netz nicht.
 
+**Verbindung** – Die dritte Person ist optional. Bei drei Personen wird die gewählte
+Suchart auf jedes Paar einzeln angewendet. Das Netz hebt die gefundenen Wege gemeinsam
+hervor. Jedes verbundene Paar hat ein eigenes Beziehungsdiagramm mit PNG-Export.
+
 ## Lokal ansehen
 ```
 pip install numpy wordcloud        # einmalig; ohne wordcloud fehlen nur die Wortwolken
