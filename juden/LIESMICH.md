@@ -30,7 +30,7 @@ Ergebnis: Keine Person aus dem Register hat ein eigenes WikiTree-Profil. Einzige
 - Ahsen KB003/KB004: jüdische Geburten in den katholischen Büchern, z. B. [[AHS_KB003-079-06]] Herz Cain 1818, [[AHS_KB003-089-05]] Jacob Cain 1821, [[AHS_KB003-088-02]] Hanna (Salomon Mendel) 1821, [[AHS_KB003-096-05]] / [[AHS_KB004-090-04]] Abraham Mendel 1824, [[AHS_KB003-104-02]] Carolina Cain 1825.
 - Standesamt Waltrop, Sterbefälle (`horneburg/agenten/STA_S_*_andere.txt`): u. a. Marcus? Rosenthal 1876 (89 J.), Bertha? Rosenthal geb. Heimann 1884 (81 J.), Regina Rosenthal 1890 (54 J. 3 M., passt zu [[JUD_P8-030-046-01]]), Salomon Rosenthal 1894 (68 J.), Philipp Rosenthal 1898 (73 J.).
 
-## Weitere Bände P 8 (Bildlisten seit 20.12.2026, noch nicht erfasst)
+## Weitere Bände P 8 (Bildlisten seit 20.12.2026)
 
 | Signatur | Bilder | Inhalt (nach Deckel und ersten Bildern) |
 |---|---|---|
@@ -40,3 +40,9 @@ Ergebnis: Keine Person aus dem Register hat ein eigenes WikiTree-Profil. Einzige
 | P 8 Nr. 125 | 202 | wie Nr. 124, Jahrgänge 1860–1874 (1875) |
 
 Links: DFG-Viewer mit `…/P8/~001/00<Nr>/mets.xml`, Bildlisten in `scans/LAV_P8_00<Nr>/index.csv`.
+
+Vereinbarter Umfang (Jörg, 20.12.2026): Nr. 112 und 113 vollständig, auch Recklinghausen-Stadt. Aus Nr. 124 und 125 nur die Sterbefälle von Ahsen, Datteln, Flaesheim, Horneburg, Waltrop und Recklinghausen, deren Geburten und Heiraten nur zum Gegenlesen. Orte des Kreisgerichts Dorsten nur, wenn ein Eintrag sichtbar zu unseren Familien gehört. IDs `JUD_P8-<Band>-<Bild>-<Pos>`.
+
+### Stand
+- **Nr. 112 vollständig erfasst** (`geburten_P8_112.csv`, 86 Zeilen, 1847–1874). Bild 3 ist Bild 2 mit Farbkarte, Bilder 21–22 und 30–31 leer, Bilder 23–27 Namensverzeichnis (nur bis etwa fol. 9, zum Gegenlesen genutzt), Bilder 28–29 Schriftstücke von 1951 (Rückerstattungssache Hecht, siehe [[JUD_P8-112-009-02]]), Bild 32 Rückdeckel. Pos = Reihenfolge des Eintragsbeginns auf dem Bild, Einträge über zwei Bilder stehen beim Anfangsbild. Zwillinge und Sammeleinträge haben je Kind eine Zeile (Nr. `2a`/`2b`). Datum der Verhandlung und der Eintragung stehen in der Bemerkung.
+- Nr. 113, 124, 125: in Arbeit.
