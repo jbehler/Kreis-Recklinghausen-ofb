@@ -1,11 +1,11 @@
 Position;Familien_ID;Familie;Anzahl_Verbundener_Familien;Verbundene_Familien_IDs
-1;F01120;Joan. Theodor. Wilhelm. Klemens × Maria Lovisa Buse;7;F01153 F01251 F01263 F01293 F01306 F01309 F01324
-2;F01380;Johann Adolph Henrich Sindern × Angela Elisabeth Meer;7;F01551 F01561 F01565 F01583 F01584 F01615 F01618
-3;F00987;Wernerus Josephus Spörckel × Maria Sybilla Hemerde;6;F00866 F01131 F01158 F01182 F01196 F01234
-4;F01131;Joannes Franciscus Bernardus Fleitmann × Maria Catharina Wilhelmina Spörkel;6;F00986 F00987 F01280 F01301 F01318 F01477
-5;F01206;Nicolaus Stratmann × Maria Josepha Koch;6;F01393 F01426 F01437 F01462 F01473 F01496
-6;F01388;Theodorus Nicolaus Spörkel × Wilhelmina Elisabetha Monse;6;F01234 F01239 F01351 F01497 F01567 F01573
-7;F01406;Joannes Hermannus Josephus Benke × Margaretha Agnes Möller;6;F01118 F01179 F01554 F01578 F01607 F01658
-8;F01462;Joannes Theodorus Wilhelmus Elfert × Anna Maria Franziska vulgo Bernardina Stratmann;6;F01206 F01253 F01612 F01619 F01651 F01745
-9;F01522;Wilhelm Schulte × Anna Maria Elisabeth Schönlau;6;F01227 F01650 F01665 F01694 F01731 F02025
-10;F01602;Godfrid Behler × Francisca Bernadina Fleitmann;6;F01387 F01474 F01815 F01918 F02005 F02007
+1;F01118;Joan. Theodor. Wilhelm. Klemens × Maria Lovisa Buse;8;F01151 F01249 F01261 F01291 F01302 F01305 F01320 FA0021
+2;F01375;Johann Adolph Henrich Sindern × Angela Elisabeth Meer;8;F01544 F01554 F01558 F01576 F01577 F01608 F01611 FA0011
+3;F01129;Joannes Franciscus Bernardus Fleitmann × Maria Catharina Wilhelmina Spörkel;7;F00984 F00985 F01278 F01297 F01314 F01342 F01471
+4;F01204;Joannes Nicolaus Stratmann × Maria Josepha Koch;7;F01030 F01388 F01421 F01432 F01457 F01467 F01490
+5;F00985;Wernerus Josephus Spörckel × Maria Sybilla Hemerde;6;F00864 F01129 F01156 F01180 F01194 F01232
+6;F01052;Joannes Nicolaus Schulte Hubert × Anna Maria Gertrudis Döhne;6;F00936 F01134 F01161 F01283 F01287 F01297
+7;F01383;Theodorus Nicolaus Spörkel × Wilhelmina Elisabetha Monse;6;F01232 F01237 F01346 F01491 F01560 F01566
+8;F01401;Joannes Hermannus Josephus Benke × Margaretha Agnes Möller;6;F01116 F01177 F01547 F01571 F01600 F01651
+9;F01457;Joannes Theodorus Wilhelmus Elfert × Anna Maria Franziska vulgo Bernadina Stratmann;6;F01204 F01251 F01605 F01612 F01644 F01738
+10;F01516;Wilhelm Schulte × Anna Maria Elisabeth Schönlau;6;F01225 F01643 F01658 F01687 F01724 F02016

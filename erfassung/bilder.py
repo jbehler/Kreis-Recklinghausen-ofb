@@ -26,7 +26,12 @@ def original(verzeichnis, eintrag, testdatei):
     return pfad
 
 
-def ausschnitte(pfad, ziel, fliesstext, detail=None, originalgroesse=False):
+# Grenzen der hochauflösenden Claude-Modelle (Anthropic-Doku Vision): lange Kante und Bildtokens je Bild.
+CLAUDE_KANTE, CLAUDE_TOKENS = 2576, 4784
+
+
+def ausschnitte(pfad, ziel, fliesstext, detail=None, originalgroesse=False, nativ=False):
+    """nativ: Kacheln nicht verkleinern (Modelltest Claude), Details mindestens in Originalgröße."""
     ziel.mkdir(parents=True, exist_ok=True)
     with Image.open(pfad) as im:
         if detail:
@@ -44,7 +49,12 @@ def ausschnitte(pfad, ziel, fliesstext, detail=None, originalgroesse=False):
             # Kleine Vorlagen behalten ihre native Auflösung. Details separat vergrößern.
             if originalgroesse:
                 breite = teil.width
+            elif nativ:
+                breite = max(breite, teil.width) if detail else teil.width
             elif not detail:
                 breite = min(breite, teil.width)
             teil = teil.resize((breite, max(1, round(teil.height*breite/teil.width))), Image.Resampling.LANCZOS)
             teil.save(ziel / f"{name}.jpg", quality=94)
+            if nativ and (max(teil.size) > CLAUDE_KANTE or
+                          -(-teil.width // 28) * -(-teil.height // 28) > CLAUDE_TOKENS):
+                print(f"Hinweis: {name}.jpg {teil.width}x{teil.height} über der Claude-Grenze, wird beim Lesen verkleinert")

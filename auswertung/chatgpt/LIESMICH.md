@@ -14,7 +14,7 @@ Alle drei Diagramme verwenden [horneburg/horneburg_ofb.ged](../../horneburg/horn
 | Personen nach Netzgröße | Datensatz-IDs von `INDI` und `FAM` sowie `FAM/HUSB`, `FAM/WIFE` und `FAM/CHIL`. |
 | Die am stärksten verknüpften Familien | `FAM`-IDs und Personenreferenzen in `FAM/HUSB`, `FAM/WIFE` und `FAM/CHIL`. `INDI/NAME` liefert wie im Netz die Namen für die Familienbezeichnungen. |
 
-Der ausgewertete Bestand umfasst 8.435 Personen, 2.166 Familien und 6.768 Beziehungen. Die größte zusammenhängende Gruppe hat 302 Personen und 69 Familien. Die Auswertungen zeigen die im OFB erfassten Familienbeziehungen. Namensschreibweisen folgen der GEDCOM-Datei.
+Der ausgewertete Bestand (Stand 20.12.2026) umfasst 8.065 Horneburger Personen, 2.093 Familien und 6.687 Beziehungen. Dazu kommen 39 auswärtige Personen und 23 auswärtige Familien. Sie verbinden im Netz nur Teilbäume und zählen in keiner Auswertung. Die größte zusammenhängende Gruppe hat 1.665 Horneburger Personen und 367 Familien, dazu 39 auswärtige Personen und 23 auswärtige Familien als Verbindung. Personen- und Familien-IDs sind seit 20.12.2026 feste Schlüssel (`horneburg/pid_register.csv`, `fid_register.csv`). Die Auswertungen zeigen die im OFB erfassten Familienbeziehungen. Namensschreibweisen folgen der GEDCOM-Datei.
 
 ## Neu erzeugen
 

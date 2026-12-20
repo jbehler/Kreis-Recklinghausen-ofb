@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 from PIL import Image
 
-from bestand import fertig, letzter, sichern, tabelle
+from bestand import bereich, fertig, letzter, sichern, tabelle
 from bilder import ausschnitte
 from kurz import folge, langzeile, lesen, schema
 from paket import auswahl, ROOT
@@ -59,6 +59,14 @@ class Kurztest(unittest.TestCase):
 
     def test_pakete(self):
         self.assertEqual(auswahl([1, 2, 4, 5, 6, 8], {1, 4}, 3), [2, 5, 6])
+
+    def test_teilerfassung(self):
+        with tempfile.TemporaryDirectory() as d:
+            ordner = Path(d)
+            self.assertIsNone(bereich(ordner, "KB016"))
+            (ordner / "teilerfassung.csv").write_text("Signatur;von;bis;Grund\nKB016;105;120;Test\n", encoding="utf-8")
+            self.assertEqual(bereich(ordner, "KB016"), (105, 120, "Test"))
+            self.assertIsNone(bereich(ordner, "KB014"))
 
     def test_formate(self):
         self.assertEqual([len(schema(a)) for a in ["taufen", "sterbefaelle", "heiraten"]], [16, 16, 18])
@@ -118,6 +126,18 @@ class Bestandstest(unittest.TestCase):
             ordner = self.basis / str(n)
             ausschnitte(p, ordner, layout)
             self.assertEqual(len(list(ordner.glob("*.jpg"))), n)
+
+    def test_nativ(self):
+        p = self.basis / "gross.jpg"
+        Image.new("RGB", (3000, 2400)).save(p)
+        for nativ, breite in [(False, 900), (True, 1560)]:
+            ordner = self.basis / f"n{nativ}"
+            ausschnitte(p, ordner, False, nativ=nativ)
+            with Image.open(ordner / "L1.jpg") as im:
+                self.assertEqual(im.width, breite)
+        ausschnitte(p, self.basis / "d", False, [0.1, 0.1, 0.2, 0.15], nativ=True)
+        with Image.open(self.basis / "d" / "detail.jpg") as im:
+            self.assertEqual(im.width, 1450)
 
 
 if __name__ == "__main__":

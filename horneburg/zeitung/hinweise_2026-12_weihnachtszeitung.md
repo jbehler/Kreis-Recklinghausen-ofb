@@ -25,6 +25,7 @@ Beim Zusammenstellen der privaten Weihnachtszeitung („Horneburger Weihnachtsbo
 - Neue Fakten (nicht belegt im Kirchenbuch): Geburtsort Hopsten des Ehemanns, Geburtsdatum der Frau.
 
 ## 4. Veraltete PIDs in `personenzuordnungen.csv`
+- Erledigt 20.12.2026 (Jörg: „die ID soll Schlüssel der Personen sein“): PIDs sind jetzt fest (`pid_register.csv`). `personenzuordnungen.csv`, `zeitungsfunde.jsonl` und `personen_ohne_ofb_eintrag.csv` sind über `pid_alt_neu.csv` auf die heutigen PIDs umgestellt. Die PIDs in den folgenden Punkten dieses Abschnitts sind die alten Nummern.
 - Die PIDs in `horneburg/zeitung/personenzuordnungen.csv` stammen aus einem älteren Lauf von `ofb_link.py` und zeigen heute auf andere Personen. Beispiel: I05571 war Wesener † 1852, heute ist es eine Person mit Taufe 1858. Wesener ist jetzt I05401.
 - Vorschlag: Die Datei künftig über Erwähnungen (`S:<Tod-ID>:D`, `H:<Heirat-ID>:B` …) statt über PIDs zuordnen, so wie `wikitree_ids_manuell.csv`.
 

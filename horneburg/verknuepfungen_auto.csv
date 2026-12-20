@@ -1736,6 +1736,7 @@
 ;Taufe->Heirat;HOR_KB007-068-13;HOR_KB008_1-014-08;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-068-14;HOR_KB008_1-014-01;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-069-06;HOR_KB008_1-009-03;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
+;Taufe->Heirat;HOR_KB007-069-07;HOR_KB008_1-004-04;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-069-08;HOR_KB008_1-016-05;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-069-09;HOR_KB008_1-016-09;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
 ;Taufe->Heirat;HOR_KB007-069-11;HOR_KB008_1-011-02;Elternpaar = Brautpaar, Heirat vor Taufe (≤30 J.)
@@ -1882,6 +1883,7 @@
 ;Tod->Person;STA_S_1887-041;T:HOR_KB007-037-02:K;"Taufe 1882, Geburtsjahr lt. Alter ≈1883; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1887-043;T:HOR_KB007-025-02:K;"Taufe 1875, Geburtsjahr lt. Alter ≈1875; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1887-072;T:HOR_KB007-040-08:K;"Taufe 1884, Geburtsjahr lt. Alter ≈1884; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;STA_S_1889-024;T:HOR_KB007-030-01:K;"Taufe 1878, Geburtsjahr lt. Alter ≈1878; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1890-064;T:HOR_KB007-050-01:K;"Taufe 1890, Geburtsjahr lt. Alter ≈1890; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1890-123;T:HOR_KB007-049-02:K;"Taufe 1889, Geburtsjahr lt. Alter ≈1889; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1891-023;T:HOR_KB007-051-03:K;"Taufe 1890, Geburtsjahr lt. Alter ≈1891; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
@@ -1914,6 +1916,7 @@
 ;Tod->Person;STA_S_1902-057;T:HOR_KB007-071-01:K;"Taufe 1900, Geburtsjahr lt. Alter ≈1901; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1903-077;T:HOR_KB007-078-02:K;"Taufe 1903, Geburtsjahr lt. Alter ≈1903; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1903-099;T:HOR_KB007-076-08:K;"Taufe 1902, Geburtsjahr lt. Alter ≈1902; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
+;Tod->Person;STA_S_1903-130;T:HOR_KB007-069-07:K;"Taufe 1900, Geburtsjahr lt. Alter ≈1900; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1903-149;T:HOR_KB007-047-01:K;"Taufe 1887, Geburtsjahr lt. Alter ≈1888; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1903-164;T:HOR_KB007-079-05:K;"Taufe 1903, Geburtsjahr lt. Alter ≈1903; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1904-083;T:HOR_KB007-083-03:K;"Taufe 1904, Geburtsjahr lt. Alter ≈1904; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
@@ -2337,7 +2340,6 @@
 ;Tod->Person;HOR_KB008_2-035-02;T:HOR_KB007-037-06:K;"Taufe 1882, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB008_2-038-07;T:HOR_KB007-041-12:K;"Taufe 1884, Geburtsjahr lt. Alter ≈1884; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;HOR_KB008_2-042-01;T:HOR_KB007-038-14:K;"Taufe 1882, Geburtsjahr lt. Alter ≈1883; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
-;Tod->Person;HOR_KB008_2-042-02;T:HOR_KB007-030-01:K;"Taufe 1878, Geburtsjahr lt. Alter ≈1878; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;HOR_KB008_2-046-07;T:HOR_KB007-055-09:K;"Taufe 1892, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB008_2-046-09;T:HOR_KB007-053-01:K;"Taufe 1891, Geburtsjahr lt. Alter ≈1891; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen"
 ;Tod->Person;HOR_KB008_2-048-05;T:HOR_KB007-057-07:K;"Taufe 1893, kein Alter; alle Vornamen / Rufname gleich; Vornamen exakt gleich; Eltern passen; Mutter-Familienname passt"
@@ -2397,7 +2399,7 @@
 ;Tod->Person;STA_S_1895-038;T:HOR_KB006_1-028-06:V;"Ehemann von Anna Maria Isenberg; 2 Taufeltern-Einträge desselben Paares (1849–1852) zusammengeführt"
 ;Tod->Person;STA_S_1895-115;T:HOR_KB007-023-06:V;"Ehemann von Josephina Paul; 2 Taufeltern-Einträge desselben Paares (1874–1876) zusammengeführt"
 ;Tod->Person;STA_S_1895-126;T:HOR_KB007-021-03:V;Ehemann von Gertrud Schäfer
-;Tod->Person;STA_S_1897-051;T:HOR_KB007-011-07:V;Ehemann von Maria Catharina Rottmann
+;Tod->Person;STA_S_1897-051;T:HOR_KB007-011-07:V;Ehemann von Maria Catharina Kottmann
 ;Tod->Person;STA_S_1898-120;H:HOR_KB006_2-012-06:B;Ehemann von Elisabeth Bergmann
 ;Tod->Person;STA_S_1899-051;T:HOR_KB007-062-07:V;Ehemann von Wilhelmina Bergforth gt. Küper
 ;Tod->Person;STA_S_1901-018;H:HOR_KB008_1-014-07:B;Ehemann von Elis. Gertrud Havermann geb. Iffland
@@ -2448,7 +2450,7 @@
 ;Tod->Person;STA_S_1926-120;T:HOR_KB007-075-02:M;Ehefrau von Wilhelm Sinder
 ;Tod->Person;STA_S_1927-074;H:HOR_KB009_1-012-01:B;Ehemann von Theresia Heisterkamp
 ;Tod->Person;STA_S_1928-086;T:HOR_KB007-072-07:V;Ehemann von Maria Lipperhaide
-;Tod->Person;STA_S_1929-082;T:HOR_KB006_1-039-02:K;"Taufe 1858, Geburtsjahr lt. Alter ≈1858; alle Vornamen / Rufname gleich; Vornamen exakt gleich; zugleich Ehefrau von Henrich Fimpler (Heirat/Kinder 1882–1882)"
+;Tod->Person;STA_S_1929-082;T:HOR_KB007-038-14:M;Ehefrau von Henrich Fimpler
 ;Tod->Person;STA_S_1930-124;H:HOR_KB009_1-010-08:F;Ehefrau von Hubert Stratmann
 ;Tod->Person;STA_S_1932-050;T:HOR_KB007-058-09:K;"Taufe 1894, Geburtsjahr lt. Alter ≈1895; alle Vornamen / Rufname gleich; Vornamen exakt gleich; andere Kandidaten haben bereits einen Sterbeeintrag; zugleich Ehefrau von Johannes Wieland; andere Kandidaten haben bereits einen Sterbeeintrag (Heirat/Kinder 1920–1920)"
 ;Tod->Person;STA_S_1934-021;H:HOR_KB008_1-011-02:B;Ehemann von Lisette Hüttner

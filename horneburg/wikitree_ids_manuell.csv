@@ -80,7 +80,7 @@ T:HOR_KB006_1-033-09:K;Hopmann-28;Taufe 25.9.1855 Maria Josephine Hopmann, Tocht
 T:HOR_KB006_1-040-12:K;Hopmann-31;Taufe 16.6.1858 Theodora Wilhelmine Hopmann, Tochter von Hopmann-27 und Winkelmann-186
 T:HOR_KB007-005-02:K;Hopmann-32;Taufe 21.3.1864 Johanna Elisabeth Hopmann, Tochter von Hopmann-27 und Winkelmann-186, † 8.9.1874
 T:HOR_KB006_1-030-04:K;Elfert-27;Taufe 3.7.1853 Elisabeth Sybilla Elfert, Tochter von Elfert-20 und Stratmann-103, ⚭ 1876 Hopmann-16 (Verbindungskette Winkelmann-186)
-T:HOR_KB003-039-01:K;Stratmann-103;Taufe 22.9.1816 Anna Maria Franziska vulgo Bernardina Stratmann, ⚭ 1845 Elfert-20, † 10.4.1893 (Verbindungskette Winkelmann-186)
+T:HOR_KB003-039-01:K;Stratmann-103;Taufe 22.9.1816 Anna Maria Franziska vulgo Bernadina Stratmann, ⚭ 1845 Elfert-20, † 10.4.1893 (Verbindungskette Winkelmann-186)
 H:HOR_KB004-015-03:B;Stratmann-105;Bräutigam 1804 Nicolaus Stratmann ⚭ Maria Josepha Koch, Vater von Stratmann-103 und Stratmann-104 (Verbindungskette Winkelmann-186)
 T:HOR_KB003-030-14:K;Stratmann-104;Taufe 1.1.1811 Adolphus Stratmann, ⚭ 1841 Aloysia Schulte Meckinghoven, † 8.9.1871 (Verbindungskette Winkelmann-186)
 T:HOR_KB006_1-017-07:K;Stratmann-102;Taufe 1.6.1844 Machtildis Josepha Stratmann, Tochter von Stratmann-104, ⚭ 1873 Elfert-12 (Verbindungskette Winkelmann-186)
@@ -101,19 +101,25 @@ H:HOR_KB008_1-007-03:B;Schulte-1849;Bräutigam 29.11.1884 Bernard Joseph Schulte
 H:HOR_KB009_1-013-02:B;Berens-322;Bräutigam 24.11.1909 Friedrich Karl Berens, 28 J. 4 M. 4 T., Eltern in Nordwalde? – Profil mit gleichen Daten und Ehefrau Wieland-635, Silberhochzeit 1934 (A155), von Jörg bestätigt 12/2026
 H:HOR_KB009_1-013-02:F;Wieland-635;Braut 24.11.1909 Lucia Wieland, 28 J. 0 M. 20 T. – Profil mit gleichen Daten und Ehemann Berens-322, Silberhochzeit 1934 (A155), von Jörg bestätigt 12/2026
 S:HOR_KB009_2-047-02:D;Müschenborn-2;Tod 15.5.1915 Lohgerber Carl Müschenborn, 76 J. = Taufe Carl Nicolaus 3.3.1839 – Profil mit passendem Geburtsdatum, gleichem Sterbedatum, Eltern Müschenborn-14 × Jäger-1324, Ehefrau Papenhof-1, Gemeindeverordneter (Wittener Volks-Zeitung 20.10.1891, A030), von Jörg bestätigt 12/2026 (Müschenborn-Abgleich)
-H:HOR_KB006_2-024-04:B;Abenhardt-1;Bräutigam 12.8.1873 Bernard Theodor Abenath, * 29.3.1853 Olfen, † 11.12.1902 Horneburg, ⚭ Anna Maria (Lina) Stöve (Stöve-64), Profil mit gleichen Daten, 12/2026
-T:HOR_KB006_1-033-02:K;Stöve-64;Taufe 23.5.1855 Anna Maria (Lina) Stöve (* 21.5.1855 Horneburg), ⚭ 1873 Bernard Theodor Abenath (Abenhardt-1), ⚭ 1903 Friedrich Wilhelm Heitfeld (Heitfeld-11), † 6.12.1907, Profil mit gleichen Daten, 12/2026
-H:HOR_KB008_1-020-07:B;Heitfeld-11;Bräutigam 10.9.1903 Friedrich Wilhelm Heitfeld (* um 1868, † 24.10.1904 Horneburg), ⚭ Anna Maria Abenath geb. Stöve (Stöve-64), Profil mit gleichen Daten, 12/2026
-T:HOR_KB007-023-04:K;Abenhardt-2;Taufe 16.5.1874 Anna Maria Elisabeth Abenath (* 14.5.1874 Horneburg), Tochter von Abenhardt-1 und Stöve-64, ⚭ 1896 Kasimir Karpinski/Karphof, † 28.8.1930, Profil mit gleichen Daten, 12/2026
-T:HOR_KB007-028-08:K;Abennardt-1;Taufe 6.8.1877 Anna Lina Abenath (* 3.8.1877 Horneburg), Tochter von Abenhardt-1 und Stöve-64, ⚭ 1893 Gustav Gabriel, Randvermerk Heirat Heck (USA), Profil mit gleichen Daten, 12/2026
-T:HOR_KB007-031-02:K;Abenath-1;Taufe 9.9.1878 Heinrich Abenath (* 7.9.1878 Horneburg, † 15.2.1902 Horneburg), Sohn von Abenhardt-1 und Stöve-64, Profil mit gleichen Eltern und Sterbedatum (auf WikiTree Geburtsmonat 11 statt 9), 12/2026
-T:HOR_KB007-036-09:K;Abenath-2;Taufe 18.9.1881 Everhard Abennat (* 13.9.1881 Horneburg, † 30.3.1895 Horneburg), Sohn von Abenhardt-1 und Stöve-64, Profil mit gleichen Daten, 12/2026
-T:HOR_KB007-040-02:K;Abenath-3;Taufe 18.5.1884 Theodor Abenath (* 13.5.1884 Horneburg), Sohn von Abenhardt-1 und Stöve-64, Profil mit gleichen Daten, 12/2026
-T:HOR_KB007-045-06:K;Abenath-4;Taufe 24.2.1887 Johanna (Maria) Abenath (* 20.2.1887 Horneburg, † 4.3.1890 Horneburg), Tochter von Abenhardt-1 und Stöve-64, Profil mit gleichen Daten, 12/2026
-T:HOR_KB007-049-03:K;Abenath-5;Taufe 2.6.1889 Bernard Heinrich Abenath (* 29.5.1889 Horneburg), Sohn von Abenhardt-1 und Stöve-64, Profil mit gleichen Daten, 12/2026
-T:HOR_KB007-054-02:K;Abenath-6;Taufe 24.1.1892 Bernardine Abenath (* 21.1.1892 Horneburg), Tochter von Abenhardt-1 und Stöve-64, Randvermerk ⚭ 13.2.1912 Heinrich Jakob in Marl (Jakob-273), Profil mit gleichen Daten, 12/2026
-T:HOR_KB007-059-04:K;Abenath-8;Taufe 5.8.1894 Heinrich August Abenath (* 2.8.1894 Horneburg), Sohn von Abenhardt-1 und Stöve-64, Profil mit gleichen Daten, 12/2026
-T:HOR_KB007-064-05:K;Abenath-7;Taufe 21.3.1897 Joseph Ewald Abenath (* 19.3.1897 Horneburg, † 3.3.1900 Horneburg), Sohn von Abenhardt-1 und Stöve-64, Startpunkt von Jörg 12/2026
-T:HOR_KB007-068-12:K;Abenath-9;Taufe 3.12.1899 Sybilla Henriette Abenath (* 1.12.1899 Horneburg), Tochter von Abenhardt-1 und Stöve-64, Profil mit gleichen Daten, 12/2026
-H:HOR_KB006_2-016-01:B;Abenhard-1;Bräutigam 17.9.1861 Bernard Abenhard (* um 4.6.1826, Witwer, Ackersmann), ⚭ Anna Maria Elisabeth Orthwerth (Orthwerth-1), Profil mit gleichen Daten, 12/2026
-H:HOR_KB006_2-016-01:F;Orthwerth-1;Braut 17.9.1861 Anna Maria Elisabeth Orthwerth (* um 28.1.1833 Suderwich), ⚭ Bernard Abenhard (Abenhard-1), Profil mit gleichen Daten, 12/2026
+T:HOR_KB007-049-06:K;Behler-88;[[HOR_KB007-049-06]] – Taufname, Geburtsdatum und Geburtsort stimmen mit dem Profil überein.
+T:HOR_KB007-050-02:K;Wieland-766;[[HOR_KB007-050-02]] – Taufname, Geburtsdatum und Geburtsort stimmen mit dem Profil überein.
+T:HOR_KB007-054-11:K;Behler-77;[[HOR_KB007-054-11]] – Taufname, Geburtsdatum und Geburtsort stimmen mit dem Profil überein.
+T:HOR_KB007-058-14:K;Wegmann-100;[[HOR_KB007-058-14]] – Taufname, Geburtsdatum und Geburtsort stimmen mit dem Profil überein.
+T:HOR_KB007-065-05:K;Elfert-15;[[HOR_KB007-065-05]] – Taufname, Geburtsdatum und Geburtsort stimmen mit dem Profil überein, durch die Vornamen von der Zwillingsschwester [[HOR_KB007-065-06]] unterschieden.
+T:HOR_KB007-067-04:K;Wegmann-102;[[HOR_KB007-067-04]] – Taufname, Geburtsdatum und Geburtsort stimmen mit dem Profil überein.
+H:HOR_KB006_2-024-04:B;Abenhardt-1;Abgleich 12/2026, siehe [[HOR_KB006_2-024-04]]
+T:HOR_KB006_1-033-02:K;Stöve-64;Abgleich 12/2026, siehe [[HOR_KB006_1-033-02]]
+H:HOR_KB008_1-020-07:B;Heitfeld-11;Abgleich 12/2026, siehe [[HOR_KB008_1-020-07]]
+T:HOR_KB007-023-04:K;Abenhardt-2;Abgleich 12/2026, siehe [[HOR_KB007-023-04]]
+T:HOR_KB007-028-08:K;Abennardt-1;Abgleich 12/2026, siehe [[HOR_KB007-028-08]]
+T:HOR_KB007-031-02:K;Abenath-1;Abgleich 12/2026, siehe [[HOR_KB007-031-02]]
+T:HOR_KB007-036-09:K;Abenath-2;Abgleich 12/2026, siehe [[HOR_KB007-036-09]]
+T:HOR_KB007-040-02:K;Abenath-3;Abgleich 12/2026, siehe [[HOR_KB007-040-02]]
+T:HOR_KB007-045-06:K;Abenath-4;Abgleich 12/2026, siehe [[HOR_KB007-045-06]]
+T:HOR_KB007-049-03:K;Abenath-5;Abgleich 12/2026, siehe [[HOR_KB007-049-03]]
+T:HOR_KB007-054-02:K;Abenath-6;Abgleich 12/2026, siehe [[HOR_KB007-054-02]]
+T:HOR_KB007-059-04:K;Abenath-8;Abgleich 12/2026, siehe [[HOR_KB007-059-04]]
+T:HOR_KB007-064-05:K;Abenath-7;Abgleich 12/2026, siehe [[HOR_KB007-064-05]]
+T:HOR_KB007-068-12:K;Abenath-9;Abgleich 12/2026, siehe [[HOR_KB007-068-12]]
+H:HOR_KB006_2-016-01:B;Abenhard-1;Abgleich 12/2026, siehe [[HOR_KB006_2-016-01]]
+H:HOR_KB006_2-016-01:F;Orthwerth-1;Abgleich 12/2026, siehe [[HOR_KB006_2-016-01]]
