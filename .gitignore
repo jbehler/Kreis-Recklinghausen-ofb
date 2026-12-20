@@ -18,3 +18,4 @@ horneburg/wikitree_treffer*_wt.csv
 
 # Website: wird von website/bauen.py erzeugt (GitHub Actions), nicht einchecken
 website/_site/
+juden/*_wt.csv

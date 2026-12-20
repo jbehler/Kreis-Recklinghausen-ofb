@@ -16,3 +16,16 @@ Hinweise aus der Übersicht:
 - Bild 53 ist ein Anschreiben, das die beiden Sterbefälle 1838 von Bild 52 wiederholt (keine zusätzlichen Fälle).
 - Bild 47 (Todesfälle 1835, 4 Einträge) widerspricht dem Randvermerk auf Bild 45, dort heißt es, Sterbefälle seien nicht vorgekommen? (Lesung unsicher).
 - Bild 69: Bemerkung zum Vater, offenbar Namenswechsel Levy zu Löwenberg? – wichtig für Verknüpfungen.
+
+## WikiTree-Abgleich (Dezember 2026)
+
+`python3 wikitree_suche.py` sucht je Familien- und Vatersnamen über die öffentliche WikiTree-API und schreibt die Profilangaben nur lokal in `wikitree_kandidaten_wt.csv` (`.gitignore`). Zusätzlich wurde nach Namen mit Geburts- bzw. Sterbeort Waltrop, Datteln, Horneburg, Ahsen, Flaesheim, Dorstfeld und Recklinghausen gesucht und alle Kandidaten mit den Geburts- und Sterbedaten des Registers verglichen.
+
+Ergebnis: Keine Person aus dem Register hat ein eigenes WikiTree-Profil. Einziger Vorschlag ist der Brautvater Eisendrath aus Dorsten (Bild 70). Dazu kommen vier Profile von wahrscheinlichen Nachkommen ohne eingetragene Eltern. Alles steht in `wikitree_abgleich.csv` (Spalte `Entscheidung` J/N für Jörg).
+
+## Hinweise aus anderen Projektquellen (noch nicht verknüpft)
+
+- `horneburg/standesamt_sterbefaelle.csv` [[STA_S_1883-103]]: Levy Rosenberg, Horneburg Nr. 31, 92 Jahre, geb. Dorstfeld, Witwer der Lena Bonem? – wohl Levi Abraham mit Lea Bonheur, Namensannahme Rosenberg.
+- `horneburg/KB003_sonstiges.txt` (Bild 66, S. 119): Geburtsnotiz Moises Cosmann, Sohn von Moises Cosmann? und Helena Leser, geb. 10. Februar 1822 in Horneburg – fehlt in P 8 Nr. 30.
+- Ahsen KB003/KB004: jüdische Geburten in den katholischen Büchern, z. B. [[AHS_KB003-079-06]] Herz Cain 1818, [[AHS_KB003-089-05]] Jacob Cain 1821, [[AHS_KB003-088-02]] Hanna (Salomon Mendel) 1821, [[AHS_KB003-096-05]] / [[AHS_KB004-090-04]] Abraham Mendel 1824, [[AHS_KB003-104-02]] Carolina Cain 1825.
+- Standesamt Waltrop, Sterbefälle (`horneburg/agenten/STA_S_*_andere.txt`): u. a. Marcus? Rosenthal 1876 (89 J.), Bertha? Rosenthal geb. Heimann 1884 (81 J.), Regina Rosenthal 1890 (54 J. 3 M., passt zu [[JUD_P8-030-046-01]]), Salomon Rosenthal 1894 (68 J.), Philipp Rosenthal 1898 (73 J.).
