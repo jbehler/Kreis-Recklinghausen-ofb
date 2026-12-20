@@ -146,7 +146,9 @@
   #netz .n-stammbaum button { min-height: 36px; }
 }
 @media (max-height: 480px) {
-  #netz .n-vollansicht .n-belege:not([hidden]) { max-height: calc(100% - 12px); right: 56px; width: min(350px, 75%); left: auto; }
+  #netz .n-vollansicht [data-n=bild-zurueck] span { display: none; }
+  #netz .n-vollansicht [data-n=bild-zurueck] { font-size: 21px; padding: 4px; }
+  #netz .n-vollansicht .n-belege:not([hidden]) { max-height: calc(100% - 12px); right: 102px; width: min(350px, calc(100% - 108px)); left: auto; }
 }
 #netz .n-belege.gross:not([hidden]) { width: min(620px, calc(100% - 12px)); left: auto; right: 6px; max-height: calc(100% - 62px); }
 #netz .n-netzbild { background: var(--color-bg); }
