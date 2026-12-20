@@ -1476,21 +1476,18 @@ body.netz-vollbild-offen { overflow: hidden; }
       einpassen(false, true);
     }
     let beziehungen;
-    function baumZeigen(i, art, verlauf = []) {
-      if (i === null || knoten[i][4]) return;
-      beziehungen ??= beziehungenAufbauen();
-      const aufwaerts = art === 'vorfahren';
+    function diagrammMitPersonen(oeffnen, aktuellerBaum, verlauf = []) {
       const karte = vorlage.cloneNode(true);
       const teil = name => name === 'belege' ? karte : karte.querySelector('[data-n="' + name + '"]');
       const info = personenbelege(teil, datumText);
-      const dialog = window.stammbaum(ansicht, daten, i, beziehungen, aufwaerts, person => {
+      const dialog = oeffnen(person => {
         const [id, name] = knoten[person];
         info.zeigen(id, name, daten.lebensdaten?.[id]?.[0]);
         for (const richtung of ['vorfahren', 'nachfahren']) {
           teil(richtung).onclick = () => {
-            if (i === person && richtung === art) return info.schliessen();
+            if (aktuellerBaum?.i === person && aktuellerBaum.art === richtung) return info.schliessen();
             dialog.close();
-            baumZeigen(person, richtung, [...verlauf, {i, art}]);
+            baumZeigen(person, richtung, aktuellerBaum ? [...verlauf, aktuellerBaum] : []);
           };
         }
         teil('schliessen').focus({preventScroll: true});
@@ -1502,6 +1499,16 @@ body.netz-vollbild-offen { overflow: hidden; }
         ev.preventDefault();
         info.schliessen();
       });
+      return dialog;
+    }
+
+    function baumZeigen(i, art, verlauf = []) {
+      if (i === null || knoten[i][4]) return;
+      beziehungen ??= beziehungenAufbauen();
+      const dialog = diagrammMitPersonen(
+        auswahl => window.stammbaum(ansicht, daten, i, beziehungen, art === 'vorfahren', auswahl),
+        {i, art}, verlauf
+      );
       if (verlauf.length) {
         const zurueck = document.createElement('button');
         zurueck.textContent = '← Zurück';
@@ -1652,7 +1659,9 @@ body.netz-vollbild-offen { overflow: hidden; }
         knopf.setAttribute('aria-label', 'Als Stammbaum anzeigen für ' + nameMitId(von) + ' und ' + nameMitId(bis));
         block.append(knopf);
       }
-      knopf.onclick = () => window.beziehungsdiagramm(ansicht, daten, weg, beziehungen.elternVon, abstammung);
+      knopf.onclick = () => diagrammMitPersonen(
+        auswahl => window.beziehungsdiagramm(ansicht, daten, weg, beziehungen.elternVon, abstammung, auswahl)
+      );
       block.append(kette);
       return {von, bis, weg};
     }

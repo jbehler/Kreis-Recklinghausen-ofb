@@ -314,14 +314,16 @@
     return new File([blob], titel + '.png', {type: 'image/png'});
   }
 
-  window.beziehungsdiagramm = (ansicht, daten, weg, elternVon, abstammung) => {
+  window.beziehungsdiagramm = (ansicht, daten, weg, elternVon, abstammung, auswahl) => {
     const von = weg[0].von, bis = weg.at(-1).bis;
     const name = i => daten.knoten[i][1];
     const geschlecht = i => daten.geschlecht?.[daten.knoten[i][0]];
     const schritte = weg.map(s => ({...s, label: rolle(s.art, geschlecht(s.bis))}));
     const kopf = [name(von), name(bis), bezeichnung(abstammung, schritte, geschlecht(bis))];
     const baum = zeichneBaum(daten, anordnen(schritte, elternVon), new Set([von, bis]));
-    anzeigen(ansicht, baum, 'Beziehungsdiagramm', kopf, [name(von), ...schritte.map(s => s.label + ' ' + name(s.bis))]);
+    const dialog = anzeigen(ansicht, baum, 'Beziehungsdiagramm', kopf, [name(von), ...schritte.map(s => s.label + ' ' + name(s.bis))]);
+    personenAuswahl(baum, daten, auswahl);
+    return dialog;
   };
 
   window.stammbaum = (ansicht, daten, start, beziehungen, aufwaerts, auswahl) => {
