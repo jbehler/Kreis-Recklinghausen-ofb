@@ -21,6 +21,7 @@ Lies diese Datei vollständig, bevor du etwas änderst.
 - Auswärtige Einträge (nur als Verbindung im Horneburger Familiennetz, `horneburg/auswaertige_eintraege.csv`): `EIK_` Eickel St. Marien (Erzbistum Paderborn) mit der Matricula-Signatur, z. B. `EIK_KB010-01-T-319-483` (Bild dreistellig, dann Nr.).
 - Standesamt: `STA_H_<Jahr>-<Nr>`, `STA_S_<Jahr>-<Nr>` ohne Ortskürzel (Register Standesamt Waltrop, gilt für alle Orte des Amts).
 - Zuordnung alte → neue IDs: `id_umstellung_2026-12.csv`.
+- Personen im OFB Horneburg: PID `I…` (auswärtige `A…`) ist der feste Schlüssel der Person. `ofb_link.py` hält sie in `horneburg/pid_register.csv` (Erwähnung → PID) fest und vergibt keine PID neu. Zusammengeführte PIDs stehen mit Nachfolger in `horneburg/pid_verlauf.csv`. Register nie von Hand umnummerieren. Listen aus der Zeit vor 20.12.2026 mit `pid_umschluessel.py` umstellen.
 - `horneburg/taufen.csv` wird direkt gepflegt; `erfassung2csv.py` nicht mehr ohne Not ausführen (überschreibt Lesungskorrekturen, deshalb nur mit `--erzwingen`).
 
 ## Lizenzen

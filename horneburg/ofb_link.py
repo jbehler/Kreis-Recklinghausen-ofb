@@ -1061,19 +1061,54 @@ if os.path.exists(P("wikitree_ids_manuell.csv")):
 def sortkey(k):
     q = info[k]["q"]
     return q.get("Datum_ISO") or q.get("Datum_Tod") or q.get("Datum_Begraebnis") or "9999"
-# Horneburger Personen I…, nur nach Horneburger Erwähnungen sortiert (PIDs bleiben stabil); Personen nur aus
-# auswärtigen Einträgen A… (eigene Zählung)
+# PIDs sind feste Schlüssel der Personen (mit Jörg abgestimmt 12/2026): pid_register.csv hält für jede Erwähnung
+# die PID ihrer Person. Eine Person behält die PID, die die meisten ihrer Erwähnungen schon tragen. Werden zwei
+# Personen zusammengeführt, bleibt die PID mit mehr Erwähnungen (bei Gleichstand die kleinere), die andere steht
+# in pid_verlauf.csv mit ihrem Nachfolger. Wird eine Person getrennt, behält der Teil mit mehr Erwähnungen die
+# PID. Neue Personen bekommen die nächste freie Nummer (nach Datum sortiert). Eine PID wird nie neu vergeben.
+# Horneburger Personen I…, Personen nur aus auswärtigen Einträgen A… (eigene Zählung).
 ist_aus = lambda k: k.startswith("A:")
-reihen = sorted((g for g in gruppen_p.values() if not all(map(ist_aus, g))),
-                key=lambda g: min(sortkey(k) for k in g if not ist_aus(k)))
-pid = {}
-for n, g in enumerate(reihen, 1):
+REGISTER, VERLAUF = "pid_register.csv", "pid_verlauf.csv"
+reg = {z["Erwaehnung"]: z["PID"] for z in L(REGISTER)} if os.path.exists(P(REGISTER)) else {}
+verlauf = L(VERLAUF) if os.path.exists(P(VERLAUF)) else []
+gruppen = list(gruppen_p.values())
+praefix = lambda g: "A" if all(map(ist_aus, g)) else "I"
+zaehl = []   # (Anzahl Erwähnungen mit dieser PID, PID, Gruppe)
+for i, g in enumerate(gruppen):
+    c = defaultdict(int)
     for k in g:
-        pid[k] = f"I{n:05d}"
-for n, g in enumerate(sorted((g for g in gruppen_p.values() if all(map(ist_aus, g))),
-                             key=lambda g: (min(sortkey(k) for k in g), min(g))), 1):
-    for k in g:
-        pid[k] = f"A{n:05d}"
+        if reg.get(k, "")[:1] == praefix(g):
+            c[reg[k]] += 1
+    zaehl += [(n_, p_, i) for p_, n_ in c.items()]
+pid_g, vergeben = {}, set()
+for n_, p_, i in sorted(zaehl, key=lambda x: (-x[0], x[1], x[2])):
+    if i not in pid_g and p_ not in vergeben:
+        pid_g[i] = p_; vergeben.add(p_)
+benutzt = set(reg.values()) | {z["PID"] for z in verlauf} | {z["Nachfolger"] for z in verlauf}
+naechste = {pf: max([int(x[1:]) for x in benutzt if x[:1] == pf and x[1:].isdigit()] or [0]) + 1 for pf in "IA"}
+gkey = lambda i: ((min(sortkey(k) for k in gruppen[i] if not ist_aus(k)), "") if praefix(gruppen[i]) == "I"
+                  else (min(sortkey(k) for k in gruppen[i]), min(gruppen[i])))
+for i in sorted((i for i in range(len(gruppen)) if i not in pid_g), key=gkey):
+    pf = praefix(gruppen[i])
+    pid_g[i] = f"{pf}{naechste[pf]:05d}"; naechste[pf] += 1
+pid = {k: pid_g[i] for i, g in enumerate(gruppen) for k in g}
+# PIDs, die verschwinden: Nachfolger ist die PID, bei der die meisten ihrer Erwähnungen jetzt stehen
+_alt = defaultdict(lambda: defaultdict(int))
+for k, p_ in reg.items():
+    if k in pid:
+        _alt[p_][pid[k]] += 1
+_bekannt = {z["PID"] for z in verlauf}
+_heute = datetime.date.today().isoformat()
+for p_ in sorted(set(reg.values()) - set(pid.values()) - _bekannt):
+    nf = max(_alt[p_].items(), key=lambda x: (x[1], x[0]))[0] if _alt[p_] else ""
+    verlauf.append({"PID": p_, "Nachfolger": nf, "Datum": _heute,
+                    "Grund": "zusammengeführt" if nf else "keine Erwähnung mehr"})
+with open(P(REGISTER), "w", encoding="utf-8-sig", newline="") as f_:
+    w_ = csv.writer(f_, delimiter=";"); w_.writerow(["Erwaehnung", "PID"])
+    w_.writerows(sorted(pid.items(), key=lambda x: (x[1], x[0])))
+if verlauf:
+    with open(P(VERLAUF), "w", encoding="utf-8-sig", newline="") as f_:
+        w_ = csv.DictWriter(f_, ["PID", "Nachfolger", "Datum", "Grund"], delimiter=";"); w_.writeheader(); w_.writerows(verlauf)
 
 # Familien: jede fam_uf-Wurzel mit Mann/Frau-Personen
 familien = {}
