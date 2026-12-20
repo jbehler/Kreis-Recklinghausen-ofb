@@ -17,6 +17,18 @@ def tabelle(pfad):
         yield from csv.DictReader(f, delimiter=";")
 
 
+def bereich(ordner, sig):
+    """Vereinbarte Teilerfassung eines Buches aus <ordner>/teilerfassung.csv (Signatur;von;bis;Grund).
+    Gibt (von, bis, Grund) zurück oder None, wenn das ganze Buch erfasst wird."""
+    pfad = ordner / "teilerfassung.csv"
+    if not pfad.exists():
+        return None
+    for r in tabelle(pfad):
+        if r["Signatur"] == sig:
+            return int(r["von"]), int(r["bis"]), r.get("Grund", "")
+    return None
+
+
 def fertig(pfad, sig):
     if not pfad.exists():
         return set()
