@@ -253,7 +253,7 @@
       flaeche.call(zoom.translateTo, x * breite, y * hoehe);
     });
     groesse.observe(fenster);
-    return {rahmen, einpassen, schliessen, abbauen: () => { schliessen(); groesse.disconnect(); }};
+    return {rahmen, schliessen, abbauen: () => { schliessen(); groesse.disconnect(); }};
   }
 
   function hervorheben(bild, positionen, link) {
@@ -287,7 +287,10 @@
   }
 
   let ansicht;
-  window.addEventListener('hashchange', () => ansicht?.schliessen());
+  window.addEventListener('hashchange', () => {
+    const [ort, seite, thema] = location.hash.slice(1).split('/');
+    if (ort !== ansicht?.ort || seite !== 'namen' || (thema && thema !== 'wolke')) ansicht?.schliessen();
+  });
   function wolke(el, ort, namen, positionen) {
     const pfad = '#' + ort + '/namen/wolke/';
     const kopf = element('div', '', 'wortkopf');
@@ -319,7 +322,6 @@
       links.set(name, a);
     }
     auswahl.onchange = () => {
-      ansicht?.einpassen();
       location.hash = auswahl.value || pfad.slice(0, -1);
     };
     const hinweis = element('span', 'Wähle einen Familiennamen für die Liste aller Nennungen.');
@@ -327,17 +329,20 @@
     springen.type = 'button';
     const quellen = element('div', '', 'wortquellen');
     springen.onclick = () => quellen.scrollIntoView({block: 'start'});
-    kopf.append(hinweis, auswahl, springen);
+    const aktion = element('div', '', 'wortaktion');
+    aktion.append(hinweis, springen);
+    kopf.append(auswahl, aktion);
     el.replaceChildren(kopf);
     if (positionen) {
       ansicht = bildansicht(bild);
+      ansicht.ort = ort;
       el.append(ansicht.rahmen);
     }
     el.append(quellen);
     return ziel => {
       const name = ziel?.Familienname;
-      hinweis.hidden = !!name;
-      springen.hidden = !name;
+      hinweis.style.visibility = name ? 'hidden' : 'visible';
+      springen.style.visibility = name ? 'visible' : 'hidden';
       auswahl.value = name ? pfad + encodeURIComponent(name) : '';
       if (positionen) hervorheben(bild, positionen, links.get(name));
       quellen.replaceChildren();
