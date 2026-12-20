@@ -55136,6 +55136,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=159 (ID STA_S_1907-155)
 1 NOTE Sterbeeintrag Standesamt: Witwe; Becklem Nr. 50 (Gem. Henrichenburg); † Becklem Nr. 50
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter der verstorbenen Eheleute Ackerer Wilhelm Stöwe und Elisabeth geb. Reping?, zuletzt wohnhaft in Horneburg; Ehe: Witwe (Name des Ehemanns nicht genannt)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Stöve-64
 1 NOTE Identifizierung: Anna Maria genannt Lina Stöve heiratete am 12.8.1873 im Alter von 18 Jahren und 3 Monaten Bernard Theodor Abenath (HOR_KB006_2-024-04), Vater Wilhelm Stöve, Ackersmann in Becklem. Sie
 2 CONC  ist identisch mit Anna Maria Stöve, getauft am 23.5.1855 als Tochter von Wilhelm Stöve und Elisabeth Rüping (HOR_KB006_1-033-02) (Alter passt auf den Monat genau). Bestätigt durch den Sterbeeintrag v
 2 CONC om 6.12.1907 (STA_S_1907-155) (Anna Maria Heitfeld geb. Stöwe, 52 J., Eltern Wilhelm Stöwe und Elisabeth geb. Reping?, angezeigt von ihrem Schwiegersohn Gustav Gabriel). Entscheidung Jörg 12/2026.
@@ -56713,13 +56714,25 @@
 3 PAGE KB006_1, Bild 41, S. 39: den 13 Decemb [1858]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=41 (ID HOR_KB006_1-041-20)
 1 FAMC @F01527@
-0 @I05498@ INDI
-1 NAME Bernard /Abennath/
-1 SEX M
-1 FAMS @F01527@
 0 @I05499@ INDI
 1 NAME Bernardine /Ditscheid/
 1 SEX F
+1 DEAT
+2 DATE 9 JUN 1861
+2 CAUS Schwindsucht
+2 AGE 25 J.
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 40, S. 38: 1861 Nr. 9; den neunten (9t) Juni des Morgens 10 Uhr; begr. 12 Juni
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=40 (ID HOR_KB006_3-040-03)
+1 BURI
+2 DATE 12 JUN 1861
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 40, S. 38: 1861 Nr. 9; den neunten (9t) Juni des Morgens 10 Uhr; begr. 12 Juni
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=40 (ID HOR_KB006_3-040-03)
+1 NOTE Sterbeeintrag: Ehefrau; Horneburg
+1 NOTE Identifizierung: Die am 9.6.1861 im Alter von 25 Jahren verstorbene Bernardine Ditscheid, Ehefrau des Ackerers Bernard Abenhard (hinterlässt Gatten mit einem minorennen Kind) (HOR_KB006_3-040-03), ist
+2 CONC  die Mutter Bernardine Ditscheid aus der Taufe der Tochter Anna am 13.12.1858 (HOR_KB006_1-041-20). Entscheidung Jörg 12/2026.
 1 FAMS @F01527@
 0 @I05500@ INDI
 1 NAME Maria Catharina /Hölken/
@@ -57708,23 +57721,6 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=42 (ID HOR_KB006_3-042-06)
 1 NOTE Sterbeeintrag: Kind; Horneburg
 1 FAMC @F01475@
-0 @I05566@ INDI
-1 NAME Bernardine /Ditscheid/
-1 SEX F
-1 DEAT
-2 DATE 9 JUN 1861
-2 CAUS Schwindsucht
-2 AGE 25 J.
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 40, S. 38: 1861 Nr. 9; den neunten (9t) Juni des Morgens 10 Uhr; begr. 12 Juni
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=40 (ID HOR_KB006_3-040-03)
-1 BURI
-2 DATE 12 JUN 1861
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 40, S. 38: 1861 Nr. 9; den neunten (9t) Juni des Morgens 10 Uhr; begr. 12 Juni
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=40 (ID HOR_KB006_3-040-03)
-1 NOTE Sterbeeintrag: Ehefrau; Horneburg
 0 @I05567@ INDI
 1 NAME Maria Elisabeth /Bergforth/
 2 NICK Bergforth gt. Küper
@@ -57866,10 +57862,17 @@
 0 @I05575@ INDI
 1 NAME Bernard /Abenhard/
 1 SEX M
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenhard-1
+1 NOTE Identifizierung: Der Ackersmann Bernard Abennath, Vater der 1858 getauften Anna aus der Ehe mit Bernardine Ditscheid (HOR_KB006_1-041-20), wurde durch den Tod seiner Frau am 9.6.1861 (Ehefrau des Acke
+2 CONC rers Bernard Abenhard, 1 minorennes Kind) (HOR_KB006_3-040-03) Witwer und heiratete am 17.9.1861 in zweiter Ehe Anna Maria Elisabeth Orthwerth (HOR_KB006_2-016-01). Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Das am 17.9.1862 auf die Geburt gestorbene Mädchen des Ackerers Bernard Abenhard und der Anna Maria Ortwerth (HOR_KB006_3-043-04) gehört zur Familie der am 17.9.1861 geschlossenen Ehe
+2 CONC  Bernard Abenhard × Anna Maria Elisabeth Orthwerth (HOR_KB006_2-016-01). Entscheidung Jörg 12/2026.
+1 FAMS @F01527@
 1 FAMS @F01542@
 0 @I05576@ INDI
 1 NAME Anna Maria Elisabeth /Orthwerth/
 1 SEX F
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Orthwerth-1
 1 FAMS @F01542@
 0 @I05577@ INDI
 1 NAME Anna Maria Francisca /Küper/
@@ -58234,6 +58237,9 @@
 3 PAGE KB006_3, Bild 43, S. 41: 1862 Nr. 12; den siebenzehnten (17) September des Nachmittags 3 Uhr; begr. 20 Sept.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=43 (ID HOR_KB006_3-043-04)
 1 NOTE Sterbeeintrag: Kind; Horneburg
+1 NOTE Identifizierung: Das am 17.9.1862 auf die Geburt gestorbene Mädchen des Ackerers Bernard Abenhard und der Anna Maria Ortwerth (HOR_KB006_3-043-04) gehört zur Familie der am 17.9.1861 geschlossenen Ehe
+2 CONC  Bernard Abenhard × Anna Maria Elisabeth Orthwerth (HOR_KB006_2-016-01). Entscheidung Jörg 12/2026.
+1 FAMC @F01542@
 0 @I05599@ INDI
 1 NAME Gertrud /Falweiher/
 1 SEX F
@@ -61437,9 +61443,38 @@
 0 @I05801@ INDI
 1 NAME Bernard Theodor /Abenath/
 1 SEX M
+1 DEAT
+2 DATE 11 DEC 1902
+2 CAUS Magenkrebs
+2 AGE 49 J. 6 M.
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 58, S. 56: 1902 Nr.13: Tod 11. Dez. 3 Uhr nachmittags; Begr. 16. Dez.
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=58 (ID HOR_KB008_2-058-06)
+1 BURI
+2 DATE 16 DEC 1902
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 58, S. 56: 1902 Nr.13: Tod 11. Dez. 3 Uhr nachmittags; Begr. 16. Dez.
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=58 (ID HOR_KB008_2-058-06)
+1 NOTE Sterbeeintrag: Bergmann in Becklem
+1 DEAT
+2 DATE 11 DEC 1902
+2 AGE 49 1/2 Jahre
+2 SOUR @S48@
+3 PAGE STA_S_2181, Bild 145, Nr. 142: am elften Dezember 1902 Nachmittags um drei Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02181%2Fmets.xml&tx_dlf[page]=145 (ID STA_S_1902-142)
+1 NOTE Sterbeeintrag Standesamt: Bergmann; Horneburg Nr. 55; † Horneburg, in der Wohnung der Anzeigenden
+1 NOTE Standesamt: geb. zu Olfen; Eltern: Sohn der zu Olfen verstorbenen Eheleute Tagelöhner Heinrich Abenath und Klara geb. Wesseling; Ehe: verheiratet mit der Anzeigenden Lina geb. Stöve
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenhardt-1
 1 NOTE Identifizierung: Bernard Theodor Abenath ⚭ Anna Maria genannt Lina Stöve heirateten am 12.8.1873 in Horneburg (HOR_KB006_2-024-04). Die Kinder des Paares wurden in Horneburg getauft: Heinrich August 5
 2 CONC .8.1894 (HOR_KB007-059-04), Joseph Ewald 21.3.1897 (HOR_KB007-064-05), Sybilla Henriette 3.12.1899 (HOR_KB007-068-12). Die Mutter heißt in den Taufen Carolina Stöve, in der Heirat Anna Maria genannt L
 2 CONC ina. (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Der am 11.12.1902 nachmittags um 3 Uhr verstorbene Bergmann Bernard Abenath (49 Jahre 6 Monate) im Kirchenbuch (HOR_KB008_2-058-06) ist derselbe wie im Standesamtsregister (STA_S_1902
+2 CONC -142) (49 1/2 Jahre, geb. Olfen, Ehefrau Lina geb. Stöwe, Vorname dort ebenfalls Bernard gelesen). Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Der am 11.12.1902 verstorbene Bergmann Bernard Abenath (49 1/2 Jahre, geb. Olfen, Sohn von Heinrich Abenath und Klara geb. Wesseling, Ehefrau Lina geb. Stöwe) (HOR_KB008_2-058-06) (ST
+2 CONC A_S_1902-142) ist der am 12.8.1873 mit Anna Maria gt. Lina Stöve getraute Bernard Theodor Abenath (* 29.3.1853, Vater Heinrich Abenath in Olfen) (HOR_KB006_2-024-04). Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Das am 29./30.4.1876 in der Geburt verstorbene Mädchen des Müllers Bernard Abenath und der Lina geb. Stöwe (STA_S_1876-039) (HOR_KB008_2-024-05) (Anzeige durch Großmutter Elisabeth St
+2 CONC öwe geb. Rüping, Horneburg Nr. 55) gehört zur Familie der am 12.8.1873 geschlossenen Ehe Bernard Theodor Abenath × Anna Maria gt. Lina Stöve (HOR_KB006_2-024-04). Entscheidung Jörg 12/2026.
 1 FAMS @F01589@
 0 @I05802@ INDI
 1 NAME Joseph Heinrich /Tönnes/
@@ -61741,6 +61776,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02209%2Fmets.xml&tx_dlf[page]=95 (ID STA_S_1930-084)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Henrichenburg, Waldstraße 14; † Waltrop, im Sankt Laurentiusstift
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: -; Ehe: Ehefrau des Invaliden Kasimir Karphoff in Henrichenburg
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenhardt-2
 1 FAMC @F01589@
 1 FAMS @F01730@
 0 @I05821@ INDI
@@ -62541,7 +62577,9 @@
 3 PAGE STA_S_2155, Bild 42, Nr. 39: am neunundzwanzigsten April dieses Jahres Nachmittags vier Uhr (in der Geburt verstorben)
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02155%2Fmets.xml&tx_dlf[page]=42 (ID STA_S_1876-039)
 1 NOTE Sterbeeintrag Standesamt: Kind (in der Geburt verstorben); Horneburg Nr. 55; † Horneburg Nr. 55, in der Wohnung der Anzeigenden
-1 NOTE Standesamt: geb. 29.4.1876 zu Horneburg; Eltern: Tochter des Müllers Leonard Abenath (augenblicklich Soldat in Hannover) und der Lina Abenath geb. Stöwe; Ehe: ledig
+1 NOTE Standesamt: geb. 29.4.1876 zu Horneburg; Eltern: Tochter des Müllers Bernard Abenath (augenblicklich Soldat in Hannover) und der Lina Abenath geb. Stöwe; Ehe: ledig
+1 NOTE Identifizierung: Das am 29./30.4.1876 in der Geburt verstorbene Mädchen des Müllers Bernard Abenath und der Lina geb. Stöwe (STA_S_1876-039) (HOR_KB008_2-024-05) (Anzeige durch Großmutter Elisabeth St
+2 CONC öwe geb. Rüping, Horneburg Nr. 55) gehört zur Familie der am 12.8.1873 geschlossenen Ehe Bernard Theodor Abenath × Anna Maria gt. Lina Stöve (HOR_KB006_2-024-04). Entscheidung Jörg 12/2026.
 1 FAMC @F01589@
 0 @I05873@ INDI
 1 NAME Elisabeth /Reinert/
@@ -63123,6 +63161,7 @@
 3 PAGE KB007, Bild 28, S. 26: 6 August 1877
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=28 (ID HOR_KB007-028-08)
 1 NOTE Taufeintrag unsicher: Vater_NN, Pate2
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abennardt-1
 1 NOTE Identifizierung: Anna Lina Abenath (Heirat 1893, geboren um 1877 (Alter 16 bei Heirat 1893)) und der Täufling Anna Lina Abennath (1877-08-06, Eltern Bernard Theodor Abenath × Anna Maria genannt Lina S
 2 CONC töve): dieselbe Person, von Jörg bestätigt. (HOR_KB008_1-013-08) (HOR_KB007-028-08) – Kandidat auch bei anderer Wurzel (1)
 1 FAMC @F01589@
@@ -63570,7 +63609,8 @@
 3 PAGE STA_S_2181, Bild 25, Nr. 22: am fünfzehnten Februar 1902 Nachmittags um zehn Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02181%2Fmets.xml&tx_dlf[page]=25 (ID STA_S_1902-022)
 1 NOTE Sterbeeintrag Standesamt: Bergmann, ledig; Horneburg Nr. 55; † Horneburg, in der Wohnung des Anzeigenden
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bergmanns Leonard Abenath und dessen Ehefrau Caroline geb. Stöwe, zu Horneburg Nr. 55; Ehe: ledig
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bergmanns Bernard Abenath und dessen Ehefrau Caroline geb. Stöwe, zu Horneburg Nr. 55; Ehe: ledig
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenath-1
 1 FAMC @F01589@
 0 @I05928@ INDI
 1 NAME Wilhelm /Plessmann/
@@ -64517,7 +64557,7 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Müschenborn-8
 1 FAMC @F01575@
 0 @I05985@ INDI
-1 NAME Everhard /Abennat/
+1 NAME Everhard /Abenath/
 1 SEX M
 1 CHR
 2 DATE 18 SEP 1881
@@ -64527,6 +64567,33 @@
 3 PAGE KB007, Bild 36, S. 34: 18 September [1881]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=36 (ID HOR_KB007-036-09)
 1 NOTE Taufeintrag unsicher: Vater_Ort_Hof
+1 DEAT
+2 DATE 30 MAR 1895
+2 CAUS Schwindsucht
+2 AGE 13 J. 6 M. 17 T.
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 49, S. 47: 1895 Nr.4: Tod 30. März nachmittags 6 Uhr; Begr. 3. April
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=49 (ID HOR_KB008_2-049-11)
+1 BURI
+2 DATE 3 APR 1895
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 49, S. 47: 1895 Nr.4: Tod 30. März nachmittags 6 Uhr; Begr. 3. April
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=49 (ID HOR_KB008_2-049-11)
+1 NOTE Sterbeeintrag: Sohn, Becklem
+1 DEAT
+2 DATE 30 MAR 1895
+2 AGE 13 Jahre
+2 SOUR @S19@
+3 PAGE STA_S_2174, Bild 40, Nr. 37: am dreißigsten März 1895 Nachmittags um sechs Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02174%2Fmets.xml&tx_dlf[page]=40 (ID STA_S_1895-037)
+1 NOTE Sterbeeintrag Standesamt: Kind (Sohn); Horneburg; † Horneburg Nr. 55, in der Wohnung des Anzeigenden
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bergmanns Bernard Abenath und der Lina geb. Stöwe; Ehe: ledig
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenath-2
+1 NOTE Identifizierung: Der am 30.3.1895 nachmittags um 6 Uhr im Alter von 13 Jahren verstorbene Sohn des Bergmanns Bernard Abenath steht im Standesamt als Eduard Abenath (STA_S_1895-037) und im Kirchenbuch 
+2 CONC als Eberhard Abenath (13 J. 6 M. 17 T.) (HOR_KB008_2-049-11). Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Der am 30.3.1895 im Alter von 13 Jahren, 6 Monaten und 17 Tagen verstorbene Eberhard Abenath (Vater Bernard Abenath) (HOR_KB008_2-049-11) (STA_S_1895-037) entspricht auf den Tag genau
+2 CONC  dem am 13.9.1881 geborenen und am 18.9.1881 getauften Everhard Abennat (HOR_KB007-036-09), dessen Taufeintrag zudem den Randvermerk „gest. 30. März 1895“ trägt. Entscheidung Jörg 12/2026.
 1 FAMC @F01589@
 0 @I05986@ INDI
 1 NAME Heinrich Albert /Tülmann/
@@ -65430,6 +65497,7 @@
 3 PAGE KB007, Bild 40, S. 38: 18 Mai [1884]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=40 (ID HOR_KB007-040-02)
 1 NOTE Taufeintrag unsicher: Pate2
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenath-3
 1 FAMC @F01589@
 0 @I06046@ INDI
 1 NAME Franciscus Gottfried /Fleitmann/
@@ -66703,6 +66771,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02169%2Fmets.xml&tx_dlf[page]=71 (ID STA_S_1890-068)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 55; † Horneburg Nr. 55, in Gegenwart der Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg Nr. 55; Eltern: Tochter des Bergmanns Bernard Abenath und der Lina geb. Stöwe; Ehe: ledig
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenath-4
 1 FAMC @F01589@
 0 @I06121@ INDI
 1 NAME Antonia Bernardine /Wieland/
@@ -67574,6 +67643,7 @@
 3 PAGE KB007, Bild 49, S. 47: 2 Juni [1889]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=49 (ID HOR_KB007-049-03)
 1 NOTE Taufeintrag unsicher: Vater_NN
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenath-5
 1 FAMC @F01589@
 0 @I06183@ INDI
 1 NAME Heinrich /Hubbert/
@@ -68724,6 +68794,7 @@
 2 SOUR @S57@
 3 PAGE KB007, Bild 54, S. 52: (24ten) vierundzwanzigsten Januar [1892]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=54 (ID HOR_KB007-054-02)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenath-6
 1 FAMC @F01589@
 0 @I06262@ INDI
 1 NAME Otto /Mückhaupt/
@@ -70546,6 +70617,7 @@
 2 SOUR @S57@
 3 PAGE KB007, Bild 59, S. 57: 5. August
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=59 (ID HOR_KB007-059-04)
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenath-8
 1 NOTE Identifizierung: Bernard Theodor Abenath ⚭ Anna Maria genannt Lina Stöve heirateten am 12.8.1873 in Horneburg (HOR_KB006_2-024-04). Die Kinder des Paares wurden in Horneburg getauft: Heinrich August 5
 2 CONC .8.1894 (HOR_KB007-059-04), Joseph Ewald 21.3.1897 (HOR_KB007-064-05), Sybilla Henriette 3.12.1899 (HOR_KB007-068-12). Die Mutter heißt in den Taufen Carolina Stöve, in der Heirat Anna Maria genannt L
 2 CONC ina. (von Jörg bestätigt 12/2026)
@@ -70851,35 +70923,6 @@
 3 PAGE KB007, Bild 60, S. 58: 25. März
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=60 (ID HOR_KB007-060-04)
 1 FAMC @F01707@
-0 @I06404@ INDI
-1 NAME Eberhard /Abenath/
-1 SEX M
-1 DEAT
-2 DATE 30 MAR 1895
-2 CAUS Schwindsucht
-2 AGE 13 J. 6 M. 17 T.
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 49, S. 47: 1895 Nr.4: Tod 30. März nachmittags 6 Uhr; Begr. 3. April
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=49 (ID HOR_KB008_2-049-11)
-1 BURI
-2 DATE 3 APR 1895
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 49, S. 47: 1895 Nr.4: Tod 30. März nachmittags 6 Uhr; Begr. 3. April
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=49 (ID HOR_KB008_2-049-11)
-1 NOTE Sterbeeintrag: Sohn, Becklem
-0 @I06405@ INDI
-1 NAME Eduard /Abenath/
-1 SEX M
-1 DEAT
-2 DATE 30 MAR 1895
-2 AGE 13 Jahre
-2 SOUR @S19@
-3 PAGE STA_S_2174, Bild 40, Nr. 37: am dreißigsten März 1895 Nachmittags um sechs Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02174%2Fmets.xml&tx_dlf[page]=40 (ID STA_S_1895-037)
-1 NOTE Sterbeeintrag Standesamt: Kind (Sohn); Horneburg; † Horneburg Nr. 55, in der Wohnung des Anzeigenden
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bergmanns Bernard Abenath und der Lina geb. Stöwe; Ehe: ledig
-1 FAMC @F01589@
 0 @I06406@ INDI
 1 NAME Carl /Hüttner/
 1 SEX M
@@ -72032,6 +72075,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02179%2Fmets.xml&tx_dlf[page]=26 (ID STA_S_1900-023)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bergmanns Bernard Abenath? und der Carolina geb. Stöwe?, zu Horneburg Nr. 55; Ehe: ledig
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenath-7
 1 NOTE Identifizierung: Bernard Theodor Abenath ⚭ Anna Maria genannt Lina Stöve heirateten am 12.8.1873 in Horneburg (HOR_KB006_2-024-04). Die Kinder des Paares wurden in Horneburg getauft: Heinrich August 5
 2 CONC .8.1894 (HOR_KB007-059-04), Joseph Ewald 21.3.1897 (HOR_KB007-064-05), Sybilla Henriette 3.12.1899 (HOR_KB007-068-12). Die Mutter heißt in den Taufen Carolina Stöve, in der Heirat Anna Maria genannt L
 2 CONC ina. (von Jörg bestätigt 12/2026)
@@ -73417,6 +73461,7 @@
 3 PAGE KB007, Bild 68, S. 66: 3. December [1899]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=68 (ID HOR_KB007-068-12)
 1 NOTE Taufeintrag unsicher: Vater_NN, Pate1
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Abenath-9
 1 NOTE Identifizierung: Bernard Theodor Abenath ⚭ Anna Maria genannt Lina Stöve heirateten am 12.8.1873 in Horneburg (HOR_KB006_2-024-04). Die Kinder des Paares wurden in Horneburg getauft: Heinrich August 5
 2 CONC .8.1894 (HOR_KB007-059-04), Joseph Ewald 21.3.1897 (HOR_KB007-064-05), Sybilla Henriette 3.12.1899 (HOR_KB007-068-12). Die Mutter heißt in den Taufen Carolina Stöve, in der Heirat Anna Maria genannt L
 2 CONC ina. (von Jörg bestätigt 12/2026)
@@ -76037,34 +76082,6 @@
 3 PAGE KB007, Bild 77, S. 75: 30. November 1902
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=77 (ID HOR_KB007-077-02)
 1 FAMC @F01753@
-0 @I06828@ INDI
-1 NAME Bernard /Abenath/
-1 SEX M
-1 DEAT
-2 DATE 11 DEC 1902
-2 CAUS Magenkrebs
-2 AGE 49 J. 6 M.
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 58, S. 56: 1902 Nr.13: Tod 11. Dez. 3 Uhr nachmittags; Begr. 16. Dez.
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=58 (ID HOR_KB008_2-058-06)
-1 BURI
-2 DATE 16 DEC 1902
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 58, S. 56: 1902 Nr.13: Tod 11. Dez. 3 Uhr nachmittags; Begr. 16. Dez.
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=58 (ID HOR_KB008_2-058-06)
-1 NOTE Sterbeeintrag: Bergmann in Becklem
-0 @I06829@ INDI
-1 NAME Leonard /Abenath/
-1 SEX M
-1 DEAT
-2 DATE 11 DEC 1902
-2 AGE 49 1/2 Jahre
-2 SOUR @S48@
-3 PAGE STA_S_2181, Bild 145, Nr. 142: am elften Dezember 1902 Nachmittags um drei Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02181%2Fmets.xml&tx_dlf[page]=145 (ID STA_S_1902-142)
-1 NOTE Sterbeeintrag Standesamt: Bergmann; Horneburg Nr. 55; † Horneburg, in der Wohnung der Anzeigenden
-1 NOTE Standesamt: geb. zu Olfen; Eltern: Sohn der zu Olfen verstorbenen Eheleute Tagelöhner Heinrich Abenath und Klara geb. Wesseling; Ehe: verheiratet mit der Anzeigenden Lina geb. Stöwe
 0 @I06830@ INDI
 1 NAME Maria /Huxel/
 1 SEX F
@@ -76802,6 +76819,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02183%2Fmets.xml&tx_dlf[page]=145 (ID STA_S_1904-142)
 1 NOTE Sterbeeintrag Standesamt: Bergmann; Horneburg Nr. 55; † Horneburg Nr. 55
 1 NOTE Standesamt: geb. zu Bickern; Eltern: Sohn der Eheleute Bergmann Hermann Heitfeld und Katharina geb. Brinkmeier, wohnhaft in Horneburg Nr. 55; Ehe: verheiratet mit Anna Maria geb. Stöwe, wohnhaft in Horneburg Nr. 55
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Heitfeld-11
 1 FAMS @F01836@
 0 @I06888@ INDI
 1 NAME Ludwig Clemens /Lücke/
@@ -102137,7 +102155,7 @@
 1 WIFE @I05496@
 1 CHIL @I05494@
 0 @F01527@ FAM
-1 HUSB @I05498@
+1 HUSB @I05575@
 1 WIFE @I05499@
 1 CHIL @I05497@
 0 @F01528@ FAM
@@ -102288,6 +102306,7 @@
 2 SOUR @S80@
 3 PAGE KB006_2, Bild 16, S. 14: den siebenzehnten 17t September [1861]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_2/?pg=16 (ID HOR_KB006_2-016-01)
+1 CHIL @I05598@
 1 CHIL @I05620@
 0 @F01543@ FAM
 1 HUSB @I05561@
@@ -102781,7 +102800,6 @@
 1 CHIL @I06182@
 1 CHIL @I06261@
 1 CHIL @I06383@
-1 CHIL @I06405@
 1 CHIL @I06490@
 1 CHIL @I06584@
 0 @F01590@ FAM

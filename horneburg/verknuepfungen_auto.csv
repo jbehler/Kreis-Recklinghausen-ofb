@@ -2406,6 +2406,7 @@
 ;Tod->Person;STA_S_1901-074;T:HOR_KB006_1-035-01:M;Ehefrau von Wilhelm Koch
 ;Tod->Person;STA_S_1902-047;H:HOR_KB006_2-015-05:F;Ehefrau von Franz Adolph Beste
 ;Tod->Person;STA_S_1902-140;T:HOR_KB006_1-035-06:V;Ehemann von Anna Maria Honneke
+;Tod->Person;STA_S_1902-142;T:HOR_KB007-036-09:V;Ehemann von Lina Stöve
 ;Tod->Person;STA_S_1902-156;T:HOR_KB007-017-01:M;Ehefrau von Theodor Rombeck
 ;Tod->Person;STA_S_1903-187;T:HOR_KB007-032-06:V;"Ehemann von Gertrud Stoltenbaum verwittwete Fischer; 2 Taufeltern-Einträge desselben Paares (1876–1879) zusammengeführt"
 ;Tod->Person;STA_S_1903-189;T:HOR_KB007-005-05:M;Ehefrau von Johann Philipp Sarmann
@@ -3103,7 +3104,6 @@
 ;Tod->Familie;HOR_KB006_3-035-04;HOR_KB006_2-006-04;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-006-04 (1841–1862)"
 ;Tod->Familie;HOR_KB008_2-036-04;HOR_KB003-035-02;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB003-035-02 (1814–1814)"
 ;Tod->Familie;HOR_KB008_2-022-03;HOR_KB006_2-009-07;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-009-07 (1849–1868)"
-;Tod->Familie;HOR_KB008_2-024-05;HOR_KB006_2-024-04;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-024-04 (1873–1899)"
 ;Tod->Familie;HOR_KB008_2-027-03;HOR_KB008_1-004-02;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB008_1-004-02 (1877–1895)"
 ;Tod->Familie;HOR_KB008_2-027-06;HOR_KB007-024-01;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-024-01 (1874–1874)"
 ;Tod->Familie;HOR_KB008_2-039-01;HOR_KB007-042-09;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-042-09 (1885–1889)"
@@ -3112,7 +3112,6 @@
 ;Tod->Familie;STA_S_1893-015;HOR_KB008_1-007-02;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB008_1-007-02 (1883–1902)"
 ;Tod->Familie;HOR_KB008_2-048-07;HOR_KB007-057-13;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-057-13 (1893–1893)"
 ;Tod->Familie;HOR_KB008_2-049-10;HOR_KB007-046-02;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-046-02 (1887–1901)"
-;Tod->Familie;STA_S_1895-037;HOR_KB006_2-024-04;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB006_2-024-04 (1873–1899)"
 ;Tod->Familie;HOR_KB008_2-054-11;HOR_KB007-046-02;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-046-02 (1887–1901)"
 ;Tod->Familie;HOR_KB008_2-057-07;HOR_KB007-079-01;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-079-01 (1903–1903)"
 ;Tod->Familie;HOR_KB009_2-013-07;HOR_KB007-057-11;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB007-057-11 (1893–1904)"
