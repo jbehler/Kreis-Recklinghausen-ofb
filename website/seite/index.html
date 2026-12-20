@@ -225,13 +225,17 @@ window.ofbZeige = () => {
 .ofb-netz .n-mark.n-gemerkt { width: .9em; height: .9em; background: transparent; border: 2px solid var(--netz-merkfarbe); }
 .ofb-netz .n-merkliste { display: grid; gap: var(--cds-gap-sm); }
 .ofb-netz .n-merkliste ul {
-  display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); margin: 0; padding: 2px;
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-sm); margin: 0; padding: 2px;
   list-style: none; max-height: 8rem; overflow: auto;
 }
-.ofb-netz .n-merkliste li { display: flex; min-width: 0; max-width: 100%; }
-.ofb-netz .n-merkliste li button:first-child { min-width: 0; overflow-wrap: anywhere; border-radius: var(--cds-radius) 0 0 var(--cds-radius); }
-.ofb-netz .n-merkliste li button + button { border-inline-start: 0; border-radius: 0 var(--cds-radius) var(--cds-radius) 0; }
-.ofb-netz .n-merkliste .n-merkname { border-inline-start: 3px solid var(--netz-merkfarbe); }
+#netz .n-merkliste li { display: grid; grid-template-columns: minmax(0, 1fr) 44px 44px; }
+#netz .n-merkliste .n-merkname {
+  overflow-wrap: anywhere; border-radius: 9px 0 0 9px; border-inline-start: 3px solid var(--netz-merkfarbe);
+}
+#netz .n-merkliste li button + button {
+  display: grid; place-items: center; padding: 0; border-inline-start: 0; border-radius: 0; color: var(--akzent);
+}
+#netz .n-merkliste li button:last-child { border-radius: 0 9px 9px 0; font-size: 20px; color: var(--color-fg); }
 .ofb-netz .n-merkstatus { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .ofb-netz .n-liste { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
 .ofb-netz .n-liste li, .ofb-netz .n-anteil { display: grid; grid-template-columns: minmax(0, 1fr) minmax(3rem, 30%) 4rem; gap: var(--cds-gap-sm); align-items: center; font-size: var(--cds-font-size-caption); }
@@ -371,6 +375,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         </label>
         <button class="n-btn" type="submit">Verbindung zeigen</button>
       </form>
+      <p data-n="verbindung-voll" role="status" tabindex="-1" hidden>Alle drei Felder sind belegt. Leere zuerst ein Feld, um eine andere Person zu übernehmen.</p>
       <p data-n="verbindung-status" role="status" hidden></p>
       <div data-n="paare"></div>
     </div>
@@ -1187,6 +1192,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       feld('merkliste').hidden = !gemerkt.size;
       feld('leer').hidden = !!gemerkt.size;
     }
+    const verbindungSymbol = root.querySelector('[aria-controls="netz-verbindung"] svg');
     function merkeInListe(i) {
       const li = document.createElement('li');
       li.dataset.pid = knoten[i][0];
@@ -1198,6 +1204,13 @@ body.netz-vollbild-offen { overflow: hidden; }
         gemerktePersonZeigen(i);
         canvas.scrollIntoView({block: 'nearest'});
       });
+      const verbinden = document.createElement('button');
+      verbinden.type = 'button';
+      verbinden.className = 'n-btn';
+      verbinden.title = 'In Verbindung übernehmen';
+      verbinden.setAttribute('aria-label', vorschlaege[i] + ' in Verbindung übernehmen');
+      verbinden.append(verbindungSymbol.cloneNode(true));
+      verbinden.onclick = () => inVerbindungUebernehmen(i);
       const entfernen = document.createElement('button');
       entfernen.type = 'button';
       entfernen.className = 'n-btn';
@@ -1209,7 +1222,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         ofbMerkliste.setzen(knoten[i][0], false);
         (ziel ?? merken).focus();
       });
-      li.append(zeigen, entfernen);
+      li.append(zeigen, verbinden, entfernen);
       gemerkteListe.append(li);
     }
     function speicherhinweis() {
@@ -1489,6 +1502,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     const paare = feld('paare');
     const verbindungStatus = feld('verbindung-status');
     function verbindungLeeren() {
+      feld('verbindung-voll').hidden = true;
       feld('diagramm').hidden = true;
       feld('diagramm').onclick = null;
       if (hervorhebungBeenden()) einpassen();
@@ -1499,6 +1513,23 @@ body.netz-vollbild-offen { overflow: hidden; }
       const input = feld(n);
       return {input, finden: personensuche(input, personen, verbindungLeeren)};
     });
+    function inVerbindungUebernehmen(i) {
+      werkzeug('netz-verbindung');
+      const vorhanden = endpunkte.find(({finden}) => finden().id === i);
+      const frei = endpunkte.find(({input}) => !input.value.trim());
+      const hinweis = feld('verbindung-voll');
+      hinweis.hidden = !!(vorhanden || frei);
+      if (vorhanden || frei) {
+        const {input} = vorhanden || frei;
+        if (input.value !== vorschlaege[i]) {
+          verbindungLeeren();
+          input.value = vorschlaege[i];
+        }
+        input.focus();
+        return;
+      }
+      hinweis.focus();
+    }
     const suchart = feld('verbindung-art');
     suchart.addEventListener('change', () => {
       if (endpunkte.every(({input}) => !input.required || input.value.trim())) feld('verbindung-suche').requestSubmit();
