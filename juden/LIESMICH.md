@@ -9,7 +9,7 @@
 
 **IDs:** `JUD_P8-030-<Bild dreistellig>-<Nr. zweistellig>`, z. B. `JUD_P8-030-010-02`.
 
-**Stand:** `uebersicht_P8_030.csv` – je Bild Jahr, Art (G Geburten, H Heiraten, T Todesfälle, S Scheidungen, Titel/Deckel), Wohnorte, Zahl der Einträge, Bemerkungen. Einzelerfassung in `geburten_P8_030.csv`, `todesfaelle_P8_030.csv`, `heiraten_P8_030.csv` (ID aus Bild und Position, Spalte `Nr` = Nummer der Quelle). Erfasst bis Bild 64.
+**Stand:** `uebersicht_P8_030.csv` – je Bild Jahr, Art (G Geburten, H Heiraten, T Todesfälle, S Scheidungen, Titel/Deckel), Wohnorte, Zahl der Einträge, Bemerkungen. Einzelerfassung in `geburten_P8_030.csv`, `todesfaelle_P8_030.csv`, `heiraten_P8_030.csv` (ID aus Bild und Position, Spalte `Nr` = Nummer der Quelle). Erfasst bis Bild 67.
 
 Hinweise aus der Übersicht:
 - 1822–1826 Fließtext bzw. einfache Tabellen, ab 1827 einheitliche Tabellen „Familien-Register“ (Geburten, Heirathen, Ehescheidungen, Todesfälle).
