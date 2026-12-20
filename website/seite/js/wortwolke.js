@@ -64,7 +64,7 @@
     const fenster = element('div', '', 'wortfenster');
     fenster.tabIndex = 0;
     fenster.setAttribute('role', 'group');
-    fenster.setAttribute('aria-label', 'Wortwolke mit Plus und Minus zoomen, mit Pfeiltasten verschieben');
+    fenster.setAttribute('aria-label', 'Wortwolke mit Plus und Minus zoomen, mit Umschalt- und Pfeiltasten verschieben');
     fenster.append(bild);
     rahmen.append(leiste, fenster);
     function knopf(text, titel, aktion) {
@@ -80,7 +80,12 @@
     const flaeche = d3.select(fenster);
     const offen = () => document.fullscreenElement === rahmen || rahmen.classList.contains('wortvoll');
     const zoom = d3.zoom().scaleExtent([1, 4]).clickDistance(4)
-      .filter(ev => ev.type === 'wheel' ? offen() || ev.ctrlKey || ev.metaKey : !ev.button && !ev.ctrlKey)
+      .filter(ev => {
+        if (ev.type === 'wheel') return offen() || ev.ctrlKey || ev.metaKey;
+        // D3 unterbindet das Scrollen, sobald es eine Wischgeste übernimmt.
+        if (ev.type === 'touchstart') return offen() || ev.touches.length >= 2;
+        return !ev.button && !ev.ctrlKey;
+      })
       .on('zoom', ({transform: t}) => {
         bild.style.transform = 'translate(' + t.x + 'px,' + t.y + 'px) scale(' + t.k + ')';
         prozent.textContent = Math.round(t.k * 100) + ' %';
@@ -126,7 +131,7 @@
       if (ev.key === '+' || ev.key === '=') skalieren(1.25);
       else if (ev.key === '-') skalieren(1 / 1.25);
       else if (ev.key === '0') einpassen();
-      else if (Object.hasOwn(pfeile, ev.key)) {
+      else if (Object.hasOwn(pfeile, ev.key) && (offen() || ev.shiftKey || pfeile[ev.key][0])) {
         const schritt = 60 / d3.zoomTransform(fenster).k;
         flaeche.call(zoom.translateBy, ...pfeile[ev.key].map(n => n * schritt));
       } else return;

@@ -250,7 +250,7 @@ body:has(.wortvoll) { overflow: hidden; }
   border-radius: var(--cds-radius); touch-action: pan-y; user-select: none;
 }
 .wortansicht:is(:fullscreen, .wortvoll) .wortfenster { flex: 1; min-height: 0; aspect-ratio: auto; touch-action: none; }
-.wortfenster.vergroessert { cursor: grab; touch-action: none; }
+.wortfenster.vergroessert { cursor: grab; }
 .wortfenster.vergroessert:active, .wortfenster.vergroessert:active a { cursor: grabbing; }
 .wortfenster .wortbild { position: absolute; inset: 0 auto auto 0; transform-origin: 0 0; }
 .wortfenster img { height: 100%; }
