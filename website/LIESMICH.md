@@ -33,6 +33,14 @@ Elternteil zählen nicht als eigener Lebensbeleg. Auswärtige Taufen werden übe
 im GEDCOM-Export erkannt. Die Vorfahren- und Nachfahrenansicht nutzt dieselbe Personenkarte wie
 das Netz. Ein Wechsel der Ausgangsperson im Baum verändert die Auswahl im Netz nicht.
 
+**Wortwolke** – Die Positionen in `wortpositionen.json` stammen aus dem Layout der
+PNG-Dateien. Die alphabetische Auswahl funktioniert auch ohne das Paket wordcloud.
+Die Liste lädt nur die Datei des ausgewählten Namens unter `daten/nennungen/`.
+Sie verwendet dieselben Rollen und Schreibvarianten wie die Familiennamenauswertung.
+In Horneburg ordnen Quellen-ID und Rolle die Nennungen den Personen zu. Weitere
+Namensträger aus dem OFB stehen separat darunter. Das Familiennetz markiert die
+vereinigten Personen-IDs einmalig und unabhängig von der Merkliste.
+
 ## Lokal ansehen
 ```
 pip install numpy wordcloud        # einmalig; ohne wordcloud fehlen nur die Wortwolken

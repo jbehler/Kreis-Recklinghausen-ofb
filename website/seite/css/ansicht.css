@@ -227,3 +227,24 @@ body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { heigh
   #dash-root .ofb-card { padding: 10px; }
   .diagrammkopf { flex-wrap: wrap; }
 }
+
+/* Die Klickflächen skalieren mit dem Wortwolkenbild. */
+.wortbild a { position: absolute; border-radius: 3px; }
+.wortbild a:is(:hover, :focus-visible) { outline: 2px solid #11695c; background: #11695c22; z-index: 1; }
+.wortkopf, #netz [data-n=namensfilter] { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.wortkopf { margin: 12px 0; }
+.wortkopf > :first-child, #netz [data-n=namensfilter] strong { flex: 1 1 240px; margin: 0; }
+.wortkopf button { background: var(--akzent); color: var(--color-panel); font: inherit; border: 0; border-radius: 8px; padding: 10px 14px; cursor: pointer; }
+.wortkopf select { max-width: 100%; }
+.ofb-wolke a { color: var(--akzent); }
+.wortliste { list-style: none; padding: 0; }
+.wortliste li { display: grid; grid-template-columns: 1fr 2.4fr 1.5fr 2fr; gap: 6px 12px; padding: 10px 0; border-top: 1px solid var(--color-border-line); font-size: 15px; overflow-wrap: anywhere; }
+.wortliste small { display: block; color: var(--color-fg-muted); }
+.wortweitere { columns: 270px; padding-left: 20px; }
+.wortweitere li { break-inside: avoid; margin-bottom: 5px; }
+#netz [data-n=namensfilter] { padding: 8px 12px; background: var(--hell); border-radius: 10px; }
+#netz [data-n=namensfilter] strong { color: var(--netz-merkfarbe); }
+@media (max-width: 740px) {
+  .wortliste li { grid-template-columns: 1fr 1.5fr; font-size: 14px; }
+  .wortliste li > :nth-child(2) { font-weight: 600; }
+}
