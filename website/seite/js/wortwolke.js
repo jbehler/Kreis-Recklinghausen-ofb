@@ -42,6 +42,11 @@
       listen.set(id, liste);
       details.append(kopf);
       if (eintraege[0].pid) {
+        const merken = element('input');
+        merken.type = 'checkbox';
+        merken.title = 'Auf der Merkliste im Familiennetz';
+        ofbMerkliste.verbinden(merken, id, titel);
+        kopf.prepend(merken);
         const aktionen = element('div', '', 'wortaktionen');
         const ziel = '#Horneburg/netz/' + encodeURIComponent(id);
         for (const [text, pfad] of [['Nachfahren', '/nachfahren'], ['Vorfahren', '/vorfahren'], ['Familiennetz', '/merken']]) {

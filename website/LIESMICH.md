@@ -54,6 +54,10 @@ die Reihenfolge der ersten Nennung. Die Quellen je Person bleiben chronologisch.
 Bei Personen mit Horneburger Netz-ID führen „Nachfahren“, „Vorfahren“ und
 „Familiennetz“ vor der ersten Quellenzeile direkt zur ausgewählten Person.
 „Familiennetz“ setzt diese Person zugleich auf die Merkliste, sofern sie dort noch fehlt.
+Mit dem Kästchen links in der Personenzeile und oben links auf den Vorfahren- und
+Nachfahrenkarten lässt sich eine Person hinzufügen oder entfernen. Die Merkliste gilt
+für die geöffnete Seite und wird beim Neuladen geleert. Die Kästchen erscheinen
+nicht im PNG-Export.
 In Horneburg zählt die PID, in Ahsen die verknüpfte eigene Taufe oder die Rolle in
 einer bestimmten Ehe aus `ofb_familien.csv`. Die Zeitspanne bezeichnet die Jahre
 der Nennungen. Einträge ohne Zuordnung stehen separat. „Chronologisch“ zeigt dieselben

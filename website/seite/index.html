@@ -10,6 +10,7 @@
 <!-- Seite: in website/seite/ bearbeiten. Daten erzeugt website/bauen.py, nicht von Hand ändern. -->
 <script src="lib/d3.v7.9.2.min.js"></script>
 <script src="js/dash.js"></script>
+<script src="js/merkliste.js"></script>
 <link rel="stylesheet" href="css/beziehungsdiagramm.css">
 <script src="js/beziehungsdiagramm.js"></script>
 <script src="js/personenbelege.js"></script>
@@ -336,7 +337,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       <span class="n-merkstatus" data-n="merkstatus" role="status"></span>
     </div>
     <div id="netz-merkliste" hidden>
-    <p data-n="leer">Noch keine Personen gemerkt. Wähle in der Suche eine Person aus und tippe auf „Person merken“.</p>
+    <p data-n="leer">Noch keine Personen gemerkt. Nutze „Person merken“ in der Suche oder die Kästchen im Stammbaum und in der Quellenliste der Wortwolke.</p>
     <div class="n-merkliste" data-n="merkliste" hidden>
       <div class="n-row">
         <h3>Gemerkte Personen</h3>
@@ -1100,7 +1101,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       if (v.art !== 'person' || knoten[v.person][4]) return;
       const aktion = pfad?.split('/')[1];
       if (aktion === 'merken') {
-        if (personMerken(v.person)) zeichnen();
+        personMerken(v.person);
         adresseSchreiben(false);
       } else if (['vorfahren', 'nachfahren'].includes(aktion)) {
         const adresse = location.hash;
@@ -1185,9 +1186,8 @@ body.netz-vollbild-offen { overflow: hidden; }
       feld('leer').hidden = !!gemerkt.size;
     }
     function merkeInListe(i) {
-      merkzahl();
-      feld('merklegende').hidden = false;
       const li = document.createElement('li');
+      li.dataset.pid = knoten[i][0];
       const zeigen = document.createElement('button');
       zeigen.type = 'button';
       zeigen.className = 'n-btn n-merkname';
@@ -1204,20 +1204,30 @@ body.netz-vollbild-offen { overflow: hidden; }
       entfernen.addEventListener('click', () => {
         const nachbar = li.nextElementSibling || li.previousElementSibling;
         const ziel = nachbar?.lastElementChild;
-        gemerkt.delete(i);
-        merkzahl();
-        feld('merklegende').hidden = !gemerkt.size;
-        li.remove();
+        ofbMerkliste.setzen(knoten[i][0], false);
         (ziel ?? merken).focus();
-        merkstatus.textContent = knoten[i][1] + ' aus der Merkliste entfernt.';
-        if (zustand.merklisteImBlick) {
-          zustand.merklisteImBlick = gemerkt.size > 0;
-          einpassen();
-        } else zeichnen();
       });
       li.append(zeigen, entfernen);
       gemerkteListe.append(li);
     }
+    const merkenBeenden = ofbMerkliste.beobachten((pid, aktiv) => {
+      const i = nachId.get(pid);
+      if (i === undefined || knoten[i][4]) return;
+      if (aktiv) {
+        gemerkt.add(i);
+        merkeInListe(i);
+      } else {
+        gemerkt.delete(i);
+        gemerkteListe.querySelector('[data-pid="' + CSS.escape(pid) + '"]')?.remove();
+      }
+      merkzahl();
+      feld('merklegende').hidden = !gemerkt.size;
+      merkstatus.textContent = knoten[i][1] + (aktiv ? ' gemerkt.' : ' aus der Merkliste entfernt.');
+      if (zustand.merklisteImBlick) {
+        zustand.merklisteImBlick = gemerkt.size > 0;
+        if (bereit) einpassen();
+      } else if (bereit) zeichnen();
+    });
     function alleGemerktenZeigen() {
       werkzeug(null);
       const gruppen = new Set([...gemerkt].map(gruppeVon));
@@ -1235,10 +1245,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         merkstatus.textContent = knoten[id][1] + ' steht bereits auf der Merkliste.';
         return false;
       }
-      gemerkt.add(id);
-      merkeInListe(id);
-      merkstatus.textContent = knoten[id][1] + ' gemerkt.';
-      return true;
+      return ofbMerkliste.setzen(knoten[id][0], true);
     }
     merken.addEventListener('click', () => {
       const {id, anzahl} = findeUmfeld();
@@ -1259,7 +1266,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         const [x, y] = bildpunkt(id);
         if (!zustand.sichtbar.includes(id) || x < 12 || y < 12 || x > breite - 12 || y > hoehe - 12) {
           gemerktePersonZeigen(id);
-        } else zeichnen();
+        }
       }
     });
 
@@ -1761,6 +1768,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     mq.addEventListener('change', aktualisiereFarben);
     aktualisiereFarben();
     return () => {
+      merkenBeenden();
       zoomStoppen();
       ro.disconnect(); mo.disconnect(); mq.removeEventListener('change', aktualisiereFarben);
       window.removeEventListener('popstate', beiZurueck);
