@@ -109,6 +109,6 @@ Pflicht: `titel`, `kennung`, `pakete`, je Eintrag `id`, `k`, `felder`, je Feld `
 | Thema | Kennung | Vorschlags-CSV | Ort der Seite | Stand |
 |---|---|---|---|---|
 | P 7 Gegenlesung Horneburg | `p7gegenlesung` | `horneburg/p7_gegenlesung.csv` | privates Claude-Artefakt „P 7 Gegenlesung Horneburg“ (Slug `b265a65e-e660-4699-bf8e-0c9b11a66ad4`) | Paket 1 (Taufen 1779–1781) entschieden und übernommen 14.12.2026 |
-| Querverweise Zivilregister der Israeliten (P 8 Nr. 30) | `qv_juden_p8_030` | `querverweise.csv` (Ziel_ID `JUD_…`), Skript `juden/entscheidung_querverweise.py` | privates Claude-Artefakt „Querverweise Zivilregister der Israeliten“ (Slug `90ec6bd7-86d5-4ba0-bb0f-be17349da724`) | Paket 1 (12 Fälle) am 20.12.2026 teilweise entschieden: 7 J übernommen, 2 offen (nicht eindeutig), 3 ohne Wahl |
+| Querverweise Zivilregister der Israeliten (P 8 Nr. 30) | `qv_juden_p8_030` | `querverweise.csv` (Ziel_ID `JUD_…`), Skript `juden/entscheidung_querverweise.py` | privates Claude-Artefakt „Querverweise Zivilregister der Israeliten“ (Slug `90ec6bd7-86d5-4ba0-bb0f-be17349da724`) | Paket 1 (12 Fälle) am 20.12.2026 teilweise entschieden: 7 J übernommen, 5 offen (Kommentare in der Begründung) |
 
 Die Seite von Paket 1 entstand vor diesem Standard (Daten noch mit `bisher`/`p7` statt `werte`); ab Paket 2 wird sie mit `vorlage.html` gebaut, die Speicherschlüssel bleiben gleich.
