@@ -203,7 +203,7 @@ window.ofbZeige = () => {
       <p>Kreise stehen für Personen, Rauten für Familien. Gestrichelte Verbindungen stammen aus anderen Pfarreien. Die Farben unterscheiden Teilgruppen. Ihre Namen zeigen die häufigsten Familiennamen und den Zeitraum.</p>
       <p>Tippe auf eine Person, um ihre Quellen zu lesen oder einen Stammbaum ihrer Vorfahren oder Nachfahren zu öffnen. Unter „Verbindung“ kannst du zwei oder drei Personen auswählen und für jedes Paar einen Stammbaum öffnen.</p>
       <p>Über „Zeitstrahl“ kannst du ein Jahr auswählen. Tippe auf die Schaltfläche erneut, um die normale Färbung wiederherzustellen.</p>
-      <p>Ziehen verschiebt das Netz. Mit zwei Fingern, Doppelklick oder Strg/⌘ und Mausrad zoomst du. Beim Vergrößern erscheinen weitere Namen. Die Adresse der Ansicht kannst du weitergeben.</p>
+      <p>Ziehen verschiebt das Netz. Mit zwei Fingern, Doppelklick oder Strg/⌘ und Mausrad zoomst du, im Vollbild direkt mit dem Mausrad. Beim Vergrößern erscheinen weitere Namen. Die Adresse der Ansicht kannst du weitergeben.</p>
     </details>
   </section>
 <style>
@@ -1653,8 +1653,10 @@ body.netz-vollbild-offen { overflow: hidden; }
       return {element, platz, panel: root.querySelector(ziel)};
     });
     let letzterVollbildstand = false;
+    const vollbildOffen = () => document.fullscreenElement === ansicht || ansicht.classList.contains('n-bildschirm');
     const aktualisiereVollbild = () => {
-      const offen = document.fullscreenElement === ansicht || ansicht.classList.contains('n-bildschirm');
+      if (document.fullscreenElement === ansicht) ansicht.classList.remove('n-bildschirm');
+      const offen = vollbildOffen();
       ansicht.classList.toggle('n-vollansicht', offen);
       document.body.classList.toggle('netz-vollbild-offen', offen);
       if (offen !== letzterVollbildstand) {
@@ -1680,11 +1682,12 @@ body.netz-vollbild-offen { overflow: hidden; }
       } else if (ansicht.classList.contains('n-bildschirm')) {
         schliesseBildschirm();
       } else {
-        try {
-          await ansicht.requestFullscreen();
-        } catch {
-          ansicht.classList.add('n-bildschirm');
+        if (document.fullscreenEnabled && ansicht.requestFullscreen) {
+          try {
+            await Promise.race([ansicht.requestFullscreen(), new Promise(r => setTimeout(r, 400))]);
+          } catch {}
         }
+        if (document.fullscreenElement !== ansicht) ansicht.classList.add('n-bildschirm');
         aktualisiereVollbild();
       }
     });
@@ -1708,7 +1711,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     document.addEventListener('fullscreenchange', aktualisiereVollbild);
     document.addEventListener('keydown', beiEscape);
 
-    // ---- Zoomen und Verschieben (Maus, Strg/⌘ + Rad, zwei Finger)
+    // ---- Zoomen und Verschieben (Maus, Strg/⌘ + Rad, im Vollbild Rad, zwei Finger)
     function zoomen(faktor, x = breite / 2, y = hoehe / 2) {
       zoomStoppen();
       const zoom = Math.min(60, Math.max(0.65, zustand.zoom * faktor)), v = zoom / zustand.zoom;
@@ -1719,8 +1722,12 @@ body.netz-vollbild-offen { overflow: hidden; }
     root.querySelectorAll('[data-zoom]').forEach(b => b.addEventListener('click', () => zoomen(Number(b.dataset.zoom))));
     feld('einpassen').addEventListener('click', () => einpassen());
     canvas.addEventListener('wheel', (ev) => {
-      if (!ev.ctrlKey && !ev.metaKey) return;
-      ev.preventDefault(); zoomen(Math.exp(-ev.deltaY * 0.006), ev.offsetX, ev.offsetY);
+      if (!vollbildOffen() && !ev.ctrlKey && !ev.metaKey) return;
+      ev.preventDefault();
+      if (!ev.deltaY) return;
+      const schritt = ev.deltaY * (ev.deltaMode === 1 ? 25 : ev.deltaMode === 2 ? hoehe : 1);
+      const staerke = (ev.ctrlKey || ev.metaKey) ? 0.006 : 0.002;
+      zoomen(Math.exp(-schritt * staerke), ev.offsetX, ev.offsetY);
     }, {passive: false});
     canvas.addEventListener('dblclick', (ev) => { const [x, y] = lokal(ev); zoomen(ev.shiftKey ? 1 / 1.8 : 1.8, x, y); });
     const finger = new Map();
