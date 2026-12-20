@@ -63118,6 +63118,10 @@
 2 SOUR @S57@
 3 PAGE KB007, Bild 29, S. 27: 3 October 1877
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=29 (ID HOR_KB007-029-02)
+1 NOTE Identifizierung: Theodor Behler, Bergmann, Sohn des Tagelöhners Joseph Behler, und Antonia Johanna Schmülling heirateten am 14.5.1902 in Horneburg (HOR_KB008_1-018-07). Ihre Tochter Bernardina starb a
+2 CONC m 15.10.1906 im Alter von einem Jahr, laut Standesamt Tochter der Eheleute Bergmann Theodor Behler und Johanna geb. Schmülling, angezeigt von Joseph Behler, Tagelöhner (STA_S_1906-135). Das Kirchenbuc
+2 CONC h nennt nur Kind des Bergmanns Behler, 1 J. 5 M. (HOR_KB009_2-010-01) – das allein würde auch auf Theodors Bruder? Joseph Franz Behler, Bergmann, ⚭ 1901 Maria Gertrud Schmülling, passen (HOR_KB008_1-0
+2 CONC 17-12). Entscheidend ist der Standesamtseintrag. Entscheidung Jörg 12/2026.
 1 FAMC @F01588@
 1 FAMS @F01802@
 0 @I05906@ INDI
@@ -79437,6 +79441,11 @@
 1 NOTE Identifizierung: Bernardina Behler, Tochter des Bergmanns Theodor Behler und der Johanna geb. Schmülling, starb am 15.10.1906 um 4 Uhr vormittags in Horneburg im Alter von einem Jahr (STA_S_1906-135).
 2 CONC  Das Kirchenbuch verzeichnet denselben Tod (15.10.1906, 4 Uhr vormittags, Kind des Bergmanns Behler, 1 J. 5 M., begraben 18.10.1906) (HOR_KB009_2-010-01). Der dort zuerst als Leonardina? gelesene Vorn
 2 CONC ame ist Bernardina (Lesung Jörg 12/2026).
+1 NOTE Identifizierung: Theodor Behler, Bergmann, Sohn des Tagelöhners Joseph Behler, und Antonia Johanna Schmülling heirateten am 14.5.1902 in Horneburg (HOR_KB008_1-018-07). Ihre Tochter Bernardina starb a
+2 CONC m 15.10.1906 im Alter von einem Jahr, laut Standesamt Tochter der Eheleute Bergmann Theodor Behler und Johanna geb. Schmülling, angezeigt von Joseph Behler, Tagelöhner (STA_S_1906-135). Das Kirchenbuc
+2 CONC h nennt nur Kind des Bergmanns Behler, 1 J. 5 M. (HOR_KB009_2-010-01) – das allein würde auch auf Theodors Bruder? Joseph Franz Behler, Bergmann, ⚭ 1901 Maria Gertrud Schmülling, passen (HOR_KB008_1-0
+2 CONC 17-12). Entscheidend ist der Standesamtseintrag. Entscheidung Jörg 12/2026.
+1 FAMC @F01802@
 0 @I07160@ INDI
 1 NAME Heinrich /Degener/
 1 SEX M
@@ -105451,6 +105460,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_1/?pg=18 (ID HOR_KB008_1-018-07)
 1 CHIL @I06858@
 1 CHIL @I06980@
+1 CHIL @I07159@
 0 @F01803@ FAM
 1 HUSB @I06817@
 1 WIFE @I05926@
