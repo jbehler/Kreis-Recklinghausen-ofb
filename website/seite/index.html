@@ -378,6 +378,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       </aside>
       <div class="n-bildknopfe">
         <button class="n-btn" type="button" data-n="bild-zurueck" aria-label="Zurück im Familiennetz" title="Zurück im Familiennetz">←<span> Zurück</span></button>
+        <button class="n-btn" type="button" data-n="ebene-hoeher" aria-label="Eine Ebene höher" title="Eine Ebene höher" disabled>↑</button>
         <button class="n-btn n-vollbild" type="button" data-n="vollbild" aria-label="Vollbild öffnen" title="Vollbild öffnen">⛶</button>
       </div>
     </div>
@@ -929,6 +930,11 @@ body.netz-vollbild-offen { overflow: hidden; }
       const ol = feld('pfad');
       ol.replaceChildren();
       const p = pfadVon(zustand.ansicht);
+      const hoeher = feld('ebene-hoeher');
+      const elternEbene = p.at(-2);
+      hoeher.disabled = !elternEbene;
+      hoeher.title = elternEbene ? 'Eine Ebene höher – ' + elternEbene.text : 'Gesamtnetz erreicht';
+      hoeher.setAttribute('aria-label', hoeher.title);
       p.forEach((s, nr) => {
         const li = document.createElement('li');
         if (s.ziel && nr < p.length - 1) {
@@ -940,9 +946,9 @@ body.netz-vollbild-offen { overflow: hidden; }
       });
       zurueckAktualisieren();
     }
-    function oben(v) {
-      const p = pfadVon(v).filter((s) => s.ziel);
-      return p.length > 1 ? p[p.length - (v.art === 'person' ? 1 : 2)].ziel : {art: 'gesamt'};
+    function eineEbeneHoeher(push) {
+      const ziel = pfadVon(zustand.ansicht).at(-2)?.ziel;
+      if (ziel) gehe(ziel, push);
     }
     function adresseSchreiben(push) {
       const ort = decodeURIComponent(location.hash.slice(1)).split('/')[0] || 'Horneburg';
@@ -1047,8 +1053,9 @@ body.netz-vollbild-offen { overflow: hidden; }
     });
     function imNetzZurueck() {
       if (eigeneSchritte > 0 && history.state?.netz) history.back();
-      else gehe(oben(zustand.ansicht), false);
+      else eineEbeneHoeher(false);
     }
+    feld('ebene-hoeher').addEventListener('click', () => eineEbeneHoeher(true));
     for (const knopf of zurueckKnoepfe) knopf.addEventListener('click', imNetzZurueck);
     const ausAdresse = () => ausText(decodeURIComponent(location.hash.slice(1)).split('/netz/')[1]);
     const beiZurueck = () => {
