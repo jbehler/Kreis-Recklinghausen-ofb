@@ -43,7 +43,8 @@ das Netz. Ein Wechsel der Ausgangsperson im Baum verändert die Auswahl im Netz 
 
 **Verbindung** – Die dritte Person ist optional. Bei drei Personen wird die gewählte
 Suchart auf jedes Paar einzeln angewendet. Das Netz hebt die gefundenen Wege gemeinsam
-hervor. Jedes verbundene Paar hat ein eigenes Beziehungsdiagramm mit PNG-Export.
+hervor. Blau verbindet Person 1 und 2, Grün 1 und 3, Violett 2 und 3.
+Auf gemeinsamen Strecken laufen die Farben nebeneinander. Jedes verbundene Paar hat ein eigenes Beziehungsdiagramm mit PNG-Export.
 
 ## Lokal ansehen
 ```

@@ -232,6 +232,12 @@ body.netz-vollbild-offen { overflow: hidden; }
 .ofb-netz .n-verbindung label { min-width: 0; max-width: 100%; }
 .ofb-netz .n-verbindung select { min-width: 0; width: 100%; text-overflow: ellipsis; }
 .ofb-netz .n-verbindung p { margin: .5rem 0 0; }
+.ofb-netz { --weg-1: #317dca; --weg-2: #008440; --weg-3: #a33ab2; }
+@media (prefers-color-scheme: dark) {
+  .ofb-netz { --weg-2: #4cdb80; --weg-3: #e78bf2; }
+}
+.ofb-netz .n-weg::before { content: ""; display: inline-block; vertical-align: middle; width: 1.6em; height: 5px; background: var(--wegfarbe); border-radius: 4px; margin-right: .4em; }
+.ofb-netz [data-n=wegfarben] { display: flex; gap: 6px 18px; flex-wrap: wrap; font-size: 14px; }
 .ofb-netz .n-paar { margin-top: .75rem; padding-top: .75rem; border-top: 1px solid var(--color-border-line); overflow-wrap: anywhere; }
 .ofb-netz .n-paar button { margin-top: .25rem; }
 .ofb-netz .n-kette {
@@ -349,6 +355,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       <p data-n="auswahl" aria-live="polite" style="margin:0"></p>
       <ul class="n-umfeld" data-n="umfeld" aria-label="Direkte Verbindungen" hidden></ul>
     </div>
+    <div data-n="wegfarben" hidden></div>
     <div class="n-buehne">
     <div class="n-bild">
       <span class="n-suchinfo" data-n="suchinfo" role="status" hidden></span>
@@ -566,7 +573,8 @@ body.netz-vollbild-offen { overflow: hidden; }
     // ---- Farben und Zeichnen
     function farbe(wert) { farbtest.style.color = wert; return getComputedStyle(farbtest).color; }
     function aktualisiereFarben() {
-      palette = {zeit: farbe('var(--akzent)'), schrift: farbe('var(--color-fg)'), hintergrund: farbe('var(--color-bg)'),
+      palette = {wege: [1, 2, 3].map(n => farbe('var(--weg-' + n + ')')),
+        zeit: farbe('var(--akzent)'), schrift: farbe('var(--color-fg)'), hintergrund: farbe('var(--color-bg)'),
         neutral: farbe('var(--color-fg-muted)'), serie: '#317dca', merkfarbe: farbe('var(--netz-merkfarbe)'),
         teil: TEILFARBEN.map(wert => matchMedia('(prefers-color-scheme: dark)').matches ? d3.interpolateRgb(wert, '#fff')(0.45) : wert)};
       zeichnen();
@@ -629,7 +637,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       if (vorschau) return vorschau.has(i) ? (t ? teilFarbe(t) : palette.serie) : '#92989c';
       if (zustand.ansicht.name) return zustand.hervor.has(i) ? palette.merkfarbe : palette.neutral;
       if (zeitAktiv) return lebt(i) ? palette.zeit : palette.neutral;
-      if (zustand.verbindung) return zustand.verbindung.knoten.has(i) ? palette.serie : palette.neutral;
+      if (zustand.verbindung) return zustand.verbindung.knoten.has(i) ? pfadFarbe(i) : palette.neutral;
       if (i === zustand.auswahl) return palette.schrift;
       if (t) return teilFarbe(t);
       if (a === 'gruppe' || a === 'person') return palette.serie;
@@ -743,18 +751,28 @@ body.netz-vollbild-offen { overflow: hidden; }
       const stufe = feld('stufe'), inhalt = text ? '· ' + text : '';
       if (stufe.textContent !== inhalt) stufe.textContent = inhalt;
     }
+    function pfadFarbe(i) {
+      // Gemeinsame Knoten gehören zu mehreren Paaren.
+      return palette.wege[zustand.verbindung.farben.get(i)] ?? palette.schrift;
+    }
     function pfadZeichnen(kontext, punkte, linienbreite) {
-      kontext.strokeStyle = palette.serie;
       kontext.lineWidth = linienbreite;
       kontext.lineCap = 'round';
-      for (const gestrichelt of [false, true]) {
-        kontext.beginPath();
-        for (const [a, b] of zustand.verbindung.kanten) {
-          if ((aus(a) || aus(b)) !== gestrichelt) continue;
-          kontext.moveTo(...punkte.get(a)); kontext.lineTo(...punkte.get(b));
-        }
-        kontext.setLineDash(gestrichelt ? [5, 4] : []);
-        kontext.stroke();
+      for (const {a, b, paare} of zustand.verbindung.kanten) {
+        const [x, y] = punkte.get(a), [u, v] = punkte.get(b);
+        const laenge = Math.hypot(u - x, v - y);
+        if (!laenge) continue;
+        kontext.setLineDash(aus(a) || aus(b) ? [5, 4] : []);
+        // Auch gegenläufige Wege auf derselben Kante nebeneinander zeichnen.
+        paare.forEach((paar, nr) => {
+          const versatz = (nr - (paare.length - 1) / 2) * 4 / laenge;
+          const dx = (y - v) * versatz, dy = (u - x) * versatz;
+          kontext.beginPath();
+          kontext.strokeStyle = palette.wege[paar];
+          kontext.moveTo(x + dx, y + dy);
+          kontext.lineTo(u + dx, v + dy);
+          kontext.stroke();
+        });
       }
       kontext.setLineDash([]);
     }
@@ -806,8 +824,8 @@ body.netz-vollbild-offen { overflow: hidden; }
         pfadZeichnen(ctx, punkte, 3.2);
         pulsCtx.clearRect(0, 0, breite, hoehe);
         pfadZeichnen(pulsCtx, punkte, 12);
-        pulsCtx.fillStyle = palette.serie;
         for (const i of verbindung.knoten) {
+          pulsCtx.fillStyle = pfadFarbe(i);
           const [x, y] = punkte.get(i);
           pulsCtx.beginPath(); pulsCtx.arc(x, y, verbindung.enden.has(i) ? 16 : 10, 0, Math.PI * 2); pulsCtx.fill();
         }
@@ -1274,12 +1292,18 @@ body.netz-vollbild-offen { overflow: hidden; }
     }
 
     const pfadAus = feld('pfad-aus');
+    const wegfarben = feld('wegfarben');
+    function wegKennzeichnen(el, paar) {
+      el.classList.add('n-weg');
+      el.style.setProperty('--wegfarbe', 'var(--weg-' + (paar + 1) + ')');
+    }
     const bildBeschreibung = canvas.getAttribute('aria-label');
     function hervorhebungBeenden() {
       if (!zustand.verbindung) return false;
       zustand.verbindung = null;
       puls.hidden = true;
       pfadAus.hidden = true;
+      wegfarben.hidden = true;
       feld('diagramm').hidden = true;
       canvas.setAttribute('aria-label', bildBeschreibung);
       zoomStoppen();
@@ -1289,22 +1313,34 @@ body.netz-vollbild-offen { overflow: hidden; }
       if (hervorhebungBeenden()) einpassen();
       feld('einpassen').focus();
     });
-    function verbindungZeichnen(wege) {
+    function verbindungZeichnen(wege, drei) {
       // Bei höchstens drei Personen teilen sich alle gefundenen Wege eine Gruppe.
       gehe({art: 'gruppe', gruppe: gruppeVon(wege[0].von)});
-      const enden = new Set(), punkte = new Set(), linien = new Map();
-      for (const {von, bis, weg} of wege) {
+      const enden = new Set(), farben = new Map(), linien = new Map();
+      wegfarben.replaceChildren();
+      wegfarben.hidden = !drei;
+      for (const {von, bis, weg, paar, label} of wege) {
+        if (drei) {
+          const eintrag = document.createElement('span');
+          eintrag.textContent = label;
+          eintrag.title = nameMitId(von) + ' ↔ ' + nameMitId(bis);
+          wegKennzeichnen(eintrag, paar);
+          wegfarben.append(eintrag);
+        }
         enden.add(von);
         enden.add(bis);
-        punkte.add(von);
+        const markieren = i => farben.set(i, farben.has(i) && farben.get(i) !== paar ? -1 : paar);
+        markieren(von);
         let a = von;
         for (const b of weg.flatMap(s => [...s.zwischen, s.bis])) {
-          punkte.add(b);
-          linien.set(Math.min(a, b) + '-' + Math.max(a, b), [a, b]);
+          markieren(b);
+          const key = Math.min(a, b) + '-' + Math.max(a, b);
+          if (!linien.has(key)) linien.set(key, {a, b, paare: []});
+          linien.get(key).paare.push(paar);
           a = b;
         }
       }
-      zustand.verbindung = {knoten: punkte, kanten: [...linien.values()], enden};
+      zustand.verbindung = {knoten: new Set(farben.keys()), farben, kanten: [...linien.values()], enden};
       puls.hidden = false;
       pfadAus.hidden = false;
       canvas.setAttribute('aria-label', 'Verbindungen im Netz zwischen ' + [...enden].map(i => knoten[i][1]).join(', '));
@@ -1391,7 +1427,9 @@ body.netz-vollbild-offen { overflow: hidden; }
       beziehungen ??= beziehungenAufbauen();
       const drei = ids.length === 3;
       const wege = [];
-      for (const [a, b] of drei ? [[0, 1], [0, 2], [1, 2]] : [[0, 1]]) {
+      const paarkombinationen = drei ? [[0, 1], [0, 2], [1, 2]] : [[0, 1]];
+      for (const [paar, [a, b]] of paarkombinationen.entries()) {
+        const label = 'Person ' + (a + 1) + ' ↔ ' + (b + 1);
         const von = ids[a], bis = ids[b];
         const block = document.createElement('div');
         paare.append(block);
@@ -1399,19 +1437,22 @@ body.netz-vollbild-offen { overflow: hidden; }
         if (drei) {
           block.className = 'n-paar';
           const titel = document.createElement('strong');
-          titel.textContent = nameMitId(von) + ' ↔ ' + nameMitId(bis);
+          titel.textContent = label + ' · ' + nameMitId(von) + ' ↔ ' + nameMitId(bis);
           status = document.createElement('p');
           block.append(titel, status);
         }
         const ergebnis = paarAnzeigen(von, bis, suchart.value, block, status, drei);
-        if (ergebnis) wege.push(ergebnis);
+        if (ergebnis) {
+          if (drei) wegKennzeichnen(block.querySelector('strong'), paar);
+          wege.push({...ergebnis, paar, label});
+        }
       }
       if (drei) {
         verbindungStatus.textContent = wege.length + ' von 3 Paaren verbunden.';
         verbindungStatus.scrollIntoView({block: 'nearest'});
       }
       if (!wege.length) return;
-      verbindungZeichnen(wege);
+      verbindungZeichnen(wege, drei);
       if (drei) return;
       feld('diagramm').hidden = false;
       if (ansicht.classList.contains('n-vollansicht')) werkzeug(null);
