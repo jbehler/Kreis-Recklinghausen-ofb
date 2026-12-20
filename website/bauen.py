@@ -898,7 +898,7 @@ def familiennetz(ziel, namen, netznamen):
             jahr = re.match(r"\d{4}", f["Heirat"])
             daten["heiraten"][f["FID"]] = jahr[0] if jahr else "?"
     daten["lebensdaten"] = netz_lebensdaten()
-    daten["lebensjahre"] = personenbelege(ziel, daten["lebensdaten"])
+    daten["lebensjahre"], daten["quellenanzahl"] = personenbelege(ziel, daten["lebensdaten"])
     daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
                            if p["Geschlecht"] in ("m", "w")}
     (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -978,6 +978,7 @@ def personenbelege(ziel, lebensdaten):
                                bilder=zeile["Bilder"], link=zeile["Link"]))
     pakete = defaultdict(dict)
     zeitraeume = {}
+    quellenanzahl = {}
     for pid, p in personen.items():
         eigene = [p["Taufe_ID"], *re.findall(r"\(([^)]+)\)", p["Heiraten"]), *p["Tod_ID"].split(", ")]
         eigene.extend(eigene_taufen[pid])
@@ -1002,6 +1003,7 @@ def personenbelege(ziel, lebensdaten):
             weitere.pop(i, None)
         refs = {i for t in texte[pid] for i in re.findall(r"\(([^()]+)\)", t) if i in quellen}
         ids = sorted(set(eigene) | weitere.keys() | refs)
+        quellenanzahl[pid] = len(ids) + len({a["signatur"] for a in akten.get(pid, [])})
         pakete[pid[:-2]][pid] = dict(eigene=eigene, weitere=weitere, texte=texte[pid],
                                        quellen={i: quellen[i] for i in ids})
         if pid in akten:
@@ -1013,7 +1015,7 @@ def personenbelege(ziel, lebensdaten):
     for gruppe, paket in pakete.items():
         (ordner / (gruppe + ".json")).write_text(
             json.dumps(paket, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    return zeitraeume
+    return zeitraeume, quellenanzahl
 
 
 def netz_lebensdaten():
