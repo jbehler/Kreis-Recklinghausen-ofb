@@ -44,8 +44,9 @@
       if (eintraege[0].pid) {
         const aktionen = element('div', '', 'wortaktionen');
         const ziel = '#Horneburg/netz/' + encodeURIComponent(id);
-        for (const [text, pfad] of [['Nachfahren', '/nachfahren'], ['Vorfahren', '/vorfahren'], ['Familiennetz', '']]) {
+        for (const [text, pfad] of [['Nachfahren', '/nachfahren'], ['Vorfahren', '/vorfahren'], ['Familiennetz', '/merken']]) {
           const link = element('a', text);
+          if (pfad === '/merken') link.title = 'Im Familiennetz anzeigen und merken';
           link.href = ziel + pfad;
           aktionen.append(link);
         }
