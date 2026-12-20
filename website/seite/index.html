@@ -218,7 +218,8 @@ window.ofbZeige = () => {
 .ofb-netz .n-puls { position: absolute; inset: 1px; width: calc(100% - 2px); height: calc(100% - 2px); pointer-events: none; animation: netz-puls 1.8s ease-in-out infinite alternate; }
 @keyframes netz-puls { from { opacity: .06; } to { opacity: .30; } }
 @media (prefers-reduced-motion: reduce) { .ofb-netz .n-puls { display: none; } }
-.ofb-netz .n-vollbild { position: absolute; inset: .5rem .5rem auto auto; z-index: 3; font-size: 1.15rem; line-height: 1; min-width: 36px; min-height: 36px; text-align: center; padding: 4px; }
+.ofb-netz .n-bildknopfe { position: absolute; inset: .5rem .5rem auto auto; z-index: 3; display: flex; gap: 6px; }
+.ofb-netz .n-bildknopfe button { min-width: 40px; min-height: 40px; line-height: 1; text-align: center; }
 .ofb-netz .n-vollansicht {
   position: fixed; inset: 0; z-index: 10000; width: 100%; height: 100vh; height: 100dvh;
   padding: max(.5rem, env(safe-area-inset-top)) max(.5rem, env(safe-area-inset-right))
@@ -373,7 +374,10 @@ body.netz-vollbild-offen { overflow: hidden; }
         </div>
         <div class="n-inhalt" data-n="belegliste" aria-live="polite" tabindex="0"></div>
       </aside>
-      <button class="n-btn n-vollbild" type="button" data-n="vollbild" aria-label="Vollbild öffnen" title="Vollbild öffnen">⛶</button>
+      <div class="n-bildknopfe">
+        <button class="n-btn" type="button" data-n="bild-zurueck" aria-label="Zurück im Familiennetz" title="Zurück im Familiennetz">←<span> Zurück</span></button>
+        <button class="n-btn n-vollbild" type="button" data-n="vollbild" aria-label="Vollbild öffnen" title="Vollbild öffnen">⛶</button>
+      </div>
     </div>
     <div class="n-row" data-n="zoomleiste">
       <button class="n-btn" type="button" data-zoom="1.5" aria-label="Vergrößern">+</button>
@@ -914,6 +918,11 @@ body.netz-vollbild-offen { overflow: hidden; }
       if (v.art === 'person') p.push({text: knoten[v.person][1], ziel: null});
       return p;
     }
+    const zurueckKnoepfe = [feld('zurueck'), feld('bild-zurueck')];
+    function zurueckAktualisieren() {
+      const amAnfang = zustand.ansicht.art === 'gesamt' && !zustand.ansicht.name && !eigeneSchritte;
+      for (const knopf of zurueckKnoepfe) knopf.disabled = amAnfang;
+    }
     function zeigePfad() {
       const ol = feld('pfad');
       ol.replaceChildren();
@@ -927,7 +936,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         } else { li.textContent = s.text; if (nr === p.length - 1) li.setAttribute('aria-current', 'page'); }
         ol.append(li);
       });
-      feld('zurueck').disabled = zustand.ansicht.art === 'gesamt' && !zustand.ansicht.name && !eigeneSchritte;
+      zurueckAktualisieren();
     }
     function oben(v) {
       const p = pfadVon(v).filter((s) => s.ziel);
@@ -944,6 +953,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         if (push) {
           history.pushState({netz: true, seite}, '', neu);
           eigeneSchritte++;
+          zurueckAktualisieren();
         } else history.replaceState({...history.state, seite}, '', neu);
       } catch (e) {}
     }
@@ -1033,10 +1043,11 @@ body.netz-vollbild-offen { overflow: hidden; }
       if (w) werkzeug(null);
       if (w) gehe(w === 'gesamt' ? {art: 'gesamt'} : {art: 'gruppe', gruppe: w});
     });
-    feld('zurueck').addEventListener('click', () => {
+    function imNetzZurueck() {
       if (eigeneSchritte > 0 && history.state?.netz) history.back();
       else gehe(oben(zustand.ansicht), false);
-    });
+    }
+    for (const knopf of zurueckKnoepfe) knopf.addEventListener('click', imNetzZurueck);
     const ausAdresse = () => ausText(decodeURIComponent(location.hash.slice(1)).split('/netz/')[1]);
     const beiZurueck = () => {
       if (!location.hash.includes('/netz/') && !['', '#Horneburg', '#Horneburg/netz'].includes(location.hash)) return;

@@ -43,6 +43,10 @@ Zum Zoomen dienen Plus und Minus, zwei Finger oder Strg/⌘ mit Mausrad.
 Im Vollbild genügt das Mausrad. „Einpassen“ zeigt wieder das ganze Bild.
 Bei fokussierter Wortwolke bewegen die Pfeiltasten den Ausschnitt, 0 passt ihn ein.
 
+**Navigation im Familiennetz** – „Zurück“ neben dem Vollbildschalter und „Zurück“ am
+Navigationspfad verwenden denselben Verlauf. Ohne vorherigen Schritt im Netz geht
+es zur übergeordneten Gruppe. Das Vollbild bleibt dabei geöffnet.
+
 **Zeitstrahl und Stammbäume** – Das Familiennetz erhält für jede Person mit datierten eigenen
 Ereignissen den Zeitraum `lebensjahre[PID] = [erstes Jahr, letztes Jahr]`. Beide Grenzen zählen.
 Bei widersprüchlichen Sterbejahren entfällt der Tod als Grenze. Begräbnisse und Erwähnungen als
