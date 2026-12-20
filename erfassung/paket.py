@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 from auftrag import auftrag
-from bestand import fertig, letzter, sichern, tabelle
+from bestand import bereich, fertig, letzter, sichern, tabelle
 from bilder import ausschnitte, original
 from kurz import folge, grenzen, lesen
 
@@ -82,7 +82,10 @@ def main():
         paket = [args.bild]
     else:
         getan = fertig(ordner / "fortschritt.txt", sig)
-        offen = auswahl(index, getan, anzahl)
+        teil = bereich(ordner, sig)
+        if teil:
+            print(f"{buch} Teilerfassung Bilder {teil[0]}–{teil[1]}" + (f" ({teil[2]})" if teil[2] else ""))
+        offen = auswahl({i: r for i, r in index.items() if not teil or teil[0] <= i <= teil[1]}, getan, anzahl)
         if args.speichern and (not offen or args.bild != offen[0]):
             parser.error("Nur das erste offene Bild darf übernommen werden")
         paket = [args.bild] if args.bild else offen

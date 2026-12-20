@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 from PIL import Image
 
-from bestand import fertig, letzter, sichern, tabelle
+from bestand import bereich, fertig, letzter, sichern, tabelle
 from bilder import ausschnitte
 from kurz import folge, langzeile, lesen, schema
 from paket import auswahl, ROOT
@@ -59,6 +59,14 @@ class Kurztest(unittest.TestCase):
 
     def test_pakete(self):
         self.assertEqual(auswahl([1, 2, 4, 5, 6, 8], {1, 4}, 3), [2, 5, 6])
+
+    def test_teilerfassung(self):
+        with tempfile.TemporaryDirectory() as d:
+            ordner = Path(d)
+            self.assertIsNone(bereich(ordner, "KB016"))
+            (ordner / "teilerfassung.csv").write_text("Signatur;von;bis;Grund\nKB016;105;120;Test\n", encoding="utf-8")
+            self.assertEqual(bereich(ordner, "KB016"), (105, 120, "Test"))
+            self.assertIsNone(bereich(ordner, "KB014"))
 
     def test_formate(self):
         self.assertEqual([len(schema(a)) for a in ["taufen", "sterbefaelle", "heiraten"]], [16, 16, 18])

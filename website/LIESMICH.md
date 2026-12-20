@@ -20,11 +20,70 @@ website/
 ```
 `website/_site/` wird **nicht** eingecheckt. Bei jedem Push auf `main` baut GitHub Actions (`.github/workflows/website.yml`) die Seite neu und veröffentlicht sie mit GitHub Pages.
 
+**Quellen im Zeitverlauf** (Übersicht, unter „Ereignisse im Zeitverlauf“) – `ds_quellen_zeit()` in `bauen.py` schreibt
+`daten/quellen_zeit.csv`: nur erfasste Bücher und Bücher in Arbeit (Wunsch Jörg 12/2026), gegliedert nach
+Kategorie → Band → Teil. Mischbücher (`KB001_1`, `KB001_2` …) bilden einen Band `KB001`. Dazu kommen die auswärtigen
+Kirchenbücher aus `horneburg/auswaertige_eintraege.csv` (je Pfarrei) und die Entnazifizierungs- und NS-Akten aus `horneburg/entnazifizierung.csv`.
+Heller Balken = Laufzeit laut Matricula/Register (`Zeitraum` in `quellen_stamm.csv`), kräftiger Balken = Jahre der
+erfassten Einträge, schraffiert = in Arbeit. Kategorie „Entnazifizierungs- und NS-Akten“: Zeitraum der
+Entnazifizierung = erstes bis letztes Datum „Fragebogen/Bescheid vom …“ in den Texten, NSDAP-Mitgliederkartei (NARA)
+1927–1945 laut Jörg 12/2026; kräftiger Balken = datierte Vorgänge der einzelnen Akte.
+
 **Personenkarte im Familiennetz** – `personenbelege()` in `bauen.py` erzeugt aus Personen, Familien,
 Originaleinträgen und den Identifizierungsnotizen des zugehörigen GEDCOM-Exports kleine JSON-Dateien
 unter `daten/personen/`. Die Karte lädt beim Anklicken nur die Gruppe der jeweiligen Personen-ID.
 Eigene Einträge und weitere Familienbelege bleiben getrennt. Bei Änderungen der Verknüpfungen müssen
 Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen.
+
+**Wortwolke** – Die Positionen in `wortpositionen.json` folgen der Zeichenreihenfolge
+der PNG-Dateien. Diese Reihenfolge für die Klickflächen beibehalten, damit Namen in
+Buchstabenlücken erreichbar bleiben. Nur die Auswahlliste alphabetisch sortieren.
+Sie funktioniert auch ohne das Paket wordcloud.
+Bei einer Auswahl bleibt die Wolke über der Quellenliste sichtbar. Nur der gewählte
+Name bleibt farbig, auch wenn weitere Namen in seinen Buchstabenlücken stehen.
+Die Liste lädt nur die Datei des ausgewählten Namens unter `daten/nennungen/`.
+Sie verwendet dieselben Rollen und Schreibvarianten wie die Familiennamenauswertung.
+In Horneburg ordnen Quellen-ID und Rolle die Nennungen den Personen zu. Weitere
+Namensträger aus dem OFB stehen separat darunter. Das Familiennetz markiert die
+vereinigten Personen-IDs einmalig und unabhängig von der Merkliste.
+
+Die Quellenliste öffnet sich nach Personen gruppiert, sobald Zuordnungen vorliegen.
+Die Personen lassen sich nach erster Nennung (älteste zuerst), angezeigtem Namen
+(A–Z) oder Anzahl der Nennungen (meiste zuerst) sortieren. Bei Gleichstand gilt
+die Reihenfolge der ersten Nennung. Die Quellen je Person bleiben chronologisch.
+Bei Personen mit Horneburger Netz-ID führen „Nachfahren“, „Vorfahren“ und
+„Familiennetz“ vor der ersten Quellenzeile direkt zur ausgewählten Person.
+„Familiennetz“ setzt diese Person zugleich auf die Merkliste, sofern sie dort noch fehlt.
+Kästchen in der Wortwolke, der Personenkarte, der Verbindungsstrecke und auf den
+Kacheln des Stammbaums und des Beziehungsdiagramms ändern dieselbe Merkliste.
+Der Browser speichert lokal nur die Personen-IDs unter `ofb.horneburg.merkliste.v1`
+und übernimmt Änderungen aus anderen Tabs. Beim Entfernen der letzten Person
+entfällt der Eintrag. Ist der Browserspeicher gesperrt, gilt die Liste nur für
+die geöffnete Seite. Im PNG-Export erscheinen keine Kästchen.
+Das Verbindungssymbol vor dem × öffnet „Verbindung“ und übernimmt die gemerkte
+Person ins erste freie Feld. Bereits ausgewählte Personen werden nur fokussiert.
+Sind alle drei Felder belegt, bleiben sie unverändert. „Verbindung zeigen“ startet die Suche.
+Das × im jeweiligen Suchfeld entfernt nur diese Person aus der Verbindung.
+Die übrigen Felder und die Merkliste bleiben erhalten.
+In Horneburg zählt die PID, in Ahsen die verknüpfte eigene Taufe oder die Rolle in
+einer bestimmten Ehe aus `ofb_familien.csv`. Die Zeitspanne bezeichnet die Jahre
+der Nennungen. Einträge ohne Zuordnung stehen separat. „Chronologisch“ zeigt dieselben
+Nennungen in zeitlicher Folge und ist ohne Zuordnungen die einzige Ansicht.
+
+Die Wortwolke lässt sich bis auf 400 % vergrößern und durch Ziehen verschieben.
+Die Anordnung entsteht auf 1600 × 900 Punkten, die PNG-Datei mit 6400 × 3600 Pixeln.
+Beim Wechsel des Familiennamens im selben Ort bleiben Scrollposition, Ausschnitt
+und Vollbild erhalten. „Zur Quellenliste“ springt gezielt zu den Nennungen.
+Zum Zoomen dienen Plus und Minus, zwei Finger oder Strg/⌘ mit Mausrad.
+Ein Finger scrollt die Seite auch über der vergrößerten Wolke. Zwei Finger verschieben
+den Ausschnitt. Im Vollbild genügen ein Finger zum Verschieben und das Mausrad zum Zoomen.
+Bei fokussierter Wolke verschieben Umschalt- und Pfeiltasten den Ausschnitt.
+„Einpassen“ oder die Taste 0 zeigt wieder das ganze Bild.
+
+**Navigation im Familiennetz** – „Zurück“ neben dem Vollbildschalter und „Zurück“ am
+Navigationspfad verwenden denselben Verlauf. Ohne vorherigen Schritt im Netz geht
+es zur übergeordneten Gruppe. Der Pfeil ↑ führt unabhängig vom Verlauf eine Ebene
+im angezeigten Pfad höher. Im Gesamtnetz ist er deaktiviert. Das Vollbild bleibt dabei geöffnet.
 
 **Zeitstrahl und Stammbäume** – Das Familiennetz erhält für jede Person mit datierten eigenen
 Ereignissen den Zeitraum `lebensjahre[PID] = [erstes Jahr, letztes Jahr]`. Beide Grenzen zählen.
@@ -32,6 +91,16 @@ Bei widersprüchlichen Sterbejahren entfällt der Tod als Grenze. Begräbnisse u
 Elternteil zählen nicht als eigener Lebensbeleg. Auswärtige Taufen werden über die eigene Taufe
 im GEDCOM-Export erkannt. Die Vorfahren- und Nachfahrenansicht nutzt dieselbe Personenkarte wie
 das Netz. Ein Wechsel der Ausgangsperson im Baum verändert die Auswahl im Netz nicht.
+Oben rechts zeigt jede Stammbaumkarte die Gesamtzahl der Quellen und darunter in Klammern
+die darin enthaltenen „Weiteren Familienbelege“ aus der Personenkarte.
+Beide Werte stehen in `quellenanzahl[PID] = [gesamt, familienbelege]`.
+Eigene Einträge, weitere Familienbelege und Verweise in Zuordnungsnotizen zählen zusammen
+einmal je Quellen-ID. Archivakten zählen einmal je Signatur. WikiTree-Profillinks zählen nicht mit.
+
+**Verbindung** – Die dritte Person ist optional. Bei drei Personen wird die gewählte
+Suchart auf jedes Paar einzeln angewendet. Das Netz hebt die gefundenen Wege gemeinsam
+hervor. Blau verbindet Person 1 und 2, Grün 1 und 3, Violett 2 und 3.
+Auf gemeinsamen Strecken laufen die Farben nebeneinander. Jedes verbundene Paar hat ein eigenes Beziehungsdiagramm mit PNG-Export.
 
 ## Lokal ansehen
 ```

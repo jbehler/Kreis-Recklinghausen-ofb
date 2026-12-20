@@ -1,7 +1,9 @@
 # Anleitung: Sterbebücher Horneburg (kath. St. Maria Magdalena), Matricula
 
 Scans: horneburg/scans/<SIG>/<SIG>_<NNN>_<Label>.jpg (NNN = Bildnummer = ?pg=NNN).
-Bücher: KB001_3 (1650–1718, Mischbuch), KB002_3 (1712–1779, Latein), KB005 (1779–1832), KB014 (1778–1832, nur Kinder-Sterbefälle), KB006_3 (1833–1866, Tabelle), KB008_2 (1866–1903, Tabelle, Mischbuch), KB009_2 (1904–1933, Tabelle; gesperrte/abgedeckte Teile auslassen).
+KB014 gehört zu Aldekerk und liegt separat in `aldekerk/`. Für Horneburg ausgeschlossen.
+
+Bücher: KB001_3 (1650–1718, Mischbuch), KB002_3 (1712–1779, Latein), KB005 (1779–1832), KB006_3 (1833–1866, Tabelle), KB008_2 (1866–1903, Tabelle, Mischbuch), KB009_2 (1904–1933, Tabelle; gesperrte/abgedeckte Teile auslassen).
 
 ## Ausschnitte
     python3 horneburg/tile.py <bild.jpg> <ausgabe.jpg> x0 y0 x1 y1 1000

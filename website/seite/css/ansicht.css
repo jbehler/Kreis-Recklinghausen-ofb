@@ -86,15 +86,32 @@
 #netz .n-ctrl { gap: 10px; min-width: 0; }
 #netz .n-wahl { flex: 1 1 250px; }
 #netz [data-n=suche] { flex: 2 1 510px; }
-#netz [data-n=suche] label, #netz .n-verbindung label { flex: 1 1 220px; min-width: 0; }
+#netz .n-suchfeld, #netz .n-verbindung label { flex: 1 1 220px; min-width: 0; }
 #netz input { width: 100%; }
+#netz input[data-merkpid] {
+  width: 22px; height: 22px; min-height: 0; padding: 0; margin: 3px;
+  accent-color: var(--akzent); cursor: pointer;
+}
+#netz [data-n=personenmerkfeld] { display: flex; }
+#netz .n-kette li { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 5px; }
+#netz .n-kette .n-beziehung { grid-column: 2; }
+#netz [data-n=speicherhinweis] { display: block; margin-block: 6px; color: var(--color-fg-muted); }
+#netz .n-suchfeld { position: relative; display: grid; gap: 4px; grid-template-columns: minmax(0, 1fr); }
+#netz .n-suchfeld input:not(:placeholder-shown) { padding-right: 42px; }
+#netz .n-suchfeld input:placeholder-shown + button { display: none; }
+#netz .n-suchfeld > button {
+  position: absolute; right: 2px; bottom: 1px; width: 38px; height: 38px;
+  background: transparent; color: var(--color-fg-muted); border: 0; border-radius: 8px;
+  font: 22px/1 system-ui; cursor: pointer;
+}
+#netz .n-suchfeld > button:is(:hover, :focus-visible) { background: var(--hell); color: var(--akzent); }
 #netz .n-werkzeuge { display: flex; gap: 6px; }
 #netz .n-werkzeuge button {
   display: flex; align-items: center; justify-content: center; gap: 8px; position: relative;
   color: var(--akzent); background: var(--hell); border-color: transparent; padding: 10px 16px;
   min-height: 44px; font-size: 15px; font-weight: 600;
 }
-#netz .n-werkzeuge svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+#netz .n-werkzeuge svg, #netz .n-merkliste svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
 #netz .n-werkzeuge button:is([aria-expanded=true], [aria-pressed=true]) { background: var(--akzent); color: var(--color-panel); }
 #netz .n-zeit { font-size: 13px; color: var(--color-fg-muted); }
 #netz .n-jahr, #netz .n-zeitinfo { display: flex; align-items: center; gap: 6px; }
@@ -146,13 +163,15 @@
   #netz .n-stammbaum button { min-height: 36px; }
 }
 @media (max-height: 480px) {
-  #netz .n-vollansicht .n-belege:not([hidden]) { max-height: calc(100% - 12px); right: 56px; width: min(350px, 75%); left: auto; }
+  #netz .n-vollansicht [data-n=bild-zurueck] span { display: none; }
+  #netz .n-vollansicht [data-n=bild-zurueck] { font-size: 21px; padding: 4px; }
+  #netz .n-vollansicht .n-belege:not([hidden]) { max-height: calc(100% - 12px); right: 148px; width: min(350px, calc(100% - 154px)); left: auto; }
 }
 #netz .n-belege.gross:not([hidden]) { width: min(620px, calc(100% - 12px)); left: auto; right: 6px; max-height: calc(100% - 62px); }
 #netz .n-netzbild { background: var(--color-bg); }
 #netz .n-zoominfo { display: flex; gap: 6px; flex: 1 1 260px; }
 #netz .n-buehne { gap: 12px; }
-#netz .n-vollbild, #netz [data-zoom] { font-size: 21px; padding: 4px; min-width: 40px; text-align: center; }
+#netz .n-vollbild, #netz [data-n=ebene-hoeher], #netz [data-zoom] { font-size: 21px; padding: 4px; min-width: 40px; text-align: center; }
 #netz .n-personinfo:has([data-n=auswahl]:empty) { display: none; }
 #netz .n-legende, #netz .n-personinfo { order: 2; gap: 8px; }
 #netz .n-ansicht:not(.n-vollansicht) [data-n=legende] { display: none; }
@@ -210,7 +229,7 @@ body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { heigh
   body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { height: clamp(350px, 56dvh, 620px); }
   #netz .n-ansicht:not(.n-vollansicht) .n-zoominfo { display: none; }
   #netz .n-ctrl, #netz [data-n=zoomleiste] { gap: 6px; }
-  #netz .n-wahl, #netz [data-n=suche] label { flex-basis: 100%; }
+  #netz .n-wahl, #netz .n-suchfeld { flex-basis: 100%; }
   #netz input, #netz select { font-size: 16px; }
   #netz .n-verbindung[open] { padding: 8px; }
   #netz .n-verbindung label { flex-basis: 100%; }
@@ -226,4 +245,108 @@ body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { heigh
   .marke svg { display: none; }
   #dash-root .ofb-card { padding: 10px; }
   .diagrammkopf { flex-wrap: wrap; }
+}
+
+.wortansicht { display: flex; flex-direction: column; gap: 10px; }
+.wortansicht:is(:fullscreen, .wortvoll) {
+  position: fixed; inset: 0; z-index: 1000; background: var(--color-panel);
+  padding: 10px; box-sizing: border-box;
+}
+body:has(.wortvoll) { overflow: hidden; }
+.wortwerkzeuge { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.wortwerkzeuge button {
+  font: inherit; font-size: 15px; color: var(--color-fg); background: var(--color-bg);
+  border: 1px solid var(--color-border-line); border-radius: 8px; min-height: 40px;
+  min-width: 40px; padding: 4px 10px; cursor: pointer;
+}
+.wortwerkzeuge button:is(:first-child, :nth-child(3)) { font-size: 21px; }
+.wortwerkzeuge button:disabled { opacity: .45; cursor: default; }
+.wortwerkzeuge button:last-child { margin-left: auto; }
+.wortwerkzeuge button:enabled:hover, .wortwerkzeuge button[aria-pressed=true] { color: var(--akzent); background: var(--hell); }
+.wortwerkzeuge output { width: 5ch; text-align: center; font-size: 14px; font-variant-numeric: tabular-nums; }
+.wortfenster {
+  position: relative; aspect-ratio: 16 / 9; overflow: clip; background: white;
+  border-radius: var(--cds-radius); touch-action: pan-y; user-select: none;
+}
+.wortansicht:is(:fullscreen, .wortvoll) .wortfenster { flex: 1; min-height: 0; aspect-ratio: auto; touch-action: none; }
+.wortfenster.vergroessert { cursor: grab; }
+.wortfenster.vergroessert:active, .wortfenster.vergroessert:active a { cursor: grabbing; }
+.wortfenster .wortbild { position: absolute; inset: 0 auto auto 0; transform-origin: 0 0; }
+.wortfenster img { height: 100%; }
+@media (max-width: 440px) {
+  .wortwerkzeuge { gap: 4px; }
+  .wortwerkzeuge button { font-size: 13px; padding-inline: 5px; min-width: 35px; }
+}
+/* Die Klickflächen skalieren mit dem Wortwolkenbild. */
+.wortbild a { position: absolute; }
+.wortgewaehlt img { filter: grayscale(1); opacity: .48; }
+.wortgewaehlt canvas { display: block; width: 100%; height: 100%; pointer-events: none; filter: saturate(2.5); }
+.wortquellen { scroll-margin-top: 12px; }
+.wortansichten { display: flex; flex-wrap: wrap; gap: 4px; margin: 14px 0; }
+.wortansichten label { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin-left: auto; font-size: 14px; min-width: 0; }
+.wortansichten select { min-width: 0; max-width: 100%; }
+@media (max-width: 740px) {
+  .wortansichten label { flex-basis: 100%; margin-top: 8px; }
+  .wortansichten select { flex: 1 1 260px; }
+}
+.wortansichten button {
+  font: inherit; font-size: 15px; padding: 8px 12px; border-radius: 8px; cursor: pointer;
+  background: var(--color-bg); color: var(--color-fg); border: 1px solid var(--color-border-line);
+}
+.wortansichten button[aria-pressed=true] { color: var(--color-panel); background: var(--akzent); }
+.wortpersonen details { border-top: 1px solid var(--color-border-line); }
+.wortpersonen summary {
+  display: grid; grid-template-columns: 1em minmax(0, 1fr) minmax(0, .7fr) auto;
+  align-items: center; gap: 4px 10px; padding: 11px 8px; cursor: pointer; list-style: none;
+  overflow-wrap: anywhere; font-size: 15px;
+}
+.wortpersonen summary::-webkit-details-marker { display: none; }
+.wortpersonen summary:has([data-merkpid]) { position: relative; padding-inline-start: 36px; }
+.wortpersonen [data-merkpid] {
+  position: absolute; left: 7px; top: 11px; margin: 0; width: 21px; height: 21px;
+  accent-color: var(--akzent); cursor: pointer;
+}
+.wortpersonen summary::before { content: '›'; color: var(--akzent); font-size: 22px; line-height: 1; text-align: center; }
+.wortpersonen details[open] summary::before { transform: rotate(90deg); }
+.wortpersonen details[open] summary, .wortpersonen summary:hover { background: var(--hell); }
+.wortpersonen summary small { font-size: 14px; color: var(--color-fg-muted); }
+.wortpersonen summary span { color: var(--akzent); font-size: 14px; }
+.wortpersonen .wortliste { margin: 0 8px 12px; }
+.wortaktionen { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; }
+.wortaktionen a {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 40px;
+  padding: 4px 12px; border: 1px solid var(--color-border-line); border-radius: 8px;
+  font-weight: 600; text-decoration: none; background: var(--color-bg);
+}
+.wortaktionen a:is(:hover, :focus-visible) { background: var(--hell); border-color: var(--akzent); }
+@media (max-width: 480px) {
+  .wortaktionen { padding-inline: 0; gap: 4px; }
+  .wortaktionen a { flex: 1 1 auto; padding-inline: 4px; font-size: 13px; }
+}
+@media (max-width: 740px) {
+  .wortpersonen summary { grid-template-columns: 1em minmax(0, 1fr) auto; gap: 2px 6px; padding-inline: 2px; }
+  .wortpersonen summary small { grid-area: 2 / 2 / 3 / 4; }
+  .wortpersonen summary span { grid-area: 1 / 3; }
+}
+.wortbild a:is(:hover, :focus-visible) { outline: 2px solid #11695c; background: #11695c22; }
+.wortgewaehlt a:is(:hover, :focus-visible) { outline-color: #555; background: transparent; }
+.wortkopf, #netz [data-n=namensfilter] { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.wortkopf { margin: 12px 0; }
+.wortaktion, #netz [data-n=namensfilter] strong { flex: 1 1 240px; margin: 0; }
+/* Hinweis und Quellenbutton teilen sich den Platz, damit die Wolke beim Wechsel stehen bleibt. */
+.wortaktion { display: grid; align-items: center; justify-items: start; }
+.wortaktion > * { grid-area: 1 / 1; }
+.wortkopf button { background: var(--akzent); color: var(--color-panel); font: inherit; border: 0; border-radius: 8px; padding: 10px 14px; cursor: pointer; }
+.wortkopf select { max-width: 100%; }
+.ofb-wolke a { color: var(--akzent); }
+.wortliste { list-style: none; padding: 0; }
+.wortliste li { display: grid; grid-template-columns: 1fr 2.4fr 1.5fr 2fr; gap: 6px 12px; padding: 10px 0; border-top: 1px solid var(--color-border-line); font-size: 15px; overflow-wrap: anywhere; }
+.wortliste small { display: block; color: var(--color-fg-muted); }
+.wortweitere { columns: 270px; padding-left: 20px; }
+.wortweitere li { break-inside: avoid; margin-bottom: 5px; }
+#netz [data-n=namensfilter] { padding: 8px 12px; background: var(--hell); border-radius: 10px; }
+#netz [data-n=namensfilter] strong { color: var(--netz-merkfarbe); }
+@media (max-width: 740px) {
+  .wortliste li { grid-template-columns: 1fr 1.5fr; font-size: 14px; }
+  .wortliste li > :nth-child(2) { font-weight: 600; }
 }

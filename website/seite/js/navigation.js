@@ -4,7 +4,7 @@
   const themen = document.querySelector('#themen');
   const seiten = {
     namen: [
-      ['familien', 'Familiennamen'], ['vornamen', 'Vornamen'], ['wolke', 'Wortwolke']
+      ['wolke', 'Wortwolke'], ['familien', 'Familiennamen'], ['vornamen', 'Vornamen']
     ],
     auswertungen: [
       ['monate', 'Jahreslauf'], ['heiratsalter', 'Heiratsalter'], ['erstes-kind', 'Erstes Kind'],
@@ -15,7 +15,7 @@
   const links = document.querySelectorAll('[data-seite]');
   const abschnitte = document.querySelectorAll('.ofb > section, #methode');
   for (const abschnitt of abschnitte) {
-    if (['netz', 'jahre', 'stand', 'methode'].includes(abschnitt.id)) continue;
+    if (['netz', 'jahre', 'quellzeit', 'stand', 'methode'].includes(abschnitt.id)) continue;
     const hinweise = abschnitt.querySelectorAll(':scope > p.ofb-note');
     if (!hinweise.length) continue;
     const details = document.createElement('details');
@@ -62,7 +62,7 @@
     const sichtbar = aktiv ? [aktiv[0]]
       : seite === 'quellen' ? ['stand', 'methode']
       : seite === 'netz' ? ['netz']
-      : ['jahre', mitNetz ? 'netz' : 'monate'];
+      : ['jahre', 'quellzeit', mitNetz ? 'netz' : 'monate'];
     for (const abschnitt of abschnitte) {
       abschnitt.hidden = !sichtbar.includes(abschnitt.id);
       if (!abschnitt.hidden) {
@@ -78,9 +78,16 @@
     anzeigen();
     window.scrollTo(0, 0);
   });
-  window.addEventListener('hashchange', () => {
+  window.addEventListener('hashchange', ev => {
+    // „Namen“ öffnet standardmäßig die Wortwolke, auch ohne eigenes Thema im Link.
+    const wolkenort = url => new URL(url).hash.match(/^#([^/]+)\/namen(?:\/wolke(?:\/.*)?)?$/)?.[1];
+    const ort = wolkenort(ev.newURL);
+    if (ort && ort === wolkenort(ev.oldURL)) {
+      dash.draw('wolke');
+      return;
+    }
     anzeigen();
-    if (!location.hash.includes('/netz/')) window.scrollTo(0, 0);
+    if (!location.hash.includes('/netz/') || ev.oldURL.includes('/namen/')) window.scrollTo(0, 0);
   });
   anzeigen();
 })();
