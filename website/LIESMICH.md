@@ -63,6 +63,8 @@ die geöffnete Seite. Im PNG-Export erscheinen keine Kästchen.
 Das Verbindungssymbol vor dem × öffnet „Verbindung“ und übernimmt die gemerkte
 Person ins erste freie Feld. Bereits ausgewählte Personen werden nur fokussiert.
 Sind alle drei Felder belegt, bleiben sie unverändert. „Verbindung zeigen“ startet die Suche.
+Das × im jeweiligen Suchfeld entfernt nur diese Person aus der Verbindung.
+Die übrigen Felder und die Merkliste bleiben erhalten.
 In Horneburg zählt die PID, in Ahsen die verknüpfte eigene Taufe oder die Rolle in
 einer bestimmten Ehe aus `ofb_familien.csv`. Die Zeitspanne bezeichnet die Jahre
 der Nennungen. Einträge ohne Zuordnung stehen separat. „Chronologisch“ zeigt dieselben

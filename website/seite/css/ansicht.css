@@ -99,12 +99,12 @@
 #netz .n-suchfeld { position: relative; display: grid; gap: 4px; grid-template-columns: minmax(0, 1fr); }
 #netz .n-suchfeld input:not(:placeholder-shown) { padding-right: 42px; }
 #netz .n-suchfeld input:placeholder-shown + button { display: none; }
-#netz [data-n=suche-leeren] {
+#netz .n-suchfeld > button {
   position: absolute; right: 2px; bottom: 1px; width: 38px; height: 38px;
   background: transparent; color: var(--color-fg-muted); border: 0; border-radius: 8px;
   font: 22px/1 system-ui; cursor: pointer;
 }
-#netz [data-n=suche-leeren]:is(:hover, :focus-visible) { background: var(--hell); color: var(--akzent); }
+#netz .n-suchfeld > button:is(:hover, :focus-visible) { background: var(--hell); color: var(--akzent); }
 #netz .n-werkzeuge { display: flex; gap: 6px; }
 #netz .n-werkzeuge button {
   display: flex; align-items: center; justify-content: center; gap: 8px; position: relative;
