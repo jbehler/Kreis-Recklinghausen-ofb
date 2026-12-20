@@ -8,12 +8,71 @@
   };
   const version = '?v=' + document.documentElement.dataset.version;
 
+  function quellenansichten(el, belege, personen, chronik) {
+    // Die Reihenfolge folgt der jeweils ersten Nennung. Namen sind keine Schlüssel.
+    const gruppen = new Map();
+    for (const b of belege) {
+      const id = b.pid || b.bezug || '';
+      if (!gruppen.has(id)) gruppen.set(id, []);
+      gruppen.get(id).push(b);
+    }
+    if (![...gruppen.keys()].some(Boolean)) {
+      el.append(chronik);
+      return;
+    }
+
+    const schalter = element('div', '', 'wortansichten');
+    schalter.setAttribute('role', 'group');
+    schalter.setAttribute('aria-label', 'Quellen anzeigen');
+    const gruppiert = element('div', '', 'wortpersonen');
+    const listen = new Map();
+    function gruppe(id, eintraege) {
+      const details = element('details');
+      const kopf = element('summary');
+      const titel = id ? personen[id] || eintraege[0].name : 'Ohne eindeutige Zuordnung';
+      const jahre = eintraege.map(b => b.datum.slice(0, 4)).filter(j => /^\d{4}$/.test(j));
+      const zeitraum = jahre.length && jahre[0] !== jahre.at(-1) ? jahre[0] + '–' + jahre.at(-1) : jahre[0];
+      const anzahl = eintraege.length;
+      kopf.append(element('strong', titel), element('small', [id, zeitraum].filter(Boolean).join(' · ')),
+        element('span', anzahl + (anzahl === 1 ? ' Nennung' : ' Nennungen')));
+      const liste = element('ol', '', 'wortliste');
+      listen.set(id, liste);
+      details.append(kopf, liste);
+      gruppiert.append(details);
+    }
+    for (const [id, eintraege] of gruppen) if (id) gruppe(id, eintraege);
+    if (gruppen.has('')) gruppe('', gruppen.get(''));
+
+    // Dieselben Quellenzeilen in beiden Ansichten verwenden, offene Personen merken.
+    const zeilen = [...chronik.children];
+    function zeigen(nachPerson) {
+      gruppiert.hidden = !nachPerson;
+      chronik.hidden = nachPerson;
+      person.setAttribute('aria-pressed', String(nachPerson));
+      zeit.setAttribute('aria-pressed', String(!nachPerson));
+      zeilen.forEach((zeile, i) => {
+        const b = belege[i];
+        const ziel = nachPerson ? listen.get(b.pid || b.bezug || '') : chronik;
+        ziel.append(zeile);
+      });
+    }
+    const person = element('button', 'Nach Personen');
+    const zeit = element('button', 'Chronologisch');
+    person.type = zeit.type = 'button';
+    person.onclick = () => zeigen(true);
+    zeit.onclick = () => zeigen(false);
+    schalter.append(person, zeit);
+    el.append(schalter, gruppiert, chronik);
+    zeigen(true);
+  }
+
   function liste(el, ort, name, daten) {
     const {belege, weitere} = daten;
-    const ids = new Set([...belege.map(b => b.pid).filter(Boolean), ...Object.keys(weitere)]);
+    const zugeordnet = Object.keys(daten.personen).length;
+    const zusaetzlich = Object.keys(weitere).length;
     const kopf = element('div', '', 'wortkopf');
     kopf.append(element('h3', name + ' · ' + belege.length + (belege.length === 1 ? ' Nennung' : ' Nennungen')));
-    if (ids.size) {
+    if (zugeordnet + zusaetzlich) {
       const netz = element('button', 'Im Familiennetz anzeigen');
       netz.onclick = () => {
         location.hash = 'Horneburg/netz/name/' + encodeURIComponent(name);
@@ -26,7 +85,9 @@
     kopf.append(zurueck);
     el.replaceChildren(kopf);
     if (ort === 'Horneburg') {
-      el.append(element('p', ids.size + ' verschiedene Personen in der Liste. Mehrfache Nennungen derselben Person haben dieselbe ID. Im Netz wird jede Person einmal markiert.'));
+      const hinweis = zugeordnet + (zugeordnet === 1 ? ' Person mit Nennungen' : ' Personen mit Nennungen') +
+        (zusaetzlich ? ' · ' + zusaetzlich + (zusaetzlich === 1 ? ' weitere Person' : ' weitere Personen') + ' im Ortsfamilienbuch' : '');
+      el.append(element('p', hinweis + '. Im Netz wird jede Person einmal markiert.'));
     }
     const zeilen = element('ol', '', 'wortliste');
     for (const b of belege) {
@@ -47,9 +108,9 @@
       li.append(element('span', datum || 'Ohne Datum'), person, element('span', rolle), quelle);
       zeilen.append(li);
     }
-    el.append(zeilen);
+    quellenansichten(el, belege, daten.personen, zeilen);
     if (belege.some(b => b.band)) el.append(element('small', 'Digitalisate des Landesarchivs NRW, Abt. Ostwestfalen-Lippe · CC BY-SA 4.0'));
-    if (Object.keys(weitere).length) {
+    if (zusaetzlich) {
       el.append(element('h3', 'Weitere Personen im Ortsfamilienbuch'),
         element('p', 'Diese Personen tragen den Namen im OFB, fehlen aber unter diesem Namen in den oben gezählten Quellenstellen. Sie sind im Netz mit markiert.'));
       const ul = element('ul', '', 'wortweitere');

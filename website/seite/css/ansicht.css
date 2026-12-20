@@ -263,6 +263,30 @@ body:has(.wortvoll) { overflow: hidden; }
 .wortgewaehlt img { filter: grayscale(1); opacity: .48; }
 .wortgewaehlt canvas { display: block; width: 100%; height: 100%; pointer-events: none; filter: saturate(2.5); }
 .wortquellen { scroll-margin-top: 12px; }
+.wortansichten { display: flex; flex-wrap: wrap; gap: 4px; margin: 14px 0; }
+.wortansichten button {
+  font: inherit; font-size: 15px; padding: 8px 12px; border-radius: 8px; cursor: pointer;
+  background: var(--color-bg); color: var(--color-fg); border: 1px solid var(--color-border-line);
+}
+.wortansichten button[aria-pressed=true] { color: var(--color-panel); background: var(--akzent); }
+.wortpersonen details { border-top: 1px solid var(--color-border-line); }
+.wortpersonen summary {
+  display: grid; grid-template-columns: 1em minmax(0, 1fr) minmax(0, .7fr) auto;
+  align-items: center; gap: 4px 10px; padding: 11px 8px; cursor: pointer; list-style: none;
+  overflow-wrap: anywhere; font-size: 15px;
+}
+.wortpersonen summary::-webkit-details-marker { display: none; }
+.wortpersonen summary::before { content: '›'; color: var(--akzent); font-size: 22px; line-height: 1; text-align: center; }
+.wortpersonen details[open] summary::before { transform: rotate(90deg); }
+.wortpersonen details[open] summary, .wortpersonen summary:hover { background: var(--hell); }
+.wortpersonen summary small { font-size: 14px; color: var(--color-fg-muted); }
+.wortpersonen summary span { color: var(--akzent); font-size: 14px; }
+.wortpersonen .wortliste { margin: 0 8px 12px; }
+@media (max-width: 740px) {
+  .wortpersonen summary { grid-template-columns: 1em minmax(0, 1fr) auto; gap: 2px 6px; padding-inline: 2px; }
+  .wortpersonen summary small { grid-area: 2 / 2 / 3 / 4; }
+  .wortpersonen summary span { grid-area: 1 / 3; }
+}
 .wortbild a:is(:hover, :focus-visible) { outline: 2px solid #11695c; background: #11695c22; }
 .wortgewaehlt a:is(:hover, :focus-visible) { outline-color: #555; background: transparent; }
 .wortkopf, #netz [data-n=namensfilter] { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }

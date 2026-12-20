@@ -38,6 +38,12 @@ In Horneburg ordnen Quellen-ID und Rolle die Nennungen den Personen zu. Weitere
 Namensträger aus dem OFB stehen separat darunter. Das Familiennetz markiert die
 vereinigten Personen-IDs einmalig und unabhängig von der Merkliste.
 
+Die Quellenliste öffnet sich nach Personen gruppiert, sobald Zuordnungen vorliegen.
+In Horneburg zählt die PID, in Ahsen die verknüpfte eigene Taufe oder die Rolle in
+einer bestimmten Ehe aus `ofb_familien.csv`. Die Zeitspanne bezeichnet die Jahre
+der Nennungen. Einträge ohne Zuordnung stehen separat. „Chronologisch“ zeigt dieselben
+Nennungen in zeitlicher Folge und ist ohne Zuordnungen die einzige Ansicht.
+
 Die Wortwolke lässt sich bis auf 400 % vergrößern und durch Ziehen verschieben.
 Zum Zoomen dienen Plus und Minus, zwei Finger oder Strg/⌘ mit Mausrad.
 Ein Finger scrollt die Seite auch über der vergrößerten Wolke. Zwei Finger verschieben
