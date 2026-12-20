@@ -157,7 +157,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB006_3-043-05;H:HOR_KB006_2-007-08:F;50;"Ehefrau von Joseph Buse; Geburtsname abweichend (Falweiher? / Scheimann genannt Jochem)"
 ;Tod->Person;HOR_KB008_2-006-03;H:HOR_KB006_2-007-08:B;50;"Ehemann von Gertrud Scheimann genannt Jochem; Geburtsname abweichend (Falwecher / Scheimann genannt Jochem)"
 ;Tod->Person;HOR_KB008_2-006-03;T:HOR_KB003-012-10:K;45;Taufe 1787, Geburtsjahr lt. Alter ≈1786
-;Tod->Person;HOR_KB008_2-034-03;T:HOR_KB006_1-008-01:M;50;"Ehefrau von Theodor Behler; Geburtsname abweichend (Schneider / Hubbert)"
 ;Tod->Person;STA_S_1926-119;T:HOR_KB006_1-043-16:K;45;Taufe 1859, Geburtsjahr lt. Alter ≈1859
 ;Tod->Person;STA_S_1931-037;T:HOR_KB007-046-02:K;45;Taufe 1887, Geburtsjahr lt. Alter ≈1888
 ;Tod->Person;STA_S_1933-089;T:HOR_KB006_1-044-06:K;45;"Taufe 1860, Geburtsjahr lt. Alter ≈1860; andere Kandidaten haben bereits einen Sterbeeintrag"
