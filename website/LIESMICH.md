@@ -53,7 +53,8 @@ Bei fokussierter Wolke verschieben Umschalt- und Pfeiltasten den Ausschnitt.
 
 **Navigation im Familiennetz** – „Zurück“ neben dem Vollbildschalter und „Zurück“ am
 Navigationspfad verwenden denselben Verlauf. Ohne vorherigen Schritt im Netz geht
-es zur übergeordneten Gruppe. Das Vollbild bleibt dabei geöffnet.
+es zur übergeordneten Gruppe. Der Pfeil ↑ führt unabhängig vom Verlauf eine Ebene
+im angezeigten Pfad höher. Im Gesamtnetz ist er deaktiviert. Das Vollbild bleibt dabei geöffnet.
 
 **Zeitstrahl und Stammbäume** – Das Familiennetz erhält für jede Person mit datierten eigenen
 Ereignissen den Zeitraum `lebensjahre[PID] = [erstes Jahr, letztes Jahr]`. Beide Grenzen zählen.

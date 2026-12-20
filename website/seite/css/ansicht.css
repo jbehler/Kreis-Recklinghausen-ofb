@@ -157,13 +157,13 @@
 @media (max-height: 480px) {
   #netz .n-vollansicht [data-n=bild-zurueck] span { display: none; }
   #netz .n-vollansicht [data-n=bild-zurueck] { font-size: 21px; padding: 4px; }
-  #netz .n-vollansicht .n-belege:not([hidden]) { max-height: calc(100% - 12px); right: 102px; width: min(350px, calc(100% - 108px)); left: auto; }
+  #netz .n-vollansicht .n-belege:not([hidden]) { max-height: calc(100% - 12px); right: 148px; width: min(350px, calc(100% - 154px)); left: auto; }
 }
 #netz .n-belege.gross:not([hidden]) { width: min(620px, calc(100% - 12px)); left: auto; right: 6px; max-height: calc(100% - 62px); }
 #netz .n-netzbild { background: var(--color-bg); }
 #netz .n-zoominfo { display: flex; gap: 6px; flex: 1 1 260px; }
 #netz .n-buehne { gap: 12px; }
-#netz .n-vollbild, #netz [data-zoom] { font-size: 21px; padding: 4px; min-width: 40px; text-align: center; }
+#netz .n-vollbild, #netz [data-n=ebene-hoeher], #netz [data-zoom] { font-size: 21px; padding: 4px; min-width: 40px; text-align: center; }
 #netz .n-personinfo:has([data-n=auswahl]:empty) { display: none; }
 #netz .n-legende, #netz .n-personinfo { order: 2; gap: 8px; }
 #netz .n-ansicht:not(.n-vollansicht) [data-n=legende] { display: none; }
