@@ -1003,7 +1003,8 @@ def personenbelege(ziel, lebensdaten):
             weitere.pop(i, None)
         refs = {i for t in texte[pid] for i in re.findall(r"\(([^()]+)\)", t) if i in quellen}
         ids = sorted(set(eigene) | weitere.keys() | refs)
-        quellenanzahl[pid] = len(ids) + len({a["signatur"] for a in akten.get(pid, [])})
+        gesamt = len(ids) + len({a["signatur"] for a in akten.get(pid, [])})
+        quellenanzahl[pid] = [gesamt, len(weitere)]
         pakete[pid[:-2]][pid] = dict(eigene=eigene, weitere=weitere, texte=texte[pid],
                                        quellen={i: quellen[i] for i in ids})
         if pid in akten:

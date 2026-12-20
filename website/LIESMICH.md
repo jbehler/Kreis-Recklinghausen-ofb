@@ -65,7 +65,9 @@ Bei widersprüchlichen Sterbejahren entfällt der Tod als Grenze. Begräbnisse u
 Elternteil zählen nicht als eigener Lebensbeleg. Auswärtige Taufen werden über die eigene Taufe
 im GEDCOM-Export erkannt. Die Vorfahren- und Nachfahrenansicht nutzt dieselbe Personenkarte wie
 das Netz. Ein Wechsel der Ausgangsperson im Baum verändert die Auswahl im Netz nicht.
-Unter den Lebensdaten zeigt jede Stammbaumkarte die Quellenzahl aus `quellenanzahl[PID]`.
+Oben rechts zeigt jede Stammbaumkarte die Gesamtzahl der Quellen und darunter in Klammern
+die darin enthaltenen „Weiteren Familienbelege“ aus der Personenkarte.
+Beide Werte stehen in `quellenanzahl[PID] = [gesamt, familienbelege]`.
 Eigene Einträge, weitere Familienbelege und Verweise in Zuordnungsnotizen zählen zusammen
 einmal je Quellen-ID. Archivakten zählen einmal je Signatur. WikiTree-Profillinks zählen nicht mit.
 
