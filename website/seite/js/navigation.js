@@ -78,9 +78,9 @@
     anzeigen();
     window.scrollTo(0, 0);
   });
-  window.addEventListener('hashchange', () => {
+  window.addEventListener('hashchange', ev => {
     anzeigen();
-    if (!location.hash.includes('/netz/')) window.scrollTo(0, 0);
+    if (!location.hash.includes('/netz/') || ev.oldURL.includes('/namen/')) window.scrollTo(0, 0);
   });
   anzeigen();
 })();
