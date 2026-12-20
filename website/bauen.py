@@ -160,15 +160,15 @@ def rufname(vn):
 
 # ---------------------------------------------------------------- Daten laden
 def ereignisse():
-    """Liefert je Ort Listen von Ereignissen: (art, datum, [namen der Beteiligten])."""
+    """Liefert je Ort Listen von Ereignissen: (art, datum, Quellzeile)."""
     erg = defaultdict(list)
     # Horneburg Kirchenbücher
     for z in lies(HOR / "taufen.csv"):
-        erg["Horneburg"].append(("Taufen", z["Datum_ISO"], [z["Vater_Nachname"], z["Mutter_Nachname"]]))
+        erg["Horneburg"].append(("Taufen", z["Datum_ISO"], z))
     for z in lies(HOR / "heiraten.csv"):
-        erg["Horneburg"].append(("Heiraten", z["Datum_ISO"], [z["Br_NN"], z["Braut_NN"]]))
+        erg["Horneburg"].append(("Heiraten", z["Datum_ISO"], z))
     for z in lies(HOR / "sterbefaelle.csv"):
-        erg["Horneburg"].append(("Sterbefälle", sterbedatum(z), [z["NN"]]))
+        erg["Horneburg"].append(("Sterbefälle", sterbedatum(z), z))
     # Standesamt: nur Einträge, die keinem Kirchenbucheintrag zugeordnet sind (keine Doppelzählung)
     gleich = set()
     nein = {(z["Quelle"], z["Ziel"]) for z in lies(HOR / "verknuepfungen_manuell.csv") if z["Entscheidung"] in ("N", "VERBOTEN")}
@@ -179,25 +179,25 @@ def ereignisse():
                 gleich.add(z["Quelle"])
     for z in lies(HOR / "standesamt_heiraten.csv"):
         if z["ID"] not in gleich:
-            erg["Horneburg"].append(("Heiraten", z["Datum_ISO"], [z["Br_NN"], z["Braut_NN"]]))
+            erg["Horneburg"].append(("Heiraten", z["Datum_ISO"], z))
     for z in lies(HOR / "standesamt_sterbefaelle.csv"):
         if z["ID"] not in gleich:
-            erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod_ISO"], [z["NN"]]))
+            erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod_ISO"], z))
     # Kirchenbücher von Datteln, Waltrop und Ahsen
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
                       ("Ahsen", AHS / "taufen_ahsen.csv")):
         if pfad.exists():
             for z in lies(pfad):
-                erg[ort].append(("Taufen", z["Datum_ISO"], [z["Vater_Nachname"], z["Mutter_Nachname"]]))
+                erg[ort].append(("Taufen", z["Datum_ISO"], z))
     for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),):
         if pfad.exists():
             for z in lies(pfad):
-                erg[ort].append(("Heiraten", z["Datum_ISO"], [z["Br_NN"], z["Braut_NN"]]))
+                erg[ort].append(("Heiraten", z["Datum_ISO"], z))
     for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
                       ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
         if pfad.exists():
             for z in lies(pfad):
-                erg[ort].append(("Sterbefälle", sterbedatum(z), [z["NN"]]))
+                erg[ort].append(("Sterbefälle", sterbedatum(z), z))
     return erg
 
 
@@ -249,22 +249,61 @@ def ds_monate(erg, ziel):
 FAMILIEN_MAX = 200   # so viele Namen je Ort stehen in familien.csv (Auswahl auf der Seite: 25 bis 200)
 
 
+def rollen_ids(personen):
+    """Eindeutige OFB-Zuordnungen über Eintrag und Rolle, unabhängig von der Schreibweise."""
+    familien = {f["FID"]: f for f in hor_ofb("ofb_familien.csv")}
+    ids = defaultdict(set)
+    for f in familien.values():
+        for eintrag in re.findall(r"\(([^)]+)\)", f["Heirat"]):
+            ids[eintrag, "Bräutigam"].add(f["Mann"])
+            ids[eintrag, "Braut"].add(f["Frau"])
+    for p in personen:
+        if p["Taufe_ID"] and p["Eltern_Familie"] in familien:
+            f = familien[p["Eltern_Familie"]]
+            ids[p["Taufe_ID"], "Vater"].add(f["Mann"])
+            ids[p["Taufe_ID"], "Mutter"].add(f["Frau"])
+        if p["Tod_ID"]:
+            for eintrag in p["Tod_ID"].split(", "):
+                ids[eintrag, "Tod"].add(p["PID"])
+    bekannt = {p["PID"] for p in personen}
+    return {k: next(iter(v)) for k, v in ids.items() if len(v) == 1 and v <= bekannt}
+
+
+ROLLEN = {
+    "Taufen": [("Vater", "Vater_Vorname", "Vater_Nachname"), ("Mutter", "Mutter_Vorname", "Mutter_Nachname")],
+    "Heiraten": [("Bräutigam", "Br_VN", "Br_NN"), ("Braut", "Braut_VN", "Braut_NN")],
+    "Sterbefälle": [("Tod", "VN", "NN")],
+}
+
+
 def ds_familien(erg, ziel, namen):
     personen = hor_ofb("ofb_personen.csv")
     fam, jz, wolke = [], [], []
+    zuordnung = rollen_ids(personen)
+    netznamen = {}
+    ordner = ziel / "nennungen"
+    ordner.mkdir()
     for ort in ORTE:
         schreibw = defaultdict(Counter)    # schluessel -> Schreibweise -> Anzahl
         geschrieben = defaultdict(Counter)  # schluessel -> Schreibweise -> Nennungen (für den Tooltip)
         nennung = Counter()
         jahre_n = defaultdict(list)
         dekaden = defaultdict(Counter)
-        for _, d, nn in erg[ort]:
+        belege = defaultdict(list)
+        traeger = defaultdict(dict)
+        for art, d, z in erg[ort]:
+            if ort == "Horneburg" and z.get("Signatur", "").startswith("KB014"):
+                continue  # Aldekerk gehört nicht zum OFB Horneburg.
             j = jahr(d)
-            for roh in nn:
-                n = name_sauber(roh)
+            for rolle, vn, nn in ROLLEN[art]:
+                n = name_sauber(z[nn])
                 if not n:
                     continue
                 k = namen.schluessel(ort, n)
+                pid = zuordnung.get((z["ID"], rolle), "") if ort == "Horneburg" else ""
+                typ = "Begräbnis" if rolle == "Tod" and not z.get("Datum_Tod") and z.get("Datum_Begraebnis") else rolle
+                belege[k].append(dict(datum=d, rolle=typ, name=(z[vn] + " " + z[nn]).strip(), id=z["ID"],
+                                      pid=pid, link=(z.get(None) or [z["Link"]])[-1], band=z.get("Band", "")))
                 nennung[k] += 1
                 geschrieben[k][n] += 1
                 if ort != "Horneburg":
@@ -278,6 +317,7 @@ def ds_familien(erg, ziel, namen):
                 n = name_sauber(p["Familienname"])
                 if n:
                     k = namen.schluessel(ort, n)
+                    traeger[k][p["PID"]] = (p["Vorname"] + " " + p["Familienname"]).strip()
                     anzahl[k] += 1
                     schreibw[k][n] += 1
         else:
@@ -292,13 +332,21 @@ def ds_familien(erg, ziel, namen):
             fam.append([ort, anzeige[k], anzahl[k], nennung[k], min(jj) if jj[0] else "", max(jj) if jj[0] else "", sw])
             for dz, v in sorted(dekaden[k].items()):
                 jz.append([ort, anzeige[k], dz, v])
-        for k in rang[:250]:
+        for nr, k in enumerate(rang[:250]):
+            zeilen = sorted(belege[k], key=lambda b: (b["datum"] or "9999", b["id"]))
+            genannt = {b["pid"] for b in zeilen if b["pid"]}
+            weitere = {pid: name for pid, name in traeger[k].items() if pid not in genannt}
+            if ort == "Horneburg":
+                netznamen[anzeige[k]] = sorted(genannt.union(weitere))
+            datei = f"{ort.lower()}_{nr}.json"
+            (ordner / datei).write_text(json.dumps(dict(belege=zeilen, weitere=weitere),
+                                                   ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             andere = sorted(set(geschrieben[k] or schreibw[k]) - {anzeige[k]})
-            wolke.append([ort, anzeige[k], anzahl[k], " / ".join(andere)])
+            wolke.append([ort, anzeige[k], anzahl[k], " / ".join(andere), datei])
     schreib(ziel / "familien.csv", ["Ort", "Familienname", "Personen", "Nennungen", "Von", "Bis", "Schreibweisen"], fam)
     schreib(ziel / "familien_jahrzehnte.csv", ["Ort", "Familienname", "Jahrzehnt", "Nennungen"], jz)
-    schreib(ziel / "nachnamen.csv", ["Ort", "Familienname", "Personen", "Schreibweisen"], wolke)
-    return wolke
+    schreib(ziel / "nachnamen.csv", ["Ort", "Familienname", "Personen", "Schreibweisen", "Datei"], wolke)
+    return wolke, netznamen
 
 
 def ds_vornamen(taufen, ziel):
@@ -813,12 +861,13 @@ def ds_quellen(ziel):
 NETZ_MIN_PERSONEN = 5   # kleinere getrennte Gruppen stehen nicht in der Auswahlliste (nur über die Suche)
 
 
-def familiennetz(ziel, namen):
+def familiennetz(ziel, namen, netznamen):
     with tempfile.TemporaryDirectory() as tmp:
         r = subprocess.run([sys.executable, str(HOR / "netzwerk.py"), tmp], capture_output=True, text=True)
         if r.returncode:
             sys.exit("netzwerk.py fehlgeschlagen:\n" + r.stderr)
         daten = json.loads((Path(tmp) / "horneburg-familiennetz.json").read_text(encoding="utf-8"))
+    daten["netznamen"] = netznamen
     daten["gruppen"] = netz_gruppen(daten["knoten"], namen)
     daten["kurz"] = netz_kurznamen(daten["knoten"])
     # Ohne Traueintrag belegt ein gemeinsames Kind nur die Elternschaft.
@@ -1038,10 +1087,13 @@ def netz_gruppen(knoten, namen):
     return sorted(gruppen, key=lambda g: (g["art"], -g["personen"], g["nr"]))
 
 
-def wortwolken(wolke, ziel):
+def wortwolken(wolke, ziel, daten):
+    positionen = {}
     try:
+        from PIL import ImageFont
         from wordcloud import WordCloud
     except ImportError:
+        (daten / "wortpositionen.json").write_text("{}", encoding="utf-8")
         print("Hinweis: Paket 'wordcloud' fehlt – Wortwolken werden nicht erzeugt (pip install wordcloud).")
         return
     farben = ["#005da8", "#a54812", "#187258", "#a33673", "#6348a5", "#4a5560"]
@@ -1053,6 +1105,13 @@ def wortwolken(wolke, ziel):
                        max_words=250, collocations=False,
                        color_func=lambda word, **kw: farben[sum(map(ord, word)) % len(farben)])
         wc.generate_from_frequencies(haeuf).to_file(str(ziel / f"wolke_{ort.lower()}.png"))
+        # Die Klickflächen aus derselben Schrift, Drehung und Position wie das PNG ableiten.
+        positionen[ort] = {}
+        for (wort, _), groesse, (y, x), drehung, _ in wc.layout_:
+            font = ImageFont.TransposedFont(ImageFont.truetype(wc.font_path, groesse), orientation=drehung)
+            _, _, w, h = font.getbbox(wort)
+            positionen[ort][wort] = [int(x) / wc.width, int(y) / wc.height, w / wc.width, h / wc.height]
+    (daten / "wortpositionen.json").write_text(json.dumps(positionen, ensure_ascii=False), encoding="utf-8")
 
 
 def versionieren(ziel):
@@ -1089,7 +1148,7 @@ def main():
     erg = ereignisse()
     ds_jahre(erg, daten)
     ds_monate(erg, daten)
-    wolke = ds_familien(erg, daten, namen)
+    wolke, netznamen = ds_familien(erg, daten, namen)
     ds_vornamen(taufen_je_ort(), daten)
     ds_kindersterblichkeit(daten)
     ds_erstes_kind(daten)
@@ -1101,8 +1160,8 @@ def main():
     ds_entscheidungen(daten)
     ds_quellen(daten)
     if not a.ohne_netz:
-        familiennetz(daten, namen)
-    wortwolken(wolke, bilder)
+        familiennetz(daten, namen, netznamen)
+    wortwolken(wolke, bilder, daten)
     (daten / "stand.json").write_text(json.dumps({"erzeugt": date.today().isoformat()}), encoding="utf-8")
     versionieren(ziel)
     for ort in ORTE:

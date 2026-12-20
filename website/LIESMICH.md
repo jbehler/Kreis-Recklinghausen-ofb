@@ -26,6 +26,14 @@ unter `daten/personen/`. Die Karte lädt beim Anklicken nur die Gruppe der jewei
 Eigene Einträge und weitere Familienbelege bleiben getrennt. Bei Änderungen der Verknüpfungen müssen
 Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen.
 
+**Wortwolke** – Die Positionen in `wortpositionen.json` stammen aus dem Layout der
+PNG-Dateien. Die alphabetische Auswahl funktioniert auch ohne das Paket wordcloud.
+Die Liste lädt nur die Datei des ausgewählten Namens unter `daten/nennungen/`.
+Sie verwendet dieselben Rollen und Schreibvarianten wie die Familiennamenauswertung.
+In Horneburg ordnen Quellen-ID und Rolle die Nennungen den Personen zu. Weitere
+Namensträger aus dem OFB stehen separat darunter. Das Familiennetz markiert die
+vereinigten Personen-IDs einmalig und unabhängig von der Merkliste.
+
 **Zeitstrahl und Stammbäume** – Das Familiennetz erhält für jede Person mit datierten eigenen
 Ereignissen den Zeitraum `lebensjahre[PID] = [erstes Jahr, letztes Jahr]`. Beide Grenzen zählen.
 Bei widersprüchlichen Sterbejahren entfällt der Tod als Grenze. Begräbnisse und Erwähnungen als
