@@ -260,7 +260,11 @@ body:has(.wortvoll) { overflow: hidden; }
 }
 /* Die Klickflächen skalieren mit dem Wortwolkenbild. */
 .wortbild a { position: absolute; }
+.wortgewaehlt img { filter: grayscale(1); opacity: .48; }
+.wortgewaehlt canvas { display: block; width: 100%; height: 100%; pointer-events: none; filter: saturate(2.5); }
+.wortquellen { scroll-margin-top: 12px; }
 .wortbild a:is(:hover, :focus-visible) { outline: 2px solid #11695c; background: #11695c22; }
+.wortgewaehlt a:is(:hover, :focus-visible) { outline-color: #555; background: transparent; }
 .wortkopf, #netz [data-n=namensfilter] { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .wortkopf { margin: 12px 0; }
 .wortkopf > :first-child, #netz [data-n=namensfilter] strong { flex: 1 1 240px; margin: 0; }

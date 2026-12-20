@@ -21,7 +21,7 @@
       };
       kopf.append(netz);
     }
-    const zurueck = element('a', 'Zur Wortwolke');
+    const zurueck = element('a', 'Auswahl aufheben');
     zurueck.href = '#' + ort + '/namen/wolke';
     kopf.append(zurueck);
     el.replaceChildren(kopf);
@@ -150,7 +150,37 @@
       flaeche.call(zoom.translateTo, x * breite, y * hoehe);
     });
     groesse.observe(fenster);
-    return {rahmen, schliessen, abbauen: () => { schliessen(); groesse.disconnect(); }};
+    return {rahmen, einpassen, schliessen, abbauen: () => { schliessen(); groesse.disconnect(); }};
+  }
+
+  function hervorheben(bild, positionen, link) {
+    const img = bild.querySelector('img');
+    bild.querySelector('canvas')?.remove();
+    bild.querySelector('a[aria-current]')?.removeAttribute('aria-current');
+    bild.classList.toggle('wortgewaehlt', !!link);
+    img.onload = null;
+    if (!link) return;
+    link.setAttribute('aria-current', 'true');
+    const name = link.title;
+    if (!img.naturalWidth) {
+      img.onload = () => hervorheben(bild, positionen, link);
+      return;
+    }
+    // Nur den gewählten Ausschnitt in Originalfarbe über das graue Bild legen.
+    const pixel = box => box.map((wert, i) => Math.round(wert * (i % 2 ? img.naturalHeight : img.naturalWidth)));
+    const [x, y, w, h] = pixel(positionen[name]);
+    const farbig = element('canvas');
+    farbig.width = w;
+    farbig.height = h;
+    const ctx = farbig.getContext('2d');
+    ctx.drawImage(img, x, y, w, h, 0, 0, w, h);
+    // Später gesetzte Wörter in Buchstabenlücken gehören zum grauen Hintergrund.
+    const namen = Object.keys(positionen);
+    for (const anderes of namen.slice(namen.indexOf(name) + 1)) {
+      const [l, t, b, d] = pixel(positionen[anderes]);
+      ctx.clearRect(l - x, t - y, b, d);
+    }
+    link.append(farbig);
   }
 
   let ansicht;
@@ -162,6 +192,7 @@
     auswahl.setAttribute('aria-label', 'Familienname');
     auswahl.add(new Option('Familienname auswählen', ''));
     const bild = element('div', '', 'wortbild');
+    const links = new Map();
     if (positionen) {
       const img = element('img');
       img.alt = 'Wortwolke der Familiennamen in ' + ort;
@@ -182,16 +213,36 @@
       a.setAttribute('aria-label', name);
       Object.assign(a.style, {left: x*100+'%', top: y*100+'%', width: w*100+'%', height: h*100+'%'});
       bild.append(a);
+      links.set(name, a);
     }
-    auswahl.onchange = () => { if (auswahl.value) location.hash = auswahl.value; };
-    kopf.append(element('span', 'Wähle einen Familiennamen für die Liste aller Nennungen.'), auswahl);
+    auswahl.onchange = () => {
+      ansicht?.einpassen();
+      location.hash = auswahl.value || pfad.slice(0, -1);
+    };
+    const hinweis = element('span', 'Wähle einen Familiennamen für die Liste aller Nennungen.');
+    const springen = element('button', 'Zur Quellenliste ↓');
+    springen.type = 'button';
+    const quellen = element('div', '', 'wortquellen');
+    springen.onclick = () => quellen.scrollIntoView({block: 'start'});
+    kopf.append(hinweis, auswahl, springen);
     el.replaceChildren(kopf);
     if (positionen) {
       ansicht = bildansicht(bild);
       el.append(ansicht.rahmen);
     }
+    el.append(quellen);
+    return ziel => {
+      const name = ziel?.Familienname;
+      hinweis.hidden = !!name;
+      springen.hidden = !name;
+      auswahl.value = name ? pfad + encodeURIComponent(name) : '';
+      if (positionen) hervorheben(bild, positionen, links.get(name));
+      quellen.replaceChildren();
+      return quellen;
+    };
   }
 
+  let waehlen;
   dash.draw('wolke', el => {
     const ort = window.ofbOrt();
     const d = dash.data('nachnamen');
@@ -201,20 +252,23 @@
     const ziel = daten.find(r => encodeURIComponent(r.Familienname) === location.hash.split('/')[3]);
     const key = ziel?.Datei || ort;
     if (el.dataset.anzeige === key) return;
-    ansicht?.abbauen();
-    ansicht = null;
-    if (!ziel) {
+    if (el.dataset.wolkenort !== ort) {
       const pos = dash.data('wortpositionen');
       if (pos.status === 'loading') return;
-      wolke(el, ort, daten.map(r => r.Familienname), pos.data[ort]);
-    } else {
-      el.textContent = 'Nennungen werden geladen …';
+      ansicht?.abbauen();
+      ansicht = null;
+      waehlen = wolke(el, ort, daten.map(r => r.Familienname), pos.data[ort]);
+      el.dataset.wolkenort = ort;
+    }
+    const quellen = waehlen(ziel);
+    if (ziel) {
+      quellen.textContent = 'Nennungen werden geladen …';
       d3.json('daten/nennungen/' + ziel.Datei + version).then(d => {
-        if (el.dataset.anzeige === key) liste(el, ort, ziel.Familienname, d);
+        if (el.dataset.anzeige === key) liste(quellen, ort, ziel.Familienname, d);
       }).catch(() => {
         if (el.dataset.anzeige !== key) return;
         delete el.dataset.anzeige;
-        window.ofbLeer(el, 'Die Nennungen konnten nicht geladen werden.');
+        window.ofbLeer(quellen, 'Die Nennungen konnten nicht geladen werden.');
       });
     }
     el.dataset.anzeige = key;
