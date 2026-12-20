@@ -63126,11 +63126,23 @@
 0 @I05906@ INDI
 1 NAME Joseph Heinrich /Fimpler/
 1 SEX M
+1 DEAT
+2 DATE 13 JAN 1933
+2 AGE 82 Jahre
+2 SOUR @S60@
+3 PAGE STA_S_2212, Bild 12, Nr. 2: am dreizehnten Januar 1933 vormittags um vier ein halb Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02212%2Fmets.xml&tx_dlf[page]=12 (ID STA_S_1933-002)
+1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Hauptstraße 25; † Horneburg, Hauptstraße 25
+1 NOTE Standesamt: geb. zu Hagem, Amt Datteln; Eltern: -; Ehe: verwitwet
 1 NOTE Identifizierung: Heinrich Joseph Fimpler, geb. 3.4.1850 in Hagem (Kirchspiel Datteln), Musikus, heiratete am 15.10.1877 standesamtlich und am 16.10.1877 kirchlich Maria Schulte (STA_H_1877-021) (HOR_K
 2 CONC B008_1-004-04). Als Heinrich Fimpler, Bergmann, ließ er am 5.2.1900 mit Maria Schulte die Tochter Bertha Henriette taufen (HOR_KB007-069-07), dort früher Templer? gelesen, im Bild steht wie in den übr
 2 CONC igen Taufen derselben Hand Fimpler (vgl. Elisabeth 1897, Vater ebenfalls Bergmann (HOR_KB007-065-03)). Bertha Henriette starb am 30.8.1903 mit 3 Jahren 7 Monaten als Tochter des Heinrich Fimpler und d
 2 CONC er Maria geb. Schulte in Horneburg Nr. 35 (STA_S_1903-130) (HOR_KB008_2-060-08), der Wohnung der Familie Fimpler seit 1880 (STA_S_1880-034). Eine andere Familie Heinrich und Maria Schulte gibt es zu d
 2 CONC ieser Zeit in Horneburg nicht. (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Heinrich Joseph Fimpler, geb. 3.4.1850 in Hagen (Kirchspiel Datteln), Sohn des Musikanten Wilhelm Fimpler und der Catharina Kottmann, heiratete 1877 Maria Schulte (STA_H_1877-021) (HO
+2 CONC R_KB008_1-004-04). Seine Frau starb am 12.7.1929 in der Hauptstraße 25 als Ehefrau des Invaliden Heinrich Josef Fimpler, den Tod zeigte der Sohn Arthur Fimpler an (STA_S_1929-082). Heinrich Fimpler, I
+2 CONC nvalide, 82 Jahre, geboren zu Hagem Amt Datteln, verwitwet, starb am 13.1.1933 in derselben Wohnung Hauptstraße 25, Anzeigender war wieder Arthur Fimpler (STA_S_1933-002). Alter, Geburtsort, Wohnung u
+2 CONC nd Anzeigender stimmen überein, einen anderen Heinrich Fimpler dieses Alters gibt es in Horneburg nicht. (von Jörg bestätigt 12/2026)
 1 FAMS @F01610@
 0 @I05907@ INDI
 1 NAME Ferdinand /Lucas/
@@ -67035,6 +67047,20 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=47 (ID HOR_KB007-047-02)
 1 DEAT
 2 DATE 4 MAY 1905
+2 CAUS Schwindsucht
+2 AGE 17 J.
+2 SOUR @S26@
+3 PAGE KB009_2, Bild 6, S. 28: 1905 Nr. 8; 4. vierten Mai 9 Uhr vormittags; begr. 7. Mai 1905 I (No 12)
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=6 (ID HOR_KB009_2-006-03)
+1 BURI
+2 DATE 7 MAY 1905
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S26@
+3 PAGE KB009_2, Bild 6, S. 28: 1905 Nr. 8; 4. vierten Mai 9 Uhr vormittags; begr. 7. Mai 1905 I (No 12)
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=6 (ID HOR_KB009_2-006-03)
+1 NOTE Sterbeeintrag: Jungfrau; Horneburg
+1 DEAT
+2 DATE 4 MAY 1905
 2 AGE 17 Jahre
 2 SOUR @S56@
 3 PAGE STA_S_2184, Bild 69, Nr. 66: am vierten Mai 1905 Vormittags um neun Uhr
@@ -67044,6 +67070,9 @@
 1 NOTE Identifizierung: Angela Maria Fimpler, Kind von Heinrich Fimpler und Maria Schulte, wurde am 18.12.1887 getauft (HOR_KB007-047-02). Maria Fimpler starb am 4.5.1905 im Alter von 17 Jahre (STA_S_1905-06
 2 CONC 6). Der Sterbeeintrag nennt als Eltern: Tochter des Anzeigenden (Maschinenwärter Heinrich Fimpler) und seiner Ehefrau Maria geb. Schulte. Eltern, Vorname und Alter stimmen überein, eine andere passend
 2 CONC e Taufe gibt es nicht.
+1 NOTE Identifizierung: Maria Fimpler starb am 4.5.1905 mit 17 Jahren in Horneburg Nr. 35 als Tochter des Maschinenwärters Heinrich Fimpler und der Maria geb. Schulte (STA_S_1905-066). Das Kirchenbuch verzei
+2 CONC chnet am selben Tag die Jungfrau Maria Fimpler, 17 J., in Horneburg, begraben am 7.5.1905 (HOR_KB009_2-006-03) (dort früher Templer? gelesen, im Bild Fimpler). Sie ist die am 18.12.1887 getaufte Angel
+2 CONC a Maria Fimpler (HOR_KB007-047-02). (von Jörg bestätigt 12/2026)
 1 FAMC @F01610@
 0 @I06146@ INDI
 1 NAME Wilhelm /Netthövel/
@@ -78662,23 +78691,6 @@
 3 PAGE KB009_2, Bild 6, S. 28: 1905 Nr. 7; 1. ersten Mai 3 Uhr vormittags; begr. 4. Mai 1905 I (No 11)
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=6 (ID HOR_KB009_2-006-02)
 1 NOTE Sterbeeintrag: Gutsbesitzer; Erkenschwick
-0 @I07087@ INDI
-1 NAME Maria /Templer/
-1 SEX F
-1 DEAT
-2 DATE 4 MAY 1905
-2 CAUS Schwindsucht
-2 AGE 17 J.
-2 SOUR @S26@
-3 PAGE KB009_2, Bild 6, S. 28: 1905 Nr. 8; 4. vierten Mai 9 Uhr vormittags; begr. 7. Mai 1905 I (No 12)
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=6 (ID HOR_KB009_2-006-03)
-1 BURI
-2 DATE 7 MAY 1905
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S26@
-3 PAGE KB009_2, Bild 6, S. 28: 1905 Nr. 8; 4. vierten Mai 9 Uhr vormittags; begr. 7. Mai 1905 I (No 12)
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=6 (ID HOR_KB009_2-006-03)
-1 NOTE Sterbeeintrag: Jungfrau; Horneburg
 0 @I07088@ INDI
 1 NAME Wenzel /Krimpmann/
 1 SEX M
@@ -90761,17 +90773,6 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02211%2Fmets.xml&tx_dlf[page]=132 (ID STA_S_1932-110)
 1 NOTE Sterbeeintrag Standesamt: Schlosser; Horneburg, Hauptstraße 27; † Horneburg, Hauptstraße 27
 1 NOTE Standesamt: geb. zu Dortmund; Eltern: -; Ehe: Ehemann der Josefa Lange geb. Schneider
-0 @I08054@ INDI
-1 NAME Heinrich /Fimpler/
-1 SEX M
-1 DEAT
-2 DATE 13 JAN 1933
-2 AGE 82 Jahre
-2 SOUR @S60@
-3 PAGE STA_S_2212, Bild 12, Nr. 2: am dreizehnten Januar 1933 vormittags um vier ein halb Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02212%2Fmets.xml&tx_dlf[page]=12 (ID STA_S_1933-002)
-1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Hauptstraße 25; † Horneburg, Hauptstraße 25
-1 NOTE Standesamt: geb. zu Hagem, Amt Datteln; Eltern: -; Ehe: verwitwet
 0 @I08055@ INDI
 1 NAME Bernardina /Gremm/
 1 SEX F
