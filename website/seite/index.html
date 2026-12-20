@@ -2,6 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M7 8H25M16 8V24' stroke='%23297869' stroke-width='3'/%3E%3Cg fill='%23297869'%3E%3Ccircle cx='7' cy='8' r='6'/%3E%3Ccircle cx='25' cy='8' r='6'/%3E%3Ccircle cx='16' cy='24' r='6'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ortsfamilienbücher im Kreis Recklinghausen – Horneburg, Datteln, Waltrop, Ahsen</title>
 <meta name="description" content="Übersicht über die Ortsfamilienbücher Horneburg, Datteln, Waltrop und Ahsen aus Kirchenbüchern und Standesamtsregistern.">
@@ -163,7 +164,7 @@ window.ofbZeige = () => {
     <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg">—</div>
     <details class="hinweise"><summary>So liest du das Familiennetz</summary>
       <p>Kreise stehen für Personen, Rauten für Familien. Gestrichelte Verbindungen stammen aus anderen Pfarreien. Die Farben unterscheiden Teilgruppen. Ihre Namen zeigen die häufigsten Familiennamen und den Zeitraum.</p>
-      <p>Tippe auf eine Person, um ihre Quellen zu lesen oder einen Stammbaum ihrer Vorfahren oder Nachfahren zu öffnen. Unter „Verbindung“ kannst du zwei Personen auswählen und ihren gemeinsamen Weg als Beziehungsdiagramm anzeigen.</p>
+      <p>Tippe auf eine Person, um ihre Quellen zu lesen oder einen Stammbaum ihrer Vorfahren oder Nachfahren zu öffnen. Unter „Verbindung“ kannst du zwei oder drei Personen auswählen und für jedes Paar einen Stammbaum öffnen.</p>
       <p>Über „Zeitstrahl“ kannst du ein Jahr auswählen. Tippe auf die Schaltfläche erneut, um die normale Färbung wiederherzustellen.</p>
       <p>Ziehen verschiebt das Netz. Mit zwei Fingern, Doppelklick oder Strg/⌘ und Mausrad zoomst du. Beim Vergrößern erscheinen weitere Namen. Die Adresse der Ansicht kannst du weitergeben.</p>
     </details>
@@ -231,6 +232,8 @@ body.netz-vollbild-offen { overflow: hidden; }
 .ofb-netz .n-verbindung label { min-width: 0; max-width: 100%; }
 .ofb-netz .n-verbindung select { min-width: 0; width: 100%; text-overflow: ellipsis; }
 .ofb-netz .n-verbindung p { margin: .5rem 0 0; }
+.ofb-netz .n-paar { margin-top: .75rem; padding-top: .75rem; border-top: 1px solid var(--color-border-line); overflow-wrap: anywhere; }
+.ofb-netz .n-paar button { margin-top: .25rem; }
 .ofb-netz .n-kette {
   display: grid; justify-items: start; gap: 4px; margin: .5rem 0 0; padding: .25rem;
   list-style: none; max-height: min(16rem, 32vh); overflow: auto; overscroll-behavior: contain;
@@ -298,7 +301,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     </div>
     </div>
     <div id="netz-verbindung" class="n-verbindung" data-n="verbindung" hidden>
-      <p>Wähle zwei Personen, um ihre Verbindung im Netz oder als Stammbaum zu sehen.</p>
+      <p>Wähle zwei oder drei Personen. Das Netz zeigt alle gefundenen Wege zusammen. Für jedes verbundene Paar kannst du einen eigenen Stammbaum öffnen.</p>
       <form class="n-ctrl" data-n="verbindung-suche">
         <label>Erste Person
           <input data-n="person1" list="ofb-netz-person1" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
@@ -307,6 +310,10 @@ body.netz-vollbild-offen { overflow: hidden; }
         <label>Zweite Person
           <input data-n="person2" list="ofb-netz-person2" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
           <datalist id="ofb-netz-person2"></datalist>
+        </label>
+        <label>Dritte Person (optional)
+          <input data-n="person3" list="ofb-netz-person3" autocomplete="off" placeholder="Name oder GEDCOM-ID">
+          <datalist id="ofb-netz-person3"></datalist>
         </label>
         <label>Art der Verbindung
           <select class="dash-select" data-n="verbindung-art">
@@ -318,7 +325,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         <button class="n-btn" type="submit">Verbindung zeigen</button>
       </form>
       <p data-n="verbindung-status" role="status" hidden></p>
-      <ol class="n-kette" role="list" aria-label="Kürzeste Verbindung" data-n="kette" hidden></ol>
+      <div data-n="paare"></div>
     </div>
     </div>
     <button class="n-btn" type="button" data-n="diagramm" hidden>Als Stammbaum anzeigen</button>
@@ -1253,17 +1260,25 @@ body.netz-vollbild-offen { overflow: hidden; }
       if (hervorhebungBeenden()) einpassen();
       feld('einpassen').focus();
     });
-    function verbindungZeichnen(von, bis, weg) {
-      gehe({art: 'gruppe', gruppe: gruppeVon(von)});
-      const folge = [von, ...weg.flatMap(s => [...s.zwischen, s.bis])];
-      zustand.verbindung = {
-        knoten: new Set(folge),
-        kanten: folge.slice(1).map((b, nr) => [folge[nr], b]),
-        enden: new Set([von, bis])
-      };
+    function verbindungZeichnen(wege) {
+      // Bei höchstens drei Personen teilen sich alle gefundenen Wege eine Gruppe.
+      gehe({art: 'gruppe', gruppe: gruppeVon(wege[0].von)});
+      const enden = new Set(), punkte = new Set(), linien = new Map();
+      for (const {von, bis, weg} of wege) {
+        enden.add(von);
+        enden.add(bis);
+        punkte.add(von);
+        let a = von;
+        for (const b of weg.flatMap(s => [...s.zwischen, s.bis])) {
+          punkte.add(b);
+          linien.set(Math.min(a, b) + '-' + Math.max(a, b), [a, b]);
+          a = b;
+        }
+      }
+      zustand.verbindung = {knoten: punkte, kanten: [...linien.values()], enden};
       puls.hidden = false;
       pfadAus.hidden = false;
-      canvas.setAttribute('aria-label', 'Hervorgehobene Verbindung zwischen ' + knoten[von][1] + ' und ' + knoten[bis][1]);
+      canvas.setAttribute('aria-label', 'Verbindungen im Netz zwischen ' + [...enden].map(i => knoten[i][1]).join(', '));
       einpassen(false, true);
     }
     let beziehungen;
@@ -1307,50 +1322,80 @@ body.netz-vollbild-offen { overflow: hidden; }
     for (const art of ['vorfahren', 'nachfahren']) {
       feld(art).onclick = () => baumZeigen(zustand.auswahl, art);
     }
-    const kette = feld('kette');
+    const paare = feld('paare');
     const verbindungStatus = feld('verbindung-status');
     function verbindungLeeren() {
       feld('diagramm').hidden = true;
       feld('diagramm').onclick = null;
       if (hervorhebungBeenden()) einpassen();
-      kette.replaceChildren();
-      kette.hidden = true;
+      paare.replaceChildren();
       verbindungStatus.hidden = true;
     }
-    const endpunkte = ['person1', 'person2'].map(n => {
+    const endpunkte = ['person1', 'person2', 'person3'].map(n => {
       const input = feld(n);
       return {input, finden: personensuche(input, personen, verbindungLeeren)};
     });
     const suchart = feld('verbindung-art');
     suchart.addEventListener('change', () => {
-      if (endpunkte.every(({input}) => input.value.trim())) feld('verbindung-suche').requestSubmit();
+      if (endpunkte.every(({input}) => !input.required || input.value.trim())) feld('verbindung-suche').requestSubmit();
     });
     feld('verbindung-suche').addEventListener('submit', ev => {
       ev.preventDefault();
       verbindungLeeren();
-      const treffer = endpunkte.map(({finden}) => finden());
+      const treffer = endpunkte.filter(({input}) => input.required || input.value.trim()).map(({finden}) => finden());
       const fehlt = treffer.findIndex(({id}) => id === undefined);
       verbindungStatus.hidden = false;
       if (fehlt !== -1) {
-        verbindungStatus.textContent = (fehlt === 0 ? 'Erste Person. ' : 'Zweite Person. ') + suchfehler(treffer[fehlt].anzahl);
+        verbindungStatus.textContent = ['Erste Person. ', 'Zweite Person. ', 'Dritte Person. '][fehlt] + suchfehler(treffer[fehlt].anzahl);
         endpunkte[fehlt].input.focus();
         return;
       }
-      const [von, bis] = treffer.map(({id}) => id);
+      const ids = treffer.map(({id}) => id);
       vorschauBeenden();
-      endpunkte.forEach(({input}, i) => { input.value = vorschlaege[treffer[i].id]; });
-      if (von === bis) {
-        verbindungStatus.textContent = 'Bitte zwei verschiedene Personen auswählen.';
+      ids.forEach((id, i) => { endpunkte[i].input.value = vorschlaege[id]; });
+      const doppelt = ids.findIndex((id, i) => ids.indexOf(id) !== i);
+      if (doppelt !== -1) {
+        verbindungStatus.textContent = 'Bitte jede Person nur einmal auswählen.';
+        endpunkte[doppelt].input.focus();
         return;
       }
-      const art = suchart.value;
       beziehungen ??= beziehungenAufbauen();
+      const drei = ids.length === 3;
+      const wege = [];
+      for (const [a, b] of drei ? [[0, 1], [0, 2], [1, 2]] : [[0, 1]]) {
+        const von = ids[a], bis = ids[b];
+        const block = document.createElement('div');
+        paare.append(block);
+        let status = verbindungStatus;
+        if (drei) {
+          block.className = 'n-paar';
+          const titel = document.createElement('strong');
+          titel.textContent = nameMitId(von) + ' ↔ ' + nameMitId(bis);
+          status = document.createElement('p');
+          block.append(titel, status);
+        }
+        const ergebnis = paarAnzeigen(von, bis, suchart.value, block, status, drei);
+        if (ergebnis) wege.push(ergebnis);
+      }
+      if (drei) {
+        verbindungStatus.textContent = wege.length + ' von 3 Paaren verbunden.';
+        verbindungStatus.scrollIntoView({block: 'nearest'});
+      }
+      if (!wege.length) return;
+      verbindungZeichnen(wege);
+      if (drei) return;
+      feld('diagramm').hidden = false;
+      if (ansicht.classList.contains('n-vollansicht')) werkzeug(null);
+      else feld('diagramm').scrollIntoView({block: 'start'});
+    });
+
+    function paarAnzeigen(von, bis, art, block, status, drei) {
       const verbunden = knoten[von][5] === knoten[bis][5];
       const abstammung = verbunden ? gemeinsameAbstammung(beziehungen.elternVon, von, bis) : null;
       const weg = art === 'vorfahren' ? abstammung?.weg
         : verbunden ? kuerzesteVerbindung(beziehungen.netz, von, bis, art === 'ohne-partner') : [];
       if (!weg?.length) {
-        verbindungStatus.textContent = art === 'vorfahren' ? 'Im OFB ist kein gemeinsamer Vorfahr belegt.'
+        status.textContent = art === 'vorfahren' ? 'Im OFB ist kein gemeinsamer Vorfahr belegt.'
           : art === 'ohne-partner' ? 'Im OFB gibt es keinen Weg ohne Partnerschaften.'
           : 'Zwischen diesen Personen gibt es im OFB keine Verbindung.';
         return;
@@ -1360,7 +1405,11 @@ body.netz-vollbild-offen { overflow: hidden; }
         : 'Kein gemeinsamer Vorfahr im OFB belegt.';
       const titel = art === 'vorfahren' ? 'Verbindung über einen gemeinsamen Vorfahren'
         : art === 'ohne-partner' ? 'Kürzeste Verbindung ohne Partnerschaften' : 'Kürzeste Verbindung';
-      verbindungStatus.textContent = titel + ' · ' + format(weg.length) + (weg.length === 1 ? ' Schritt' : ' Schritte') + ' · ' + verwandt;
+      status.textContent = titel + ' · ' + format(weg.length) + (weg.length === 1 ? ' Schritt' : ' Schritte') + ' · ' + verwandt;
+      const kette = document.createElement('ol');
+      kette.className = 'n-kette';
+      kette.setAttribute('role', 'list');
+      kette.setAttribute('aria-label', titel);
       [von, ...weg.map(s => s.bis)].forEach((i, nr) => {
         const li = document.createElement('li');
         if (nr) {
@@ -1377,13 +1426,18 @@ body.netz-vollbild-offen { overflow: hidden; }
         li.append(b);
         kette.append(li);
       });
-      kette.hidden = false;
-      verbindungZeichnen(von, bis, weg);
-      feld('diagramm').hidden = false;
-      feld('diagramm').onclick = () => window.beziehungsdiagramm(ansicht, daten, weg, beziehungen.elternVon, abstammung);
-      if (ansicht.classList.contains('n-vollansicht')) werkzeug(null);
-      else feld('diagramm').scrollIntoView({block: 'start'});
-    });
+      const knopf = drei ? document.createElement('button') : feld('diagramm');
+      if (drei) {
+        knopf.className = 'n-btn';
+        knopf.type = 'button';
+        knopf.textContent = 'Als Stammbaum anzeigen';
+        knopf.setAttribute('aria-label', 'Als Stammbaum anzeigen für ' + nameMitId(von) + ' und ' + nameMitId(bis));
+        block.append(knopf);
+      }
+      knopf.onclick = () => window.beziehungsdiagramm(ansicht, daten, weg, beziehungen.elternVon, abstammung);
+      block.append(kette);
+      return {von, bis, weg};
+    }
 
     // ---- Vollbild
     const ansicht = feld('ansicht');
