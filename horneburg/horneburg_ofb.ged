@@ -59758,11 +59758,10 @@
 1 CHR
 2 DATE 6 JUL 1867
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Anton Schönlau, Josephine Rottmann?
+2 NOTE Paten: Anton Schönlau, Josephine Kottmann
 2 SOUR @S57@
 3 PAGE KB007, Bild 11, S. 9: 6 Juli
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=11 (ID HOR_KB007-011-07)
-1 NOTE Taufeintrag unsicher: Mutter_NN, Pate2
 1 DEAT
 2 DATE 25 JAN 1870
 2 CAUS Abzehrungs-Krankheit
@@ -63143,6 +63142,13 @@
 2 CONC R_KB008_1-004-04). Seine Frau starb am 12.7.1929 in der Hauptstraße 25 als Ehefrau des Invaliden Heinrich Josef Fimpler, den Tod zeigte der Sohn Arthur Fimpler an (STA_S_1929-082). Heinrich Fimpler, I
 2 CONC nvalide, 82 Jahre, geboren zu Hagem Amt Datteln, verwitwet, starb am 13.1.1933 in derselben Wohnung Hauptstraße 25, Anzeigender war wieder Arthur Fimpler (STA_S_1933-002). Alter, Geburtsort, Wohnung u
 2 CONC nd Anzeigender stimmen überein, einen anderen Heinrich Fimpler dieses Alters gibt es in Horneburg nicht. (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Die 1891 kurz nach der Geburt gestorbene Tochter (HOR_KB008_2-045-02) (STA_S_1891-066) ist ein Kind von Heinrich Joseph Fimpler und Maria Schulte, verheiratet 1877 (HOR_KB008_1-004-04
+2 CONC ). Das Standesamt nennt die Eltern Heinrich Fimpler und Maria geb. Schulte, Horneburg Nr. 35, die Wohnung dieser Familie von 1880 bis 1905. (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Heinrich Joseph Fimpler, geb. 3.4.1850 in Hagen (Kirchspiel Datteln), ist in Horneburg nicht getauft. Bei seiner Heirat 1877 nennt das Standesamt als Eltern den Musikanten Wilhelm Fim
+2 CONC pler und Catharina geb. Kottmann, wohnhaft in Horneburg (STA_H_1877-021), das Kirchenbuch den Vater Fimpeler, Musikant (HOR_KB008_1-004-04). Wilhelm Fimpler, Musikus, und Maria Catharina Kottmann ließ
+2 CONC en 1867 in Horneburg die Tochter Josephine taufen (HOR_KB007-011-07). Catharina Fimpler geb. Kottmann starb 1884 in Horneburg Nr. 35, den Tod zeigte ihr Sohn Heinrich an (STA_S_1884-010), Wilhelm Fimp
+2 CONC ler starb 1897 als Witwer in Horneburg Nr. 35, Anzeigender Heinrich Fimpler (STA_S_1897-051). (von Jörg bestätigt 12/2026)
+1 FAMC @F01565@
 1 FAMS @F01610@
 0 @I05907@ INDI
 1 NAME Ferdinand /Lucas/
@@ -63227,6 +63233,16 @@
 3 PAGE KB008_2, Bild 42, S. 40: 1889 Nr.2: Tod 22. März; Begr. 25. März
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=42 (ID HOR_KB008_2-042-02)
 1 NOTE Sterbeeintrag: Kind
+1 DEAT
+2 DATE 22 MAR 1889
+2 AGE 11 Jahre 1 Monat 10 Tage
+2 SOUR @S36@
+3 PAGE STA_S_2168, Bild 27, Nr. 24: am zwei und zwanzigsten März 1889 Vormittags um eins? Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=27 (ID STA_S_1889-024)
+1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 35; † Horneburg Nr. 35, in seiner Wohnung
+1 NOTE Standesamt: geb. zu Horneburg Nr. 35; Eltern: Tochter des Musikers Heinrich Joseph Fimpler und dessen Ehefrau Maria geb. Schulte, zu Horneburg Nr. 35; Ehe: ledig
+1 NOTE Identifizierung: Antonia, Tochter von Heinrich Fimpler und Maria Schulte, geboren am 12.2.1878 und am 16.2. getauft (HOR_KB007-030-01), starb am 22.3.1889 mit 11 Jahren (HOR_KB008_2-042-02). Das Stand
+2 CONC esamt nennt sie 11 Jahre 1 Monat 10 Tage alt, Tochter des Musikers Heinrich Joseph Fimpler und der Maria geb. Schulte, Horneburg Nr. 35 (STA_S_1889-024). (von Jörg bestätigt 12/2026)
 1 FAMC @F01610@
 0 @I05910@ INDI
 1 NAME Franz Heinrich /Lettmann/
@@ -64245,7 +64261,11 @@
 3 PAGE KB007, Bild 35, S. 33: 5 Februar 1881
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=35 (ID HOR_KB007-035-02)
 1 NOTE Taufeintrag unsicher: Pate2
+1 NOTE Identifizierung: Albert, Sohn von Heinrich Fimpler (Maler und Musikus) und Maria Schulte, wurde am 3.2.1881 geboren und am 5.2. getauft (HOR_KB007-035-02). Der Randvermerk der Taufe nennt eine Heirat 
+2 CONC am 12.10.1? mit Maria Strork in Münster Herz-Jesu. Das Horneburger Heiratsbuch verzeichnet den Architekten Albert Fimpler und Maria Stroth aus Münster mit dem Vermerk, am 9.10.1910 nach Münster entlas
+2 CONC sen (HOR_KB009_1-014-09). Er ist der einzige in Horneburg getaufte Albert Fimpler. (von Jörg bestätigt 12/2026)
 1 FAMC @F01610@
+1 FAMS @F01983@
 0 @I05975@ INDI
 1 NAME Wilhelmine Josephine Elisabeth /Jömann/
 1 SEX F
@@ -64948,6 +64968,17 @@
 3 PAGE KB008_2, Bild 42, S. 40: 1889 Nr.1: Tod 5. März 1 1/2 Uhr morgens?; Begr. 8. März
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=42 (ID HOR_KB008_2-042-01)
 1 NOTE Sterbeeintrag: Kind
+1 DEAT
+2 DATE 5 MAR 1889
+2 AGE 5 Jahre 1 Monat 5 Tage
+2 SOUR @S36@
+3 PAGE STA_S_2168, Bild 15, Nr. 12: am fünften März 1889 Vormittags um neun einhalb Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=15 (ID STA_S_1889-012)
+1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg; † Horneburg Nr. 35, in seiner Wohnung
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Musikers Heinrich Joseph Fimpler und der Catharina geb. Kottmann, zu Horneburg Nr. 35; Ehe: ledig
+1 NOTE Identifizierung: Theodor Gustav, Sohn von Heinrich Fimpler und Maria Schulte, wurde am 1.11.1882 getauft (HOR_KB007-038-14). Er starb am 5.3.1889, das Kirchenbuch nennt 6 Jahre und den Vater Heinrich 
+2 CONC Fimpler, Musikus (HOR_KB008_2-042-01). Das Standesamt verzeichnet am selben Tag Theodor Gustav Fimpler, Sohn des Musikers Heinrich Joseph Fimpler, Horneburg Nr. 35 (STA_S_1889-012), mit abweichendem A
+2 CONC lter (5 Jahre 1 Monat 5 Tage) und irrig der Großmutter Catharina geb. Kottmann als Mutter (vgl. (STA_H_1877-021)). (von Jörg bestätigt 12/2026)
 1 FAMC @F01610@
 0 @I06017@ INDI
 1 NAME Henrich Hubert /Tüllmann/
@@ -67382,28 +67413,6 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=48 (ID HOR_KB008_2-048-09)
 1 NOTE Sterbeeintrag: Kind, Horneburg
 1 FAMC @F01605@
-0 @I06171@ INDI
-1 NAME Theodor Gustav /Pimpler/
-1 SEX M
-1 DEAT
-2 DATE 5 MAR 1889
-2 AGE 5 Jahre 1 Monat 5 Tage
-2 SOUR @S36@
-3 PAGE STA_S_2168, Bild 15, Nr. 12: am fünften März 1889 Vormittags um neun einhalb Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=15 (ID STA_S_1889-012)
-1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg; † Horneburg Nr. 35, in seiner Wohnung
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Musikers Heinrich Joseph Pimpler? und der Catharina geb. Kottmann, zu Horneburg Nr. 35; Ehe: ledig
-0 @I06172@ INDI
-1 NAME Antonia /Pimpler/
-1 SEX F
-1 DEAT
-2 DATE 22 MAR 1889
-2 AGE 11 Jahre 1 Monat 10 Tage
-2 SOUR @S36@
-3 PAGE STA_S_2168, Bild 27, Nr. 24: am zwei und zwanzigsten März 1889 Vormittags um eins? Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=27 (ID STA_S_1889-024)
-1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 35; † Horneburg Nr. 35, in seiner Wohnung
-1 NOTE Standesamt: geb. zu Horneburg Nr. 35; Eltern: Tochter des Musikers Heinrich Joseph Pimpler? und dessen Ehefrau Maria geb. Schulte, zu Horneburg Nr. 35; Ehe: ledig
 0 @I06173@ INDI
 1 NAME Peter /Schulte/
 1 SEX M
@@ -68412,7 +68421,8 @@
 1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F01584@
 0 @I06238@ INDI
-1 NAME  /Fimpler/
+1 NAME (ohne Vornamen) /Fimpler/
+1 SEX F
 1 DEAT
 2 DATE 26 SEP 1891
 2 AGE Kind
@@ -68426,9 +68436,6 @@
 3 PAGE KB008_2, Bild 45, S. 43: 1891 Nr.8: Tod 26. Sept. morgens; Begr. 29. Sept.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=45 (ID HOR_KB008_2-045-02)
 1 NOTE Sterbeeintrag: Kind
-0 @I06239@ INDI
-1 NAME (ohne Vornamen) /Kimpler/
-1 SEX F
 1 DEAT
 2 DATE 26 SEP 1891
 2 AGE 1/2 Stunde
@@ -68437,6 +68444,11 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02170%2Fmets.xml&tx_dlf[page]=69 (ID STA_S_1891-066)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg; † Horneburg Nr. 35, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Anzeigenden und der Maria geb. Schulte; Ehe: -
+1 NOTE Identifizierung: Am 26.9.1891 starb eine Tochter von Heinrich Fimpler und Maria geb. Schulte in Horneburg Nr. 35 eine halbe Stunde nach der Geburt, ohne Vornamen (STA_S_1891-066). Das Kirchenbuch verz
+2 CONC eichnet am selben Tag das Kind Fimpler, nach der Nottaufe gestorben, Vater Heinrich Fimpler, Musikus (HOR_KB008_2-045-02). (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Die 1891 kurz nach der Geburt gestorbene Tochter (HOR_KB008_2-045-02) (STA_S_1891-066) ist ein Kind von Heinrich Joseph Fimpler und Maria Schulte, verheiratet 1877 (HOR_KB008_1-004-04
+2 CONC ). Das Standesamt nennt die Eltern Heinrich Fimpler und Maria geb. Schulte, Horneburg Nr. 35, die Wohnung dieser Familie von 1880 bis 1905. (von Jörg bestätigt 12/2026)
+1 FAMC @F01610@
 0 @I06240@ INDI
 1 NAME Maria Anna /Böhmer/
 1 SEX F
@@ -82888,10 +82900,6 @@
 3 PAGE KB009_2, Bild 26, S. 48: 1910 Nr. 32; 3. dritten Oktober 6¾ Uhr vormittags; begr. 6. Oktober 1910 VIII Reihe No 152
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=26 (ID HOR_KB009_2-026-03)
 1 NOTE Sterbeeintrag: Kind; Erkenschwick
-0 @I07460@ INDI
-1 NAME Albert /Fimpler/
-1 SEX M
-1 FAMS @F01983@
 0 @I07461@ INDI
 1 NAME Maria /Stroth/
 1 SEX F
@@ -102568,6 +102576,7 @@
 1 HUSB @I05699@
 1 WIFE @I05700@
 1 CHIL @I05698@
+1 CHIL @I05906@
 0 @F01566@ FAM
 1 HUSB @I05162@
 1 WIFE @I05170@
@@ -103127,6 +103136,7 @@
 1 CHIL @I06089@
 1 CHIL @I06145@
 1 CHIL @I06202@
+1 CHIL @I06238@
 1 CHIL @I06308@
 1 CHIL @I06372@
 1 CHIL @I06449@
@@ -107134,7 +107144,7 @@
 3 PAGE KB009_1, Bild 14, S. 12: 6. September 1910
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=14 (ID HOR_KB009_1-014-07)
 0 @F01983@ FAM
-1 HUSB @I07460@
+1 HUSB @I05974@
 1 WIFE @I07461@
 1 MARR
 2 DATE 9 OCT 1910
