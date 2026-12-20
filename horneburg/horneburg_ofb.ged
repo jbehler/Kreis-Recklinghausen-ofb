@@ -92581,10 +92581,10 @@
 2 DATE 8 DEC 1673
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilhelmus Plankerman, Petrus Liphaus, Custos
-2 NOTE praemissis tribus proclamationibus in dieser Kirche copuliert („me Custode Liphaus“)
+2 NOTE praemissis tribus proclamationibus in dieser Kirche copuliert („me Custode Liphaus“), Br_NN 12/2026 korrigiert (vorher Schmidt)
 2 SOUR @S77@
 3 PAGE KB001_2, Bild 10, S. 126: Anno 1673 den 8 Xbris copulirt
-3 NOTE 0.08 0.05 0.50 0.30 (ID HOR_KB001_2-010-01)
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_2/?pg=10 (ID HOR_KB001_2-010-01)
 0 @F00306@ FAM
 1 HUSB @I00737@
 1 CHIL @I00736@
@@ -96112,10 +96112,10 @@
 2 DATE 14 MAR 1747
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: D. Henricus Adolphus Plankerman, Joannes Christophorus Overdick
-2 NOTE von Aufgeboten dispensiert
+2 NOTE von Aufgeboten dispensiert, Dispens in bannis et tempore clauso durch den Generalvikar Köln am 16.2.1747 (GVP080 Bl. 37, Bild 66: „Joe Bernardo Behlers et Maria Catharina Schülte parochiae Horneburgensis, desponsatis“), siehe quellen/gvp/ve
 2 SOUR @S78@
 3 PAGE KB002_2, Bild 13, S. 119 (61): 1747 14ta Martij
-3 NOTE 0.49 0.69 0.93 0.95 (ID HOR_KB002_2-013-04)
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=13 (ID HOR_KB002_2-013-04)
 1 CHIL @I02550@
 1 CHIL @I02589@
 1 CHIL @I02633@
