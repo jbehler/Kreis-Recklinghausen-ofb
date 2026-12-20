@@ -269,6 +269,22 @@ def rollen_ids(personen):
     return {k: next(iter(v)) for k, v in ids.items() if len(v) == 1 and v <= bekannt}
 
 
+def familienrollen_ahsen():
+    """Nur bereits verknüpfte Trauungen und Kindertaufen aus dem Ahsener OFB."""
+    pfad = AHS / "ofb_familien.csv"
+    rollen = defaultdict(set)
+    if pfad.exists():
+        for f in lies(pfad):
+            for partner, rolle, elternteil in (("Mann", "Bräutigam", "Vater"), ("Frau", "Braut", "Mutter")):
+                # Ohne eigene Taufe ist die Person nur innerhalb dieser Ehe bestimmt.
+                bezug = f[partner + "_Taufe_ID"] or f["Heirat_ID"] + ":" + rolle
+                rollen[f["Heirat_ID"], rolle].add(bezug)
+                for taufe in f["Kinder_Taufe_IDs"].split(","):
+                    if taufe.strip():
+                        rollen[taufe.strip(), elternteil].add(bezug)
+    return {k: next(iter(v)) for k, v in rollen.items() if len(v) == 1}
+
+
 ROLLEN = {
     "Taufen": [("Vater", "Vater_Vorname", "Vater_Nachname"), ("Mutter", "Mutter_Vorname", "Mutter_Nachname")],
     "Heiraten": [("Bräutigam", "Br_VN", "Br_NN"), ("Braut", "Braut_VN", "Braut_NN")],
@@ -280,6 +296,8 @@ def ds_familien(erg, ziel, namen):
     personen = hor_ofb("ofb_personen.csv")
     fam, jz, wolke = [], [], []
     zuordnung = rollen_ids(personen)
+    ofb_namen = {p["PID"]: (p["Vorname"] + " " + p["Familienname"]).strip() for p in personen}
+    ahsen = familienrollen_ahsen()
     netznamen = {}
     ordner = ziel / "nennungen"
     ordner.mkdir()
@@ -302,8 +320,11 @@ def ds_familien(erg, ziel, namen):
                 k = namen.schluessel(ort, n)
                 pid = zuordnung.get((z["ID"], rolle), "") if ort == "Horneburg" else ""
                 typ = "Begräbnis" if rolle == "Tod" and not z.get("Datum_Tod") and z.get("Datum_Begraebnis") else rolle
-                belege[k].append(dict(datum=d, rolle=typ, name=(z[vn] + " " + z[nn]).strip(), id=z["ID"],
-                                      pid=pid, link=(z.get(None) or [z["Link"]])[-1], band=z.get("Band", "")))
+                beleg = dict(datum=d, rolle=typ, name=(z[vn] + " " + z[nn]).strip(), id=z["ID"],
+                             pid=pid, link=(z.get(None) or [z["Link"]])[-1], band=z.get("Band", ""))
+                if ort == "Ahsen" and (z["ID"], rolle) in ahsen:
+                    beleg["bezug"] = ahsen[z["ID"], rolle]
+                belege[k].append(beleg)
                 nennung[k] += 1
                 geschrieben[k][n] += 1
                 if ort != "Horneburg":
@@ -317,7 +338,7 @@ def ds_familien(erg, ziel, namen):
                 n = name_sauber(p["Familienname"])
                 if n:
                     k = namen.schluessel(ort, n)
-                    traeger[k][p["PID"]] = (p["Vorname"] + " " + p["Familienname"]).strip()
+                    traeger[k][p["PID"]] = ofb_namen[p["PID"]]
                     anzahl[k] += 1
                     schreibw[k][n] += 1
         else:
@@ -339,8 +360,8 @@ def ds_familien(erg, ziel, namen):
             if ort == "Horneburg":
                 netznamen[anzeige[k]] = sorted(genannt.union(weitere))
             datei = f"{ort.lower()}_{nr}.json"
-            (ordner / datei).write_text(json.dumps(dict(belege=zeilen, weitere=weitere),
-                                                   ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            inhalt = dict(belege=zeilen, weitere=weitere, personen={pid: ofb_namen[pid] for pid in sorted(genannt)})
+            (ordner / datei).write_text(json.dumps(inhalt, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             andere = sorted(set(geschrieben[k] or schreibw[k]) - {anzeige[k]})
             wolke.append([ort, anzeige[k], anzahl[k], " / ".join(andere), datei])
     schreib(ziel / "familien.csv", ["Ort", "Familienname", "Personen", "Nennungen", "Von", "Bis", "Schreibweisen"], fam)
