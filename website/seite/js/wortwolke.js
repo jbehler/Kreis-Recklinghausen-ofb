@@ -58,6 +58,103 @@
     }
   }
 
+  function bildansicht(bild) {
+    const rahmen = element('div', '', 'wortansicht');
+    const leiste = element('div', '', 'wortwerkzeuge');
+    const fenster = element('div', '', 'wortfenster');
+    fenster.tabIndex = 0;
+    fenster.setAttribute('role', 'group');
+    fenster.setAttribute('aria-label', 'Wortwolke mit Plus und Minus zoomen, mit Pfeiltasten verschieben');
+    fenster.append(bild);
+    rahmen.append(leiste, fenster);
+    function knopf(text, titel, aktion) {
+      const b = element('button', text);
+      b.type = 'button';
+      b.title = titel;
+      b.setAttribute('aria-label', titel);
+      b.onclick = aktion;
+      leiste.append(b);
+      return b;
+    }
+
+    const flaeche = d3.select(fenster);
+    const offen = () => document.fullscreenElement === rahmen || rahmen.classList.contains('wortvoll');
+    const zoom = d3.zoom().scaleExtent([1, 4]).clickDistance(4)
+      .filter(ev => ev.type === 'wheel' ? offen() || ev.ctrlKey || ev.metaKey : !ev.button && !ev.ctrlKey)
+      .on('zoom', ({transform: t}) => {
+        bild.style.transform = 'translate(' + t.x + 'px,' + t.y + 'px) scale(' + t.k + ')';
+        prozent.textContent = Math.round(t.k * 100) + ' %';
+        minus.disabled = t.k <= 1;
+        plus.disabled = t.k >= 4;
+        fenster.classList.toggle('vergroessert', t.k > 1);
+      });
+    const skalieren = faktor => flaeche.call(zoom.scaleBy, faktor);
+    const einpassen = () => flaeche.call(zoom.scaleTo, 1);
+    const minus = knopf('−', 'Verkleinern', () => skalieren(1 / 1.25));
+    const prozent = element('output');
+    leiste.append(prozent);
+    const plus = knopf('+', 'Vergrößern', () => skalieren(1.25));
+    knopf('Einpassen', 'Einpassen', einpassen);
+    const voll = knopf('⛶ Vollbild', 'Vollbild öffnen', async () => {
+      if (offen()) return schliessen();
+      try {
+        await rahmen.requestFullscreen();
+      } catch {
+        // Auch auf Geräten ohne Vollbild-API den verfügbaren Bildschirm nutzen.
+        if (rahmen.isConnected) rahmen.classList.add('wortvoll');
+        vollbildstatus();
+      }
+    });
+    function vollbildstatus() {
+      const aktiv = offen();
+      voll.textContent = aktiv ? '× Beenden' : '⛶ Vollbild';
+      voll.title = aktiv ? 'Vollbild beenden' : 'Vollbild öffnen';
+      voll.setAttribute('aria-label', voll.title);
+      voll.setAttribute('aria-pressed', String(aktiv));
+    }
+    function schliessen() {
+      if (document.fullscreenElement === rahmen) document.exitFullscreen();
+      rahmen.classList.remove('wortvoll');
+      vollbildstatus();
+    }
+    rahmen.onfullscreenchange = vollbildstatus;
+    vollbildstatus();
+    rahmen.onkeydown = ev => {
+      if (ev.key === 'Escape' && offen()) return schliessen();
+      if (ev.target !== fenster) return;
+      const pfeile = {ArrowLeft: [1, 0], ArrowRight: [-1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1]};
+      if (ev.key === '+' || ev.key === '=') skalieren(1.25);
+      else if (ev.key === '-') skalieren(1 / 1.25);
+      else if (ev.key === '0') einpassen();
+      else if (Object.hasOwn(pfeile, ev.key)) {
+        const schritt = 60 / d3.zoomTransform(fenster).k;
+        flaeche.call(zoom.translateBy, ...pfeile[ev.key].map(n => n * schritt));
+      } else return;
+      ev.preventDefault();
+    };
+    bild.ondragstart = ev => ev.preventDefault();
+    flaeche.call(zoom).on('dblclick.zoom', null);
+    // Beim Größenwechsel denselben Bildausschnitt um die Mitte behalten.
+    let vorher;
+    const groesse = new ResizeObserver(() => {
+      const w = fenster.clientWidth, h = fenster.clientHeight;
+      if (!w || !h) return;
+      const breite = Math.min(w, h * 16 / 9), hoehe = breite * 9 / 16;
+      const t = d3.zoomTransform(fenster);
+      const x = vorher ? t.invertX(vorher.w / 2) / vorher.breite : 0.5;
+      const y = vorher ? t.invertY(vorher.h / 2) / vorher.hoehe : 0.5;
+      vorher = {w, h, breite, hoehe};
+      bild.style.width = breite + 'px';
+      bild.style.height = hoehe + 'px';
+      zoom.translateExtent([[0, 0], [breite, hoehe]]);
+      flaeche.call(zoom.translateTo, x * breite, y * hoehe);
+    });
+    groesse.observe(fenster);
+    return {rahmen, schliessen, abbauen: () => { schliessen(); groesse.disconnect(); }};
+  }
+
+  let ansicht;
+  window.addEventListener('hashchange', () => ansicht?.schliessen());
   function wolke(el, ort, namen, positionen) {
     const pfad = '#' + ort + '/namen/wolke/';
     const kopf = element('div', '', 'wortkopf');
@@ -77,6 +174,8 @@
       if (!positionen?.[name]) continue;
       const [x, y, w, h] = positionen[name];
       const a = element('a');
+      // Für die Tastatur steht die alphabetische Namensauswahl bereit.
+      a.tabIndex = -1;
       a.href = url;
       a.title = name;
       a.setAttribute('aria-label', name);
@@ -85,7 +184,11 @@
     }
     auswahl.onchange = () => { if (auswahl.value) location.hash = auswahl.value; };
     kopf.append(element('span', 'Wähle einen Familiennamen für die Liste aller Nennungen.'), auswahl);
-    el.replaceChildren(kopf, bild);
+    el.replaceChildren(kopf);
+    if (positionen) {
+      ansicht = bildansicht(bild);
+      el.append(ansicht.rahmen);
+    }
   }
 
   dash.draw('wolke', el => {
@@ -97,6 +200,8 @@
     const ziel = daten.find(r => encodeURIComponent(r.Familienname) === location.hash.split('/')[3]);
     const key = ziel?.Datei || ort;
     if (el.dataset.anzeige === key) return;
+    ansicht?.abbauen();
+    ansicht = null;
     if (!ziel) {
       const pos = dash.data('wortpositionen');
       if (pos.status === 'loading') return;

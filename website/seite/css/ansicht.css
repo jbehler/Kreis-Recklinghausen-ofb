@@ -228,6 +228,36 @@ body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { heigh
   .diagrammkopf { flex-wrap: wrap; }
 }
 
+.wortansicht { display: flex; flex-direction: column; gap: 10px; }
+.wortansicht:is(:fullscreen, .wortvoll) {
+  position: fixed; inset: 0; z-index: 1000; background: var(--color-panel);
+  padding: 10px; box-sizing: border-box;
+}
+body:has(.wortvoll) { overflow: hidden; }
+.wortwerkzeuge { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.wortwerkzeuge button {
+  font: inherit; font-size: 15px; color: var(--color-fg); background: var(--color-bg);
+  border: 1px solid var(--color-border-line); border-radius: 8px; min-height: 40px;
+  min-width: 40px; padding: 4px 10px; cursor: pointer;
+}
+.wortwerkzeuge button:is(:first-child, :nth-child(3)) { font-size: 21px; }
+.wortwerkzeuge button:disabled { opacity: .45; cursor: default; }
+.wortwerkzeuge button:last-child { margin-left: auto; }
+.wortwerkzeuge button:enabled:hover, .wortwerkzeuge button[aria-pressed=true] { color: var(--akzent); background: var(--hell); }
+.wortwerkzeuge output { width: 5ch; text-align: center; font-size: 14px; font-variant-numeric: tabular-nums; }
+.wortfenster {
+  position: relative; aspect-ratio: 16 / 9; overflow: clip; background: white;
+  border-radius: var(--cds-radius); touch-action: pan-y; user-select: none;
+}
+.wortansicht:is(:fullscreen, .wortvoll) .wortfenster { flex: 1; min-height: 0; aspect-ratio: auto; touch-action: none; }
+.wortfenster.vergroessert { cursor: grab; touch-action: none; }
+.wortfenster.vergroessert:active, .wortfenster.vergroessert:active a { cursor: grabbing; }
+.wortfenster .wortbild { position: absolute; inset: 0 auto auto 0; transform-origin: 0 0; }
+.wortfenster img { height: 100%; }
+@media (max-width: 440px) {
+  .wortwerkzeuge { gap: 4px; }
+  .wortwerkzeuge button { font-size: 13px; padding-inline: 5px; min-width: 35px; }
+}
 /* Die Klickflächen skalieren mit dem Wortwolkenbild. */
 .wortbild a { position: absolute; border-radius: 3px; }
 .wortbild a:is(:hover, :focus-visible) { outline: 2px solid #11695c; background: #11695c22; z-index: 1; }
