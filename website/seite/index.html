@@ -354,18 +354,24 @@ body.netz-vollbild-offen { overflow: hidden; }
     <div id="netz-verbindung" class="n-verbindung" data-n="verbindung" hidden>
       <p>Wähle zwei oder drei Personen. Das Netz zeigt alle gefundenen Wege zusammen. Für jedes verbundene Paar kannst du einen eigenen Stammbaum öffnen.</p>
       <form class="n-ctrl" data-n="verbindung-suche">
-        <label>Erste Person
-          <input data-n="person1" list="ofb-netz-person1" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
+        <div class="n-suchfeld">
+          <label for="ofb-netz-feld1">Erste Person</label>
+          <input id="ofb-netz-feld1" data-n="person1" list="ofb-netz-person1" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
+          <button type="button" aria-label="Erste Person entfernen" title="Erste Person entfernen">×</button>
           <datalist id="ofb-netz-person1"></datalist>
-        </label>
-        <label>Zweite Person
-          <input data-n="person2" list="ofb-netz-person2" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
+        </div>
+        <div class="n-suchfeld">
+          <label for="ofb-netz-feld2">Zweite Person</label>
+          <input id="ofb-netz-feld2" data-n="person2" list="ofb-netz-person2" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
+          <button type="button" aria-label="Zweite Person entfernen" title="Zweite Person entfernen">×</button>
           <datalist id="ofb-netz-person2"></datalist>
-        </label>
-        <label>Dritte Person (optional)
-          <input data-n="person3" list="ofb-netz-person3" autocomplete="off" placeholder="Name oder GEDCOM-ID">
+        </div>
+        <div class="n-suchfeld">
+          <label for="ofb-netz-feld3">Dritte Person (optional)</label>
+          <input id="ofb-netz-feld3" data-n="person3" list="ofb-netz-person3" autocomplete="off" placeholder="Name oder GEDCOM-ID">
+          <button type="button" aria-label="Dritte Person entfernen" title="Dritte Person entfernen">×</button>
           <datalist id="ofb-netz-person3"></datalist>
-        </label>
+        </div>
         <label>Art der Verbindung
           <select class="dash-select" data-n="verbindung-art">
             <option value="alle">Kürzeste Verbindung</option>
@@ -1144,6 +1150,11 @@ body.netz-vollbild-offen { overflow: hidden; }
         vorschau = new Set(liste);
         zeichnen();
       }
+      input.closest('.n-suchfeld').querySelector('button').addEventListener('click', () => {
+        input.value = '';
+        input.dispatchEvent(new Event('input', {bubbles: true}));
+        input.focus();
+      });
       input.addEventListener('input', () => {
         beiEingabe();
         vorschlaegeZeigen();
@@ -1157,11 +1168,6 @@ body.netz-vollbild-offen { overflow: hidden; }
       };
     }
     const findeUmfeld = personensuche(eingabe, alle, () => { feld('fehler').hidden = true; });
-    feld('suche-leeren').addEventListener('click', () => {
-      eingabe.value = '';
-      eingabe.dispatchEvent(new Event('input', {bubbles: true}));
-      eingabe.focus();
-    });
     const suchfehler = (anzahl) => anzahl
       ? format(anzahl) + ' Treffer. Bitte einen Vorschlag oder die GEDCOM-ID auswählen.'
       : 'Kein Treffer für diese Eingabe.';
