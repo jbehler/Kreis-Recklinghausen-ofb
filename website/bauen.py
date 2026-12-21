@@ -1033,6 +1033,21 @@ def personenbelege(ziel, lebensdaten, wikitree):
             q = dict(art=typ, ort=ort, datum=tag or "", link=link)
             if "Band" in r:
                 q["band"] = r["Band"]
+            if datei == "taufen":
+                tauftag = datum(tag)
+                geburt = (geburt_aus_bemerkung(r["Bemerkung"], tauftag) if tauftag
+                          else geburt_in_angabe(r["Bemerkung"]))
+            else:
+                geburt = geburt_in_angabe(r.get("Geburtsdatum_Geburtsort")) or geburt_in_angabe(r.get("Alter"))
+            if geburt:
+                q["geburt"] = geburt.isoformat()
+            for feld, spalte in (("beisetzung", "Datum_Begraebnis"), ("sterbeort", "Sterbeort"),
+                                 ("wohnsitz", "Wohnort"), ("stand", "Stand_Beruf"),
+                                 ("stand_ort", "Stand_Beruf_Ort"), ("todesursache", "Todesursache")):
+                if r.get(spalte):
+                    q[feld] = r[spalte]
+            if datei == "heiraten" and re.match(r"\s*Proklamation", r["Bemerkung"]):
+                q["proklamation"] = True
             quellen[r["ID"]] = q
 
     for r in lies(DAT / "taufen_datteln.csv"):
@@ -1065,6 +1080,36 @@ def personenbelege(ziel, lebensdaten, wikitree):
 
     personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
     familien = {f["FID"]: f for f in lies(HOR / "ofb_familien.csv")}
+    namen = {pid: (p["Vorname"] + " " + p["Familienname"]).strip() or "Name unbekannt"
+             for pid, p in personen.items()}
+
+    def angehoeriger(pid, rolle):
+        return dict(id=pid, name=namen[pid], rolle=rolle, daten=lebensdaten.get(pid, []))
+
+    def angehoerige(p):
+        pid = p["PID"]
+        angehoerige = []
+        eltern = familien.get(p["Eltern_Familie"])
+        if eltern:
+            for spalte, rolle in (("Mann", "Vater"), ("Frau", "Mutter")):
+                if eltern[spalte]:
+                    angehoerige.append(angehoeriger(eltern[spalte], rolle))
+            for kind in filter(None, eltern["Kinder"].split(", ")):
+                if kind != pid:
+                    angehoerige.append(angehoeriger(kind, "Geschwister"))
+        for fid in filter(None, p["Ehe_Familien"].split(", ")):
+            familie = familien[fid]
+            partner = familie["Frau"] if familie["Mann"] == pid else familie["Mann"]
+            if partner and partner != pid:
+                heiraten = re.findall(r"\(([^)]+)\)", familie["Heirat"])
+                verheiratet = any(i in quellen and not quellen[i].get("proklamation") for i in heiraten)
+                rolle = "Ehepartner" if verheiratet else "Weiterer Elternteil" if familie["Kinder"] else "Partner im OFB"
+                angehoerige.append(angehoeriger(partner, rolle))
+            for kind in filter(None, familie["Kinder"].split(", ")):
+                if kind != pid:
+                    angehoerige.append(angehoeriger(kind, "Kind"))
+        return list({(a["id"], a["rolle"]): a for a in angehoerige}.values())
+
     # Tauf-IDs bleiben auch bei einer Neunummerierung der Personen stabil.
     getaufte = {p["Taufe_ID"]: pid for pid, p in personen.items() if p["Taufe_ID"]}
     akten = defaultdict(list)
@@ -1110,7 +1155,9 @@ def personenbelege(ziel, lebensdaten, wikitree):
         ids = sorted(set(eigene) | weitere.keys() | refs)
         gesamt = len(ids) + len({a["signatur"] for a in akten.get(pid, [])}) + len(zeitungen.get(pid, []))
         quellenanzahl[pid] = [gesamt, len(weitere)]
-        pakete[pid[:-2]][pid] = dict(eigene=eigene, weitere=weitere, texte=texte[pid],
+        pakete[pid[:-2]][pid] = dict(name=namen[pid], daten=lebensdaten.get(pid, []),
+                                       auswaertig=p["Auswaertig"] == "J", familie=angehoerige(p),
+                                       eigene=eigene, weitere=weitere, texte=texte[pid],
                                        quellen={i: quellen[i] for i in ids})
         if pid in zeitungen:
             pakete[pid[:-2]][pid]["zeitungen"] = zeitungen[pid]
@@ -1256,12 +1303,12 @@ def versionieren(ziel):
             h.update(f.relative_to(ziel).as_posix().encode())
             h.update(f.read_bytes())
     v = h.hexdigest()[:10]
-    index = ziel / "index.html"
-    s = index.read_text(encoding="utf-8")
-    s = re.sub(r'((?:src|href)="(?:js|css|lib)/[^"?]+)"', rf'\1?v={v}"', s)
-    s = s.replace("<html lang=\"de\">", f"<html lang=\"de\" data-version=\"{v}\">", 1)
-    s = s.replace("fetch('daten/stand.json')", f"fetch('daten/stand.json?v={v}')")
-    index.write_text(s, encoding="utf-8")
+    for seite in ziel.glob("*.html"):
+        s = seite.read_text(encoding="utf-8")
+        s = re.sub(r'((?:src|href)="(?:js|css|lib)/[^"?]+)"', rf'\1?v={v}"', s)
+        s = s.replace("<html lang=\"de\">", f"<html lang=\"de\" data-version=\"{v}\">", 1)
+        s = s.replace("fetch('daten/stand.json')", f"fetch('daten/stand.json?v={v}')")
+        seite.write_text(s, encoding="utf-8")
 
 
 def main():

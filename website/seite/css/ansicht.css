@@ -157,8 +157,9 @@
 #netz .n-kopf { display: flex; align-items: center; gap: 5px; background: var(--hell); padding: 6px 10px; }
 #netz .n-kopf strong { flex: 1; max-height: 4.5em; overflow: auto; font-size: 16px; }
 #netz .n-kopf button { padding: 0; min-width: 36px; font-size: 20px; text-align: center; }
-#netz .n-stammbaum { display: flex; gap: 6px; padding: 8px 10px 0; }
-#netz .n-stammbaum button { flex: 1; padding: 4px; font-size: 13px; font-weight: 600; color: var(--akzent); text-align: center; }
+#netz .n-stammbaum { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 10px 0; }
+#netz .n-stammbaum .n-btn { flex: 1; padding: 4px; font-size: 13px; font-weight: 600; color: var(--akzent); text-align: center; }
+#netz .n-stammbaum a.n-btn { flex-basis: 100%; display: grid; place-items: center; text-decoration: none; }
 #netz .n-inhalt { overflow: auto; overscroll-behavior: contain; padding: 10px 15px 16px; }
 #netz .n-inhalt h4, #netz .n-inhalt summary { font-size: 15px; color: var(--akzent); margin: 10px 0 4px; }
 #netz .n-inhalt a { color: var(--akzent); text-decoration: underline; text-underline-offset: 3px; }
