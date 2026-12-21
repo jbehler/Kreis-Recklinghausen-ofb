@@ -1,0 +1,28 @@
+Paket;Nr;ID;Feld;Bisher;Vergleich_Quelle;Vergleich;Einschaetzung;Hinweis;Entscheidung;Lesung_Joerg;Kommentar_Joerg
+1;01;JUD_P8-124-167-01;Kind_VN;Pali?;;;unklar;Vorname des Kindes (Tochter, 1858) nicht sicher lesbar. Bitte eigene Lesung oder beibehalten;;;
+1;02;JUD_P8-124-167-01;Stand_Vater;jüdischer Anstreichermeister?;Nr. 124 Bild 178 (1859);Anstreicher und Verzierer;gestützt;Der Eintrag 1859 zum Bruder Leopold [[JUD_P8-124-178-01]] nennt Meyer Hellwitz Anstreicher und Verzierer. J entfernt das ?;;;
+1;03;JUD_P8-124-183-02;Kind_VN;Feidel?;;;unklar;Vorname des Kindes (1857, Commission III Ahsen/Datteln) nicht sicher lesbar;;;
+1;04;JUD_P8-124-182-01;Braut_Name;Frommet Hanf?;Nr. 125 Bild 118 (Tod 1863, eingetragen 1867);Fanny Hecht geb. Hanf;gestützt;Der Sterbeeintrag der Ehefrau von Samuel Hecht [[JUD_P8-125-118-04]] hat Hanf (mittlerer Buchstabe verkleckst). J entfernt das ? bei Hanf, auch beim Vater Abraham Hanf?;;;
+1;05;JUD_P8-124-184-01;Mutter;Fanni geborene Hanf?;Nr. 125 Bild 118;Fanny Hecht geb. Hanf;gestützt;Wie oben. J entfernt das ?;;;
+1;06;JUD_P8-125-012-01;Mutter;Fanni geboren Hanf?;Nr. 125 Bild 118;Fanny Hecht geb. Hanf;gestützt;Wie oben. J entfernt das ?;;;
+1;07;JUD_P8-125-118-04;Name;Fanny Hecht geb. Hanf;Nr. 124 Bild 182 (Heirat 1858);Frommet Hanf?;unklar;Mittlerer Buchstabe verkleckst, Hanf passt zu den drei anderen Stellen. J bestätigt Hanf, Unsicher-Vermerk entfällt;;;
+1;08;JUD_P8-125-010-02;Kind_VN;Michel? Otto;;;unklar;Erster Vorname des Sohnes von Dr. Jacob Levi (1860) nicht sicher;;;
+1;09;JUD_P8-125-011-02;Kind_VN;Rubert?;;;unklar;Vorname des Sohnes von Abraham Mendel, Ahsen (1860), Text läuft auf Bild 12 weiter;;;
+1;10;JUD_P8-125-027-01;Kind_VN;Nettgen?;;;unklar;Vorname der Tochter von Levi Jacob Klein und Hanna Rosenthal (1861);;;
+1;11;JUD_P8-125-028-01;Braut_Name;Bertha Klarbach?;Nr. 112 Bild 9 (Geburt Max 1861) und Nr. 125 Bild 79 (Tod 1864);Bertha geborne Klarbach;gestützt;Geburt des Sohnes Max [[JUD_P8-112-009-07]] und Tod der Ehefrau [[JUD_P8-125-079-02]] haben Klarbach. J entfernt das ?;;;
+1;12;JUD_P8-125-028-01;Br_Stand;Viehhändler?;;;unklar;Stand des Bräutigams Joseph Klein, später Metzger bzw. Handelsmann;;;
+1;13;JUD_P8-125-028-02;Br_Name;Hertz? Rosenthal;Nr. 112 (Geburten ab 1866);Herz Rosenthal × Julie Leeser;gestützt;Die Kinder ab 1866 (z. B. [[JUD_P8-112-014-01]]) haben Herz Rosenthal und Julie geb. Leeser. J entfernt das ?;;;
+1;14;JUD_P8-125-033-01;Braut_Wohnort;Datteln?;;;unklar;Wohnort der Braut Gelle Lippers;;;
+1;15;JUD_P8-125-033-01;Braut_Eltern;Israel Lippers und Dina? geborene Michel;;;unklar;Vorname der Brautmutter;;;
+1;16;JUD_P8-124-100-02;Name;Steinberg? Levi;;;unklar;Steinberg oder Heinberg, Metzger aus Niederbreisig, 1854 in Recklinghausen gestorben;;;
+1;17;JUD_P8-125-055-01;Name;Lena Rosenberg geboren Bonei?;Nr. 30 Bild 39 (1832);Lea Bonheur;gestützt;Geburtsname der Frau von Levi Rosenberg, Horneburg. In Nr. 30 [[JUD_P8-030-039-01]] Bonheur, im Standesamt [[STA_S_1883-103]] Bonem?. Lesung hier offen;;;
+1;18;JUD_P8-125-144-01;Name;Piners? Löwenthal;;;unklar;Vorname des 84-jährigen Handelsmanns in Waltrop (gest. 3.7.1870), Pinas oder Pincus wäre denkbar;;;
+1;19;JUD_P8-125-144-01;Eintragungstag;den ?ten Juli 1870 (gelesen ersten);;;widerspruch;Gelesen ersten Juli, Tod am 3., Anzeige am 4. Juli. Vielleicht achten;;;
+1;20;JUD_P8-125-179-03;Name;Josephine Pins;;;unklar;Pins oder Pius. Ein Joseph Pins heiratete 1865 Julie Rosenthal [[JUD_P8-113-006-03]];;;
+1;21;JUD_P8-125-179-03;Eintragungstag;den ?ten October 1873 (gelesen ersten);;;widerspruch;Anzeige vom 4. October, gelesen eingetragen am ersten;;;
+1;22;JUD_P8-125-146-01;Alter;neun? Jahre;Nr. 112 Bild 9 (Geburt 2.11.1861);Max, Sohn von Joseph Klein und Bertha Klarbach;unklar;Zahlwort undeutlich. Nach der Geburt [[JUD_P8-112-009-07]] wäre er knapp 9. J = neun und Verknüpfung mit dieser Geburt;;;
+1;23;JUD_P8-125-139-02;Zuordnung;Leonora Klein (gest. 20.5.1869) = ?;Nr. 112 Bild 15;Helena, Tochter von Joseph Moses Klein und Mina Katz, geb. 1.1.1868;vorschlag;Keine Leonora in Nr. 112, Helena ist die einzige passende Tochter. J verknüpft, N lässt offen;;;
+1;24;JUD_P8-125-139-01;Datum;Tod am zweiten April 1869, Anzeige vom ersten April;;;widerspruch;Anzeige liegt laut Lesung vor dem Tod. Bitte Datum der Anzeige oder Sterbetag prüfen;;;
+1;25;JUD_P8-125-116-03;Datum;am siebenten dieses Monats (Juni 1867);;;unklar;Siebenten oder siebzehnten, Text beginnt auf Bild 116 und läuft auf Bild 118 weiter;;;
+1;26;JUD_P8-125-116-03;Ursache;Kopfgicht?;;;unklar;Todesursache der 22-jährigen Jeanette Cosmann;;;
+1;27;JUD_P8-125-188-01;Stand_Beruf;Wittwe des ?händlers Isaac Leeser;;;unklar;Beruf des Ehemanns, Wortanfang unklar. Isaac Leser starb 1867 als Handelsmann [[JUD_P8-125-116-02]];;;
