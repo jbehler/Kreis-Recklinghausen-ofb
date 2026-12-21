@@ -2675,7 +2675,6 @@ I02626;Angela Elisabetha;Ellinghaus;w;;;1751-06-03 (HOR_KB002_2-015-08);;;;F0089
 I02627;Joannes Theodorus;Steinkuhle;m;;;1751-07-06 (HOR_KB002_2-016-01);;;;F00898;;;;
 I02628;Maria Isabella;Hemerde;w;;;1751-07-06 (HOR_KB002_2-016-01);;;;F00898;;;;
 I02629;Maria Joanna Henrietta Sybilla;Körver;w;1751-09-11;HOR_KB002_1-027-08;;;;F00877;;;;;
-I02630;Mechtildis Elisabetha Adolphina Ursula;Hemerde;w;1751-09-28;HOR_KB002_1-028-01;;;;F00864;;;;;
 I02631;Joannes Casparus Josephus;Mues;m;1751-09-29;HOR_KB002_1-028-02;1779-06-29 (HOR_KB004-007-03);;;F00879;F01044;;;;
 I02632;Joanna Maria Angela Elisabetha;Schulte;w;1751-09-29;HOR_KB002_1-028-03;;1752-06-07;HOR_KB002_3-018-15;F00821;;;;;
 I02633;Joannes Adolphus;Behlers;m;1751-11-06;HOR_KB002_1-028-04;;;;F00878;;;;;
@@ -3233,7 +3232,7 @@ I03189;Joannes Henricus;Averbeck;m;;;;1776-04;HOR_KB002_3-029-14;;;;;;
 I03190;Anna Gertrudis;Kalhoff;w;;;;1776-04-01;HOR_KB002_3-029-13;;;;;;
 I03191;Anna Christina;Steinkuhle;w;;;;1776-04-07;HOR_KB002_3-029-15;;;;;;
 I03192;Johann Georg;Stratman;m;;;1776-04-08 (HOR_KB002_2-025-07);1809-12-28;HOR_KB005-013-32;;F01030;;;;
-I03193;Elisabetha Mechtildis;Hemerde;w;;;1776-04-08 (HOR_KB002_2-025-07);1820-01-16;HOR_KB005-024-02;;F01030;;;;
+I03193;Mechtildis Elisabetha Adolphina Ursula;Hemerde;w;1751-09-28;HOR_KB002_1-028-01;1776-04-08 (HOR_KB002_2-025-07);1820-01-16;HOR_KB005-024-02;F00864;F01030;;;;
 I03194;Casparus Arnoldus;Holtfort;m;1776-05-15;HOR_KB002_1-052-02;;;;F01028;;;;;
 I03195;Joannes Theodorus;Holtfort;m;;;;;;;F01028;;;;
 I03196;Anna Catharina;Forthmans;w;;;;;;;F01028;;;;
