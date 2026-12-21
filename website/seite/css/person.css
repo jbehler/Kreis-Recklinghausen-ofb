@@ -9,7 +9,7 @@
   background: var(--profil-kopf);
   border-bottom: 1px solid var(--color-border-line);
 }
-.person-pfad, .person-abschnitte {
+.person-abschnitte {
   display: flex;
   flex-wrap: wrap;
   gap: 12px 24px;
@@ -17,39 +17,47 @@
   font-size: .875rem;
 }
 .person-pfad {
-  justify-content: space-between;
-  align-items: flex-start;
-  padding-block: 20px 12px;
+  padding-block: 10px 6px;
   color: var(--profil-akzent);
+  font-size: .875rem;
+}
+.person-aktionen, .person-netzlinks {
+  display: grid;
+  justify-items: start;
+  gap: 3px;
 }
 .person-netzlinks {
-  display: grid;
-  justify-items: end;
-  gap: 6px;
-  margin-inline-start: auto;
+  color: var(--profil-akzent);
+  font-size: .875rem;
+  line-height: 1.35;
 }
 .person-steckbrief {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 16px;
+  padding-bottom: 12px;
+}
+.person-identitaet {
   display: flex;
-  flex-wrap: wrap;
-  gap: 16px 24px;
-  align-items: center;
-  padding-block: 20px 38px;
+  gap: 16px;
+  align-items: flex-start;
 }
 #person-initialen {
   display: grid;
   place-items: center;
-  flex: 0 0 82px;
-  height: 82px;
+  flex: 0 0 64px;
+  height: 64px;
   border: 1px solid var(--profil-akzent);
   border-radius: 50%;
   background: var(--color-panel);
   color: var(--profil-akzent);
   font: 1.65rem var(--font-anthropic-serif);
 }
-.person-steckbrief > div:nth-child(2) { flex: 1 1 250px; min-width: 0; }
+.person-identitaet > div { min-width: 0; }
 .person-steckbrief h1 {
   margin: 0;
-  font: 400 clamp(1.9rem, 5vw, 3rem)/1.13 var(--font-anthropic-serif);
+  font: 400 clamp(1.6rem, 4vw, 2.6rem)/1.13 var(--font-anthropic-serif);
   overflow-wrap: anywhere;
 }
 .person-steckbrief p { margin: 7px 0 0; }
@@ -62,7 +70,7 @@
   display: flex;
   gap: 7px;
   align-items: center;
-  padding: 6px 12px;
+  padding: 2px 8px;
   border: 1px solid var(--color-border-line);
   border-radius: 8px;
   background: var(--color-panel);
@@ -130,9 +138,7 @@
 }
 @media (max-width: 680px) {
   .person-breite { width: calc(100% - 28px); }
-  .person-steckbrief { padding-block: 16px 24px; }
-  #person-initialen { flex-basis: 54px; height: 54px; font-size: 1.15rem; }
-  .person-steckbrief > div:nth-child(2) { flex-basis: 160px; }
+  #person-initialen { display: none; }
   .person-raster { grid-template-columns: minmax(0, 1fr); grid-template-areas: "ereignisse" "familie" "quellen"; }
   .person-raster:has(.person-zuordnung:not([hidden])) {
     grid-template-areas: "ereignisse" "familie" "zuordnung" "quellen";
