@@ -1,5 +1,5 @@
 (() => {
-  const {adresse, art, datumText, element, laden, link, zeichnen} = ofbPersonen;
+  const {adresse, art, datumText, element, laden, link, zeichnen, zuordnungstexte} = ofbPersonen;
   const feld = id => document.getElementById('person-' + id);
   const id = new URLSearchParams(location.search).get('id');
 
@@ -98,12 +98,21 @@
     feld('lebensdaten').hidden = !daten;
     feld('initialen').textContent = person.name.split(/\s+/).filter(Boolean).slice(0, 2).map(wort => [...wort][0]).join('');
     feld('initialen').hidden = false;
-    feld('im-netz').href = './#Horneburg/netz/' + id;
-    feld('im-netz').hidden = false;
+    const netzadresse = './#Horneburg/netz/' + id;
+    feld('im-netz').href = netzadresse;
+    for (const richtung of ['vorfahren', 'nachfahren']) {
+      feld(richtung).href = netzadresse + '/' + richtung;
+    }
+    feld('netzlinks').hidden = false;
     feld('merken').prepend(ofbMerkliste.kaestchen(id, person.name));
     feld('merken').hidden = false;
     zeitstrahl(person, tod);
     familie(person.familie);
+    if (person.texte.length) {
+      feld('zuordnungstexte').append(...zuordnungstexte(person.texte, person.quellen));
+      feld('zuordnung').hidden = false;
+      feld('zuordnungslink').hidden = false;
+    }
     if (sterbedaten.length > 1) {
       feld('quellenliste').append(element('p', 'Die Quellen nennen unterschiedliche Sterbedaten.'));
     }

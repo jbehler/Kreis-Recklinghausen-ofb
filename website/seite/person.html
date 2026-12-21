@@ -15,7 +15,11 @@
     <div class="person-breite">
       <nav class="person-pfad" aria-label="Ortsfamilienbuch">
         <a href="./#Horneburg/netz">← Familiennetz Horneburg</a>
-        <a id="person-im-netz" hidden>Im Netz ansehen <span aria-hidden="true">→</span></a>
+        <div class="person-netzlinks" id="person-netzlinks" hidden>
+          <a id="person-im-netz">Im Netz ansehen <span aria-hidden="true">→</span></a>
+          <a id="person-vorfahren">Vorfahren</a>
+          <a id="person-nachfahren">Nachfahren</a>
+        </div>
       </nav>
       <div class="person-steckbrief">
         <div id="person-initialen" aria-hidden="true" hidden></div>
@@ -35,6 +39,7 @@
       <nav class="person-abschnitte" aria-label="Abschnitte der Personenseite">
         <a href="#ereignisse">Ereignisse</a>
         <a href="#familie">Familie</a>
+        <a id="person-zuordnungslink" href="#zuordnung" hidden>Zuordnung</a>
         <a href="#quellen">Quellen</a>
       </nav>
       <div class="person-raster">
@@ -45,6 +50,10 @@
         <section class="person-panel person-familie" aria-labelledby="familie">
           <h2 id="familie">Engste Familie</h2>
           <div id="person-familienliste"></div>
+        </section>
+        <section class="person-panel person-zuordnung" id="person-zuordnung" aria-labelledby="zuordnung" hidden>
+          <h2 id="zuordnung">Erläuterung zur Zuordnung</h2>
+          <div id="person-zuordnungstexte"></div>
         </section>
         <section class="person-panel person-quellen" aria-labelledby="quellen">
           <h2 id="quellen">Quellen</h2>

@@ -33,6 +33,16 @@ const ofbPersonen = (() => {
   function link(id, q) {
     return verweis(id, q.link, q.art + ' · ' + q.ort + ' · Original öffnen');
   }
+  function zuordnungstexte(texte, quellen) {
+    return texte.map(text => {
+      const p = element('p', '');
+      for (const teil of text.split(/(\([^()]+\))/g)) {
+        const id = teil.slice(1, -1);
+        p.append(teil.startsWith('(') && Object.hasOwn(quellen, id) ? link(id, quellen[id]) : teil);
+      }
+      return p;
+    });
+  }
   function zeichnen(inhalt, {eigene, weitere, texte, quellen, akten = [], wikitree = [], zeitungen = []}, kompakt = false) {
     const ueberschrift = kompakt ? "h4" : "h3";
     const nachDatum = (a, b) => quellen[a].datum.localeCompare(quellen[b].datum);
@@ -67,18 +77,10 @@ const ofbPersonen = (() => {
       }
       inhalt.append(element('small', 'NW-Bestände des Landesarchivs NRW, Abt. Rheinland · Digitalisate CC BY-SA 4.0'));
     }
-    if (texte.length) {
+    if (kompakt && texte.length) {
       const erklaerung = element('details', '');
-      erklaerung.append(element('summary', 'Erläuterung zur Zuordnung'));
+      erklaerung.append(element('summary', 'Erläuterung zur Zuordnung'), ...zuordnungstexte(texte, quellen));
       inhalt.append(erklaerung);
-      for (const text of texte) {
-        const p = element('p', '');
-        for (const teil of text.split(/(\([^()]+\))/g)) {
-          const id = teil.slice(1, -1);
-          p.append(teil.startsWith('(') && Object.hasOwn(quellen, id) ? link(id, quellen[id]) : teil);
-        }
-        erklaerung.append(p);
-      }
     }
     if (eigene.length) {
       inhalt.append(element(ueberschrift, kompakt ? 'Quellen' : 'Eigene Einträge'));
@@ -114,7 +116,7 @@ const ofbPersonen = (() => {
     if (!eigene.length && !ids.length && !texte.length && !akten.length && !wikitree.length && !zeitungen.length) inhalt.append('Keine Belege hinterlegt.');
   }
 
-  return {adresse, art, datumText, element, gueltig, laden, link, zeichnen};
+  return {adresse, art, datumText, element, gueltig, laden, link, zeichnen, zuordnungstexte};
 })();
 
 // Die Belege werden erst bei der Personenauswahl geladen.
