@@ -38,23 +38,6 @@
   gap: 16px;
   padding-bottom: 12px;
 }
-.person-identitaet {
-  display: flex;
-  gap: 16px;
-  align-items: flex-start;
-}
-#person-initialen {
-  display: grid;
-  place-items: center;
-  flex: 0 0 64px;
-  height: 64px;
-  border: 1px solid var(--profil-akzent);
-  border-radius: 50%;
-  background: var(--color-panel);
-  color: var(--profil-akzent);
-  font: 1.65rem var(--font-anthropic-serif);
-}
-.person-identitaet > div { min-width: 0; }
 .person-steckbrief h1 {
   margin: 0;
   font: 400 clamp(1.6rem, 4vw, 2.6rem)/1.13 var(--font-anthropic-serif);
@@ -138,7 +121,6 @@
 }
 @media (max-width: 680px) {
   .person-breite { width: calc(100% - 28px); }
-  #person-initialen { display: none; }
   .person-raster { grid-template-columns: minmax(0, 1fr); grid-template-areas: "ereignisse" "familie" "quellen"; }
   .person-raster:has(.person-zuordnung:not([hidden])) {
     grid-template-areas: "ereignisse" "familie" "zuordnung" "quellen";
