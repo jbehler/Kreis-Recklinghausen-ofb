@@ -96,8 +96,6 @@
     feld('kennung').hidden = false;
     feld('lebensdaten').textContent = daten;
     feld('lebensdaten').hidden = !daten;
-    feld('initialen').textContent = person.name.split(/\s+/).filter(Boolean).slice(0, 2).map(wort => [...wort][0]).join('');
-    feld('initialen').hidden = false;
     const netzadresse = './#Horneburg/netz/' + id;
     feld('im-netz').href = netzadresse;
     for (const richtung of ['vorfahren', 'nachfahren']) {
