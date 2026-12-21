@@ -18,8 +18,15 @@
 }
 .person-pfad {
   justify-content: space-between;
+  align-items: flex-start;
   padding-block: 20px 12px;
   color: var(--profil-akzent);
+}
+.person-netzlinks {
+  display: grid;
+  justify-items: end;
+  gap: 6px;
+  margin-inline-start: auto;
 }
 .person-steckbrief {
   display: flex;
@@ -73,8 +80,12 @@
   align-items: start;
   padding-block: 24px 48px;
 }
+.person-raster:has(.person-zuordnung:not([hidden])) {
+  grid-template-areas: "ereignisse familie" "zuordnung familie" "quellen familie";
+}
 .person-ereignisse { grid-area: ereignisse; }
 .person-familie { grid-area: familie; }
+.person-zuordnung { grid-area: zuordnung; }
 .person-quellen { grid-area: quellen; }
 .person-panel {
   overflow-wrap: anywhere;
@@ -91,7 +102,8 @@
 }
 .person-panel h3 { margin: 16px 0 5px; font-size: .9rem; }
 .person-panel p { margin: 3px 0 0; }
-.person-panel > p, #person-familienliste, #person-quellenliste { padding: 14px 20px 20px; }
+.person-panel > p, #person-familienliste, #person-zuordnungstexte, #person-quellenliste { padding: 14px 20px 20px; }
+#person-zuordnungstexte p + p { margin-top: 12px; }
 .person-panel ol, .person-panel ul { margin: 0; padding: 0; list-style: none; }
 #person-zeitstrahl li {
   display: grid;
@@ -122,4 +134,7 @@
   #person-initialen { flex-basis: 54px; height: 54px; font-size: 1.15rem; }
   .person-steckbrief > div:nth-child(2) { flex-basis: 160px; }
   .person-raster { grid-template-columns: minmax(0, 1fr); grid-template-areas: "ereignisse" "familie" "quellen"; }
+  .person-raster:has(.person-zuordnung:not([hidden])) {
+    grid-template-areas: "ereignisse" "familie" "zuordnung" "quellen";
+  }
 }
