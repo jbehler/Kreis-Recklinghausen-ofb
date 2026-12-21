@@ -433,6 +433,7 @@ body.netz-vollbild-offen { overflow: hidden; }
           <button type="button" class="n-btn" data-n="schliessen" aria-label="Personendaten schließen">×</button>
         </div>
         <div class="n-stammbaum">
+          <a class="n-btn" data-n="personenseite">Personenseite öffnen</a>
           <button type="button" class="n-btn" data-n="vorfahren">↑ Vorfahren</button>
           <button type="button" class="n-btn" data-n="nachfahren">↓ Nachfahren</button>
         </div>
@@ -1028,7 +1029,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       } catch (e) {}
     }
     const vorlage = feld('belege').cloneNode(true);
-    const belege = personenbelege(feld, datumText);
+    const belege = personenbelege(feld);
     function personAnzeigen(v) {
       if (v.art !== 'person' || knoten[v.person][4]) return belege.schliessen();
       if (ansicht.classList.contains('n-vollansicht') || breite < 700) werkzeug(null);
@@ -1479,7 +1480,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     function diagrammMitPersonen(oeffnen, aktuellerBaum, verlauf = []) {
       const karte = vorlage.cloneNode(true);
       const teil = name => name === 'belege' ? karte : karte.querySelector('[data-n="' + name + '"]');
-      const info = personenbelege(teil, datumText);
+      const info = personenbelege(teil);
       const dialog = oeffnen(person => {
         const [id, name] = knoten[person];
         info.zeigen(id, name, daten.lebensdaten?.[id]?.[0]);

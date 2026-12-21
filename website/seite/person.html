@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Person · Ortsfamilienbuch Horneburg</title>
+  <link rel="stylesheet" href="css/basis.css">
+  <link rel="stylesheet" href="css/person.css">
+  <script defer src="js/merkliste.js"></script>
+  <script defer src="js/personenbelege.js"></script>
+  <script defer src="js/person.js"></script>
+</head>
+<body>
+  <header class="person-kopf">
+    <div class="person-breite">
+      <nav class="person-pfad" aria-label="Ortsfamilienbuch">
+        <a href="./#Horneburg/netz">← Familiennetz Horneburg</a>
+        <a id="person-im-netz" hidden>Im Netz ansehen <span aria-hidden="true">→</span></a>
+      </nav>
+      <div class="person-steckbrief">
+        <div id="person-initialen" aria-hidden="true" hidden></div>
+        <div>
+          <p id="person-kennung" hidden></p>
+          <h1 id="person-name">Person</h1>
+          <p id="person-lebensdaten" hidden></p>
+        </div>
+        <label id="person-merken" hidden>Merken</label>
+      </div>
+    </div>
+  </header>
+  <main class="person-breite">
+    <noscript><p>Für die Personenseite muss JavaScript aktiviert sein.</p></noscript>
+    <p id="person-status" role="status"></p>
+    <div id="person-inhalt" hidden>
+      <nav class="person-abschnitte" aria-label="Abschnitte der Personenseite">
+        <a href="#ereignisse">Ereignisse</a>
+        <a href="#familie">Familie</a>
+        <a href="#quellen">Quellen</a>
+      </nav>
+      <div class="person-raster">
+        <section class="person-panel person-ereignisse" aria-labelledby="ereignisse">
+          <h2 id="ereignisse">Ereignisse</h2>
+          <ol id="person-zeitstrahl"></ol>
+        </section>
+        <section class="person-panel person-familie" aria-labelledby="familie">
+          <h2 id="familie">Engste Familie</h2>
+          <div id="person-familienliste"></div>
+        </section>
+        <section class="person-panel person-quellen" aria-labelledby="quellen">
+          <h2 id="quellen">Quellen</h2>
+          <div id="person-quellenliste"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

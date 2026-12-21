@@ -38,6 +38,12 @@ Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen. Zeitungsbelege wer
 Mehrere Funde auf derselben Zeitungsseite erscheinen bei jeder Person als ein Link.
 Die Website übernimmt Titel, Datum und Seite aus dem Deutschen Zeitungsportal.
 
+**Personenseite** – Die Personenkarten in Familiennetz, Stammbäumen und Beziehungsdiagrammen
+verlinken auf `person.html?id=…`. Die Seite nutzt dieselben Personenpakete wie die Quellenkarte.
+Sie zeigt belegte Lebensdaten, eine Zeitleiste mit Originalverweisen, verknüpfte Familienmitglieder
+und Quellen einschließlich der Zuordnungsbegründungen. Familienlinks führen zu weiteren Personenseiten.
+Bei widersprüchlichen Sterbedaten bleiben die einzelnen Einträge im Zeitstrahl sichtbar.
+
 **WikiTree-Links** – Unter „Namen“ stehen die verknüpften Profile des OFB Horneburg.
 Die Liste gruppiert nach dem OFB-Familiennamen oder sortiert nach Nachname und Vorname
 bzw. nach WikiTree-ID. Bei gleicher WikiTree-ID zeigt die ID-Ansicht alle zugeordneten
