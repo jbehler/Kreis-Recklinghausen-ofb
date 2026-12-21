@@ -2617,7 +2617,7 @@
 ;Tod->Person;HOR_KB006_3-031-05;T:HOR_KB006_1-003-09:M;Ehefrau von Wilhelm Bröss
 ;Tod->Person;HOR_KB006_3-032-01;T:HOR_KB003-029-09:M;Ehefrau von Theodorus Averkamp
 ;Tod->Person;HOR_KB006_3-033-01;H:HOR_KB004-015-10:F;"Ehefrau von Bernhard Schulte; 2 Taufeltern-Einträge desselben Paares (1807–1819) zusammengeführt"
-;Tod->Person;HOR_KB006_3-033-02;H:HOR_KB004-015-01:F;Ehefrau von Bernhard Wesener
+;Tod->Person;HOR_KB006_3-033-02;T:HOR_KB003-036-07:M;Ehefrau von Bernhard Wesener
 ;Tod->Person;HOR_KB006_3-033-03;T:HOR_KB003-053-09:M;Ehefrau von Wilhelm Wessels
 ;Tod->Person;HOR_KB006_3-034-03;H:HOR_KB004-018-04:F;Ehefrau von Heinrich Wilhelm Stöve
 ;Tod->Person;HOR_KB006_3-035-03;T:HOR_KB006_1-022-07:M;Ehefrau von Wilhelm Bernard Stoltenbur

@@ -15,7 +15,9 @@ Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Pr
 
 - Offene Fälle mit konkurrierenden Zuordnungen stehen in `horneburg/offene_faelle.md` (Fall 17: Taufe Anna Maria Franziska Schwarzhof 1815 = Ehefrau Ketteler † 1893 oder Ehefrau Veidt † 1899 Hörde?).
 
-- Offene Entscheidungen für Jörg: Wesener (Tod 1852 = Ehemann Füsting; Taufe 1771), Pühs/Püks gleiche Familie, Werner Bencke 1795; ca. 360 Heirat→Taufe- und 290 Tod→Person-Vorschläge, 75 STA-Tod=Tod-Vorschläge (Standesamt = Kirchenbuch bei abweichender Schreibweise, z. B. Inkmann/Jackmann).
+- Wesener: Die Henrichenburger Taufe der Anna Maria Elisabeth vom 30. Mai 1849 nennt dasselbe Geburtsdatum und denselben Vater wie ihre Horneburger Trauung mit Joseph Behler [[HEN_KB009-003-18]] [[HOR_KB006_2-024-03]]. Die Trauung der Eltern Caspar Wilhelm Wesener und Anna Christina Sophia Küter 1843 und seine Taufe 1817 ergänzen die Vorfahren [[HEN_KB007-016-06]] [[HEN_KB003-008-02]]. Die Recklinghäuser Trauung von Francisca Wesener mit Johannes Georgius Winckelmann bestätigt Godefridus Wesener und Elisabetha Kocks als Eltern [[REC_KB008-037-01]]. Sie verbindet den Recklinghäuser Heiratszweig mit den Horneburger Taufen 1757–1777. Die Taufe von 1771 bleibt als Zuordnung zum Postmeister offen.
+
+- Offene Entscheidungen für Jörg: Wesener (Taufe 1771 = Postmeister † 1852), Pühs/Püks gleiche Familie, Werner Bencke 1795; ca. 360 Heirat→Taufe- und 290 Tod→Person-Vorschläge, 75 STA-Tod=Tod-Vorschläge (Standesamt = Kirchenbuch bei abweichender Schreibweise, z. B. Inkmann/Jackmann).
 
 - Heirat→Taufe (Dez. 2026): die 255 offenen Fälle sind in 14 Musterfälle gruppiert (`horneburg/heirat_taufe_musterfaelle.md`, Zuordnung je Fall in `horneburg/heirat_taufe_gruppen.csv`). Jörgs Grundsatzentscheidungen M1–M14 stehen noch aus; danach Regeln in `ofb_link.py` bzw. `verknuepfungen_manuell.csv` übernehmen.
 

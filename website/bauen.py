@@ -987,6 +987,35 @@ def belegte_jahre(geburt, eintraege):
     return [min(jahre), max(jahre)] if jahre else None
 
 
+
+def zeitungsbelege(eigene_quellen):
+    """Zeitungsfunde über eigene Kirchenbuch- oder Standesamtseinträge zuordnen."""
+    ordner = HOR / "zeitung"
+    zuordnungen = defaultdict(list)
+    for zeile in lies(ordner / "website_zuordnungen.csv"):
+        zuordnungen[zeile["Anzeige_ID"]].append(zeile["Quellen_ID"])
+    belege = defaultdict(dict)
+    for zeile in (ordner / "zeitungsfunde.jsonl").read_text(encoding="utf-8-sig").splitlines():
+        fund = json.loads(zeile)
+        ids = zuordnungen.pop(fund["id"], [])
+        if not ids:
+            continue
+        link = fund["ddb_link_muster_ungeprueft"]
+        if not re.fullmatch(r"https://www\.deutsche-digitale-bibliothek\.de/newspaper/item/[A-Z0-9]+\?issuepage=[1-9][0-9]*", link):
+            raise ValueError(f"Ungültiger Zeitungslink: {fund['id']}")
+        titel = re.sub(r"\. \d{4}-\d{4}$", "", fund["zeitung"].split(" : ", 1)[0])
+        beleg = dict(titel=titel, datum=fund["erscheinungsdatum"], seite=fund["seite"], link=link)
+        for id_ in ids:
+            if id_ not in eigene_quellen:
+                raise ValueError(f"Kein OFB-Eintrag für Zeitungsfund {fund['id']}: {id_}")
+            for pid in eigene_quellen[id_]:
+                belege[pid].setdefault(link, beleg)
+    if zuordnungen:
+        raise ValueError(f"Fehlende Zeitungsfunde: {', '.join(zuordnungen)}")
+    return {pid: sorted(nach_link.values(), key=lambda b: (b["datum"], b["titel"], b["seite"]))
+            for pid, nach_link in belege.items()}
+
+
 def personenbelege(ziel, lebensdaten, wikitree):
     """Personendetails getrennt vom Netz laden, je Datei höchstens 100 Personen."""
     quellen = {}
@@ -1045,6 +1074,13 @@ def personenbelege(ziel, lebensdaten, wikitree):
             raise ValueError(f"Geburtsdatum der Entnazifizierungsakte prüfen: {zeile['Taufe_ID']}")
         akten[pid].append(dict(text=zeile["Text"], signatur=zeile["Signatur"],
                                bilder=zeile["Bilder"], link=zeile["Link"]))
+    eigene_quellen = defaultdict(set)
+    for pid, person in personen.items():
+        eigene_ids = [person["Taufe_ID"], *person["Tod_ID"].split(", "),
+                      *re.findall(r"\(([^)]+)\)", person["Heiraten"])]
+        for id_ in filter(None, eigene_ids):
+            eigene_quellen[id_].add(pid)
+    zeitungen = zeitungsbelege(eigene_quellen)
     pakete = defaultdict(dict)
     zeitraeume = {}
     quellenanzahl = {}
@@ -1072,10 +1108,12 @@ def personenbelege(ziel, lebensdaten, wikitree):
             weitere.pop(i, None)
         refs = {i for t in texte[pid] for i in re.findall(r"\(([^()]+)\)", t) if i in quellen}
         ids = sorted(set(eigene) | weitere.keys() | refs)
-        gesamt = len(ids) + len({a["signatur"] for a in akten.get(pid, [])})
+        gesamt = len(ids) + len({a["signatur"] for a in akten.get(pid, [])}) + len(zeitungen.get(pid, []))
         quellenanzahl[pid] = [gesamt, len(weitere)]
         pakete[pid[:-2]][pid] = dict(eigene=eigene, weitere=weitere, texte=texte[pid],
                                        quellen={i: quellen[i] for i in ids})
+        if pid in zeitungen:
+            pakete[pid[:-2]][pid]["zeitungen"] = zeitungen[pid]
         if pid in akten:
             pakete[pid[:-2]][pid]["akten"] = akten[pid]
         if pid in wikitree:

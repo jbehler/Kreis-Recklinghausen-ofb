@@ -33,7 +33,10 @@ Entnazifizierung = erstes bis letztes Datum „Fragebogen/Bescheid vom …“ in
 Originaleinträgen und den Identifizierungsnotizen des zugehörigen GEDCOM-Exports kleine JSON-Dateien
 unter `daten/personen/`. Die Karte lädt beim Anklicken nur die Gruppe der jeweiligen Personen-ID.
 Eigene Einträge und weitere Familienbelege bleiben getrennt. Bei Änderungen der Verknüpfungen müssen
-Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen.
+Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen. Zeitungsbelege werden in
+`horneburg/zeitung/website_zuordnungen.csv` über stabile eigene Eintrags-IDs zugeordnet.
+Mehrere Funde auf derselben Zeitungsseite erscheinen bei jeder Person als ein Link.
+Die Website übernimmt Titel, Datum und Seite aus dem Deutschen Zeitungsportal.
 
 **WikiTree-Links** – Unter „Namen“ stehen die verknüpften Profile des OFB Horneburg.
 Die Liste gruppiert nach dem OFB-Familiennamen oder sortiert nach Nachname und Vorname
