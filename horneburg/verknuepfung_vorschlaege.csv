@@ -58,8 +58,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB002_3-015-15;T:HOR_KB002_1-019-06:K;20;"Taufe 1743, Geburtsjahr lt. Alter ≈1744; Sterbeeintrag nennt andere Eltern?; andere Kandidaten haben bereits einen Sterbeeintrag"
 ;Tod->Person;HOR_KB002_3-030-12;T:HOR_KB003-005-03:K;95;"Taufe 1779, Geburtsjahr lt. Alter ≈1776; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;HOR_KB002_3-030-12;T:HOR_KB002_1-054-01:K;75;"Taufe 1778, Geburtsjahr lt. Alter ≈1776; Eltern passen"
-;Tod->Person;HOR_KB005-013-11;T:HOR_KB003-026-11:K;95;"Taufe 1805, Geburtsjahr lt. Alter ≈1804; Eltern passen; Mutter-Familienname passt"
-;Tod->Person;HOR_KB005-013-11;T:HOR_KB003-027-07:K;95;"Taufe 1806, Geburtsjahr lt. Alter ≈1804; Eltern passen; Mutter-Familienname passt"
 ;Tod->Person;STA_S_1935-071;H:HOR_KB009_1-018-02:B;80;Ehemann von Franziska Baumeister
 ;Tod->Person;STA_S_1935-071;T:HOR_KB007-013-05:K;65;"Taufe 1868, Geburtsjahr lt. Alter ≈1868; alle Vornamen / Rufname gleich; Vornamen exakt gleich"
 ;Tod->Person;STA_S_1935-071;T:HOR_KB007-007-02:K;45;Taufe 1865, Geburtsjahr lt. Alter ≈1868
@@ -204,7 +202,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB006_3-014-04;T:HOR_KB002_1-052-04:K;45;Taufe 1776, Geburtsjahr lt. Alter ≈1777
 ;Tod->Person;HOR_KB006_3-018-05;T:HOR_KB003-006-12:K;45;Taufe 1780, Geburtsjahr lt. Alter ≈1781
 ;Tod->Person;HOR_KB006_3-022-01;T:HOR_KB003-012-05:K;45;Taufe 1787, Geburtsjahr lt. Alter ≈1787
-;Tod->Person;HOR_KB006_3-025-08;T:HOR_KB002_1-046-06:K;45;Taufe 1771, Geburtsjahr lt. Alter ≈1770
 ;Tod->Person;HOR_KB006_3-026-09;T:HOR_KB003-042-06:K;45;Taufe 1819, Geburtsjahr lt. Alter ≈1819
 ;Tod->Person;HOR_KB006_3-028-05;T:HOR_KB003-052-06:K;45;Taufe 1827, Geburtsjahr lt. Alter ≈1830
 ;Tod->Person;HOR_KB006_3-030-02;T:HOR_KB003-005-07:K;45;Taufe 1779, Geburtsjahr lt. Alter ≈1780
@@ -473,7 +470,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB004-012-03:F;HOR_KB002_1-034-04;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-012-06:F;HOR_KB002_1-048-01;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB004-012-10:F;HOR_KB002_1-043-05;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;HOR_KB004-012-12:F;HOR_KB002_1-049-04;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB004-013-02:B;HOR_KB002_1-024-05;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-013-02:B;HOR_KB002_1-053-06;70;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Heirat nennt andere Eltern"
 ;Heirat->Taufe;HOR_KB004-013-02:B;HOR_KB002_1-051-01;50;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt; Heirat nennt andere Eltern"
@@ -605,7 +601,6 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;HOR_KB005-013-07;HOR_KB003-035-15;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB003-035-15 (1815–1815)"
 ;Tod->Familie;HOR_KB005-013-07;HOR_KB003-026-13;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB003-026-13 (1805–1805); evtl. = Taufe HOR_KB003-026-13"
 ;Tod->Familie;HOR_KB005-013-09;HOR_KB004-011-09;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-011-09 (1795–1804)"
-;Tod->Familie;HOR_KB005-013-11;HOR_KB004-015-01;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-015-01 (1804–1815); evtl. = Taufe HOR_KB003-027-07"
 ;Tod->Familie;HOR_KB005-013-30;HOR_KB004-011-06;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-011-06 (1793–1810)"
 ;Tod->Familie;HOR_KB005-013-31;HOR_KB004-010-06;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-010-06 (1790–1813)"
 ;Tod->Familie;HOR_KB005-014-12;HOR_KB004-014-04;80;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB004-014-04 (1800–1816)"

@@ -361,6 +361,71 @@
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0023@
+0 @A00040@ INDI
+1 NAME Anna Maria /Overheilman/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0025@
+0 @A00041@ INDI
+1 NAME Johannes Henricus /Winckelman/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0025@
+0 @A00042@ INDI
+1 NAME Franz Joseph /Fuisting/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0026@
+0 @A00043@ INDI
+1 NAME Caspar Wilhelm /Wesener/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHR
+2 DATE 18 FEB 1817
+2 PLAC Henrichenburg, Westfalen, Deutschland
+2 SOUR @SA9@
+3 PAGE KB003, Bild 8, Nr. 2: 18va Februarii
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB003/?pg=8 (ID HEN_KB003-008-02)
+1 NOTE Identifizierung: Caspar Wilhelm Wesener und Anna Christina Sophia Küter heirateten 1843 in Henrichenburg (HEN_KB007-016-06). Die Henrichenburger Taufe ihrer Tochter Anna Maria Elisabeth von 1849 nennt
+2 CONC  dieselben vollständigen Namen (HEN_KB009-003-18).
+1 NOTE Identifizierung: Casp. Wilhel. Wesener wurde am 17. Februar 1817 in Henrichenburg geboren und am 18. Februar erneut getauft. Die Eltern heißen Caspar Wesener und Elisab. Kleinhölte? (HEN_KB003-008-02)
+2 CONC . Bei der Trauung am 14. November 1843 war Caspar Wilhelm Wesener 26 Jahre, 8 Monate und 28 Tage alt. Das ergibt den 17. Februar 1817. Als Vater nennt die Trauung Caspar Wesener, Tagelöhner in Borghag
+2 CONC en (HEN_KB007-016-06).
+1 FAMC @FA0027@
+1 FAMS @FA0028@
+0 @A00044@ INDI
+1 NAME Elisab. /Kleinhölte/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0027@
+0 @A00045@ INDI
+1 NAME Caspar /Wesener/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 NOTE Identifizierung: Caspar Wesener ist der Vater von Caspar Wilhelm Wesener sowohl in dessen Taufe 1817 als auch in dessen Trauung 1843. Das Heiratsalter ergibt sein genaues Geburtsdatum (HEN_KB003-008-0
+2 CONC 2) (HEN_KB007-016-06).
+1 FAMS @FA0027@
+0 @A00046@ INDI
+1 NAME Anna Christina Sophia /Küter/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 NOTE Identifizierung: Anna Christina Sophia Küter heiratete 1843 Caspar Wilhelm Wesener (HEN_KB007-016-06). Beide stehen mit denselben vollständigen Namen in der Taufe ihrer Tochter Anna Maria Elisabeth vo
+2 CONC n 1849 (HEN_KB009-003-18).
+1 FAMC @FA0029@
+1 FAMS @FA0028@
+0 @A00047@ INDI
+1 NAME Caspar /Küter/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0029@
 0 @I00001@ INDI
 1 NAME Wernerus /Wulf/
 1 SEX M
@@ -22259,15 +22324,7 @@
 2 SOUR @S3@
 3 PAGE KB002_3, Bild 23, S. 96 re: 20ma Januarii [1761]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_3/?pg=23 (ID HOR_KB002_3-023-10)
-1 FAMC @F00927@
-0 @I02746@ INDI
-1 NAME Godefridus /Wesener/
-1 SEX M
-1 FAMS @F00927@
-0 @I02747@ INDI
-1 NAME Anna Elisabetha /Korhs/
-1 SEX F
-1 FAMS @F00927@
+1 FAMC @F00966@
 0 @I02748@ INDI
 1 NAME Joannes /Lindeman/
 1 SEX M
@@ -23133,7 +23190,7 @@
 2 SOUR @S3@
 3 PAGE KB002_3, Bild 24, S. 97 li: 20ma Septembris 1761
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_3/?pg=24 (ID HOR_KB002_3-024-01)
-1 FAMC @F00927@
+1 FAMC @F00966@
 0 @I02847@ INDI
 1 NAME Johann Heinrich /Büteman/
 1 SEX M
@@ -23717,10 +23774,56 @@
 0 @I02913@ INDI
 1 NAME Joannes Godefridus /Wesener/
 1 SEX M
+1 DEAT
+2 DATE 17 DEC 1800
+2 SOUR @S5@
+3 PAGE KB005, Bild 10, S. 11: 17ma Decembris 1800, 18va ejusdem sepultus
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=10 (ID HOR_KB005-010-25)
+1 BURI
+2 DATE 18 DEC 1800
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 10, S. 11: 17ma Decembris 1800, 18va ejusdem sepultus
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=10 (ID HOR_KB005-010-25)
+1 NOTE Sterbeeintrag: D. Chyrurgus (Chirurg)
+1 NOTE Identifizierung: Die Horneburger Taufe des Constantinus Bernardus Josephus 1757 und die Taufe der Anna Elisabetha Bernardina 1762 nennen dasselbe Ehepaar Godefridus bzw. Joannes Godefridus Wesener und
+2 CONC  Anna Elisabetha. In beiden Taufen steht Joanna Agneta mit dem gleichen Familiennamen wie die Mutter als Patin (HOR_KB002_1-033-02) (HOR_KB002_1-039-01). Damit gehören die in den Taufen 1757–1760 und 
+2 CONC 1762–1771 erfassten Kinder zur selben Familie.
+1 NOTE Identifizierung: Francisca Wesener heiratete am 20. Januar 1798 in Recklinghausen Johannes Georgius Winckelmann. Ihre Eltern heißen Godefridus Wesener und Elisabetha Kocks (REC_KB008-037-01). In Horne
+2 CONC burg wurde am 17. Januar 1798 das Dimissoriale für Maria Francisca Wesener und Winckelmann nach Recklinghausen erteilt (HOR_KB004-012-12). Ihre Horneburger Taufe von 1774 nennt die Eltern Godefridus W
+2 CONC esener und Maria Elisabetha Kolcks (HOR_KB002_1-049-04).
+1 NOTE Identifizierung: Die Recklinghäuser Trauung der 1774 in Horneburg getauften Maria Francisca bestätigt ihre Eltern als Godefridus Wesener und Elisabetha Kocks (REC_KB008-037-01) (HOR_KB002_1-049-04). D
+2 CONC asselbe Horneburger Ehepaar erscheint zuvor mehrfach als Godefridus Wesener und Anna Elisabetha bzw. Anna Maria Elisabetha Kohs (HOR_KB002_1-039-01) (HOR_KB002_1-041-04) (HOR_KB002_1-046-06). Die Gebu
+2 CONC rten folgen ohne Überschneidung. Der vom Pfarrer wechselnd geschriebene Geburtsname steht 1804 als Kochs beim Sterbeeintrag der Elisabeth Wesener (HOR_KB005-011-11).
+1 NOTE Identifizierung: Der Horneburger Godefridus Wesener erscheint als Vater ab 1757 und wird zuletzt bei der Trauung seiner Tochter Francisca 1798 genannt (HOR_KB002_1-033-02) (REC_KB008-037-01). Der Horn
+2 CONC eburger Sterbeeintrag von 1800 nennt Godefrid. Wesener, Chirurg. Im Horneburger Bestand findet sich kein zweiter Godefridus Wesener (HOR_KB005-010-25).
 1 FAMS @F00966@
 0 @I02914@ INDI
 1 NAME Anna Maria Elisabetha /Kohs/
 1 SEX F
+1 DEAT
+2 DATE 16 MAR 1804
+2 SOUR @S5@
+3 PAGE KB005, Bild 11, S. 12: 16ma Marty 1804, 18va sepulta
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=11 (ID HOR_KB005-011-11)
+1 BURI
+2 DATE 18 MAR 1804
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 11, S. 12: 16ma Marty 1804, 18va sepulta
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=11 (ID HOR_KB005-011-11)
+1 NOTE Sterbeeintrag: condicta Wesener
+1 NOTE Identifizierung: Die Horneburger Taufe des Constantinus Bernardus Josephus 1757 und die Taufe der Anna Elisabetha Bernardina 1762 nennen dasselbe Ehepaar Godefridus bzw. Joannes Godefridus Wesener und
+2 CONC  Anna Elisabetha. In beiden Taufen steht Joanna Agneta mit dem gleichen Familiennamen wie die Mutter als Patin (HOR_KB002_1-033-02) (HOR_KB002_1-039-01). Damit gehören die in den Taufen 1757–1760 und 
+2 CONC 1762–1771 erfassten Kinder zur selben Familie.
+1 NOTE Identifizierung: Francisca Wesener heiratete am 20. Januar 1798 in Recklinghausen Johannes Georgius Winckelmann. Ihre Eltern heißen Godefridus Wesener und Elisabetha Kocks (REC_KB008-037-01). In Horne
+2 CONC burg wurde am 17. Januar 1798 das Dimissoriale für Maria Francisca Wesener und Winckelmann nach Recklinghausen erteilt (HOR_KB004-012-12). Ihre Horneburger Taufe von 1774 nennt die Eltern Godefridus W
+2 CONC esener und Maria Elisabetha Kolcks (HOR_KB002_1-049-04).
+1 NOTE Identifizierung: Die Recklinghäuser Trauung der 1774 in Horneburg getauften Maria Francisca bestätigt ihre Eltern als Godefridus Wesener und Elisabetha Kocks (REC_KB008-037-01) (HOR_KB002_1-049-04). D
+2 CONC asselbe Horneburger Ehepaar erscheint zuvor mehrfach als Godefridus Wesener und Anna Elisabetha bzw. Anna Maria Elisabetha Kohs (HOR_KB002_1-039-01) (HOR_KB002_1-041-04) (HOR_KB002_1-046-06). Die Gebu
+2 CONC rten folgen ohne Überschneidung. Der vom Pfarrer wechselnd geschriebene Geburtsname steht 1804 als Kochs beim Sterbeeintrag der Elisabeth Wesener (HOR_KB005-011-11).
+1 NOTE Identifizierung: Der Sterbeeintrag nennt Elisab. Kochs gen. Wesener (HOR_KB005-011-11). Die Recklinghäuser Trauung ihrer Tochter nennt die Eltern Godefridus Wesener und Elisabetha Kocks (REC_KB008-037
+2 CONC -01). Die Mutter erscheint auch in den Horneburger Taufen, darunter als Anna Elisabetha Kohs (HOR_KB002_1-039-01).
 1 FAMS @F00966@
 0 @I02915@ INDI
 1 NAME Franciscus Antonius Josephus /Döhne/
@@ -26124,15 +26227,11 @@
 3 PAGE KB002_1, Bild 49, S. 92-93: 1774 5ta? maij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=49 (ID HOR_KB002_1-049-04)
 1 NOTE Taufeintrag unsicher: Datum
-1 FAMC @F01018@
-0 @I03149@ INDI
-1 NAME Godefridus /Wesener/
-1 SEX M
-1 FAMS @F01018@
-0 @I03150@ INDI
-1 NAME Maria Elisabetha /Kolcks/
-1 SEX F
-1 FAMS @F01018@
+1 NOTE Identifizierung: Francisca Wesener heiratete am 20. Januar 1798 in Recklinghausen Johannes Georgius Winckelmann. Ihre Eltern heißen Godefridus Wesener und Elisabetha Kocks (REC_KB008-037-01). In Horne
+2 CONC burg wurde am 17. Januar 1798 das Dimissoriale für Maria Francisca Wesener und Winckelmann nach Recklinghausen erteilt (HOR_KB004-012-12). Ihre Horneburger Taufe von 1774 nennt die Eltern Godefridus W
+2 CONC esener und Maria Elisabetha Kolcks (HOR_KB002_1-049-04).
+1 FAMC @F00966@
+1 FAMS @F01171@
 0 @I03151@ INDI
 1 NAME Adolphus /Planckerman/
 1 SEX M
@@ -26697,7 +26796,7 @@
 3 PAGE KB002_1, Bild 52, S. 97: 1777 2? Junij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=52 (ID HOR_KB002_1-052-11)
 1 NOTE Taufeintrag unsicher: Datum, Pate1, Pate2
-1 FAMC @F01018@
+1 FAMC @F00966@
 0 @I03216@ INDI
 1 NAME Christina Elisabetha /Möller/
 1 SEX F
@@ -33230,10 +33329,10 @@
 0 @I03815@ INDI
 1 NAME Wilhelm /Winckelmann/
 1 SEX M
-1 FAMS @F01171@
-0 @I03816@ INDI
-1 NAME Maria Francisca /Wesener/
-1 SEX F
+1 NOTE Identifizierung: Francisca Wesener heiratete am 20. Januar 1798 in Recklinghausen Johannes Georgius Winckelmann. Ihre Eltern heißen Godefridus Wesener und Elisabetha Kocks (REC_KB008-037-01). In Horne
+2 CONC burg wurde am 17. Januar 1798 das Dimissoriale für Maria Francisca Wesener und Winckelmann nach Recklinghausen erteilt (HOR_KB004-012-12). Ihre Horneburger Taufe von 1774 nennt die Eltern Godefridus W
+2 CONC esener und Maria Elisabetha Kolcks (HOR_KB002_1-049-04).
+1 FAMC @FA0025@
 1 FAMS @F01171@
 0 @I03817@ INDI
 1 NAME Theodorus /Schürmann/
@@ -34405,21 +34504,6 @@
 3 PAGE KB005, Bild 10, S. 11: 28va Maji 1801, 29na sepulta
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=10 (ID HOR_KB005-010-31)
 1 FAMC @F01157@
-0 @I03917@ INDI
-1 NAME Godefrid. /Wesener/
-1 SEX M
-1 DEAT
-2 DATE 17 DEC 1800
-2 SOUR @S5@
-3 PAGE KB005, Bild 10, S. 11: 17ma Decembris 1800, 18va ejusdem sepultus
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=10 (ID HOR_KB005-010-25)
-1 BURI
-2 DATE 18 DEC 1800
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 10, S. 11: 17ma Decembris 1800, 18va ejusdem sepultus
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=10 (ID HOR_KB005-010-25)
-1 NOTE Sterbeeintrag: D. Chyrurgus (Chirurg)
 0 @I03918@ INDI
 1 NAME Cath. Elisabetha /Schulte/
 1 SEX F
@@ -35253,22 +35337,6 @@
 3 PAGE KB005, Bild 11, S. 12: 22da februar 1804, 23tia sepulta
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=11 (ID HOR_KB005-011-10)
 1 NOTE Sterbeeintrag: condicta Peveling (übergeschrieben)
-0 @I03984@ INDI
-1 NAME Elisab. /Kochs/
-2 NICK Kochs gen. Wesener
-1 SEX F
-1 DEAT
-2 DATE 16 MAR 1804
-2 SOUR @S5@
-3 PAGE KB005, Bild 11, S. 12: 16ma Marty 1804, 18va sepulta
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=11 (ID HOR_KB005-011-11)
-1 BURI
-2 DATE 18 MAR 1804
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 11, S. 12: 16ma Marty 1804, 18va sepulta
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=11 (ID HOR_KB005-011-11)
-1 NOTE Sterbeeintrag: condicta Wesener
 0 @I03985@ INDI
 1 NAME Vincent. /Büchte/
 1 SEX M
@@ -35299,8 +35367,28 @@
 3 PAGE KB005, Bild 11, S. 12: 5ta April 1804, 7ma sepultus
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=11 (ID HOR_KB005-011-13)
 0 @I03987@ INDI
-1 NAME Werner Bernhard /Wesener/
+1 NAME Bernardus /Wesener/
 1 SEX M
+1 DEAT
+2 DATE 1 DEC 1852
+2 CAUS Brustwassersucht
+2 AGE 82 J. 7 M.
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 25, S. 23: 1852 Nr. 13; den ersten December Mittags 1½ Uhr; begr. vierten December
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=25 (ID HOR_KB006_3-025-08)
+1 BURI
+2 DATE 4 DEC 1852
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 25, S. 23: 1852 Nr. 13; den ersten December Mittags 1½ Uhr; begr. vierten December
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=25 (ID HOR_KB006_3-025-08)
+1 NOTE Sterbeeintrag: Herr Postmeister, Ehemann?, Ritter des rothen Adler Ordens 4ter Klasse; Horneburg
+1 NOTE Identifizierung: Bernhard Wesener und Theresia Füsting erhielten im Mai 1804 in Horneburg das Dimissoriale zur Trauung (HOR_KB004-015-01). Bei der Taufe ihrer Tochter Theresia Bernardina steht der Vat
+2 CONC er als Bernardus Wesener (HOR_KB003-029-06). Die Taufe ihres Sohnes Wilhelm 1815 nennt ihn bereits Postmeister Bernhard Wesener und nennt auch Theresia Füsting (HOR_KB003-036-07). Die Trauung dieser T
+2 CONC ochter mit Johannes Joseph Buerbaum nennt 1842 ihre Eltern als Postmeister Bernard Wesener und Theresia Füsting in Horneburg (HOR_KB006_2-007-03). 1852 starb in Horneburg der Postmeister Bernard Wesen
+2 CONC er und hinterließ eine Gattin (HOR_KB006_3-025-08). Der Sterbeeintrag der Theresia Fuisting bezeichnet sie 1858 ausdrücklich als Witwe des Postmeisters Bernard Wesener (HOR_KB006_3-033-02).
+1 NOTE Identifizierung: Joh. Bernard Wesener und Maria Theresia Fuisting heirateten am 6. Mai 1804 in Selm (SEL_KB008-006-05). Das Horneburger Dimissoriale vom 3. Mai nennt dasselbe Paar und Selm als Trauort
+2 CONC  (HOR_KB004-015-01). Beim Vater des Bräutigams steht Bürger in Horneburg ohne Namensangabe.
 1 FAMS @F01206@
 0 @I03988@ INDI
 1 NAME Theresia /Füsting/
@@ -35319,6 +35407,9 @@
 3 PAGE KB006_3, Bild 33, S. 31: 1858 Nr. 2; den fünfzehnten Februar (15t Febr.) 5 Uhr Nachmittags; begr. 18 Febr.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=33 (ID HOR_KB006_3-033-02)
 1 NOTE Sterbeeintrag: Wittwe; Horneburg
+1 NOTE Identifizierung: Die Selmer Trauung vom 6. Mai 1804 verbindet Maria Theresia Fuisting, Tochter des Rentmeisters Franz Joseph Fuisting, mit Joh. Bernard Wesener (SEL_KB008-006-05). Das Horneburger Dimi
+2 CONC ssoriale vom 3. Mai nennt Bernhard Wesener und Theresia Füsting (HOR_KB004-015-01).
+1 FAMC @FA0026@
 1 FAMS @F01206@
 0 @I03989@ INDI
 1 NAME Herman. /Hesterman/
@@ -36189,6 +36280,20 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 27, S. 44: 22da Julii 1806
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=27 (ID HOR_KB003-027-07)
+1 DEAT
+2 DATE 31 AUG 1807
+2 AGE infans
+2 SOUR @S5@
+3 PAGE KB005, Bild 13, S. 14: 31ma Augusti 1807, 2da 7bris sepultus
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=13 (ID HOR_KB005-013-11)
+1 BURI
+2 DATE 2 SEP 1807
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 13, S. 14: 31ma Augusti 1807, 2da 7bris sepultus
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=13 (ID HOR_KB005-013-11)
+1 NOTE Identifizierung: Hermannus Josephus Arnoldus, Sohn von Bernardus Wesener und Theresia Füsting, wurde am 22. Juli 1806 in Horneburg getauft (HOR_KB003-027-07). Am 31. August 1807 starb das Kind Herm. J
+2 CONC os. Arnold, Sohn desselben Elternpaars (HOR_KB005-013-11).
 1 FAMC @F01206@
 0 @I04065@ INDI
 1 NAME Elisabetha /Schürman/
@@ -36611,21 +36716,6 @@
 1 NAME Anna Maria /Türk/
 1 SEX F
 1 FAMS @F01224@
-0 @I04096@ INDI
-1 NAME Herm. Jos. Arnold /Wesener/
-1 SEX M
-1 DEAT
-2 DATE 31 AUG 1807
-2 AGE infans
-2 SOUR @S5@
-3 PAGE KB005, Bild 13, S. 14: 31ma Augusti 1807, 2da 7bris sepultus
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=13 (ID HOR_KB005-013-11)
-1 BURI
-2 DATE 2 SEP 1807
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 13, S. 14: 31ma Augusti 1807, 2da 7bris sepultus
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=13 (ID HOR_KB005-013-11)
 0 @I04097@ INDI
 1 NAME Joannes /Merhem/
 1 SEX M
@@ -47248,7 +47338,7 @@
 1 CHR
 2 DATE 29 JAN 1811
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA9@
+2 SOUR @SA10@
 3 PAGE KB016, Bild 111, Nr. 29: 29 Jan [1811]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB016/?pg=111 (ID DAT_KB016-111-29)
 1 NOTE Identifizierung: Der Fassbinder Theodor Behler heiratete am 5.6.1836 Gertrud Hubbert, 26 Jahre, Vater Johann Theodor Hubbert, Mutter Angela Schneider zu Meckinghoven (HOR_KB006_2-004-01). Theodor Behl
@@ -51711,7 +51801,7 @@
 1 CHR
 2 DATE 22 MAR 1816
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA10@
+2 SOUR @SA11@
 3 PAGE KB011-02-T, Bild 590, Nr. 31: den 21. März [1816] Nachts 11 Uhr geboren, den 22. getauft
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/?pg=590 (ID BRI_KB011-02-T-590-31)
 1 NOTE Identifizierung: Brautmutter in Eickel 1869 Gertrud Habbel (EIK_KB006-01-H-042-04) = Mutter der Taufe Angela Augusta 1847 (HOR_KB006_1-022-04).
@@ -52469,7 +52559,7 @@
 1 CHR
 2 DATE 1 JAN 1827
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA11@
+2 SOUR @SA12@
 3 PAGE KB015-02-T, Bild 13, Nr. 1: 1827, geb. 31 December vorigen Jahrs [1826] Nachmittags 3 Uhr, get. 1. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=13 (ID BRI_KB015-02-T-013-01)
 1 NOTE Identifizierung: Maria Anna Isenberg wurde am 31.12.1826 in Brilon geboren, am 1.1.1827 in Brilon St. Petrus und Andreas unehelich getauft und durch die Ehe ihrer Eltern Friderich Isenberg und Elisabe
@@ -54170,23 +54260,6 @@
 3 PAGE KB006_1, Bild 29, S. 27: den 29ten November [1852]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=29 (ID HOR_KB006_1-029-05)
 1 FAMC @F01482@
-0 @I05323@ INDI
-1 NAME Bernard /Wesener/
-1 SEX M
-1 DEAT
-2 DATE 1 DEC 1852
-2 CAUS Brustwassersucht
-2 AGE 82 J. 7 M.
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 25, S. 23: 1852 Nr. 13; den ersten December Mittags 1½ Uhr; begr. vierten December
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=25 (ID HOR_KB006_3-025-08)
-1 BURI
-2 DATE 4 DEC 1852
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 25, S. 23: 1852 Nr. 13; den ersten December Mittags 1½ Uhr; begr. vierten December
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=25 (ID HOR_KB006_3-025-08)
-1 NOTE Sterbeeintrag: Herr Postmeister, Ehemann?, Ritter des rothen Adler Ordens 4ter Klasse; Horneburg
 0 @I05324@ INDI
 1 NAME Elisabeth /Schülken/
 1 SEX F
@@ -57513,7 +57586,7 @@
 1 CHR
 2 DATE 28 SEP 1829
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA11@
+2 SOUR @SA12@
 3 PAGE KB015-02-T, Bild 56, Nr. 93: 1829, geb. 27 September Nachmittags 3 Uhr, get. 28 September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=56 (ID BRI_KB015-02-T-056-93)
 1 NOTE Identifizierung: Theresia Isenberg wurde am 27.9.1829 in Brilon geboren und am 28.9.1829 in Brilon St. Petrus und Andreas getauft, Tochter von Friedrich Isenberg und Elisabeth geb. Habbel (BRI_KB015-0
@@ -61400,9 +61473,19 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02199%2Fmets.xml&tx_dlf[page]=176 (ID STA_S_1920-172)
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Im Ort 6; † Horneburg, in seiner (des Anzeigenden) Wohnung
 1 NOTE Standesamt: geb. zu Henrichenburg; Eltern: Eltern nicht angegeben; Ehe: Witwe (Ehemann nicht genannt)
+1 CHR
+2 DATE 30 MAY 1849
+2 PLAC Henrichenburg, Westfalen, Deutschland
+2 SOUR @SA13@
+3 PAGE KB009, Bild 3, Nr. 18: am dreißigsten (30.) May
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB009/?pg=3 (ID HEN_KB009-003-18)
 1 NOTE Identifizierung: Joseph Behler heiratete am 10.5.1873 Anna Maria Elis. Wesener, geb. 28.5.1849, Tochter von Caspar Wilh. Wesener in Henrichenburg (HOR_KB006_2-024-03). Joseph Adolph Behler starb 1916 
 2 CONC (HOR_KB009_2-051-01). Am 2.12.1920 starb die Witwe Elisabeth Behler geb. Wesener, 72 Jahre, geboren in Henrichenburg, wohnhaft Im Ort 6 (STA_S_1920-172) (HOR_KB009_2-061-04). Entscheidung Jörg 12/2026
 2 CONC  (Entscheidungsseite Behler, K14).
+1 NOTE Identifizierung: Anna Maria Elisabeth Wesener, geboren am 28. Mai 1849, ist laut Henrichenburger Taufe die eheliche Tochter des Tagelöhners Caspar Wilhelm Wesener und der Anna Christina Sophia Küter (
+2 CONC HEN_KB009-003-18). Die Braut Anna Maria Elis. Wesener bei der Horneburger Trauung mit Joseph Behler vom 10. Mai 1873 hat dasselbe Geburtsdatum und denselben Vater, den Tagelöhner Caspar Wilh. Wesener 
+2 CONC in Henrichenburg (HOR_KB006_2-024-03).
+1 FAMC @FA0028@
 1 FAMS @F01588@
 0 @I05799@ INDI
 1 NAME Anna Antonette /Pflips/
@@ -69460,7 +69543,7 @@
 1 CHR
 2 DATE 6 FEB 1872
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA12@
+2 SOUR @SA14@
 3 PAGE 2-03, Bild 19, Nr. 121: 1872, geb. fünfter Februar 5 1/2 Uhr Morgens, get. 6. Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=19 (ID HUE_2-03-019-121)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-1987
@@ -76189,7 +76272,7 @@
 1 CHR
 2 DATE 12 JAN 1879
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA12@
+2 SOUR @SA14@
 3 PAGE 2-03, Bild 62, Nr. 434: 1879, geb. zehnter Januar 3 Uhr Morgens, get. 12. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=62 (ID HUE_2-03-062-434)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-2266
@@ -80779,7 +80862,7 @@
 1 CHR
 2 DATE 21 MAY 1885
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA13@
+2 SOUR @SA15@
 3 PAGE KB010-01-T, Bild 124, Nr. 211: 1885, geb. 19. Mai 8 Uhr morgens, get. 21. Mai
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=124 (ID EIK_KB010-01-T-124-211)
 1 NOTE Identifizierung: Friederike, geboren am 19.5.1885 in Eickel, Tochter von Ernst Rothe und Friederica Waterkotte, getauft am 21.5.1885 in Eickel St. Marien, Randvermerk „getraut 19/5 1908 in Horneburg“ 
@@ -81682,7 +81765,7 @@
 1 CHR
 2 DATE 2 AUG 1882
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA14@
+2 SOUR @SA16@
 3 PAGE KB028, Bild 54, Nr. 77: 2. [August 1882]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/?pg=54 (ID DAT_KB028-054-07)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Michels-1212
@@ -83365,7 +83448,7 @@
 1 CHR
 2 DATE 23 SEP 1888
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA13@
+2 SOUR @SA15@
 3 PAGE KB010-01-T, Bild 319, Nr. 483: 1888, geb. 17. September 9 Uhr abends, get. 23. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=319 (ID EIK_KB010-01-T-319-483)
 1 NOTE Identifizierung: Anna Maria, geboren am 17.9.1888 in Eickel, Tochter von Friedrich Waterkotte und Friederike Kohlenberg, getauft am 23.9.1888 in Eickel St. Marien, Randvermerk „getraut in Horneburg am
@@ -87841,7 +87924,7 @@
 1 CHR
 2 DATE 29 JUN 1893
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA13@
+2 SOUR @SA15@
 3 PAGE KB010-01-T, Bild 591, Nr. 236: 1893, geb. dreiundzwanzigsten (23) Juni zwölf (12) Uhr vorm., get. 29. Juni
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=591 (ID EIK_KB010-01-T-591-236)
 1 NOTE Identifizierung: Elisabeth, geboren 23.6.1893 in Eickel als Tochter des Bergmanns Friedrich Watercotte und der Friederike Kohlenberg (EIK_KB010-01-T-591-236), heiratete am 16.10.1917 in Horneburg Wilh
@@ -96547,11 +96630,6 @@
 2 SOUR @S78@
 3 PAGE KB002_2, Bild 18, S. 129: 26ta Novembris [1756]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=18 (ID HOR_KB002_2-018-06)
-0 @F00927@ FAM
-1 HUSB @I02746@
-1 WIFE @I02747@
-1 CHIL @I02745@
-1 CHIL @I02846@
 0 @F00928@ FAM
 1 HUSB @I02751@
 1 WIFE @I02752@
@@ -96900,10 +96978,14 @@
 0 @F00966@ FAM
 1 HUSB @I02913@
 1 WIFE @I02914@
+1 CHIL @I02745@
+1 CHIL @I02846@
 1 CHIL @I02912@
 1 CHIL @I02971@
 1 CHIL @I03023@
 1 CHIL @I03072@
+1 CHIL @I03148@
+1 CHIL @I03215@
 0 @F00967@ FAM
 1 HUSB @I02909@
 1 WIFE @I02910@
@@ -97403,11 +97485,6 @@
 1 HUSB @I03143@
 1 WIFE @I03144@
 1 CHIL @I03142@
-0 @F01018@ FAM
-1 HUSB @I03149@
-1 WIFE @I03150@
-1 CHIL @I03148@
-1 CHIL @I03215@
 0 @F01019@ FAM
 1 HUSB @I03153@
 1 WIFE @I03154@
@@ -98672,14 +98749,21 @@
 1 CHIL @I04086@
 0 @F01171@ FAM
 1 HUSB @I03815@
-1 WIFE @I03816@
+1 WIFE @I03148@
 1 MARR
 2 DATE ABT JAN 1798
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Dimissoriale erteilt 17.01.1798 unter Vorbehalt der Proklamationsdispens; Trauung in Recklinghausen - entlassen nach Recklinghausen; Br-VN korrigiert (Hen./Wilh.?)
+2 NOTE Dimissoriale erteilt 17.01.1798 unter Vorbehalt der Proklamationsdispens; Trauung in Recklinghausen - entlassen nach Recklinghausen; Vorname des Bräutigams im Dimissoriale überschrieben und unsicher (Hen./Wilh.?), die Trauung in Recklinghau
 2 SOUR @S79@
 3 PAGE KB004, Bild 12, S. 11: 17ma Jan. 1798
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=12 (ID HOR_KB004-012-12)
+1 MARR
+2 DATE 20 JAN 1798
+2 PLAC Recklinghausen, Westfalen, Deutschland
+2 NOTE Zeugen: Bertram Genius, Franciscus Bosenius?
+2 SOUR @SA17@
+3 PAGE KB008, Bild 37, Nr. 1: 20ma Januarii
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/recklinghausen-st-peter/KB008/?pg=37 (ID REC_KB008-037-01)
 0 @F01172@ FAM
 1 HUSB @I03824@
 1 WIFE @I03825@
@@ -99024,10 +99108,17 @@
 1 MARR
 2 DATE ABT MAY 1804
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Dimissoriale erteilt 03.05.1804; Trauung in ? (Ortsname unter Wasserfleck unleserlich, "dioecesis Monasteriensis") - entlassen nach ? (Bistum Münster)
+2 NOTE Dimissoriale erteilt 03.05.1804; Trauung in Selm (Ortsname unter Wasserfleck, bestätigt durch Selmer Eintrag, "dioecesis Monasteriensis") - entlassen nach Selm (Bistum Münster), Trauung belegt durch [[SEL_KB008-006-05]]
 2 SOUR @S79@
 3 PAGE KB004, Bild 15, S. 16: 3tia Maji 1804
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=15 (ID HOR_KB004-015-01)
+1 MARR
+2 DATE 6 MAY 1804
+2 PLAC Selm, Westfalen, Deutschland
+2 NOTE Zeugen: Adolph Evers, Christoph. Wesener
+2 SOUR @SA18@
+3 PAGE KB008, Bild 6, Nr. 5: im Monat May 1804, den Eben Sechsten
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/selm-st-ludger/KB008/?pg=6 (ID SEL_KB008-006-05)
 1 CHIL @I04013@
 1 CHIL @I04064@
 1 CHIL @I04110@
@@ -101359,7 +101450,7 @@
 2 DATE 28 JAN 1844
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Hanau?, Henrich Brauckmann
-2 SOUR @SA15@
+2 SOUR @SA19@
 3 PAGE KB020, Bild 74, Nr. 2: 1844 Januar acht und zwanzigsten 28ten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=74 (ID DAT_KB020-074-02)
 1 CHIL @I05166@
@@ -104680,7 +104771,7 @@
 2 DATE 16 NOV 1895
 2 PLAC Ahsen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilh. Bomholt, Bern. Bomholt
-2 SOUR @SA16@
+2 SOUR @SA20@
 3 PAGE KB019, Bild 15, Nr. 3: 1895, November d. 16. sechszehnten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/?pg=15 (ID AHS_KB019-015-03)
 1 CHIL @I06468@
@@ -106870,7 +106961,7 @@
 2 DATE 27 APR 1909
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Hugo Hoppmann, Theodor Michels
-2 SOUR @SA17@
+2 SOUR @SA21@
 3 PAGE KB031, Bild 86, Nr. 10: siebenundzwanzigsten (27.) April [1909]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/?pg=86 (ID DAT_KB031-086-10)
 0 @F01959@ FAM
@@ -108314,7 +108405,7 @@
 1 MARR
 2 DATE 26 APR 1828
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA18@
+2 SOUR @SA22@
 3 PAGE KB016-01-H, Bild 11, Nr. b: unter dem 26ten April [1828] an Hr. Pastorn zu Thülen Dimittirt
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/?pg=11 (ID BRI_KB016-01-H-011-04)
 1 _AUSW J
@@ -108341,7 +108432,7 @@
 1 MARR
 2 DATE 1 AUG 1867
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA19@
+2 SOUR @SA23@
 3 PAGE 3-02, Bild 109, Nr. 439: am ersten August [1867]
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/?pg=109 (ID HUE_3-02-109-439)
 1 _AUSW J
@@ -108361,7 +108452,7 @@
 2 DATE 6 FEB 1869
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Johann Schweden, Gertrud Schwartzhoff
-2 SOUR @SA20@
+2 SOUR @SA24@
 3 PAGE KB006-01-H, Bild 42, Nr. 4: 1869 (neun und sechzig), den sechsten (6) Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=42 (ID EIK_KB006-01-H-042-04)
 1 _AUSW J
@@ -108380,7 +108471,7 @@
 2 DATE 4 NOV 1871
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Lamm?, Bertha Waterkotte
-2 SOUR @SA20@
+2 SOUR @SA24@
 3 PAGE KB006-01-H, Bild 58, Nr. 28: den vierten (4) November 1871
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=58 (ID EIK_KB006-01-H-058-28)
 1 _AUSW J
@@ -108400,7 +108491,7 @@
 2 DATE 9 JUL 1872
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Schmidt, Hermann Sträterhoff
-2 SOUR @SA21@
+2 SOUR @SA25@
 3 PAGE KB025, Bild 47, Nr. 15: neunten – 9. – Juli [1872]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=47 (ID DAT_KB025-047-15)
 1 _AUSW J
@@ -108418,7 +108509,7 @@
 2 DATE 4 SEP 1877
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Michels, Caspar Schröder
-2 SOUR @SA21@
+2 SOUR @SA25@
 3 PAGE KB025, Bild 74, Nr. 13: vierten – 4. – September [1877]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=74 (ID DAT_KB025-074-13)
 1 _AUSW J
@@ -108441,7 +108532,7 @@
 2 DATE 23 FEB 1884
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Heinr. Waterkotte, Wilhelm ?
-2 SOUR @SA20@
+2 SOUR @SA24@
 3 PAGE KB006-01-H, Bild 207, Nr. 13: den drei und zwanzigsten (23) Februar 1884
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=207 (ID EIK_KB006-01-H-207-13)
 1 _AUSW J
@@ -108475,7 +108566,7 @@
 2 DATE 24 SEP 1896
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Joseph Kohlenberg, Franz Schweden
-2 SOUR @SA22@
+2 SOUR @SA26@
 3 PAGE KB019-01-H, Bild 105, Nr. 65: vierundzwanzigste (24) September 1896
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/?pg=105 (ID EIK_KB019-01-H-105-65)
 1 _AUSW J
@@ -108503,11 +108594,45 @@
 1 MARR
 2 DATE 5 FEB 1923
 2 PLAC Horneburg, Westfalen, Deutschland
-2 SOUR @SA23@
+2 SOUR @SA27@
 3 PAGE KB007, Bild 52, Nr. 10: Randvermerk zur Taufe Nr. 10: die 5. Febr. 1923 in Horneburg
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=52 (ID HOR_KB007-052-10-H)
 1 _AUSW J
 1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+0 @FA0025@ FAM
+1 HUSB @A00041@
+1 WIFE @A00040@
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @I03815@
+0 @FA0026@ FAM
+1 HUSB @A00042@
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @I03988@
+0 @FA0027@ FAM
+1 HUSB @A00045@
+1 WIFE @A00044@
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @A00043@
+0 @FA0028@ FAM
+1 HUSB @A00043@
+1 WIFE @A00046@
+1 MARR
+2 DATE 14 NOV 1843
+2 PLAC Henrichenburg, Westfalen, Deutschland
+2 SOUR @SA28@
+3 PAGE KB007, Bild 16, Nr. 6: vierzehnten (14.) November
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB007/?pg=16 (ID HEN_KB007-016-06)
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @I05798@
+0 @FA0029@ FAM
+1 HUSB @A00047@
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @A00046@
 0 @S1@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB001_1
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/
@@ -108939,48 +109064,63 @@
 0 @SA8@ SOUR
 1 TITL Standesamt Datteln, Sterbeurkunde
 0 @SA9@ SOUR
+1 TITL Kath. Kirchenbuch Henrichenburg, St. Lambertus, KB003
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB003/
+0 @SA10@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB016
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB016/
-0 @SA10@ SOUR
+0 @SA11@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB011-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/
-0 @SA11@ SOUR
+0 @SA12@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB015-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/
-0 @SA12@ SOUR
+0 @SA13@ SOUR
+1 TITL Kath. Kirchenbuch Henrichenburg, St. Lambertus, KB009
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB009/
+0 @SA14@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 2-03
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/
-0 @SA13@ SOUR
+0 @SA15@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB010-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/
-0 @SA14@ SOUR
+0 @SA16@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB028
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/
-0 @SA15@ SOUR
+0 @SA17@ SOUR
+1 TITL Kath. Kirchenbuch Recklinghausen, St. Peter, KB008
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/recklinghausen-st-peter/KB008/
+0 @SA18@ SOUR
+1 TITL Kath. Kirchenbuch Selm, St. Fabian und Sebastian, KB008
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/selm-st-ludger/KB008/
+0 @SA19@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB020
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/
-0 @SA16@ SOUR
+0 @SA20@ SOUR
 1 TITL Kath. Kirchenbuch Ahsen, St. Marien, KB019
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
-0 @SA17@ SOUR
+0 @SA21@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB031
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/
-0 @SA18@ SOUR
+0 @SA22@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB016-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/
-0 @SA19@ SOUR
+0 @SA23@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 3-02
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/
-0 @SA20@ SOUR
+0 @SA24@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB006-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/
-0 @SA21@ SOUR
+0 @SA25@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB025
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/
-0 @SA22@ SOUR
+0 @SA26@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB019-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/
-0 @SA23@ SOUR
+0 @SA27@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB007
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/
+0 @SA28@ SOUR
+1 TITL Kath. Kirchenbuch Henrichenburg, St. Lambertus, KB007
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB007/
 0 TRLR
