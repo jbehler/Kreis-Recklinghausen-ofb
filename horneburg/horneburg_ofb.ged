@@ -21253,18 +21253,6 @@
 3 PAGE KB002_1, Bild 27, S. 49: 11ma Septembris [1751]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=27 (ID HOR_KB002_1-027-08)
 1 FAMC @F00877@
-0 @I02630@ INDI
-1 NAME Mechtildis Elisabetha Adolphina Ursula /Hemerde/
-1 SEX F
-1 CHR
-2 DATE 28 SEP 1751
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Mechtildis Elisabeth Adolphina Ursula Forckenbeck, Joannes Wilhelmus Bencke
-2 SOUR @S4@
-3 PAGE KB002_1, Bild 28, S. 50: 28va Septembris [1751]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=28 (ID HOR_KB002_1-028-01)
-1 NOTE Taufeintrag unsicher: Tag
-1 FAMC @F00864@
 0 @I02631@ INDI
 1 NAME Joannes Casparus Josephus /Mues/
 1 SEX M
@@ -26572,8 +26560,16 @@
 1 NOTE Sterbeeintrag: No. domus 460
 1 FAMS @F01030@
 0 @I03193@ INDI
-1 NAME Elisabetha Mechtildis /Hemerde/
+1 NAME Mechtildis Elisabetha Adolphina Ursula /Hemerde/
 1 SEX F
+1 CHR
+2 DATE 28 SEP 1751
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Mechtildis Elisabeth Adolphina Ursula Forckenbeck, Joannes Wilhelmus Bencke
+2 SOUR @S4@
+3 PAGE KB002_1, Bild 28, S. 50: 28va Septembris [1751]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=28 (ID HOR_KB002_1-028-01)
+1 NOTE Taufeintrag unsicher: Tag
 1 DEAT
 2 DATE 16 JAN 1820
 2 CAUS Schwindsucht
@@ -26588,6 +26584,15 @@
 3 PAGE KB005, Bild 24, S. 36-37: den 16 Jänner 11 Uhr Morgens 1820, begr. d. 18ten Jänner
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=24 (ID HOR_KB005-024-02)
 1 NOTE Sterbeeintrag: Witwe
+1 NOTE Identifizierung: Johann Georg Stratman heiratete am 8.4.1776 Maria Elisabetha Hemerde, Eltern werden nicht genannt (HOR_KB002_2-025-07). Dieselbe Frau starb am 16.1.1820 als 'Mechtildis Elisabet Strat
+2 CONC mann geborene Hemmerde', Witwe von Georg Stratmann, 68 Jahre 5 Monate alt, also geboren um August 1751 (HOR_KB005-024-02). Georg Stratman starb 1809 als 'maritus Elisab. Mechtildis Hemerde' (HOR_KB005
+2 CONC -013-32), die Mutter heißt bei den Kindern 1777–1782 (Maria) Elisabetha Hemerde und 1786 Elisabetha Mechtildis Hemerde (HOR_KB002_1-052-09) (HOR_KB003-005-06) (HOR_KB003-008-02) (HOR_KB003-010-10). Am
+2 CONC  28.9.1751 wurde Mechtildis Elisabetha Adolphina Ursula getauft, Tochter von Nicolaus Hemerde und Anna Catharina Wißman (HOR_KB002_1-028-01). Ihre namensgleiche Schwester Maria Elisabetha, getauft am 
+2 CONC 28.9.1753 (HOR_KB002_1-030-03), starb am 16.11.1753 als Kind (HOR_KB002_3-019-15). Die Schwester Anna Maria Elisabetha, getauft am 12.12.1754 (HOR_KB002_1-031-07), wäre 1820 erst 65 gewesen. Die Famil
+2 CONC ie bestätigen die Paten: 1772 war Mechtildis Elisabetha Hemerde Patin beim Kind ihrer Schwester Maria Sybilla Spörckel (HOR_KB002_1-047-07), das erste Kind Stratman von 1777 heißt Joannes Nicolaus wie
+2 CONC  der Großvater, Patin Anna Catharina Wis[man] (HOR_KB002_1-052-09), 1779 war Anna Maria Hemerde Patin (HOR_KB003-005-06) und 1782 Maria Sybilla Spörkel (HOR_KB003-008-02). In Horneburg gibt es 1745–17
+2 CONC 57 keinen anderen Vater namens Hemerde. Taufen in Waltrop und Datteln aus dieser Zeit sind noch nicht erfasst.
+1 FAMC @F00864@
 1 FAMS @F01030@
 0 @I03194@ INDI
 1 NAME Casparus Arnoldus /Holtfort/
@@ -96008,10 +96013,10 @@
 1 CHIL @I02517@
 1 CHIL @I02518@
 1 CHIL @I02588@
-1 CHIL @I02630@
 1 CHIL @I02678@
 1 CHIL @I02700@
 1 CHIL @I02764@
+1 CHIL @I03193@
 0 @F00865@ FAM
 1 HUSB @I02462@
 1 WIFE @I02463@
