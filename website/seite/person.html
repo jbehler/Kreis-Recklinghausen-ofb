@@ -15,20 +15,24 @@
     <div class="person-breite">
       <nav class="person-pfad" aria-label="Ortsfamilienbuch">
         <a href="./#Horneburg/netz">← Familiennetz Horneburg</a>
-        <div class="person-netzlinks" id="person-netzlinks" hidden>
-          <a id="person-im-netz">Im Netz ansehen <span aria-hidden="true">→</span></a>
-          <a id="person-vorfahren">Vorfahren</a>
-          <a id="person-nachfahren">Nachfahren</a>
-        </div>
       </nav>
       <div class="person-steckbrief">
-        <div id="person-initialen" aria-hidden="true" hidden></div>
-        <div>
-          <p id="person-kennung" hidden></p>
-          <h1 id="person-name">Person</h1>
-          <p id="person-lebensdaten" hidden></p>
+        <div class="person-identitaet">
+          <div id="person-initialen" aria-hidden="true" hidden></div>
+          <div>
+            <p id="person-kennung" hidden></p>
+            <h1 id="person-name">Person</h1>
+            <p id="person-lebensdaten" hidden></p>
+          </div>
         </div>
-        <label id="person-merken" hidden>Merken</label>
+        <div class="person-aktionen">
+          <label id="person-merken" hidden>Merken</label>
+          <nav class="person-netzlinks" id="person-netzlinks" aria-label="Netz und Stammbäume" hidden>
+            <a id="person-im-netz">Im Netz ansehen <span aria-hidden="true">→</span></a>
+            <a id="person-vorfahren">Vorfahren</a>
+            <a id="person-nachfahren">Nachfahren</a>
+          </nav>
+        </div>
       </div>
     </div>
   </header>
