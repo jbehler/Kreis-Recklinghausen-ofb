@@ -25,3 +25,11 @@ Heiratsbuch, 65 Bilder, Seiten ab 1 gezählt. Ergänzt `AGENTS.md` und `erfassun
 ## Überschneidungen
 - KB002_1 enthält die Heiraten 1779 und Anfang 1780, KB007 die ab 1784. KB006 wird trotzdem voll erfasst, die Zusammenführung folgt später.
 - Erst nach dem Speichern eines Pakets mit dem anderen Buch vergleichen. Paare und Abweichungen nur melden, nichts angleichen.
+
+## Festlegungen aus den Bildern 1–6
+- „jam Colonus Niehues“, „nunc Schnider“ beim Familiennamen belassen.
+- Offen gelassene Elternnamen wie im Buch („Joes Santman et“, „N. N. Schurmann et“), Hinweis in der Bemerkung.
+- Gemeinsame Herkunft („Parochianos meos“) bei beiden Brautleuten eintragen. Bei „respective“ steht der Wortlaut in der Bemerkung.
+- Rensing nennt die Braut oft zuerst: Felder nach Person füllen, Hinweis in der Bemerkung.
+- Fimpeler/Timpeler: Rensings F hat einen kleinen Querstrich (Vergleich „Friehoff“, „Francisco“), sein T in „Theodoro“ nicht. Buchform mit `?` und kurzer Beschreibung, die Entscheidung folgt für alle Bücher gemeinsam.
+- Bis 1785 stehen keine Jahresabschlüsse im Buch.
