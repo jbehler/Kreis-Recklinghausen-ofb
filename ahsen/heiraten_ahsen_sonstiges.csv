@@ -1,4 +1,164 @@
 ﻿Signatur;Bild;Seite_oder_Art;Art_oder_Datum;Inhalt;...
+KB002_1;001;;Archivzettel;9. 6. 1988;"Vorderer Einband mit Zettel des Bistumsarchivs Münster: St. Marien Ahsen, Kirchenbuch Nr. 2, Heiraten 1746–1780, Tote 1739–1781, Erstkommunionen 1753–1834, Firmungen 1754. 1816; mit Unterschrift; keine Heiraten (Datum_ISO=1988-06-09, Ausschnitt=0.00 0.13 1.00 0.44)"
+KB002_1;002;;Titel;die 11ma 9bris 1740;"Titel des Registers: In nomine SSmae Trinitatis et crucifixi Domini Jesu Christi Redemptoris et Salvatoris nostri. Registrum omnium defunctorum in coemiterio aut Ecclesia hac nostra Ahsensi sepultorum nec non sponsorum matrimonii vinculo conjunctorum a die 11ma 9bris 1740 diligenter per me Jod: Wilh: Schroeder Pastorem conscriptorum. mpp; über „conscriptorum“ steht klein eine kurze, nicht sicher gelesene Einfügung; linke Seite leer (Datum_ISO=1740-11-11, Ausschnitt=0.51 0.02 0.97 0.45)"
+KB002_1;003;1;Leerseite;;Linke Seite leer
+KB002_1;004;2;Fortsetzung;;Schluss des Eintrags [[AHS_KB002_1-003-05]] (Schluter / Scholten): Dimissoriale R. D. Casp: Rath, Zeugen, Trauender (Ausschnitt=0.03 0.015 0.51 0.158)
+KB002_1;007;8;Listenüberschrift;1752;"Nomina Copulatorum ab administratore p. t. hujus parochiae communicata sunt sequentia: Die vier folgenden Paare vom Juni bis Oktober 1752 sind nach Mitteilung des damaligen Verwalters der Pfarrei (ohne Namen) eingetragen; Beginn der Hand von Pastor J. C. Settegast (Datum_ISO=1752, Ausschnitt=0.03 0.463 0.51 0.55)"
+KB002_1;007;8;Gestrichener Eintrag;Anno 1752 23tia Novembris;Joannem Wilhelmum Henekholt? Ahsensem cum Maria Gertrude Güm Dattelensem: abgebrochen und durchgestrichen, vollständig auf S. 9 als [[AHS_KB002_1-007-07]] (Datum_ISO=1752-11-23, Unsicher=Bemerkung, Ausschnitt=0.03 0.745 0.51 0.86)
+KB002_1;007;9;Jahresüberschrift;1753.; (Datum_ISO=1753, Ausschnitt=0.53 0.612 0.98 0.645)
+KB002_1;008;11;Jahresüberschrift;1754.; (Datum_ISO=1754, Ausschnitt=0.53 0.662 0.98 0.685)
+KB002_1;009;12;Fortsetzung;;Schluss des Eintrags [[AHS_KB002_1-008-07]] (Beisenburgen? / Heimbachs): Zeugen Willem Engelskampt und Joannes Theodorus Boecker, Trauender J. C. Settegast (Datum_ISO=1754, Unsicher=Bemerkung, Ausschnitt=0.03 0.005 0.51 0.20)
+KB002_1;009;13;Jahresüberschrift;Anno 1755.; (Datum_ISO=1755, Ausschnitt=0.53 0.515 0.98 0.552)
+KB002_1;010;14;Fortsetzung;;Schluss des Eintrags [[AHS_KB002_1-009-06]] (Heimbach / Beller): Dispens von der Wiederholung der Aufgebote, Zeugen Joannes Theodorus Boecker und Wilhelmus Engelskamp, Trauender J. C. Settegast (Datum_ISO=1755, Ausschnitt=0.03 0.01 0.51 0.272)
+KB002_1;010;15;Jahresüberschrift;1756.;Steht erst nach dem Eintrag vom 19.2.1756 (Datum_ISO=1756, Ausschnitt=0.53 0.588 0.97 0.62)
+KB002_1;011;17;Randnotiz;1746?;Verblasste Jahreszahl oben links auf der Seite, wohl 1746?, ohne erkennbaren Bezug zu den Einträgen (Unsicher=Bemerkung, Ausschnitt=0.52 0.008 0.97 0.06)
+KB002_1;012;19;Jahresüberschrift;1757.; (Datum_ISO=1757, Ausschnitt=0.53 0.19 0.97 0.23)
+KB002_1;014;22;Jahresüberschrift;1758; (Datum_ISO=1758, Ausschnitt=0.05 0.375 0.49 0.425)
+KB002_1;014;22;Jahresüberschrift;1759;"Dritte und vierte Ziffer verkleckst, wohl 1759?, passt zur Folge; einzige Heiraten dieses Jahres vom 12.8. und 20.11. (Datum_ISO=1759, Unsicher=Bemerkung, Ausschnitt=0.05 0.755 0.49 0.785)"
+KB002_1;014;23;Jahresüberschrift;1761;Zwischen dem 20.11.1759 und dem 14.4.1761 steht kein Eintrag, das Jahr 1760 fehlt ohne Vermerk (Datum_ISO=1761, Ausschnitt=0.48 0.36 0.94 0.39)
+KB002_1;015;25;Jahresüberschrift;1762; (Datum_ISO=1762, Ausschnitt=0.45 0.03 0.92 0.06)
+KB002_1;016;26;Jahresüberschrift;1763; (Datum_ISO=1763, Ausschnitt=0.02 0.60 0.47 0.63)
+KB002_1;016;27;Jahresüberschrift;1764; (Datum_ISO=1764, Ausschnitt=0.47 0.855 0.93 0.88)
+KB002_1;017;28;Jahresüberschrift;1765; (Datum_ISO=1765, Ausschnitt=0.06 0.465 0.50 0.505)
+KB002_1;017;29;Jahresüberschrift;1766; (Datum_ISO=1766, Ausschnitt=0.51 0.485 0.96 0.525)
+KB002_1;018;30;Jahresüberschrift;1767; (Datum_ISO=1767, Ausschnitt=0.05 0.305 0.49 0.345)
+KB002_1;018;31;Jahresüberschrift;1768; (Datum_ISO=1768, Ausschnitt=0.49 0.265 0.94 0.305)
+KB002_1;018;31;Jahresüberschrift;1769; (Datum_ISO=1769, Ausschnitt=0.49 0.835 0.94 0.88)
+KB002_1;019;32;Fortsetzung;;Schluss von [[AHS_KB002_1-018-09]] (Niehues / Breuckman): Zeugen, Namen der Brautleute und Unterschrift (Datum_ISO=1769-04-11, Ausschnitt=0.03 0.015 0.48 0.145)
+KB002_1;019;33;Jahresüberschrift;1770; (Datum_ISO=1770, Ausschnitt=0.47 0.36 0.90 0.40)
+KB002_1;020;34;Fortsetzung;;Schluss von [[AHS_KB002_1-019-08]] (Burrichter nunc Müllenberg / Müllenberg): Namen der Brautleute und Unterschrift (Datum_ISO=1770-05-19, Ausschnitt=0.03 0.015 0.48 0.145)
+KB002_1;020;34;Jahresüberschrift;1771; (Datum_ISO=1771, Ausschnitt=0.03 0.38 0.48 0.415)
+KB002_1;020;35;Gestrichener Eintrag;4ta J;"Abgebrochener Ansatz vor der Überschrift 1772: 4ta J gestrichen, daneben verwischt 19na; gültige Einträge sind [[AHS_KB002_1-020-06]] vom 19. Mai und [[AHS_KB002_1-020-07]] vom 4. Juni 1772 (Ausschnitt=0.47 0.255 0.90 0.295)"
+KB002_1;020;35;Jahresüberschrift;1772; (Datum_ISO=1772, Ausschnitt=0.47 0.265 0.90 0.305)
+KB002_1;020;35;Jahresüberschrift;1773; (Datum_ISO=1773, Ausschnitt=0.47 0.65 0.90 0.695)
+KB002_1;021;36;Fortsetzung;;Schluss von [[AHS_KB002_1-020-09]] (Keus / Tremblau): Zeugen, Namen der Brautleute und Unterschrift (Datum_ISO=1773-05-13, Ausschnitt=0.05 0.02 0.51 0.225)
+KB002_1;021;37;Jahresüberschrift;1774; (Datum_ISO=1774, Ausschnitt=0.50 0.325 0.95 0.365)
+KB002_1;022;39;Jahresüberschrift;1775; (Datum_ISO=1775, Ausschnitt=0.50 0.25 0.93 0.285)
+KB002_1;023;40;Jahresüberschrift;1776; (Datum_ISO=1776, Ausschnitt=0.05 0.30 0.50 0.34)
+KB002_1;024;42;Gestrichener Eintrag;9na? Octobr.;"Verwischter und gestrichener Ansatz eines Sterbeeintrags ohne Namen: 9na? Octobr. sacramentis prov.? obiit; keine Heirat, Jahr nach der Überschrift 1776 auf S. 40 (Datum_ISO=1776-10, Unsicher=Datum_Quelle, Ausschnitt=0.06 0.035 0.50 0.09)"
+KB002_1;024;43;Jahresüberschrift;1777; (Datum_ISO=1777, Ausschnitt=0.48 0.375 0.92 0.42)
+KB002_1;025;45;Jahresüberschrift;1778; (Datum_ISO=1778, Ausschnitt=0.50 0.66 0.95 0.70)
+KB002_1;026;47;Jahresüberschrift;1779; (Datum_ISO=1779, Ausschnitt=0.50 0.035 0.95 0.085)
+KB002_1;027;48;Jahresüberschrift;1780; (Datum_ISO=1780, Ausschnitt=0.07 0.475 0.51 0.515)
+KB002_1;027;48;Gestrichener Eintrag;25ta J;Verwischter Ansatz links neben der Jahresüberschrift, gültige Fassung darunter [[AHS_KB002_1-027-03]] (Datum_ISO=1780, Ausschnitt=0.07 0.475 0.51 0.515)
+KB006;001;1;Überschrift;;Coram me Pastore Ernesto Hermanno Tremblau et testibus infra denominandis matrimonium contraxerunt sequentes. Linke Seite des Bildes leer (Datum_ISO=1779, Ausschnitt=0.50 0.04 0.97 0.155)
+KB006;001;1;Jahresüberschrift;1779; (Datum_ISO=1779, Ausschnitt=0.50 0.155 0.97 0.195)
+KB006;002;2;Jahresüberschrift;1780; (Datum_ISO=1780, Ausschnitt=0.05 0.75 0.51 0.79)
+KB006;002;3;Vermerk;;Am Rand: NB. annoem de conjugibus? Coloni Niehues vide in ao 1782 ultimo loco. Verweis auf den Nachtrag [[AHS_KB006-003-05]] vom 24.10.1780 (Unsicher=Bemerkung, Ausschnitt=0.50 0.80 0.97 0.92)
+KB006;002;3;Vermerk;21ma Februar. 1781;Visitationsvermerk: Praesentm.? Dorstenae 21ma Februar. 1781 J. J.? Tils Commrius (Commissarius), eingetragen zwischen dem letzten Eintrag und der Unterschrift Tremblaus (Datum_ISO=1781-02-21, Unsicher=Bemerkung, Ausschnitt=0.50 0.865 0.97 0.945)
+KB006;003;4;Jahresüberschrift;1781; (Datum_ISO=1781, Ausschnitt=0.05 0.02 0.51 0.05)
+KB006;003;4;Jahresüberschrift;1782; (Datum_ISO=1782, Ausschnitt=0.05 0.78 0.51 0.825)
+KB006;004;6;Jahresüberschrift;1783; (Datum_ISO=1783, Ausschnitt=0.05 0.02 0.52 0.055)
+KB006;004;7;Jahresüberschrift;1784; (Datum_ISO=1784, Ausschnitt=0.50 0.62 0.98 0.675)
+KB006;005;8;Jahresüberschrift;1785; (Datum_ISO=1785, Ausschnitt=0.05 0.585 0.52 0.635)
+KB006;006;10;Fortsetzung;;Schluss von [[AHS_KB006-005-06]] mit Zeugen, Eltern und Unterschrift, dort erfasst (Datum_ISO=1785-08-30, Ausschnitt=0.05 0.03 0.52 0.31)
+KB006;006;11;Jahresüberschrift;1786; (Datum_ISO=1786, Ausschnitt=0.50 0.67 0.98 0.715)
+KB006;007;12;Fortsetzung;;Schluss von [[AHS_KB006-006-04]] mit Zeugen, Eltern und Unterschrift, dort erfasst (Datum_ISO=1786-05-04, Ausschnitt=0.03 0.025 0.52 0.24)
+KB006;008;14;Jahresüberschrift;1787; (Datum_ISO=1787, Ausschnitt=0.03 0.03 0.52 0.062)
+KB006;009;17;Jahresüberschrift;1788; (Datum_ISO=1788, Ausschnitt=0.49 0.03 0.99 0.063)
+KB006;010;19;Jahresüberschrift;1789; (Datum_ISO=1789, Ausschnitt=0.49 0.03 0.99 0.073)
+KB006;011;21;Jahresüberschrift;1790; (Datum_ISO=1790, Ausschnitt=0.49 0.56 0.99 0.61)
+KB006;012;22;Jahresüberschrift;1791; (Datum_ISO=1791, Ausschnitt=0.03 0.31 0.52 0.354)
+KB006;012;22;Jahresüberschrift;1792; (Datum_ISO=1792, Ausschnitt=0.03 0.716 0.52 0.755)
+KB006;012;23;Vermerk;23tia Aprilis;"Unter der Überschrift 1793 begonnener und durchkreuzter Eintrag ohne Namen in neuer Hand (F. F. Schumacher nach der Unterschrift auf S. 25), endet mit Parochianum meum viduum; auf S. 24 (Bild 13) unter erneuter Überschrift 1793 mit demselben Datum vollständig eingetragen (Nicolaus Weber condictus Heinkholt), davor stehen dort noch Heiraten vom November 1792; deshalb hier nicht als Heirat gezählt (Datum_ISO=1793-04-23, Ausschnitt=0.49 0.788 0.99 0.968)"
+KB006;013;24;Jahresüberschrift;1793; (Datum_ISO=1793, Ausschnitt=0.03 0.575 0.52 0.636)
+KB006;014;27;Jahresabschluss;In fidem 6 praemissorum hoc anno copulatorum subscribor F. F. Schumacher Pastor;"Zahl des Pastors 6, erfasst für 1793 ebenfalls 6 (Bilder 13 und 14); Endung von copulatorum im Buch eher copulatorem geschrieben (Datum_ISO=1793, Ausschnitt=0.49 0.415 0.99 0.58)"
+KB006;014;27;Jahresüberschrift;1794; (Datum_ISO=1794, Ausschnitt=0.49 0.575 0.99 0.632)
+KB006;015;29;Jahresabschluss;hoc anno 6 matrimonia sunt legitime in facie Ecclesiae contracta;Zahl des Pastors 6, erfasst für 1794 ebenfalls 6 (Bilder 14 und 15) (Datum_ISO=1794, Ausschnitt=0.49 0.81 0.99 0.862)
+KB006;015;29;Jahresüberschrift;1795; (Datum_ISO=1795, Ausschnitt=0.49 0.845 0.99 0.89)
+KB006;016;30;Fortsetzung;;Schluss des Eintrags AHS_KB006-015-06 (Henricus Heinkholt und Gertrudis Cruse) mit Namen, Zeugen, Eltern und Unterschrift, dort erfasst (Datum_ISO=1795-02-22, Ausschnitt=0.03 0.02 0.52 0.218)
+KB006;016;30;Jahresabschluss;hoc anno tria Matrimonia in facie Ecclesiae rite contracta esse, testor F. F. Schumacher Pastor;Zahl des Pastors 3, erfasst für 1795 ebenfalls 3 (Bilder 15 und 16) (Datum_ISO=1795, Ausschnitt=0.03 0.88 0.52 0.96)
+KB006;016;31;Jahresüberschrift;1796; (Datum_ISO=1796, Ausschnitt=0.49 0.03 0.99 0.078)
+KB006;016;31;Jahresüberschrift;1797; (Datum_ISO=1797, Ausschnitt=0.49 0.485 0.99 0.54)
+KB006;018;34;Jahresabschluss;Quod hoc anno elapso 10 Matrimonia in facie Ecclesiae rite sint contracta, hisce testor F. F. Schumacher Pastor;Zahl des Pastors 10, erfasst für 1797 ebenfalls 10 (Bilder 16 bis 18) (Datum_ISO=1797, Ausschnitt=0.03 0.56 0.52 0.665)
+KB006;018;34;Jahresüberschrift;1798; (Datum_ISO=1798, Ausschnitt=0.03 0.64 0.52 0.682)
+KB006;019;37;Jahresabschluss;Hoc anno 8 Matrimonia in facie Ecclesiae rite sunt contracta, ita testor F. F. Schumacher Pastor;Zahl des Pastors 8, erfasst für 1798 ebenfalls 8 (Bilder 18 und 19) (Datum_ISO=1798, Ausschnitt=0.49 0.43 0.99 0.515)
+KB006;019;37;Jahresüberschrift;1799; (Datum_ISO=1799, Ausschnitt=0.49 0.52 0.99 0.575)
+KB006;020;39;Jahresabschluss;Hoc anno 5 Matrimonia in facie Ecclesiae sunt contracta, ita testor F. F. Schumacher p. t. Pastor in Ahsen mpp;Zahl des Pastors 5, erfasst für 1799 ebenfalls 5 (Bilder 19 und 20) (Datum_ISO=1799, Ausschnitt=0.49 0.765 0.99 0.88)
+KB006;021;40;Jahresüberschrift;1800; (Datum_ISO=1800, Ausschnitt=0.03 0.02 0.52 0.072)
+KB006;022;42;Jahresabschluss;Hoc anno 7 Matrimonia in facie Ecclesiae legitime in nostra Parochiali Ecclesia nostra contracta esse, attestor F. F. Schumacher Pastor;Zahl des Pastors 7 (davor eine Ziffer gestrichen), erfasst für 1800 ebenfalls 7 (Bilder 21 und 22) (Datum_ISO=1800, Ausschnitt=0.03 0.755 0.52 0.875)
+KB006;022;43;Jahresüberschrift;1801; (Datum_ISO=1801, Ausschnitt=0.49 0.035 0.99 0.078)
+KB006;024;46;Jahresabschluss;In decursu hujus anni 8 Matrimonia in facie Ecclesiae sunt contracta, ita testor F. F. Schumacher Pastor mpp;Zahl des Pastors 8, erfasst für 1801 ebenfalls 8 (Bilder 22 bis 24) (Datum_ISO=1801, Ausschnitt=0.03 0.84 0.52 0.96)
+KB006;024;47;Jahresüberschrift;1802; (Datum_ISO=1802, Ausschnitt=0.49 0.035 0.99 0.078)
+KB006;024;47;Jahresüberschrift;1803; (Datum_ISO=1803, Ausschnitt=0.49 0.495 0.99 0.545)
+KB006;026;50;Fortsetzung;;Fortsetzung von AHS_KB006-025-05 (Familienname des Bräutigams, Zeugen, Eltern und Unterschrift) (Datum_ISO=1803-06-21, Ausschnitt=0.03 0.03 0.52 0.262)
+KB006;026;51;Jahresabschluss;In Decursu hujus anni Novem Matrimonia in parochia nostra, juxta ritum Ecclesiae sunt contracta, ita testor F. F. Schumacher Pastor mpp;Zahl des Pastors 9, erfasst für 1803 ebenfalls 9 (Bilder 24 bis 26) (Datum_ISO=1803, Ausschnitt=0.49 0.375 0.99 0.462)
+KB006;026;51;Jahresüberschrift;1804; (Datum_ISO=1804, Ausschnitt=0.49 0.47 0.99 0.53)
+KB006;027;53;Jahresabschluss;In Decursu hujus anni 5 Matrimonia in facie Ecclesiae sunt contracta, ita testor F. F. Schumacher Pastor mpp;Zahl des Pastors 5, erfasst für 1804 ebenfalls 5 (Bilder 26 und 27) (Datum_ISO=1804, Ausschnitt=0.49 0.912 0.99 0.975)
+KB006;028;54;Jahresüberschrift;1805; (Datum_ISO=1805, Ausschnitt=0.03 0.03 0.52 0.072)
+KB006;029;56;Jahresabschluss;Per anni fluxum 5 Matrimonia in hac parochiali Ecclesia, secundum sanctiones Canonicas, sunt contracta, ita testor F. F. Schumacher Pastor mpp;Zahl des Pastors 5, erfasst für 1805 ebenfalls 5 (Bilder 28 und 29) (Datum_ISO=1805, Ausschnitt=0.03 0.393 0.52 0.51)
+KB006;029;56;Jahresüberschrift;1806; (Datum_ISO=1806, Ausschnitt=0.03 0.512 0.52 0.565)
+KB006;030;59;Vermerk;;Unter der Unterschrift des Eintrags AHS_KB006-030-03 drei Zeilen dick durchgestrichen und unlesbar (Datum_ISO=1806, Ausschnitt=0.49 0.772 0.99 0.85)
+KB006;030;59;Jahresabschluss;Curriculo hujus anni, 6 Matrimonia, in parochiali Ecclesia nostra, secundum sanctiones Canonicas sunt contracta, ita testor F. F. Schumacher Pastor mpp;Zahl des Pastors 6, erfasst für 1806 ebenfalls 6 (Bilder 29 und 30) (Datum_ISO=1806, Ausschnitt=0.49 0.855 0.99 0.975)
+KB006;031;60;Jahresüberschrift;1807; (Datum_ISO=1807, Ausschnitt=0.03 0.028 0.52 0.063)
+KB006;032;62;Jahresabschluss;In anno emortuo, tria Matrimonia, in parochiali Ecclesia nostra, juxta decreta Canonum, sunt contracta, ita testor F. F. Schumacher Pastor;Zahl des Pastors 3, erfasst für 1807 ebenfalls 3 (Bild 31) (Datum_ISO=1807, Ausschnitt=0.03 0.03 0.52 0.172)
+KB006;032;62;Jahresüberschrift;1808; (Datum_ISO=1808, Ausschnitt=0.03 0.16 0.52 0.217)
+KB006;032;63;Jahresüberschrift;1809; (Datum_ISO=1809, Ausschnitt=0.49 0.54 0.99 0.597)
+KB006;034;67;Jahresabschluss;In Decursu hujus anni Septem Matrimonia, in hac parochia, in facie Ecclesiae, sunt legitime contracta, ita testatum facio F. F. Schumacher Pastor mpp;Zahl des Pastors 7, erfasst für 1809 ebenfalls 7 (Bilder 32 bis 34) (Datum_ISO=1809, Ausschnitt=0.49 0.03 0.99 0.168)
+KB006;034;67;Jahresüberschrift;1810; (Datum_ISO=1810, Ausschnitt=0.49 0.168 0.99 0.213)
+KB006;035;68;Fortsetzung;;Fortsetzung von AHS_KB006-034-04 (Zeugen, Eltern und Unterschrift) (Datum_ISO=1810-05-30, Ausschnitt=0.03 0.03 0.52 0.355)
+KB006;035;69;Jahresabschluss;In Decursu hujus anni elapsi, in nostra Ecclesia parochiali, quatuor Matrimonia, in facie Ecclesiae, legitime sunt contracta, ita testor F. F. Schumacher Pastor mpp;Zahl des Pastors 4, erfasst für 1810 ebenfalls 4 (Bilder 34 und 35) (Datum_ISO=1810, Ausschnitt=0.49 0.675 0.99 0.915)
+KB006;036;70;Jahresüberschrift;1811; (Datum_ISO=1811, Ausschnitt=0.03 0.035 0.52 0.08)
+KB006;036;70;Jahresüberschrift;1812;Ab hier andere, jüngere Handschrift (lateinische Schreibschrift), auch die Unterschriften F. F. Schumacher Pastor sind von dieser Hand (Datum_ISO=1812, Ausschnitt=0.03 0.708 0.52 0.755)
+KB006;037;72;Fortsetzung;;Fortsetzung von AHS_KB006-036-03 (Namen, Zeugen, Eltern und Unterschrift) (Datum_ISO=1812-11-28, Ausschnitt=0.03 0.03 0.52 0.575)
+KB006;037;72;Jahresabschluss;In decursu hujus anni elapsi in nostra parochiali Ecclesia, duo matrimonia, in facie Ecclesiae legitime sunt contracta, desuper attestor Fr. Ferd. Schumacher Pastor;Zahl des Pastors 2, erfasst für 1812 ebenfalls 2 (Bild 36) (Datum_ISO=1812, Ausschnitt=0.03 0.572 0.52 0.795)
+KB006;037;72;Jahresüberschrift;1813; (Datum_ISO=1813, Ausschnitt=0.03 0.735 0.52 0.808)
+KB006;038;74;Fortsetzung;;Fortsetzung von AHS_KB006-037-02 (Namen, Zeugen, Eltern und Unterschrift) (Datum_ISO=1813-09-07, Ausschnitt=0.03 0.03 0.52 0.838)
+KB006;039;76;Fortsetzung;;Fortsetzung von AHS_KB006-038-02 (Eltern und Unterschrift) (Datum_ISO=1813-11-17, Ausschnitt=0.03 0.03 0.52 0.26)
+KB006;039;76;Jahresüberschrift;1814;Kein Jahresabschluss für 1813, erfasst für 1813 vier Heiraten (Bilder 37 und 38) (Datum_ISO=1814, Ausschnitt=0.03 0.20 0.52 0.275)
+KB006;039;77;Vermerk;Novi Conjuges, vigesima tertia Junii 1813 hic copulati, nimirum Caspar Kindermann, et Maria Anna Sibilla Wintzler, prolem a se extra matrimonium procreatam, dictam Johannem Conradum, ut Suam agnoverunt et declararunt, haec proles Johannes Conradus natus est et baptizatus in hac Ecclesia tertia Aprilis 1813 cujus patrini fuerunt Johannes Conradus Breuckmann, et Anna Gertrud Rathmann uxor Baumeister ita testor sexta Novembris 1814 F. F. Schumacher Pastor;"Legitimation des vorehelichen Kindes der Eheleute aus AHS_KB006-037-01, auf die dort verwiesen wird; die Jahreszahl 1813 nach Junii ist am linken Rand nachgetragen (Datum_ISO=1814-11-06, Ausschnitt=0.49 0.035 0.99 0.515)"
+KB006;040;78;Fortsetzung;;Fortsetzung von AHS_KB006-039-02 (Eltern und Unterschrift) (Datum_ISO=1814-11-26, Ausschnitt=0.03 0.03 0.52 0.262)
+KB006;040;78;Jahresüberschrift;1815;Kein Jahresabschluss für 1814, erfasst für 1814 zwei Heiraten (Bild 39) (Datum_ISO=1815, Ausschnitt=0.03 0.215 0.52 0.29)
+KB006;040;79;Vermerk;Supra memorati novi conjuges Ferdinandus Muetz, et Maria Catharina Damme, prolem a se, extra matrimonium procreatam, nominatam Annam Mariam Gertrudem, ut suam agnoverunt, et declararunt, haec proles Anna Maria Gertrudis nata est 1812 die 13tia mensis Aprilis, et baptizata in hac parochiali Ecclesia, die 13tia Aprilis 1812, cujus patrini fuerunt Anna Maria Gertrud Drüing, uxor Neuhaus, et Johannes Henricus Schlüter. ita juxta Normam specialem a Sermo Archi Eppo Max Friederico praescriptam testor. 1ma Martii 1815 F. F. Schumacher;Legitimation des vorehelichen Kindes der Eheleute aus AHS_KB006-040-01 (Datum_ISO=1815-03-01, Ausschnitt=0.49 0.20 0.99 0.768)
+KB006;040;79;Jahresüberschrift;1816; (Datum_ISO=1816, Ausschnitt=0.49 0.728 0.99 0.788)
+KB006;041;80;Fortsetzung;;Fortsetzung von AHS_KB006-040-02 (Namen, Zeugen, Eltern und Unterschrift) (Datum_ISO=1816-05-28, Ausschnitt=0.03 0.03 0.52 0.775)
+KB006;042;82;Fortsetzung;;Fortsetzung von AHS_KB006-041-02 (Namen, Zeugen, Eltern und Unterschrift) (Datum_ISO=1816-08-08, Ausschnitt=0.03 0.03 0.52 0.688)
+KB006;042;83;Jahresüberschrift;1817;Kein Jahresabschluss für 1816, erfasst für 1816 vier Heiraten (Bilder 40 bis 42) (Datum_ISO=1817, Ausschnitt=0.49 0.722 0.99 0.768)
+KB006;043;84;Fortsetzung;;Fortsetzung von AHS_KB006-042-02 (Namen, Zeugen, Eltern und Unterschrift) (Datum_ISO=1817-05-06, Ausschnitt=0.03 0.03 0.52 0.66)
+KB006;044;86;Fortsetzung;;Fortsetzung von AHS_KB006-043-02 (Zeugen, Eltern und Unterschrift) (Datum_ISO=1817-10-28, Ausschnitt=0.03 0.03 0.52 0.415)
+KB006;044;87;Jahresüberschrift;1818;Kein Jahresabschluss für 1817, erfasst für 1817 vier Heiraten (Bilder 42 bis 44) (Datum_ISO=1818, Ausschnitt=0.49 0.505 0.99 0.605)
+KB006;045;88;Fortsetzung;;Fortsetzung von AHS_KB006-044-02 (Beruf und Alter des Bräutigams, Braut, Zeugen, Eltern und Unterschrift) (Datum_ISO=1818-06-23, Ausschnitt=0.03 0.03 0.52 0.625)
+KB006;046;90;Fortsetzung;;Fortsetzung von AHS_KB006-045-02 (Namen, Zeugen, Eltern und Unterschrift) (Datum_ISO=1818-11-10, Ausschnitt=0.03 0.03 0.52 0.665)
+KB006;046;90;Jahresüberschrift;1819;Kein Jahresabschluss für 1818, erfasst für 1818 drei Heiraten (Bilder 44 und 45) (Datum_ISO=1819, Ausschnitt=0.03 0.62 0.52 0.69)
+KB006;047;92;Fortsetzung;;Fortsetzung von AHS_KB006-046-02 (Namen, Zeugen, Eltern und Unterschrift) (Datum_ISO=1819-06-15, Ausschnitt=0.03 0.03 0.52 0.615)
+KB006;048;94;Fortsetzung;;Fortsetzung von AHS_KB006-047-02 (Braut, Zeugen, Eltern und Unterschrift), rechts vom Zettel 94a verdeckt, verdeckter Text nach Bild 50 (Datum_ISO=1819-10-28, Ausschnitt=0.03 0.03 0.52 0.49)
+KB006;048;95;Jahresabschluss;31ma Decembris 1819;"Anni currentis decursu, quinque paria conjugum in facie Ecclesiae Matrimonio copulati sunt. Ahsenae 31ma Decembris 1819 F. F. Schumacher Pastor; Zahl des Pastors 5, erfasst 5 (Bilder 46 bis 48); links vom Zettel 94a verdeckt, verdeckter Text nach Bild 50 (Datum_ISO=1819-12-31, Ausschnitt=0.49 0.46 0.99 0.595)"
+KB006;048;95;Jahresüberschrift;1820;"Links vom Zettel 94a verdeckt, frei auf Bild 50, dort links ein Kreuz als Verweis auf den Zettel (AHS_KB006-048-02); der Zettel hat eine eigene Überschrift 1820 (Datum_ISO=1820, Ausschnitt=0.49 0.57 0.99 0.635)"
+KB006;049;94;Vermerk;;S. 94 doppelt fotografiert, teilweise vom Zettel 94b verdeckt, erfasst auf Bild 48 (AHS_KB006-047-02 und AHS_KB006-048-01), frei auf Bild 50 (Ausschnitt=0.03 0.03 0.52 0.985)
+KB006;049;94b;Fortsetzung;;Rückseite des eingelegten Zettels, Fortsetzung von AHS_KB006-048-02 (Eltern und Unterschrift), dort schon erfasst (Datum_ISO=1820-01-11, Ausschnitt=0.25 0.205 0.65 0.87)
+KB006;049;95;Vermerk;;S. 95 doppelt fotografiert, teilweise vom Zettel 94b verdeckt, erfasst auf Bild 48 (Jahresabschluss 1819, Überschrift 1820 und AHS_KB006-048-03), frei auf Bild 50 (Ausschnitt=0.49 0.03 0.99 0.985)
+KB006;050;94;Vermerk;;S. 94 doppelt fotografiert, hier ohne Zettel, erfasst auf Bild 48 (AHS_KB006-047-02 und AHS_KB006-048-01) (Ausschnitt=0.03 0.03 0.52 0.985)
+KB006;050;95;Vermerk;;S. 95 doppelt fotografiert, hier ohne Zettel, erfasst auf Bild 48 (Jahresabschluss 1819, Überschrift 1820 und AHS_KB006-048-03), links neben der Überschrift 1820 ein Kreuz als Verweis auf den Zettel 94a (AHS_KB006-048-02) (Ausschnitt=0.49 0.03 0.99 0.985)
+KB006;051;96;Fortsetzung;;Fortsetzung von AHS_KB006-048-03 (Familienname der Braut, Zeugen, Eltern und Unterschrift), dort schon erfasst (Datum_ISO=1820-05-02, Ausschnitt=0.03 0.03 0.52 0.66)
+KB006;052;98;Fortsetzung;;Fortsetzung von AHS_KB006-051-02 (Namen, Zeugen, Eltern und Unterschrift) (Datum_ISO=1820-11-21, Ausschnitt=0.03 0.03 0.52 0.56)
+KB006;052;98;Jahresabschluss;In curriculo anni mortui;"In curriculo anni mortui, quatuor matrimonia, in facie Ecclesiae legitimé sunt contracta. F. F. Schumacher Past; ohne Tagesdatum; Zahl des Pastors 4, erfasst 4 (AHS_KB006-048-02, 048-03, 051-01 und 051-02) (Datum_ISO=1820, Ausschnitt=0.03 0.565 0.52 0.70)"
+KB006;052;98;Jahresüberschrift;1821; (Datum_ISO=1821, Ausschnitt=0.03 0.69 0.52 0.74)
+KB006;053;100;Fortsetzung;;Fortsetzung von AHS_KB006-052-02 (Zeugen, Eltern und Unterschrift) (Datum_ISO=1821-11-06, Ausschnitt=0.03 0.03 0.52 0.375)
+KB006;053;101;Jahresabschluss;29na Januarii 1822;"de prioribus tribus matrimoniis anno elapso rité contractis testor 29na Januarii 1822 Franz Schumacher Pastor; Zahl des Pastors 3, erfasst für 1821 3 (AHS_KB006-052-01, 052-02 und 053-01) (Datum_ISO=1822-01-29, Ausschnitt=0.49 0.03 0.99 0.13)"
+KB006;053;101;Jahresüberschrift;1822; (Datum_ISO=1822, Ausschnitt=0.49 0.095 0.99 0.145)
+KB006;053;101;Vermerk;;"Durchkreuzt, innerhalb von AHS_KB006-053-02: Francisco Wesselbaum oriundo ex Waltrop 33 annis nato, et Christinae Schaemann 34 annis natae, oriundae ex Datteln (Parochi utriusque testimonium baptismi, à me visum, et testimoniales non esse necesse, testati sunt) adhibitis testibus Hermanno Prenger (Fassbinder) et Henrico Breuckmann (nautico), Parentes Sponsi; vollständig unter dem 22.10.1822 als AHS_KB006-054-02 (Ausschnitt=0.49 0.435 0.99 0.735)"
+KB006;054;102;Fortsetzung;;Fortsetzung von AHS_KB006-053-02 (Eltern und Unterschrift) (Datum_ISO=1822-01-29, Ausschnitt=0.03 0.03 0.52 0.275)
+KB006;054;103;Jahresabschluss;3tia Januarii 1823;"De prioribus tribus matrimoniis anno elapso rité contractis, testor 3tia Januarii 1823. Franz Schumacher Pastor; Zahl des Pastors 3, erfasst für 1822 3 (AHS_KB006-053-02, 054-01 und 054-02) (Datum_ISO=1823-01-03, Ausschnitt=0.49 0.795 0.99 0.975)"
+KB006;055;104;Jahresüberschrift;1823; (Datum_ISO=1823, Ausschnitt=0.03 0.025 0.52 0.095)
+KB006;056;106;Fortsetzung;;Fortsetzung von AHS_KB006-055-03 (Einwilligung, Namen, Zeugen, Eltern und Unterschrift) (Datum_ISO=1823-05-25, Ausschnitt=0.03 0.03 0.52 0.73)
+KB006;057;108;Fortsetzung;;Fortsetzung von AHS_KB006-056-02 (Beruf des Bräutigams, Braut, Zeugen, Eltern und Unterschrift) (Datum_ISO=1823-07-01, Ausschnitt=0.03 0.03 0.52 0.405)
+KB006;057;109;Jahresabschluss;29na Januarii 1824;"In decursu anni elapsi septem matrimonia in facie Ecclesiae, legitima contracta testor. Ahsenae 29na Januarii 1824 F. F. Schumacher Pastor; Zahl des Pastors 7, erfasst für 1823 7 (AHS_KB006-055-01 bis 057-02) (Datum_ISO=1824-01-29, Ausschnitt=0.49 0.755 0.99 0.965)"
+KB006;058;110;Jahresüberschrift;1824; (Datum_ISO=1824, Ausschnitt=0.03 0.02 0.52 0.08)
+KB006;058;111;Jahresüberschrift;1825;Kein Jahresabschluss für 1824, erfasst für 1824 zwei Heiraten (Bild 58) (Datum_ISO=1825, Ausschnitt=0.49 0.60 0.99 0.68)
+KB006;059;112;Fortsetzung;;Fortsetzung von AHS_KB006-058-03 (Namen, Zeugen, Eltern und Unterschrift) (Datum_ISO=1825-04-28, Ausschnitt=0.03 0.03 0.52 0.59)
+KB006;060;114;Jahresabschluss;currente anno elapso;"currente anno elapso tria matrimonia juxta formam ab Ecclesia praescriptam, contracta sunt. ita testor Franz Schumacher Pastor; ohne Tagesdatum; Zahl des Pastors 3, erfasst für 1825 3 (AHS_KB006-058-03, 059-01 und 059-02) (Datum_ISO=1825, Ausschnitt=0.03 0.03 0.52 0.19)"
+KB006;060;114;Jahresüberschrift;1826; (Datum_ISO=1826, Ausschnitt=0.03 0.125 0.52 0.20)
+KB006;061;116;Fortsetzung;;Fortsetzung von AHS_KB006-060-03 (Schluss der Wohnungsangabe und Alter des Bräutigams, Braut, Zeugen, Eltern und Unterschrift) (Datum_ISO=1826-11-21, Ausschnitt=0.03 0.03 0.52 0.465)
+KB006;061;117;Vermerk;anno et die, ut ante;"memorati conjuges Heinrich Schlarenwirth, et Anna Sibilla Hülsmann, prolem Elisabetham à Se, extra matrimonium procreatam, et 29na octobris 1825 hic baptizatam (videatur liber baptismalis) ut suam agnoverunt, declaraverunt, et legitimaverunt, anno et die, ut ante. F. Schumacher; Legitimation des vorehelichen Kindes der Eheleute aus AHS_KB006-061-01 (Datum_ISO=1826-11-21, Ausschnitt=0.49 0.34 0.99 0.615)"
+KB006;061;117;Jahresabschluss;31 xber 1826;"Contracta sunt hoc anno quatuor matrimonia in hoc Ecclesia testor 31 xber 1826. Franz Schumacher Pastor; Zahl des Pastors 4, erfasst für 1826 4 (AHS_KB006-060-01 bis 061-01) (Datum_ISO=1826-12-31, Ausschnitt=0.49 0.61 0.99 0.725)"
+KB006;061;117;Jahresüberschrift;1827; (Datum_ISO=1827, Ausschnitt=0.49 0.70 0.99 0.765)
+KB006;062;118;Fortsetzung;;Fortsetzung von AHS_KB006-061-02 (Brautleute, Zeugen, Eltern und Unterschrift) (Datum_ISO=1827-05-08, Ausschnitt=0.03 0.03 0.52 0.595)
+KB006;063;120;Fortsetzung;;Fortsetzung von AHS_KB006-062-02 (Zeugen, Eltern und Unterschrift) (Datum_ISO=1827-06-19, Ausschnitt=0.03 0.03 0.52 0.30)
+KB006;063;121;Jahresabschluss;29 Januarii 1828;"super haec quinque matrimonia cursu 1827 contracta, testor. 29 Januarii 1828. Franz Schumacher Pastor; Zahl des Pastors 5, erfasst für 1827 5 (AHS_KB006-061-02 bis 063-02) (Datum_ISO=1828-01-29, Ausschnitt=0.49 0.765 0.99 0.965)"
+KB006;064;122;Jahresüberschrift;1828; (Datum_ISO=1828, Ausschnitt=0.03 0.025 0.52 0.08)
+KB006;065;124;Fortsetzung;;Fortsetzung von AHS_KB006-064-02 (Eltern und Unterschrift), feiner geschrieben als S. 123, P und B in anderer Form (Datum_ISO=1828-05-06, Ausschnitt=0.03 0.035 0.52 0.305)
+KB006;065;124;Vermerk;30ma Augusti 1828;"Visitationsvermerk von anderer Hand: In Visitatione praesentatum et approbatum Ahsen die 30ma Augusti 1828. Casparus Maximilianus Episcopus Monasteriensis. Liber Baro Droste ex Vischering; kein Jahresabschluss für 1828, erfasst für 1828 zwei Heiraten (AHS_KB006-064-01 und 064-02), darunter ist die Seite leer (Datum_ISO=1828-08-30, Ausschnitt=0.03 0.265 0.52 0.42)"
+KB006;065;;Leerseite;;Rechte Seite leer, ohne Seitenzahl, weißes Blatt (Vorsatzblatt), dahinter der Einband, Ende des Buches (Ausschnitt=0.49 0.015 0.99 0.985)
 KB007;001;H_000;Archivzettel;Ahsen – Dieses Kirchenbuch nr. 7 von 120 + 119 Seiten enthält Trauungen 1784–1833 [Tote 1779–1828 gestrichen]. Der Diözesanarchivar 4.11.71.
 KB007;003;2;Jahresabschluss;Hoc Anno 3 in Ecclia parochiali in Ahsen More catholico Matrimonium contraxere. Cop. hanc originali Eccliae conformem esse testor, qui supr. (1784: 3 Paare erfasst)
 KB007;004;4;Jahresabschluss;Hoc Anno 7 Denominatos in Ecclia parochiali in Ahsen More catholico Matrimonium contraxisse et Copiam hanc originali plane conformem fore testor B. Rensing p. t. Past. mpp. (1785: 7 Paare erfasst)
@@ -8,27 +168,27 @@ KB007;007;11;Jahresabschluss;Hoc Anno in Parochia Ahsen 4 Matrimonium contraxere
 KB007;008;13;Jahresabschluss;Hoc Anno in Par. Ahsen 6 contraxere Matr. quod hic ... et Conformitatem hujus cum orig. attest. B. Rensing. (1789: 6 Paare erfasst)
 KB007;009;14;Hinweis;1790 (2 Paare) und 1791 (1 Paar) ohne eigenen Jahresabschluss auf S. 14.
 KB007;010;17;Jahresabschluss;Hoc Anno 6 in Ecclesia Parochiali Ahsensi more catholico matrimonium contraxere. hanc Copiam istorum Copulatorum originali ecclesiae Ahsensi conformem esse testor J. A. Schumacher p. t. Pastor mpp. (1792: 6 Paare erfasst)
-KB007;012;20;Jahresabschluss;Super solemnizationem matrimonii inter praefatos 6 Sponsos hujus anni legitime peractam hisce attestor J. F. Schumacher Pastor mpp. (1793: 6 Paare erfasst)
-KB007;013;22;Jahresabschluss;Sex Matrimonia hocce anno in facie Ecclesiae legitime sunt contracta, ita testor J. F. Schumacher Pastor in Ahsen. (1794: 6 Paare erfasst)
-KB007;013;23;Jahresabschluss;hoc anno tria Matrimonia in facie Ecclesiae legitime sunt contracta, ita testor J. F. Schumacher Pastor in Ahsen. (1795: 3 Paare erfasst)
-KB007;014;24;Jahresabschluss;hoc unum Matrimonium hocce anno contractum attestor J. F. Schumacher Pastor in Ahsen mpp. (1796: 1 Paar erfasst)
-KB007;015;27;Jahresabschluss;Quod anno elapso 10 Matrimonia in facie Ecclesiae rite sint contracta, hisce attestor J. F. Schumacher Pastor mpp. (1797: 10 Paare erfasst)
-KB007;017;30;Jahresabschluss 1798: hoc anno 8 Matrimonia in facie Ecclesiae rite sunt contracta, ita testor J. F. Schumacher Pastor mpp. / pro concordantia cum originali subscripsi Bornheim actuarius judicii.
-KB007;018;33;Jahresabschluss 1799: hoc anno 5 Matrimonia in facie Ecclesiae sunt contracta, ita testor J. F. Schumacher p. t. Pastor in Ahsen mpp. / pro concordantia cum originali subsc Bornheim actuarius judicii.
-KB007;020;36;Jahresabschluss 1800: hoc anno 7 Matrimonia in facie Ecclesiae legitime in nostra parochiali Ecclesia contracta esse attestor J. F. Schumacher Pastor / pro concordantia cum originali subsc Bornheim actuarius judicii.
-KB007;022;40;Jahresabschluss 1801: in Decursu hujus Anni 8 Matrimonia in facie Ecclesiae sunt Contracta, ita testor J. F. Schumacher Pastor mpp. / pro concordantia cum originali Subsc Bornheim grtschbr.
+KB007;012;20;Jahresabschluss;Super solemnizationem matrimonii inter praefatos 6 Sponsos hujus anni legitime peractam hisce attestor F. F. Schumacher Pastor mpp. (1793: 6 Paare erfasst)
+KB007;013;22;Jahresabschluss;Sex Matrimonia hocce anno in facie Ecclesiae legitime sunt contracta, ita testor F. F. Schumacher Pastor in Ahsen. (1794: 6 Paare erfasst)
+KB007;013;23;Jahresabschluss;hoc anno tria Matrimonia in facie Ecclesiae legitime sunt contracta, ita testor F. F. Schumacher Pastor in Ahsen. (1795: 3 Paare erfasst)
+KB007;014;24;Jahresabschluss;hoc unum Matrimonium hocce anno contractum attestor F. F. Schumacher Pastor in Ahsen mpp. (1796: 1 Paar erfasst)
+KB007;015;27;Jahresabschluss;Quod anno elapso 10 Matrimonia in facie Ecclesiae rite sint contracta, hisce attestor F. F. Schumacher Pastor mpp. (1797: 10 Paare erfasst)
+KB007;017;30;Jahresabschluss 1798: hoc anno 8 Matrimonia in facie Ecclesiae rite sunt contracta, ita testor F. F. Schumacher Pastor mpp. / pro concordantia cum originali subscripsi Bornheim actuarius judicii.
+KB007;018;33;Jahresabschluss 1799: hoc anno 5 Matrimonia in facie Ecclesiae sunt contracta, ita testor F. F. Schumacher p. t. Pastor in Ahsen mpp. / pro concordantia cum originali subsc Bornheim actuarius judicii.
+KB007;020;36;Jahresabschluss 1800: hoc anno 7 Matrimonia in facie Ecclesiae legitime in nostra parochiali Ecclesia contracta esse attestor F. F. Schumacher Pastor / pro concordantia cum originali subsc Bornheim actuarius judicii.
+KB007;022;40;Jahresabschluss 1801: in Decursu hujus Anni 8 Matrimonia in facie Ecclesiae sunt Contracta, ita testor F. F. Schumacher Pastor mpp. / pro concordantia cum originali Subsc Bornheim grtschbr.
 KB007;022;41;Beglaubigung 1802 (1 Heirat): pro Concordantia Cum Originali Subsc Bornheim grtschbr.
-KB007;024;45;Jahresabschluss 1803: in Decursu hujus anni Novem Matrimonia in parochia Nostra juxta ritum Ecclesiae sunt Contracta, ita testor J. F. Schumacher Pastor mpp. / pro Concordantia cum Originali Subsc Bornheim grtschbr.
-KB007;025;47;Jahresabschluss 1804: in Decursu hujus anni 5 Matrimonia in facie Ecclesiae sunt Contracta, ita testor J. F. Schumacher Pastor / pro Concordantia cum Originali Subsc Bornheim grtschbr.
-KB007;027;50;Jahresabschluss 1805: Per anni fluxum 5 Matrimonia in hac Parochiali Ecclesia secundum Sanctiones Canonicas sunt Contracta, ita testor J. F. Schumacher Pastor / pro Concordantia cum Originali Subsc Bornheim grtschbr.
+KB007;024;45;Jahresabschluss 1803: in Decursu hujus anni Novem Matrimonia in parochia Nostra juxta ritum Ecclesiae sunt Contracta, ita testor F. F. Schumacher Pastor mpp. / pro Concordantia cum Originali Subsc Bornheim grtschbr.
+KB007;025;47;Jahresabschluss 1804: in Decursu hujus anni 5 Matrimonia in facie Ecclesiae sunt Contracta, ita testor F. F. Schumacher Pastor / pro Concordantia cum Originali Subsc Bornheim grtschbr.
+KB007;027;50;Jahresabschluss 1805: Per anni fluxum 5 Matrimonia in hac Parochiali Ecclesia secundum Sanctiones Canonicas sunt Contracta, ita testor F. F. Schumacher Pastor / pro Concordantia cum Originali Subsc Bornheim grtschbr.
 KB007;028;53;Beglaubigung 1806 (6 Heiraten): pro Concordantia cum originali Subsc Bornheim grtschbr.
-KB007;029;55;Jahresabschluss 1807: in anno emortuo tria Matrimonia in parochiali ecclesia Nostra, juxta Decreta Canonum, sunt Contracta, ita testor, et pro Concordantia cum originali Subscribor J. F. Schumacher p.t. Pastor.
-KB007;030;56;Beglaubigung 1808 (2 Heiraten): pro Concordantia cum originali subscribor J. F. Schumacher p.t. Pastor mpp.
-KB007;031;59;Jahresabschluss 1809: Decursu hujus anni, Septem Matrimonia juxta Canones Ecclesiae, in hac Parochia sunt Contracta. Pro Concordantia cum originali Subscribor J. F. Schumacher Pastor mpp.
-KB007;033;62;Jahresabschluss 1810: in Decursu hujus anni elapsi, in nostra Ecclesia parochiali, quatuor Matrimonia, in facie Ecclesiae, legitime sunt Contracta, desuper, et pro Concordantia cum originali testatum facio J. F. Schumacher Pastor mpp.
+KB007;029;55;Jahresabschluss 1807: in anno emortuo tria Matrimonia in parochiali ecclesia Nostra, juxta Decreta Canonum, sunt Contracta, ita testor, et pro Concordantia cum originali Subscribor F. F. Schumacher p.t. Pastor.
+KB007;030;56;Beglaubigung 1808 (2 Heiraten): pro Concordantia cum originali subscribor F. F. Schumacher p.t. Pastor mpp.
+KB007;031;59;Jahresabschluss 1809: Decursu hujus anni, Septem Matrimonia juxta Canones Ecclesiae, in hac Parochia sunt Contracta. Pro Concordantia cum originali Subscribor F. F. Schumacher Pastor mpp.
+KB007;033;62;Jahresabschluss 1810: in Decursu hujus anni elapsi, in nostra Ecclesia parochiali, quatuor Matrimonia, in facie Ecclesiae, legitime sunt Contracta, desuper, et pro Concordantia cum originali testatum facio F. F. Schumacher Pastor mpp.
 KB007;034;64/65;Jahresabschluss 1812: in Decursu hujus anni elapsi in nostra parochiali Ecclesia Duo Matrimonia, in facie Ecclesiae, legitime sunt Contracta, desuper attestor Franz Ferdinand Schumacher Pastor mpp.
-KB007;036;69;Legitimation 06.11.1814 zu [[AHS_KB007-034-02]]: Caspar Kindermann et Maria Anna Sybilla Wingler (getraut 23.06.1813) erkennen vorehelichen Sohn Joannes Conradus (* und ~ 03.04.1813 in Ahsen, Paten Joannes Conradus Breuckmann et Anna Gertrud Rottmann uxor Baumeister) als ihr Kind an. J. F. Schumacher Pastor.
-KB007;037;71;Legitimation 24.03.1815 zu [[AHS_KB007-037-01]]: Ferdinandus Muetz et Maria Catharina Damme erkennen voreheliche Tochter Anna Maria Gertrudis (* und ~ 13.04.1812 in Ahsen, Paten Anna Maria Gertrud Drüing uxor Neuhaus et Joannes Henricus Schlüter) als ihr Kind an. J. F. Schumacher.
+KB007;036;69;Legitimation 06.11.1814 zu [[AHS_KB007-034-02]]: Caspar Kindermann et Maria Anna Sybilla Wingler (getraut 23.06.1813) erkennen vorehelichen Sohn Joannes Conradus (* und ~ 03.04.1813 in Ahsen, Paten Joannes Conradus Breuckmann et Anna Gertrud Rottmann uxor Baumeister) als ihr Kind an. F. F. Schumacher Pastor.
+KB007;037;71;Legitimation 24.03.1815 zu [[AHS_KB007-037-01]]: Ferdinandus Muetz et Maria Catharina Damme erkennen voreheliche Tochter Anna Maria Gertrudis (* und ~ 13.04.1812 in Ahsen, Paten Anna Maria Gertrud Drüing uxor Neuhaus et Joannes Henricus Schlüter) als ihr Kind an. F. F. Schumacher.
 KB007;044;84;Jahresabschluss 1819: Anni currentis decursu quinque paria Conjugum in facie Ecclesiae matrimonio Copulati sunt. Ahsenae 31ma Decembris 1819. Franz Schumacher Pastor.
 KB007;045;87;Jahresabschluss 1820: in Curriculo anni emortui, quatuor Matrimonia in facie Ecclesiae legitime sunt Contracta. Franz Schumacher Pastor mpp.
 KB007;047;90;Jahresabschluss 1821: de prioribus tribus Matrimoniis anno elapso rite contractis testor 29na Januarii 1822. Franz Schumacher Pastor.
