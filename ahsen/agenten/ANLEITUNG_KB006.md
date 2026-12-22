@@ -39,3 +39,12 @@ Heiratsbuch, 65 Bilder, Seiten ab 1 gezählt. Ergänzt `AGENTS.md` und `erfassun
 - Durchkreuzter Eintrag, der später vollständig folgt: nur `!`-Zeile „Vermerk“ mit Verweis, keine Heirat. Zählt die Jahresüberschrift doppelt, gehört sie zum vollständigen Eintrag.
 - Kürzel für con- („ɔdictus“) auflösen: „condictus“.
 - Ab 23.4.1793 schreibt F. F. Schumacher. Sein M sieht oft wie „en“ oder „cn“ aus („enaria“ = Maria, „enöller“ = Möller), Datum oft in Worten im Text, „nata“ vor dem Geburtsnamen.
+
+## Festlegungen aus den Bildern 13–18
+- Vater und Kind mit verschiedenem Familiennamen, Vater nur mit Vornamen: wie im Buch, nichts ergänzen, Hinweis in der Bemerkung.
+- Zeuge ohne Vornamen („Schulteto von Ahsen“) im Nominativ: „Schulte von Ahsen“. Kürzungen wie „Xtophorus“ bleiben.
+- Herkunft nur aus dem Dimissoriale: Pfarrei ins Herkunftsfeld, Wortlaut dabei.
+- Trauung durch einen auswärtigen Geistlichen: dieser als Trauender, der Pastor als Unterschrift.
+- Schumacher schreibt „Fimbler“ mit Querstrich wie in seinem F („Foss“, „Finke“), sein T („Timte“) hat keinen. Weiter mit `?`.
+- Doppelbuchstaben bei Schumacher genau zählen: „Höltter“ (016-03) hat zwei t.
+- Die gespeicherten Lesungen von KB007 sind schwächer. Stichprobe am Bild: 12.11.1793, 1.7.1797, 10.7.1797, Borken, Homan, Endepoet und Wyschen stehen auch dort. Bei Abweichungen deshalb KB006 am Bild prüfen und die eigene Lesung behalten.
