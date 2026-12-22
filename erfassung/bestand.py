@@ -37,8 +37,8 @@ def fertig(pfad, sig):
 
 
 def ziel(ort, art):
-    if ort.name == "ahsen" and art == "taufen":
-        return ort / "taufen_ahsen_alle.csv"
+    if ort.name == "ahsen" and art in ("taufen", "heiraten"):
+        return ort / f"{art}_ahsen_alle.csv"
     return ort / f"{art}_{ort.name}.csv"
 
 
@@ -133,7 +133,7 @@ def konvertieren(ort, ordner, art, sig, bild, lesung):
             shutil.copyfile(p, kopie / p.name)
         for p, daten in neu.items():
             (kopie / p.name).write_bytes(daten)
-        for name in (skript, "dubletten.py"):
+        for name in (skript, "dubletten.py", f"{art}_{ort.name}_dubletten.csv"):
             if (ort / name).exists():
                 shutil.copyfile(ort / name, basis / name)
         lauf = subprocess.run([sys.executable, "-X", "utf8", str(basis / skript)],
