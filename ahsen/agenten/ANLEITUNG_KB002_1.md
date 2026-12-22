@@ -1,0 +1,28 @@
+# Ahsen KB002_1, Heiraten 1746–1780
+
+Teil des Mischbuchs KB002, 27 Bilder. Ergänzt `AGENTS.md` und `erfassung/README.md`. Felder wie in `ahsen/agenten/heiraten/KB007_*`.
+
+## Aufbau
+- Schmales Hochformat, je Bild zwei Seiten, lateinischer Fließtext ohne Vordruck und Nummern.
+- Bild 1 Einband mit Archivzettel, Bild 2 Titel des Registers: je eine `!`-Zeile. Die Heiraten beginnen auf Bild 3 rechts (Seite 1) mit dem 21.5.1746. Das Buch endet auf Bild 27 (April 1780).
+- Hände: zuerst Pastor J. W. Schroeder, dann mindestens ein weiterer Geistlicher um 1753, später Pastor Tremblau (dieselbe Hand wie in KB002_4). Wechsel melden.
+- Schroeder schreibt das Jahr in jeden Eintrag, später steht es als Überschrift (`!`-Zeile „Jahresüberschrift“ wie in KB002_4).
+- Einträge laufen oft auf die nächste Seite: am Beginn erfassen, Hinweis in der Bemerkung. Beginnt die Fortsetzung auf einem neuen Bild, dort eine `!`-Zeile „Fortsetzung“ mit der ID.
+- Nachträge mit Verweiszeichen (z. B. Bild 27 oben) in Buchreihenfolge erfassen, Verweis in der Bemerkung. Das Jahr gilt nach dem Verweis, nicht nach der Überschrift davor. Bleibt es offen, `?` und Unsicher.
+
+## Felder
+- Schroeder nennt die Brautleute im Akkusativ („Joannem Henricum … cum Elisabetha …“), die Zeugen stehen im Ablativ („testibus Wilhelmo …“): Vornamen in den Nominativ setzen (Joannes Henricus, Wilhelmus). Sonst quellengetreu, Kürzungen wie „Joes“ bleiben. Familiennamen unverändert, bei Schroeder kleingeschriebene Anfangsbuchstaben groß.
+- Herkunft („Asensem“, „Halterensi“, „origine Dattelensi, domicilio Asensem“) wie im Buch in Br_/Braut_Herkunft_Stand.
+- „viduus“, „vidua“ mit dem Namen des verstorbenen Partners in Witwenstand, wie in KB007 („Bräutigam verw. (viduus)“). Wortlaut mit Namen auch in die Bemerkung.
+- „condictus“, „sive“, „alias“, „vulgo“, „nunc“ gehören zum Familiennamen.
+- Eltern nennt das Buch meist nicht: Felder leer, kein Hinweis je Eintrag. Steht nur „Parentes sponsi, sponsae“ ohne Namen, Hinweis in der Bemerkung.
+- Aufgebote („tribus vicibus proclamatum“) nur vermerken, wenn etwas abweicht (Dispens). Dimissoriale mit Pfarrer und Ort, Trauung an anderem Ort und Trauender in die Bemerkung.
+- Mehr als drei Zeugen: weitere in die Bemerkung.
+- Gestrichenes und Verbessertes: gültige Fassung ins Feld, Gestrichenes in die Bemerkung.
+
+## Lesen
+- Namen mit `ahsen/taufen_ahsen.csv` (KB001) und den Sterbefällen KB002_4 derselben Jahre vergleichen, abweichende Schreibweisen nicht übernehmen.
+- Fimpeler/Timpeler: großer Anfangsbuchstabe F oder T bleibt `?`.
+
+## Überschneidung mit KB006
+KB006 beginnt 1779 und ist noch nicht erfasst. KB002_1 wird voll erfasst, die Zusammenführung folgt später.
