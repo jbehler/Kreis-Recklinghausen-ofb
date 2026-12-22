@@ -4,7 +4,7 @@ from kurz import schema
 REGELN = {
     "taufen": "Taufdatum. Geburt, Stand, Ehelichkeit, Taufender und alle Randvermerke in Bemerkung. Namenlose Not- und Totgeburten unter !. Paten mit Zusätzen, weitere in Bemerkung.",
     "heiraten": "Traudatum. Herkunft, Eltern und Zeugen getrennt halten. Aufgebote, Dispens, weitere Zeugen und Vermerke in Bemerkung.",
-    "sterbefaelle": "Tod und Begräbnis trennen. Ursache, Angehörige, Sakramente quellengetreu. Geburtsangaben, ärztliche Hilfe und Randvermerke in Bemerkung. Namenlose Totgeburten als Sterbefall: VN Wortlaut des Buches, NN vom Vater, Alter Todtgeboren, Bemerkung totgeboren.",
+    "sterbefaelle": "Tod und Begräbnis trennen. Ursache, Angehörige, Sakramente quellengetreu. Geburtsangaben, ärztliche Hilfe und Randvermerke in Bemerkung. Namenlose Totgeburten als Sterbefall: VN Wortlaut des Buches, NN vom Vater, Alter Todtgeboren, Bemerkung totgeboren. Andere namenlose Kinder ebenso, aber mit dem Alter des Buches und ohne den Vermerk totgeboren.",
 }
 BESONDERHEITEN = {
     "DAT_KB006": "Unnummeriert. Seitenwechsel und Fortsetzungen vermerken. Alle Taufen erfassen. Suchauftrag Peler/Behler und Nebenfunde laut ANLEITUNG_KB006.md beachten.",
