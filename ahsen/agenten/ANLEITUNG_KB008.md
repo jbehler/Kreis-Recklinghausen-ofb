@@ -22,6 +22,10 @@ Ergänzt `AGENTS.md` und `erfassung/README.md`. Muster: `sterbefaelle/KB008_002-
 - „X nata Y“: Wortlaut bzw. Geburtsname im Feld NN, der Ehename unter Ehepartner, Hinweis in der Bemerkung. Unterstrichenes „s“ zwischen zwei Namen als „s.“ übernehmen (wohl sive).
 - Altersangaben ohne Zahl („minor quinquennio“) wörtlich ins Feld Alter. Kind ohne Vornamen und ohne „infans“: VN „filius“/„filia“.
 - Monatssummen („in Martio mortui sunt …“) als `!`-Zeile „Monatsvermerk“, mit den Einträgen abgleichen.
+- Summen, die nicht zu den Einträgen passen: Seiten des Zeitraums noch einmal auf übersehene Einträge prüfen, dann die Abweichung in der `!`-Zeile nennen. 1804 zählt das Buch 16, eingetragen sind 15 (am Original geprüft).
+- Witwe, deren Mann nicht genannt ist: Name ins Feld NN, Hinweis, dass Geburts- oder Ehename offen ist.
+- Ausgelassene Sakramente samt Grund („excepto viatico propter vomitum“) ins Feld Sakramente. Eine Todesursache nur, wenn das Buch sie als solche nennt (submersus, mors subitanea).
+- filia, adolescens ohne Elternangabe in Stand_Beruf_Ort.
 - Begräbnis nicht genannt: Feld leer, Hinweis in der Bemerkung.
 - Überschriebene, nicht sicher lesbare Tagesziffer: ISO-Datum nur Jahr und Monat, mögliche Lesungen in der Bemerkung.
 - Einträge außerhalb der Zeitfolge in Buchreihenfolge lassen, Hinweis in der Bemerkung. Unterschriften unter den Jahren als `!`-Zeilen.
@@ -32,7 +36,7 @@ Ergänzt `AGENTS.md` und `erfassung/README.md`. Muster: `sterbefaelle/KB008_002-
 ## Lesen
 - T und F sehen in der ersten Hand (bis Anfang 1784) fast gleich aus, mit „Theodorus“ und „Feldhues“ vergleichen. Bei Zweifel `?`.
 - Hände: bis Anfang 1784 wohl Pastor Tremblau, ab 28.6.1784 Pastor B. Rensing (R. C. = Ritu Catholico, 1 oft wie Л), ab 31.10.1792 wohl P. Marius, ab Februar 1793 Pastor F. F. Schumacher. Zuschreibung nach den Unterschriften, nicht im Einzelnen geprüft.
-- Fimpeler/Timpeler: 016-01 hat eindeutig „fimbler“ mit kleinem f, die Großbuchstaben sind mehrdeutig. In Buchform erfassen, bei großem Anfangsbuchstaben mit `?` und Beschreibung. Endgültige Entscheidung bei Jörg.
+- Fimpeler/Timpeler: 016-01, 018-05, 019-18 und 023-03 haben eindeutig „fimbler“ mit kleinem f, die Großbuchstaben sind mehrdeutig. In Buchform erfassen, bei großem Anfangsbuchstaben mit `?` und Beschreibung. Endgültige Entscheidung bei Jörg.
 - Schlüter mit unterstrichenem s und Beiname (017-03, Film?/Trilm?): vgl. „vulgo Trilm“ 008-05.
 - Gegenprobe für Namen in `ahsen/taufen_ahsen.csv` und `ahsen/heiraten_ahsen.csv` derselben Jahre, abweichende Schreibweisen nicht übernehmen.
 - Schreiberwechsel in der Bemerkung des ersten Eintrags nennen.
