@@ -372,11 +372,16 @@
     if (ziel) {
       quellen.textContent = 'Nennungen werden geladen …';
       d3.json('daten/nennungen/' + ziel.Datei + version).then(d => {
-        if (el.dataset.anzeige === key) liste(quellen, ort, ziel.Familienname, d);
+        if (el.dataset.anzeige !== key) return;
+        if (d.ort !== ort || d.familienname !== ziel.Familienname) {
+          delete el.dataset.anzeige;
+          return window.ofbLeer(quellen, 'Die Nennungen passen nicht zur Auswahl. Bitte die Seite neu laden.');
+        }
+        liste(quellen, ort, ziel.Familienname, d);
       }).catch(() => {
         if (el.dataset.anzeige !== key) return;
         delete el.dataset.anzeige;
-        window.ofbLeer(quellen, 'Die Nennungen konnten nicht geladen werden.');
+        window.ofbLeer(quellen, 'Die Nennungen konnten nicht geladen werden. Bitte die Seite neu laden.');
       });
     }
     el.dataset.anzeige = key;
