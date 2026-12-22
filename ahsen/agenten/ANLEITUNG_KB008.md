@@ -49,3 +49,10 @@ Ergänzt `AGENTS.md` und `erfassung/README.md`. Muster: `sterbefaelle/KB008_002-
 - Ab Bild 31 (Juni 1811) ist die Schrift feiner. Fimbler oder Timbler bleibt bei großem Anfangsbuchstaben unsicher: `Fimbler?`, Feld unter Unsicher.
 - Ordensleute nur mit Ordensname: Name in VN, NN leer.
 - Mehrere Familiennamen des Vaters (sive, modo, condicti) beim Kind wörtlich in NN übernehmen.
+
+## Ergänzungen aus den Bildern 36–41
+
+- Ab Januar 1816 nennt das Buch auf Deutsch Krankheit und Todesart (A) und ärztliche Hilfe (B). Die Krankheit kommt wörtlich ins Feld Todesursache, ohne die Rubrik „Krankheit“ davor. Der Arzt kommt in die Bemerkung: „ärztliche Hilfe: …“.
+- Die Uhrzeit des Todes steht wörtlich in Datum_Quelle und auf Deutsch in der Bemerkung.
+- Nachgetragene Einträge, die der Monatsvermerk nicht mitzählt, trotzdem erfassen und die Abweichung vermerken.
+- Weicht der Vorname von der Taufe ab, bleibt der Name des Sterbebuches. Die Abweichung nur melden.
