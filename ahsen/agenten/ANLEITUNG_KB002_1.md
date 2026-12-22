@@ -26,3 +26,11 @@ Teil des Mischbuchs KB002, 27 Bilder. Ergänzt `AGENTS.md` und `erfassung/README
 
 ## Überschneidung mit KB006
 KB006 beginnt 1779 und ist noch nicht erfasst. KB002_1 wird voll erfasst, die Zusammenführung folgt später.
+
+## Festlegungen aus den Bildern 1–6
+- Entlassung zur Trauung („ad pastorem … pro benedictione/solemnizatione matrimonii dimisi“): als Heirat ohne Zeugen erfassen. Bemerkung: nicht in Ahsen getraut, Datum ist das der Entlassung (Muster 004-07).
+- Einträge außerhalb der Zeitfolge in Buchreihenfolge erfassen, Jahr wie geschrieben, Hinweis in der Bemerkung (Muster 006-06).
+- Steht der Familienname zweier Zeugen nur einmal, beiden zuordnen, den nur erschlossenen als unsicher führen (Muster 005-08).
+- Fortsetzung auf der rechten Seite desselben Bildes: nur Hinweis in der Bemerkung, keine `!`-Zeile.
+- Weibliche Vornamen ebenfalls in den Nominativ (Gertrude → Gertrudis, Agnete → Agnes). Herkunft im gebeugten Fall belassen (Asensem, Asensi).
+- Fehlt der Monat oder ist er unlesbar, in Datum_ISO nur das Jahr.
