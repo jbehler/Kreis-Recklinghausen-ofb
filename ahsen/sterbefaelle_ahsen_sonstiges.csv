@@ -38,6 +38,17 @@ KB008;011;16;Unterschrift;;Jahresabschluss 1793 ohne Zahlen: in Fidem attestor F
 KB008;011;16;Jahresüberschrift;1794;Jahreswechsel (Datum_ISO=1794, Ausschnitt=0.00 0.752 0.51 0.802)
 KB008;011;17;Jahresüberschrift;1795;Jahreswechsel (Datum_ISO=1795, Ausschnitt=0.50 0.382 1.00 0.428)
 KB008;011;17;Jahresüberschrift;1796;Jahreswechsel (Datum_ISO=1796, Ausschnitt=0.50 0.845 1.00 0.882)
+KB008;012;19;Jahresüberschrift;1797;Jahreswechsel (Datum_ISO=1797, Ausschnitt=0.50 0.215 1.00 0.255)
+KB008;013;20;Jahresüberschrift;1798;"Jahreswechsel; darunter am Rand gestrichen 16ta (Datum_ISO=1798, Ausschnitt=0.00 0.37 0.51 0.425)"
+KB008;013;21;Monatsvermerk;Augusto;"Mortui sunt hoc mense Augusto 1 adulta et 4 infantes sexus foeminei; stimmt mit den fünf Einträgen vom August 1798 überein (Datum_ISO=1798-08, Ausschnitt=0.50 0.735 1.00 0.79)"
+KB008;014;22;Monatsvermerk;hac mense;"hac mense obierunt 3 parvuli et 3 parvulae; stimmt mit den sechs Einträgen vom September 1798 überein (Datum_ISO=1798-09, Ausschnitt=0.00 0.225 0.51 0.29)"
+KB008;014;22;Monatsvermerk;in mense Novembri;"in mense Novembri obiit 1 adulta et 1 infans; stimmt mit den Einträgen überein (Datum_ISO=1798-11, Ausschnitt=0.00 0.475 0.51 0.52)"
+KB008;014;22;Monatsvermerk;in Mense Xbri;"in Mense Xbri obiit 1 adulta et 1 infans; stimmt mit den Einträgen überein (Datum_ISO=1798-12, Ausschnitt=0.00 0.665 0.51 0.70)"
+KB008;014;22;Jahresabschluss;cursu hujus anni;"Cursu hujus anni mortui sunt 3 adulti et 7 adultae, 6 infantes masculini sexus et 11 infantes foeminei sexus, in summa obierunt 27 homines, ita testor F. F. Schumacher p. t. Pastor; stimmt mit den 27 Einträgen des Jahres 1798 überein (AHS_KB008-013-05 bis -014-07) (Datum_ISO=1798, Ausschnitt=0.00 0.70 0.51 0.85)"
+KB008;014;23;Jahresüberschrift;1799;Jahreswechsel (Datum_ISO=1799, Ausschnitt=0.50 0.03 1.00 0.075)
+KB008;014;23;Monatsvermerk;in Januario;"in Januario 2 infantes foeminini obierunt; Wortende von obierunt über der Zeile neu geschrieben, darunter gestrichen; stimmt mit den Einträgen überein (Datum_ISO=1799-01, Ausschnitt=0.50 0.155 1.00 0.21)"
+KB008;014;23;Monatsvermerk;in mense Martio;"in mense Martio obiit 1 adulta et 1 infans masculinus; stimmt mit den Einträgen überein (Datum_ISO=1799-03, Ausschnitt=0.50 0.35 1.00 0.395)"
+KB008;014;23;Monatsvermerk;in Junio;"in Junio obiit 1 adultus et 2 adultae; stimmt mit den Einträgen überein (Datum_ISO=1799-06, Ausschnitt=0.50 0.87 1.00 0.925)"
 KB011;001;;Archivzettel;;Einband innen, Klebezettel: Ahsen, Dieses Kirchenbuch nr. 9-11 von 50+34+42 Blättern enthält Taufen 1833-1845, Trauungen 1833-1852, Tote 1833-1845. Der Diözesanarchivar (Unterschrift), 4.11.71? (Unsicher=Bemerkung, Ausschnitt=0.00 0.00 1.00 1.00)
 KB011;002;;Titelblatt;;Verzeichniß der Gestorbenen in der Pfarre Ahsen anfangend vom ersten Januar Ein Tausend Achthundert dreißig drei. 1833. (Ausschnitt=0.00 0.00 1.00 1.00)
 KB011;005;3;Jahresabschluss;31 December 1833;Wird andurch von mir beglaubigt Ahsen den 31 December 1833 van de Pavert Pfr. (letzte Ziffer der Jahreszahl korrigiert) (Datum_ISO=1833-12-31, Ausschnitt=0.00 0.40 1.00 0.52)

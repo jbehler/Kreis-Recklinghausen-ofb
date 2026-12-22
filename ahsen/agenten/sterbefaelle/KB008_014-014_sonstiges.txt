@@ -1,0 +1,8 @@
+014|22|Monatsvermerk|hac mense|hac mense obierunt 3 parvuli et 3 parvulae; stimmt mit den sechs Einträgen vom September 1798 überein (Datum_ISO=1798-09, Ausschnitt=0.00 0.225 0.51 0.29)
+014|22|Monatsvermerk|in mense Novembri|in mense Novembri obiit 1 adulta et 1 infans; stimmt mit den Einträgen überein (Datum_ISO=1798-11, Ausschnitt=0.00 0.475 0.51 0.52)
+014|22|Monatsvermerk|in Mense Xbri|in Mense Xbri obiit 1 adulta et 1 infans; stimmt mit den Einträgen überein (Datum_ISO=1798-12, Ausschnitt=0.00 0.665 0.51 0.70)
+014|22|Jahresabschluss|cursu hujus anni|Cursu hujus anni mortui sunt 3 adulti et 7 adultae, 6 infantes masculini sexus et 11 infantes foeminei sexus, in summa obierunt 27 homines, ita testor F. F. Schumacher p. t. Pastor; stimmt mit den 27 Einträgen des Jahres 1798 überein (AHS_KB008-013-05 bis -014-07) (Datum_ISO=1798, Ausschnitt=0.00 0.70 0.51 0.85)
+014|23|Jahresüberschrift|1799|Jahreswechsel (Datum_ISO=1799, Ausschnitt=0.50 0.03 1.00 0.075)
+014|23|Monatsvermerk|in Januario|in Januario 2 infantes foeminini obierunt; Wortende von obierunt über der Zeile neu geschrieben, darunter gestrichen; stimmt mit den Einträgen überein (Datum_ISO=1799-01, Ausschnitt=0.50 0.155 1.00 0.21)
+014|23|Monatsvermerk|in mense Martio|in mense Martio obiit 1 adulta et 1 infans masculinus; stimmt mit den Einträgen überein (Datum_ISO=1799-03, Ausschnitt=0.50 0.35 1.00 0.395)
+014|23|Monatsvermerk|in Junio|in Junio obiit 1 adultus et 2 adultae; stimmt mit den Einträgen überein (Datum_ISO=1799-06, Ausschnitt=0.50 0.87 1.00 0.925)
