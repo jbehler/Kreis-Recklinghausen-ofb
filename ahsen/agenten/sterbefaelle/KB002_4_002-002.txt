@@ -1,0 +1,20 @@
+AHS_KB002_4-002-01|002|1|Begr. 26ta 9bris||1739-11-26|Joannes Domianus?|Drian|m||septem annorum hujus parochiae pastor|||||VN|Anfang des Sterbebuchs; Adm R: D: vor dem Namen; 7tem annorum bezieht sich auf die Amtszeit als Pastor in Ahsen, nicht auf das Alter; Anfangsbuchstabe des zweiten Vornamens im Falz angeschnitten; dritte Ziffer der Jahreszahl 1739 verbessert; steht vor den Einträgen vom Juli bis November 1739; der Schreiber setzt viele Namen mit kleinem Anfangsbuchstaben, hier groß wiedergegeben|0.51 0.04 1.00 0.145
+AHS_KB002_4-002-02|002|1|Begr. 26ta julii||1739-07-26|Maria|Pill|w||||||||Jahreszahl 1739 vor dem Datum wiederholt; Endung von sepulta verbessert|0.51 0.143 1.00 0.197
+AHS_KB002_4-002-03|002|1|Begr. 12 Aug:||1739-08-12|Joan Henricus|Homan|m|||||||||0.51 0.188 1.00 0.242
+AHS_KB002_4-002-04|002|1|Begr. 16 9bris?||1739-11-16|Margarita|Simon|w|||||||Datum_Begraebnis|Monatsziffer verbessert, als 9 gelesen|0.51 0.225 1.00 0.28
+AHS_KB002_4-002-05|002|1|Begr. 19 April||1740-04-19|Joan:|Schulte|m||||||||Nach dem Vornamen gestrichen: Schulte evers condictus, danach neu Schulte; vgl. den Beinamen Evers bei [[AHS_KB002_4-002-11]]|0.51 0.272 1.00 0.33
+AHS_KB002_4-002-06|002|1|Begr. 22 April||1740-04-22|Joannes|Stuke|m|||||||Bemerkung|Vor dem Familiennamen gestrichen: Stulte?|0.51 0.322 1.00 0.374
+AHS_KB002_4-002-07|002|1|Begr. 24 April||1740-04-24|Joanna|Kruse condicta Scholers?|w|||||||NN|Nach Kruse ein Wort durch Streichung unleserlich; kein sepulta, das Datum steht in der Reihe der Begräbnisse|0.51 0.368 1.00 0.418
+AHS_KB002_4-002-08|002|1|Begr. in mense Aprili||1740-04|Anna Catharina|Cormans|w||||||||item in mense Aprili sepulta est, kein Tag angegeben|0.51 0.412 1.00 0.468
+AHS_KB002_4-002-09|002|1|Begr. 31? maji||1740-05|Peter|Melschede|m|||||||Datum_Begraebnis|Erste Ziffer des Tages überschrieben, 31 oder 21|0.51 0.455 1.00 0.498
+AHS_KB002_4-002-10|002|1|Begr. 15 8bris||1740-10-15|Joan: Henricus|Mengelkamp|m||||||||Kein sepultus, das Datum steht in der Reihe der Begräbnisse|0.51 0.482 1.00 0.53
+AHS_KB002_4-002-11|002|1|Begr. 2ma? xbris||1740-12-02|Joannes Henricus|Schulte condictus Evers|m|||||||Datum_Begraebnis|Ziffer als 2 gelesen, Endung ma mit Strich darüber passt nicht zu secunda|0.51 0.522 1.00 0.58
+AHS_KB002_4-002-12|002|1|Begr. 29 Jan:||1741-01-29|Catharina|Reiners?|w|||||||NN|Anfangsbuchstabe R oder K|0.51 0.61 1.00 0.65
+AHS_KB002_4-002-13|002|1|Begr. 2da feb.||1741-02-02|Anna Catharina|Kalfhus|w||||||||Name getrennt geschrieben Kalf: hus|0.51 0.64 1.00 0.692
+AHS_KB002_4-002-14|002|1|Begr. 12 April||1741-04-12|Wilhelm|Böcker|m|||||||||0.51 0.68 1.00 0.715
+AHS_KB002_4-002-15|002|1|Begr. 19 Aprilis||1741-04-19|Bernardus|Zedeler|m|||||||||0.51 0.705 1.00 0.745
+AHS_KB002_4-002-16|002|1|Begr. 12 Aug||1741-08-12|Anna Maria|Fischer condicta Böcker|w|||||||||0.51 0.735 1.00 0.785
+AHS_KB002_4-002-17|002|1|Begr. 19 7bris||1741-09-19|Gerhardus|Stricker|m|||||||||0.51 0.778 1.00 0.818
+AHS_KB002_4-002-18|002|1|Begr. 12 feb.||1742-02-12|Georgius|Strom|m||||||||Tag steht hinter dem Namen, bei den folgenden Einträgen davor|0.51 0.825 1.00 0.865
+AHS_KB002_4-002-19|002|1|Begr. 22 feb.||1742-02-22|Wilhelmus|Mengelkamp|m|||||||||0.51 0.85 1.00 0.892
+AHS_KB002_4-002-20|002|1|Begr. 12 martii||1742-03-12|Anna Catharina|Mesters|w|||||||||0.51 0.876 1.00 0.942
