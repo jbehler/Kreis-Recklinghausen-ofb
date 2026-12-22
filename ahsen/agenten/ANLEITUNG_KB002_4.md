@@ -22,3 +22,10 @@ Die Jahre 1779–1781 (Bild 20 rechts und Bild 21) stehen auch in KB008. Sie wer
 ## Lesen
 - Lange s, C und S sowie T und F sind leicht zu verwechseln. Namen mit `ahsen/taufen_ahsen.csv` (KB001) und `ahsen/heiraten_ahsen.csv` derselben Jahre vergleichen, abweichende Schreibweisen nicht übernehmen.
 - Fimpeler/Timpeler (z. B. 1746) wie in KB008: großer Anfangsbuchstabe bleibt `?`.
+
+## Ergänzungen aus den Bildern 1–6
+- Ab 1753 (Bild 5) ausführliche Einträge mit Todesstunde. Das Datum am Anfang gehört zum Tod („obiit“, „defunctus“), „sepultus“ am Schluss zum Begräbnis. Beginnt der Eintrag mit „sepultus est“, steht der Todestag weiter hinten.
+- Die 1 ist oft nur ein langer Schrägstrich vor der nächsten Ziffer („/5ta“ = 15ta). Tod und Begräbnis gegeneinander prüfen.
+- Der erste Schreiber beginnt Namen oft klein: groß schreiben, ohne Hinweis bei jedem Eintrag.
+- „Jois“, „Joes“ wie geschrieben. „eodem dato“ übernimmt das Datum des vorigen Eintrags, mit Verweis auf dessen ID.
+- Hat ein ganzes Jahr keine Überschrift und keine Einträge, das melden. Zwischen dem 22.11.1750 und dem 1.5.1752 steht nichts.
