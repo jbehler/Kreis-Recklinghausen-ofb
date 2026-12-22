@@ -68,3 +68,11 @@ Heiratsbuch, 65 Bilder, Seiten ab 1 gezählt. Ergänzt `AGENTS.md` und `erfassun
 - Ab der Überschrift 1812 schreibt eine jüngere Hand, auch die Unterschrift des Pastors: Trauender bleibt Schumacher, Zusatz „Unterschrift von der Hand des Schreibers“.
 - Vorname im falschen Fall („Elisabethae“ als Mutter): Nominativ ins Feld, Wortlaut in die Bemerkung.
 - Abfrage in KB007 tagesgenau von der ersten bis zur letzten Heirat des Pakets, nicht über ganze Jahre.
+
+## Festlegungen aus den Bildern 37–42
+- Alter ab 1815 an den Anfang von Herkunft_Stand, im Nominativ („34 annis natus“, „28 annis nata“), danach Stand („soluta“), Beruf und Herkunft. Nicht zusätzlich in die Bemerkung.
+- „defuncti“, „defunctus“, „adhuc vivens“ in Klammern hinter den betreffenden Elternteil, bei beiden Eltern ans Ende. Berufe der Eltern beim Namen.
+- Uneheliche Braut oder unehelicher Bräutigam: Elternfeld wie im Buch („Mater soluta: …, Pater ignotus“).
+- Legitimation eines vorehelichen Kindes: `!`-Zeile „Vermerk“ mit Wortlaut und ID der Heirat.
+- Fehlt der Jahresabschluss, Hinweis mit der erfassten Zahl bei der folgenden Jahresüberschrift.
+- Ab 1812 ist KB006 eine Reinschrift von anderer Hand. KB007 schreibt und unterschreibt Schumacher in dieser Zeit selbst, mit Nachträgen und Streichungen. Bei der Zusammenführung zählt für 1812 und später deshalb die Schreibung in KB007, am Bild geprüft. Erfasst wird KB006 trotzdem unabhängig.
