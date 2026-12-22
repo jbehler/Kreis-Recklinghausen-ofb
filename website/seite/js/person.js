@@ -1,7 +1,10 @@
 (() => {
-  const {adresse, art, datumText, element, laden, link, zeichnen, zuordnungstexte} = ofbPersonen;
+  const {adresse, art, datumText, element, laden, link, ort, zeichnen, zuordnungstexte} = ofbPersonen;
   const feld = id => document.getElementById('person-' + id);
   const id = new URLSearchParams(location.search).get('id');
+  const netz = document.querySelector('.person-pfad a');
+  netz.href = './#' + ort(id) + '/netz';
+  netz.textContent = '← Familiennetz ' + ort(id);
 
   function lebensdaten([geburt, taufe, tod]) {
     return [geburt ? 'Geboren ' + datumText(geburt) : taufe ? 'Getauft ' + datumText(taufe) : '',
@@ -90,7 +93,7 @@
       .filter(q => q.art === 'Tod' && q.datum).map(q => q.datum))];
     const tod = sterbedaten.length > 1 ? '' : sterbedaten[0] || ofbTod;
     const daten = lebensdaten([geburt, taufe, tod]);
-    document.title = person.name + ' · Ortsfamilienbuch Horneburg';
+    document.title = person.name + ' · Ortsfamilienbuch ' + ort(id);
     feld('name').textContent = person.name;
     if (person.weitereNamen?.length) {
       feld('weitere-namen').textContent = 'Auch bekannt als ' + person.weitereNamen.join(', ');
@@ -100,7 +103,7 @@
     feld('kennung').hidden = false;
     feld('lebensdaten').textContent = daten;
     feld('lebensdaten').hidden = !daten;
-    const netzadresse = './#Horneburg/netz/' + id;
+    const netzadresse = './#' + ort(id) + '/netz/' + id;
     feld('im-netz').href = netzadresse;
     for (const richtung of ['vorfahren', 'nachfahren']) {
       feld(richtung).href = netzadresse + '/' + richtung;
@@ -141,7 +144,7 @@
     }
     if (!person) {
       feld('name').textContent = 'Person nicht gefunden';
-      status.textContent = 'Diese Adresse verweist auf keine Person im Ortsfamilienbuch Horneburg.';
+      status.textContent = 'Diese Adresse verweist auf keine Person im Ortsfamilienbuch ' + ort(id) + '.';
       return;
     }
     anzeigen(person);

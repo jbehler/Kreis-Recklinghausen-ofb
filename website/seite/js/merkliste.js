@@ -1,11 +1,12 @@
 // Die Wortwolke kann vor dem Netz geöffnet werden. Nur die PID ist in allen Ansichten gleich.
+// Die Liste gilt für alle Orte, jedes Netz zeigt daraus seine eigenen Personen.
 window.ofbMerkliste = (() => {
   const schluessel = 'ofb.horneburg.merkliste.v1';
   let dauerhaft = true;
   function lesen() {
     try {
       const ids = JSON.parse(localStorage.getItem(schluessel) || '[]');
-      if (Array.isArray(ids)) return new Set(ids.filter(id => typeof id === 'string' && /^[IA]\d+$/.test(id)));
+      if (Array.isArray(ids)) return new Set(ids.filter(id => typeof id === 'string' && /^(?:[IA]\d+|AHS_KB[\d_]+-\d+-\d+(?::[BF])?)$/.test(id)));
     } catch (fehler) {
       if (!(fehler instanceof SyntaxError)) dauerhaft = false;
     }

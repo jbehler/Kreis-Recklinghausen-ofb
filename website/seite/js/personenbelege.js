@@ -3,13 +3,17 @@ const ofbPersonen = (() => {
   const datumText = d => d.replace(/^(\d{4})-(\d{2})-(\d{2})/, '$3.$2.$1').replace(/^(\d{4})-(\d{2})/, '$2.$1');
   const adresse = id => 'person.html?id=' + encodeURIComponent(id);
   const art = q => q.proklamation ? 'Aufgebot' : q.art;
+  // Horneburg: I00123, A00001. Ahsen: Taufe (AHS_KB009-031-03) oder Heirat mit Rolle (AHS_KB013-032-05:B).
+  const ahsen = id => /^AHS_KB[\d_]+-\d+-\d+(?::[BF])?$/.test(id || '');
+  const ort = id => ahsen(id) ? 'Ahsen' : 'Horneburg';
+  const paketname = id => ahsen(id) ? id.slice(0, id.lastIndexOf('-')) : id.slice(0, -2);
   function gueltig(id) {
-    return /^[IA]\d{5,}$/.test(id || '');
+    return /^[IA]\d{5,}$/.test(id || '') || ahsen(id);
   }
   async function laden(id, signal) {
     if (!gueltig(id)) return null;
     const version = encodeURIComponent(document.documentElement.dataset.version || '');
-    const antwort = await fetch('daten/personen/' + id.slice(0, -2) + '.json?v=' + version, {signal});
+    const antwort = await fetch('daten/personen/' + paketname(id) + '.json?v=' + version, {signal});
     if (antwort.status === 404) return null;
     if (!antwort.ok) throw new Error('Personendaten fehlen');
     const paket = await antwort.json();
@@ -116,7 +120,7 @@ const ofbPersonen = (() => {
     if (!eigene.length && !ids.length && !texte.length && !akten.length && !wikitree.length && !zeitungen.length) inhalt.append('Keine Belege hinterlegt.');
   }
 
-  return {adresse, art, datumText, element, gueltig, laden, link, zeichnen, zuordnungstexte};
+  return {adresse, art, datumText, element, gueltig, laden, link, ort, zeichnen, zuordnungstexte};
 })();
 
 // Die Belege werden erst bei der Personenauswahl geladen.

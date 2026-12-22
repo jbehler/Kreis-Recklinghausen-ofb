@@ -262,15 +262,10 @@ def graphml_schreiben(pfad, knoten, kanten, statistik):
     ET.ElementTree(root).write(pfad, encoding="utf-8", xml_declaration=True)
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("ausgabe", type=Path, help="Zielverzeichnis")
-    parser.add_argument("--quelle", type=Path, default=QUELLE, help="GEDCOM-Datei")
-    argumente = parser.parse_args()
-    datensaetze = gedcom_lesen(argumente.quelle)
+def netz_berechnen(datensaetze):
+    """Knoten, Kanten, Lage und Gruppen aus Personen (INDI) und Familien (FAM) im Aufbau von gedcom_lesen().
+    Wird auch von website/bauen.py für das Ahsener Netz benutzt."""
     knoten, kanten, familien = graph_aufbauen(datensaetze)
-    if not knoten:
-        parser.error("Keine Personen oder Familien in der GEDCOM-Datei")
     nachbarn = {k: set() for k in sorted(knoten)}
     for a, b, _ in kanten:
         nachbarn[a].add(b)
@@ -293,10 +288,6 @@ def main():
             len(familiennachbarn[k]) if k in familie_id else None)
         for k in knoten
     }
-    ausgabe = argumente.ausgabe
-    ausgabe.mkdir(parents=True, exist_ok=True)
-    gexf_schreiben(ausgabe / "horneburg-gephi.gexf", knoten, kanten, statistik)
-    graphml_schreiben(ausgabe / "horneburg-yed.graphml", knoten, kanten, statistik)
     nummer = {k: i for i, k in enumerate(knoten)}
     ranking = sorted(familie_id - auswaertig, key=lambda k: (-len(familiennachbarn[k]), k))
     daten = {
@@ -307,6 +298,22 @@ def main():
         "auswaertig": [sum(k not in familie_id for k in auswaertig), sum(k in familie_id for k in auswaertig)],
         "ranking": [nummer[k] for k in ranking[:10]],
     }
+    return knoten, kanten, statistik, daten
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("ausgabe", type=Path, help="Zielverzeichnis")
+    parser.add_argument("--quelle", type=Path, default=QUELLE, help="GEDCOM-Datei")
+    argumente = parser.parse_args()
+    datensaetze = gedcom_lesen(argumente.quelle)
+    if not datensaetze:
+        parser.error("Keine Personen oder Familien in der GEDCOM-Datei")
+    knoten, kanten, statistik, daten = netz_berechnen(datensaetze)
+    ausgabe = argumente.ausgabe
+    ausgabe.mkdir(parents=True, exist_ok=True)
+    gexf_schreiben(ausgabe / "horneburg-gephi.gexf", knoten, kanten, statistik)
+    graphml_schreiben(ausgabe / "horneburg-yed.graphml", knoten, kanten, statistik)
     vorlage = Path(__file__).with_name("netzwerk_fragment.html").read_text(encoding="utf-8")
     json_daten = json.dumps(daten, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     # Rohdaten auch einzeln, für die Website (website/bauen.py)
@@ -314,12 +321,15 @@ def main():
     (ausgabe / "horneburg-familiennetz.html").write_text(
         vorlage.replace("__NETZWERKDATEN__", json_daten), encoding="utf-8"
     )
-    print(f"{len(knoten) - len(familie_id)} Personen, {len(familie_id)} Familien (davon auswärtig "
+    familienzahl = sum(k[4] for k in daten["knoten"])
+    cluster = len({k[6] for k in daten["knoten"] if k[6]})
+    print(f"{len(knoten) - familienzahl} Personen, {familienzahl} Familien (davon auswärtig "
           f"{daten['auswaertig'][0]} Personen, {daten['auswaertig'][1]} Familien), "
-          f"{len(kanten)} Kanten, {len(teile)} Komponenten, {len(set(gruppen.values()))} Cluster")
+          f"{len(kanten)} Kanten, {len(daten['teile'])} Komponenten, {cluster} Cluster")
     print(f"Hauptkomponente (Personen, Familien): {daten['teile'][0]}")
-    for kennung in ranking[:5]:
-        print(kennung, knoten[kennung], len(familiennachbarn[kennung]))
+    for nr in daten["ranking"][:5]:
+        kennung, name, *_, familien, _ = daten["knoten"][nr]
+        print(kennung, name, familien)
 
 
 if __name__ == "__main__":
