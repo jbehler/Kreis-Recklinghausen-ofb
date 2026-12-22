@@ -69,3 +69,8 @@ Ergänzt `AGENTS.md` und `erfassung/README.md`. Muster: `sterbefaelle/KB008_002-
 - Irrtümlich im Sterbebuch eingetragene Geburten kommen als `!`-Zeile „Vermerk“.
 - Zusätze mit Sternchen oder am Seitenfuß gehören in den Eintrag, auf den sie verweisen, dazu eine `!`-Zeile „Nachtrag“.
 - Nicht auflösbare Abkürzungen wörtlich lassen und in der Bemerkung nennen.
+
+## Ergänzungen aus den Bildern 54–59
+
+- Einträge über Nichtkatholiken (z. B. jüdische Kinder) stehen im katholischen Buch und werden normal erfasst, Hinweis in die Bemerkung. „Nur katholische Bücher“ in AGENTS.md betrifft die Auswahl der Bücher.
+- Ist ein Begräbnistag nicht sicher lesbar, Datum_Begraebnis nur mit Jahr und Monat, Feld unter Unsicher.
