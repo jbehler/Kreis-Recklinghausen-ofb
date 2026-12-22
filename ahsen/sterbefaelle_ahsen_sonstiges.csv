@@ -1,4 +1,11 @@
 ﻿Signatur;Bild;Seite_oder_Art;Inhalt;...
+KB008;001;;Einband;;Innenseite des Einbands mit Archivzettel: Ahsen, Dieses Kirchenbuch nr. 8 von 120 + 119 Seiten enthält, Trauungen (Jahreszahlen geschwärzt), Tote 1779-1828, Der Diözesanarchivar (Unterschrift), 4.11.71. Rechte Seite leer. Keine Einträge (Ausschnitt=0.00 0.00 1.00 1.00)
+KB008;002;;Leerseite;;Linke Seite ist ein leeres graues Vorsatzblatt (Ausschnitt=0.00 0.00 0.50 1.00)
+KB008;002;1;Jahresüberschrift;1779;Beginn des Buches mit Seite 1. Am linken Rand sind bei allen Einträgen dieser Seite die Zehnerziffern oder ganze Tagesziffern im Falz abgeschnitten (Datum_ISO=1779, Ausschnitt=0.50 0.05 1.00 0.097)
+KB008;002;1;Jahresüberschrift;1780;Jahreswechsel in der Seitenmitte (Datum_ISO=1780, Ausschnitt=0.50 0.565 1.00 0.602)
+KB008;003;2;Jahresüberschrift;1781;Jahreswechsel (Datum_ISO=1781, Ausschnitt=0.00 0.24 0.505 0.285)
+KB008;003;2;Vermerk;21ma Febr. 1781;Vorlagevermerk anderer Hand: Praesentatum (gekürzt) Dorstenae 21ma? Febr. 1781 J: J: Tils Commissarius (gekürzt) (Datum_ISO=1781-02-21, Unsicher=Bemerkung, Ausschnitt=0.00 0.278 0.505 0.34)
+KB008;003;3;Jahresüberschrift;1782;Jahreswechsel (Datum_ISO=1782, Ausschnitt=0.495 0.545 1.00 0.59)
 KB011;001;;Archivzettel;;Einband innen, Klebezettel: Ahsen, Dieses Kirchenbuch nr. 9-11 von 50+34+42 Blättern enthält Taufen 1833-1845, Trauungen 1833-1852, Tote 1833-1845. Der Diözesanarchivar (Unterschrift), 4.11.71? (Unsicher=Bemerkung, Ausschnitt=0.00 0.00 1.00 1.00)
 KB011;002;;Titelblatt;;Verzeichniß der Gestorbenen in der Pfarre Ahsen anfangend vom ersten Januar Ein Tausend Achthundert dreißig drei. 1833. (Ausschnitt=0.00 0.00 1.00 1.00)
 KB011;005;3;Jahresabschluss;31 December 1833;Wird andurch von mir beglaubigt Ahsen den 31 December 1833 van de Pavert Pfr. (letzte Ziffer der Jahreszahl korrigiert) (Datum_ISO=1833-12-31, Ausschnitt=0.00 0.40 1.00 0.52)
