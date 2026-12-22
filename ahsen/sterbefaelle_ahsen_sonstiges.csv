@@ -88,6 +88,23 @@ KB008;020;34;Leerraum;;unterer Teil der Seite 34 leer (Datum_ISO=1803, Ausschnit
 KB008;020;35;Jahresüberschrift;1804;Jahreswechsel (Datum_ISO=1804, Ausschnitt=0.50 0.035 1.00 0.075)
 KB008;020;35;Monatsvermerk;in Julio;"in Julio obierunt 2 adulti et 1 infans sexus foeminei; stimmt mit den Einträgen überein (Datum_ISO=1804-07, Ausschnitt=0.50 0.675 1.00 0.73)"
 KB008;020;35;Monatsvermerk;in Augusto;"in Augusto obierunt 1 adultus et 1 adulta; stimmt mit den Einträgen überein (Datum_ISO=1804-08, Ausschnitt=0.50 0.875 1.00 0.915)"
+KB008;021;36;Monatsvermerk;in Novembri;"in Novembri obierunt 1 infans masculus et 1 adulta; stimmt mit den Einträgen überein (Datum_ISO=1804-11, Ausschnitt=0.00 0.33 0.51 0.38)"
+KB008;021;36;Jahresabschluss;in decursu hujus anni;"in decursu hujus anni in Domino obierunt 6 adulti masculini, 4 adultae, 4 infantes masculi et 2 infans foeminea (2 über gestrichener 1), ita testor F. F. Schumacher Pastor; Abweichung: das Buch zählt 16, eingetragen sind 15 Sterbefälle (AHS_KB008-020-08 bis -021-05), nämlich 6 adulti ohne den zehnjährigen Adolphus Redemann, 4 adultae, 2 infantes masculi (mit Redemann 3) und 2 foemineae (Datum_ISO=1804, Ausschnitt=0.00 0.635 0.51 0.74)"
+KB008;021;36;Jahresüberschrift;1805;Jahreswechsel, davor freier Raum (Datum_ISO=1805, Ausschnitt=0.00 0.80 0.51 0.85)
+KB008;021;37;Monatsvermerk;in Februario;"in Februario obierunt 2 infantes masculini sexus; stimmt mit den Einträgen überein (Datum_ISO=1805-02, Ausschnitt=0.50 0.205 1.00 0.245)"
+KB008;021;37;Monatsvermerk;in Martio;"in Martio obiit 1 adultus, 1 adulta et 1 infans masculus; stimmt mit den Einträgen überein (Datum_ISO=1805-03, Ausschnitt=0.50 0.495 1.00 0.535)"
+KB008;021;37;Monatsvermerk;in Aprili;"in Aprili obierunt 2 adulti, 2 adultae et 1 infans; stimmt mit den Einträgen überein (Datum_ISO=1805-04, Ausschnitt=0.50 0.93 1.00 0.97)"
+KB008;022;38;Monatsvermerk;in Majo;"in Majo obierunt 2 adultae, 1 adultus, 1 infans masculini et 1 infans foeminei sexus; stimmt mit den Einträgen überein (Datum_ISO=1805-05, Ausschnitt=0.00 0.51 0.51 0.565)"
+KB008;022;38;Leerraum;;unterer Teil der Seite 38 leer (Datum_ISO=1805, Ausschnitt=0.00 0.80 0.51 0.985)
+KB008;022;39;Monatsvermerk;in Octobri;"in Octobri obiit 1 infans masculus et 1 femella infans; stimmt mit den Einträgen überein (Datum_ISO=1805-10, Ausschnitt=0.50 0.54 1.00 0.58)"
+KB008;022;39;Monatsvermerk;in Novembri;"in Novembri obierunt 1 infans masculus, 1 adultus et 2 adultae; stimmt mit den Einträgen überein (Datum_ISO=1805-11, Ausschnitt=0.50 0.91 1.00 0.96)"
+KB008;023;40;Monatsvermerk;in Decembri;"in Decembri obierunt 2 infans sexus foeminei; stimmt mit den Einträgen überein (Datum_ISO=1805-12, Ausschnitt=0.00 0.19 0.51 0.225)"
+KB008;023;40;Jahresabschluss;in decursu hujus anni;"in decursu hujus anni obierunt 5 adulti, 10 adultae, 10 infantes masculi et 5 infantes sexus foeminei (vor der 5 ein gestrichenes Wort), ita testor F. F. Schumacher Pastor mpp. (Kürzung); stimmt mit den 30 Einträgen des Jahres 1805 überein (AHS_KB008-021-06 bis -023-02) (Datum_ISO=1805, Ausschnitt=0.00 0.225 0.51 0.315)"
+KB008;023;40;Jahresüberschrift;1806;Jahreswechsel (Datum_ISO=1806, Ausschnitt=0.00 0.31 0.51 0.365)
+KB008;023;40;Monatsvermerk;in Februario;"in Februario obierunt 1 adultus, 1 adulta, 1 infans masculus et 1 foeminea; stimmt mit den Einträgen überein (Datum_ISO=1806-02, Ausschnitt=0.00 0.70 0.51 0.755)"
+KB008;023;41;Monatsvermerk;in Aprili;"in Aprili obierunt 2 infantes sexus foeminei; stimmt mit den Einträgen überein, wenn das Kind Weber (AHS_KB008-023-08) ein Mädchen ist (Datum_ISO=1806-04, Ausschnitt=0.50 0.04 1.00 0.09)"
+KB008;023;41;Monatsvermerk;in Augusto;"in Augusto obierunt 1 adulta, 1 infans masculus et 1 foeminea; stimmt mit den Einträgen überein (Datum_ISO=1806-08, Ausschnitt=0.50 0.655 1.00 0.705)"
+KB008;023;41;Monatsvermerk;in Septembri;"in Septembri obierunt 2 adulti et 1 infans masculus; stimmt mit den Einträgen überein, wenn die beiden adolescentes als adulti zählen (Datum_ISO=1806-09, Ausschnitt=0.50 0.935 1.00 0.985)"
 KB011;001;;Archivzettel;;Einband innen, Klebezettel: Ahsen, Dieses Kirchenbuch nr. 9-11 von 50+34+42 Blättern enthält Taufen 1833-1845, Trauungen 1833-1852, Tote 1833-1845. Der Diözesanarchivar (Unterschrift), 4.11.71? (Unsicher=Bemerkung, Ausschnitt=0.00 0.00 1.00 1.00)
 KB011;002;;Titelblatt;;Verzeichniß der Gestorbenen in der Pfarre Ahsen anfangend vom ersten Januar Ein Tausend Achthundert dreißig drei. 1833. (Ausschnitt=0.00 0.00 1.00 1.00)
 KB011;005;3;Jahresabschluss;31 December 1833;Wird andurch von mir beglaubigt Ahsen den 31 December 1833 van de Pavert Pfr. (letzte Ziffer der Jahreszahl korrigiert) (Datum_ISO=1833-12-31, Ausschnitt=0.00 0.40 1.00 0.52)
