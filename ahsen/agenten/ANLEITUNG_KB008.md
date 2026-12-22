@@ -18,11 +18,17 @@ Ergänzt `AGENTS.md` und `erfassung/README.md`. Muster: `sterbefaelle/KB008_002-
 - vidua/uxor in Stand_Beruf_Ort, der Mann unter Ehepartner. Eigener Name der Frau nicht genannt: NN leer, Hinweis in der Bemerkung.
 - Alter wörtlich gekürzt, „circ.“ = circiter: „circiter 3 J.“.
 - Sakramente und Todesursache (z. B. variolis extincti) wörtlich in die eigenen Felder.
+- Kind mit Vornamen: „infans“ (ebenso puella, adolescens) in Stand_Beruf_Ort. Eltern im Genitiv wie im Buch.
+- „X nata Y“: Wortlaut bzw. Geburtsname im Feld NN, der Ehename unter Ehepartner, Hinweis in der Bemerkung. Unterstrichenes „s“ zwischen zwei Namen als „s.“ übernehmen (wohl sive).
+- Überschriebene, nicht sicher lesbare Tagesziffer: ISO-Datum nur Jahr und Monat, mögliche Lesungen in der Bemerkung.
+- Einträge außerhalb der Zeitfolge in Buchreihenfolge lassen, Hinweis in der Bemerkung. Unterschriften unter den Jahren als `!`-Zeilen.
 - Mehrere Personen in einem Eintrag: je Person eine Zeile, gegenseitig verweisen.
 - Namenlose Totgeburten, Jahresüberschriften, Jahresabschlüsse, Vermerke, Zettel, Gestrichenes und Leerseiten als `!`-Zeilen. Nennt ein Abschluss Zahlen, mit den Einträgen des Jahres abgleichen.
 - Echte Sterbefälle, die nachgetragen sind, normal erfassen und den Nachtrag in der Bemerkung nennen.
 
 ## Lesen
 - T und F sehen in der ersten Hand (bis Anfang 1784) fast gleich aus, mit „Theodorus“ und „Feldhues“ vergleichen. Bei Zweifel `?`.
+- Hände: bis Anfang 1784 wohl Pastor Tremblau, ab 28.6.1784 Pastor B. Rensing (R. C. = Ritu Catholico, 1 oft wie Л), ab 31.10.1792 wohl P. Marius, ab Februar 1793 Pastor F. F. Schumacher. Zuschreibung nach den Unterschriften, nicht im Einzelnen geprüft.
+- Fimpeler/Timpeler: in KB008-002-12, -006-08 und -007-07 noch offen, mit `?` lassen und bei weiteren Vorkommen den Anfangsbuchstaben beschreiben.
 - Gegenprobe für Namen in `ahsen/taufen_ahsen.csv` und `ahsen/heiraten_ahsen.csv` derselben Jahre, abweichende Schreibweisen nicht übernehmen.
 - Schreiberwechsel in der Bemerkung des ersten Eintrags nennen.
