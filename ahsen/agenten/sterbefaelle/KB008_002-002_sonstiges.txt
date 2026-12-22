@@ -1,0 +1,3 @@
+002||Leerseite||Linke Seite ist ein leeres graues Vorsatzblatt (Ausschnitt=0.00 0.00 0.50 1.00)
+002|1|Jahresüberschrift|1779|Beginn des Buches mit Seite 1. Am linken Rand sind bei allen Einträgen dieser Seite die Zehnerziffern oder ganze Tagesziffern im Falz abgeschnitten (Datum_ISO=1779, Ausschnitt=0.50 0.05 1.00 0.097)
+002|1|Jahresüberschrift|1780|Jahreswechsel in der Seitenmitte (Datum_ISO=1780, Ausschnitt=0.50 0.565 1.00 0.602)

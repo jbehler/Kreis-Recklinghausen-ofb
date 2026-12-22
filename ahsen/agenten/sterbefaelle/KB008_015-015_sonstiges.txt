@@ -1,0 +1,6 @@
+015|24|Monatsvermerk|in Augusto|in Augusto obiit infans masculinus et 1 adulta; vor Augusto gestrichen junio; stimmt mit den Einträgen überein (Datum_ISO=1799-08, Ausschnitt=0.00 0.19 0.51 0.28)
+015|24|Monatsvermerk|in Novembri|in Novembri mortui sunt 4 adulti et 1 adulta; stimmt mit den Einträgen überein, die beiden adolescentes zählen als adulti (Datum_ISO=1799-11, Ausschnitt=0.00 0.89 0.51 0.935)
+015|25|Jahresabschluss|in decursu hujus anni|in decursu hujus anni obierunt in parochia nostra 7 adulti et 6 adultae, 2 infantes masculini et 3 infantes sexus foeminei, ita testor F. F. Schumacher Pastor; stimmt mit den 18 Einträgen des Jahres 1799 überein (AHS_KB008-014-08 bis -015-09) (Datum_ISO=1799, Ausschnitt=0.50 0.10 1.00 0.19)
+015|25|Jahresüberschrift|1800|Jahreswechsel (Datum_ISO=1800, Ausschnitt=0.50 0.19 1.00 0.245)
+015|25|Monatsvermerk|in Januario|in Januario obiit 1 adultus et 1 infans foeminei sexus; stimmt mit den Einträgen überein (Datum_ISO=1800-01, Ausschnitt=0.50 0.39 1.00 0.44)
+015|25|Monatsvermerk|in Martio|in Martio mortui sunt 3 adulti et 2 adultae et 1 infans sexus foeminei; stimmt mit den Einträgen überein; steht rechts neben dem Anfang des Eintrags vom 26. April (Datum_ISO=1800-03, Ausschnitt=0.50 0.86 1.00 0.92)
