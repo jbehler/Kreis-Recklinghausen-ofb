@@ -38,3 +38,10 @@ Die Jahre 1779–1781 (Bild 20 rechts und Bild 21) stehen auch in KB008. Sie wer
 - Unmögliche Tage („39na Jan.“) wörtlich in Datum_Quelle, ISO-Datum nur Jahr und Monat, vermutete Lesung in der Bemerkung.
 - Nachträge zu früheren Jahren unter dem Jahr erfassen, das der Eintrag nennt, Verweiszeichen in der Bemerkung.
 - Schreibt das Buch ein offenbar falsches Jahr (007-08), gilt das Jahr des Buches, der Zweifel kommt in die Bemerkung.
+
+## Ergänzungen aus den Bildern 13–18
+- Sterbefall ohne Namen im Buch: VN und NN leer, Hinweis in der Bemerkung.
+- Todesursache als Randvermerk für mehrere Einträge („Variolis exstincti“, 014-13 bis -16): bei jedem eindeutig umfassten Eintrag eintragen. Ist offen, ob ein Eintrag dazugehört, nur in die Bemerkung.
+- Datum nach dem Kirchenjahr ohne Tag („in hebdomada post Septuagesimam“): Wortlaut in Datum_Quelle, ISO-Datum nur Jahr und Monat, wenn die ganze Woche in einem Monat liegt.
+- Zwei Begräbnistage für zwei Kinder ohne klare Zuordnung: bei beiden nur Jahr und Monat.
+- Umrandete Nachträge in Buchreihenfolge erfassen, das Datum gilt nach dem Eintrag.
