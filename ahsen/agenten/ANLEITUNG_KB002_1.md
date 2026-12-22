@@ -43,3 +43,12 @@ KB006 beginnt 1779 und ist noch nicht erfasst. KB002_1 wird voll erfasst, die Zu
 - Abgebrochener, gestrichener Eintrag: `!`-Zeile „Gestrichener Eintrag“ mit Verweis auf die gültige Fassung, nicht als Heirat zählen.
 - Weiterer Name eines Bräutigams aus dem Aufgebot (Brockman, in Datteln Brockhoff): nur in die Bemerkung.
 - Deutsche Vornamen (Joan Henrich, Willem) unverändert lassen.
+
+## Festlegungen aus den Bildern 13–18
+- Letzter Eintrag Settegasts 20.6.1758, erster Eintrag E. H. Tremblaus 12.8.1759. 1760 fehlt ohne Vermerk.
+- Leer gelassene Zeugennamen: Feld leer, Hinweis in der Bemerkung, nicht unter Unsicher.
+- „coram me Parocho sponsi/sponsae“ ohne Ortsnamen: Herkunftsfeld leer, Wortlaut in die Bemerkung.
+- Ungefähres Datum („circiter 20. 8br.“): Tag in Datum_ISO, Unsicher = Datum_ISO.
+- Nachträge mit Verweiszeichen: Buchreihenfolge, gegenseitige Verweise [[ID]] in den Bemerkungen. Aus der Zeitfolge erschlossene Zuordnungen als solche benennen.
+- Am Zeilenende getrennte Namen zusammenschreiben (Heinc=Holt → Heincholt).
+- Übertritt, Legitimierung, Eid über den ledigen Stand, Vertretung des Pastors: in die Bemerkung.
