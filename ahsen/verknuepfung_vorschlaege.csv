@@ -88,12 +88,6 @@
 ;Heirat->Taufe;AHS_KB007-059-03:B;AHS_KB003-030-07;82;"Joannes Henricus Bernardus (1800-06-26); Alter passt (30.6 J. vs. 30.0 J.); Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB007-059-03:B;AHS_KB003-036-04;75;"Joannes Henricus (1802-10-06); Alter ~28.3 J. vs. 30.0 J.; Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB007-059-03:B;AHS_KB003-028-06;67;"Henricus Wilhelmus (1799-03-18); Alter ~31.9 J. vs. 30.0 J.; Vater passt, Mutter passt"
-;Heirat->Taufe;AHS_KB007-062-01:B;AHS_KB003-023-08;70;"Joes Wilhelmus (1796-05-30); Alter bei Heirat 36.4 J.; Vater passt, Mutter passt"
-;Heirat->Taufe;AHS_KB007-062-01:B;AHS_KB003-043-01;62;"Bernardus Wilhelmus (1805-12-28); Alter bei Heirat 26.8 J.; Vater passt, Mutter passt"
-;Heirat->Taufe;AHS_KB007-062-01:B;AHS_KB003-067-02;62;"Henricus Wilhelmus (1814-04-15); Alter bei Heirat 18.5 J.; Vater passt, Mutter passt"
-;Heirat->Taufe;AHS_KB007-062-03:B;AHS_KB003-021-05;70;"Joannes Wilhelmus (1794-08-31); Alter bei Heirat 38.5 J.; Vater passt, Mutter passt"
-;Heirat->Taufe;AHS_KB007-062-03:B;AHS_KB003-026-06;62;"Joes Henricus Wilhelmus (1798-04-10); Alter bei Heirat 34.9 J.; Vater passt, Mutter passt"
-;Heirat->Taufe;AHS_KB007-062-03:B;AHS_KB003-045-07;62;"Joannes Henricus Wilhelmus (1807-02-19); Alter bei Heirat 26.0 J.; Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB010-004-01:B;AHS_KB003-044-03;70;"Joannes Christophorus (1806-08-10); Alter passt (27.4 J. vs. 28.0 J.); Vater passt, Mutter ähnlich geschrieben (Schultenberg)"
 ;Heirat->Taufe;AHS_KB010-005-06:B;AHS_KB001-106-01;62;"Joes Gerhardus Theodorus (1778-11-14); Alter passt (57.0 J. vs. 57.0 J.); Vater passt"
 ;Heirat->Taufe;AHS_KB010-007-02:B;AHS_KB003-048-05;70;"Joannes Josephus (1807-12-30); Alter passt (29.3 J. vs. 30.0 J.); Vater passt, Mutter ähnlich geschrieben (Altenbrink)"
@@ -227,38 +221,24 @@
 ;Taufe->Heirat;AHS_KB003-055-09;AHS_KB006-014-02;75;Brautpaar Joes Theodorus Redeman ⚭ Anna Maria Gödde 1793-10-08 (Vornamen weichen ab, in der Taufe Joannes Theodorus / Anna Elisabetha)
 ;Taufe->Heirat;AHS_KB003-068-05;AHS_KB006-014-02;75;Brautpaar Joes Theodorus Redeman ⚭ Anna Maria Gödde 1793-10-08 (Vornamen weichen ab, in der Taufe Joannes Theodorus / Maria Elisabetha)
 ;Taufe->Heirat;AHS_KB003-103-03;AHS_KB007-053-01;70;Brautpaar Henricus Schlarenwirth ⚭ Anna Sibilla Hülsmann 1826-11-21 (Taufe 389 T. vor Heirat)
-;Taufe->Heirat;AHS_KB009-003-09;AHS_KB007-062-03;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB009-003-09;AHS_KB010-003-01;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-004-11;AHS_KB010-003-06;90;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-004-11;AHS_KB007-052-03;90;Brautpaar Henricus Schlüter ⚭ Gertrudis Hölter 1826-11-21 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB009-007-04;AHS_KB007-062-03;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB009-007-04;AHS_KB010-003-01;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-010-06;AHS_KB010-003-06;90;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-010-06;AHS_KB007-052-03;90;Brautpaar Henricus Schlüter ⚭ Gertrudis Hölter 1826-11-21 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB009-013-11;AHS_KB007-062-03;90;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB009-013-11;AHS_KB010-003-01;90;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-015-11;AHS_KB010-003-06;90;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-015-11;AHS_KB007-052-03;90;Brautpaar Henricus Schlüter ⚭ Gertrudis Hölter 1826-11-21 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-016-07;AHS_KB010-009-08;70;Brautpaar Johann Henrich Kalfhaus ⚭ Maria Catharina Streil 1838-06-12 (Taufe 30 T. vor Heirat)
-;Taufe->Heirat;AHS_KB009-018-09;AHS_KB007-062-03;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB009-018-09;AHS_KB010-003-01;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-022-06;AHS_KB010-003-06;90;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-022-06;AHS_KB007-052-03;90;Brautpaar Henricus Schlüter ⚭ Gertrudis Hölter 1826-11-21 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB009-027-02;AHS_KB007-062-03;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB009-027-02;AHS_KB010-003-01;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-037-06;AHS_KB010-007-03;70;Brautpaar Johann Franz Joseph Berenbrock genannt Möllenberg ⚭ Anna Maria Elizabet Lammert 1837-05-09
 ;Taufe->Heirat;AHS_KB009-038-05;AHS_KB010-009-07;70;Brautpaar Johann Franz Henrich Prenger ⚭ Anna Maria Elizabeth König 1838-06-09
 ;Taufe->Heirat;AHS_KB009-040-05;AHS_KB010-019-04;90;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-040-05;AHS_KB010-017-05;80;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-042-05;AHS_KB010-019-04;90;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-042-05;AHS_KB010-017-05;80;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB009-046-07;AHS_KB007-062-03;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB009-046-07;AHS_KB010-003-01;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-051-04;AHS_KB010-016-03;70;Brautpaar Johann Theodor Franz Bilke ⚭ Anna Maria Elizabet Prenger 1841-11-09
 ;Taufe->Heirat;AHS_KB009-052-01;AHS_KB010-017-05;90;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-052-01;AHS_KB010-019-04;80;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB012-007-10;AHS_KB007-062-03;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB012-007-10;AHS_KB010-003-01;75;Brautpaar Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB012-012-09;AHS_KB010-007-03;70;Brautpaar Johann Franz Joseph Berenbrock genannt Möllenberg ⚭ Anna Maria Elizabet Lammert 1837-05-09
 ;Taufe->Heirat;AHS_KB012-013-06;AHS_KB010-019-04;85;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB012-013-06;AHS_KB010-017-05;80;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)

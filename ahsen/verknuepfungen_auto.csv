@@ -73,10 +73,11 @@
 ;Heirat->Taufe;AHS_KB007-061-01:B;AHS_KB003-043-02;"Theodorus Wilhelmus (1806-01-04); Alter passt (26.4 J. vs. 26.0 J.); Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB007-061-01:F;AHS_KB003-029-03;"Anna Maria Angela (1799-08-20); Alter passt (32.7 J. vs. 32.0 J.); Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB007-061-02:B;AHS_KB003-037-08;"Joannes Wilhelmus (1803-08-19); Alter passt (28.8 J. vs. 29.0 J.); Vater passt, Mutter passt"
-;Heirat->Taufe;AHS_KB007-062-01:F;AHS_KB003-052-01;"Anna Maria Sybilla (1808-12-14); Alter bei Heirat 23.9 J.; Vater passt, Mutter passt"
-;Heirat->Taufe;AHS_KB007-062-02:B;AHS_KB003-042-12;"Theodorus (1805-12-24); Alter bei Heirat 26.9 J.; Vater passt, Mutter passt"
-;Heirat->Taufe;AHS_KB007-062-02:F;AHS_KB003-036-05;"Maria Anna (1802-10-15); Alter bei Heirat 30.0 J.; Vater passt, Mutter passt"
-;Heirat->Taufe;AHS_KB010-003-01:B;AHS_KB003-026-06;"Joes Henricus Wilhelmus (1798-04-10); Alter passt (34.9 J. vs. 34.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB007-062-01:B;AHS_KB003-023-08;"Joes Wilhelmus (1796-05-30); Alter passt (36.4 J. vs. 36.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB007-062-01:F;AHS_KB003-052-01;"Anna Maria Sybilla (1808-12-14); Alter passt (23.9 J. vs. 24.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB007-062-02:B;AHS_KB003-042-12;"Theodorus (1805-12-24); Alter passt (26.9 J. vs. 27.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB007-062-02:F;AHS_KB003-036-05;"Maria Anna (1802-10-15); Alter passt (30.0 J. vs. 29.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB007-062-03:B;AHS_KB003-026-06;"Joes Henricus Wilhelmus (1798-04-10); Alter passt (34.9 J. vs. 34.0 J.); Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB010-003-02:F;AHS_KB003-039-02;"Anna Maria Sybilla (1804-07-07); Alter ~28.9 J. vs. 27.0 J.; Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB010-003-04:F;AHS_KB003-054-07;"Anna Maria Bernardina (1810-05-05); Alter passt (23.3 J. vs. 23.0 J.); Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB010-003-05:B;AHS_KB003-050-10;"Theodorus Wilhelmus (1808-04-15); Alter passt (25.6 J. vs. 26.0 J.); Vater passt, Mutter passt"
@@ -197,7 +198,6 @@
 ;Heirat->Taufe;AHS_KB010-035-03:B;AHS_KB003-073-02;"Joannes Hermannus (1816-03-08); Alter passt (35.9 J. vs. 36.0 J.); Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB010-036-01:F;AHS_KB003-059-02;"Anna Maria Catharina (1811-10-21); Alter passt (40.5 J. vs. 40.0 J.); Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB010-036-02:F;AHS_KB003-079-07;"Maria Anna (1818-11-03); Geburtsdatum stimmt (0 T.); Vater passt, Mutter passt"
-;Heirat->Taufe;AHS_KB013-003-02:F;AHS_KB003-059-02;"Anna Maria Catharina (1811-10-21); Alter passt (40.5 J. vs. 40.0 J.); Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB013-005-03:B;AHS_KB003-101-04;"Henricus (1825-05-23); Alter passt (28.2 J. vs. 28.0 J.); Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB013-005-04:B;AHS_KB004-118-02;"Joes Theodor (1832-06-07); Alter passt (21.1 J. vs. 21.0 J.); Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB013-006-03:B;AHS_KB004-112-01;"Hermannus (1830-11-21); Alter passt (22.9 J. vs. 23.0 J.); Vater passt, Mutter passt"
@@ -1177,6 +1177,7 @@
 ;Taufe->Heirat;AHS_KB009-003-03;AHS_KB007-061-01;Elternpaar = Brautpaar (Theodorus Wilhelmus Dreckmann ⚭ Maria Angela Schnider 1832-05-15), 0.9 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-003-06;AHS_KB007-046-02;Elternpaar = Brautpaar (Joannes Henricus Cruse ⚭ Wilhelmina Thier 1821-11-06), 11.5 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-003-07;AHS_KB007-061-02;Elternpaar = Brautpaar (Wilhelmus Paschen ⚭ Anna Maria König 1832-06-19), 1.1 J. nach Heirat
+;Taufe->Heirat;AHS_KB009-003-09;AHS_KB007-062-03;Elternpaar = Brautpaar (Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18), 0.5 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-004-03;AHS_KB007-062-01;Elternpaar = Brautpaar (Wilhelmus Begiebing ⚭ Anna Maria Sibilla Mengelkamp 1832-10-23), 0.9 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-004-05;AHS_KB007-055-02;Elternpaar = Brautpaar (Jodocus Hermannus Schulz ⚭ Gertrudis Schmising 1828-01-29), 5.7 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-004-08;AHS_KB007-047-01;Elternpaar = Brautpaar (Josephus Uphof ⚭ Agnes Sontag 1822-01-29), 11.8 J. nach Heirat
@@ -1190,6 +1191,7 @@
 ;Taufe->Heirat;AHS_KB009-006-11;AHS_KB007-061-01;Elternpaar = Brautpaar (Theodorus Wilhelmus Dreckmann ⚭ Maria Angela Schnider 1832-05-15), 2.0 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-007-01;AHS_KB007-044-01;Elternpaar = Brautpaar (Bernardus Siebel vulgo Hoelöchter ⚭ Gertrudis Welphof 1819-11-16), 14.7 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-007-02;AHS_KB010-003-02;Elternpaar = Brautpaar (Hermann Schaemann ⚭ Sibilla Imenkamp? Wittwe Giese 1833-05-14), 1.3 J. nach Heirat
+;Taufe->Heirat;AHS_KB009-007-04;AHS_KB007-062-03;Elternpaar = Brautpaar (Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18), 1.6 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-008-02;AHS_KB007-048-03;Elternpaar = Brautpaar (Henricus Geismann ⚭ Gertrudis Neuhaus 1823-05-25), 11.6 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-008-03;AHS_KB007-047-01;Elternpaar = Brautpaar (Josephus Uphof ⚭ Agnes Sontag 1822-01-29), 13.0 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-008-06;AHS_KB007-056-01;Elternpaar = Brautpaar (Petrus Wiegmann ⚭ Maria Catharina Finke 1828-08-12), 6.6 J. nach Heirat
@@ -1215,6 +1217,7 @@
 ;Taufe->Heirat;AHS_KB009-013-03;AHS_KB007-046-03;Elternpaar = Brautpaar (Wilhelmus Schäfer ⚭ Anna Maria Fischer 1821-11-27), 15.5 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-013-06;AHS_KB010-005-02;Elternpaar = Brautpaar (Christopher Düllmann ⚭ Maria Angela Kamps 1835-01-27), 2.4 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-013-07;AHS_KB010-003-06;Elternpaar = Brautpaar (Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09), 3.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB009-013-11;AHS_KB007-062-03;Elternpaar = Brautpaar (Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18), 4.6 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-014-03;AHS_KB007-062-02;Elternpaar = Brautpaar (Theodor Böcker ⚭ Maria Anna Bellendorff 1832-10-30), 5.0 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-014-05;AHS_KB010-007-03;Elternpaar = Brautpaar (Johann Franz Joseph Berenbrock genannt Möllenberg ⚭ Anna Maria Elizabet Lammert 1837-05-09), 0.5 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-014-07;AHS_KB007-061-02;Elternpaar = Brautpaar (Wilhelmus Paschen ⚭ Anna Maria König 1832-06-19), 5.5 J. nach Heirat
@@ -1234,6 +1237,7 @@
 ;Taufe->Heirat;AHS_KB009-018-06;AHS_KB010-009-03;Elternpaar = Brautpaar (Johann Henrich Stucke ⚭ Maria Bernardina Wember 1838-02-20), 1.1 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-018-07;AHS_KB010-009-04;Elternpaar = Brautpaar (Johann Wilhelm Wilhelmer ⚭ Anna Maria Elizabet Hölscher 1838-05-04), 0.9 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-018-08;AHS_KB010-005-04;Elternpaar = Brautpaar (Wilhelm Drüing ⚭ Agnes Möllmann 1835-07-14), 3.7 J. nach Heirat
+;Taufe->Heirat;AHS_KB009-018-09;AHS_KB007-062-03;Elternpaar = Brautpaar (Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18), 6.1 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-019-01;AHS_KB007-062-02;Elternpaar = Brautpaar (Theodor Böcker ⚭ Maria Anna Bellendorff 1832-10-30), 6.4 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-019-04;AHS_KB010-009-05;Elternpaar = Brautpaar (Joseph Anton Finke ⚭ Angela Goos 1838-05-19), 1.0 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-019-05;AHS_KB007-060-02;Elternpaar = Brautpaar (Joannes Henricus Schmitz ⚭ Maria Catharina Mengelkamp 1831-10-11), 7.6 J. nach Heirat
@@ -1271,6 +1275,7 @@
 ;Taufe->Heirat;AHS_KB009-026-09;AHS_KB010-014-02;Elternpaar = Brautpaar (Fridrich Henrich Pieper ⚭ Maria Elizabet Nierhoff geb. Merten 1840-11-24), 0.7 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-026-10;AHS_KB010-013-03;Elternpaar = Brautpaar (Hermann Peter Wiegmann ⚭ Maria Christina Wehlmann genannt Freitag 1840-05-23), 1.3 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-027-01;AHS_KB010-008-03;Elternpaar = Brautpaar (Gerhard Henrich Mengelkamp ⚭ Anna Maria Bellendorf 1837-11-28), 3.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB009-027-02;AHS_KB007-062-03;Elternpaar = Brautpaar (Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18), 8.6 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-027-03;AHS_KB010-012-05;Elternpaar = Brautpaar (Johann Bernhard Schlüter ⚭ Catharina Elizabet Fennemann 1839-11-20), 1.9 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-027-04;AHS_KB010-006-04;Elternpaar = Brautpaar (Johann Henrich Wilhelm Möllmann ⚭ Anna Maria Agnes Pille 1836-09-27), 5.0 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-027-09;AHS_KB010-005-02;Elternpaar = Brautpaar (Christopher Düllmann ⚭ Maria Angela Kamps 1835-01-27), 6.8 J. nach Heirat
@@ -1316,6 +1321,7 @@
 ;Taufe->Heirat;AHS_KB009-046-04;AHS_KB010-009-05;Elternpaar = Brautpaar (Joseph Anton Finke ⚭ Angela Goos 1838-05-19), 6.3 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-046-05;AHS_KB010-015-01;Elternpaar = Brautpaar (Johann Christoph Isbroick ⚭ Angela Elizabet Oberhag 1841-05-04), 3.4 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-046-06;AHS_KB010-020-02;Elternpaar = Brautpaar (Johan Henrich Mengelkamp ⚭ Anna Maria Francisca Hölscher 1843-11-21), 0.8 J. nach Heirat
+;Taufe->Heirat;AHS_KB009-046-07;AHS_KB007-062-03;Elternpaar = Brautpaar (Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18), 11.6 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-047-02;AHS_KB010-013-02;Elternpaar = Brautpaar (Hermann Anton Feldhaus ⚭ Maria Agnes Ritter 1840-05-23), 4.4 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-047-04;AHS_KB007-062-02;Elternpaar = Brautpaar (Theodor Böcker ⚭ Maria Anna Bellendorff 1832-10-30), 12.0 J. nach Heirat
 ;Taufe->Heirat;AHS_KB009-048-02;AHS_KB010-005-04;Elternpaar = Brautpaar (Wilhelm Drüing ⚭ Agnes Möllmann 1835-07-14), 9.4 J. nach Heirat
@@ -1358,6 +1364,7 @@
 ;Taufe->Heirat;AHS_KB012-007-01;AHS_KB010-015-05;Elternpaar = Brautpaar (Hermann Feldhaus ⚭ Maria Agnes Prenger 1841-08-31), 5.4 J. nach Heirat
 ;Taufe->Heirat;AHS_KB012-007-05;AHS_KB010-026-04;Elternpaar = Brautpaar (Henrich Geisman ⚭ Wilhelmina Peters 1846-06-23), 0.8 J. nach Heirat
 ;Taufe->Heirat;AHS_KB012-007-06;AHS_KB010-019-03;Elternpaar = Brautpaar (Johan Henrich Hillebrand ⚭ Angela Elisabeth Baumeister 1843-08-29), 3.6 J. nach Heirat
+;Taufe->Heirat;AHS_KB012-007-10;AHS_KB007-062-03;Elternpaar = Brautpaar (Wilhelm Neuhaus ⚭ Anna Maria Mechtildis Paul 1833-02-18), 14.4 J. nach Heirat
 ;Taufe->Heirat;AHS_KB012-007-11;AHS_KB010-019-04;Elternpaar = Brautpaar (Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29), 3.9 J. nach Heirat
 ;Taufe->Heirat;AHS_KB012-008-01;AHS_KB010-015-01;Elternpaar = Brautpaar (Johann Christoph Isbroick ⚭ Angela Elizabet Oberhag 1841-05-04), 6.2 J. nach Heirat
 ;Taufe->Heirat;AHS_KB012-008-02;AHS_KB010-009-01;Elternpaar = Brautpaar (Johann Hermann Wiegmann ⚭ Josephina Knaup 1838-01-27), 9.5 J. nach Heirat

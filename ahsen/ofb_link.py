@@ -195,12 +195,12 @@ def parse_alter_geb_aus_heirat(bemerkung, heirat_datum, rolle, herkunft=""):
                 genau = bool(re.search(r"\bM\b|Mon", txt))
                 return None, a, genau
 
-    # 3. Lateinisch bei Herkunft/Stand (KB007 ab 1815): '24 annis natus', '22 annorum', 'nata 15.08.1792'
+    # 3. Bei Herkunft/Stand (KB007 ab 1815): '24 annis natus', 'alt 34 Jahre', '22 annorum', 'nata 15.08.1792'
     if m := re.search(r"\bnat(?:us|a)\b.*?\b(\d{2})\.(\d{2})\.(\d{4})", herkunft or ""):
         g = parse_iso(f"{m.group(3)}-{m.group(2)}-{m.group(1)}")
         if g:
             return g, (heirat_datum - g).days / 365.25 if heirat_datum else None, True
-    if m := re.search(r"\b(\d{2})\s+(?:circiter\s+)?ann(?:is|os|orum)\b", herkunft or ""):
+    if m := re.search(r"\b(\d{2})\s+(?:(?:circiter\s+)?ann(?:is|os|orum)|Jahre)\b", herkunft or ""):
         return None, float(m.group(1)), False
     return None, None, False
 
