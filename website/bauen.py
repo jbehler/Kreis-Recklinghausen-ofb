@@ -160,6 +160,15 @@ def rufname(vn):
 
 
 # ---------------------------------------------------------------- Daten laden
+def doppelte_heiraten_ahsen():
+    """IDs der Ahsener Heiraten, die schon aus einem anderen Buch gezählt werden. Bis zur Entscheidung über den
+    Haupteintrag zählt bei KB006/KB007 der Eintrag in KB007, bei KB002_1/KB006 der in KB006."""
+    pfad = AHS / "heiraten_dubletten_vorschlaege.csv"
+    if not pfad.exists():
+        return set()
+    return {z["Haupteintrag"] if z["ID"].startswith("AHS_KB007-") else z["ID"] for z in lies(pfad)}
+
+
 def ereignisse():
     """Liefert je Ort Listen von Ereignissen: (art, datum, Quellzeile)."""
     erg = defaultdict(list)
@@ -190,11 +199,13 @@ def ereignisse():
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Taufen", z["Datum_ISO"], z))
+    doppelt = doppelte_heiraten_ahsen()
     for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),):
         if pfad.exists():
             for z in lies(pfad):
-                erg[ort].append(("Heiraten", z["Datum_ISO"], z))
-    # Derselbe Sterbefall in zwei Ahsener Büchern zählt nur einmal (Haupteintrag in KB008)
+                if z["ID"] not in doppelt:
+                    erg[ort].append(("Heiraten", z["Datum_ISO"], z))
+    # Derselbe Sterbefall in zwei Ahsener Büchern zählt nur einmal (Haupteinträge in KB008 und KB011)
     dublette = {z["ID"] for z in lies(AHS / "sterbefaelle_ahsen_dubletten.csv")}
     for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
                       ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
@@ -683,9 +694,10 @@ def ds_heiratsalter(ziel):
         ahs_taufen = {t["ID"]: t for t in lies(AHS / "taufen_ahsen.csv")} if (AHS / "taufen_ahsen.csv").exists() else {}
         ahs_fam = {f["Heirat_ID"]: f for f in lies(AHS / "ofb_familien.csv")} if (AHS / "ofb_familien.csv").exists() else {}
         gesehene_taufen = set()
+        doppelt = doppelte_heiraten_ahsen()
         for h in sorted(lies(AHS / "heiraten_ahsen.csv"), key=lambda x: (x["Datum_ISO"], x["ID"])):
             d = datum(h["Datum_ISO"])
-            if not d:
+            if not d or h["ID"] in doppelt:
                 continue
             fam = ahs_fam.get(h["ID"], {})
             bem = h.get("Bemerkung", "")
