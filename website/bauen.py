@@ -1074,6 +1074,7 @@ def personenbelege(ziel, lebensdaten, wikitree):
     # Der GEDCOM-Export trennt die eigene auswärtige Taufe von Erwähnungen
     # als Elternteil. Offene Zuordnungsvorschläge bleiben unberücksichtigt.
     eigene_taufen = defaultdict(list)
+    ged_namen = defaultdict(list)
     taufe = False
     texte = defaultdict(list)
     pid = None
@@ -1084,6 +1085,8 @@ def personenbelege(ziel, lebensdaten, wikitree):
             taufe = False
         if pid and zeile.startswith("1 "):
             taufe = zeile == "1 CHR"
+        if pid and zeile.startswith("1 NAME "):
+            ged_namen[pid].append(zeile[7:].replace("/", "").strip())
         if pid and taufe and zeile.startswith("3 NOTE "):
             treffer = re.search(r"\(ID ([^()]+)\)$", zeile)
             if treffer and treffer[1] in quellen:
@@ -1177,6 +1180,8 @@ def personenbelege(ziel, lebensdaten, wikitree):
                                        auswaertig=p["Auswaertig"] == "J", familie=angehoerige(p),
                                        eigene=eigene, weitere=weitere, texte=texte[pid],
                                        quellen={i: quellen[i] for i in ids})
+        if len(ged_namen[pid]) > 1:
+            pakete[pid[:-2]][pid]["weitereNamen"] = ged_namen[pid][1:]
         if pid in zeitungen:
             pakete[pid[:-2]][pid]["zeitungen"] = zeitungen[pid]
         if pid in akten:

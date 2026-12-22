@@ -32,6 +32,9 @@ def inhalt(r):
     a = r["_art"]
     if a == "A":
         if r["Art"] == "Taufe":
+            if not namen(r["Vater_VN"], r["Vater_NN"]):
+                return (f"Taufe {namen(r['VN'], r['NN'])}, {dat(r['Datum_ISO'])}, "
+                        f"Mutter {namen(r['Mutter_VN'], r['Mutter_NN'])}")
             return (f"Taufe {namen(r['VN'], r['NN'])}, {dat(r['Datum_ISO'])}, "
                     f"Eltern {namen(r['Vater_VN'], r['Vater_NN'])} und {namen(r['Mutter_VN'], r['Mutter_NN'])}")
         return f"{r['Art']} {namen(r['VN'], r['NN'])} und {namen(r['Partner_VN'], r['Partner_NN'])}, {dat(r['Datum_ISO'])}"

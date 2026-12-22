@@ -92,6 +92,10 @@
     const daten = lebensdaten([geburt, taufe, tod]);
     document.title = person.name + ' · Ortsfamilienbuch Horneburg';
     feld('name').textContent = person.name;
+    if (person.weitereNamen?.length) {
+      feld('weitere-namen').textContent = 'Auch bekannt als ' + person.weitereNamen.join(', ');
+      feld('weitere-namen').hidden = false;
+    }
     feld('kennung').textContent = id + (person.auswaertig ? ' · Auswärtiger Eintrag' : '');
     feld('kennung').hidden = false;
     feld('lebensdaten').textContent = daten;
