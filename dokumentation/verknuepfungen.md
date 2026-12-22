@@ -6,6 +6,7 @@
 3. Vorschläge ansehen: `python3 vorschlag.py next`; Entscheidungen speichern mit `entscheidung_add.py` (immer mit Begründung)
    Typ `Heirat=Heirat` (Quelle/Ziel `<Heirat-ID>:B` bzw. `:F`) führt dieselbe Person in zwei Heiratseinträgen zusammen, z. B. Witwer ohne Horneburger Taufe.
    Typ `Person=Person` (Quelle/Ziel als Erwähnung `T:<Taufe>:K/V/M`, `H:<Heirat>:B/F`, `S:<Tod>:D`) führt zwei beliebige Erwähnungen zusammen, z. B. Vater einer Taufe = Täufling, wenn die Heirat fehlt.
+   Typ `Namenswahl` wählt zwei Familiennamen derselben bereits verknüpften Person. Die Quellenerwähnung liefert den Hauptnamen, die Zielerwähnung den weiteren Namen. Beide Namen erscheinen im GEDCOM und auf der Personenseite. Bei Maria Catharina Behlert (I06216) belegen die Halterner Taufe [[HAL_KB008-173-73]] und die standesamtliche Heirat [[STA_H_1890-027]] den Geburtsnamen. Die kirchliche Trauung [[HOR_KB008_1-011-03]] belegt Auverkamp.
 4. `python3 begruendung.py` → `wikitree_begruendungen.txt`
 5. `python3 mutter_kind_tod.py` → `mutter_kind_tod_pruefung.csv` neu (Entscheidungen bleiben erhalten); die Website rechnet die Kategorie bei jedem Bau selbst neu.
 Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Prüfung).

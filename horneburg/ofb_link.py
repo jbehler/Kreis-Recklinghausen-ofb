@@ -1407,10 +1407,18 @@ def haeufigster_familienname(d):
     anzahl = Counter(namen)
     return max(anzahl, key=lambda n: (anzahl[n], n in ausdruecklich, len(n)), default="")
 
+# Beide Namensformen müssen durch Erwähnungen derselben Person belegt sein.
+for typ, quelle, ziel in sorted(ERZWUNGEN):
+    if typ == "Namenswahl":
+        d = personen[pid[quelle]]
+        namen = (info[quelle]["nn"], info[ziel]["nn"])
+        if pid[quelle] != pid[ziel] or not all(namen) or d.setdefault("namenswahl", namen) != namen:
+            raise ValueError(f"Widersprüchliche Namenswahl bei {quelle} und {ziel}")
+
 def bester_name(d):
     # Taufname bevorzugen, sonst längster
     vn = d["taufe"][0]["Kind_Vorname"] if d["taufe"] else max(d["vn"], key=len)
-    nn = haeufigster_familienname(d)
+    nn = d["namenswahl"][0] if "namenswahl" in d else haeufigster_familienname(d)
     return sauber(vn), sauber(GEN.sub("", nn)) or sauber(nn), nn
 konflikte = []
 for p, d in personen.items():
@@ -1509,6 +1517,8 @@ for p, d in sorted(personen.items()):
     vn, nn, nn_voll = bester_name(d)
     G += [f"0 @{p}@ INDI", f"1 NAME {vn} /{nn}/"]
     if nn_voll and nn_voll != nn: G.append(f"2 NICK {nn_voll}")
+    if "namenswahl" in d:
+        G.append(f"1 NAME {vn} /{d['namenswahl'][1]}/")
     if len(d["g"]) == 1: G.append("1 SEX " + ("M" if "m" in d["g"] else "F"))
     for t in d["taufe"]:
         G += ["1 CHR", f"2 DATE {gd(t['Datum_ISO'])}", "2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland"]
