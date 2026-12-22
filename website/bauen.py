@@ -1014,7 +1014,7 @@ def familiennetz_ahsen(ziel, namen):
     gruende = {(z["Quelle"], z["Ziel"]): z["Grund"] for z in lies(AHS / "verknuepfungen_auto.csv")}
     for z in lies(AHS / "verknuepfungen_manuell.csv"):
         if z["Entscheidung"] == "J":
-            gruende[z["Quelle"], z["Ziel"]] = "von Hand bestätigt" + (", " + z["Begruendung"] if z["Begruendung"] else "")
+            gruende[z["Quelle"], z["Ziel"]] = z["Grund"] + "; von Hand bestätigt"
     personen, familien = {}, []
 
     def person(pid, geschlecht):
