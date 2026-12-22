@@ -11,7 +11,7 @@ website/
     js/dash.js          lädt die Datensätze (Liste QUELLEN) und ruft die Zeichenfunktionen auf
     css/basis.css       Farben, Schriften, Hell/Dunkel
     lib/                d3 v7.9.2 (ISC-Lizenz)
-  bauen.py            erzeugt daraus website/_site/ mit daten/*.csv, familiennetz.json und bilder/wolke_*.png
+  bauen.py            erzeugt daraus website/_site/ mit daten/*.csv, familiennetz.json, familiennetz_ahsen.json und bilder/wolke_*.png
   quellen_stamm.csv   Bücherliste je Ort (Art, Zeitraum, Stand, Bemerkung, Link) – von Hand gepflegt
   namensgruppen.csv   Familiennamen, die zusätzlich zusammengefasst werden (z. B. Berse/Besse/Berz)
   vornamen_formen.csv lateinische/abgekürzte Vornamen -> eine Form (Henricus -> Heinrich)
@@ -37,6 +37,13 @@ Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen. Zeitungsbelege wer
 `horneburg/zeitung/website_zuordnungen.csv` über stabile eigene Eintrags-IDs zugeordnet.
 Mehrere Funde auf derselben Zeitungsseite erscheinen bei jeder Person als ein Link.
 Die Website übernimmt Titel, Datum und Seite aus dem Deutschen Zeitungsportal.
+
+**Familiennetz Ahsen** – `familiennetz_ahsen()` in `bauen.py` bildet Personen und Familien aus
+`ahsen/ofb_familien.csv` und nutzt für die Lage `netz_berechnen()` aus `horneburg/netzwerk.py`. Enthalten sind alle
+Heiraten mit den zugeordneten Kindern. Taufen ohne zugeordnete Heirat der Eltern und Sterbefälle fehlen noch.
+Personen-ID ist die Taufe (`AHS_KB009-031-03`), ohne bekannte Taufe die Heirat mit Rolle (`AHS_KB013-032-05:B`
+Bräutigam, `:F` Braut), Familien-ID ist die Heirat. Die Personenpakete liegen je Buchseite unter `daten/personen/`.
+Welche Orte ein Netz haben, steht in `window.ofbNetze` in `index.html`. Beim Ortswechsel wird das Netz neu aufgebaut.
 
 **Personenseite** – Die Personenkarten in Familiennetz, Stammbäumen und Beziehungsdiagrammen
 verlinken auf `person.html?id=…`. Die Seite nutzt dieselben Personenpakete wie die Quellenkarte.

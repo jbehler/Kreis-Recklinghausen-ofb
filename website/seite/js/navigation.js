@@ -31,7 +31,7 @@
     const bereich = pfad === 'netz' && history.state?.seite === 'uebersicht' ? 'uebersicht' : pfad;
     ort.value = window.ofbOrte.includes(ortsteil) ? ortsteil : 'Horneburg';
     window.ofbZeige();
-    const mitNetz = ort.value === 'Horneburg';
+    const mitNetz = window.ofbNetze.includes(ort.value);
     const seite = [...links].some(a => a.dataset.seite === bereich) && (bereich !== 'netz' || mitNetz)
       ? bereich : 'uebersicht';
     document.body.dataset.bereich = seite;
@@ -73,7 +73,7 @@
   }
   ort.addEventListener('change', () => {
     const seite = document.body.dataset.bereich;
-    const ziel = seite === 'netz' && ort.value !== 'Horneburg' ? 'uebersicht' : seite;
+    const ziel = seite === 'netz' && !window.ofbNetze.includes(ort.value) ? 'uebersicht' : seite;
     history.pushState(null, '', adresse(ziel));
     anzeigen();
     window.scrollTo(0, 0);

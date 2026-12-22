@@ -105,6 +105,7 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
   <nav id="themen" aria-label="Themen" hidden></nav>
 <script>
 window.ofbOrte = ['Horneburg', 'Datteln', 'Waltrop', 'Ahsen'];
+window.ofbNetze = ['Horneburg', 'Ahsen'];   // Orte mit Familiennetz
 window.ofbOrt = () => document.querySelector('#ofb')?.value || 'Horneburg';
 window.ofbF = (rows) => rows.filter((r) => (r.Ort || 'Horneburg') === window.ofbOrt());
 window.ofbZeige = () => {
@@ -211,7 +212,8 @@ window.ofbZeige = () => {
       <h2>Familiennetz</h2>
       <a class="netz-link" data-seite="netz">Netz öffnen ↗</a>
     </div>
-    <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg">—</div>
+    <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg Ahsen">—</div>
+    <p class="ofb-note" data-ort="Ahsen" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Taufen ohne passende Heirat und Sterbefälle fehlen noch. Die Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person. Wer mehrmals heiratete und dessen Taufe nicht gefunden ist, erscheint mehrfach.</p>
     <details class="hinweise"><summary>So liest du das Familiennetz</summary>
       <p>Kreise stehen für Personen, Rauten für Familien. Gestrichelte Verbindungen stammen aus anderen Pfarreien. Die Farben unterscheiden Teilgruppen. Ihre Namen zeigen die häufigsten Familiennamen und den Zeitraum.</p>
       <p>Tippe auf eine Person, um ihre Quellen zu lesen oder einen Stammbaum ihrer Vorfahren oder Nachfahren zu öffnen. Unter „Verbindung“ kannst du zwei oder drei Personen auswählen und für jedes Paar einen Stammbaum öffnen.</p>
@@ -305,14 +307,15 @@ body.netz-vollbild-offen { overflow: hidden; }
 </style>
 <script>
 (() => {
-  // Familiennetz Horneburg. Daten: daten/familiennetz.json (horneburg/netzwerk.py, Gruppen- und Kurznamen von website/bauen.py).
+  // Familiennetz Horneburg und Ahsen. Daten: daten/familiennetz.json bzw. familiennetz_ahsen.json
+  // (horneburg/netzwerk.py, Gruppen- und Kurznamen von website/bauen.py). Beim Ortswechsel wird das Netz neu aufgebaut.
   // knoten[i] = [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe (größere Gruppen), verbundene Familien,
   //   auswärtig (1 = Person/Familie nur aus Kirchenbüchern anderer Pfarreien: verbindet Teilbäume, zählt aber nicht mit)]
   // kurz[i] = Kurzname (Familie: Familiennamen der Partner, Person: erster Vorname + Familienname) oder leer.
   // gruppen: art "g" = getrennte Gruppe (Komponente), art "t" = Teilgruppe, in = zugehörige Gruppe.
   // Ansichten: gesamt | gruppe (g<n> Gruppe, t<n> Teilgruppe darin hervorgehoben) | person (Umfeld).
   // Je weiter vergrößert, desto mehr Namen: Gruppen → Teilgruppen → Familien → Personen.
-  // Die Adresse merkt sich die Ansicht: #Horneburg/netz/haupt (= g1), …/netz/g12, …/netz/t3, …/netz/I00123.
+  // Die Adresse merkt sich die Ansicht: #Horneburg/netz/haupt (= g1), …/netz/g12, …/netz/t3, …/netz/I00123, #Ahsen/netz/AHS_KB009-031-03.
   const MARKUP = `
     <div class="netz-zahlen" data-n="zahlen"></div>
     <div class="n-ansicht" data-n="ansicht">
@@ -343,7 +346,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       <form class="n-ctrl" data-n="suche">
         <div class="n-suchfeld">
           <label for="ofb-netz-eingabe">Person oder Familie</label>
-          <input id="ofb-netz-eingabe" data-n="eingabe" list="ofb-netz-treffer" autocomplete="off" placeholder="Name oder GEDCOM-ID">
+          <input id="ofb-netz-eingabe" data-n="eingabe" list="ofb-netz-treffer" autocomplete="off" placeholder="Name oder Personen-ID">
           <button type="button" data-n="suche-leeren" aria-label="Suchfeld leeren" title="Suchfeld leeren">×</button>
           <datalist id="ofb-netz-treffer"></datalist>
         </div>
@@ -369,19 +372,19 @@ body.netz-vollbild-offen { overflow: hidden; }
       <form class="n-ctrl" data-n="verbindung-suche">
         <div class="n-suchfeld">
           <label for="ofb-netz-feld1">Erste Person</label>
-          <input id="ofb-netz-feld1" data-n="person1" list="ofb-netz-person1" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
+          <input id="ofb-netz-feld1" data-n="person1" list="ofb-netz-person1" autocomplete="off" placeholder="Name oder Personen-ID" required>
           <button type="button" aria-label="Erste Person entfernen" title="Erste Person entfernen">×</button>
           <datalist id="ofb-netz-person1"></datalist>
         </div>
         <div class="n-suchfeld">
           <label for="ofb-netz-feld2">Zweite Person</label>
-          <input id="ofb-netz-feld2" data-n="person2" list="ofb-netz-person2" autocomplete="off" placeholder="Name oder GEDCOM-ID" required>
+          <input id="ofb-netz-feld2" data-n="person2" list="ofb-netz-person2" autocomplete="off" placeholder="Name oder Personen-ID" required>
           <button type="button" aria-label="Zweite Person entfernen" title="Zweite Person entfernen">×</button>
           <datalist id="ofb-netz-person2"></datalist>
         </div>
         <div class="n-suchfeld">
           <label for="ofb-netz-feld3">Dritte Person (optional)</label>
-          <input id="ofb-netz-feld3" data-n="person3" list="ofb-netz-person3" autocomplete="off" placeholder="Name oder GEDCOM-ID">
+          <input id="ofb-netz-feld3" data-n="person3" list="ofb-netz-person3" autocomplete="off" placeholder="Name oder Personen-ID">
           <button type="button" aria-label="Dritte Person entfernen" title="Dritte Person entfernen">×</button>
           <datalist id="ofb-netz-person3"></datalist>
         </div>
@@ -468,7 +471,7 @@ body.netz-vollbild-offen { overflow: hidden; }
   // Detailstufen: Pixel je Layout-Einheit (Punkte liegen im Mittel etwa 3,5 Einheiten auseinander)
   const AB_FAMILIEN = 4, AB_PERSONEN = 7, VOLLE_NAMEN = 14;
 
-  function starte(root, daten) {
+  function starte(root, daten, ort) {
     const {knoten, kanten, teile, ranking} = daten;
     const gruppen = daten.gruppen || [];
     const kurz = daten.kurz || [];
@@ -1015,7 +1018,6 @@ body.netz-vollbild-offen { overflow: hidden; }
       if (ziel) gehe(ziel, push);
     }
     function adresseSchreiben(push) {
-      const ort = decodeURIComponent(location.hash.slice(1)).split('/')[0] || 'Horneburg';
       const neu = '#' + ort + '/netz/' + ansichtText(zustand.ansicht);
       if (location.hash === neu) return;
       // Beim Zurückblättern bleibt das eingebettete Netz auf der Übersicht.
@@ -1140,7 +1142,8 @@ body.netz-vollbild-offen { overflow: hidden; }
     }
     const beiZurueck = () => {
       root.querySelector('dialog.baum[open]')?.close();
-      if (!location.hash.includes('/netz/') && !['', '#Horneburg', '#Horneburg/netz'].includes(location.hash)) return;
+      const [ziel, bereich] = decodeURIComponent(location.hash.slice(1)).split('/');
+      if ((ziel || 'Horneburg') !== ort || (bereich && bereich !== 'netz')) return;
       if (eigeneSchritte > 0) eigeneSchritte--;
       if (bereit) requestAnimationFrame(adresseAnzeigen);
     };
@@ -1183,7 +1186,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     }
     const findeUmfeld = personensuche(eingabe, alle, () => { feld('fehler').hidden = true; });
     const suchfehler = (anzahl) => anzahl
-      ? format(anzahl) + ' Treffer. Bitte einen Vorschlag oder die GEDCOM-ID auswählen.'
+      ? format(anzahl) + ' Treffer. Bitte einen Vorschlag oder die Personen-ID auswählen.'
       : 'Kein Treffer für diese Eingabe.';
     feld('suche').addEventListener('submit', (ev) => {
       ev.preventDefault();
@@ -1856,17 +1859,24 @@ body.netz-vollbild-offen { overflow: hidden; }
   }
 
   dash.draw('netz', {
-    mount: () => ({stop: null}),
+    mount: () => ({stop: null, ort: null}),
     update: (el, made) => {
-      if (window.ofbOrt() !== 'Horneburg') return;
-      const d = dash.data('familiennetz');
+      const ort = window.ofbOrt();
+      if (!window.ofbNetze.includes(ort)) return;
+      if (made.ort !== ort) {
+        if (made.stop) made.stop();
+        Object.assign(made, {stop: null, ort});
+        el.classList.add('dash-skeleton');
+        el.textContent = '—';
+      }
+      const d = dash.data(ort === 'Horneburg' ? 'familiennetz' : 'familiennetz_ahsen');
       if (d.status === 'loading') return;
       el.classList.remove('dash-skeleton');
       if (d.status !== 'ok' || !d.data || !Array.isArray(d.data.knoten)) {
         if (!made.stop) el.textContent = d.status === 'error' ? 'Die Netzdaten konnten nicht geladen werden.' : '—';
         return;
       }
-      if (!made.stop) made.stop = starte(el, d.data);
+      if (!made.stop) made.stop = starte(el, d.data, ort);
     },
     unmount: (el, made) => { if (made.stop) made.stop(); }
   });
