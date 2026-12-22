@@ -34,3 +34,12 @@ KB006 beginnt 1779 und ist noch nicht erfasst. KB002_1 wird voll erfasst, die Zu
 - Fortsetzung auf der rechten Seite desselben Bildes: nur Hinweis in der Bemerkung, keine `!`-Zeile.
 - Weibliche Vornamen ebenfalls in den Nominativ (Gertrude → Gertrudis, Agnete → Agnes). Herkunft im gebeugten Fall belassen (Asensem, Asensi).
 - Fehlt der Monat oder ist er unlesbar, in Datum_ISO nur das Jahr.
+
+## Festlegungen aus den Bildern 7–12
+- Schroeders letzter Eintrag ist der 18.1.1752. Danach schreibt Pastor J. C. Settegast (ab Bild 7, sein S gleicht oft einem L).
+- Jahreszahl oben auf der Seite: `!`-Zeile „Jahresüberschrift“ nur beim ersten Vorkommen eines Jahres. Sonst „Jahr aus der Seitenüberschrift“ in der Bemerkung.
+- Gemeinsame Herkunft („parochiani Ahsenses“) bei beiden Brautleuten eintragen, Hinweis in der Bemerkung. Ist der Bezug auf beide nicht sicher, Unsicher setzen.
+- Braut zuerst genannt: Felder trotzdem nach Bräutigam und Braut, Hinweis in der Bemerkung.
+- Abgebrochener, gestrichener Eintrag: `!`-Zeile „Gestrichener Eintrag“ mit Verweis auf die gültige Fassung, nicht als Heirat zählen.
+- Weiterer Name eines Bräutigams aus dem Aufgebot (Brockman, in Datteln Brockhoff): nur in die Bemerkung.
+- Deutsche Vornamen (Joan Henrich, Willem) unverändert lassen.
