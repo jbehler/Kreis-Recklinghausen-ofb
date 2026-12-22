@@ -126,6 +126,12 @@ Navigation übergibt Ort und geöffneten Bereich, die Schaltfläche über „Eng
 Google Apps Script, Code und Einrichtung stehen in `website/feedback/`. Es gibt bewusst kein Mail- oder Namensfeld
 (Vorgabe Jörg 12/2026: keine personenbezogenen Daten sammeln). Neue Abschnitte der Website auch dort im Dropdown ergänzen.
 
+**Impressum und Datenschutz** – `impressum.html`, von allen Seiten verlinkt. Anschrift und Mail stehen absichtlich nicht im
+Repository. `bauen.py` setzt sie aus den Repository-Secrets `IMPRESSUM_ANSCHRIFT` (mehrzeilig: Name, Straße, Ort) und
+`IMPRESSUM_MAIL` ein (Settings → Secrets and variables → Actions). Fehlt eins, bricht der Bau in GitHub Actions ab und die
+bisherige Seite bleibt online. Lokal steht dort ein Platzhalter. Neue Dienste oder Speicherungen auch in der
+Datenschutzerklärung ergänzen. Anschrift und Mail nie in Dateien, Commits oder Pull Requests schreiben.
+
 ## Lokal ansehen
 ```
 pip install numpy wordcloud        # einmalig; ohne wordcloud fehlen nur die Wortwolken

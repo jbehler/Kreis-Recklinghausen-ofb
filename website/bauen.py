@@ -14,7 +14,9 @@ Schreibvarianten zusammengefasst (Funktion namensschluessel + website/namensgrup
 import argparse
 import csv
 import hashlib
+import html
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -1337,6 +1339,22 @@ def versionieren(ziel):
         seite.write_text(s, encoding="utf-8")
 
 
+def impressum(ziel):
+    """Setzt Anschrift und Mail aus Umgebungsvariablen ein (in GitHub Actions: Repository-Secrets).
+    Sie stehen nicht im Repository, weil sie sonst dauerhaft in der Git-Historie blieben."""
+    seite = ziel / "impressum.html"
+    s = seite.read_text(encoding="utf-8")
+    for name in ("IMPRESSUM_ANSCHRIFT", "IMPRESSUM_MAIL"):
+        wert = os.environ.get(name, "").strip()
+        if not wert:
+            if os.environ.get("GITHUB_ACTIONS"):
+                sys.exit(f"Secret {name} fehlt (Settings -> Secrets and variables -> Actions), siehe website/LIESMICH.md")
+            print(f"Hinweis: {name} nicht gesetzt - Impressum enthält einen Platzhalter (nur lokal erlaubt).")
+            wert = f"[{name}]"
+        s = s.replace("{{" + name + "}}", "<br>".join(html.escape(z.strip()) for z in wert.splitlines()))
+    seite.write_text(s, encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ziel", type=Path, default=WEB / "_site")
@@ -1346,6 +1364,7 @@ def main():
     if ziel.exists():
         shutil.rmtree(ziel)
     shutil.copytree(WEB / "seite", ziel)
+    impressum(ziel)
     (ziel / "daten").mkdir()
     (ziel / "bilder").mkdir()
     daten, bilder = ziel / "daten", ziel / "bilder"

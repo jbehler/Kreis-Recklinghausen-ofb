@@ -29,6 +29,9 @@ jobs:
         run: python -m pip install numpy wordcloud
       - name: Seite bauen
         run: python website/bauen.py
+        env:
+          IMPRESSUM_ANSCHRIFT: ${{ secrets.IMPRESSUM_ANSCHRIFT }}
+          IMPRESSUM_MAIL: ${{ secrets.IMPRESSUM_MAIL }}
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

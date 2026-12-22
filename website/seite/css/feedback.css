@@ -17,3 +17,8 @@
 }
 .feedback button:disabled { opacity: .5; cursor: default; }
 .feedback-koeder { position: absolute; left: -9999px; }
+.feedback address { font-style: normal; margin-top: 16px; }
+.feedback h1:not(:first-of-type) { margin-top: 40px; }
+.feedback h2 { margin: 24px 0 0; font-size: 1.1rem; }
+.feedback p { margin: 8px 0 0; }
+footer.feedback { padding-top: 0; font-size: .875rem; color: var(--color-fg-muted); }

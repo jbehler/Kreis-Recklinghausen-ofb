@@ -139,3 +139,4 @@
     grid-template-areas: "ereignisse" "familie" "zuordnung" "quellen";
   }
 }
+.person-fuss { padding-bottom: 32px; font-size: .875rem; color: var(--color-fg-muted); }
