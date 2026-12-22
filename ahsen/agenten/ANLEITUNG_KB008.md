@@ -56,3 +56,9 @@ Ergänzt `AGENTS.md` und `erfassung/README.md`. Muster: `sterbefaelle/KB008_002-
 - Die Uhrzeit des Todes steht wörtlich in Datum_Quelle und auf Deutsch in der Bemerkung.
 - Nachgetragene Einträge, die der Monatsvermerk nicht mitzählt, trotzdem erfassen und die Abweichung vermerken.
 - Weicht der Vorname von der Taufe ab, bleibt der Name des Sterbebuches. Die Abweichung nur melden.
+
+## Ergänzungen aus den Bildern 42–47
+
+- Tot aufgefunden ohne genannten Todestag: Datum_Quelle „aufgefunden …“, Datum_Tod nur Jahr und Monat, Feld unter Unsicher, Tag des Auffindens in die Bemerkung.
+- Steht derselbe Sterbefall zweimal im Buch (Ertrinken, später Auffinden und Begräbnis): einmal beim ersten Eintrag erfassen, Begräbnisdatum aus dem zweiten übernehmen und das in der Bemerkung sagen. Der zweite Eintrag wird eine `!`-Zeile „Doppelter Eintrag“.
+- Offenbar verschriebene Daten bleiben wie im Buch, Feld unter Unsicher, Grund in die Bemerkung.
