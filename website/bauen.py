@@ -193,11 +193,14 @@ def ereignisse():
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Heiraten", z["Datum_ISO"], z))
+    # Derselbe Sterbefall in zwei Ahsener Büchern zählt nur einmal (Haupteintrag in KB008)
+    dublette = {z["ID"] for z in lies(AHS / "sterbefaelle_ahsen_dubletten.csv")}
     for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
                       ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
         if pfad.exists():
             for z in lies(pfad):
-                erg[ort].append(("Sterbefälle", sterbedatum(z), z))
+                if z["ID"] not in dublette:
+                    erg[ort].append(("Sterbefälle", sterbedatum(z), z))
     return erg
 
 
