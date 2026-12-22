@@ -3,7 +3,7 @@
 (Spaltenformat wie horneburg/heiraten.csv).
 
 heiraten_ahsen_alle.csv enthält jeden Eintrag jedes Buchs, heiraten_ahsen.csv jede Heirat nur einmal. Die doppelten
-Einträge und ihre Haupteinträge stehen in heiraten_ahsen_dubletten.csv (Jörg 12/2026: KB006 bis 1811, KB007 ab 1812).
+Einträge und ihre Haupteinträge stehen in heiraten_ahsen_dubletten.csv (Jörg 12/2026: KB006 bis 1811, KB007 ab 1812, beim Wechsel zu KB010 und KB013 das ältere Buch).
 Ergaenzung (Feld=Wert, getrennt mit |) füllt leere Felder des Haupteintrags, Abweichung kommt in die Bemerkung,
 beides mit Angabe des Buchs.
 Aufruf: python3 ahsen/heiraten2csv.py   (Dateien ahsen/agenten/heiraten/<SIG>_<von>-<bis>.txt)
