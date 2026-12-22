@@ -62,3 +62,9 @@ Heiratsbuch, 65 Bilder, Seiten ab 1 gezählt. Ergänzt `AGENTS.md` und `erfassun
 - Ligatur æ als „ae“ schreiben. Dispens von der geschlossenen Zeit (tempus clausum) in die Bemerkung.
 - Speichern und Vergleich mit KB007 nie im selben Befehl ausführen. Erst wenn das Speichern gemeldet ist, KB007 abfragen.
 - Nach einer Berichtigung in einer Rohdatei zuerst `python3 ahsen/heiraten2csv.py` ausführen, sonst lehnt `--speichern` ab.
+
+## Festlegungen aus den Bildern 31–36
+- Zwei Punkte über i oder y: als i oder y schreiben, Hinweis in der Bemerkung.
+- Ab der Überschrift 1812 schreibt eine jüngere Hand, auch die Unterschrift des Pastors: Trauender bleibt Schumacher, Zusatz „Unterschrift von der Hand des Schreibers“.
+- Vorname im falschen Fall („Elisabethae“ als Mutter): Nominativ ins Feld, Wortlaut in die Bemerkung.
+- Abfrage in KB007 tagesgenau von der ersten bis zur letzten Heirat des Pakets, nicht über ganze Jahre.
