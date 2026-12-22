@@ -13,6 +13,7 @@ Schreibvarianten zusammengefasst (Funktion namensschluessel + website/namensgrup
 """
 import argparse
 import csv
+import hashlib
 import json
 import re
 import shutil
@@ -371,15 +372,18 @@ def ds_familien(erg, ziel, namen):
             fam.append([ort, anzeige[k], anzahl[k], nennung[k], min(jj) if jj[0] else "", max(jj) if jj[0] else "", sw])
             for dz, v in sorted(dekaden[k].items()):
                 jz.append([ort, anzeige[k], dz, v])
-        for nr, k in enumerate(rang[:250]):
+        for k in rang[:250]:
             zeilen = sorted(belege[k], key=lambda b: (b["datum"] or "9999", b["id"]))
             genannt = {b["pid"] for b in zeilen if b["pid"]}
             weitere = {pid: name for pid, name in traeger[k].items() if pid not in genannt}
             if ort == "Horneburg":
                 netznamen[anzeige[k]] = sorted(genannt.union(weitere))
-            datei = f"{ort.lower()}_{nr}.json"
-            inhalt = dict(belege=zeilen, weitere=weitere, personen={pid: ofb_namen[pid] for pid in sorted(genannt)})
-            (ordner / datei).write_text(json.dumps(inhalt, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            inhalt = dict(ort=ort, familienname=anzeige[k], belege=zeilen, weitere=weitere,
+                          personen={pid: ofb_namen[pid] for pid in sorted(genannt)})
+            daten = json.dumps(inhalt, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+            # Bei Rangverschiebungen darf ein alter Link nie auf einen anderen Namen zeigen.
+            datei = f"{ort.lower()}_{hashlib.sha256(daten).hexdigest()[:20]}.json"
+            (ordner / datei).write_bytes(daten)
             andere = sorted(set(geschrieben[k] or schreibw[k]) - {anzeige[k]})
             wolke.append([ort, anzeige[k], anzahl[k], " / ".join(andere), datei])
     schreib(ziel / "familien.csv", ["Ort", "Familienname", "Personen", "Nennungen", "Von", "Bis", "Schreibweisen"], fam)
@@ -1074,6 +1078,7 @@ def personenbelege(ziel, lebensdaten, wikitree):
     # Der GEDCOM-Export trennt die eigene auswärtige Taufe von Erwähnungen
     # als Elternteil. Offene Zuordnungsvorschläge bleiben unberücksichtigt.
     eigene_taufen = defaultdict(list)
+    ged_namen = defaultdict(list)
     taufe = False
     texte = defaultdict(list)
     pid = None
@@ -1084,6 +1089,8 @@ def personenbelege(ziel, lebensdaten, wikitree):
             taufe = False
         if pid and zeile.startswith("1 "):
             taufe = zeile == "1 CHR"
+        if pid and zeile.startswith("1 NAME "):
+            ged_namen[pid].append(zeile[7:].replace("/", "").strip())
         if pid and taufe and zeile.startswith("3 NOTE "):
             treffer = re.search(r"\(ID ([^()]+)\)$", zeile)
             if treffer and treffer[1] in quellen:
@@ -1177,6 +1184,8 @@ def personenbelege(ziel, lebensdaten, wikitree):
                                        auswaertig=p["Auswaertig"] == "J", familie=angehoerige(p),
                                        eigene=eigene, weitere=weitere, texte=texte[pid],
                                        quellen={i: quellen[i] for i in ids})
+        if len(ged_namen[pid]) > 1:
+            pakete[pid[:-2]][pid]["weitereNamen"] = ged_namen[pid][1:]
         if pid in zeitungen:
             pakete[pid[:-2]][pid]["zeitungen"] = zeitungen[pid]
         if pid in akten:
@@ -1314,7 +1323,6 @@ def wortwolken(wolke, ziel, daten):
 def versionieren(ziel):
     """Hängt an Skripte, CSS und Datendateien einen Versionsstempel (?v=...), damit Browser nach
     einer Aktualisierung nicht alte, zwischengespeicherte Dateien mit der neuen Seite mischen."""
-    import hashlib
     h = hashlib.sha256()
     for f in sorted(ziel.rglob("*")):
         if f.is_file():

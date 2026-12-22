@@ -60299,7 +60299,13 @@
 0 @I05709@ INDI
 1 NAME Maria Agnes /Behlert/
 1 SEX F
+1 NOTE Identifizierung: Agnes Behlert aus Lavesum, die Mutter der 1864 in Haltern unehelich geborenen Maria Catharina (HAL_KB008-173-73), heiratete am 14. Januar 1868 als Maria Agnes Maas genannt Behlert aus
+2 CONC  dem Kirchspiel Haltern Johann Heinrich Auverkamp. Die Trauung vermerkt ausdrücklich ein voreheliches Kind (HOR_KB006_2-022-01). Bei der Taufe des Sohnes Heinrich Theodor heißt die Mutter Agnes Behler
+2 CONC t (HOR_KB007-020-07). Die Sterbeurkunde des Tischlers Johann Auferkamp nennt 1889 Horneburg Nr. 37 und als Anzeigende seine Tochter Maria Auferkamp, Dienstmagd (STA_S_1889-034). 1890 wohnen die Dienst
+2 CONC magd Maria Katharina Behlert und ihre Mutter Agnes unter derselben Hausnummer (STA_H_1890-027). Die kirchliche Trauung nennt die Braut Auverkamp (HOR_KB008_1-011-03). Die spätere Ehe der Mutter erklär
+2 CONC t den Gebrauch dieses Namens. Eine leibliche Vaterschaft Johann Heinrichs ist damit nicht belegt.
 1 FAMS @F01569@
+1 FAMS @FA0030@
 0 @I05710@ INDI
 1 NAME Maria Josepha Francisca /Schulte/
 1 SEX F
@@ -68505,22 +68511,6 @@
 3 PAGE KB008_2, Bild 43, S. 41: 1890 Nr.10: Tod 23. Okt. 9 Uhr; Begr. 26. Okt.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=43 (ID HOR_KB008_2-043-10)
 1 NOTE Sterbeeintrag: Ehefrau
-0 @I06212@ INDI
-1 NAME Joseph /Bussmann/
-1 SEX M
-1 DEAT
-2 DATE 2 SEP 1926
-2 AGE 59 Jahre
-2 SOUR @S66@
-3 PAGE STA_S_2205, Bild 82, Nr. 78: am zweiten September 1926 mittags um zwölf Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02205%2Fmets.xml&tx_dlf[page]=82 (ID STA_S_1926-078)
-1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Im Ort 1; † Horneburg, in letztgenannter Wohnung (Im Ort 1)
-1 NOTE Standesamt: geb. zu Waltrop, Kreis Recklinghausen; Eltern: -; Ehe: Ehemann der Maria Büssmann geborene Deflert?, in Horneburg, Im Ort 1
-1 FAMS @F01675@
-0 @I06213@ INDI
-1 NAME Maria Katharina /Behlert/
-1 SEX F
-1 FAMS @F01675@
 0 @I06214@ INDI
 1 NAME Joseph /Benke/
 1 SEX M
@@ -68544,12 +68534,51 @@
 0 @I06215@ INDI
 1 NAME Joseph /Bußmann/
 1 SEX M
+1 DEAT
+2 DATE 2 SEP 1926
+2 AGE 59 Jahre
+2 SOUR @S66@
+3 PAGE STA_S_2205, Bild 82, Nr. 78: am zweiten September 1926 mittags um zwölf Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02205%2Fmets.xml&tx_dlf[page]=82 (ID STA_S_1926-078)
+1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Im Ort 1; † Horneburg, in letztgenannter Wohnung (Im Ort 1)
+1 NOTE Standesamt: geb. zu Waltrop, Kreis Recklinghausen; Eltern: -; Ehe: Ehemann der Maria Büssmann geborene Deflert?, in Horneburg, Im Ort 1
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Bußmann-26
+1 NOTE Identifizierung: Bei der Taufe der Anna Henriette heißen die Eltern Joseph Bussmann und Maria Behler, Patin ist Anna Averkamp (HOR_KB007-078-08). Die Sterbeurkunde der sieben Wochen alten Henriette ne
+2 CONC nnt den Schmied Josef Bußmann in Horneburg Nr. 37 und Maria geb. Behlert? (STA_S_1903-120). Name und Anschrift entsprechen der standesamtlichen Heirat (STA_H_1890-027) und verbinden das Kind mit dem k
+2 CONC irchlich getrauten Paar (HOR_KB008_1-011-03).
+1 NOTE Identifizierung: Maria Catharina wurde am 5. August 1864 geboren und am 6. August in Haltern St. Sixtus getauft. Der Eintrag nennt Agnes Behlert aus Lavesum als Mutter und bezeichnet das Kind als uneh
+2 CONC elich. Ein Vater ist nicht genannt (HAL_KB008-173-73). Am 31. Oktober 1890 heiratete Maria Katharina Behlert aus Haltern, Tochter der Agnes Behlert, in Waltrop Joseph Bußmann. Sie unterschrieb mit dem
+2 CONC  Geburtsnamen Behlert (STA_H_1890-027). Bei der kirchlichen Trauung elf Tage später erscheint sie als Maria Catharina Auverkamp. Beide Einträge nennen Heinrich in Waltrop als Vater des Bräutigams (HOR
+2 CONC _KB008_1-011-03). Die Taufe der Tochter Maria Agnes bestätigt die Schreibweise Auverkamp (HOR_KB007-053-01). Den Zusammenhang belegt der Sohn Wilhelm Joseph. Seine Taufe nennt den Schmied Joseph Bußma
+2 CONC nn und Maria Catharina Averkamp und vermerkt seinen Tod am 6. September 1895 (HOR_KB007-060-08). Für denselben Tag meldete der Schmied Joseph Bussmann aus Horneburg Nr. 37 den Tod seines drei Wochen a
+2 CONC lten Sohnes Wilhelm Joseph. Die Mutter heißt hier Maria Katharina geb. Behlert (STA_S_1895-095). Bei Antonettas Taufe 1902 wurde „Behlert?“ gestrichen und „Averkamp“ eingetragen (HOR_KB007-075-07). De
+2 CONC r 5. August 1864 steht im kirchlichen Traueintrag in der Altersspalte der Braut. Die abweichende Jahreslesung 1861? im Standesamtsregister ist unsicher. Für 1864 sprechen der Taufbeleg und die Überein
+2 CONC stimmung von Geburtstag, Herkunft und Mutter.
 1 FAMS @F01674@
 0 @I06216@ INDI
-1 NAME Maria Catharina /Averkamp/
+1 NAME Maria Catharina /Behlert/
+1 NAME Maria Catharina /Auverkamp/
 1 SEX F
+1 CHR
+2 DATE 6 AUG 1864
+2 PLAC Haltern, Westfalen, Deutschland
+2 SOUR @SA14@
+3 PAGE KB008, Bild 173, Nr. 73: 6 August
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/haltern-st-sixtus/KB008/?pg=173 (ID HAL_KB008-173-73)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Behlert-13
+1 NOTE Identifizierung: Maria Catharina wird unter dem Geburtsnamen Behlert geführt. Die Halterner Taufe nennt nur die Vornamen des Kindes und die Mutter Agnes Behlert (HAL_KB008-173-73). Bei der standesamtl
+2 CONC ichen Heirat unterschrieb die Braut selbst mit Behlert (STA_H_1890-027). Der weitere Name Auverkamp ist bei ihrer kirchlichen Trauung belegt (HOR_KB008_1-011-03). Ihre Mutter hatte 1868 Johann Heinric
+2 CONC h Auverkamp geheiratet. Im Traueintrag steht, dass sie bereits ein uneheliches Kind hatte (HOR_KB006_2-022-01). Das erklärt den späteren Namensgebrauch. Eine leibliche Vaterschaft Johann Heinrichs ist
+2 CONC  damit nicht belegt.
+1 NOTE Identifizierung: Maria Catharina wurde am 5. August 1864 geboren und am 6. August in Haltern St. Sixtus getauft. Der Eintrag nennt Agnes Behlert aus Lavesum als Mutter und bezeichnet das Kind als uneh
+2 CONC elich. Ein Vater ist nicht genannt (HAL_KB008-173-73). Am 31. Oktober 1890 heiratete Maria Katharina Behlert aus Haltern, Tochter der Agnes Behlert, in Waltrop Joseph Bußmann. Sie unterschrieb mit dem
+2 CONC  Geburtsnamen Behlert (STA_H_1890-027). Bei der kirchlichen Trauung elf Tage später erscheint sie als Maria Catharina Auverkamp. Beide Einträge nennen Heinrich in Waltrop als Vater des Bräutigams (HOR
+2 CONC _KB008_1-011-03). Die Taufe der Tochter Maria Agnes bestätigt die Schreibweise Auverkamp (HOR_KB007-053-01). Den Zusammenhang belegt der Sohn Wilhelm Joseph. Seine Taufe nennt den Schmied Joseph Bußma
+2 CONC nn und Maria Catharina Averkamp und vermerkt seinen Tod am 6. September 1895 (HOR_KB007-060-08). Für denselben Tag meldete der Schmied Joseph Bussmann aus Horneburg Nr. 37 den Tod seines drei Wochen a
+2 CONC lten Sohnes Wilhelm Joseph. Die Mutter heißt hier Maria Katharina geb. Behlert (STA_S_1895-095). Bei Antonettas Taufe 1902 wurde „Behlert?“ gestrichen und „Averkamp“ eingetragen (HOR_KB007-075-07). De
+2 CONC r 5. August 1864 steht im kirchlichen Traueintrag in der Altersspalte der Braut. Die abweichende Jahreslesung 1861? im Standesamtsregister ist unsicher. Für 1864 sprechen der Taufbeleg und die Überein
+2 CONC stimmung von Geburtstag, Herkunft und Mutter.
+1 FAMC @FA0030@
 1 FAMS @F01674@
 0 @I06217@ INDI
 1 NAME Otto /Wach/
@@ -69819,7 +69848,7 @@
 1 CHR
 2 DATE 6 FEB 1872
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA14@
+2 SOUR @SA15@
 3 PAGE 2-03, Bild 19, Nr. 121: 1872, geb. fünfter Februar 5 1/2 Uhr Morgens, get. 6. Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=19 (ID HUE_2-03-019-121)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-1987
@@ -76611,7 +76640,7 @@
 1 CHR
 2 DATE 12 JAN 1879
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA14@
+2 SOUR @SA15@
 3 PAGE 2-03, Bild 62, Nr. 434: 1879, geb. zehnter Januar 3 Uhr Morgens, get. 12. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=62 (ID HUE_2-03-062-434)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-2266
@@ -77049,7 +77078,10 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=123 (ID STA_S_1903-120)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 37; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Anzeigenden (Schmied Josef Bußmann) und seiner Ehefrau Maria geb. Behlert?; Ehe: -
-1 FAMC @F01675@
+1 NOTE Identifizierung: Bei der Taufe der Anna Henriette heißen die Eltern Joseph Bussmann und Maria Behler, Patin ist Anna Averkamp (HOR_KB007-078-08). Die Sterbeurkunde der sieben Wochen alten Henriette ne
+2 CONC nnt den Schmied Josef Bußmann in Horneburg Nr. 37 und Maria geb. Behlert? (STA_S_1903-120). Name und Anschrift entsprechen der standesamtlichen Heirat (STA_H_1890-027) und verbinden das Kind mit dem k
+2 CONC irchlich getrauten Paar (HOR_KB008_1-011-03).
+1 FAMC @F01674@
 0 @I06874@ INDI
 1 NAME Joseph Theodor /Brinkmöller/
 1 SEX M
@@ -81212,7 +81244,7 @@
 1 CHR
 2 DATE 21 MAY 1885
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA15@
+2 SOUR @SA16@
 3 PAGE KB010-01-T, Bild 124, Nr. 211: 1885, geb. 19. Mai 8 Uhr morgens, get. 21. Mai
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=124 (ID EIK_KB010-01-T-124-211)
 1 NOTE Identifizierung: Friederike, geboren am 19.5.1885 in Eickel, Tochter von Ernst Rothe und Friederica Waterkotte, getauft am 21.5.1885 in Eickel St. Marien, Randvermerk „getraut 19/5 1908 in Horneburg“ 
@@ -82116,7 +82148,7 @@
 1 CHR
 2 DATE 2 AUG 1882
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA16@
+2 SOUR @SA17@
 3 PAGE KB028, Bild 54, Nr. 77: 2. [August 1882]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/?pg=54 (ID DAT_KB028-054-07)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Michels-1212
@@ -83801,7 +83833,7 @@
 1 CHR
 2 DATE 23 SEP 1888
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA15@
+2 SOUR @SA16@
 3 PAGE KB010-01-T, Bild 319, Nr. 483: 1888, geb. 17. September 9 Uhr abends, get. 23. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=319 (ID EIK_KB010-01-T-319-483)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Watterkotte-1
@@ -88284,7 +88316,7 @@
 1 CHR
 2 DATE 29 JUN 1893
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA15@
+2 SOUR @SA16@
 3 PAGE KB010-01-T, Bild 591, Nr. 236: 1893, geb. dreiundzwanzigsten (23) Juni zwölf (12) Uhr vorm., get. 29. Juni
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=591 (ID EIK_KB010-01-T-591-236)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Watterkotte-15
@@ -99152,7 +99184,7 @@
 2 DATE 20 JAN 1798
 2 PLAC Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Bertram Genius, Franciscus Bosenius?
-2 SOUR @SA17@
+2 SOUR @SA18@
 3 PAGE KB008, Bild 37, Nr. 1: 20ma Januarii
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/recklinghausen-st-peter/KB008/?pg=37 (ID REC_KB008-037-01)
 0 @F01172@ FAM
@@ -99507,7 +99539,7 @@
 2 DATE 6 MAY 1804
 2 PLAC Selm, Westfalen, Deutschland
 2 NOTE Zeugen: Adolph Evers, Christoph. Wesener
-2 SOUR @SA18@
+2 SOUR @SA19@
 3 PAGE KB008, Bild 6, Nr. 5: im Monat May 1804, den Eben Sechsten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/selm-st-ludger/KB008/?pg=6 (ID SEL_KB008-006-05)
 1 CHIL @I04013@
@@ -101841,7 +101873,7 @@
 2 DATE 28 JAN 1844
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Hanau?, Henrich Brauckmann
-2 SOUR @SA19@
+2 SOUR @SA20@
 3 PAGE KB020, Bild 74, Nr. 2: 1844 Januar acht und zwanzigsten 28ten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=74 (ID DAT_KB020-074-02)
 1 CHIL @I05166@
@@ -104524,23 +104556,10 @@
 2 DATE 11 NOV 1890
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Bernard Schlüter, Johannes Schalk
-2 NOTE Jahr 1890 Nr. 2; Brautname gelesen "Anverkamp", wohl Auwerkamp (vgl. HOR_KB008_1-020-05); in Einwilligungsspalte des Br steht "3 März 67 Haltern" (wohl Geburtsdatum/-ort der Braut), in Altersspalte der Braut steht dagegen "5 August 64" (wie
+2 NOTE Jahr 1890 Nr. 2; Brautname Auverkamp (vgl. HOR_KB007-053-01); in Einwilligungsspalte des Br steht "3 März 67 Haltern" (wohl Geburtsdatum/-ort der Braut), in Altersspalte der Braut steht dagegen "5 August 64" (wie Br) – Widerspruch in Quelle
 2 SOUR @S84@
 3 PAGE KB008_1, Bild 11, S. 8: elften (11) November [1890]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_1/?pg=11 (ID HOR_KB008_1-011-03)
-1 CHIL @I06241@
-1 CHIL @I06307@
-1 CHIL @I06371@
-1 CHIL @I06416@
-1 CHIL @I06465@
-1 CHIL @I06524@
-1 CHIL @I06579@
-1 CHIL @I06682@
-1 CHIL @I06791@
-1 CHIL @I07064@
-0 @F01675@ FAM
-1 HUSB @I06212@
-1 WIFE @I06213@
 1 MARR
 2 TYPE Standesamt
 2 DATE 31 OCT 1890
@@ -104550,7 +104569,17 @@
 2 SOUR @S96@
 3 PAGE STA_H_2105, Bild 56, Nr. 27: Waltrop am ein und dreißigsten October 1890
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02105%2Fmets.xml&tx_dlf[page]=56 (ID STA_H_1890-027)
+1 CHIL @I06241@
+1 CHIL @I06307@
+1 CHIL @I06371@
+1 CHIL @I06416@
+1 CHIL @I06465@
+1 CHIL @I06524@
+1 CHIL @I06579@
+1 CHIL @I06682@
+1 CHIL @I06791@
 1 CHIL @I06873@
+1 CHIL @I07064@
 0 @F01676@ FAM
 1 HUSB @I06255@
 1 WIFE @I06256@
@@ -105162,7 +105191,7 @@
 2 DATE 16 NOV 1895
 2 PLAC Ahsen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilh. Bomholt, Bern. Bomholt
-2 SOUR @SA20@
+2 SOUR @SA21@
 3 PAGE KB019, Bild 15, Nr. 3: 1895, November d. 16. sechszehnten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/?pg=15 (ID AHS_KB019-015-03)
 1 CHIL @I06468@
@@ -107352,7 +107381,7 @@
 2 DATE 27 APR 1909
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Hugo Hoppmann, Theodor Michels
-2 SOUR @SA21@
+2 SOUR @SA22@
 3 PAGE KB031, Bild 86, Nr. 10: siebenundzwanzigsten (27.) April [1909]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/?pg=86 (ID DAT_KB031-086-10)
 0 @F01959@ FAM
@@ -108796,7 +108825,7 @@
 1 MARR
 2 DATE 26 APR 1828
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA22@
+2 SOUR @SA23@
 3 PAGE KB016-01-H, Bild 11, Nr. b: unter dem 26ten April [1828] an Hr. Pastorn zu Thülen Dimittirt
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/?pg=11 (ID BRI_KB016-01-H-011-04)
 1 _AUSW J
@@ -108823,7 +108852,7 @@
 1 MARR
 2 DATE 1 AUG 1867
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA23@
+2 SOUR @SA24@
 3 PAGE 3-02, Bild 109, Nr. 439: am ersten August [1867]
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/?pg=109 (ID HUE_3-02-109-439)
 1 _AUSW J
@@ -108843,7 +108872,7 @@
 2 DATE 6 FEB 1869
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Johann Schweden, Gertrud Schwartzhoff
-2 SOUR @SA24@
+2 SOUR @SA25@
 3 PAGE KB006-01-H, Bild 42, Nr. 4: 1869 (neun und sechzig), den sechsten (6) Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=42 (ID EIK_KB006-01-H-042-04)
 1 _AUSW J
@@ -108862,7 +108891,7 @@
 2 DATE 4 NOV 1871
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Lamm?, Bertha Waterkotte
-2 SOUR @SA24@
+2 SOUR @SA25@
 3 PAGE KB006-01-H, Bild 58, Nr. 28: den vierten (4) November 1871
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=58 (ID EIK_KB006-01-H-058-28)
 1 _AUSW J
@@ -108882,7 +108911,7 @@
 2 DATE 9 JUL 1872
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Schmidt, Hermann Sträterhoff
-2 SOUR @SA25@
+2 SOUR @SA26@
 3 PAGE KB025, Bild 47, Nr. 15: neunten – 9. – Juli [1872]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=47 (ID DAT_KB025-047-15)
 1 _AUSW J
@@ -108900,7 +108929,7 @@
 2 DATE 4 SEP 1877
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Michels, Caspar Schröder
-2 SOUR @SA25@
+2 SOUR @SA26@
 3 PAGE KB025, Bild 74, Nr. 13: vierten – 4. – September [1877]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=74 (ID DAT_KB025-074-13)
 1 _AUSW J
@@ -108923,7 +108952,7 @@
 2 DATE 23 FEB 1884
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Heinr. Waterkotte, Wilhelm ?
-2 SOUR @SA24@
+2 SOUR @SA25@
 3 PAGE KB006-01-H, Bild 207, Nr. 13: den drei und zwanzigsten (23) Februar 1884
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=207 (ID EIK_KB006-01-H-207-13)
 1 _AUSW J
@@ -108957,7 +108986,7 @@
 2 DATE 24 SEP 1896
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Joseph Kohlenberg, Franz Schweden
-2 SOUR @SA26@
+2 SOUR @SA27@
 3 PAGE KB019-01-H, Bild 105, Nr. 65: vierundzwanzigste (24) September 1896
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/?pg=105 (ID EIK_KB019-01-H-105-65)
 1 _AUSW J
@@ -108985,7 +109014,7 @@
 1 MARR
 2 DATE 5 FEB 1923
 2 PLAC Horneburg, Westfalen, Deutschland
-2 SOUR @SA27@
+2 SOUR @SA28@
 3 PAGE KB007, Bild 52, Nr. 10: Randvermerk zur Taufe Nr. 10: die 5. Febr. 1923 in Horneburg
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=52 (ID HOR_KB007-052-10-H)
 1 _AUSW J
@@ -109013,7 +109042,7 @@
 1 MARR
 2 DATE 14 NOV 1843
 2 PLAC Henrichenburg, Westfalen, Deutschland
-2 SOUR @SA28@
+2 SOUR @SA29@
 3 PAGE KB007, Bild 16, Nr. 6: vierzehnten (14.) November
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB007/?pg=16 (ID HEN_KB007-016-06)
 1 _AUSW J
@@ -109024,6 +109053,11 @@
 1 _AUSW J
 1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
 1 CHIL @A00046@
+0 @FA0030@ FAM
+1 WIFE @I05709@
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @I06216@
 0 @S1@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB001_1
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/
@@ -109470,48 +109504,51 @@
 1 TITL Kath. Kirchenbuch Henrichenburg, St. Lambertus, KB009
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB009/
 0 @SA14@ SOUR
+1 TITL Kath. Kirchenbuch Haltern, St. Sixtus, KB008
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/haltern-st-sixtus/KB008/
+0 @SA15@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 2-03
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/
-0 @SA15@ SOUR
+0 @SA16@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB010-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/
-0 @SA16@ SOUR
+0 @SA17@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB028
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/
-0 @SA17@ SOUR
+0 @SA18@ SOUR
 1 TITL Kath. Kirchenbuch Recklinghausen, St. Peter, KB008
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/recklinghausen-st-peter/KB008/
-0 @SA18@ SOUR
+0 @SA19@ SOUR
 1 TITL Kath. Kirchenbuch Selm, St. Fabian und Sebastian, KB008
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/selm-st-ludger/KB008/
-0 @SA19@ SOUR
+0 @SA20@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB020
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/
-0 @SA20@ SOUR
+0 @SA21@ SOUR
 1 TITL Kath. Kirchenbuch Ahsen, St. Marien, KB019
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
-0 @SA21@ SOUR
+0 @SA22@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB031
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/
-0 @SA22@ SOUR
+0 @SA23@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB016-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/
-0 @SA23@ SOUR
+0 @SA24@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 3-02
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/
-0 @SA24@ SOUR
+0 @SA25@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB006-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/
-0 @SA25@ SOUR
+0 @SA26@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB025
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/
-0 @SA26@ SOUR
+0 @SA27@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB019-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/
-0 @SA27@ SOUR
+0 @SA28@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB007
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/
-0 @SA28@ SOUR
+0 @SA29@ SOUR
 1 TITL Kath. Kirchenbuch Henrichenburg, St. Lambertus, KB007
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB007/
 0 TRLR
