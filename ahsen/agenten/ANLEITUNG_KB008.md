@@ -62,3 +62,10 @@ Ergänzt `AGENTS.md` und `erfassung/README.md`. Muster: `sterbefaelle/KB008_002-
 - Tot aufgefunden ohne genannten Todestag: Datum_Quelle „aufgefunden …“, Datum_Tod nur Jahr und Monat, Feld unter Unsicher, Tag des Auffindens in die Bemerkung.
 - Steht derselbe Sterbefall zweimal im Buch (Ertrinken, später Auffinden und Begräbnis): einmal beim ersten Eintrag erfassen, Begräbnisdatum aus dem zweiten übernehmen und das in der Bemerkung sagen. Der zweite Eintrag wird eine `!`-Zeile „Doppelter Eintrag“.
 - Offenbar verschriebene Daten bleiben wie im Buch, Feld unter Unsicher, Grund in die Bemerkung.
+
+## Ergänzungen aus den Bildern 48–53
+
+- Lateinische Totgeburten („mortuus natus est“, „in partu modo mortua“) nach der Regel für Totgeburten: VN Wortlaut („infans masculus“), Alter „Todtgeboren“, Datum der Geburt in Datum_Tod.
+- Irrtümlich im Sterbebuch eingetragene Geburten kommen als `!`-Zeile „Vermerk“.
+- Zusätze mit Sternchen oder am Seitenfuß gehören in den Eintrag, auf den sie verweisen, dazu eine `!`-Zeile „Nachtrag“.
+- Nicht auflösbare Abkürzungen wörtlich lassen und in der Bemerkung nennen.
