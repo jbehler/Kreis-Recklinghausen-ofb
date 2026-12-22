@@ -25,11 +25,10 @@
         </div>
         <div class="person-aktionen">
           <label id="person-merken" hidden>Merken</label>
-          <nav class="person-netzlinks" id="person-netzlinks" aria-label="Netz, Stammbäume und Feedback" hidden>
+          <nav class="person-netzlinks" id="person-netzlinks" aria-label="Netz und Stammbäume" hidden>
             <a id="person-im-netz">Im Netz ansehen <span aria-hidden="true">→</span></a>
             <a id="person-vorfahren">Vorfahren</a>
             <a id="person-nachfahren">Nachfahren</a>
-            <a id="person-feedback">Feedback zu dieser Person</a>
           </nav>
         </div>
       </div>
@@ -50,10 +49,18 @@
           <h2 id="ereignisse">Ereignisse</h2>
           <ol id="person-zeitstrahl"></ol>
         </section>
-        <section class="person-panel person-familie" aria-labelledby="familie">
-          <h2 id="familie">Engste Familie</h2>
-          <div id="person-familienliste"></div>
-        </section>
+        <div class="person-familie">
+          <a id="person-feedback">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16v12H11l-5 4v-4H4zM8 8.5h8M8 12h5"/>
+            </svg>
+            <span><strong>Feedback zu dieser Person</strong><small>Fehler oder Ergänzung? Anonym melden</small></span>
+          </a>
+          <section class="person-panel" aria-labelledby="familie">
+            <h2 id="familie">Engste Familie</h2>
+            <div id="person-familienliste"></div>
+          </section>
+        </div>
         <section class="person-panel person-zuordnung" id="person-zuordnung" aria-labelledby="zuordnung" hidden>
           <h2 id="zuordnung">Erläuterung zur Zuordnung</h2>
           <div id="person-zuordnungstexte"></div>

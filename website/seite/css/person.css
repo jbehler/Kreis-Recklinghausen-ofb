@@ -75,7 +75,20 @@
   grid-template-areas: "ereignisse familie" "zuordnung familie" "quellen familie";
 }
 .person-ereignisse { grid-area: ereignisse; }
-.person-familie { grid-area: familie; }
+.person-familie { grid-area: familie; display: grid; gap: 20px; }
+#person-feedback {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  border-radius: 14px;
+  background: #255a49;
+  color: #fff;
+  text-decoration: none;
+}
+#person-feedback:is(:hover, :focus-visible) strong { text-decoration: underline; }
+#person-feedback svg { flex: none; }
+#person-feedback small { display: block; font-size: .875rem; }
 .person-zuordnung { grid-area: zuordnung; }
 .person-quellen { grid-area: quellen; }
 .person-panel {
