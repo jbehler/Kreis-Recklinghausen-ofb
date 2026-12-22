@@ -1,0 +1,5 @@
+006|6|Randstreifen||Am linken Bildrand sind Tagesziffern der Seite 4 sichtbar, deren Einträge unter Bild 4 erfasst sind (Ausschnitt=0.00 0.00 0.51 1.00)
+006|6|Unterschrift||Jahresabschluss 1784 ohne Zahlen: in fidem B. Rensin? (Schluss im Falz) p. t. Past. mppr. (Kürzung) (Unsicher=Bemerkung, Ausschnitt=0.00 0.425 0.51 0.485)
+006|6|Jahresüberschrift|1785|Jahreswechsel (Datum_ISO=1785, Ausschnitt=0.00 0.455 0.51 0.498)
+006|7|Unterschrift||Jahresabschluss 1785 ohne Zahlen: in fidem Bern: Rensing p. T. Past. mppr. (Kürzung) (Ausschnitt=0.50 0.315 1.00 0.388)
+006|7|Jahresüberschrift|1786|Jahreswechsel (Datum_ISO=1786, Ausschnitt=0.50 0.34 1.00 0.388)
