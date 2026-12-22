@@ -41,3 +41,11 @@ Ergänzt `AGENTS.md` und `erfassung/README.md`. Muster: `sterbefaelle/KB008_002-
 - Schlüter mit unterstrichenem s und Beiname (017-03, Film?/Trilm?): vgl. „vulgo Trilm“ 008-05.
 - Gegenprobe für Namen in `ahsen/taufen_ahsen.csv` und `ahsen/heiraten_ahsen.csv` derselben Jahre, abweichende Schreibweisen nicht übernehmen.
 - Schreiberwechsel in der Bemerkung des ersten Eintrags nennen.
+
+## Ergänzungen aus den Bildern 30–35
+
+- Läuft ein Eintrag auf das nächste Bild über, steht er beim Bild, auf dem er beginnt. Auf dem Folgebild kommt nur eine `!`-Zeile „Fortsetzung“ mit Verweis auf die ID.
+- Wiederholt das Buch einen Eintrag, wird er nur beim ersten Mal erfasst. Die Wiederholung kommt als `!`-Zeile „Doppelter Eintrag“ mit Verweis auf die ID.
+- Ab Bild 31 (Juni 1811) ist die Schrift feiner. Fimbler oder Timbler bleibt bei großem Anfangsbuchstaben unsicher: `Fimbler?`, Feld unter Unsicher.
+- Ordensleute nur mit Ordensname: Name in VN, NN leer.
+- Mehrere Familiennamen des Vaters (sive, modo, condicti) beim Kind wörtlich in NN übernehmen.
