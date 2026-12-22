@@ -14,7 +14,7 @@ Ausführliche Projektbeschreibung Horneburg: [horneburg/LIESMICH.md](horneburg/L
 Die eigene Arbeit dieses Projekts – Abschriften, Tabellen, Verknüpfungen, GEDCOM, Auswertungen, Texte, Skripte und die Website – steht unter **CC0 1.0 Universell** ([LICENSE](LICENSE)): Sie darf ohne Bedingungen genutzt, verändert und weitergegeben werden, auch kommerziell. Eine Quellenangabe ist erwünscht, aber nicht Pflicht. Die Pflichten gegenüber den Quellen (unten) bleiben davon unberührt.
 
 Ausgenommen sind Inhalte Dritter:
-- **Zeitungsauszüge** in `horneburg/zeitung/` (Feld `kontext_ocr` in `zeitungsfunde.jsonl`, Spalte `Belegzitat_OCR`): OCR-Text aus dem Deutschen Zeitungsportal; Rechte je Ausgabe laut Rechteangabe des Datenpartners. Die Nachweise selbst (Titel, Datum, Seite, Bereitsteller) sind Metadaten der DDB und stehen dort unter CC0.
+- **Zeitungsauszüge** in `horneburg/zeitung/` (Feld `kontext_ocr` in `zeitungsfunde.jsonl`, Spalte `Belegzitat_OCR`): OCR-Text aus dem Deutschen Zeitungsportal und (ab A202) von zeitpunkt.nrw; Rechte je Ausgabe laut Rechteangabe des Datenpartners. Die Nachweise selbst (Titel, Datum, Seite, Bereitsteller) sind Metadaten der DDB und stehen dort unter CC0.
 - **WikiTree:** Im Repository stehen nur WikiTree-IDs und Links. Die Profilangaben werden nicht eingecheckt (`horneburg/wikitree_treffer_wt.csv` bleibt lokal), weil die WikiTree-Bedingungen (§ 6) Kopien nur für die eigene Forschung erlauben.
 - **d3** (`website/seite/lib/`): ISC-Lizenz, siehe `d3-LICENSE.txt`.
 
