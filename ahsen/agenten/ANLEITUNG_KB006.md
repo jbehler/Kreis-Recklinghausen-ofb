@@ -33,3 +33,9 @@ Heiratsbuch, 65 Bilder, Seiten ab 1 gezählt. Ergänzt `AGENTS.md` und `erfassun
 - Rensing nennt die Braut oft zuerst: Felder nach Person füllen, Hinweis in der Bemerkung.
 - Fimpeler/Timpeler: Rensings F hat einen kleinen Querstrich (Vergleich „Friehoff“, „Francisco“), sein T in „Theodoro“ nicht. Buchform mit `?` und kurzer Beschreibung, die Entscheidung folgt für alle Bücher gemeinsam.
 - Bis 1785 stehen keine Jahresabschlüsse im Buch.
+
+## Festlegungen aus den Bildern 7–12
+- „Eadem Die“: Wortlaut in Datum_Quelle, Datum_ISO vom vorigen Eintrag, Hinweis in der Bemerkung.
+- Durchkreuzter Eintrag, der später vollständig folgt: nur `!`-Zeile „Vermerk“ mit Verweis, keine Heirat. Zählt die Jahresüberschrift doppelt, gehört sie zum vollständigen Eintrag.
+- Kürzel für con- („ɔdictus“) auflösen: „condictus“.
+- Ab 23.4.1793 schreibt F. F. Schumacher. Sein M sieht oft wie „en“ oder „cn“ aus („enaria“ = Maria, „enöller“ = Möller), Datum oft in Worten im Text, „nata“ vor dem Geburtsnamen.
