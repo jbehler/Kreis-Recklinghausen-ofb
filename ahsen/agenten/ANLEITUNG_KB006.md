@@ -90,3 +90,9 @@ Heiratsbuch, 65 Bilder, Seiten ab 1 gezählt. Ergänzt `AGENTS.md` und `erfassun
 - Jahresabschluss ohne Tagesdatum: Datum_ISO nur das Jahr.
 - Dimissoriale für beide Brautleute: bei beiden in Herkunft_Stand.
 - Die Ligatur ae sieht bei diesem Schreiber wie ee aus, P und T sind im Anlaut gleich. In Namen, die der Zusammenhang nicht klärt, `?` und beide Lesungen in die Bemerkung.
+
+## Festlegungen aus den Bildern 55–60
+- Geburtsdatum statt Alter: wörtlich an den Anfang von Herkunft_Stand.
+- Fußnoten und Nachträge mit Kreuz in den Eintrag einarbeiten, Wortlaut in die Bemerkung, keine eigene `!`-Zeile.
+- Gerichtlich ersetzte Einwilligung und gerichtliche Erlaubnis: Wortlaut in die Bemerkung.
+- Namen auswärtiger Pfarrer so schreiben, wie sie im jeweiligen Eintrag stehen (Körfchen, Kürfchen).
