@@ -56,6 +56,8 @@ Sie funktioniert auch ohne das Paket wordcloud.
 Bei einer Auswahl bleibt die Wolke über der Quellenliste sichtbar. Nur der gewählte
 Name bleibt farbig, auch wenn weitere Namen in seinen Buchstabenlücken stehen.
 Die Liste lädt nur die Datei des ausgewählten Namens unter `daten/nennungen/`.
+Der Dateiname enthält einen Hash des Inhalts, damit sich bei geänderter Rangfolge
+keine Zuordnungen verschieben. Vor der Anzeige prüft die Seite Ort und Familiennamen.
 Sie verwendet dieselben Rollen und Schreibvarianten wie die Familiennamenauswertung.
 In Horneburg ordnen Quellen-ID und Rolle die Nennungen den Personen zu. Weitere
 Namensträger aus dem OFB stehen separat darunter. Das Familiennetz markiert die
