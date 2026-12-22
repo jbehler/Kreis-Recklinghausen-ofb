@@ -132,6 +132,12 @@ def vn_vergleich(a, b):
     return "anders"
 
 
+def nur_zusatz(a, b):
+    """'Anna Maria' gegen 'Maria Elisabeth': nur Zusatznamen gemeinsam, und keine Seite ist in der anderen enthalten."""
+    A, B = ({"Anna" if x.lower() == "a" else x for x in vn_alle(n)} for n in (a, b))
+    return vn_vergleich(a, b) == "zusatz" and not (A <= B or B <= A)
+
+
 def nn_schluessel(namen_obj, nn, ist_braut=False):
     """Extrahiert alle relevanten Familienschlüssel (inkl. Genanntnamen-Teile).
     Bei Bräuten wird 'Wittwe ...' abgeschnitten (Geburtsname zählt)."""
@@ -463,7 +469,7 @@ def main():
             fam_kinder[hid].append(t["ID"])
             continue
         tref = t["_ref"]
-        if not tref or tref.year < 1850:
+        if not tref:
             continue
         if not t["_v_keys"]:
             continue
@@ -509,7 +515,8 @@ def main():
         kand.sort(key=lambda x: (-x[0], abs(x[1]), x[3]["ID"]))
         p0, diff0, m_fehlt0, h0 = kand[0]
 
-        if len(kand) == 1 and diff0 >= 0 and not m_fehlt0 and p0 >= 75:
+        vn_unklar0 = (nur_zusatz(t["Vater_Vorname"], h0["Br_VN"]) or nur_zusatz(t["Mutter_Vorname"], h0["Braut_VN"]))
+        if len(kand) == 1 and diff0 >= 0 and not m_fehlt0 and not vn_unklar0 and p0 >= 75:
             auto_th[t["ID"]] = h0["ID"]
             fam_kinder[h0["ID"]].append(t["ID"])
             auto_zeilen.append([
@@ -523,6 +530,8 @@ def main():
                     hinw.append(f"Taufe {abs(diff_k)} T. vor Heirat")
                 if m_fehlt_k:
                     hinw.append("Mutter in Taufe ohne Nachname")
+                if nur_zusatz(t["Vater_Vorname"], h_k["Br_VN"]) or nur_zusatz(t["Mutter_Vorname"], h_k["Braut_VN"]):
+                    hinw.append(f"Vornamen weichen ab, in der Taufe {t['Vater_Vorname']} / {t['Mutter_Vorname']}")
                 if len(kand) > 1:
                     hinw.append(f"{len(kand)} mögliche Heiraten")
                 grund = f"Brautpaar {h_k['Br_VN']} {h_k['Br_NN']} ⚭ {h_k['Braut_VN']} {h_k['Braut_NN']} {h_k['Datum_ISO']}"
