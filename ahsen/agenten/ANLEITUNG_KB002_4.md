@@ -29,3 +29,12 @@ Die Jahre 1779–1781 (Bild 20 rechts und Bild 21) stehen auch in KB008. Sie wer
 - Der erste Schreiber beginnt Namen oft klein: groß schreiben, ohne Hinweis bei jedem Eintrag.
 - „Jois“, „Joes“ wie geschrieben. „eodem dato“ übernimmt das Datum des vorigen Eintrags, mit Verweis auf dessen ID.
 - Hat ein ganzes Jahr keine Überschrift und keine Einträge, das melden. Zwischen dem 22.11.1750 und dem 1.5.1752 steht nichts.
+
+## Ergänzungen aus den Bildern 7–12
+- Ab Bild 10 Hand von Pastor Tremblau (Antritt 15.10.1758), dieselbe Hand wie am Anfang von KB008.
+- „circiter“ mit Tag oder eine Todesnacht über zwei Tage: ISO-Datum nur Jahr und Monat, Wortlaut in Datum_Quelle, Hinweis in der Bemerkung. Kein Eintrag unter Unsicher, denn die Lesung ist sicher.
+- Sammeleinträge namenloser Kinder: je Kind eine Zeile, VN „infans“, gegenseitig verweisen. Ohne Datum nur das Jahr.
+- Begräbnis ohne Tag: Feld leer, Hinweis in der Bemerkung.
+- Unmögliche Tage („39na Jan.“) wörtlich in Datum_Quelle, ISO-Datum nur Jahr und Monat, vermutete Lesung in der Bemerkung.
+- Nachträge zu früheren Jahren unter dem Jahr erfassen, das der Eintrag nennt, Verweiszeichen in der Bemerkung.
+- Schreibt das Buch ein offenbar falsches Jahr (007-08), gilt das Jahr des Buches, der Zweifel kommt in die Bemerkung.
