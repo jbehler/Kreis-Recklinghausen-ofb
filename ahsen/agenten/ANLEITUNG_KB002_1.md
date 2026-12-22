@@ -52,3 +52,10 @@ KB006 beginnt 1779 und ist noch nicht erfasst. KB002_1 wird voll erfasst, die Zu
 - Nachträge mit Verweiszeichen: Buchreihenfolge, gegenseitige Verweise [[ID]] in den Bemerkungen. Aus der Zeitfolge erschlossene Zuordnungen als solche benennen.
 - Am Zeilenende getrennte Namen zusammenschreiben (Heinc=Holt → Heincholt).
 - Übertritt, Legitimierung, Eid über den ledigen Stand, Vertretung des Pastors: in die Bemerkung.
+
+## Festlegungen aus den Bildern 19–24
+- Titel und Stand (Praenobilis Dnus, Consiliarius): bei Brautleuten in Herkunft_Stand, bei Zeugen vor dem Namen im Zeugenfeld.
+- Fehlt ein Vorname im Text, nur den Familiennamen eintragen, Hinweis in der Bemerkung.
+- „eodem dato“: Datum_Quelle wörtlich, Datum_ISO vom Eintrag davor.
+- Nachtrag unter einem anderen Jahr („NB 1775“): Buchreihenfolge, Jahr nach dem Vermerk, gegenseitige Verweise (Muster 022-05 und 023-06). Die Meldung „Datum vor dem vorigen Eintrag“ ist dann richtig.
+- Gestrichene Ansätze ohne gültige Fassung: `!`-Zeile „Gestrichener Eintrag“ ohne Verweis.
