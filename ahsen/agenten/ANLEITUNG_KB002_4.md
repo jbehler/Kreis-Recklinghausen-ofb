@@ -1,0 +1,22 @@
+# Ahsen KB002_4, Sterbefälle 1739–1781
+
+Teil des Mischbuchs KB002, 21 Bilder. Ergänzt `AGENTS.md` und `erfassung/README.md`. Für Felder und Sonderfälle gilt `ANLEITUNG_KB008.md` entsprechend, dieses Buch ist der Vorgänger.
+
+## Aufbau
+- Schmales Hochformat, je Bild zwei Seiten. Lateinisch, ohne Vordruck und Nummern. Jahr als Überschrift.
+- Bild 2 links gehört noch zu den Erstkommunionen (KB002_2, 1833–1836): nicht erfassen, eine `!`-Zeile. Die Sterbefälle beginnen rechts (Seite 1) mit Pastor Drian.
+- Anfangs kurze Listen: „sepulti sunt sequentes“ und darunter Tag und Name. Das Datum ist dann der Begräbnistag: Datum_Begraebnis füllen, Datum_Tod leer. Nur bei „obiit“ ist es der Todestag.
+- Datum_Quelle bei solchen Listen: „Begr. 12 April“, Buchform beibehalten.
+- Monate 7br, 8br, 9br, xbr = September, Oktober, November, Dezember.
+- Der Tag steht mal vor, mal hinter dem Namen (1742, 1743, 1745). Zuordnung an der ganzen Jahresliste prüfen, nicht Zeile für Zeile annehmen. Bleibt sie offen, `?` und Unsicher.
+- Namen ohne eigenes Datum (z. B. 1746): Datum leer, nur das Jahr als ISO-Datum, Hinweis in der Bemerkung. Kein Datum aus den Nachbarn erschließen.
+- Durchgestrichene Einträge als `!`-Zeile „Gestrichen“. Stehen sie an anderer Stelle neu (1745), auf die ID verweisen.
+- Verbesserungen im Namen: gültige Fassung ins Feld, Gestrichenes in die Bemerkung.
+- Geschlecht nach dem Vornamen oder sepultus/sepulta.
+
+## Überschneidung mit KB008
+Die Jahre 1779–1781 (Bild 20 rechts und Bild 21) stehen auch in KB008. Bis Jörg entschieden hat, wird nur bis Ende 1778 erfasst.
+
+## Lesen
+- Lange s, C und S sowie T und F sind leicht zu verwechseln. Namen mit `ahsen/taufen_ahsen.csv` (KB001) und `ahsen/heiraten_ahsen.csv` derselben Jahre vergleichen, abweichende Schreibweisen nicht übernehmen.
+- Fimpeler/Timpeler (z. B. 1746) wie in KB008: großer Anfangsbuchstabe bleibt `?`.
