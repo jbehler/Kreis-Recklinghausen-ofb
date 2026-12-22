@@ -55,3 +55,10 @@ Heiratsbuch, 65 Bilder, Seiten ab 1 gezählt. Ergänzt `AGENTS.md` und `erfassun
 - Anfangs-J vor Konsonant als I schreiben (Immenkamp, Isbroch).
 - Steht die Unterschrift nur unter dem Jahresabschluss, Hinweis in der Bemerkung.
 - Vergleich mit KB007: nur den Zeitraum des gespeicherten Pakets abfragen, damit das nächste Paket unabhängig bleibt.
+
+## Festlegungen aus den Bildern 25–30
+- Getilgte, unlesbare Zeilen: `!`-Zeile „Vermerk“.
+- Steht der Text links und stehen die Eltern rechts auf demselben Bild, keine Fortsetzungszeile, nur Hinweis in der Bemerkung.
+- Ligatur æ als „ae“ schreiben. Dispens von der geschlossenen Zeit (tempus clausum) in die Bemerkung.
+- Speichern und Vergleich mit KB007 nie im selben Befehl ausführen. Erst wenn das Speichern gemeldet ist, KB007 abfragen.
+- Nach einer Berichtigung in einer Rohdatei zuerst `python3 ahsen/heiraten2csv.py` ausführen, sonst lehnt `--speichern` ab.
