@@ -1,0 +1,17 @@
+# Ahsen KB005_2, Sterbefälle 1836–1842
+
+Teil des Mischbuchs KB005, 17 Bilder. Ergänzt `AGENTS.md` und `erfassung/README.md`.
+
+## Verhältnis zu KB011
+Enthält nach Stichprobe dieselben Sterbefälle wie KB011 (1833–1845), hier als deutscher Fließtext. Alle Einträge werden trotzdem voll erfasst, wie bei den Taufbüchern (Jörg 12/2026). Die Zusammenführung folgt später per Skript.
+- Nur eintragen, was in KB005_2 steht. Nichts aus KB011 übernehmen und KB011 nicht ändern.
+- KB011 darf als Lesehilfe dienen. Abweichungen (Name, Tag, Alter) und Fälle, die dort fehlen, nur im Bericht melden, mit beiden IDs. Nr. 7/1843 fehlt in KB011, liegt aber außerhalb des Zeitraums.
+
+## Aufbau
+- Deutsche Schrift, Namen meist lateinisch. Je Bild zwei Seiten, Einträge durch Querstriche getrennt, Jahr am Anfang jedes Eintrags, keine Nummern.
+- Üblich: Tag und Stunde des Todes, Ort (Ahsen, Leven), Krankheit, Begräbnistag, Name, Alter, Eltern oder Ehepartner, Erben. „ejusd.“ = desselben Monats.
+- Krankheit wörtlich in Todesursache, Stunde und Hinterbliebene in die Bemerkung, Sterbeort in Stand_Beruf_Ort.
+- Einschübe über der Zeile gehören an die Stelle des Einfügezeichens.
+- Der erste Eintrag auf Bild 2 beginnt auf einer nicht vorhandenen oder verdeckten Seite: nur das Lesbare erfassen.
+- Mehrere Tote in einem Eintrag (z. B. zwei ertrunkene Brüder am 18.6.1838): je Person eine Zeile, gegenseitig verweisen.
+- Bild 17 enthält Geburten jüdischer Kinder: keine Sterbefälle, je Eintrag eine `!`-Zeile.

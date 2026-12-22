@@ -15,7 +15,9 @@ Teil des Mischbuchs KB002, 21 Bilder. Ergänzt `AGENTS.md` und `erfassung/README
 - Geschlecht nach dem Vornamen oder sepultus/sepulta.
 
 ## Überschneidung mit KB008
-Die Jahre 1779–1781 (Bild 20 rechts und Bild 21) stehen auch in KB008. Bis Jörg entschieden hat, wird nur bis Ende 1778 erfasst.
+Die Jahre 1779–1781 (Bild 20 rechts und Bild 21) stehen auch in KB008. Sie werden trotzdem voll erfasst, wie bei den Taufbüchern (Jörg 12/2026). Die Zusammenführung folgt später per Skript.
+- Nur eintragen, was in KB002_4 steht. Nichts aus KB008 übernehmen und KB008 nicht ändern.
+- Abweichungen zu KB008 und dort im Falz fehlende Tage nur im Bericht melden, mit beiden IDs.
 
 ## Lesen
 - Lange s, C und S sowie T und F sind leicht zu verwechseln. Namen mit `ahsen/taufen_ahsen.csv` (KB001) und `ahsen/heiraten_ahsen.csv` derselben Jahre vergleichen, abweichende Schreibweisen nicht übernehmen.
