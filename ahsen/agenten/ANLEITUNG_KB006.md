@@ -83,3 +83,10 @@ Heiratsbuch, 65 Bilder, Seiten ab 1 gezählt. Ergänzt `AGENTS.md` und `erfassun
 - Der Geburtsname der Braut ist ihr Familienname, der verstorbene Mann steht nur im Witwenstand.
 - Das Alter steht nur in Herkunft_Stand, nicht noch einmal in der Bemerkung.
 - Der Pastor in Datteln heißt in KB006 „Körfchen“ (044-01).
+
+## Festlegungen aus den Bildern 49–54
+- Verbesserte Ziffern: die wahrscheinlichere Lesung mit `?` ins Feld, die andere in die Bemerkung.
+- Durchkreuzter Text einer anderen Heirat innerhalb eines Eintrags: `!`-Zeile „Vermerk“ mit Wortlaut und ID der gültigen Heirat.
+- Jahresabschluss ohne Tagesdatum: Datum_ISO nur das Jahr.
+- Dimissoriale für beide Brautleute: bei beiden in Herkunft_Stand.
+- Die Ligatur ae sieht bei diesem Schreiber wie ee aus, P und T sind im Anlaut gleich. In Namen, die der Zusammenhang nicht klärt, `?` und beide Lesungen in die Bemerkung.
