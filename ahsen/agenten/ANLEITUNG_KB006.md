@@ -76,3 +76,10 @@ Heiratsbuch, 65 Bilder, Seiten ab 1 gezählt. Ergänzt `AGENTS.md` und `erfassun
 - Legitimation eines vorehelichen Kindes: `!`-Zeile „Vermerk“ mit Wortlaut und ID der Heirat.
 - Fehlt der Jahresabschluss, Hinweis mit der erfassten Zahl bei der folgenden Jahresüberschrift.
 - Ab 1812 ist KB006 eine Reinschrift von anderer Hand. KB007 schreibt und unterschreibt Schumacher in dieser Zeit selbst, mit Nachträgen und Streichungen. Bei der Zusammenführung zählt für 1812 und später deshalb die Schreibung in KB007, am Bild geprüft. Erfasst wird KB006 trotzdem unabhängig.
+
+## Festlegungen aus den Bildern 43–48
+- Eingelegte Zettel: Heirat beim ersten Bild erfassen, auf dem sie zu lesen ist, KB_Seite „94a“. Verdeckter Text nach dem freien Bild, Hinweis in der Bemerkung. Auf den weiteren Aufnahmen derselben Seiten nur eine `!`-Zeile „Vermerk“ (doppelt fotografiert, erfasst auf Bild …).
+- Berufe in deutscher Schrift wie im Buch, Hinweis in der Bemerkung.
+- Der Geburtsname der Braut ist ihr Familienname, der verstorbene Mann steht nur im Witwenstand.
+- Das Alter steht nur in Herkunft_Stand, nicht noch einmal in der Bemerkung.
+- Der Pastor in Datteln heißt in KB006 „Körfchen“ (044-01).
