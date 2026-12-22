@@ -201,6 +201,19 @@ def ereignisse():
     return erg
 
 
+TOTGEB = re.compile(r"\bto(?:dt|d|t)[ -]?geb|\btotgeburt", re.I)
+
+
+def ist_totgeburt(z):
+    """Totgeburt laut Alter, Todesursache, Stand, Vorname oder einem Teil der Bemerkung, der damit beginnt.
+    Unsichere Angaben („totgeboren?“, „totgeboren bzw. …“) und Hinweise bei der Mutter zählen nicht."""
+    for f in ("Alter", "Todesursache", "Stand_Beruf_Ort", "Stand_Beruf", "VN"):
+        if TOTGEB.search(z.get(f) or ""):
+            return True
+    return any(re.match(r"(?:to(?:dt|t)geboren|totgeburt)\b(?!\?| bzw)", t.strip(), re.I)
+               for t in (z.get("Bemerkung") or "").split(";"))
+
+
 def sterbedatum(z):
     return z["Datum_Tod"] or z["Datum_Begraebnis"]
 
@@ -218,18 +231,20 @@ def ds_jahre(erg, ziel):
     zeilen = []
     for ort in ORTE:
         n = defaultdict(Counter)
-        for art, d, _ in erg[ort]:
+        for art, d, z in erg[ort]:
             j = jahr(d)
             if j:
                 n[j][art] += 1
+                if art == "Sterbefälle" and ist_totgeburt(z):
+                    n[j]["Totgeburten"] += 1
         if not n:
             continue
         nur_taufen = ort != "Horneburg"
         for j in range(min(n), max(n) + 1):
             c = n.get(j, Counter())
             tauf = c["Taufen"] if (c["Taufen"] or not nur_taufen) else ""
-            zeilen.append([ort, j, tauf, c["Heiraten"], c["Sterbefälle"]])
-    schreib(ziel / "jahre.csv", ["Ort", "Jahr", "Taufen", "Heiraten", "Sterbefaelle"], zeilen)
+            zeilen.append([ort, j, tauf, c["Heiraten"], c["Sterbefälle"], c["Totgeburten"]])
+    schreib(ziel / "jahre.csv", ["Ort", "Jahr", "Taufen", "Heiraten", "Sterbefaelle", "Totgeburten"], zeilen)
 
 
 def ds_monate(erg, ziel):
@@ -490,7 +505,7 @@ def alter_aus_angabe(text):
     Keine Zahl ('infans', 'alt'), unsichere Lesung ('?'), Spannen ('bis 60 J.'), 'Lebensjahr' und
     Totgeburten ergeben None. 'Neugeborenes' zählt als 0."""
     t = (text or "").strip()
-    if not t or "?" in t or re.search(r"totgeb|bis\s+\d|Lebensjahr|bei der Geburt", t, re.I):
+    if not t or "?" in t or re.search(r"to(?:dt|d|t)[ -]?geb|bis\s+\d|Lebensjahr|bei der Geburt", t, re.I):
         return None
     if re.search(r"Neugeboren", t, re.I):
         return 0.0
@@ -584,7 +599,7 @@ def ds_lebensalter(ziel):
         vorher = len(zeilen)
         ids = [i.strip() for i in p["Tod_ID"].split(",")]
         saetze = [sta[i] for i in ids if i in sta] + [kb[i] for i in ids if i in kb]
-        if any(re.search(r"totgeb", s.get("Alter", ""), re.I) for s in saetze):
+        if any(ist_totgeburt(s) for s in saetze):
             continue
         geschlecht = p["Geschlecht"] if p["Geschlecht"] in ("m", "w") else next(
             (s["Geschl"] for s in saetze if s.get("Geschl") in ("m", "w")), "")
@@ -732,7 +747,7 @@ def ds_todesursachen(ziel):
                 person[i.strip()] = p
     zaehl, abdeckung, gesehen, fehlt = Counter(), defaultdict(lambda: [0, 0]), set(), Counter()
     for s in lies(HOR / "sterbefaelle.csv"):
-        if s["Signatur"].startswith("KB014") or re.search(r"totgeb", s["Alter"], re.I):
+        if s["Signatur"].startswith("KB014") or ist_totgeburt(s):
             continue
         d = s["Datum_Tod"] or s["Datum_Begraebnis"]
         j = jahr(d)

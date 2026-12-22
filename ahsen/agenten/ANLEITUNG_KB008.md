@@ -30,7 +30,8 @@ Ergänzt `AGENTS.md` und `erfassung/README.md`. Muster: `sterbefaelle/KB008_002-
 - Überschriebene, nicht sicher lesbare Tagesziffer: ISO-Datum nur Jahr und Monat, mögliche Lesungen in der Bemerkung.
 - Einträge außerhalb der Zeitfolge in Buchreihenfolge lassen, Hinweis in der Bemerkung. Unterschriften unter den Jahren als `!`-Zeilen.
 - Mehrere Personen in einem Eintrag: je Person eine Zeile, gegenseitig verweisen.
-- Namenlose Totgeburten, Jahresüberschriften, Jahresabschlüsse, Vermerke, Zettel, Gestrichenes und Leerseiten als `!`-Zeilen. Nennt ein Abschluss Zahlen, mit den Einträgen des Jahres abgleichen.
+- Namenlose Totgeburten sind normale Sterbefälle (Jörg 12/2026): VN Wortlaut des Buches, NN vom Vater (unehelich: von der Mutter), Alter „Todtgeboren“, in der Bemerkung „totgeboren“. Kinder, die nach der Geburt noch gelebt haben („statim post partum“), sind keine Totgeburten.
+- Jahresüberschriften, Jahresabschlüsse, Vermerke, Zettel, Gestrichenes und Leerseiten als `!`-Zeilen. Nennt ein Abschluss Zahlen, mit den Einträgen des Jahres abgleichen.
 - Echte Sterbefälle, die nachgetragen sind, normal erfassen und den Nachtrag in der Bemerkung nennen.
 
 ## Lesen
