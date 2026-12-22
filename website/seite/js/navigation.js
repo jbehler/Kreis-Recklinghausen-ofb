@@ -59,6 +59,8 @@
       if (id === aktiv[0]) a.setAttribute('aria-current', 'page');
       themen.append(a);
     }
+    document.querySelector('#feedback-link').href = 'feedback.html?' +
+      new URLSearchParams({ort: ort.value, bereich: aktiv ? aktiv[0] : seite});
     const sichtbar = aktiv ? [aktiv[0]]
       : seite === 'quellen' ? ['stand', 'methode']
       : seite === 'netz' ? ['netz']

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback · Ortsfamilienbücher Kreis Recklinghausen</title>
+  <link rel="stylesheet" href="css/basis.css">
+  <link rel="stylesheet" href="css/ansicht.css">
+  <link rel="stylesheet" href="css/feedback.css">
+  <script defer src="js/personenbelege.js"></script>
+  <script defer src="js/feedback.js"></script>
+</head>
+<body>
+  <main class="feedback">
+    <nav><a id="feedback-zurueck" href="./">← Ortsfamilienbücher</a></nav>
+    <h1>Feedback</h1>
+    <p>Fehler gefunden, Ergänzung oder Idee? Schreib es hier, anonym und ohne Anmeldung.</p>
+    <noscript><p>Für das Formular muss JavaScript aktiviert sein.</p></noscript>
+    <form id="feedback-formular">
+      <label for="feedback-bereich">Bereich der Website</label>
+      <select id="feedback-bereich" name="bereich" required>
+        <option value="">Bitte wählen</option>
+        <option value="allgemein">Allgemein / gesamte Website</option>
+        <option value="person">Personenseite</option>
+        <optgroup label="Übersicht">
+          <option value="uebersicht">Übersicht allgemein</option>
+          <option value="jahre">Ereignisse im Zeitverlauf</option>
+          <option value="quellzeit">Quellen im Zeitverlauf</option>
+        </optgroup>
+        <optgroup label="Familiennetz">
+          <option value="netz">Familiennetz allgemein</option>
+          <option value="stammbaum">Vorfahren und Nachfahren</option>
+          <option value="verbindung">Verbindung und Beziehungsdiagramm</option>
+          <option value="merkliste">Merkliste</option>
+        </optgroup>
+        <optgroup label="Namen">
+          <option value="wolke">Wortwolke</option>
+          <option value="wikitree">WikiTree-Links</option>
+          <option value="familien">Familiennamen</option>
+          <option value="vornamen">Vornamen</option>
+        </optgroup>
+        <optgroup label="Auswertungen">
+          <option value="monate">Jahreslauf</option>
+          <option value="heiratsalter">Heiratsalter</option>
+          <option value="erstes-kind">Erstes Kind</option>
+          <option value="berufe">Berufe</option>
+          <option value="kinder">Kindersterblichkeit</option>
+          <option value="lebenserwartung">Lebensalter</option>
+          <option value="todesursachen">Todesursachen</option>
+        </optgroup>
+        <optgroup label="Quellen">
+          <option value="quellen">Quellen und Bearbeitungsstand</option>
+        </optgroup>
+      </select>
+      <label for="feedback-ort">Ortsfamilienbuch</label>
+      <select id="feedback-ort" name="ort">
+        <option>Alle / nicht ortsbezogen</option>
+        <option>Horneburg</option><option>Datteln</option><option>Waltrop</option><option>Ahsen</option>
+      </select>
+      <div id="feedback-personenfeld" hidden>
+        <label for="feedback-person">Person im Ortsfamilienbuch (Name oder ID)</label>
+        <input id="feedback-person" name="person" maxlength="200" autocomplete="off">
+      </div>
+      <label for="feedback-text">Dein Feedback</label>
+      <textarea id="feedback-text" name="text" rows="8" maxlength="4000" required aria-describedby="feedback-hinweis"></textarea>
+      <div class="feedback-koeder" aria-hidden="true">
+        <label>Nicht ausfüllen <input name="website" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <div id="feedback-hinweis">
+        <p>Bitte keine Kontaktdaten und keine Angaben zu lebenden Personen eintragen. Mailadressen im Text werden vor dem
+          Speichern entfernt. Eine Antwort ist deshalb nicht möglich.</p>
+        <p>Gespeichert werden nur Zeitpunkt und deine Angaben im Formular, in einer privaten Google-Tabelle des Projekts.
+          Beim Absenden erfährt Google technisch bedingt deine IP-Adresse, das Projekt sieht sie nicht.</p>
+      </div>
+      <button type="submit">Feedback senden</button>
+    </form>
+    <p id="feedback-status" role="status" tabindex="-1"></p>
+  </main>
+</body>
+</html>

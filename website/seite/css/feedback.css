@@ -1,0 +1,19 @@
+.feedback { max-width: 640px; margin: 0 auto; padding: 20px 16px 48px; }
+.feedback h1 { margin: 12px 0 0; font: 400 clamp(32px, 4vw, 46px)/1.1 var(--font-anthropic-serif); color: var(--tinte); }
+.feedback nav a { color: var(--akzent); font-size: .875rem; }
+.feedback form { display: flex; flex-direction: column; gap: 6px; }
+.feedback label { margin-top: 12px; font-weight: 600; }
+#feedback-personenfeld { display: flex; flex-direction: column; gap: 6px; }
+.feedback :is(select, input, textarea) {
+  width: 100%; padding: 10px; font: inherit; color: var(--color-fg); background: var(--color-panel);
+  border: 1px solid var(--color-fg-muted); border-radius: var(--cds-radius);
+}
+.feedback textarea { resize: vertical; }
+#feedback-hinweis { color: var(--color-fg-muted); font-size: .875rem; }
+#feedback-hinweis p { margin: 6px 0; }
+.feedback button {
+  align-self: flex-start; padding: 10px 18px; font: inherit; font-weight: 600; cursor: pointer;
+  color: var(--color-panel); background: var(--akzent); border: 0; border-radius: var(--cds-radius);
+}
+.feedback button:disabled { opacity: .5; cursor: default; }
+.feedback-koeder { position: absolute; left: -9999px; }

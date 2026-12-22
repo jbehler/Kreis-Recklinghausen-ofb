@@ -121,6 +121,11 @@ Suchart auf jedes Paar einzeln angewendet. Das Netz hebt die gefundenen Wege gem
 hervor. Blau verbindet Person 1 und 2, Grün 1 und 3, Violett 2 und 3.
 Auf gemeinsamen Strecken laufen die Farben nebeneinander. Jedes verbundene Paar hat ein eigenes Beziehungsdiagramm mit PNG-Export.
 
+**Feedback** – `feedback.html` ist das zentrale, anonyme Formular mit Auswahl des Websitebereichs. Der Link in der
+Navigation übergibt Ort und geöffneten Bereich, der Link auf der Personenseite die Personen-ID. Empfänger ist ein
+Google Apps Script, Code und Einrichtung stehen in `website/feedback/`. Es gibt bewusst kein Mail- oder Namensfeld
+(Vorgabe Jörg 12/2026: keine personenbezogenen Daten sammeln). Neue Abschnitte der Website auch dort im Dropdown ergänzen.
+
 ## Lokal ansehen
 ```
 pip install numpy wordcloud        # einmalig; ohne wordcloud fehlen nur die Wortwolken

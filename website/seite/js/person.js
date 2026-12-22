@@ -105,6 +105,7 @@
     for (const richtung of ['vorfahren', 'nachfahren']) {
       feld(richtung).href = netzadresse + '/' + richtung;
     }
+    feld('feedback').href = 'feedback.html?person=' + encodeURIComponent(id);
     feld('netzlinks').hidden = false;
     feld('merken').prepend(ofbMerkliste.kaestchen(id, person.name));
     feld('merken').hidden = false;
