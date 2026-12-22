@@ -1,0 +1,68 @@
+AHS_KB002_4-004-01|004|4|Begr. 20 martii||1748-03-20|Niclas|Kuhoff|m||||||||Fortsetzung von 1748, Seite ohne Jahreszahl am Kopf; Anfang von martii verbessert|0.07 0.025 0.515 0.055
+AHS_KB002_4-004-02|004|4|Begr. 3 April||1748-04-03|Joan Henricus|Bekelman|m|||||||||0.07 0.049 0.515 0.079
+AHS_KB002_4-004-03|004|4|Begr. 8 April||1748-04-08|Catharina|Homans|w|||||||||0.07 0.072 0.515 0.102
+AHS_KB002_4-004-04|004|4|Begr. 4 maji||1748-05-04|Joan|Niehaus|m|||||||||0.07 0.10 0.515 0.129
+AHS_KB002_4-004-05|004|4|Begr. 3 Aug||1748-08-03|Herman|Dammen|m|||||||||0.07 0.122 0.515 0.152
+AHS_KB002_4-004-06|004|4|Begr. 3 7bris?||1748|Anna|Wefers?|w|||||||Datum_Begraebnis, NN|Monatsziffer 7 oder 9, der Eintrag steht zwischen dem 3 Aug und dem 15 7bris; Wefers oder Wesers|0.07 0.147 0.515 0.177
+AHS_KB002_4-004-07|004|4|Begr. 15 7bris||1748-09-15|Bernd|Kalfhaus|m|||||||||0.07 0.172 0.515 0.202
+AHS_KB002_4-004-08|004|4|Begr. 7 8bris||1748-10-07|Joan|Bocker|m|||||||||0.07 0.192 0.515 0.222
+AHS_KB002_4-004-09|004|4|ohne Datum||1748|Joan Henrich|Homan|m||||||||Ohne Tag und Monat, steht zwischen dem 7 8bris und dem 5 xbris|0.07 0.214 0.515 0.244
+AHS_KB002_4-004-10|004|4|Begr. 5 xbris||1748-12-05|Diterich|Niehaus|m|||||||||0.07 0.234 0.515 0.264
+AHS_KB002_4-004-11|004|4|Begr. 29 martii 1749||1749-03-29|Albert|Veldhaus|m||||||||Jahreszahl 1749 steht hinter dem Namen, noch vor der Jahresüberschrift|0.07 0.255 0.515 0.285
+AHS_KB002_4-004-12|004|4|Begr. 1 maji||1749-05-01|Joan Christopher|Rove|m|||||||||0.07 0.325 0.515 0.355
+AHS_KB002_4-004-13|004|4|Begr. 4 Julii||1749-07-04|Elisabeth|Sandman|w|||||||||0.07 0.344 0.515 0.374
+AHS_KB002_4-004-14|004|4|Begr. 7 7bris||1749-09-07|Maria|Nierhoff|w|||||||||0.07 0.367 0.515 0.396
+AHS_KB002_4-004-15|004|4|Begr. 29 7bris||1749-09-29|Anna Cath.|Gesman|w|||||||||0.07 0.388 0.515 0.418
+AHS_KB002_4-004-16|004|4|Begr. 13 9bris||1749-11-13|Anna Catharina|Rewinckel|w||||||||Tag steht unter der Zeile|0.07 0.413 0.515 0.448
+AHS_KB002_4-004-17|004|4|Begr. 14 9bris||1749-11-14|Angela|Busman|w|||||||||0.07 0.448 0.515 0.477
+AHS_KB002_4-004-18|004|4|Begr. 9 jan:||1750-01-09|Jorgen|Muhlenberg|m||||||||Vor der 9 ein verwischter Strich|0.07 0.478 0.515 0.508
+AHS_KB002_4-004-19|004|4|Begr. 12 April||1750-04-12|Anna|Middelman|w|||||||||0.07 0.505 0.515 0.534
+AHS_KB002_4-004-20|004|4|Begr. 15 April||1750-04-15|Margaretha|Breuckman|w||||||||Monat unter der Zeile|0.07 0.528 0.515 0.558
+AHS_KB002_4-004-21|004|4|Begr. 25 April||1750-04-25|Diterich Wilhemus|Stricker|m||||||||Monat unter der Zeile; Wilhemus so geschrieben|0.07 0.55 0.515 0.58
+AHS_KB002_4-004-22|004|4|Begr. 22 meij||1750-05-22|Nicolaus|Cruse|m|||||||||0.07 0.57 0.515 0.599
+AHS_KB002_4-004-23|004|4|Begr. 21? junii||1750-06|Wilhelmus|Druinck|m|||||||Datum_Begraebnis|Erste Ziffer des Tages überschrieben, 21 oder 11|0.07 0.591 0.515 0.621
+AHS_KB002_4-004-24|004|4|Begr. 16 julii||1750-07-16|Theodorus|Welphoff|m|||||||||0.07 0.613 0.515 0.643
+AHS_KB002_4-004-25|004|4|Begr. ? Aug||1750-08|Wilhelmus|Henckholt|m|||||||Datum_Begraebnis|Einstellige Tagesziffer nicht sicher lesbar, 1, 3 oder 9|0.07 0.635 0.515 0.664
+AHS_KB002_4-004-26|004|4|Begr. 21 Aug||1750-08-21|Anna Gertrud|Jackenkrol?|w|||||||NN|Ende des Familiennamens läuft in die Tagesziffer|0.07 0.658 0.515 0.688
+AHS_KB002_4-004-27|004|4|Begr. 5? Aug||1750-08|Margaretha|Amsbeck?|w|||||||Datum_Begraebnis, NN|Zweiter Buchstabe des Familiennamens verbessert, auch Asbeck möglich; Tag 5 oder 15|0.07 0.681 0.515 0.711
+AHS_KB002_4-004-28|004|4|Begr. 28 7bris||1750-09-28|Maria|Edelkamp?|w|||||||NN|Familienname in der Mitte verbessert|0.07 0.703 0.515 0.732
+AHS_KB002_4-004-29|004|4|Begr. 2 8bris||1750-10-02|Maria|Cruse|w|||||||||0.07 0.723 0.515 0.753
+AHS_KB002_4-004-30|004|4|Begr. 10 8bris||1750-10-10|Adolf|Sandman|m|||||||||0.07 0.741 0.515 0.771
+AHS_KB002_4-004-31|004|4|Begr. 11 8bris||1750-10-11|Anna Catharina|Betrams|w||||||||Monatsname im Falz angeschnitten|0.07 0.763 0.515 0.793
+AHS_KB002_4-004-32|004|4|Begr. 12 8bris||1750-10-12|Gertrud|Asbeck|w|||||||||0.07 0.788 0.515 0.818
+AHS_KB002_4-004-33|004|4|Begr. 12 8bris||1750-10-12|Herman|Prenger|m|||||||||0.07 0.809 0.515 0.839
+AHS_KB002_4-004-34|004|4|Begr. 12 8bris||1750-10-12|Elisabeth|Cruse|w|||||||||0.07 0.831 0.515 0.86
+AHS_KB002_4-004-35|004|4|Begr. 15 8bris||1750-10-15|Gertrud|Tilman|w|||||||||0.07 0.855 0.515 0.885
+AHS_KB002_4-004-36|004|4|Begr. 26? 8bris||1750-10|Johan Theodor|Schulte|m|||||||Datum_Begraebnis|Beide Ziffern des Tages überschrieben, wohl 26; Monatsname im Falz angeschnitten|0.07 0.877 0.515 0.907
+AHS_KB002_4-004-37|004|4|Begr. 21 8bris||1750-10-21|Margaretha|Schulte|w|||||||Datum_Begraebnis|Monatsname im Falz angeschnitten, 8 sichtbar|0.07 0.902 0.515 0.931
+AHS_KB002_4-004-38|004|4|Begr. 2 (Monat fehlt)||1750|Odilia|Schulte|w|||||||Datum_Begraebnis|Datum bricht am Seitenende nach der Ziffer 2 ab; steht zwischen Einträgen vom Oktober 1750|0.07 0.925 0.515 0.955
+AHS_KB002_4-004-39|004|5|Begr. 25 8bris||1750-10-25|Anna Gertrud|Kocks|w||||||||Fortsetzung von 1750, Seite ohne Jahreszahl am Kopf|0.51 0.019 1.00 0.049
+AHS_KB002_4-004-40|004|5|Begr. 16 8bris||1750-10-16|Joannes|Wefers?|m|||||||NN|Wefers oder Wesers|0.51 0.04 1.00 0.069
+AHS_KB002_4-004-41|004|5|Begr. 24 8bris||1750-10-24|Anna Maria|Holpers|w|||||||||0.51 0.061 1.00 0.09
+AHS_KB002_4-004-42|004|5|Begr. 28 8bris||1750-10-28|Angela|Pill|w|||||||||0.51 0.087 1.00 0.117
+AHS_KB002_4-004-43|004|5|Begr. 30 8bris||1750-10-30|Gertrudis|Pill|w|||||||||0.51 0.106 1.00 0.135
+AHS_KB002_4-004-44|004|5|Begr. 31 8bris||1750-10-31|Franciscus|Becker|m|||||||||0.51 0.127 1.00 0.157
+AHS_KB002_4-004-45|004|5|Begr. 4 9bris||1750-11-04|Herman|Kalfhus|m|||||||||0.51 0.147 1.00 0.177
+AHS_KB002_4-004-46|004|5|Begr. 15 9bris||1750-11-15|Joannes Bernardus|Schluter|m|||||||||0.51 0.169 1.00 0.199
+AHS_KB002_4-004-47|004|5|Begr. 22 9bris||1750-11-22|Joannes|Henckholt|m|||||||||0.51 0.192 1.00 0.222
+AHS_KB002_4-004-48|004|5|Begr. 1 Maij||1752-05-01|Christophorus|Klembt|m||||||||Schreiberwechsel, ab hier andere Hand; die Einträge Mai bis Juli 1752 sind nach dem Vermerk unter dem Juli Begräbnisse|0.51 0.251 1.00 0.281
+AHS_KB002_4-004-49|004|5|ohne Datum||1752|Frans|Böcker|m||||||||Kein eigener Tag, steht zwischen zwei Einträgen vom 1. Mai|0.51 0.276 1.00 0.306
+AHS_KB002_4-004-50|004|5|Begr. 1 maij||1752-05-01|Joan|Fimpeler?|m|||||||NN|Anfangsbuchstabe klein geschrieben und als f gelesen, vgl. Fimpeler/Timpeler|0.51 0.301 1.00 0.33
+AHS_KB002_4-004-51|004|5|Begr. 4to May||1752-05-04|Anna|Billikes|w|||||||||0.51 0.327 1.00 0.357
+AHS_KB002_4-004-52|004|5|Begr. 6to Maij||1752-05-06|Joan|Schlüter|m|||||||||0.51 0.35 1.00 0.38
+AHS_KB002_4-004-53|004|5|Begr. 6to May||1752-05-06|Elisabeth|Bömers|w|||||||||0.51 0.372 1.00 0.401
+AHS_KB002_4-004-54|004|5|Begr. 8vo May||1752-05-08|Gerardus|Breuckman|m|||||||||0.51 0.393 1.00 0.423
+AHS_KB002_4-004-55|004|5|Begr. 6to Maij||1752-05-06|Jodocus Wilhelmus|Schroeder|m||hujus Parochiae in annum 11mum Rector zelosissimus|||||Bemerkung|Plrm?: Rdus Domnus D. vor dem Namen; vor Rector ein Wort gestrichen; steht nach dem 8vo May|0.51 0.419 1.00 0.504
+AHS_KB002_4-004-56|004|5|Begr. 28 Maij||1752-05-28|Margaretha|Ruhoff?|w|||||||NN|Anfangsbuchstabe wie das R in Rector, auch Kuhoff möglich|0.51 0.503 1.00 0.532
+AHS_KB002_4-004-57|004|5|Begr. 29 May||1752-05-29|Gertrud|Fimpeler?|w|||||||NN|Großer Anfangsbuchstabe, F oder T|0.51 0.526 1.00 0.556
+AHS_KB002_4-004-58|004|5|Begr. 1ma Junij||1752-06-01|Elisabeth|Breuckman|w|||||||||0.51 0.549 1.00 0.579
+AHS_KB002_4-004-59|004|5|Begr. 4ta Juny||1752-06-04|Elisabeth|Becker|w|||||||||0.51 0.573 1.00 0.602
+AHS_KB002_4-004-60|004|5|Begr. 4ta Juny||1752-06-04|Diderich|Muhlenberg|m|||||||||0.51 0.594 1.00 0.624
+AHS_KB002_4-004-61|004|5|Begr. 15ta Juny||1752-06-15|Martin||m||ex hoc pago|||||VN|Geschrieben Martin ex hoc pago, die ersten beiden Wörter fast zusammen; Familienname nicht genannt|0.51 0.617 1.00 0.647
+AHS_KB002_4-004-62|004|5|Begr. 30 ejusd. (Juny)||1752-06-30|Anna Gertrud|Breuckman|w|||||||||0.51 0.641 1.00 0.67
+AHS_KB002_4-004-63|004|5|Begr. 8va (Julius)||1752-07-08|Jurgen|Drees|m||||||||Monatsüberschrift Julius|0.51 0.69 1.00 0.72
+AHS_KB002_4-004-64|004|5|Begr. 21ma (Julius)||1752-07-21|Diderich|Stücke|m|||||||||0.51 0.712 1.00 0.741
+AHS_KB002_4-004-65|004|5|Begr. 27 (Julius)||1752-07-27|Jann?|Drüinck|m|||||||VN, Geschl|Vorname verbessert, Jann oder Jenn|0.51 0.733 1.00 0.763
+AHS_KB002_4-004-66|004|5|Begr. 26? (Julius)||1752-07|Anna Angela|Billikes|w|||||||Datum_Begraebnis|Zweite Ziffer des Tages verbessert, 25 oder 26|0.51 0.758 1.00 0.788
+AHS_KB002_4-004-67|004|5|Tod 14ta (December) circa 9nam vespertinam; Begr. 16ta|1752-12-14|1752-12-16|Diderick Willem|Ophoff|m||||||uterque? Sacramentis rite munitus|Sakramente|obiit in Ahsen, sepultus ibidem; gegen 9 Uhr abends; Monatsüberschrift December; der Schlusssatz uterque? Sacramentis rite munitus unter [[AHS_KB002_4-004-68]] gilt wohl für beide Einträge|0.51 0.847 1.00 0.92
+AHS_KB002_4-004-68|004|5|Begr. 26ta ejusd. (December)||1752-12-26|Anna|Breuckmans|w||vidua||Joannis Fimpeler?||uterque? Sacramentis rite munitus|Ehepartner, Sakramente|Der Schlusssatz uterque? Sacramentis rite munitus gilt wohl auch für [[AHS_KB002_4-004-67]]|0.51 0.92 1.00 0.982

@@ -15,6 +15,17 @@ KB002_4;003;3;Jahresüberschrift;1746;sepulti sunt sequentes: Die Tage dieses Ja
 KB002_4;003;3;Jahresüberschrift;1747; (Datum_ISO=1747, Ausschnitt=0.51 0.554 1.00 0.577)
 KB002_4;003;3;Gestrichen;1748;Jahreszahl 1748? gestrichen, die richtige Überschrift folgt weiter unten (Datum_ISO=1748, Unsicher=Bemerkung, Ausschnitt=0.51 0.742 1.00 0.762)
 KB002_4;003;3;Jahresüberschrift;1748;sepulti sunt sequentes: Die Tage dieses Jahres sind Begräbnistage (Datum_ISO=1748, Ausschnitt=0.51 0.817 1.00 0.862)
+KB002_4;004;4;Jahresüberschrift;1749;"sepulti sequentes sunt: Die Tage dieses Jahres sind Begräbnistage und stehen hinter dem Namen; vor der Jahreszahl eine gestrichene 1 mit Endung ma (Datum_ISO=1749, Ausschnitt=0.07 0.281 0.515 0.327)"
+KB002_4;004;4;Jahresüberschrift;1750;"Letzte Ziffer von Buchstaben der nächsten Zeile durchkreuzt; die Tage stehen wie 1749 hinter dem Namen. Eine Überschrift 1751 gibt es nicht, auf 1750 folgt Anno 1752 (Datum_ISO=1750, Ausschnitt=0.07 0.473 0.515 0.489)"
+KB002_4;004;5;Jahresüberschrift;Anno 1752;Dritte Ziffer durch durchscheinende Tinte undeutlich, 5 oder 6. 1752 ergibt sich aus der Stellung zwischen 1750 und Anno 1753 (Datum_ISO=1752, Unsicher=Datum_ISO, Ausschnitt=0.51 0.226 1.00 0.249)
+KB002_4;004;5;Vermerk;Julius 1752;sepulti hi sunt administrante p. t. parochiam R? P. Ezechiele Billefeld: Die Vorstehenden wurden begraben, als P. Ezechiel Billefeld die Pfarrei verwaltete (Datum_ISO=1752-07, Unsicher=Bemerkung, Ausschnitt=0.51 0.784 1.00 0.842)
+KB002_4;005;6;Jahresüberschrift;Anno 1753;Am rechten Rand dieser Seite sind die Zeilenenden verblasst (Datum_ISO=1753, Ausschnitt=0.05 0.022 0.515 0.048)
+KB002_4;005;6;Gestrichen;22da July;Zwei Zeilen, die obere durch Verwischen unleserlich, darunter 22da July, beide durchgestrichen (Datum_ISO=1753-07-22, Unsicher=Bemerkung, Ausschnitt=0.05 0.495 0.515 0.55)
+KB002_4;005;7;Jahresüberschrift;Anno 1754;Hinter der Jahreszahl Haxdiaeusi? Monasteriensi?, zweites Wort am Rand nach unten geschrieben (Datum_ISO=1754, Unsicher=Bemerkung, Ausschnitt=0.51 0.028 1.00 0.077)
+KB002_4;006;8;Jahresüberschrift;1754;"Fortsetzung des Jahres, Jahreszahl am Seitenkopf wiederholt; am rechten Rand dieser Seite sind die Zeilenenden verblasst (Datum_ISO=1754, Ausschnitt=0.05 0.028 0.505 0.054)"
+KB002_4;006;8;Jahresüberschrift;1755; (Datum_ISO=1755, Ausschnitt=0.05 0.296 0.505 0.323)
+KB002_4;006;9;Jahresüberschrift;1755;Fortsetzung des Jahres, Jahreszahl am Seitenkopf wiederholt (Datum_ISO=1755, Ausschnitt=0.50 0.022 1.00 0.053)
+KB002_4;006;9;Jahresüberschrift;1756; (Datum_ISO=1756, Ausschnitt=0.50 0.711 1.00 0.739)
 KB008;001;;Einband;;Innenseite des Einbands mit Archivzettel: Ahsen, Dieses Kirchenbuch nr. 8 von 120 + 119 Seiten enthält, Trauungen (Jahreszahlen geschwärzt), Tote 1779-1828, Der Diözesanarchivar (Unterschrift), 4.11.71. Rechte Seite leer. Keine Einträge (Ausschnitt=0.00 0.00 1.00 1.00)
 KB008;002;;Leerseite;;Linke Seite ist ein leeres graues Vorsatzblatt (Ausschnitt=0.00 0.00 0.50 1.00)
 KB008;002;1;Jahresüberschrift;1779;Beginn des Buches mit Seite 1. Am linken Rand sind bei allen Einträgen dieser Seite die Zehnerziffern oder ganze Tagesziffern im Falz abgeschnitten (Datum_ISO=1779, Ausschnitt=0.50 0.05 1.00 0.097)
