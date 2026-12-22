@@ -48,3 +48,10 @@ Heiratsbuch, 65 Bilder, Seiten ab 1 gezählt. Ergänzt `AGENTS.md` und `erfassun
 - Schumacher schreibt „Fimbler“ mit Querstrich wie in seinem F („Foss“, „Finke“), sein T („Timte“) hat keinen. Weiter mit `?`.
 - Doppelbuchstaben bei Schumacher genau zählen: „Höltter“ (016-03) hat zwei t.
 - Die gespeicherten Lesungen von KB007 sind schwächer. Stichprobe am Bild: 12.11.1793, 1.7.1797, 10.7.1797, Borken, Homan, Endepoet und Wyschen stehen auch dort. Bei Abweichungen deshalb KB006 am Bild prüfen und die eigene Lesung behalten.
+
+## Festlegungen aus den Bildern 19–24
+- Unterstrichenes „S“ zwischen zwei Namen: „s.“, wohl sive, beim Familiennamen belassen. „in Balken“ gehört ebenfalls zum Familiennamen.
+- Schreibungen wechseln je Stelle (Schluiter, Schlüiter, Schlüter), nichts vereinheitlichen.
+- Anfangs-J vor Konsonant als I schreiben (Immenkamp, Isbroch).
+- Steht die Unterschrift nur unter dem Jahresabschluss, Hinweis in der Bemerkung.
+- Vergleich mit KB007: nur den Zeitraum des gespeicherten Pakets abfragen, damit das nächste Paket unabhängig bleibt.
