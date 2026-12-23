@@ -19,7 +19,7 @@ Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 7 Nr. 867, Kirchenbuchduplikat (CC B
 - Taufen und Heiraten auf den anderen Seitenhälften nicht erfassen, nur eine `!`-Zeile „Nicht erfasst“ mit Art und Jahr.
 - Titelblätter, Abschlüsse und Leerseiten als `!`-Zeilen. Abschlusszahlen mit den Einträgen vergleichen.
 - Bild 113: je Verstorbenem eine `!`-Zeile „Todtenliste“ mit allen Angaben und der ID des Registereintrags 1830, falls vorhanden. Ist Bild 117 noch nicht erfasst, die Registernummer nennen, aber als „Register 1830 Nr. 12“ und nie als „Nr. 12/1830“ (sonst schlägt die Nummernprüfung bei Bild 117 an).
-- Bild 141: eine `!`-Zeile „Totenschein“ mit vollem Wortlaut und Datum. Ob der Fall ein eigener Sterbefall wird, entscheidet Jörg.
+- Bild 141: eine `!`-Zeile „Totenschein“ mit vollem Wortlaut und Datum. Zusätzlich eigener Sterbefall `AHS_P7_867-141-01` (Jörg 12/2026).
 
 ## Felder
 - Bemerkung beginnt mit „Nr. 1/1828“ (laufende Nummer des Registers), danach Uhrzeit, Hinterbliebene, Kirchhof, Weiteres.

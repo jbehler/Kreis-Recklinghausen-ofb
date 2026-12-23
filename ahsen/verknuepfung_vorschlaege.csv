@@ -115,6 +115,7 @@
 ;Heirat->Taufe;AHS_KB013-010-03:B;AHS_KB003-093-04;60;"Johannes Bernardus (1822-11-01); Alter exakt (33.2 J. vs. 33.2 J.)"
 ;Heirat->Taufe;AHS_KB013-010-03:F;AHS_KB003-102-06;80;"Anna Gertrudis (1825-09-30); Alter exakt (30.3 J. vs. 30.3 J.); Vater passt, Mutter ähnlich geschrieben (Bertelt)"
 ;Heirat->Taufe;AHS_KB013-010-03:F;AHS_KB003-095-05;47;"Anna Clara Gertrudis (1823-11-28); Alter ~32.2 J. vs. 30.3 J.; Vater passt, Mutter ähnlich geschrieben (Bertelt)"
+;Heirat->Taufe;AHS_KB013-010-04:B;AHS_KB004-111-04;80;"Joes Hermannus (1830-08-22); Alter exakt (25.7 J. vs. 25.8 J.); Vater passt, Mutter ähnlich geschrieben (Steven)"
 ;Heirat->Taufe;AHS_KB013-014-04:B;AHS_KB003-082-06;62;"Wilhelmus Ernestus (1819-12-08); Alter passt (38.4 J. vs. 39.0 J.); Vater passt, Mutter ähnlich geschrieben (Damme)"
 ;Heirat->Taufe;AHS_KB013-017-05:B;AHS_KB009-004-10;70;"Johann Bernard (1833-11-29); Alter passt (26.9 J. vs. 28.0 J.); Vater passt, Mutter ähnlich geschrieben (Hölter)"
 ;Heirat->Taufe;AHS_KB013-022-04:F;AHS_KB009-017-06;55;"Maria Sophia (1838-09-30); Alter ~26.1 J. vs. 28.1 J.; Vater passt, Mutter ähnlich geschrieben (Schumann)"
@@ -193,6 +194,8 @@
 ;Taufe->Heirat;AHS_KB003-055-09;AHS_KB006-014-02;75;Brautpaar Joes Theodorus Redeman ⚭ Anna Maria Gödde 1793-10-08 (Vornamen weichen ab, in der Taufe Joannes Theodorus / Anna Elisabetha)
 ;Taufe->Heirat;AHS_KB003-068-05;AHS_KB006-014-02;75;Brautpaar Joes Theodorus Redeman ⚭ Anna Maria Gödde 1793-10-08 (Vornamen weichen ab, in der Taufe Joannes Theodorus / Maria Elisabetha)
 ;Taufe->Heirat;AHS_KB003-103-03;AHS_KB007-053-01;70;Brautpaar Henricus Schlarenwirth ⚭ Anna Sibilla Hülsmann 1826-11-21 (Taufe 389 T. vor Heirat)
+;Taufe->Heirat;AHS_KB004-116-04;AHS_KB007-052-03;90;Brautpaar Henricus Schlüter ⚭ Gertrudis Hölter 1826-11-21 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB004-116-04;AHS_KB010-003-06;70;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (Taufe 685 T. vor Heirat, 2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-004-11;AHS_KB010-003-06;90;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-004-11;AHS_KB007-052-03;90;Brautpaar Henricus Schlüter ⚭ Gertrudis Hölter 1826-11-21 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-010-06;AHS_KB010-003-06;90;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (2 mögliche Heiraten)
