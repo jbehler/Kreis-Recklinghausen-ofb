@@ -473,6 +473,23 @@ for (q_, z_) in sorted(_pp):
                 fam_uf.u(a, b) if rb.startswith("H:") else fam_uf.u(b, a)
 # Ebenso Person=Person für Bräutigam UND Braut zweier Heiratseinträge, z. B. Entlassschein = Trauung: eine Familie
 _h_ids = {h["ID"] for h in heiraten}
+# Bei nur einem genannten Elternteil gibt es keinen automatischen Paarvergleich.
+# Eine bestätigte Ehe liefert die Familie, ohne den fehlenden Elternteil als
+# Erwähnung im Taufbuch zu erfinden.
+einzel_ehen = {}
+for typ, taufe, ehe in sorted(ERZWUNGEN):
+    if typ != "Taufe->Heirat" or ehe not in _h_ids:
+        continue
+    vater, mutter = f"T:{taufe}:V", f"T:{taufe}:M"
+    if (vater in info) == (mutter in info):
+        continue
+    if einzel_ehen.setdefault(taufe, ehe) != ehe:
+        raise ValueError(f"Widersprüchliche Elternfamilien für {taufe}")
+    if vater in info:
+        uf.u(vater, f"H:{ehe}:B")
+    else:
+        uf.u(mutter, f"H:{ehe}:F")
+    fam_uf.u(f"TC:{taufe}", f"H:{ehe}")
 for (q_, z_) in sorted(_pp):
     mq, mz = re.match(r"H:(.+):B$", q_), re.match(r"H:(.+):B$", z_)
     if mq and mz and {mq.group(1), mz.group(1)} <= _h_ids \
@@ -839,7 +856,7 @@ heirat_by_id = {h_["ID"]: h_ for h_ in heiraten + heiraten_sta}
 KEINE_TAUFE = []
 _kj = defaultdict(list)
 for t_ in taufen:
-    if f"TC:{t_['ID']}" in tc_key and jahr(t_["Datum_ISO"]):
+    if (f"TC:{t_['ID']}" in tc_key or t_["ID"] in einzel_ehen) and jahr(t_["Datum_ISO"]):
         _kj[f"TC:{t_['ID']}"].append(jahr(t_["Datum_ISO"]))
 def kinderjahre(knoten):
     r = fam_uf.f(knoten)
@@ -1092,6 +1109,9 @@ for t in taufen:
     tc = f"TC:{t['ID']}"
     if tc in tc_key:
         f = fam_von_knoten(tc, f"T:{t['ID']}:V", f"T:{t['ID']}:M")
+    elif t["ID"] in einzel_ehen:
+        ehe = einzel_ehen[t["ID"]]
+        f = fam_von_knoten(tc, f"H:{ehe}:B", f"H:{ehe}:F")
     else:
         # nur ein Elternteil bekannt -> eigene Familie je Taufe
         v, mu = f"T:{t['ID']}:V", f"T:{t['ID']}:M"
