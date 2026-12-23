@@ -17,16 +17,23 @@ def tabelle(pfad):
         yield from csv.DictReader(f, delimiter=";")
 
 
-def bereich(ordner, sig):
+def bereiche(ordner, sig):
     """Vereinbarte Teilerfassung eines Buches aus <ordner>/teilerfassung.csv (Signatur;von;bis;Grund).
-    Gibt (von, bis, Grund) zurück oder None, wenn das ganze Buch erfasst wird."""
+    Eine Zeile je Bildbereich. Leere Liste, wenn das ganze Buch erfasst wird."""
     pfad = ordner / "teilerfassung.csv"
     if not pfad.exists():
-        return None
-    for r in tabelle(pfad):
-        if r["Signatur"] == sig:
-            return int(r["von"]), int(r["bis"]), r.get("Grund", "")
-    return None
+        return []
+    return [(int(r["von"]), int(r["bis"]), r.get("Grund", "")) for r in tabelle(pfad) if r["Signatur"] == sig]
+
+
+def bildliste(ort, sig):
+    """Scanordner und Bildindex. P 7 (P7_867) liegt unter scans/LAV_P7_00867 mit den Spalten des Landesarchivs."""
+    scans = ort / "scans" / (f"LAV_P7_{int(sig[3:]):05d}" if sig.startswith("P7_") else sig)
+    index = {}
+    for r in tabelle(scans / "index.csv"):
+        r["Link"] = r.get("Matricula_Link") or r["DFG_Link"]
+        index[int(r.get("pg") or r["Bild"])] = r
+    return scans, index
 
 
 def fertig(pfad, sig):
@@ -129,7 +136,7 @@ def konvertieren(ort, ordner, art, sig, bild, lesung):
         basis = Path(tmp)
         kopie = basis / ordner.relative_to(ort)
         kopie.mkdir(parents=True)
-        for p in (*ordner.glob("KB*_*.txt"), *ordner.glob("ZR*_*.txt")):
+        for p in (*ordner.glob("KB*_*.txt"), *ordner.glob("ZR*_*.txt"), *ordner.glob("P7_*.txt")):
             shutil.copyfile(p, kopie / p.name)
         for p, daten in neu.items():
             (kopie / p.name).write_bytes(daten)

@@ -2776,7 +2776,7 @@ dash.draw('quellzeit', (el) => {
   });
   const start = (k) => d3.min([...k.hell, ...k.kraeftig], (s) => s[0]) ?? 9999;
   const artFolge = ['Taufen', 'Heiraten', 'Sterbefälle'];
-  const katFolge = ['Kirchenbücher', 'Standesamt', 'Zivilstandsregister', 'Register', 'Abschriften', 'Auswärtige Kirchenbücher', 'Entnazifizierungs- und NS-Akten'];
+  const katFolge = ['Kirchenbücher', 'Kirchenbuchduplikate', 'Standesamt', 'Zivilstandsregister', 'Register', 'Abschriften', 'Auswärtige Kirchenbücher', 'Entnazifizierungs- und NS-Akten'];
   const baum = d3.groups(rows, (r) => r.Kategorie).map(([kat, kr]) => {
     const baende = d3.groups(kr, (r) => r.Band).map(([band, br]) => {
       const rang = (k) => artFolge.includes(k.r.Art) ? artFolge.indexOf(k.r.Art) : 9;

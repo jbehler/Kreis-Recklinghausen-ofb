@@ -11,6 +11,7 @@ BESONDERHEITEN = {
     "DAT_KB022": "Nummerierte namenlose Not-/Totgeburten mitzählen. Weber? und Höfner? laut Buchanleitung markieren.",
     "WAL_KB028": "Auch namenlose Totgeburten zählen für Bildposition und Jahrgang. Begräbnisort festhalten. Kleine Daten beim Alter übernehmen.",
     "WAL_KB026": "1874 schließt an KB022_1 an. Wohnort-Abkürzungen beibehalten.",
+    "AHS_P7_867": "ahsen/agenten/ANLEITUNG_P7_867.md zuerst lesen. Ein Jahrgang läuft über Doppelseiten: Name rechts, übrige Spalten auf dem nächsten Bild links. Mit der laufenden Nr. verbinden.",
     "AHS_KB015": "Zweizeilige Einträge, angeschnittene Paten und eingeschobene Blätter beachten. Dito bei Zwillingen vermerken.",
 }
 

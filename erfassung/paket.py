@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 from auftrag import auftrag
-from bestand import bereich, fertig, letzter, sichern, tabelle
+from bestand import bereiche, bildliste, fertig, letzter, sichern, tabelle
 from bilder import ausschnitte, original
 from kurz import folge, grenzen, lesen
 
@@ -43,7 +43,7 @@ def main():
     gruppe.add_argument("--status", action="store_true")
     args = parser.parse_args()
     sig = args.signatur
-    if not re.fullmatch(r"KB\d{3}(_\d+)?|ZR\d{3}", sig) or (args.ort == "horneburg" and sig.split("_")[0] == "KB014"):
+    if not re.fullmatch(r"KB\d{3}(_\d+)?|ZR\d{3}|P7_\d+", sig) or (args.ort == "horneburg" and sig.split("_")[0] == "KB014"):
         parser.error("Unzulässige Signatur")
     if (args.blind or args.detail or args.pruefen or args.speichern) and not args.bild:
         parser.error("--bild erforderlich")
@@ -58,8 +58,7 @@ def main():
     kacheln = ROOT / "tiles" / ("erfassung_nativ" if args.nativ else "erfassung")
     ort = ROOT / args.ort
     buch = ORTE[args.ort] + "_" + sig
-    scans = ort / "scans" / sig
-    index = {int(r["pg"]): r for r in tabelle(scans / "index.csv")}
+    scans, index = bildliste(ort, sig)
     if args.bild is not None and args.bild not in index:
         parser.error("Bild fehlt im Index")
     if args.ort == "horneburg":
@@ -82,10 +81,11 @@ def main():
         paket = [args.bild]
     else:
         getan = fertig(ordner / "fortschritt.txt", sig)
-        teil = bereich(ordner, sig)
-        if teil:
-            print(f"{buch} Teilerfassung Bilder {teil[0]}–{teil[1]}" + (f" ({teil[2]})" if teil[2] else ""))
-        offen = auswahl({i: r for i, r in index.items() if not teil or teil[0] <= i <= teil[1]}, getan, anzahl)
+        teile = bereiche(ordner, sig)
+        for von, bis, grund in teile:
+            print(f"{buch} Teilerfassung Bilder {von}–{bis}" + (f" ({grund})" if grund else ""))
+        offen = auswahl({i: r for i, r in index.items() if not teile or any(v <= i <= b for v, b, _ in teile)},
+                        getan, anzahl)
         if args.speichern and (not offen or args.bild != offen[0]):
             parser.error("Nur das erste offene Bild darf übernommen werden")
         paket = [args.bild] if args.bild else offen
@@ -122,7 +122,7 @@ def main():
                 raise ValueError("Keine Nummernlücke festgestellt, Hinweis stattdessen unter ! erfassen")
             if not (scans / index[args.bild]["Datei"]).is_file():
                 raise ValueError("Originalscan vor Übernahme laden")
-            sichern(ort, ordner, art, sig, args.bild, index[args.bild]["Matricula_Link"], gelesen)
+            sichern(ort, ordner, art, sig, args.bild, index[args.bild]["Link"], gelesen)
             print("Gespeichert und fertig gemeldet.")
         return
     if args.detail:
@@ -137,7 +137,7 @@ def main():
         quelle = original(scans, index[bild], ROOT / "modelltest" / "bilder" / (test+".jpg") if args.blind else None)
         ziel = kacheln / test
         ausschnitte(quelle, ziel, text, args.detail, nativ=args.nativ)
-        print(ziel, index[bild]["Matricula_Link"])
+        print(ziel, index[bild]["Link"])
     if not args.detail:
         auftrag(buch, paket[0], art, text, args.blind)
 

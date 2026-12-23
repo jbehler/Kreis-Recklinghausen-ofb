@@ -865,6 +865,8 @@ def fortschritt(ordner):
 
 
 def bildzahl(ordner, sig):
+    if sig.startswith("P7_"):
+        sig = f"LAV_P7_{int(sig[3:]):05d}"
     p = ordner / "scans" / sig / "index.csv"
     return len(lies(p)) if p.exists() else None
 
@@ -924,9 +926,9 @@ def ds_quellen_zeit(ziel, quellen):
         if sig.startswith("Standesamt"):
             kat, band = "Standesamt", sig
         else:
-            kat = ("Abschriften" if sig.startswith("AS") else "Zivilstandsregister" if sig.startswith("ZR")
+            kat = ("Kirchenbuchduplikate" if sig.startswith("P7_") else "Abschriften" if sig.startswith("AS") else "Zivilstandsregister" if sig.startswith("ZR")
                    else "Register" if sig.startswith("R") else "Kirchenbücher")
-            band = re.sub(r"_\d+$", "", sig)
+            band = sig if sig.startswith("P7_") else re.sub(r"_\d+$", "", sig)
         zeilen.append([ort, kat, band, sig, art, zeitraum, spannen(zeitraum), von, bis, anzahl, stand, link])
     # Einzelne Einträge aus Kirchenbüchern anderer Pfarreien, die Horneburger Teilbäume verbinden.
     ausw = defaultdict(list)

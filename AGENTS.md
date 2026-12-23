@@ -18,6 +18,7 @@ Lies diese Datei vollständig, bevor du etwas änderst.
 
 ## IDs (seit Dezember 2026 mit Ortskürzel)
 - Kirchenbuch-Einträge: `<ORT>_<Signatur>-<Bild dreistellig>-<Nr. zweistellig>`, Ortskürzel `HOR_` Horneburg, `DAT_` Datteln, `WAL_` Waltrop, `AHS_` Ahsen, `OER_` Oer (z. B. `HOR_KB007-046-03`, `DAT_KB024-071-05`, `WAL_KB022_1-062-11`). Die Spalte `Signatur` und die Ordner `scans/<Signatur>/` bleiben ohne Kürzel (Matricula-Signatur, daraus entstehen die Links).
+- Kirchenbuchduplikate im Landesarchiv (P 7): `<ORT>_P7_<Nr>-<Bild dreistellig>-<Nr. zweistellig>`, z. B. `AHS_P7_867-110-01`. Signatur `P7_867`, Bildliste in `scans/LAV_P7_00867/`.
 - Auswärtige Einträge (nur als Verbindung im Horneburger Familiennetz, `horneburg/auswaertige_eintraege.csv`): `EIK_` Eickel St. Marien (Erzbistum Paderborn) mit der Matricula-Signatur, z. B. `EIK_KB010-01-T-319-483` (Bild dreistellig, dann Nr.).
 - Standesamt: `STA_H_<Jahr>-<Nr>`, `STA_S_<Jahr>-<Nr>` ohne Ortskürzel (Register Standesamt Waltrop, gilt für alle Orte des Amts).
 - Zuordnung alte → neue IDs: `id_umstellung_2026-12.csv`.

@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 from PIL import Image
 
-from bestand import bereich, fertig, letzter, sichern, tabelle
+from bestand import bereiche, bildliste, fertig, letzter, sichern, tabelle
 from bilder import ausschnitte
 from kurz import folge, langzeile, lesen, schema
 from paket import auswahl, ROOT
@@ -63,10 +63,16 @@ class Kurztest(unittest.TestCase):
     def test_teilerfassung(self):
         with tempfile.TemporaryDirectory() as d:
             ordner = Path(d)
-            self.assertIsNone(bereich(ordner, "KB016"))
-            (ordner / "teilerfassung.csv").write_text("Signatur;von;bis;Grund\nKB016;105;120;Test\n", encoding="utf-8")
-            self.assertEqual(bereich(ordner, "KB016"), (105, 120, "Test"))
-            self.assertIsNone(bereich(ordner, "KB014"))
+            self.assertEqual(bereiche(ordner, "KB016"), [])
+            (ordner / "teilerfassung.csv").write_text("Signatur;von;bis;Grund\nKB016;105;120;Test\nKB016;130;131;\n", encoding="utf-8")
+            self.assertEqual(bereiche(ordner, "KB016"), [(105, 120, "Test"), (130, 131, "")])
+            self.assertEqual(bereiche(ordner, "KB014"), [])
+
+    def test_bildliste_p7(self):
+        scans, index = bildliste(ROOT / "ahsen", "P7_867")
+        self.assertEqual((scans.name, len(index)), ("LAV_P7_00867", 558))
+        self.assertTrue(index[104]["Link"].endswith("[page]=104"))
+        self.assertTrue(index[104]["Bild_URL"].endswith("_0104.jpg"))
 
     def test_formate(self):
         self.assertEqual([len(schema(a)) for a in ["taufen", "sterbefaelle", "heiraten"]], [16, 16, 18])

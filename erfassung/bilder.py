@@ -1,9 +1,12 @@
-"""Nur angeforderte Matricula-Bilder laden. Alle Ausschnitte bleiben lokal."""
+"""Nur angeforderte Bilder (Matricula, Landesarchiv NRW) laden. Alle Ausschnitte bleiben lokal."""
 import io
 import time
 import urllib.request
 from urllib.parse import urlparse
 from PIL import Image, ImageOps
+
+
+HOSTS = {"hosted-images.matricula-online.eu", "www.landesarchiv-nrw.de"}
 
 
 def original(verzeichnis, eintrag, testdatei):
@@ -14,7 +17,7 @@ def original(verzeichnis, eintrag, testdatei):
         pfad = testdatei
     if not pfad.exists():
         url = eintrag["Bild_URL"]
-        if (urlparse(url).scheme, urlparse(url).hostname) != ("https", "hosted-images.matricula-online.eu"):
+        if urlparse(url).scheme != "https" or urlparse(url).hostname not in HOSTS:
             raise ValueError("Unbekannte Bildadresse im Index")
         anfrage = urllib.request.Request(url, headers={"User-Agent": "OFB (private Familienforschung)"})
         with urllib.request.urlopen(anfrage, timeout=60) as antwort:

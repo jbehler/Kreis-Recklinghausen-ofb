@@ -15,8 +15,8 @@ def pruefen(basis):
             ordner = basis / ort / "agenten"
             if art != "taufen":
                 ordner /= art
-            for p in sorted([*ordner.glob("KB*_*.txt"), *ordner.glob("ZR*_*.txt")]):
-                m = re.fullmatch(r"((?:KB|ZR)[\d_]+)_(\d+)-(\d+)\.txt", p.name)
+            for p in sorted([*ordner.glob("KB*_*.txt"), *ordner.glob("ZR*_*.txt"), *ordner.glob("P7_*.txt")]):
+                m = re.fullmatch(r"((?:KB|ZR|P7_)[\d_]+)_(\d+)-(\d+)\.txt", p.name)
                 if not m:
                     continue
                 for n, z in enumerate(p.read_text(encoding="utf-8-sig").splitlines(), 1):

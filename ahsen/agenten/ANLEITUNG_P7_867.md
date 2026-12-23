@@ -1,0 +1,33 @@
+# Ahsen P 7 Nr. 867, Sterbefälle 1828–1832
+
+Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 7 Nr. 867, Kirchenbuchduplikat (CC BY-SA 4.0), Signatur hier `P7_867`. Ergänzt `AGENTS.md` und `erfassung/README.md`. Mit Jörg vereinbart 12/2026: nur die Lücke zwischen KB008 (letzter Eintrag 30.6.1828) und KB011 (ab 2.1.1833), Bereiche in `sterbefaelle/teilerfassung.csv`. Bildübersicht nur an verkleinerten Bildern gesichtet, beim Lesen berichtigen.
+
+## Aufbau
+
+| Jahr | Bilder | Bemerkung |
+|---|---|---|
+| 1828 | 104 rechts, 105 | Nr. 1–15, Nr. 13–15 auf Bild 105 rechts, Abschluss von Pastor Schumacher |
+| 1829 | 110 rechts, 111 links | Nr. 1–12 |
+| 1830 | 117 rechts, 118 | ab Nr. 14 auf Bild 118 rechts („Fortsetzung“) |
+| 1830 | 113 rechts | eigene Liste September bis Dezember für das Gericht, kein Register |
+| 1831 | 127 (Titel), 128–130 | Tabelle über beide Seiten |
+| 1832 | 137 (Titel), 138, 140 | Tabelle über beide Seiten, 139 leer |
+| 1832 | 141 rechts | Totenschein des Soldaten Ernst Echterhof aus Bensberg |
+
+- 1828–1830: Rechts stehen Nr., Name, Stand und Alter, die übrigen Spalten (Hinterbliebene, Todestag, Stunde, Krankheit, Pastor, Begräbnis, Kirchhof) auf dem **nächsten Bild links**. Beide Hälften über die laufende Nummer verbinden, nicht über die Zeilenhöhe.
+- Jeder Eintrag bekommt die ID des Bildes, auf dem der Name steht. Der Ausschnitt gilt für dieses Bild, die Lage der Fortsetzung kommt in die Bemerkung („Fortsetzung Bild 105 links, y 0.18–0.24“). Auf dem Folgebild eine `!`-Zeile „Fortsetzung“ mit den IDs.
+- Taufen und Heiraten auf den anderen Seitenhälften nicht erfassen, nur eine `!`-Zeile „Nicht erfasst“ mit Art und Jahr.
+- Titelblätter, Abschlüsse und Leerseiten als `!`-Zeilen. Abschlusszahlen mit den Einträgen vergleichen.
+- Bild 113: je Verstorbenem eine `!`-Zeile „Todtenliste“ mit allen Angaben und der ID des Registereintrags 1830, falls vorhanden. Ist Bild 117 noch nicht erfasst, die Registernummer nennen, aber als „Register 1830 Nr. 12“ und nie als „Nr. 12/1830“ (sonst schlägt die Nummernprüfung bei Bild 117 an).
+- Bild 141: eine `!`-Zeile „Totenschein“ mit vollem Wortlaut und Datum. Ob der Fall ein eigener Sterbefall wird, entscheidet Jörg.
+
+## Felder
+- Bemerkung beginnt mit „Nr. 1/1828“ (laufende Nummer des Registers), danach Uhrzeit, Hinterbliebene, Kirchhof, Weiteres.
+- Datum_Quelle „Tod …; Begr. …“ in Buchform. Krankheit wörtlich in Todesursache, ob ein Arzt gebraucht wurde in die Bemerkung.
+- Totgeburten, namenlose Kinder, unsichere Tage: Regeln wie `ANLEITUNG_KB008.md`.
+
+## Verhältnis zu KB008
+Die Einträge vom Januar bis Juni 1828 stehen auch in KB008 (`AHS_KB008-061-04` bis `-062-06`, 9 Einträge). Sie werden voll erfasst und als Zweitbeleg geführt, Haupteintrag bleibt KB008 (Jörg 12/2026). Nur eintragen, was in P 7 steht. KB008 nicht ändern, Abweichungen mit beiden IDs melden. `ahsen/sterbefaelle_ahsen_dubletten.csv` pflegt die auftraggebende Session.
+
+## Lesen
+Als Gegenprobe für Namen `ahsen/taufen_ahsen.csv` und `ahsen/heiraten_ahsen.csv` derselben Jahre nutzen, abweichende Schreibweisen nicht übernehmen.
