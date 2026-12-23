@@ -245,5 +245,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - „puer“ bei Mädchen wörtlich ins Alter, Geschlecht nach dem Vornamen.
 - Pastor Holz steht unter dem 14.1.1760 (011-41), das Taufbuch nennt den 11.1.1760. Vielleicht Todes- und Begräbnistag, offen.
 
+### Festlegungen aus den Bildern 13–18 (März 1764–April 1774)
+- Schreiber durchgehend Pastor J. J. Schmitz. Ab Mitte April 1764 steht der Begräbnistag vorn („sepultus“), der Todestag dahinter. „pridie defunctus“ = Tag vor dem Begräbnis, Datum_Tod so ausfüllen.
+- Gestrichen und neu geschrieben (013-09 bis 013-13, neu 013-14 bis 013-18): die gestrichene Fassung ist eine nummerierte `!`-Zeile, die Felder folgen der gültigen. Nennt nur die gestrichene Fassung den Todestag und widerspricht nichts, Datum_Tod daraus übernehmen und in der Bemerkung sagen. Abweichendes Alter und Stand nur in die Bemerkung.
+- Tag im Falz, aber durch den Todestag im Text oder ein Kirchenfest gesichert: volles Datum mit Vermerk.
+- Zwillinge in einem Eintrag: zwei Sterbefälle mit gleichem Ausschnitt. Ein notgetauftes Kind ohne eigenen Eintrag nur als `!`-Zeile.
+- Wochentag passt nicht zum Datum: Datum in Unsicher, außer ein Fest sichert es.
+- „vidua Koops“: Name des Mannes in Ehepartner.
+- Jahresvermerke 1765–1773 passen in der Summe. 1764 nennt 28, vorhanden sind 27 (ein Kind weniger). 1769 stimmt die Aufteilung nicht (genannt 7 verheiratet, 1 ledig, 6 Kinder, vorhanden 6, 1, 7).
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
