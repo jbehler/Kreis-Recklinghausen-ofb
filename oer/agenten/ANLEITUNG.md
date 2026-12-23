@@ -275,5 +275,13 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Überschriften, Kustoden am Seitenfuß und Vorlagevermerke als `!`-Zeilen.
 - Namenlose Kinder: Geschl `?`, wenn nur proles oder infans steht.
 
+### Festlegungen aus den Bildern 7–12 (Mai 1784–Oktober 1794)
+- Pastor J. J. Schmitz unterschreibt zuletzt am 29.1.1794, letzter Eintrag 012-19. Ab 012-20 (21.2.1794) schreibt eine neue Hand, lateinisch, mit Monatsüberschriften.
+- Neue Hand: das Datum vorn ist bei „obiit“ und „defunctus“ der Todestag. Fehlt ein Zeitwort, Datum_Tod mit Eintrag in Unsicher. Steht der Todestag dahinter („defunctus 25 ejusd.“, 012-24), ist vorn der Begräbnistag.
+- Jahresvermerke 1784–1791 und 1793 passen in der Summe. 1792 nennt 46, vorhanden sind 45. Namenlose „proles“ zählt Schmitz meist als weiblich, im Feld bleibt Geschl `?`.
+- „eorundem“, „Eltern siehe …“, „praed. prolis mater“: Angaben aus dem Bezugseintrag übernehmen und das in der Bemerkung sagen.
+- Randbuchstaben a, b, c geben die richtige Reihenfolge an: IDs nach der Stelle auf der Seite, Reihenfolge in die Bemerkung.
+- Im Spicker oder Haus eines anderen (`in Boente Spick.`, `in Kuhrs Hauß`): in Stand_Beruf_Ort, kein Beiname.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
