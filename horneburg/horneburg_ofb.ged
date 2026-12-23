@@ -69485,6 +69485,32 @@
 3 PAGE KB007, Bild 55, S. 53: (26) sechsundzwanzigsten Mai [1892]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=55 (ID HOR_KB007-055-02)
 1 NOTE Taufeintrag unsicher: Mutter_NN
+1 DEAT
+2 DATE 14 NOV 1901
+2 CAUS Schwindsucht (Lungen- u. Gehirntuberkulose nach ärztl. Attest)
+2 AGE 9 J. 5 M. 22 T.
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 56, S. 54: 1901 Nr.13: Tod 14. Nov. nachmittags 2 1/2 Uhr; Begr. 17. Nov.
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=56 (ID HOR_KB008_2-056-13)
+1 BURI
+2 DATE 17 NOV 1901
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 56, S. 54: 1901 Nr.13: Tod 14. Nov. nachmittags 2 1/2 Uhr; Begr. 17. Nov.
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=56 (ID HOR_KB008_2-056-13)
+1 NOTE Sterbeeintrag: Kind
+1 DEAT
+2 DATE 14 NOV 1901
+2 AGE 9 1/2 Jahre
+2 SOUR @S25@
+3 PAGE STA_S_2180, Bild 107, Nr. 104: am vierzehnten November 1901 Nachmittags um zwei ein halb Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02180%2Fmets.xml&tx_dlf[page]=107 (ID STA_S_1901-104)
+1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 61; † Horneburg, in der Wohnung des Anzeigenden
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Holzarbeiters Wilhelm Lucas und Auguste geb. Großhonnacker?, zu Horneburg Nr. 61; Ehe: -
+1 NOTE Identifizierung: Standesamt (STA_S_1901-104) und Kirchenbuch (HOR_KB008_2-056-13) beurkunden denselben Todesfall am 14.11.1901 um 14:30 Uhr in Horneburg (Kind des Arbeiters Wilhelm Lucas, 9 1/2 Jahre 
+2 CONC bzw. 9 J. 5 M. 22 T.). Der Vorname im Kirchenbuch lautet Bernard (Lesung von Joerg 12/2026 bestätigt).
+1 NOTE Identifizierung: Bernard Lucas, Sohn des Arbeiters Wilhelm Lucas und der Auguste Großhonnacke, wurde am 23.5.1892 in Horneburg geboren und am 26.5.1892 getauft (HOR_KB007-055-02). Er starb am 14.11.19
+2 CONC 01 im Alter von 9 Jahren 5 Monaten 22 Tagen (HOR_KB008_2-056-13) (STA_S_1901-104), was auf den Tag genau dem Geburtsdatum entspricht.
 1 FAMC @F01688@
 0 @I06283@ INDI
 1 NAME Wilhelm /Lucas/
@@ -70632,6 +70658,10 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02173%2Fmets.xml&tx_dlf[page]=28 (ID STA_S_1894-025)
 1 NOTE Sterbeeintrag Standesamt: Bergmann; Henrichenburg, Bauerschaft Becklem Nr. 9; † auf dem Horneburger Felde bei Horneburg (tot aufgefunden)
 1 NOTE Standesamt: ; Eltern: Sohn der Eheleute Tagelöhner Johann Lucas und Anna Maria geb. Albert zu Henrichenburg; Ehe: Witwer der zu Henrichenburg verstorbenen Anna geb. Anferkamp?
+1 NOTE Identifizierung: Heinrich Lucas, Bergmann in Henrichenburg-Becklem und Witwer der Anna geb. Auferkamp, wurde am 25.2.1894 im Alter von 33 Jahren auf dem Horneburger Felde tot aufgefunden (HOR_KB008_2-
+2 CONC 049-03) (STA_S_1894-025). Das Standesamt nennt als Eltern den Tagelöhner Johann Lucas und Anna Maria geb. Albert zu Henrichenburg, passend zur Dattelner Taufe vom 27.10.1860 (geb. 24.10.1860) (DAT_KB0
+2 CONC 24-068-01).
+1 FAMC @F01593@
 0 @I06359@ INDI
 1 NAME Joseph /Schulte/
 1 SEX M
@@ -72142,7 +72172,10 @@
 3 PAGE KB007, Bild 62, S. 60: 23. August
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=62 (ID HOR_KB007-062-13)
 1 NOTE Taufeintrag unsicher: Mutter_NN
+1 NOTE Identifizierung: Augusta Antonia Lucas, Tochter des Arbeiters Wilhelm Lucas und der Auguste Großhonnecke?, wurde am 19.8.1896 in Horneburg geboren und am 23.8.1896 getauft (HOR_KB007-062-13). Der Rand
+2 CONC vermerk im Taufbuch verweist auf ihre Heirat am 9.5.1916 mit Max Krause in Horneburg. Die Trauung nennt dieselben Eltern und das passende Alter von 19 Jahren 8 Monaten 19 Tagen (HOR_KB009_1-019-03).
 1 FAMC @F01688@
+1 FAMS @F02028@
 0 @I06467@ INDI
 1 NAME Maria Gertrud /Schulte/
 1 SEX F
@@ -75483,34 +75516,6 @@
 1 NAME Maria Theresia /Kalkhoff/
 1 SEX F
 1 FAMS @F01782@
-0 @I06734@ INDI
-1 NAME Leonard /Lucas/
-1 SEX M
-1 DEAT
-2 DATE 14 NOV 1901
-2 CAUS Schwindsucht (Lungen- u. Gehirntuberkulose nach ärztl. Attest)
-2 AGE 9 J. 5 M. 22 T.
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 56, S. 54: 1901 Nr.13: Tod 14. Nov. nachmittags 2 1/2 Uhr; Begr. 17. Nov.
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=56 (ID HOR_KB008_2-056-13)
-1 BURI
-2 DATE 17 NOV 1901
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 56, S. 54: 1901 Nr.13: Tod 14. Nov. nachmittags 2 1/2 Uhr; Begr. 17. Nov.
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=56 (ID HOR_KB008_2-056-13)
-1 NOTE Sterbeeintrag: Kind
-0 @I06735@ INDI
-1 NAME Bernard /Lukas/
-1 SEX M
-1 DEAT
-2 DATE 14 NOV 1901
-2 AGE 9 1/2 Jahre
-2 SOUR @S25@
-3 PAGE STA_S_2180, Bild 107, Nr. 104: am vierzehnten November 1901 Nachmittags um zwei ein halb Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02180%2Fmets.xml&tx_dlf[page]=107 (ID STA_S_1901-104)
-1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 61; † Horneburg, in der Wohnung des Anzeigenden
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Holzarbeiters Wilhelm Lucas und Auguste geb. Großhonnacker?, zu Horneburg Nr. 61; Ehe: -
 0 @I06736@ INDI
 1 NAME Joseph /Elfert/
 1 SEX M
@@ -76279,18 +76284,6 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=76 (ID HOR_KB007-076-01)
 1 NOTE Taufeintrag unsicher: Bemerkung
 1 FAMC @F01709@
-0 @I06799@ INDI
-1 NAME Ida Maria /Lukas/
-1 SEX F
-1 CHR
-2 DATE 23 SEP 1902
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Theodor Grosshonnacke, Maria Dreeks?
-2 SOUR @S57@
-3 PAGE KB007, Bild 76, S. 74: 23. September 1902
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=76 (ID HOR_KB007-076-02)
-1 NOTE Taufeintrag unsicher: Pate2
-1 FAMC @F01688@
 0 @I06800@ INDI
 1 NAME Maria Bernardina /Goos/
 1 SEX F
@@ -81482,7 +81475,10 @@
 3 PAGE STA_S_2187, Bild 115, Nr. 111: am vier und zwanzigsten Juli 1908 Vormittags um vier Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=115 (ID STA_S_1908-111)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 61; † Horneburg, in der Wohnung des Anzeigenden
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Invaliden Wilhelm Lucas und seiner Ehefrau Auguste geb. Großhomacker?, Horneburg Nr. 61; Ehe: -
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Invaliden Wilhelm Lucas und seiner Ehefrau Auguste geb. Großhonacker, Horneburg Nr. 61; Ehe: -
+1 NOTE Identifizierung: Heinrich Lukas starb am 24.7.1908 in Horneburg Nr. 61 im Alter von 6 Monaten (HOR_KB009_2-016-09) (STA_S_1908-111). Das Standesamt nennt ausdrücklich als Eltern den Invaliden Wilhelm 
+2 CONC Lucas und seine Ehefrau Auguste geb. Großhonacker.
+1 FAMC @F01688@
 0 @I07310@ INDI
 1 NAME Georg /Karbar/
 1 SEX M
@@ -83755,10 +83751,9 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02200%2Fmets.xml&tx_dlf[page]=36 (ID STA_S_1921-032)
 1 NOTE Sterbeeintrag Standesamt: Maurer; Horneburg, Hauptstraße 20; † Horneburg, Hauptstraße 20
 1 NOTE Standesamt: geb. zu Datteln; Eltern: -; Ehe: Ehemann der Maria Elisabeth Lukas geb. Liebing, wohnhaft Horneburg, Kreuzstraße 48
-1 FAMS @F01988@
-0 @I07487@ INDI
-1 NAME Maria /Liebing/
-1 SEX F
+1 NOTE Identifizierung: Theodor Wilhelm Lukas, geboren am 6.1.1887 in Meckinghoven und getauft am 11.1.1887 in Datteln (DAT_KB028-109-02), war ein Sohn des Holzarbeiters Wilhelm Lucas und der Auguste Großhon
+2 CONC nacke. Seine Horneburger Trauung am 22.2.1911 mit Maria Liebing nennt dieselben Eltern (HOR_KB009_1-015-03), der Dattelner Taufeintrag vermerkt diese Heirat am Rand.
+1 FAMC @F01688@
 1 FAMS @F01988@
 0 @I07488@ INDI
 1 NAME Wilhelm /Gremm/
@@ -87834,10 +87829,6 @@
 1 NAME Maximilian /Krause/
 1 SEX M
 1 FAMS @F02028@
-0 @I07768@ INDI
-1 NAME Auguste /Lukas/
-1 SEX F
-1 FAMS @F02028@
 0 @I07769@ INDI
 1 NAME Georg /Kloss/
 1 SEX M
@@ -88167,6 +88158,12 @@
 0 @I07791@ INDI
 1 NAME August /Lukas/
 1 SEX M
+1 NOTE Identifizierung: August Lukas heiratete am 2.3.1917 in Horneburg Adelheid Catharina van Hüth (HOR_KB009_1-019-07). Der Heiratseintrag nennt als Eltern ausdrücklich den Holzarbeiter Wilhelm Lukas und A
+2 CONC uguste Großhonacker in Horneburg, Trauzeuge war sein Schwager Max Krause (HOR_KB009_1-019-03).
+1 NOTE Identifizierung: Das 9 Monate alte Kind August Lukas starb am 23.1.1921 in Horneburg, Kreuzstraße 48 (HOR_KB009_2-061-10) (STA_S_1921-011). Die Eltern sind im Sterbeeintrag nicht genannt, angezeigt ha
+2 CONC t der Bergmann August Lukas von derselben Adresse (vgl. (STA_S_1921-032)). Zuordnung zur Familie August Lukas und Adelheid Catharina van Hüth (HOR_KB009_1-019-07) mit dem Hinweis, dass keine eindeutig
+2 CONC e Zuordnung möglich ist.
+1 FAMC @F01688@
 1 FAMS @F02032@
 0 @I07792@ INDI
 1 NAME Adelheid Catharina /van Hüth/
@@ -89306,8 +89303,16 @@
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Kötters? Adolf Peveling und der Maria Anna geb. Bester?, zu Horneburg; Ehe: ledig
 1 FAMC @F02011@
 0 @I07877@ INDI
-1 NAME Maria /Lukas/
+1 NAME Ida Maria /Lukas/
 1 SEX F
+1 CHR
+2 DATE 23 SEP 1902
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Theodor Grosshonnacke, Maria Dreeks?
+2 SOUR @S57@
+3 PAGE KB007, Bild 76, S. 74: 23. September 1902
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=76 (ID HOR_KB007-076-02)
+1 NOTE Taufeintrag unsicher: Pate2
 1 DEAT
 2 DATE 12 MAR 1920
 2 AGE 17 J. 5 M. 20 T.
@@ -89328,7 +89333,11 @@
 3 PAGE STA_S_2199, Bild 71, Nr. 67: am zwölften März 1920 vormittags um drei ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02199%2Fmets.xml&tx_dlf[page]=71 (ID STA_S_1920-067)
 1 NOTE Sterbeeintrag Standesamt: ledig; Horneburg, Hauptstraße 20; † Horneburg, in der Wohnung des Anzeigenden
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Anzeigenden und seiner † Ehefrau Auguste geb. Großhomacker?, zuletzt wohnhaft in Horneburg; Ehe: ledig
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Anzeigenden und seiner † Ehefrau Auguste geb. Großhonacker, zuletzt wohnhaft in Horneburg; Ehe: ledig
+1 NOTE Identifizierung: Ida Maria Lukas, Tochter des Holzarbeiters Wilhelm Lukas und der Auguste Großhonnacke, wurde am 20.9.1902 in Horneburg geboren und am 23.9.1902 getauft (HOR_KB007-076-02). Maria Lukas
+2 CONC  starb am 12.3.1920 in Horneburg im Alter von 17 Jahren 5 Monaten 20 Tagen als Tochter des Schleusenwärters Wilhelm Lucas und seiner verstorbenen Ehefrau Auguste geb. Großhonacker (HOR_KB009_2-060-03)
+2 CONC  (STA_S_1920-067).
+1 FAMC @F01688@
 0 @I07878@ INDI
 1 NAME Anna Katharina /Hüning/
 1 SEX F
@@ -89766,6 +89775,10 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02200%2Fmets.xml&tx_dlf[page]=15 (ID STA_S_1921-011)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, beim Anzeigenden (Kreuzstraße 48); † Horneburg, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Eltern nicht genannt; Ehe: -
+1 NOTE Identifizierung: Das 9 Monate alte Kind August Lukas starb am 23.1.1921 in Horneburg, Kreuzstraße 48 (HOR_KB009_2-061-10) (STA_S_1921-011). Die Eltern sind im Sterbeeintrag nicht genannt, angezeigt ha
+2 CONC t der Bergmann August Lukas von derselben Adresse (vgl. (STA_S_1921-032)). Zuordnung zur Familie August Lukas und Adelheid Catharina van Hüth (HOR_KB009_1-019-07) mit dem Hinweis, dass keine eindeutig
+2 CONC e Zuordnung möglich ist.
+1 FAMC @F02032@
 0 @I07930@ INDI
 1 NAME Joseph /Behler/
 1 SEX M
@@ -90600,6 +90613,9 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02202%2Fmets.xml&tx_dlf[page]=156 (ID STA_S_1923-152)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau (Witwe); Horneburg, Hauptstraße 20; † Horneburg, Hauptstraße 20
 1 NOTE Standesamt: geb. zu Habinghorst; Eltern: -; Ehe: Witwe seit dem 25. März 1921 (Ehemann nicht genannt)
+1 NOTE Identifizierung: Maria Liebing aus Habinghorst heiratete am 22.2.1911 in Horneburg den Maurer Theodor Wilhelm Lukas (HOR_KB009_1-015-03), der am 25.3.1921 starb (STA_S_1921-032). Maria Elisabeth Lukas
+2 CONC  geb. Liebing starb am 11.11.1923 in Horneburg, Hauptstraße 20, im Alter von 36 Jahren, geboren zu Habinghorst und Witwe seit dem 25. März 1921 (HOR_KB009_2-066-03) (STA_S_1923-152).
+1 FAMS @F01988@
 0 @I08001@ INDI
 1 NAME Heinrich Johann /Brüne/
 1 SEX M
@@ -103367,6 +103383,7 @@
 1 WIFE @I05832@
 1 CHIL @I05830@
 1 CHIL @I05907@
+1 CHIL @I06358@
 0 @F01594@ FAM
 1 HUSB @I05836@
 1 WIFE @I05837@
@@ -104789,8 +104806,11 @@
 1 CHIL @I06466@
 1 CHIL @I06531@
 1 CHIL @I06637@
-1 CHIL @I06799@
 1 CHIL @I07063@
+1 CHIL @I07309@
+1 CHIL @I07486@
+1 CHIL @I07791@
+1 CHIL @I07877@
 0 @F01689@ FAM
 1 WIFE @I06288@
 1 CHIL @I06287@
@@ -107704,12 +107724,12 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=15 (ID HOR_KB009_1-015-02)
 0 @F01988@ FAM
 1 HUSB @I07486@
-1 WIFE @I07487@
+1 WIFE @I08000@
 1 MARR
 2 DATE 22 FEB 1911
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: August Lukas, Johannes Brockmann?
-2 NOTE Nr. 1 (1911); Copulierender: Kindermann Pfarrer
+2 NOTE Nr. 1 (1911); Copulierender: Kindermann Pfarrer; Großhonacker bestätigt (Jörg 12/2026)
 2 SOUR @S103@
 3 PAGE KB009_1, Bild 15, S. 13: 22. Februar 1911
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=15 (ID HOR_KB009_1-015-03)
@@ -108132,12 +108152,12 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=19 (ID HOR_KB009_1-019-02)
 0 @F02028@ FAM
 1 HUSB @I07767@
-1 WIFE @I07768@
+1 WIFE @I06466@
 1 MARR
 2 DATE 9 MAY 1916
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilh. Lukas, Herm. Spellbrink
-2 NOTE Nr. 1 (1916); Copulierender: Kindermann Pfr.; Schwester von Wilhelm (HOR_KB009_1-015-03) und August Lukas (HOR_KB009_1-019-07)
+2 NOTE Nr. 1 (1916); Copulierender: Kindermann Pfr.; Schwester von Wilhelm (HOR_KB009_1-015-03) und August Lukas (HOR_KB009_1-019-07); Grosshonacker bestätigt (Jörg 12/2026)
 2 SOUR @S103@
 3 PAGE KB009_1, Bild 19, S. 17: 9. Mai 1916
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=19 (ID HOR_KB009_1-019-03)
@@ -108185,6 +108205,7 @@
 2 SOUR @S103@
 3 PAGE KB009_1, Bild 19, S. 17: 2. März 1917
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=19 (ID HOR_KB009_1-019-07)
+1 CHIL @I07929@
 0 @F02033@ FAM
 1 HUSB @I06168@
 1 WIFE @I07796@
