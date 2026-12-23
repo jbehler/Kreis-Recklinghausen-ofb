@@ -341,5 +341,12 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Ausschnitt so weit links beginnen, dass die Nummernspalte ganz drin ist (Bilder 68–71 ab 0.03).
 - Unterstrichene Familiennamen sind eine Hilfe des Schreibers und werden nicht vermerkt.
 
+### Festlegungen aus den Bildern 73–81 (1837–Juli 1839)
+- Eltern in der Spalte Stand („Kind der Eheleute …“): ins Feld Eltern, Stand bleibt „Kind“, Wortlaut in der Bemerkung als „Spalte Stand: …“. Nur ein Vorname genannt: „Mutter nicht genannt“.
+- Hinterbliebenen-Spalte: „Spalte mit Strich“ und „Spalte leer“ unterscheiden.
+- 076-02 und 076-03 nennen den letzten Toten „an der kleinen“ und den ersten „an der großen Köster?/Rüster?“ (begraben 19.12.1837 und 10.1.1838). „Rüster“ (Ulme) ergäbe als Stelle auf dem Kirchhof einen Sinn, ist aber nicht gesichert.
+- Namen mit ß wie im Bestand mit ss schreiben (Bussmann, Plessmann, Gössling).
+- Bischöfliche Visitation 9.7.1839 (Bild 81), die verwischte Unterschrift ist nicht sicher lesbar.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
