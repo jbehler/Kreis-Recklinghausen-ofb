@@ -216,7 +216,8 @@ window.ofbZeige = () => {
     <p class="ofb-note" data-ort="Ahsen" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Taufen ohne passende Heirat und Sterbefälle fehlen noch. Die meisten Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person. Wer mehrmals heiratete und dessen Taufe nicht gefunden ist, erscheint mehrfach.</p>
     <details class="hinweise"><summary>So liest du das Familiennetz</summary>
       <p>Kreise stehen für Personen, Rauten für Familien. Linien verbinden Personen mit ihren Familien. Gestrichelte Verbindungen stammen aus anderen Pfarreien. Die Farben unterscheiden Teilgruppen. Ihre Namen zeigen die häufigsten Familiennamen und den Zeitraum.</p>
-      <p>Kräftige Linien zeigen direkte Verbindungen zwischen Teilgruppen. Wählst du eine Teilgruppe aus, bleiben ihre Verbindungen zu anderen Gruppen hervorgehoben. Der Abstand sagt nichts über den Verwandtschaftsgrad aus.</p>
+      <p>Eine farbige Linie verbindet zwei Teilgruppen. Jedes Ende trägt die Farbe seiner Gruppe. Wo sich Linien kreuzen, entsteht keine weitere Verbindung. Der Abstand sagt nichts über den Verwandtschaftsgrad aus.</p>
+      <p>Zeige in der Übersicht mit der Maus auf eine Teilgruppe, um ihre direkten Nachbarn zu sehen. Tippe auf den Gruppennamen, um die Gruppe zu öffnen und unter dem Netz zu ihren Nachbarn zu wechseln.</p>
       <p>Tippe auf eine Person, um ihre Quellen zu lesen oder einen Stammbaum ihrer Vorfahren oder Nachfahren zu öffnen. Unter „Verbindung“ kannst du zwei oder drei Personen auswählen und für jedes Paar einen Stammbaum öffnen.</p>
       <p>Über „Zeitstrahl“ kannst du ein Jahr auswählen. Tippe auf die Schaltfläche erneut, um die normale Färbung wiederherzustellen.</p>
       <p>Ziehen verschiebt das Netz. Mit zwei Fingern, Doppelklick oder Strg/⌘ und Mausrad zoomst du, im Vollbild direkt mit dem Mausrad. Beim Vergrößern erscheinen weitere Namen. Die Adresse der Ansicht kannst du weitergeben.</p>
@@ -270,6 +271,7 @@ window.ofbZeige = () => {
 .ofb-netz .n-ansicht { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-width: 0; }
 .ofb-netz .n-personinfo { order: 1; display: grid; gap: var(--cds-gap-sm); }
 .ofb-netz .n-zoominfo { display: contents; }
+.ofb-netz .n-nachbarn { order: 1; max-height: 18vh; overflow-y: auto; }
 .ofb-netz .n-buehne { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-sm); }
 .ofb-netz .n-bild { position: relative; }
 .ofb-netz .n-puls { position: absolute; inset: 1px; width: calc(100% - 2px); height: calc(100% - 2px); pointer-events: none; animation: netz-puls 1.8s ease-in-out infinite alternate; }
@@ -461,6 +463,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       </span>
     </div>
     </div>
+    <nav class="n-row n-nachbarn" data-n="nachbargruppen" aria-label="Direkt verbundene Teilgruppen" hidden></nav>
     </div>
     <details class="hinweise"><summary>Netzgröße und meistverknüpfte Familien</summary>
     <p class="ofb-note" data-n="bilanz"></p>
@@ -540,6 +543,36 @@ body.netz-vollbild-offen { overflow: hidden; }
         o: d3.min(m, (i) => knoten[i][3]), u: d3.max(m, (i) => knoten[i][3])}];
     }));
 
+    // Nur echte Kanten zwischen Teilgruppen zählen, unabhängig von Farbe und Abstand.
+    const direkteGruppen = new Map([...teilknoten.keys()].map(nr => [nr, new Set()]));
+    const boegen = new Map();
+    for (const kante of kanten) {
+      const [a, b] = kante, ta = knoten[a][6], tb = knoten[b][6];
+      if (!ta || !tb || ta === tb) continue;
+      direkteGruppen.get(ta).add(tb);
+      direkteGruppen.get(tb).add(ta);
+      boegen.set(kante, bogenFuer(a, b));
+    }
+
+    // Einmal in Netzkoordinaten prüfen, ob der Bogen anderen Gruppen ausweichen muss.
+    function bogenFuer(a, b) {
+      const [, , x, y] = knoten[a], dx = knoten[b][2] - x, dy = knoten[b][3] - y;
+      const hindernisse = teileVon.get(gruppeVon(a))
+        .filter(t => t.nr !== knoten[a][6] && t.nr !== knoten[b][6])
+        .map(t => umriss.get(t.id));
+      for (const kurve of [0.12, -0.12, 0, 0.3, -0.3, 0.55, -0.55, 0.8, -0.8]) {
+        let frei = true;
+        for (let i = 1; i < 24 && frei; i++) {
+          const t = i / 24, versatz = 2 * t * (1 - t) * kurve;
+          const px = x + t * dx - versatz * dy, py = y + t * dy + versatz * dx;
+          frei = !hindernisse.some(u => px > u.l - 6 && px < u.r + 6 && py > u.o - 6 && py < u.u + 6);
+        }
+        if (frei) return kurve;
+      }
+      return 0;
+    }
+
+    let mausGruppe = null;
     const zustand = {ansicht: {art: 'gruppe', gruppe: 'g1'}, auswahl: null, sichtbar: komponenten.get(1) || alle, hervor: null, verbindung: null,
       kanten, position: null, zoom: 1, x: 0, y: 0, etiketten: [], merklisteImBlick: false};
     const gemerkt = new Set();
@@ -741,7 +774,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       return true;
     }
     const kuerzen = (t, n) => t.length > n ? t.slice(0, n - 1) + '…' : t;
-    function gruppenEtiketten(schriftart) {
+    function gruppenEtiketten(schriftart, fokus) {
       const a = zustand.ansicht.art, v = zustand.ansicht;
       const fett = (px) => '600 ' + px + 'px ' + schriftart;
       const liste = a === 'gesamt' ? gruppen.filter((g) => g.art === 'g') : [gruppeNachId.get(oberVon(v.gruppe))].filter(Boolean);
@@ -754,15 +787,17 @@ body.netz-vollbild-offen { overflow: hidden; }
           const kompakt = breite < 600 && zustand.zoom < 1.6;
           const limit = kompakt ? 6 : zustand.zoom < 1.3 ? 12 : Infinity;
           let beschriftet = 0;
-          for (const t of teil) {
-            if (!zustand.hervor && beschriftet >= limit) break;
+          const auswahl = fokus ? [gruppeNachId.get('t' + fokus), ...teil.filter(t => direkteGruppen.get(fokus).has(t.nr))] : teil;
+          for (const t of auswahl) {
+            if (!fokus && !zustand.hervor && beschriftet >= limit) break;
             const bt = bildumriss(t.id);
             if (!imBild(bt)) continue;
             const aktiv = !zustand.hervor || v.gruppe === t.id;
             if (kompakt && !aktiv) continue;
             const name = zustand.zoom < 1.6 && !zustand.hervor ? t.namen.join(' / ') || 'ohne Namen' : titel(t);
-            if (etikett(name, (bt.l + bt.r) / 2, bt.o - 11, fett(kompakt ? 12 : 14), teilFarbe(t.nr), aktiv ? 1 : 0.45,
-              {art: 'gruppe', gruppe: t.id}, eigene)) beschriftet++;
+            const label = y => etikett(name, (bt.l + bt.r) / 2, y, fett(kompakt ? 12 : 14),
+              teilFarbe(t.nr), aktiv ? 1 : 0.45, {art: 'gruppe', gruppe: t.id}, eigene);
+            if (label(bt.o - 11) || (fokus && label(bt.u + 11))) beschriftet++;
           }
         } else {
           etikett(titel(g), (b.l + b.r) / 2, b.o - 11, fett(b.b > 120 ? 15 : 12), palette.schrift, 1, {art: 'gruppe', gruppe: g.id}, eigene);
@@ -855,6 +890,33 @@ body.netz-vollbild-offen { overflow: hidden; }
       }
       kontext.setLineDash([]);
     }
+    function brueckeZeichnen(kante, punkte, betont) {
+      const [a, b] = kante, [x, y] = punkte.get(a), [u, v] = punkte.get(b);
+      const kurve = boegen.get(kante);
+      const verlauf = ctx.createLinearGradient(x, y, u, v);
+      verlauf.addColorStop(0.25, teilFarbe(knoten[a][6]));
+      verlauf.addColorStop(0.75, teilFarbe(knoten[b][6]));
+      ctx.beginPath();
+      ctx.moveTo(x, y);
+      ctx.quadraticCurveTo((x + u) / 2 - kurve * (v - y), (y + v) / 2 + kurve * (u - x), u, v);
+      // Ein schmaler Freiraum trennt die Linien an Kreuzungen.
+      ctx.setLineDash([]);
+      ctx.strokeStyle = palette.hintergrund;
+      ctx.globalAlpha = 1;
+      ctx.lineWidth = betont ? 5 : 4;
+      ctx.stroke();
+      if (aus(a) || aus(b)) ctx.setLineDash([5, 3]);
+      ctx.strokeStyle = verlauf;
+      ctx.globalAlpha = betont ? 1 : 0.78;
+      ctx.lineWidth = betont ? 2.4 : 1.55;
+      ctx.stroke();
+    }
+
+    function uebersicht() {
+      return zustand.ansicht.art === 'gruppe' && !zustand.hervor && !zustand.verbindung &&
+        !zustand.merklisteImBlick && !vorschau && !zeitAktiv && massstab() < AB_FAMILIEN;
+    }
+
     function zeichnen() {
       if (!breite || !palette.teil) return;
       ctx.clearRect(0, 0, breite, hoehe);
@@ -883,20 +945,31 @@ body.netz-vollbild-offen { overflow: hidden; }
       }
       const punkte = new Map(knotenfolge.map(i => [i, bildpunkt(i)]));
       // Bei Suche, Zeitstrahl und markierten Wegen bleibt das Netz im Hintergrund.
-      const teilgruppenZeigen = !detail && !vorschau && !verbindung && !namenssuche && !zeitAktiv;
-      const bruecken = [new Path2D(), new Path2D()];
+      const teilgruppenZeigen = !detail && !vorschau && !verbindung && !namenssuche && !zeitAktiv && !zustand.merklisteImBlick;
+      if (!uebersicht()) mausGruppe = null;
+      const umgebung = mausGruppe && direkteGruppen.get(mausGruppe);
+      if (mausGruppe) {
+        const b = bildumriss('t' + mausGruppe);
+        ctx.beginPath();
+        ctx.ellipse((b.l + b.r) / 2, (b.o + b.u) / 2, b.b * 0.6 + 5, (b.u - b.o) * 0.6 + 5, 0, 0, 2 * Math.PI);
+        ctx.fillStyle = teilFarbe(mausGruppe);
+        ctx.globalAlpha = 0.13;
+        ctx.fill();
+      }
+      const bruecken = [];
       for (const stark of [false, true]) {
         for (const gestrichelt of [false, true]) {   // Verbindungen zu Auswärtigen gestrichelt
           ctx.beginPath();
-          for (const [a, b] of zustand.kanten) {
+          for (const kante of zustand.kanten) {
+            const [a, b] = kante;
             const drin = !hervor || (hervor.has(a) && hervor.has(b));
             if (drin !== stark || (aus(a) || aus(b)) !== gestrichelt) continue;
-            if (teilgruppenZeigen && knoten[a][6] !== knoten[b][6] &&
+            if (teilgruppenZeigen && boegen.has(kante) &&
                 (!hervor || hervor.has(a) || hervor.has(b))) {
-              const linie = bruecken[Number(gestrichelt)];
-              linie.moveTo(...punkte.get(a)); linie.lineTo(...punkte.get(b));
+              if (!mausGruppe || knoten[a][6] === mausGruppe || knoten[b][6] === mausGruppe) bruecken.push(kante);
               continue;
             }
+            if (umgebung && knoten[a][6] !== mausGruppe && !umgebung.has(knoten[a][6])) continue;
             ctx.moveTo(...punkte.get(a)); ctx.lineTo(...punkte.get(b));
           }
           ctx.setLineDash(gestrichelt ? [4, 3] : []);
@@ -906,15 +979,7 @@ body.netz-vollbild-offen { overflow: hidden; }
           ctx.stroke();
         }
       }
-      if (teilgruppenZeigen) {
-        ctx.strokeStyle = palette.schrift;
-        ctx.globalAlpha = 0.78;
-        ctx.lineWidth = hervor ? 2.5 : 2;
-        ctx.setLineDash([]);
-        ctx.stroke(bruecken[0]);
-        ctx.setLineDash([6, 4]);
-        ctx.stroke(bruecken[1]);
-      }
+      for (const kante of bruecken) brueckeZeichnen(kante, punkte, hervor || mausGruppe);
       ctx.setLineDash([]);
       ctx.globalAlpha = 1;
       if (verbindung) {
@@ -936,7 +1001,8 @@ body.netz-vollbild-offen { overflow: hidden; }
         const r = namenssuche && hervor.has(i) ? 5 : vorschau?.has(i) ? 5 : amPfad ? (verbindung.enden.has(i) ? 8 : 5) : sel ? 7 : aktuell ? 4 : gross ? (familie ? 5 : 3.8)
           : Math.min(familie ? 4.8 : 3.3, (familie ? 2 : 1.15) * Math.sqrt(Math.max(1, massstab())));
         ctx.fillStyle = knotenFarbe(i);
-        if (vorschau) ctx.globalAlpha = vorschau.has(i) ? 1 : 0.35;
+        if (umgebung) ctx.globalAlpha = knoten[i][6] === mausGruppe || umgebung.has(knoten[i][6]) ? 1 : 0.16;
+        else if (vorschau) ctx.globalAlpha = vorschau.has(i) ? 1 : 0.35;
         else ctx.globalAlpha = zeitAktiv ? (aktuell || sel || amPfad ? 1 : 0.26) : verbindung ? (amPfad ? 1 : 0.35) : hervor && !hervor.has(i) ? 0.15 : knoten[i][6] || detail || hervor ? 1 : 0.66;
         ctx.beginPath();
         if (familie) { ctx.moveTo(x, y - r); ctx.lineTo(x + r, y); ctx.lineTo(x, y + r); ctx.lineTo(x - r, y); ctx.closePath(); }
@@ -969,7 +1035,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = 4;
       belegt = [];
       zustand.etiketten = [];
-      if (!vorschau && !zeitAktiv && !detail && !verbindung && !zustand.merklisteImBlick && !namenssuche) gruppenEtiketten(schriftart);
+      if (teilgruppenZeigen) gruppenEtiketten(schriftart, mausGruppe);
       knotenEtiketten(punkte, schriftart);
       stufeZeigen();
     }
@@ -1071,6 +1137,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       hervorhebungBeenden();
       zustand.merklisteImBlick = false;
       zustand.ansicht = v;
+      mausGruppe = null;
       const a = v.art;
       zustand.auswahl = a === 'person' ? v.person : null;
       zustand.position = a === 'person' ? umfeld(v.person) : null;
@@ -1097,7 +1164,23 @@ body.netz-vollbild-offen { overflow: hidden; }
       // Legende und Zahlen
       feld('legende').textContent = v.name ? 'Farbige Punkte zeigen Personen der Nennungsliste' : a === 'gesamt' ? 'Farben: Teilgruppen der größeren Gruppen · Klick auf einen Namen öffnet die Gruppe'
         : a === 'person' ? 'Umfeld: direkte Verbindungen und ein Schritt weiter'
-        : (teileVon.has(oberVon(v.gruppe)) ? 'Kräftige Linien verbinden Teilgruppen direkt. Nähe allein belegt keine Verwandtschaft.' : 'Name: die zwei häufigsten Familiennamen und Zeitraum');
+        : (teileVon.has(oberVon(v.gruppe)) ? 'Farbige Linien verbinden Teilgruppen direkt. Nähe allein belegt keine Verwandtschaft.' : 'Name: die zwei häufigsten Familiennamen und Zeitraum');
+      const angrenzend = feld('nachbargruppen');
+      angrenzend.replaceChildren();
+      if (a === 'gruppe' && v.gruppe.startsWith('t') && !v.name) {
+        const nr = gruppeNachId.get(v.gruppe).nr;
+        for (const ziel of direkteGruppen.get(nr)) {
+          const t = gruppeNachId.get('t' + ziel);
+          const knopf = document.createElement('button');
+          knopf.type = 'button';
+          knopf.className = 'n-link';
+          knopf.textContent = titel(t);
+          knopf.onclick = () => gehe({art: 'gruppe', gruppe: t.id});
+          angrenzend.append(knopf);
+        }
+      }
+      angrenzend.hidden = !angrenzend.childElementCount;
+      if (!angrenzend.hidden) angrenzend.prepend('Direkt verbunden mit ');
       const menge = zustand.hervor ? [...zustand.hervor] : zustand.sichtbar;
       const f = menge.filter(i => knoten[i][4] && !aus(i)).length;
       const na = menge.filter(aus).length;
@@ -1770,6 +1853,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     // ---- Zoomen und Verschieben (Maus, Strg/⌘ + Rad, im Vollbild Rad, zwei Finger)
     function zoomen(faktor, x = breite / 2, y = hoehe / 2) {
       zoomStoppen();
+      mausGruppe = null;
       const zoom = Math.min(60, Math.max(0.65, zustand.zoom * faktor)), v = zoom / zustand.zoom;
       zustand.x = x - breite / 2 - (x - breite / 2 - zustand.x) * v;
       zustand.y = y - hoehe / 2 - (y - hoehe / 2 - zustand.y) * v;
@@ -1789,6 +1873,21 @@ body.netz-vollbild-offen { overflow: hidden; }
     const finger = new Map();
     let pinch = null;
     const lokal = (ev) => { const r = canvas.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; };
+    function gruppeUnterMaus(x, y) {
+      const etikett = zustand.etiketten.find(e => x >= e.l && x <= e.r && y >= e.o && y <= e.u);
+      if (etikett) return gruppeNachId.get(etikett.ziel.gruppe)?.nr ?? null;
+      for (const t of teileVon.get(zustand.ansicht.gruppe) || []) {
+        const b = bildumriss(t.id);
+        if (x >= b.l - 3 && x <= b.r + 3 && y >= b.o - 3 && y <= b.u + 3) return t.nr;
+      }
+      return null;
+    }
+    function mausFokus(nr) {
+      if (mausGruppe === nr) return;
+      mausGruppe = nr;
+      zeichnen();
+    }
+    canvas.addEventListener('pointerleave', () => mausFokus(null));
     canvas.addEventListener('pointerdown', (ev) => {
       zoomStoppen();
       finger.set(ev.pointerId, lokal(ev));
@@ -1802,6 +1901,9 @@ body.netz-vollbild-offen { overflow: hidden; }
       start = [ev.clientX, ev.clientY, zustand.x, zustand.y];
     });
     canvas.addEventListener('pointermove', (ev) => {
+      if (ev.pointerType === 'mouse' && !ev.buttons && !zoomBild && uebersicht()) {
+        mausFokus(gruppeUnterMaus(...lokal(ev)));
+      } else mausFokus(null);
       if (finger.has(ev.pointerId)) finger.set(ev.pointerId, lokal(ev));
       if (pinch && finger.size === 2) {
         const [a, b] = [...finger.values()];
