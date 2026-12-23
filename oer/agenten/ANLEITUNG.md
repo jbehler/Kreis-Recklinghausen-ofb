@@ -196,5 +196,12 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Gestrichene Einträge als `!`-Zeile mit Verweis auf die gültige Fassung.
 - Verweise auf spätere Notizen: Collard (005-02) „inter copulatos anno 1772“ (Ziffer verbessert, vielleicht 1774) und 005-06 „vide hic infra 1775?“. Bei diesen Jahren suchen.
 
+### Festlegungen aus den Bildern 7–12 (1749–Mai 1765)
+- Schreiber: Holz bis 18.9.1755, sauberere Hand bis 21.10.1760, Pastor J. J. Schmitz ab 27.11.1760. Jahresvermerke 1756–1764 passen, davor keine.
+- Dimissoriale, auswärtige Trauungen und geschwärzte Einträge zwischen den Heiraten: nummerierte `!`-Zeile in der ID-Folge.
+- Vierter Zeuge, Vertreter des Pastors und Dispens in die Bemerkung. Alter und „juvenis“ in Herkunft_Stand.
+- Kürzungen von Schmitz (Joan:, Henr:, Herman:) wörtlich. „eodem“ gilt als sicheres Datum, wenn der Tag davor sicher ist.
+- Eine Frau kann bei der Wiederheirat den Hofnamen des ersten Mannes tragen (010-15 Maria Bönte = Maria Sandmans, 008-01). Namen wie im Eintrag, Hinweis in die Bemerkung.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
