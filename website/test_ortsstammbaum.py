@@ -3,7 +3,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from ortsstammbaum import Stammbaum, erzeugen
+from ortsstammbaum import Stammbaum, erzeugen, groesste_gruppen
 
 
 def knoten(kennung, teil=1, aus=False):
@@ -33,20 +33,29 @@ class TestOrtsstammbaum(unittest.TestCase):
             for i in ziele:
                 self.assertEqual(baum.stufe[i], baum.stufe[f]+1)
 
+    def test_gemeinsame_grenze_bei_gleichstand(self):
+        gruppen = [dict(id=f"g{i}", personen=30-i, namen=["Gruppe"]) for i in range(1, 16)]
+        gruppen += [dict(id="t1", personen=31, namen=["Teilgruppe"]),
+                    dict(id="t2", personen=16, namen=["B"])]
+        erwartet = ["t1"] + [f"g{i}" for i in range(1, 14)] + ["t2"]
+        for reihenfolge in (gruppen, list(reversed(gruppen))):
+            self.assertEqual([g["id"] for g in groesste_gruppen(reihenfolge)], erwartet)
+
     def test_auswahlgrenze_und_kleine_gruppen(self):
         netz = [knoten("P1"), knoten("F1"), knoten("P2", 2, True), knoten("P3", None)]
         netz[-1][5] = 2
         personen = {p[0]: dict(Vorname="Anna", Familienname=p[0], Taufe="", Tod="")
                     for p in netz if not p[4]}
         daten = dict(knoten=netz, kanten=[(0, 1), (1, 2)], heiraten={"F1": "1800"},
-                      gruppen=[dict(id="t1", art="t", nr=1, namen=["P1"], von=1800, bis=1800)])
+                      gruppen=[dict(id="g1", art="g", nr=1, namen=["P1"], von=1800, bis=1800, personen=1),
+                               dict(id="t1", art="t", nr=1, namen=["P1"], von=1800, bis=1800, personen=1)])
         with TemporaryDirectory() as pfad:
             katalog = {g["id"]: g for g in erzeugen(Path(pfad), "Horneburg", daten, personen)}
-            self.assertEqual(set(katalog), {"g1", "g2", "t1", "t2"})
+            self.assertEqual(list(katalog), ["g1", "t1"])
             self.assertEqual(katalog["g1"]["auswaertig"], 1)
             self.assertEqual(katalog["t1"]["namen"], ["P1"])
             self.assertEqual(katalog["t1"]["generationen"], 1)
-            self.assertTrue(katalog["g2"]["klein"])
+            self.assertEqual(len(list(Path(pfad).rglob("*.pdf"))), 2)
             for gruppe in katalog:
                 pdf = Path(pfad) / "ortsstammbaeume" / "horneburg" / (gruppe + ".pdf")
                 self.assertTrue(pdf.read_bytes().startswith(b"%PDF-"))

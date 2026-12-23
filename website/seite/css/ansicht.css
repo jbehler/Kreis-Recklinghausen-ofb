@@ -373,7 +373,7 @@ body:has(.wortvoll) { overflow: hidden; }
 #ortsstammbaeume > p { margin: 0; }
 #ortsstammbaeume > small { color: var(--color-fg-muted); }
 #ortsstammbaeume label { flex: 1 1 260px; display: grid; gap: 6px; min-width: 0; font-size: 14px; }
-#ortsstammbaeume :is(input, select, button) {
+#ortsstammbaeume :is(input, select) {
   min-width: 0; width: 100%; padding: 10px; font: inherit; border-radius: 8px;
   background: var(--color-panel); color: var(--color-fg); border: 1px solid var(--color-border-line);
 }
@@ -387,7 +387,6 @@ body:has(.wortvoll) { overflow: hidden; }
 #ortsstammbaeume li strong { font: bold 19px/1.35 Georgia, serif; }
 #ortsstammbaeume li span { display: block; font-size: 14px; color: var(--color-fg-muted); margin-top: 4px; }
 #ortsstammbaeume a { color: var(--akzent); font-size: 15px; }
-#ortsstammbaeume button { cursor: pointer; color: var(--akzent); font-weight: 600; }
 #netz [data-n=tafel], #ortsstammbaeume .baum-pdf {
   display: inline-flex; align-items: center; padding: 8px 12px; border-radius: 8px;
   background: var(--akzent); color: var(--color-panel); font-weight: 600; text-decoration: none;

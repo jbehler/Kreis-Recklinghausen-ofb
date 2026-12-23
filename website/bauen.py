@@ -977,6 +977,14 @@ def ds_wikitree(ziel):
     return nach_pid
 
 
+def netz_speichern(pfad, ort, daten, personen):
+    from ortsstammbaum import erzeugen
+    katalog = erzeugen(pfad.parent.parent, ort, daten, personen)
+    daten["ortsstammbaeume"] = [g["id"] for g in katalog]
+    pfad.write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return katalog
+
+
 def familiennetz(ziel, namen, netznamen, wikitree):
     with tempfile.TemporaryDirectory() as tmp:
         r = subprocess.run([sys.executable, str(HOR / "netzwerk.py"), tmp], capture_output=True, text=True)
@@ -997,9 +1005,8 @@ def familiennetz(ziel, namen, netznamen, wikitree):
     daten["wikitree"] = wikitree
     daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
                            if p["Geschlecht"] in ("m", "w")}
-    (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    from ortsstammbaum import erzeugen
-    return erzeugen(ziel.parent, "Horneburg", daten, {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")})
+    return netz_speichern(ziel / "familiennetz.json", "Horneburg", daten,
+                          {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")})
 
 
 def familiennetz_ahsen(ziel, namen):
@@ -1192,16 +1199,14 @@ def familiennetz_ahsen(ziel, namen):
     eintraege = {k[2:].removesuffix(":K"): pid for k, pid in register.items()}
     daten["eintraege"] = eintraege
     (ziel / "ahsen_eintraege.json").write_text(json.dumps(eintraege, separators=(",", ":")), encoding="utf-8")
-    (ziel / "familiennetz_ahsen.json").write_text(
-        json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # Liste „WikiTree-Links“ um die Ahsener Profile ergänzen
     pfad = ziel / "wikitree.json"
     liste = json.loads(pfad.read_text(encoding="utf-8"))
     liste += [dict(Ort="Ahsen", nachname=personen[pid]["Familienname"], vorname=personen[pid]["Vorname"], profile=ids)
               for pid, ids in wikitree.items() if ids]
     pfad.write_text(json.dumps(liste, ensure_ascii=False), encoding="utf-8")
-    from ortsstammbaum import erzeugen
-    return erzeugen(ziel.parent, "Ahsen", daten, {feste_id[pid]: p for pid, p in personen.items()})
+    return netz_speichern(ziel / "familiennetz_ahsen.json", "Ahsen", daten,
+                          {feste_id[pid]: p for pid, p in personen.items()})
 
 
 def belegte_jahre(geburt, eintraege):

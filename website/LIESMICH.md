@@ -142,12 +142,16 @@ hervor. Blau verbindet Person 1 und 2, Grün 1 und 3, Violett 2 und 3.
 Auf gemeinsamen Strecken laufen die Farben nebeneinander. Jedes verbundene Paar hat ein eigenes Beziehungsdiagramm mit PNG-Export.
 
 **Ortsstammbäume** – Bei jedem vollständigen Bau erzeugt `ortsstammbaum.py`
-die A0-Tafeln aus dem gerade berechneten Familiennetz. Die Links unter dem
+je Ort A0-Tafeln für die 15 größten Gruppen und Teilgruppen zusammen.
+Maßgeblich ist die Personenzahl im Familiennetz ohne Auswärtige. Bei gleicher
+Größe kommt zuerst Gruppe 1, danach entscheiden Titel und Kennung.
+Das Netz enthält weiter alle Gruppen. Nur für die im Feld `ortsstammbaeume`
+aufgeführten Kennungen erscheint ein PDF-Link. Die Links unter dem
 Netz und in der Rubrik „Ortsstammbäume“ öffnen dieselbe Datei unter
 `ortsstammbaeume/<ort>/g<Nr>.pdf` oder `t<Nr>.pdf`. Die Nummern gelten nur
 innerhalb eines Datenstands. Das Verzeichnis `daten/ortsstammbaeume.json`
-enthält auch die Familiennamen für die Suche und die kleinen Gruppen unter
-der Auswahlschwelle. Auswärtige werden getrennt ausgewiesen. Für Teilgruppen
+enthält die Familiennamen der ausgewählten Stammbäume für die Suche.
+Auswärtige werden getrennt ausgewiesen. Für Teilgruppen
 werden nur Kanten mit beiden Endpunkten in der Teilgruppe übernommen.
 
 Partner stehen in derselben Spalte, Kinder weiter rechts. Bei unterschiedlich

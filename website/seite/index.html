@@ -215,7 +215,7 @@ window.ofbZeige = () => {
   <section class="ofb-card" id="ortsstammbaeume" hidden>
     <h2>Stammbäume zum Drucken</h2>
     <p>Jede PDF zeigt die ausgewählte Gruppe oder Teilgruppe auf einem A0-Bogen. Die Generationen folgen von links nach rechts. Über das Namensregister gelangst du direkt zu den Familien.</p>
-    <small>Die Suche berücksichtigt auch kleine Gruppen und Einzelpersonen. Die Nummern gelten für den aktuellen Datenstand.</small>
+    <small>Hier findest du die größten Gruppen und Teilgruppen des Ortes, sortiert nach Personenzahl. Auswärtige zählen bei der Auswahl nicht mit. Die Nummern gelten für den aktuellen Datenstand.</small>
     <div class="baum-filter">
       <label>Familienname oder Gruppennummer
         <input id="baum-suche" type="search" placeholder="Alle Familiennamen durchsuchen">
@@ -225,7 +225,6 @@ window.ofbZeige = () => {
           <option value="liste">Gruppen und Teilgruppen</option>
           <option value="g">Nur Gruppen</option>
           <option value="t">Nur Teilgruppen</option>
-          <option value="klein">Kleine Gruppen und Einzelpersonen</option>
         </select>
       </label>
     </div>
@@ -240,7 +239,7 @@ window.ofbZeige = () => {
     <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg Ahsen">—</div>
     <p class="ofb-note" data-ort="Ahsen" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Taufen ohne passende Heirat und Sterbefälle fehlen noch. Die meisten Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person. Wer mehrmals heiratete und dessen Taufe nicht gefunden ist, erscheint mehrfach.</p>
     <details class="hinweise"><summary>So liest du das Familiennetz</summary>
-      <p>„Ortsstammbaum PDF“ öffnet die aktuelle Gruppe oder Teilgruppe als Druckvorlage. Die Tafel enthält alle Generationen der Auswahl, auch bei aktivem Zeitstrahl.</p>
+      <p>Für die größten Gruppen und Teilgruppen öffnet „Ortsstammbaum PDF“ die Druckvorlage. Sie enthält alle Generationen der Auswahl, auch bei aktivem Zeitstrahl.</p>
       <p>Kreise stehen für Personen, Rauten für Familien. Linien verbinden Personen mit ihren Familien. Gestrichelte Verbindungen stammen aus anderen Pfarreien. Die Farben unterscheiden Teilgruppen. Ihre Namen zeigen die häufigsten Familiennamen und den Zeitraum.</p>
       <p>Eine farbige Linie verbindet zwei Teilgruppen. Jedes Ende trägt die Farbe seiner Gruppe. Wo sich Linien kreuzen, entsteht keine weitere Verbindung. Der Abstand sagt nichts über den Verwandtschaftsgrad aus.</p>
       <p>Zeige in der Übersicht mit der Maus auf eine Teilgruppe, um ihre direkten Nachbarn zu sehen. Tippe auf den Gruppennamen, um die Gruppe zu öffnen und unter dem Netz zu ihren Nachbarn zu wechseln.</p>
@@ -1193,7 +1192,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       // Im Umfeld einer Person ist die gesamte zugehörige Gruppe verlinkt.
       const gid = a === 'gruppe' ? v.gruppe : a === 'person' ? gruppeVon(v.person) : a;
       const tafel = feld('tafel');
-      tafel.hidden = a === 'gesamt';
+      tafel.hidden = !daten.ortsstammbaeume?.includes(gid);
       if (tafel.hidden) tafel.removeAttribute('href');
       else {
         tafel.href = window.ofbTafel(ort, gid);
