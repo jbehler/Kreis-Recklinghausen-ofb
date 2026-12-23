@@ -234,5 +234,16 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Blatt 124/124a ist bis auf einen Streifen abgerissen, deshalb fehlen Ende 1746 bis Oktober 1749. Bruchstücke mit Datum und Namensrest sind Sterbefälle mit „…“, der Rest steht unter Sonstiges.
 - Derselbe Hof heißt „am lensing“ (002-23, lateinische Schrift, klar mit n) und sonst oft „Leusing“ oder „Leüsing“. Wie im Eintrag schreiben, Entscheidung offen.
 
+### Festlegungen aus den Bildern 7–12 (August 1750–März 1764)
+- Schreiber: Holz bis 18.9.1755, sauberere Hand bis November 1760, dann Pastor J. J. Schmitz. Ab 1763 nennt Schmitz oft Todes- und Begräbnistag, beide Felder füllen.
+- Jahresvermerke gibt es für 1750 (55, rote Ruhr), 1762 (17 Kommunikanten, 13 Kinder) und 1763 (9 und 15). Alle passen. 1751–1761 ohne Vermerk.
+- Tag im Falz: „…“ vor dem Rest, ISO nur Jahr und Monat, Datum_Tod in Unsicher. Die moderne Randzahl steht in der Bemerkung und ersetzt die Lesung nicht.
+- Monat nicht wiederholt: aus der Folge ergänzen und in der Bemerkung nennen.
+- Nachträge außer der Folge behalten die ID nach der Stelle auf der Seite.
+- Verstorbene ohne Namen (011-86, Soldat): VN und NN leer, beide in Unsicher.
+- Mit der Mutter gestorbene Kinder ohne eigenen Eintrag nur als `!`-Zeile, der Pastor zählt sie nicht mit.
+- „puer“ bei Mädchen wörtlich ins Alter, Geschlecht nach dem Vornamen.
+- Pastor Holz steht unter dem 14.1.1760 (011-41), das Taufbuch nennt den 11.1.1760. Vielleicht Todes- und Begräbnistag, offen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
