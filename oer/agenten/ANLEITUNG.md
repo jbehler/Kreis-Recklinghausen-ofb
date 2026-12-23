@@ -266,5 +266,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Bild 1 Einband, Bild 2 rechts = S. 1, Bild 3 = S. 1a und 2.
 - Spätestens 1831 (Bild 60) laufen Spalten über beide Seiten, mit laufender Nummer, Alter, Hinterbliebenen, Krankheit und Anzeigenden.
 
+### Festlegungen aus den Bildern 1–6 (1779–April 1784)
+- Seiten: links alte Zählung mit a (1a–4a), rechts die moderne Zahl (1–5).
+- Beglaubigung ab 1781 „pro Concordantia hujus libri cum Libro Originali Parochiali“, 1781 in Dorsten vorgelegt. KB009 ist damit wohl eine Zweitschrift neben einem Originalbuch, das Matricula nicht hat.
+- Nur in KB003_3 steht Maternus Olffen (021-46). Ab 14.5.1781 (004-22) gibt es nur KB009. Unsichere Lesungen in KB003_3 sind nach KB009 berichtigt, echte Widersprüche in beiden Büchern so gelassen und in KB009 vermerkt.
+- Jahresvermerke 1779–1782 passen. 1783 nennt 15, vorhanden sind 16 (wohl ohne den Nachtrag 005-25).
+- Nur der Tag der Taufe genannt, kein Todestag: Datum_Tod leer. Familienname der Eltern nicht wiederholt: vom Kind übernehmen.
+- Überschriften, Kustoden am Seitenfuß und Vorlagevermerke als `!`-Zeilen.
+- Namenlose Kinder: Geschl `?`, wenn nur proles oder infans steht.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
