@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Fügt die Agenten-Transkriptionen der Oerer Sterbebücher (St. Peter und Paul) zu sterbefaelle_oer.csv zusammen
 (Spaltenformat wie horneburg/sterbefaelle.csv).
+Erzeugt außerdem sterbefaelle_oer_dubletten.csv: Einträge in KB003_3, die auch in KB009 stehen (1779–1781). Grundlage ist
+der Vermerk „auch OER_KB003_3-…“ in der Bemerkung von KB009. Haupteintrag ist KB009 (ausführlicher).
 Aufruf: python3 oer/sterbefaelle2csv.py   (Dateien oer/agenten/sterbefaelle/<SIG>_<von>-<bis>.txt)
 """
 import csv, glob, os, re
@@ -45,6 +47,14 @@ with open(f"{D}/sterbefaelle_oer_sonstiges.csv", "w", encoding="utf-8-sig", newl
     csv.writer(fh, delimiter=";").writerows(
         [["Signatur", "Bild", "Seite_oder_Art", "Inhalt", "..."]] + sonst
     )
+
+doppelt = [(m, k) for k in sorted(rows) if rows[k]["Signatur"] == "KB009"
+           for m in re.findall(r"auch (OER_KB003_3-\d{3}-\d\d)", rows[k]["Bemerkung"])]
+for m, k in doppelt:
+    if m not in rows:
+        fehler.append(f"{k}: Verweis auf unbekannten Eintrag {m}")
+with open(f"{D}/sterbefaelle_oer_dubletten.csv", "w", encoding="utf-8-sig", newline="") as fh:
+    csv.writer(fh, delimiter=";").writerows([["ID", "Haupteintrag"]] + sorted(doppelt))
 
 print(f"{len(rows)} Sterbefälle -> sterbefaelle_oer.csv; {len(sonst)} sonstige Einträge")
 for x in fehler:
