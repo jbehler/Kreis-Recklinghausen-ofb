@@ -216,7 +216,7 @@ window.ofbZeige = () => {
     <p class="ofb-note" data-ort="Ahsen" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Taufen ohne passende Heirat und Sterbefälle fehlen noch. Die meisten Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person. Wer mehrmals heiratete und dessen Taufe nicht gefunden ist, erscheint mehrfach.</p>
     <details class="hinweise"><summary>So liest du das Familiennetz</summary>
       <p>Kreise stehen für Personen, Rauten für Familien. Linien verbinden Personen mit ihren Familien. Gestrichelte Verbindungen stammen aus anderen Pfarreien. Die Farben unterscheiden Teilgruppen. Ihre Namen zeigen die häufigsten Familiennamen und den Zeitraum.</p>
-      <p>Teilgruppen ohne direkte Verbindung haben mehr Platz zwischen sich. Der Abstand sagt nichts über den Verwandtschaftsgrad aus.</p>
+      <p>Kräftige Linien zeigen direkte Verbindungen zwischen Teilgruppen. Wählst du eine Teilgruppe aus, bleiben ihre Verbindungen zu anderen Gruppen hervorgehoben. Der Abstand sagt nichts über den Verwandtschaftsgrad aus.</p>
       <p>Tippe auf eine Person, um ihre Quellen zu lesen oder einen Stammbaum ihrer Vorfahren oder Nachfahren zu öffnen. Unter „Verbindung“ kannst du zwei oder drei Personen auswählen und für jedes Paar einen Stammbaum öffnen.</p>
       <p>Über „Zeitstrahl“ kannst du ein Jahr auswählen. Tippe auf die Schaltfläche erneut, um die normale Färbung wiederherzustellen.</p>
       <p>Ziehen verschiebt das Netz. Mit zwei Fingern, Doppelklick oder Strg/⌘ und Mausrad zoomst du, im Vollbild direkt mit dem Mausrad. Beim Vergrößern erscheinen weitere Namen. Die Adresse der Ansicht kannst du weitergeben.</p>
@@ -882,12 +882,21 @@ body.netz-vollbild-offen { overflow: hidden; }
         knotenfolge = [...knotenfolge.filter(i => !lebt(i)), ...aktiv];
       }
       const punkte = new Map(knotenfolge.map(i => [i, bildpunkt(i)]));
+      // Bei Suche, Zeitstrahl und markierten Wegen bleibt das Netz im Hintergrund.
+      const teilgruppenZeigen = !detail && !vorschau && !verbindung && !namenssuche && !zeitAktiv;
+      const bruecken = [new Path2D(), new Path2D()];
       for (const stark of [false, true]) {
         for (const gestrichelt of [false, true]) {   // Verbindungen zu Auswärtigen gestrichelt
           ctx.beginPath();
           for (const [a, b] of zustand.kanten) {
             const drin = !hervor || (hervor.has(a) && hervor.has(b));
             if (drin !== stark || (aus(a) || aus(b)) !== gestrichelt) continue;
+            if (teilgruppenZeigen && knoten[a][6] !== knoten[b][6] &&
+                (!hervor || hervor.has(a) || hervor.has(b))) {
+              const linie = bruecken[Number(gestrichelt)];
+              linie.moveTo(...punkte.get(a)); linie.lineTo(...punkte.get(b));
+              continue;
+            }
             ctx.moveTo(...punkte.get(a)); ctx.lineTo(...punkte.get(b));
           }
           ctx.setLineDash(gestrichelt ? [4, 3] : []);
@@ -896,6 +905,15 @@ body.netz-vollbild-offen { overflow: hidden; }
           ctx.lineWidth = detail ? 1.15 : hervor && stark ? 1 : 0.75;
           ctx.stroke();
         }
+      }
+      if (teilgruppenZeigen) {
+        ctx.strokeStyle = palette.schrift;
+        ctx.globalAlpha = 0.78;
+        ctx.lineWidth = hervor ? 2.5 : 2;
+        ctx.setLineDash([]);
+        ctx.stroke(bruecken[0]);
+        ctx.setLineDash([6, 4]);
+        ctx.stroke(bruecken[1]);
       }
       ctx.setLineDash([]);
       ctx.globalAlpha = 1;
@@ -1079,7 +1097,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       // Legende und Zahlen
       feld('legende').textContent = v.name ? 'Farbige Punkte zeigen Personen der Nennungsliste' : a === 'gesamt' ? 'Farben: Teilgruppen der größeren Gruppen · Klick auf einen Namen öffnet die Gruppe'
         : a === 'person' ? 'Umfeld: direkte Verbindungen und ein Schritt weiter'
-        : (teileVon.has(oberVon(v.gruppe)) ? 'Farben und Namen kennzeichnen Teilgruppen. Nur Linien zeigen Verbindungen. Nähe allein belegt keine Verwandtschaft.' : 'Name: die zwei häufigsten Familiennamen und Zeitraum');
+        : (teileVon.has(oberVon(v.gruppe)) ? 'Kräftige Linien verbinden Teilgruppen direkt. Nähe allein belegt keine Verwandtschaft.' : 'Name: die zwei häufigsten Familiennamen und Zeitraum');
       const menge = zustand.hervor ? [...zustand.hervor] : zustand.sichtbar;
       const f = menge.filter(i => knoten[i][4] && !aus(i)).length;
       const na = menge.filter(aus).length;
