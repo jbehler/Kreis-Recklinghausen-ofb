@@ -20,7 +20,7 @@ Taufen liegen in `oer/agenten/`, Heiraten in `oer/agenten/heiraten/`, Sterbefäl
 | 1815–1874 | P 7 Nr. 873 | P 7 Nr. 873 | P 7 Nr. 873, KB009 bis 1854 |
 
 Angaben laut Matricula und Titel des Landesarchivs. P 7 Nr. 873 ist nur an Stichproben angesehen (Bilder 1–6, 60, 150, 250, 350, 450, 602: Taufen und Sterbefälle). Ob alle Jahrgänge und Heiraten enthalten sind, ist noch zu prüfen. Die Erfassung ist dafür noch nicht eingerichtet, weil der Band alle drei Arten mischt.
-Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Zweitschriften sind, ist noch zu prüfen. Jeder Eintrag steht bisher einzeln.
+Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Wie Zweitschriften erfasst werden, entscheidet Jörg. Bis dahin nur ZR001.
 
 ## KB003_1 Taufen 1725–1781
 - Bild 1 Deckblatt, Bild 2 Titelblatt, ab Bild 3 Taufen. Erste Seiten fleckig, Ränder beschädigt.
@@ -373,6 +373,20 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Ältere Lesungen, am Bild zu vergleichen: 108-02 „Tappe?“ wohl „Lappe“ (110-02, 113-04), 108-05 „Östing?“ wohl „Önting“ (111-06), 106-06 „Harding?“ wohl „Haddick“ (116-02). „Teigeler?“ (085-08) ist durch 113-01 gestützt.
 - Lantermann steht auf den Bildern 112, 116 und 117 deutlich mit n.
 - Speckbraucks Witwe heißt in 110-11 „Hannacker?“, in 117-03 „Phlipps“: Widerspruch, nicht angleichen.
+
+### Festlegungen aus den Bildern 118–123 (Mai 1852–Januar 1854, Buchende)
+- Uneheliches Kind, beide Eltern genannt („Brautleute“, 120-06): beide ins Feld Eltern, Familienname wie im Buch unterstrichen.
+- Bild 123 ist ein moderner Vermerk zu Textverlust im Falz, keine Buchseite.
+- Gestützte ältere Lesungen: „Rülling“ (102-07) durch 120-01, „Lappe“ (108-02) durch 120-07, „Prior“ (070-02) durch 119-04.
+- KB009 ist damit vollständig erfasst: 1756 Sterbefälle.
+
+## ZR001 Geburtsurkunden 1809
+- Zivilstandsregister, geführt von Pastor F. J. Brandeburg, deutsch, Fließtext, etwa eine Urkunde je Bild. Eine Urkunde läuft oft über zwei Seiten oder auf das nächste Bild. Bild 1: Eröffnungsvermerk des Richters. Bilder 28/29: Register der Knaben (16) und Mädchen (12) mit laufender Nummer. Leere Seiten am Schluss.
+- Erfassung als Taufen. Eine Taufe ist nicht genannt: Datum_ISO ist der **Tag der Geburt**. Bemerkung beginnt „Nr. N/1809; geb. T.M.JJJJ Uhrzeit; Geburtsurkunde, Taufe nicht genannt; angezeigt T.M.JJJJ Uhrzeit“.
+- Die Nummer steht nur im Register am Schluss. Zuordnung über Name und Reihenfolge prüfen.
+- Anzeigende ist meist die Hebamme. Sie und die zwei Zeugen sind keine Paten: Patenfelder leer, Namen mit Alter, Stand und Ort wörtlich in die Bemerkung. Alter und Beiname der Hebamme nur bei Abweichung wiederholen.
+- Mutter mit Geburtsnamen in Mutter_NN, Beinamen („genannt …“) dazu. Stand und Wohnort des Vaters in Vater_Ort_Hof bzw. in die Bemerkung wie bei KB003_1.
+- Unterschriften und Handzeichen kurz in die Bemerkung.
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
