@@ -319,5 +319,13 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Totgeburt: VN im Wortlaut, NN vom Vater, Alter „Todtgeboren“.
 - Gestrichene Angaben innerhalb eines Eintrags nur in die Bemerkung.
 
+### Festlegungen aus den Bildern 46–54 (1823–1828)
+- Pastor Hemming ging am 6.4.1827 nach Gladbeck, danach Pfarrverwalter Joseph Bosenius (bis 053-07), ab Dezember 1827 Pastor Franz Vethacke. 1821 bis 6.4.1827 ist Abschrift.
+- Doppelte Nummern (17/1827, 1/1828) stehen so im Buch: beide mit der Nummer des Buchs, Verweis in der Bemerkung, mit `--luecke` begründen, nichts umnummerieren.
+- Lebend geborenes Kind ohne Namen: VN „Ein Kind männlichen Geschlechtes“, Alter im Wortlaut („2 Stunden alt“).
+- Erklärt sich jemand selbst als Vater, steht er in Eltern, der Wortlaut in „Hinterl.“. Wird ein Vater nur behauptet oder bestritten, bleibt er in der Bemerkung.
+- „geb.“ bei einem Mann wörtlich übernehmen, vermutlich Hofname, in der Bemerkung sagen.
+- Hinweise wie „wohl die Witwe von …“ nur in die Bemerkung, keine Verknüpfung.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
