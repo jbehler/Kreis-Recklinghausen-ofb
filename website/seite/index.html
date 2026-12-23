@@ -2191,7 +2191,7 @@ dash.draw('jahrechart', (el) => {
   const serien = window.ofbSerien.map(([k, lab], i) => [k, lab, dash.colors[i]]).filter(([k]) => sichtbar.includes(k));
   const W = el.clientWidth, H = W < 600 ? 210 : 260, m = {t: 12, r: 18, b: 26, l: 30};
   const x = d3.scaleLinear().domain(d3.extent(reihen, (r) => r.Jahr)).range([m.l, W - m.r]);
-  const y = d3.scaleLinear().domain([0, d3.max(reihen, (r) => d3.max(serien, ([k]) => r.v[k] || 0))]).nice().range([H - m.b, m.t]);
+  const y = d3.scaleLinear().domain([0, d3.max(reihen, (r) => d3.max(window.ofbSerien, ([k]) => r.v[k] || 0))]).nice().range([H - m.b, m.t]);
   const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
     .attr('aria-label', 'Linien je Jahr (' + serien.map(([, lab]) => lab).join(', ') + ') in ' + window.ofbOrt());
   svg.append('g').attr('class', 'ofb-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));

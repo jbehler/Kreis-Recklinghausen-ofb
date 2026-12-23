@@ -22,7 +22,7 @@ website/
 
 **Ereignisse im Zeitverlauf** – Die Zahlen über dem Diagramm schalten die Linien (Wunsch Jörg 12/2026): Sind alle sichtbar,
 zeigt ein Klick nur diese Ereignisart, die anderen Zahlen werden grau. Ein Klick auf eine graue Zahl blendet ihre Linie wieder ein,
-ein Klick auf eine farbige blendet sie aus. Nach der letzten erscheinen wieder alle. Die senkrechte Achse passt sich an.
+ein Klick auf eine farbige blendet sie aus. Nach der letzten erscheinen wieder alle. Der Maßstab der senkrechten Achse bleibt dabei fest (Jörg 12/2026).
 
 **Quellen im Zeitverlauf** (Übersicht, unter „Ereignisse im Zeitverlauf“) – `ds_quellen_zeit()` in `bauen.py` schreibt
 `daten/quellen_zeit.csv`: nur erfasste Bücher und Bücher in Arbeit (Wunsch Jörg 12/2026), gegliedert nach
