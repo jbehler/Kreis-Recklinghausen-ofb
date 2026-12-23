@@ -118,8 +118,6 @@
 ;Heirat->Taufe;AHS_KB013-014-04:B;AHS_KB003-082-06;62;"Wilhelmus Ernestus (1819-12-08); Alter passt (38.4 J. vs. 39.0 J.); Vater passt, Mutter ähnlich geschrieben (Damme)"
 ;Heirat->Taufe;AHS_KB013-017-05:B;AHS_KB009-004-10;70;"Johann Bernard (1833-11-29); Alter passt (26.9 J. vs. 28.0 J.); Vater passt, Mutter ähnlich geschrieben (Hölter)"
 ;Heirat->Taufe;AHS_KB013-022-04:F;AHS_KB009-017-06;55;"Maria Sophia (1838-09-30); Alter ~26.1 J. vs. 28.1 J.; Vater passt, Mutter ähnlich geschrieben (Schumann)"
-;Heirat->Taufe;AHS_KB013-041-01:B;AHS_KB012-012-09;70;"Johan Franz (1848-12-06); Alter passt (28.3 J. vs. 28.0 J.); Vater passt, Mutter ähnlich geschrieben (Lammert)"
-;Heirat->Taufe;AHS_KB013-043-03:B;AHS_KB012-031-04;70;"Johan Franz Theodor (1853-05-01); Alter passt (26.1 J. vs. 25.0 J.); Vater passt, Mutter ähnlich geschrieben (Lammert)"
 ;Heirat->Taufe;AHS_KB013-043-07:B;AHS_KB012-013-05;70;"Wilhelm (1849-01-25); Alter passt (30.7 J. vs. 29.7 J.); Vater passt, Mutter ähnlich geschrieben (Stark)"
 ;Heirat->Taufe;AHS_KB019-007-01:B;AHS_KB012-008-02;62;"Bernard Luis Eduard (1847-08-03); Alter passt (35.2 J. vs. 35.7 J.); Vater passt, Mutter ähnlich geschrieben (Knaup)"
 ;Heirat->Taufe;AHS_KB019-008-04:B;AHS_KB012-033-04;60;"Johann Franz Theodor (1853-10-13); Alter ~29.9 J. vs. 28.7 J.; Vater passt, Mutter passt"
@@ -204,7 +202,6 @@
 ;Taufe->Heirat;AHS_KB009-016-07;AHS_KB010-009-08;70;Brautpaar Johann Henrich Kalfhaus ⚭ Maria Catharina Streil 1838-06-12 (Taufe 30 T. vor Heirat)
 ;Taufe->Heirat;AHS_KB009-022-06;AHS_KB010-003-06;90;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-022-06;AHS_KB007-052-03;90;Brautpaar Henricus Schlüter ⚭ Gertrudis Hölter 1826-11-21 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB009-037-06;AHS_KB010-007-03;70;Brautpaar Johann Franz Joseph Berenbrock genannt Möllenberg ⚭ Anna Maria Elizabet Lammert 1837-05-09
 ;Taufe->Heirat;AHS_KB009-038-05;AHS_KB010-009-07;70;Brautpaar Johann Franz Henrich Prenger ⚭ Anna Maria Elizabeth König 1838-06-09
 ;Taufe->Heirat;AHS_KB009-040-05;AHS_KB010-019-04;90;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-040-05;AHS_KB010-017-05;80;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
@@ -213,14 +210,12 @@
 ;Taufe->Heirat;AHS_KB009-051-04;AHS_KB010-016-03;70;Brautpaar Johann Theodor Franz Bilke ⚭ Anna Maria Elizabet Prenger 1841-11-09
 ;Taufe->Heirat;AHS_KB009-052-01;AHS_KB010-017-05;90;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB009-052-01;AHS_KB010-019-04;80;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
-;Taufe->Heirat;AHS_KB012-012-09;AHS_KB010-007-03;70;Brautpaar Johann Franz Joseph Berenbrock genannt Möllenberg ⚭ Anna Maria Elizabet Lammert 1837-05-09
 ;Taufe->Heirat;AHS_KB012-013-06;AHS_KB010-019-04;85;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB012-013-06;AHS_KB010-017-05;80;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB012-019-09;AHS_KB010-022-04;70;Brautpaar Henrich Weber ⚭ Anna Maria Stuck 1844-10-05
 ;Taufe->Heirat;AHS_KB012-026-05;AHS_KB010-017-05;85;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB012-026-05;AHS_KB010-019-04;80;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB012-028-09;AHS_KB010-016-03;70;Brautpaar Johann Theodor Franz Bilke ⚭ Anna Maria Elizabet Prenger 1841-11-09
-;Taufe->Heirat;AHS_KB012-031-04;AHS_KB010-007-03;70;Brautpaar Johann Franz Joseph Berenbrock genannt Möllenberg ⚭ Anna Maria Elizabet Lammert 1837-05-09
 ;Taufe->Heirat;AHS_KB012-037-02;AHS_KB010-019-04;85;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB012-037-02;AHS_KB010-017-05;85;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB012-038-09;AHS_KB013-011-03;65;Brautpaar Johann Caspar Henrich Huseman ⚭ Anna Maria Catharina Wege 1856-09-27 (Taufe 525 T. vor Heirat)

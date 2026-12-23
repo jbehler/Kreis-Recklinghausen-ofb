@@ -278,7 +278,7 @@ AHS_F0276;AHS_KB006-023-04;1801-09-24;Franciscus;Breuckmann;;Gertrudis Anna;Busc
 AHS_F0277;AHS_KB006-024-01;1801-11-03;Joannes Henricus;Prenger;;Maria Catharina;Breuckmann;;1;AHS_KB003-036-02
 AHS_F0278;AHS_KB006-024-02;1801-11-17;Josephus;Uphoff condictus Schulte Henrichs;;Anna Catharina;Althoff condicta Wenber;;0;
 AHS_F0279;AHS_KB006-024-03;1802-11-23;Hermannus;Stucke;;Anna Maria;Schuirmann;;0;
-AHS_F0280;AHS_KB006-024-04;1803-01-18;Josephus;Uphoff condictus Berenbrock;;Anna Maria;Möhlenberg;;0;
+AHS_F0280;AHS_KB006-024-04;1803-01-18;Josephus;Uphoff condictus Berenbrock;;Anna Maria;Möhlenberg;;6;AHS_KB003-041-08,AHS_KB003-052-02,AHS_KB003-059-02,AHS_KB003-066-02,AHS_KB003-079-01,AHS_KB003-092-01
 AHS_F0281;AHS_KB006-025-01;1803-02-08;Franciscus;Böcker;;Maria Elisabetha;Berghaus;;4;AHS_KB003-037-11,AHS_KB003-042-12,AHS_KB003-077-07,AHS_KB003-087-01
 AHS_F0282;AHS_KB006-025-02;1803-02-15;Joannes Henricus;Predeck;;Anna Maria Sybilla;Berens;;0;
 AHS_F0283;AHS_KB006-025-03;1803-04-23;Wilhelmus;Wulfrath;;Anna Maria;Asbeck;;2;AHS_KB003-039-10,AHS_KB003-043-08
@@ -418,7 +418,7 @@ AHS_F0416;AHS_KB010-006-03;1836-07-02;Johann Bernhard;Weber;AHS_KB003-046-02;Ann
 AHS_F0417;AHS_KB010-006-04;1836-09-27;Johann Henrich Wilhelm;Möllmann;AHS_KB003-057-08;Anna Maria Agnes;Pille;;4;AHS_KB009-012-08,AHS_KB009-015-04,AHS_KB009-020-11,AHS_KB009-027-04
 AHS_F0418;AHS_KB010-007-01;1837-01-24;Theodor;Soboliski?;;Gertrud;Stütz?;;0;
 AHS_F0419;AHS_KB010-007-02;1837-04-12;Johann Joseph;Haufschmit?;;Anna Catharina Francisca;Schordel?;;0;
-AHS_F0420;AHS_KB010-007-03;1837-05-09;Johann Franz Joseph;Berenbrock genannt Möllenberg;;Anna Maria Elizabet;Lammert;;2;AHS_KB009-014-05,AHS_KB009-023-01
+AHS_F0420;AHS_KB010-007-03;1837-05-09;Johann Franz Joseph;Berenbrock genannt Möllenberg;AHS_KB003-052-02;Anna Maria Elizabet;Lammert;;6;AHS_KB009-014-05,AHS_KB009-023-01,AHS_KB009-037-06,AHS_KB009-052-04,AHS_KB012-012-09,AHS_KB012-031-04
 AHS_F0421;AHS_KB010-007-04;1837-05-18;Anton Johann;Hans;;Anna Maria Bernardina;Ilbroick?;;0;
 AHS_F0422;AHS_KB010-007-05;1837-07-18;Gerhard Henrich;Hagemann genannt Reisselmann?;;Anna Maria Gertrud;Beckmann;AHS_KB003-040-01;1;AHS_KB009-018-05
 AHS_F0423;AHS_KB010-007-06;1837-07-27;Theodor Wilhelm;Schmiesing;AHS_KB003-052-05;Anna Maria Elizabeth;Beckmann;;1;AHS_KB009-016-02
@@ -720,7 +720,7 @@ AHS_F0718;AHS_KB013-040-01;1876-07-25;Joseph;Beerenbrock;AHS_KB009-051-05;Maria 
 AHS_F0719;AHS_KB013-040-02;1876-10-17;Johann Joseph;Rüping;AHS_KB012-016-01;Maria Gertrud;Grüing;;0;
 AHS_F0720;AHS_KB013-040-03;1876-10-24;Wilhelm;Barth;;Anna Maria Agathe;Bomholt;;0;
 AHS_F0721;AHS_KB013-040-04;1876-11-28;Henrich Johann Bernard;Grothusman gt. Gertzjürgen;;Maria Catharina;Otte gt. Kruse;AHS_KB012-045-07;0;
-AHS_F0722;AHS_KB013-041-01;1877-04-10;Johann Franz;Beerenbrock gt. Moelenberg;;Johanna Christina;Pricking;;6;AHS_KB015-052-04,AHS_KB015-069-08,AHS_KB015-074-08,AHS_KB015-076-01,AHS_KB015-080-07,AHS_KB015-087-11
+AHS_F0722;AHS_KB013-041-01;1877-04-10;Johann Franz;Beerenbrock gt. Moelenberg;AHS_KB012-012-09;Johanna Christina;Pricking;;7;AHS_KB015-052-04,AHS_KB015-061-02,AHS_KB015-069-08,AHS_KB015-074-08,AHS_KB015-076-01,AHS_KB015-080-07,AHS_KB015-087-11
 AHS_F0723;AHS_KB013-041-02;1877-05-01;Johann Theodor;Ritter;AHS_KB009-046-03;Anna Maria Gertrud;Muke?;;0;
 AHS_F0724;AHS_KB013-041-03;1877-05-15;Johann Bernard;Hans;;Anna Maria;Beckman;;6;AHS_KB015-058-06,AHS_KB015-067-11,AHS_KB015-073-04,AHS_KB015-078-08,AHS_KB015-087-06,AHS_KB015-093-14
 AHS_F0725;AHS_KB013-041-04;1877-10-09;Johann Bernard;Schneider;AHS_KB009-020-04;Bernardina;Heinkholt;;0;
@@ -730,7 +730,7 @@ AHS_F0728;AHS_KB013-042-03;1878-05-25;Johann Heinrich Joseph;David;AHS_KB012-022
 AHS_F0729;AHS_KB013-042-04;1878-08-13;Theodor;Spörkel;;Anna Maria;Schrage;;1;AHS_KB015-067-08
 AHS_F0730;AHS_KB013-043-01;1878-11-16;Bernard;Kördemann;;Anna Maria;Höhner;;0;
 AHS_F0731;AHS_KB013-043-02;1878-10-28;Heinrich Wilhelm;Wilhelmann;AHS_KB012-017-07;Gertrud Sophie;Kloth;;0;
-AHS_F0732;AHS_KB013-043-03;1879-05-27;Johann Theodor Franz;Möllenberg;;Sybilla;Althoff;;0;
+AHS_F0732;AHS_KB013-043-03;1879-05-27;Johann Theodor Franz;Möllenberg;AHS_KB012-031-04;Sybilla;Althoff;;0;
 AHS_F0733;AHS_KB013-043-04;1879-07-01;Heinrich;Friehoff;;Maria Luisa Ida;Bomholt;;1;AHS_KB015-059-02
 AHS_F0734;AHS_KB013-043-05;1879-07-21;Wilhelm;Wember;;Maria Josepha;Hötting;;0;
 AHS_F0735;AHS_KB013-043-06;1879-07-25;Johann Franz;Weber;AHS_KB012-040-07;Gertrud;Bertram;;0;
