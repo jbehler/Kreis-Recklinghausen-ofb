@@ -367,5 +367,12 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Abweichender Begräbnisort („in loco non benedicto“, 108-04): Wortlaut in die Bemerkung. „arm“ in der Spalte Stand ebenso.
 - Die Mutter in 098-08 („Hösster?“) heißt in 100-09 „Hörster“. „Markmann?“ (080-04) ist durch 102-02 gestützt. Lautermann/Lantermann (064-04, 072-03, 100-04, 103-02) ist noch am Bild zu vergleichen.
 
+### Festlegungen aus den Bildern 109–117 (Dezember 1848–Mai 1852)
+- Todestag nicht sicher lesbar: nur Jahr und Monat, wenn mehrere Tage möglich sind. Ist eine Lesung deutlich wahrscheinlicher, volles Datum und Eintrag in Unsicher.
+- Totgeburt ohne Begräbnistag: Datum_Begraebnis leer, „Begr. Spalte leer“. „Bei der Geburt“ als Krankheit bei leerem Alter ist noch keine Totgeburt.
+- Ältere Lesungen, am Bild zu vergleichen: 108-02 „Tappe?“ wohl „Lappe“ (110-02, 113-04), 108-05 „Östing?“ wohl „Önting“ (111-06), 106-06 „Harding?“ wohl „Haddick“ (116-02). „Teigeler?“ (085-08) ist durch 113-01 gestützt.
+- Lantermann steht auf den Bildern 112, 116 und 117 deutlich mit n.
+- Speckbraucks Witwe heißt in 110-11 „Hannacker?“, in 117-03 „Phlipps“: Widerspruch, nicht angleichen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
