@@ -176,6 +176,7 @@ def sichern(ort, ordner, art, sig, bild, link, lesung):
         for p, daten in neu.items():
             if vorher[p] == daten:
                 continue
+            p.parent.mkdir(parents=True, exist_ok=True)   # erstes Bild einer neuen Buchart
             with tempfile.NamedTemporaryFile(dir=p.parent, delete=False) as f:
                 f.write(daten)
             temp = Path(f.name)

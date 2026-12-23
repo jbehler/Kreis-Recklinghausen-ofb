@@ -13,10 +13,10 @@ Taufen liegen in `oer/agenten/`, Heiraten in `oer/agenten/heiraten/`, Sterbefäl
 ## Abdeckung
 | Zeit | Taufen | Heiraten | Sterbefälle |
 |---|---|---|---|
-| 1725/26–1781 | KB003_1 | KB003_2 (ab 1737) | KB003_3 (ab 1736, Lücke 1747–1748) |
+| 1725/26–1781 | KB003_1 | KB003_2 (ab 1737) | KB003_3 (ab 1737, Lücke Ende 1746 bis Oktober 1749) |
 | 1779–1808 | Lücke ab Mai 1781 | Lücke ab 1782 | KB009 |
 | 1809–1811 | ZR001–ZR006 | ZR007–ZR015 | ZR016–ZR020, KB009 |
-| 1812–1814 | Lücke | Lücke | KB009 (1812) |
+| 1812–1814 | Lücke | Lücke | KB009 (bis 14.7.1812), danach Lücke |
 | 1815–1874 | P 7 Nr. 873 | P 7 Nr. 873 | P 7 Nr. 873, KB009 bis 1854 |
 
 Angaben laut Matricula und Titel des Landesarchivs. P 7 Nr. 873 ist nur an Stichproben angesehen (Bilder 1–6, 60, 150, 250, 350, 450, 602: Taufen und Sterbefälle). Ob alle Jahrgänge und Heiraten enthalten sind, ist noch zu prüfen. Die Erfassung ist dafür noch nicht eingerichtet, weil der Band alle drei Arten mischt.
@@ -30,6 +30,316 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Um 1775–1781 unterstreicht Pastor Schmitz den Hofnamen. Er steht oft hinter `vulgo` oder `cond.` und bei Vater oder Mutter. Vollständig übernehmen.
 - Todesdaten späterer Hand am Rand („obiit …“) in die Bemerkung.
 - Auf Bild 94 (1779) laufen die Zeilen über beide Seiten. Ab 1780 stehen links Kind und Eltern, rechts Geburt und Paten, auf gleicher Höhe lesen.
+
+### Festlegungen aus den Bildern 4–9 (1726–1728)
+- Zwei Hände: A schreibt „undt … Eheleudt … gevatteren“, B „ehlicher … gefatterren“. B schreibt nach Gehör (`Johanneß tehdohruß`, `ehngel`, `lisobet`, `pätterreß`). Wörtlich übernehmen. „kuß“ in `Jodochkuß`, `henrichkuß` ist die Endung -cus, kein Familienname.
+- Vater_NN und Mutter_NN: Familienname der Eheleute bei beiden wie geschrieben. Nennt das Buch einen eigenen Namen der Mutter (OER_KB003_1-009-01 `mechtildi reüssing`), diesen eintragen.
+- Mutter nur „seine Ehfrau“: Vorname leer, Vermerk in der Bemerkung. Mutter „witibe“ ohne Vater: Vater_VN leer, Vater_NN vom Kind, Vermerk.
+- Ort oder Hof beim Kind (`in siehpen`, `zu börste`): in Vater_Ort_Hof, Vermerk in der Bemerkung.
+- Zwillinge, nur einer benannt: benanntes Kind als Taufe, das andere als nummerierte `!`-Zeile.
+- 1727 fehlen Taufen zwischen 18.5. und 26.10. (Jahresvermerk 28, erhalten 18). Jahresvermerke („Hoc anno baptizati …“) immer mit der Zahl der Einträge vergleichen.
+- Häufige Namen: otten, schmitz, stübbe, hillebrandt, pilß, Drosten, Kop, Kordeß, schepperreß, priser, pätterreß, lehnerreß, appelhoff, marckfelt, fleitman, tägeman, Kösterß, Klein, Wilms, schulte.
+- Wird eine gespeicherte Rohdatei geändert, danach `python3 oer/oer2csv.py`, sonst stoppt `--speichern`.
+
+### Festlegungen aus den Bildern 10–15 (1729–1730)
+- Widerspricht der Monat der Folge (OER_KB003_1-014-06 „julius“ zwischen 4. und 11. Juni): Datum nach dem Wortlaut, `Datum` in Unsicher, Vermerk.
+- „sohn“ bei weiblichen Vornamen oder umgekehrt: Geschlecht nach den Vornamen, `Geschl` in Unsicher, Wortlaut in die Bemerkung.
+- Zwillinge, beide benannt: zwei Taufen, gegenseitiger Verweis in der Bemerkung.
+- Pate in Vertretung („in nahmen“): beide Namen in dasselbe Patenfeld, Vermerk.
+- Altersnotizen und andere späte Nachträge zu einem Täufling: in die Bemerkung der Taufe und zusätzlich als `!`-Zeile.
+- Jan stübbe ist Küster und oft Pate. Jodochkuß Wilhelmuß Schröder ist Vikar.
+- Weitere Namen: ridtbrock, Vhllenbrauck, wehnberres/Winbers, Marckfelt, Cordeß, gerdeß, ridder, rüpping, rüschellinghofft, oßenkamp, herbert, hilbrinck, beckhofft, melcherrs, Ehbinghauß, möllerreß.
+
+### Festlegungen aus den Bildern 16–21 (1731–1732)
+- Mutter nur „sein Ehfrau“: Vorname leer, Familienname des Mannes in Mutter_NN.
+- Kind und Eltern mit verschiedenem Familiennamen (OER_KB003_1-017-02 Kind „gehrdeß“, Eltern „alberreß“): Eltern nach Wortlaut, Name beim Kind in die Bemerkung, `Vater_NN` in Unsicher.
+- Eltern erst nach den Paten genannt: als Eltern erfassen, Vermerk.
+- Lateinische Beugung bei Vornamen (`Cattarinam`, `Ehlisobetten`) wörtlich.
+- Fehlt „ehlicher“: „Ehelichkeit nicht genannt“ in die Bemerkung.
+- Zwei Paten mit einer Ortsangabe am Schluss: Ort beim zweiten Paten, Vermerk.
+- Weitere Namen: Koch, alberreß, tichgeß, fortman, willemeß, redemanß, tehllemanß, scheffer, nirmanß, Köhpper, bröchcker, büchcker, bertelleß, spränner, forcks, Kampß.
+
+### Festlegungen aus den Bildern 22–27 (1732–1734)
+- Späterer Nachtrag einer vergessenen Taufe (OER_KB003_1-022-08): als Taufe mit eigener ID, Datum_ISO nur so genau wie der Text, `Datum` in Unsicher, Wortlaut in die Bemerkung.
+- Eltern gar nicht genannt: Familienname und Ort vom Kind in die Vaterfelder, Vermerk.
+- Uneheliches Kind, Vater anerkannt: als Vater eintragen, Wortlaut in die Bemerkung.
+- Mutter „witwe“ ohne Vater, aber „ehlicher sohn“: Vater_VN leer, Vater_NN vom Kind, Vermerk.
+- Firmvermerke („est confirmatus/confirmata“): nur in die Bemerkung, keine `!`-Zeile.
+- Tag ohne Monat: Datum aus der Folge, `Datum` in Unsicher.
+- 1734 heißt das Ehepaar aus 017-02 bernarduß gerdteß und Ehlisobet alberreß (027-07). Zusammengehöriges nur melden, die Lesung nicht angleichen.
+- Weitere Namen: beschihr/bischühr/bisicher, Kohn/Kohnneß (Pastor), oßenkamp/hassenKamp, dennighauß, Vohrwerckher, Cruhssen, merttemans, Cornelliß, backman, winchken, brester, stihmbergeß, huxzel, suchermans.
+
+### Festlegungen aus den Bildern 28–33 (1734–1736)
+- Unehelich, Vater nicht genannt: Vaterfelder leer, Name bei der Mutter. Ort beim Kind trotzdem in Vater_Ort_Hof.
+- Zusatz „genant …“ zwischen den Zeilen: an den Namen, zu dem er nach der Stellung gehört, Vermerk.
+- Patin nur mit weiblicher Namensform oder Verwandtschaft („strättersche … die scheffersche ihr süster“): Bezeichnung und Ort ins Patenfeld, Verwandtschaft in die Bemerkung.
+- Nachträglich unterstrichene Namen: nur in die Bemerkung.
+- „tochter“ oder „sohn“ ausgelassen: Geschlecht nach dem Vornamen, Vermerk.
+- Weitere Namen: Küpperreß, wincke/wincken (gruthöltter genandt wincken), bresser, spückkerbom, forcks/farcks, beckman, horst, röttger, frerickkeß, pippers, gertß, auerdunck, Kotte.
+- Orte: zu rappen, die lincker beckke (Linkerbeck), zu lewerickhausen, zu berghausen.
+
+### Festlegungen aus den Bildern 34–39 (1736–1738), Wechsel zu Pastor Blanckenheim
+- Ab Bild 37 schreibt Pastor F. W. Blanckenheim, lateinisch und gut lesbar. Er hat acht Einträge des Küsters (30.11.1736–20.1.1737, Bilder 35/36) gestrichen und auf Bild 37 neu geschrieben. Gestrichene Einträge mit Neufassung: `!`-Zeile „Gestrichener Eintrag“ mit Nummer, Wortlaut und ID der gültigen Fassung.
+- Latein des Pastors: Vornamen im Nominativ, Kürzungen wie `Joes` bleiben. Beim Küster bleibt die Beugung wörtlich. Familiennamen immer in Buchform. æ/œ als ae/oe.
+- Tauftag ohne Monat: Monat aus der Folge, `Datum` in Unsicher.
+- `vulgo`, `alias`, `modo`, `nunc vero`, `vel` gehören zum Familiennamen dessen, bei dem sie stehen. Steht der Beiname hinter beiden Eltern („… conjugum vulgo Schmatter“, „… vulgo Cüpers conjugum“), nur beim Vater eintragen, Vermerk „gilt für beide Eltern“. Nicht in Vater_Ort_Hof.
+- Patin vertreten: beide Namen in dasselbe Patenfeld. Pate „me ipsomet“: Wortlaut, Name des Pastors in Klammern.
+- Paten „utroque ex …“, „adolescentibus“, „ibidem“: Ort oder Stand in die Bemerkung.
+- Moderne Fußnoten am Rand der Aufnahme sind Lesehilfen: nur in der Bemerkung nennen, das Buch selbst lesen.
+- Vermerke des Pastors zur Zahl der Taufen („in toto“, „hoc anno“, „Sum.“) in der Bemerkung oder als `!`-Zeile, Zahl vergleichen.
+- Beinamen: Wincken vulgo Küpper/Cüpers, Spraehner vulgo stalman, Bertelt vulgo Schmatter, Bertelt modo Schaefer, bellman nunc vero Ridder, Toegeman vulgo Kubbert.
+
+### Festlegungen aus den Bildern 40–45 (1738–1746)
+- Pastor Blanckenheim bis 4.11.1745 (045-19), ab 22.11.1745 wieder deutsch in anderer Hand. Dort gelten die Regeln für den Küster.
+- Endungszeichen hinter dem Tag als `ta`/`va`/`na` wie im Klartext der Nachbareinträge. „Eadem“ und „Item“ ohne Tag: Datum des Eintrags davor, bei „Item“ `Datum` in Unsicher.
+- `Xtophorus` als Christophorus, Kürzungszeichen für -us auflösen (Cornelius), Vermerk.
+- Zwillinge in einem gemeinsamen Eintrag: zwei Taufen mit demselben Ausschnitt.
+- Nachgetragene Taufe mit Einfügungszeichen (042-31): ID nach der Stelle auf der Seite, Datum nach dem Text.
+- Pate oder Familienname fehlt hinter „et“: Feld leer oder nur Vorname, Vermerk. „N. Name“ wörtlich.
+- Spätere Berichtigungen (Pastor Schmitz zu 042-11): Taufe nach dem ursprünglichen Wortlaut, Berichtigung als `!`-Zeile mit ID, Vermerk bei der Taufe.
+- „illegit.“ und spätere Legitimierung („per subsequens matrimonium“): in die Bemerkung, Wortlaut nennen.
+- Jahresvermerke 1738–1744: 23, 19, 21, 18, 28, 33, 31, alle passend. 1745 ohne Vermerk (21 Einträge).
+- 042-11 und 043-05 schreiben „lensing“ in klarer Schrift. Der Hof, der beim Küster wie „leußing“ aussieht, kann derselbe sein, die Lesung am jeweiligen Bild entscheiden.
+
+### Festlegungen aus den Bildern 46–51 (1746–1750)
+- Ab Bild 46 (9.3.1746) schreibt Pastor Joes Theodorus Holz, lateinisch. 10.9.1748–11.10.1749 ist eine beglaubigte Abschrift von Pastor Joes Jacobus Schmitz aus dem Notizbuch des Küsters: normale Taufen, Vermerk in jeder Bemerkung.
+- Ist ein Name im Buch gestrichen und ersetzt (045-01, 047-20), gilt die Berichtigung in den Feldern, der gestrichene Wortlaut steht in der Bemerkung. Ist der alte Name nicht gestrichen und nur eine Anmerkung dazugesetzt (042-11), bleibt der ursprüngliche Wortlaut in den Feldern.
+- „famulus X“ beim Vater ohne Familiennamen: Vater_NN leer, „famulus X“ in Vater_Ort_Hof.
+- Name des Paten fehlt, Platz frei gelassen: nur Vorname, Vermerk.
+- Todesvermerke („obiit …“) neben der Taufe: in die Bemerkung mit Datum. Zuordnung unsicher: als solche kennzeichnen.
+- Kustoden (Tag des nächsten Eintrags am Fuß der Seite, etwa „13tia“) sind kein Eintrag.
+- Bild 49 verweist auf Nachträge am Ende von 1760 (oder 1766): dort nach Taufen von 1748 suchen.
+
+### Festlegungen aus den Bildern 52–57 (1750–1754)
+- Nachträglich eingefügte zweite Familiennamen mit Umstellzeichen (`=`, `#`): Namen nach den Zeichen auf Vater und Mutter verteilen (054-13, 055-02), Wortlaut in die Bemerkung. Ohne Zeichen und ohne Streichung bleibt der alte Wortlaut, der Zusatz kommt in die Bemerkung (057-16).
+- Einzelnes „s“ zwischen zwei Namen (`schoeffers s haubmans`) wörtlich, Deutung „sive“ nur in der Bemerkung.
+- Ziffer im Falz verdeckt: „…“ vor dem Tag, Datum_ISO nur Jahr und Monat, `Datum` in Unsicher. Moderne Randzahlen der Aufnahme in der Bemerkung nennen.
+- `cond:` beim Vater gehört in Vater_NN. Eltern „ohne Zeugnis verheiratet“: Vermerk.
+- Vorname im Buch überschrieben, aber nicht gestrichen (055-14 Henricum/Bernardum): ursprünglicher Name im Feld, `Kind` in Unsicher, Zusatz in die Bemerkung.
+- Jahreszahlen ohne Vermerk des Pastors: 1750 27, 1751 28, 1752 19, 1753 31.
+- Weitere Namen: schwacke, fleitman, crusen, goslick/gosling, wenber(s), redeman, steven, gaus, offer, lautermans, brinckman, Scholven, berckenkamps, geisman, priors, Herbet, feijrtag.
+
+### Festlegungen aus den Bildern 58–63 (1754–1759)
+- Pastor Holz (Holtz) schreibt bis 31.8.1755, er starb am 11.1.1760 (Bericht auf Bild 65). Von September 1755 bis 12.11.1760 eine sauberere Hand, vielleicht Pater Juventius Everman, der dem Pastor einige Jahre half. Sie schreibt mit langem s in Kürzungen (`Joes`, `Patrinis`), Vornamen meist schon im Nominativ. Zusätze von Pastor J. J. Schmitz („addidi 28 Martii 1780“, Zeichen # oder +) zu Namen, Höfen und Stand: Ort oder Hof in Vater_Ort_Hof, Wortlaut in die Bemerkung.
+- `inquilini`, `Hürling` (Heuerling), `famulantes`: Hof in Vater_Ort_Hof, Stand in die Bemerkung.
+- Ehemann erkennt das Kind nicht an: Vaterfelder leer, `Vater_VN, Vater_NN` in Unsicher, Wortlaut in die Bemerkung.
+- Monat gestrichen und zwei Monate möglich: Datum_ISO nur Jahr.
+- Patin nur als Hebamme genannt: `obstetrix` ins Patenfeld.
+- Eintrag von zwei Händen: normale Taufe mit Vermerk.
+- Jahresvermerke: 1755 26 (29 Einträge, wohl ohne drei Nachträge), 1756 28, 1757 19, 1758 23.
+- Schreibung wechselt: Wenmer/wenber, Ribbrock/ridbroch, Schepers/Scepers/schoeffers, Uhlenbrock/ulenbroch, Tröschen/Trösken, seijlle/schille.
+
+### Festlegungen aus den Bildern 64–69 (1759–1764)
+- Ab 065-13 (14.12.1760) schreibt Pastor J. J. Schmitz, er tauft selbst ab 12.2.1761. Andere Täufer in die Bemerkung.
+- `s` mit Strich zwischen zwei Namen als „s“ schreiben, „sive“ nur in der Bemerkung.
+- Zweiter Familienname ohne Zeichen über der Zeile (`Schulte` über „et“ hinter dem Vater, 065-03; `Degener`, 065-08): nach der Stellung auf Vater und Mutter verteilen, `Vater_NN, Mutter_NN` in Unsicher, ursprünglicher Wortlaut in die Bemerkung. Steht der Zusatz nicht erkennbar bei einem Elternteil, bleibt der alte Wortlaut (057-16).
+- Vater eines unehelichen Kindes nur nach Angabe der Mutter: eintragen, `Vater_VN, Vater_NN` in Unsicher, Wortlaut in die Bemerkung.
+- Geburtstag genannt: „geb. T.M.JJJJ“ mit Wortlaut in die Bemerkung. Datum bleibt der Tauftag.
+- Pate vertreten: „X, vertreten durch Y“ im selben Patenfeld.
+- Jahresvermerke 1759–1763: 30, 24, 18, 28, 28, alle passend.
+- Weitere Beinamen: Kuiper alias Schulte, Kuiper alias Hermes, Otte s Bresser, Otte modo Burstede, Greve s Neuwirth, Schroeder s Otte, Beckman alias Straetner, Schwacke cond: Broichmans, Schulte cond: Ulpenichs.
+
+### Festlegungen aus den Bildern 70–75 (1764–1768)
+- „sub conditione“ (bedingungsweise getauft), „ab obstetrice baptizatum“ (Nottaufe durch die Hebamme), „caelibe/caelibibus“, Alter der Paten: in die Bemerkung mit kurzer Übersetzung.
+- Name der Patin fehlt, Vertreterin genannt: „(Name frei gelassen), vertreten durch X“.
+- Doppelname hinter beiden Eltern, dessen zweiter Teil der Name der Mutter ist (`Kuipers s Wingens`, 073-03): ganz beim Vater, `Mutter_NN` in Unsicher.
+- Todesvermerk im Falz nur mit der modernen Lesehilfe lesbar: in die Bemerkung, Herkunft nennen.
+- Mutter wohnt an einem Ort und hat in einem anderen Haus geboren: Vater_Ort_Hof leer, Wortlaut in die Bemerkung.
+- „et 1 extrin:“ im Jahresvermerk zählt auswärtige Eltern extra.
+- Jahresvermerke 1764–1768: 25, 32, 26, 19, 24 und 1 auswärtig, alle passend.
+- Berents (Sinsen, Speckhorn; `Berents cond: Isenbrants`) ist ein eigener Name, nicht Berenbrock.
+
+### Festlegungen aus den Bildern 76–81 (1769–1771)
+- Erwachsenentaufe (079-06): Name des Täuflings ganz ins Kindfeld, Vater- und Mutterfelder leer, wenn keine Eltern genannt sind. Herkunft, Alter und Stand in die Bemerkung. Eine frühere Religion nur nennen, wenn das Buch sie nennt, sonst als Vermutung kennzeichnen.
+- Unverbundener Hof- oder Beiname hinter „Conjugum“ (`Schulte`, `Lensman`): mit Komma beim Vater („Schulte, Lensman“), Wortlaut in die Bemerkung.
+- Zwilling nur als verstorben erwähnt, ohne eigene Taufe (079-12): in die Bemerkung des getauften Kindes, kein eigener Eintrag.
+- „in novo fonte“ zu Ostern und Pfingsten: „im neuen Taufwasser“.
+- Vom Pastor mit „a“ und „b“ berichtigte Reihenfolge: IDs nach der Stelle auf der Seite.
+- Beim Kind wiederholter Familienname: nur in die Bemerkung.
+- „P. Mission.“ (Pater Missionarius) als Täufer in die Bemerkung.
+- Jahresvermerke 1769–1771: 30, 26 (davon 2 auswärtig), 23, alle passend.
+
+### Festlegungen aus den Bildern 82–87 (1772–1774)
+- Umstellziffern 1 und 2 über Namen: Felder nach den Ziffern ordnen, Wortlaut in die Bemerkung (083-04 `Winbers² condicta Boeckers¹`, 085-01 `Weisman² vulgo`).
+- Vertretene Person ohne eigenen Familiennamen: vom Bruder oder der Schwester im selben Eintrag übernehmen, Feld in Unsicher, sonst leer lassen.
+- Kind nur im Jahresvermerk genannt (Osterhoff 1773): `!`-Zeile „Nottaufe“, keine Nummer.
+- Wochentag oder Kirchenfest widerspricht dem Datum: Wortlaut des Datums übernehmen, `Datum` in Unsicher, Widerspruch in die Bemerkung.
+- Eltern verschieden geschrieben (`KornMuller`, `KornMühlers`): Beinamen mit früheren Taufen derselben Eltern vergleichen, abweichende Lesung melden.
+- Jahresvermerke: 1772 21, vorhanden 22 (ein Zwillingspaar, vielleicht als eine Taufe gezählt); 1773 39, passend.
+
+### Festlegungen aus den Bildern 88–93 (1774–1778)
+- Vaterschaft bestritten, im Taufeintrag selbst oder in einer späteren Erklärung (092-10, dort auch von der Mutter bestätigt): Vaterfelder leer, `Vater_VN, Vater_NN` in Unsicher, den Ehemann mit dem Wortlaut des Taufeintrags in der Bemerkung nennen. Eine spätere Erklärung zusätzlich als `!`-Zeile „Berichtigung“ mit ID. Entscheidung von Jörg 12/2026.
+- Vater und Mutter an verschiedenen Orten: Vater_Ort_Hof leer, beides in die Bemerkung.
+- „in tantum legitimus“ (Eltern erst am Tauftag getraut): in die Bemerkung.
+- Nachträge außer der Folge: ID nach der Stelle auf der Seite.
+- „m.“ und „v.“ zwischen Namen (wohl „modo“, „vel/vulgo“) im Wortlaut lassen, Deutung in die Bemerkung.
+- Jahresvermerke: 1774 26 und ein Nachtrag, passend; 1775 24, passend; 1776 23, vorhanden 24; 1777 32, passend.
+
+### Festlegungen aus den Bildern 94–99 (1778–1781), Buchende
+- Zeilen über beide Seiten (Bilder 96 und 97): KB_Seite „92a/93“, Ausschnitt über beide Seiten.
+- Vaterschaft bestritten (093-16, 097-16): Vaterfelder leer, auch wenn der Genannte die Mutter später heiratete. Nur nach Angabe der Mutter und ohne Widerspruch (099-01): Vater eintragen, Felder in Unsicher.
+- Taufte ein anderer (17.7.–23.8.1778 Pater Fulgentius), steht das in der Bemerkung.
+- Deutsches B dieser Hand sieht wie F aus. „Früningborg“ (083-01, 088-07) ist wohl „Brüningborg“ (091-18), noch nicht geändert.
+- Jahresvermerke: 1778 38 mit 6 auswärtigen, passend; 1779 27, passend; 1780 29, vorhanden 30 (wohl ohne den Nachtrag 097-17).
+- Letzte Taufe 23.4.1781. Danach schreibt Pastor Schmitz nur noch im neuen Taufbuch (Beginn 1779, Ziffer dort überschrieben, bestätigt durch KB003_2 Bild 24), das bei Matricula nicht vorliegt.
+
+## KB003_2 Heiraten 1737–1781
+- Seitenzählung läuft vom Taufbuch weiter: Bild 2 = 96a/97, Bild 6 = 100a/101. S. 96a–97a „Nomina Dimissorum“ (1775–1781, Hand Pastor Schmitz), ab S. 98 „Nomina Conjugatorum“.
+- Dimissoriale und Taufscheine sind keine Trauungen: nummerierte `!`-Zeilen mit Wortlaut. Die Heiraten beginnen deshalb auf Bild 3 mit 003-08.
+- Eltern werden nicht genannt, Herkunft selten. Zeugen stehen im Buch im Ablativ, im Feld Vorname im Nominativ und Familienname in Buchform.
+- „rite proclamati“, „coram me“ (mit Namen des Pastors), Dispens, vorgelegte Dimissoriale und „adolescentes“ (beide ledig) in die Bemerkung.
+
+### Festlegungen aus den Bildern 1–6 (1737–1748)
+- Pastor Blanckenheim 22.1.1737–4.11.1745, danach Pastor Holz. Jahresvermerke 1737–1745 passen, nur 1742 nennt 9, vorhanden 10 (die Summe „50“ Ende 1743 bestätigt 10).
+- S. 100 f.: Holz trägt 1746–1750 aus dem Gedächtnis nach, weil die Einträge böswillig aus dem Buch genommen wurden (Notiz auf Bild 5). Nicht in Zeitfolge, wohl unvollständig. Kein Jahr belegbar: Datum_ISO leer, möglicher Zeitraum in der Bemerkung.
+- „Item“ ohne Datum: Datum vom Eintrag davor, `Datum` in Unsicher.
+- Gestrichene Einträge als `!`-Zeile mit Verweis auf die gültige Fassung.
+- Verweise auf spätere Notizen: Collard (005-02) „inter copulatos anno 1772“ (Ziffer verbessert, vielleicht 1774) und 005-06 „vide hic infra 1775?“. Bei diesen Jahren suchen.
+
+### Festlegungen aus den Bildern 7–12 (1749–Mai 1765)
+- Schreiber: Holz bis 18.9.1755, sauberere Hand bis 21.10.1760, Pastor J. J. Schmitz ab 27.11.1760. Jahresvermerke 1756–1764 passen, davor keine.
+- Dimissoriale, auswärtige Trauungen und geschwärzte Einträge zwischen den Heiraten: nummerierte `!`-Zeile in der ID-Folge.
+- Vierter Zeuge, Vertreter des Pastors und Dispens in die Bemerkung. Alter und „juvenis“ in Herkunft_Stand.
+- Kürzungen von Schmitz (Joan:, Henr:, Herman:) wörtlich. „eodem“ gilt als sicheres Datum, wenn der Tag davor sicher ist.
+- Eine Frau kann bei der Wiederheirat den Hofnamen des ersten Mannes tragen (010-15 Maria Bönte = Maria Sandmans, 008-01). Namen wie im Eintrag, Hinweis in die Bemerkung.
+
+### Festlegungen aus den Bildern 13–18 (1765–Januar 1773)
+- Durchgehend Pastor Schmitz. Jahresvermerke 1765–1772 zu den Paaren passen alle.
+- Tauf- und Ledigenzeugnisse gelten wie Dimissoriale, der Pastor zählt sie mit. Auswärts geschlossene Ehen, die er bei den Paaren mitzählt (013-02, 015-01), als Heirat erfassen, Trauort in die Bemerkung.
+- Erneuerung einer Ehe (013-12): nummerierte `!`-Zeile mit ID der Trauung, keine zweite Heirat.
+- Eintrag über zwei Seiten desselben Bildes: Ausschnitt der ersten Seite, Fortsetzung in der Bemerkung.
+- „s“ zwischen Namen (sive) wörtlich lassen. Küster ohne Vornamen: „Küster (Custos) Cremer“ im Zeugenfeld.
+- Passt der Wochentag nicht zum Datum, das Datum nach dem Wortlaut übernehmen und die Abweichung in der Bemerkung nennen.
+- Notiz zu Collard (005-02) gefunden: 017-13, 24.1.1772. Noch offen „1775?“ zu 005-06 und „177?“ zu OER_KB003_1-056-07.
+
+### Festlegungen aus den Bildern 19–26 (1773–1781 und 1736), Buchende
+- Letzte Heirat 26.4.1781 (024-03). Schlussnotiz: Schmitz führt seit 1779 neue Tauf-, Trau- und Sterbebücher nach einer Verordnung „in fine hujus Libri“. Sie steht nicht in KB003_2, am Ende von KB003_3 danach suchen.
+- Bilder 25 und 26: Pastor Blanckenheim, eingeführt 12.7.1736, nennt vier Trauungen vom Herbst 1736 (025-01 bis 04, nur Jahr) und alle Ehepaare nach Orten („102 paria“). Die Liste steht unter Sonstiges, je Ort eine Zeile.
+- Nennt das Buch nur einen gemeinsamen Familiennamen, bleibt Braut_NN leer und steht in Unsicher.
+- Zeilen über beide Seiten (Bild 23): KB_Seite „117a/118“, Ausschnitt über beide Seiten.
+- „1775?“ zu 005-06 ist 021-01 (Bramkamp). Offen bleibt nur „177?“ zu OER_KB003_1-056-07.
+- Nach Änderungen an Rohdateien der Heiraten `python3 oer/heiraten2csv.py`, der Sterbefälle `python3 oer/sterbefaelle2csv.py` ausführen.
+
+## KB003_3 Sterbefälle 1736–1781
+- Mischbuch, Seitenzählung läuft weiter: Bild 2 zeigt S. 120a (Heiratsbuch, schon erfasst) und S. 121 (Beginn der Sterbefälle).
+
+### Festlegungen aus den Bildern 1–6 (1737–Juli 1750)
+- Schreiber: Blanckenheim 29.1.1737–18.11.1745, deutsche Hand (Küster) bis 7.2.1746, dann Pastor Holz. Alle nennen den Todestag, Datum_Begraebnis nur bei ausdrücklichem Begräbnis.
+- Alter: infans, puer, senex, vetula, anus und Jahre. Stand_Beruf_Ort: innupta filia, caelebs, vidua, adolescens, extraneus und Orte.
+- Sakramente ausgeschrieben („Sacramentis munita“). Besondere Todesumstände in Todesursache.
+- „Eadem“ gilt als sicheres Datum, bei „Item“ steht Datum_Tod in Unsicher.
+- Namenlose Kinder: VN filius, filia, infans oder „N.“, NN vom Vater, Nottaufe durch die Hebamme in die Bemerkung.
+- Randnachträge: ID auf der Seite, auf der sie stehen.
+- Jahresvermerke 1737–1744 und die Zwischensummen (zuletzt 195 am 18.11.1745) passen alle.
+- Blatt 124/124a ist bis auf einen Streifen abgerissen, deshalb fehlen Ende 1746 bis Oktober 1749. Bruchstücke mit Datum und Namensrest sind Sterbefälle mit „…“, der Rest steht unter Sonstiges.
+- Derselbe Hof heißt „am lensing“ (002-23, lateinische Schrift, klar mit n) und sonst oft „Leusing“ oder „Leüsing“. Wie im Eintrag schreiben, Entscheidung offen.
+
+### Festlegungen aus den Bildern 7–12 (August 1750–März 1764)
+- Schreiber: Holz bis 18.9.1755, sauberere Hand bis November 1760, dann Pastor J. J. Schmitz. Ab 1763 nennt Schmitz oft Todes- und Begräbnistag, beide Felder füllen.
+- Jahresvermerke gibt es für 1750 (55, rote Ruhr), 1762 (17 Kommunikanten, 13 Kinder) und 1763 (9 und 15). Alle passen. 1751–1761 ohne Vermerk.
+- Tag im Falz: „…“ vor dem Rest, ISO nur Jahr und Monat, Datum_Tod in Unsicher. Die moderne Randzahl steht in der Bemerkung und ersetzt die Lesung nicht.
+- Monat nicht wiederholt: aus der Folge ergänzen und in der Bemerkung nennen.
+- Nachträge außer der Folge behalten die ID nach der Stelle auf der Seite.
+- Verstorbene ohne Namen (011-86, Soldat): VN und NN leer, „Name nicht genannt“ in die Bemerkung.
+- Mit der Mutter gestorbene Kinder ohne eigenen Eintrag nur als `!`-Zeile, der Pastor zählt sie nicht mit.
+- „puer“ bei Mädchen wörtlich ins Alter, Geschlecht nach dem Vornamen.
+- Pastor Holz steht unter dem 14.1.1760 (011-41), das Taufbuch nennt den 11.1.1760. Vielleicht Todes- und Begräbnistag, offen.
+
+### Festlegungen aus den Bildern 13–18 (März 1764–April 1774)
+- Schreiber durchgehend Pastor J. J. Schmitz. Ab Mitte April 1764 steht der Begräbnistag vorn („sepultus“), der Todestag dahinter. „pridie defunctus“ = Tag vor dem Begräbnis, Datum_Tod so ausfüllen.
+- Gestrichen und neu geschrieben (013-09 bis 013-13, neu 013-14 bis 013-18): die gestrichene Fassung ist eine nummerierte `!`-Zeile, die Felder folgen der gültigen. Nennt nur die gestrichene Fassung den Todestag und widerspricht nichts, Datum_Tod daraus übernehmen und in der Bemerkung sagen. Abweichendes Alter und Stand nur in die Bemerkung.
+- Tag im Falz, aber durch den Todestag im Text oder ein Kirchenfest gesichert: volles Datum mit Vermerk.
+- Zwillinge in einem Eintrag: zwei Sterbefälle mit gleichem Ausschnitt. Ein notgetauftes Kind ohne eigenen Eintrag nur als `!`-Zeile.
+- Wochentag passt nicht zum Datum: Datum in Unsicher, außer ein Fest sichert es.
+- „vidua Koops“: Name des Mannes in Ehepartner.
+- Jahresvermerke 1765–1773 passen in der Summe. 1764 nennt 28, vorhanden sind 27 (ein Kind weniger). 1769 stimmt die Aufteilung nicht (genannt 7 verheiratet, 1 ledig, 6 Kinder, vorhanden 6, 1, 7).
+
+### Festlegungen aus den Bildern 19–26 (1774–April 1781), Buchende
+- Letzter Sterbefall 13.4.1781 (022-19), zusammen 976. Bild 22 rechts leer, Bild 25 rechts die leere S. 142a auf dem Kopf, Bild 26 moderner Zettel.
+- Datum vorn ohne „sepultus“: nach der Jahresüberschrift. 1775 „obierunt“ = Todestag, 1774 und ab 1776 „Sepulti“ = Begräbnistag.
+- Bild 23: Übersicht der Getauften und Gestorbenen 1760–1780, Listen der auswärtigen Taufen und Begräbnisse. Alle Einträge sind den IDs zugeordnet, daraus gesichert: OER_KB003_1-085-01/02 (17.6.1773), OER_KB003_3-011-76 (15.9.1761).
+- Bilder 24 und 25: Verordnung vom 27.2.1779. Getrennte Bücher ab 1.1.1779, jährliche Zweitschriften beim Gericht. Ob sie erhalten sind, ist offen.
+- „177?“ zu OER_KB003_1-056-07 („de quo testatus sum“) steht nicht am Buchende. Wohl nur das Jahr der Notiz, gemeint ist die Heirat OER_KB003_2-007-09.
+
+## KB009 Sterbefälle 1779–1854
+- 1779 bis 1781 stehen auch in KB003_3. Beide Bücher führt Pastor Schmitz, KB009 ist ausführlicher (Eltern, Todestag). Jeden Eintrag trotzdem vollständig erfassen, nach dem eigenen Wortlaut. Beim Eintrag „auch OER_KB003_3-…“ und Abweichungen in die Bemerkung. Lesungen in KB003_3 nicht ändern, sondern melden.
+- Bild 1 Einband, Bild 2 rechts = S. 1, Bild 3 = S. 1a und 2.
+- Spätestens 1831 (Bild 60) laufen Spalten über beide Seiten, mit laufender Nummer, Alter, Hinterbliebenen, Krankheit und Anzeigenden.
+
+### Festlegungen aus den Bildern 1–6 (1779–April 1784)
+- Seiten: links alte Zählung mit a (1a–4a), rechts die moderne Zahl (1–5).
+- Beglaubigung ab 1781 „pro Concordantia hujus libri cum Libro Originali Parochiali“, 1781 in Dorsten vorgelegt. KB009 ist damit wohl eine Zweitschrift neben einem Originalbuch, das Matricula nicht hat.
+- Nur in KB003_3 steht Maternus Olffen (021-46). Ab 14.5.1781 (004-22) gibt es nur KB009. Unsichere Lesungen in KB003_3 sind nach KB009 berichtigt, echte Widersprüche in beiden Büchern so gelassen und in KB009 vermerkt.
+- Jahresvermerke 1779–1782 passen. 1783 nennt 15, vorhanden sind 16 (wohl ohne den Nachtrag 005-25).
+- Nur der Tag der Taufe genannt, kein Todestag: Datum_Tod leer. Familienname der Eltern nicht wiederholt: vom Kind übernehmen.
+- Überschriften, Kustoden am Seitenfuß und Vorlagevermerke als `!`-Zeilen.
+- Namenlose Kinder: Geschl `?`, wenn nur proles oder infans steht.
+
+### Festlegungen aus den Bildern 7–12 (Mai 1784–Oktober 1794)
+- Pastor J. J. Schmitz unterschreibt zuletzt am 29.1.1794, letzter Eintrag 012-19. Ab 012-20 (21.2.1794) schreibt eine neue Hand, lateinisch, mit Monatsüberschriften.
+- Neue Hand: das Datum vorn ist bei „obiit“ und „defunctus“ der Todestag. Fehlt ein Zeitwort, Datum_Tod mit Eintrag in Unsicher. Steht der Todestag dahinter („defunctus 25 ejusd.“, 012-24), ist vorn der Begräbnistag.
+- Jahresvermerke 1784–1791 und 1793 passen in der Summe. 1792 nennt 46, vorhanden sind 45. Namenlose „proles“ zählt Schmitz meist als weiblich, im Feld bleibt Geschl `?`.
+- „eorundem“, „Eltern siehe …“, „praed. prolis mater“: Angaben aus dem Bezugseintrag übernehmen und das in der Bemerkung sagen.
+- Randbuchstaben a, b, c geben die richtige Reihenfolge an: IDs nach der Stelle auf der Seite, Reihenfolge in die Bemerkung.
+- Im Spicker oder Haus eines anderen (`in Boente Spick.`, `in Kuhrs Hauß`): in Stand_Beruf_Ort, kein Beiname.
+
+### Festlegungen aus den Bildern 13–18 (Oktober 1794–März 1800)
+- Pastor J. J. Schmitz starb im August 1796 (014-15). Die Hand vom 21.2.1794 schreibt weiter, nach dem Schriftbild Pastor Brandeburg (siehe Bilder 19–27).
+- „obiit“, „defunctus“: vorn der Todestag. „sepultus est“: vorn der Begräbnistag. Ab April 1797 stehen meist beide Tage im Eintrag.
+- Tag im Falz: Lassen die lesbare Endung und das andere Datum nur einen Tag zu (`…5 Aug.`, begraben 27.), volles Datum, nichts in Unsicher, Vermerk in der Bemerkung. Bleiben mehrere Tage möglich, nur Jahr und Monat.
+- „nocte praecedente defuncta“: Tod am Vortag, beide Daten in Unsicher.
+- Verbesserter Vorname: gültige Fassung im Feld, die gestrichene in die Bemerkung.
+- „in campo martio“ (016-04, wohl als Soldat gefallen) in Todesursache.
+- 1794–1799 keine Jahreszahlen des Pastors, ein Abgleich ist nicht möglich.
+
+### Festlegungen aus den Bildern 19–27 (März 1800–April 1808)
+- Schreiber ist Pastor Brandeburg: Unterschrift Ende 1807 (Bild 26), 024-05 und 025-17 nennen seinen Vater und seine zweite Mutter. „Bornheim“ beglaubigt 1799–1804 in anderer Hand, sein Amt ist nicht sicher lesbar.
+- Vorn steht der Todestag, das Begräbnis dahinter. Ausnahme 020-04 („sepulta est“).
+- „nocte praecedente“ oder „praenocte“ mit genanntem Begräbnistag: Datum_Tod ist der Vortag, nur Datum_Tod in Unsicher.
+- „parvula“, „puerulus“, „adolescens“ in Alter, wenn kein anderes Alter genannt ist.
+- Zusätze wie „née“, „nata“ und Beinamen vollständig in NN.
+- Jahresvermerk nur 1807: 21 (7 Männer, 4 Frauen, 6 Jungen, 4 Mädchen), passt.
+
+### Festlegungen aus den Bildern 28–36 (April 1808–Mai 1818)
+- Bild 31 und 32 zeigen dieselben Seiten 29a/30. S. 29a ist unter Bild 31 erfasst, S. 30 und der Zettel 29b (032-01) unter Bild 32. Die langen dünnen Schrägstriche sind nicht im Buch, sie kennzeichnen die doppelte Aufnahme. Wirklich gestrichen sind nur 030-27 und 030-28.
+- Pastor Joseph Brandeburg schreibt bis 14.7.1812 und starb am 5.2.1818 (036-06). Mitte Juli 1812 bis Ende 1814 fehlt.
+- Ab 1815 Spalten „Dies mortis, Dies sepulturae, Conjugatorum, Caelibum, Aetas“, neue Hand, wohl nach einer Liste geschrieben. Datum_Quelle: „Monat – Dies mortis x – Dies sepulturae y“. Alter: „Anni x, Menses y, Dies z“, leere Felder weglassen. Die Spalte (conjugatorum, caelibum) in Stand_Beruf_Ort. „cessat“ = kein Todesfall in dem Monat, `!`-Zeile.
+- Zeichen # verbindet einen Nachtrag mit der Stelle, an die er gehört. ID nach der Stelle auf der Seite.
+- Totgeburten: VN „Infans“, NN vom Vater, Alter im Wortlaut, „totgeboren“ in der Bemerkung.
+- Jahresvermerk nur 1808 (42), passt.
+
+### Festlegungen aus den Bildern 37–45 (Juni 1818–März 1823)
+- 1818–1820 lateinische Spalten, Beglaubigung P. Thyrsus Liesbroek? (Januar 1819), danach Pastor Wilhelm Hemming.
+- Ab 1821 (Bild 40) deutsches Formular über beide Seiten: Nummer, Name, Stand, Alter, Arzt, Gatte und Kinder, Tag und Stunde des Todes, Krankheit, Anzeige, Begräbnis, Ort. Abschrift, beglaubigt von Pastor Franz Vethacke („gez. Wilhelm Hemming Pastor“).
+- **Bilder 44 und 45 sind vertauscht:** Bild 44 zeigt S. 43a/44 (1823 Nr. 1–12), Bild 45 S. 42a/43 (1822 Nr. 12–21). Im Buch fehlt nichts.
+- Datum_Quelle: „1823 Nr. 1: Tod 2. Januar Abends 10 Uhr; Begr. 4. Januar“. Bemerkung beginnt mit „Nr. 1/1823“, dann „Hinterl.: …; Arzt: mit/ohne; Anzeige: …; begr. im Dorfe Oer“. KB_Seite „43a/44“.
+- Gatte in Ehepartner, Eltern in Eltern (mit Beruf und Beiname wie geschrieben), alles Übrige der Spalte in „Hinterl.“. Sagt die Spalte das Verhältnis nicht, bleiben Eltern und Ehepartner leer, Vermerk „Verhältnis nicht genannt“.
+- „gnt …“ und „geb. …“ vollständig in NN.
+- Tag in Worten sichert eine Ziffer im Falz. Silben im Falz nach der modernen Lesehilfe ergänzen und das vermerken, bei Namen ohne lesbaren Rest mit `?`.
+- Totgeburt: VN im Wortlaut, NN vom Vater, Alter „Todtgeboren“.
+- Gestrichene Angaben innerhalb eines Eintrags nur in die Bemerkung.
+
+### Festlegungen aus den Bildern 46–54 (1823–1828)
+- Pastor Hemming ging am 6.4.1827 nach Gladbeck, danach Pfarrverwalter Joseph Bosenius (bis 053-07), ab Dezember 1827 Pastor Franz Vethacke. 1821 bis 6.4.1827 ist Abschrift.
+- Doppelte Nummern (17/1827, 1/1828) stehen so im Buch: beide mit der Nummer des Buchs, Verweis in der Bemerkung, mit `--luecke` begründen, nichts umnummerieren.
+- Lebend geborenes Kind ohne Namen: VN „Ein Kind männlichen Geschlechtes“, Alter im Wortlaut („2 Stunden alt“).
+- Erklärt sich jemand selbst als Vater, steht er in Eltern, der Wortlaut in „Hinterl.“. Wird ein Vater nur behauptet oder bestritten, bleibt er in der Bemerkung.
+- „geb.“ bei einem Mann wörtlich übernehmen, vermutlich Hofname, in der Bemerkung sagen.
+- Hinweise wie „wohl die Witwe von …“ nur in die Bemerkung, keine Verknüpfung.
+
+### Festlegungen aus den Bildern 55–63 (1829–1832)
+- Eintrag ohne Nummer (055-07, 056-06): Datum_Quelle „1829 ohne Nr.: Tod …“, Bemerkung beginnt mit „ohne Nummer“.
+- Kinder, die „gleich nach der Geburt gestorben“ sind: VN und Alter im Wortlaut, nicht als totgeboren vermerken.
+- Unterstrichenes „arm“ in die Bemerkung. Es gehört zu der Zeile, auf deren Höhe es steht.
+- Namentlich genannte Nachbarn (060-01 bis 061-08) unter „Anzeige: …“ in die Bemerkung.
+- Visitationen durch Landdechant Pfarrer Düsing (1830, 1834, 1836) unter Sonstiges.
+
+### Festlegungen aus den Bildern 64–72 (Ende 1832–1836)
+- Stehen Nummern im Buch in umgekehrter Folge (3/1834 vor 2/1834): ID nach der Stelle auf der Seite, Nummer des Buchs, Vermerk, mit `--luecke` begründen.
+- „mit Genehmigung des Arztes“ (065-02, 065-08) steht beim Begräbnis: Wortlaut in die Bemerkung. Beide wurden am zweiten Tag nach dem Tod begraben.
+- Wiederholungszeichen unter einer Hebamme (Bild 70): „nach dem Wortlaut durch die Hebamme …, wohl durch die Nachbarn“.
+- Ausschnitt so weit links beginnen, dass die Nummernspalte ganz drin ist (Bilder 68–71 ab 0.03).
+- Unterstrichene Familiennamen sind eine Hilfe des Schreibers und werden nicht vermerkt.
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.

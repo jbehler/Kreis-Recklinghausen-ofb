@@ -141,9 +141,29 @@ Suchart auf jedes Paar einzeln angewendet. Das Netz hebt die gefundenen Wege gem
 hervor. Blau verbindet Person 1 und 2, Grün 1 und 3, Violett 2 und 3.
 Auf gemeinsamen Strecken laufen die Farben nebeneinander. Jedes verbundene Paar hat ein eigenes Beziehungsdiagramm mit PNG-Export.
 
+**Ortsstammbäume** – Bei jedem vollständigen Bau erzeugt `ortsstammbaum.py`
+je Ort A0-Tafeln für die 15 größten Gruppen und Teilgruppen zusammen.
+Maßgeblich ist die Personenzahl im Familiennetz ohne Auswärtige. Bei gleicher
+Größe kommt zuerst Gruppe 1, danach entscheiden Titel und Kennung.
+Das Netz enthält weiter alle Gruppen. Nur für die im Feld `ortsstammbaeume`
+aufgeführten Kennungen erscheint ein PDF-Link. Die Links unter dem
+Netz und in der Rubrik „Ortsstammbäume“ öffnen dieselbe Datei unter
+`ortsstammbaeume/<ort>/g<Nr>.pdf` oder `t<Nr>.pdf`. Die Nummern gelten nur
+innerhalb eines Datenstands. Das Verzeichnis `daten/ortsstammbaeume.json`
+enthält die Familiennamen der ausgewählten Stammbäume für die Suche.
+Auswärtige werden getrennt ausgewiesen. Für Teilgruppen
+werden nur Kanten mit beiden Endpunkten in der Teilgruppe übernommen.
+
+Partner stehen in derselben Spalte, Kinder weiter rechts. Bei unterschiedlich
+langen Abstammungswegen überspringen Linien Generationen. Die Kennungen auf
+der Tafel verbinden Eltern mit Kindern und sind wie die Registerfelder
+anklickbar. Ein Widerspruch in der Generationenfolge stoppt den Bau.
+Mit `--ohne-netz` entfallen auch die PDFs. Lokaler Test mit
+`python -m unittest discover -s website -p "test_ortsstammbaum.py"`.
+
 ## Lokal ansehen
 ```
-pip install numpy wordcloud        # einmalig; ohne wordcloud fehlen nur die Wortwolken
+pip install numpy wordcloud "scipy>=1.9" "reportlab>=4.4,<5"   # einmalig
 python3 website/bauen.py
 cd website/_site && python3 -m http.server 8000   # dann http://localhost:8000
 ```

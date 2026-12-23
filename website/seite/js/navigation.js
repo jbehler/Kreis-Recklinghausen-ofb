@@ -26,18 +26,19 @@
     abschnitt.append(details);
   }
   const adresse = seite => '#' + ort.value + (seite === 'uebersicht' ? '' : '/' + seite);
+  const brauchtNetz = seite => ['netz', 'ortsstammbaeume'].includes(seite);
   function anzeigen() {
     const [ortsteil, pfad, thema] = location.hash.slice(1).split('/');
     const bereich = pfad === 'netz' && history.state?.seite === 'uebersicht' ? 'uebersicht' : pfad;
     ort.value = window.ofbOrte.includes(ortsteil) ? ortsteil : 'Horneburg';
     window.ofbZeige();
     const mitNetz = window.ofbNetze.includes(ort.value);
-    const seite = [...links].some(a => a.dataset.seite === bereich) && (bereich !== 'netz' || mitNetz)
+    const seite = [...links].some(a => a.dataset.seite === bereich) && (!brauchtNetz(bereich) || mitNetz)
       ? bereich : 'uebersicht';
     document.body.dataset.bereich = seite;
     for (const a of links) {
       const ziel = a.dataset.seite;
-      a.hidden = ziel === 'netz' && !mitNetz;
+      a.hidden = brauchtNetz(ziel) && !mitNetz;
       a.href = adresse(ziel);
       if (ziel === seite) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
@@ -61,7 +62,7 @@
     }
     const sichtbar = aktiv ? [aktiv[0]]
       : seite === 'quellen' ? ['stand', 'methode']
-      : seite === 'netz' ? ['netz']
+      : brauchtNetz(seite) ? [seite]
       : ['jahre', 'quellzeit', mitNetz ? 'netz' : 'monate'];
     for (const abschnitt of abschnitte) {
       abschnitt.hidden = !sichtbar.includes(abschnitt.id);
@@ -73,7 +74,7 @@
   }
   ort.addEventListener('change', () => {
     const seite = document.body.dataset.bereich;
-    const ziel = seite === 'netz' && !window.ofbNetze.includes(ort.value) ? 'uebersicht' : seite;
+    const ziel = brauchtNetz(seite) && !window.ofbNetze.includes(ort.value) ? 'uebersicht' : seite;
     history.pushState(null, '', adresse(ziel));
     anzeigen();
     window.scrollTo(0, 0);

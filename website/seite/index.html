@@ -93,6 +93,7 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
     <nav id="bereiche" aria-label="Hauptnavigation">
       <a data-seite="uebersicht">Übersicht</a>
       <a data-seite="netz">Familiennetz</a>
+      <a data-seite="ortsstammbaeume">Ortsstammbäume</a>
       <a data-seite="namen">Namen</a>
       <a data-seite="auswertungen">Auswertungen</a>
       <a data-seite="quellen">Quellen</a>
@@ -106,6 +107,10 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
 <script>
 window.ofbOrte = ['Horneburg', 'Datteln', 'Waltrop', 'Ahsen'];
 window.ofbNetze = ['Horneburg', 'Ahsen'];   // Orte mit Familiennetz
+window.ofbTafel = (ort, id) => {
+  const version = document.documentElement.dataset.version;
+  return 'ortsstammbaeume/' + ort.toLowerCase() + '/' + id + '.pdf' + (version ? '?v=' + version : '');
+};
 window.ofbOrt = () => document.querySelector('#ofb')?.value || 'Horneburg';
 window.ofbF = (rows) => rows.filter((r) => (r.Ort || 'Horneburg') === window.ofbOrt());
 window.ofbZeige = () => {
@@ -207,6 +212,25 @@ window.ofbZeige = () => {
     <div data-draw="wikitree" data-source="wikitree" data-ort="Horneburg Ahsen"></div>
   </section>
 
+  <section class="ofb-card" id="ortsstammbaeume" hidden>
+    <h2>Stammbäume zum Drucken</h2>
+    <p>Jede PDF zeigt die ausgewählte Gruppe oder Teilgruppe auf einem A0-Bogen. Die Generationen folgen von links nach rechts. Über das Namensregister gelangst du direkt zu den Familien.</p>
+    <small>Hier findest du die größten Gruppen und Teilgruppen des Ortes, sortiert nach Personenzahl. Auswärtige zählen bei der Auswahl nicht mit. Die Nummern gelten für den aktuellen Datenstand.</small>
+    <div class="baum-filter">
+      <label>Familienname oder Gruppennummer
+        <input id="baum-suche" type="search" placeholder="Alle Familiennamen durchsuchen">
+      </label>
+      <label>Auswahl
+        <select id="baum-art" class="dash-select">
+          <option value="liste">Gruppen und Teilgruppen</option>
+          <option value="g">Nur Gruppen</option>
+          <option value="t">Nur Teilgruppen</option>
+        </select>
+      </label>
+    </div>
+    <div data-draw="ortsstammbaeume" data-source="ortsstammbaeume"></div>
+    <p class="ofb-note" data-ort="Ahsen">In Ahsen beruhen viele Zuordnungen auf dem rechnerischen Vergleich von Taufen und Heiraten. Die Begründungen stehen bei der jeweiligen Person im Familiennetz.</p>
+  </section>
   <section class="ofb-card" id="netz">
     <div class="diagrammkopf">
       <h2>Familiennetz</h2>
@@ -215,6 +239,7 @@ window.ofbZeige = () => {
     <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg Ahsen">—</div>
     <p class="ofb-note" data-ort="Ahsen" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Taufen ohne passende Heirat und Sterbefälle fehlen noch. Die meisten Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person. Wer mehrmals heiratete und dessen Taufe nicht gefunden ist, erscheint mehrfach.</p>
     <details class="hinweise"><summary>So liest du das Familiennetz</summary>
+      <p>Für die größten Gruppen und Teilgruppen öffnet „Ortsstammbaum PDF“ die Druckvorlage. Sie enthält alle Generationen der Auswahl, auch bei aktivem Zeitstrahl.</p>
       <p>Kreise stehen für Personen, Rauten für Familien. Linien verbinden Personen mit ihren Familien. Gestrichelte Verbindungen stammen aus anderen Pfarreien. Die Farben unterscheiden Teilgruppen. Ihre Namen zeigen die häufigsten Familiennamen und den Zeitraum.</p>
       <p>Eine farbige Linie verbindet zwei Teilgruppen. Jedes Ende trägt die Farbe seiner Gruppe. Wo sich Linien kreuzen, entsteht keine weitere Verbindung. Der Abstand sagt nichts über den Verwandtschaftsgrad aus.</p>
       <p>Zeige in der Übersicht mit der Maus auf eine Teilgruppe, um ihre direkten Nachbarn zu sehen. Tippe auf den Gruppennamen, um die Gruppe zu öffnen und unter dem Netz zu ihren Nachbarn zu wechseln.</p>
@@ -341,7 +366,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     </div>
     <div class="n-bedienung" data-n="bedienung">
     <div id="netz-gruppen" hidden>
-      <label class="n-wahl">Gruppe
+      <label class="n-wahl">Gruppe oder Teilgruppe
         <select class="dash-select n-gruppe" data-n="gruppe"></select>
       </label>
     </div>
@@ -456,6 +481,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       <button class="n-btn" type="button" data-zoom="1.5" aria-label="Vergrößern">+</button>
       <button class="n-btn" type="button" data-zoom="0.66666667" aria-label="Verkleinern">−</button>
       <button class="n-btn" type="button" data-n="einpassen">Einpassen</button>
+      <a class="n-btn" data-n="tafel" target="_blank" rel="noopener" hidden>Ortsstammbaum PDF ↗</a>
       <button class="n-btn" type="button" data-n="pfad-aus" hidden>Hervorhebung beenden</button>
       <span class="n-zoominfo n-row" data-n="zoominfo">
         <span data-n="ausschnitt" aria-live="polite"></span>
@@ -668,7 +694,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       feld('anteile').append(zeile);
     }
 
-    // ---- Auswahlliste der Gruppen (absteigend nach Personen; Teilgruppen nur im Bild und in der Pfadzeile)
+    // ---- Auswahlliste der Gruppen und Teilgruppen
     const option = (wert, text) => { const o = document.createElement('option'); o.value = wert; o.textContent = text; return o; };
     const g1 = gruppeNachId.get('g1');
     auswahlListe.append(option('gesamt', 'Gesamtnetz (alle ' + format(teile.length) + ' Gruppen)'));
@@ -677,6 +703,12 @@ body.netz-vollbild-offen { overflow: hidden; }
     if (weitere.length) {
       const og = document.createElement('optgroup'); og.label = 'Weitere Gruppen ab 5 Personen';
       weitere.forEach((g) => og.append(option(g.id, titel(g) + ' · ' + format(g.personen) + ' Personen')));
+      auswahlListe.append(og);
+    }
+    for (const [id, liste] of teileVon) {
+      const og = document.createElement('optgroup');
+      og.label = 'Teilgruppen von Gruppe ' + id.slice(1);
+      for (const t of liste) og.append(option(t.id, 'Teilgruppe ' + t.nr + ' · ' + titel(t)));
       auswahlListe.append(og);
     }
     const ohneListe = option('', '– Gruppe unter 5 Personen –'); ohneListe.disabled = true; ohneListe.hidden = true;
@@ -1157,8 +1189,16 @@ body.netz-vollbild-offen { overflow: hidden; }
       } else canvas.setAttribute('aria-label', bildBeschreibung);
       const sichtbar = new Set(zustand.sichtbar);
       zustand.kanten = a === 'gesamt' ? kanten : kanten.filter(([x, y]) => sichtbar.has(x) && sichtbar.has(y));
-      // Auswahlliste mitführen (bei Teilgruppen und Personen die Gruppe, zu der sie gehören)
-      const gid = a === 'gruppe' ? oberVon(v.gruppe) : a === 'person' ? gruppeVon(v.person) : a;
+      // Im Umfeld einer Person ist die gesamte zugehörige Gruppe verlinkt.
+      const gid = a === 'gruppe' ? v.gruppe : a === 'person' ? gruppeVon(v.person) : a;
+      const tafel = feld('tafel');
+      tafel.hidden = !daten.ortsstammbaeume?.includes(gid);
+      if (tafel.hidden) tafel.removeAttribute('href');
+      else {
+        tafel.href = window.ofbTafel(ort, gid);
+        tafel.textContent = a === 'person' ? 'Gruppe als PDF ↗' : 'Ortsstammbaum PDF ↗';
+        tafel.title = (gid.startsWith('t') ? 'Teilgruppe ' : 'Gruppe ') + gid.slice(1) + ' · A0';
+      }
       auswahlListe.value = [...auswahlListe.options].some((o) => o.value === gid) ? gid : '';
       ohneListe.hidden = auswahlListe.value !== '';
       // Legende und Zahlen
@@ -3090,6 +3130,7 @@ fetch('daten/stand.json').then((r) => r.json()).then((s) => {
 </script>
 </main>
 <script src="js/wikitree.js"></script>
+<script src="js/ortsstammbaeume.js"></script>
 <script src="js/navigation.js"></script>
 </body>
 </html>

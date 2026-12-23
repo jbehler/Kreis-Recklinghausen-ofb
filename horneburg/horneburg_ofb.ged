@@ -47525,9 +47525,33 @@
 2 SOUR @S31@
 3 PAGE KB006_1, Bild 7, S. 5: den 18ten Juni
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=7 (ID HOR_KB006_1-007-06)
+1 DEAT
+2 DATE 29 DEC 1916
+2 AGE 82 J.
+2 SOUR @S26@
+3 PAGE KB009_2, Bild 53, S. 73: 1917 Nr. 1; 29. Dezember (1916) 3¼ Uhr nachmittags; begr. 2. Januar 1917 Reihe XII No 150
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=53 (ID HOR_KB009_2-053-01)
+1 BURI
+2 DATE 2 JAN 1917
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S26@
+3 PAGE KB009_2, Bild 53, S. 73: 1917 Nr. 1; 29. Dezember (1916) 3¼ Uhr nachmittags; begr. 2. Januar 1917 Reihe XII No 150
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=53 (ID HOR_KB009_2-053-01)
+1 NOTE Sterbeeintrag: Witwe in Horneburg
+1 DEAT
+2 DATE 29 DEC 1916
+2 AGE 82 Jahre
+2 SOUR @S34@
+3 PAGE STA_S_2195, Bild 224, Nr. 220: am neunundzwanzigsten Dezember 1916 Nachmittags um drei ein viertel Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=224 (ID STA_S_1916-220)
+1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Hauptstraße 52; † Horneburg, Hauptstraße 52
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Namen der Eltern nicht bekannt; Ehe: Witwe (Name des Ehemanns nicht genannt)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Sindern-10
 1 NOTE Identifizierung: Elisabeth Sindern (Heirat 1864, geboren um 1837 (Alter 27 bei Heirat 1864)) und der Täufling Elisabeth Söndern (1836-06-18, Eltern Johann Adolph Henrich Sindern × Angela Elisabeth Mee
 2 CONC r): dieselbe Person, von Jörg bestätigt. (HOR_KB006_2-018-02) (HOR_KB006_1-007-06) – Täufling hat schon eine andere Ehe (zweite Ehe?), Kandidat auch bei anderer Wurzel (1)
+1 NOTE Identifizierung: Elisabeth Meier geb. Sindern starb am 29.12.1916 als Witwe in Horneburg, Hauptstraße 52, im angegebenen Alter von 82 Jahren, geboren zu Horneburg (HOR_KB009_2-053-01) (STA_S_1916-220)
+2 CONC . Sie ist die einzige Elisabeth Sindern mit Ehemann Meier im OFB Horneburg: getauft am 18.6.1836 (HOR_KB006_1-007-06), verheiratet am 6.11.1869 mit Friderich Theodor Meier (HOR_KB006_2-023-03), der 18
+2 CONC 87 starb (HOR_KB008_2-041-02).
 1 FAMC @F01375@
 1 FAMS @F01554@
 1 FAMS @F01576@
@@ -48054,7 +48078,7 @@
 1 DEAT
 2 DATE 14 SEP 1915
 2 AGE 78 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 208, Nr. 204: am vierzehnten September 1915 Nachmittags um zwölf ein viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=208 (ID STA_S_1915-204)
 1 NOTE Sterbeeintrag Standesamt: Rentner; Horneburg, Hauptstraße 50/I; † Horneburg, Hauptstraße 50/I
@@ -48065,6 +48089,8 @@
 2 CONC Wilhelm Hermann 1878 (HOR_KB007-030-08), Wilhelm 1880 (HOR_KB007-034-04), Anna Maria Sibilla 1882 (HOR_KB007-037-04), Henrietta Sybilla Carolina 1893 (HOR_KB007-056-10). Wilhelm (geb. 24.4.1880) heira
 2 CONC tete am 8.6.1905 als Sohn von Hermann Sinder und Sibilla geb. Sinder Martha Leopold; das Heiratsalter 25 J. 1 M. 15 T. ergibt genau seinen Geburtstag (HOR_KB009_1-005-04). Billa ist Kurzform von Sibil
 2 CONC la (von Jörg bestätigt 12/2026).
+1 NOTE Identifizierung: Am 11.10.1872 starb ein nach der Nottaufe verstorbenes Söhnchen des Bäckers Hermann Sindern und der Bernardine Bönte (HOR_KB008_2-017-04). Die Eltern heirateten am 28.1.1862 in Horneb
+2 CONC urg (HOR_KB006_2-016-02).
 1 FAMC @F01375@
 1 FAMS @F01544@
 1 FAMS @F01608@
@@ -48725,7 +48751,7 @@
 1 DEAT
 2 DATE 15 MAY 1915
 2 AGE 76 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 108, Nr. 104: am fünfzehnten Mai 1915 Nachmittags um vier drei viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=108 (ID STA_S_1915-104)
 1 NOTE Sterbeeintrag Standesamt: Lohgerber; Horneburg, Hauptstraße 36; † Horneburg, Hauptstraße 36
@@ -48805,7 +48831,7 @@
 1 DEAT
 2 DATE 20 FEB 1907
 2 AGE 67 Jahre
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 22, Nr. 18: am zwanzigsten Februar 1907 Vormittags um vier Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=22 (ID STA_S_1907-018)
 1 NOTE Sterbeeintrag Standesamt: Schneidermeister; Horneburg Nr. 6; † Horneburg, in des Anzeigenden Wohnung
@@ -48926,7 +48952,7 @@
 1 DEAT
 2 DATE 6 FEB 1917
 2 AGE 77 Jahre
-2 SOUR @S36@
+2 SOUR @S37@
 3 PAGE STA_S_2196, Bild 22, Nr. 18: am sechsten Februar 1917 Vormittags um vier Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02196%2Fmets.xml&tx_dlf[page]=22 (ID STA_S_1917-018)
 1 NOTE Sterbeeintrag Standesamt: Holzschuhmacher; Horneburg, Kreuzstraße 3; † Horneburg, in seiner Wohnung
@@ -49302,7 +49328,7 @@
 1 DEAT
 2 DATE 3 JUN 1889
 2 AGE 49 Jahre
-2 SOUR @S37@
+2 SOUR @S38@
 3 PAGE STA_S_2168, Bild 37, Nr. 34: am dritten Juni 1889 Nachmittags um drei einhalb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=37 (ID STA_S_1889-034)
 1 NOTE Sterbeeintrag Standesamt: Tischler; Horneburg Nr. 37; † Horneburg Nr. 37
@@ -50425,7 +50451,7 @@
 1 DEAT
 2 DATE 9 NOV 1917
 2 AGE 75 Jahre
-2 SOUR @S36@
+2 SOUR @S37@
 3 PAGE STA_S_2196, Bild 166, Nr. 160: am neunten November 1917 Nachmittags um zwölf ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02196%2Fmets.xml&tx_dlf[page]=166 (ID STA_S_1917-160)
 1 NOTE Sterbeeintrag Standesamt: Schuhmacher; Horneburg, Im Ort 7; † Horneburg, Im Ort 7
@@ -50504,7 +50530,7 @@
 1 DEAT
 2 DATE 3 NOV 1908
 2 AGE 87 Jahre
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 171, Nr. 167: am dritten November 1908 Vormittags um halb elf Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=171 (ID STA_S_1908-167)
 1 NOTE Sterbeeintrag Standesamt: Händler; Horneburg Nr. 13/3; † Horneburg, in des Anzeigenden Wohnung
@@ -50572,7 +50598,7 @@
 1 DEAT
 2 DATE 12 JAN 1922
 2 AGE 77 Jahre
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 14, Nr. 9: am zwölften Januar 1922 nachmittags um drei einhalb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=14 (ID STA_S_1922-009)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg, Hauptstraße 48; † Horneburg, Hauptstraße 48, in letztgenannter Wohnung
@@ -51577,7 +51603,7 @@
 1 DEAT
 2 DATE 26 DEC 1908
 2 AGE 64 Jahre
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 205, Nr. 201: am sechs und zwanzigsten Dezember 1908 Vormittags um zehn Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=205 (ID STA_S_1908-201)
 1 NOTE Sterbeeintrag Standesamt: (Witwe); Horneburg; † Horneburg, in des Anzeigenden Wohnung
@@ -51796,7 +51822,7 @@
 1 DEAT
 2 DATE 18 APR 1903
 2 AGE 58 Jahre
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 58, Nr. 55: am achtzehnten April 1903 Vormittags um drei ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=58 (ID STA_S_1903-055)
 1 NOTE Sterbeeintrag Standesamt: Anstreicher; Horneburg Nr. 23; † Horneburg
@@ -52251,7 +52277,7 @@
 1 DEAT
 2 DATE 31 MAR 1915
 2 AGE 68 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 65, Nr. 61: am einunddreißigsten März 1915 Vormittags um drei ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=65 (ID STA_S_1915-061)
 1 NOTE Sterbeeintrag Standesamt: Gemeindevorsteher; Horneburg, Hauptstraße 34; † Horneburg, Hauptstraße 34
@@ -52582,7 +52608,7 @@
 1 DEAT
 2 DATE 22 NOV 1927
 2 AGE 80 Jahre
-2 SOUR @S41@
+2 SOUR @S42@
 3 PAGE STA_S_2206, Bild 128, Nr. 124: am zweiundzwanzigsten November 1927 vormittags um zwölf ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02206%2Fmets.xml&tx_dlf[page]=128 (ID STA_S_1927-124)
 1 NOTE Sterbeeintrag Standesamt: Böttcher; Horneburg, Hagemerstraße 6; † Horneburg, in letztgenannter Wohnung (Hagemerstraße 6)
@@ -52967,7 +52993,7 @@
 1 DEAT
 2 DATE 19 FEB 1916
 2 AGE 67 Jahre
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 39, Nr. 35: am neunzehnten Februar 1916 Vormittags um zehn ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=39 (ID STA_S_1916-035)
 1 NOTE Sterbeeintrag Standesamt: Tagelöhner; Horneburg, Im Ort 6; † Horneburg, Im Ort 6
@@ -53013,7 +53039,7 @@
 1 DEAT
 2 DATE 29 JUN 1916
 2 AGE 67 Jahre
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 113, Nr. 109: am neunundzwanzigsten Juni 1916 Nachmittags um elf ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=113 (ID STA_S_1916-109)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg, Hagemerstraße? 6; † Horneburg, Hagemerstraße? 6
@@ -55215,7 +55241,7 @@
 1 DEAT
 2 DATE 20 JUN 1907
 2 AGE 52 Jahre
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 72, Nr. 68: am zwanzigsten Juni 1907 Vormittags um drei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=72 (ID STA_S_1907-068)
 1 NOTE Sterbeeintrag Standesamt: Haushälterin; Horneburg Nr. 16; † Horneburg, in des Anzeigenden Wohnung
@@ -55368,7 +55394,7 @@
 1 DEAT
 2 DATE 6 DEC 1907
 2 AGE 52 Jahre
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 159, Nr. 155: am sechsten Dezember 1907 Nachmittags um halb zwei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=159 (ID STA_S_1907-155)
 1 NOTE Sterbeeintrag Standesamt: Witwe; Becklem Nr. 50 (Gem. Henrichenburg); † Becklem Nr. 50
@@ -56515,7 +56541,7 @@
 1 DEAT
 2 DATE 28 JUL 1922
 2 AGE 64 Jahre
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 114, Nr. 109: am achtundzwanzigsten Juli 1922 vormittags um sieben dreiviertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=114 (ID STA_S_1922-109)
 1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Kreuzstraße 34; † Horneburg, Kreuzstraße 34, in letztgenannter Wohnung
@@ -56612,7 +56638,7 @@
 1 DEAT
 2 DATE 18 OCT 1916
 2 AGE 58 Jahre
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 177, Nr. 173: am achtzehnten Oktober 1916 Nachmittags um fünf ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=177 (ID STA_S_1916-173)
 1 NOTE Sterbeeintrag Standesamt: Näherin; Horneburg, Hauptstraße 31; † Horneburg, Hauptstraße 31
@@ -57305,7 +57331,7 @@
 1 DEAT
 2 DATE 12 NOV 1907
 2 AGE 48 Jahre
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 150, Nr. 146: am zwölften November 1907 Vormittags um zwei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=150 (ID STA_S_1907-146)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Henrichenburg; † Henrichenburg, im Hause Nr. 17
@@ -58745,7 +58771,7 @@
 1 DEAT
 2 DATE 1 AUG 1889
 2 AGE 25 Jahre 3 Monate
-2 SOUR @S37@
+2 SOUR @S38@
 3 PAGE STA_S_2168, Bild 49, Nr. 46: am ersten August 1889 Nachmittags um ein Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=49 (ID STA_S_1889-046)
 1 NOTE Sterbeeintrag Standesamt: Bergmann; Waltrop, Leveringhausen Nr. 50; † Leveringhausen Nr. 50, in seiner Behausung
@@ -59150,7 +59176,7 @@
 1 DEAT
 2 DATE 5 DEC 1903
 2 AGE 81 Jahre
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 192, Nr. 189: am fünften Dezember 1903 Nachmittags um neun Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=192 (ID STA_S_1903-189)
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg Nr. 17; † Horneburg, in der Wohnung des Anzeigenden
@@ -60541,7 +60567,7 @@
 1 DEAT
 2 DATE 3 DEC 1903
 2 AGE 72 Jahre
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 190, Nr. 187: am dritten Dezember 1903 Vormittags um sechs Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=190 (ID STA_S_1903-187)
 1 NOTE Sterbeeintrag Standesamt: Wirt; Horneburg Nr. 50; † Horneburg, in Gegenwart des Anzeigenden
@@ -60726,7 +60752,7 @@
 1 DEAT
 2 DATE 29 JUN 1889
 2 AGE 50 1/2 Jahre
-2 SOUR @S37@
+2 SOUR @S38@
 3 PAGE STA_S_2168, Bild 42, Nr. 39: am neun und zwanzigsten Juni 1889 Nachmittags um sieben Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=42 (ID STA_S_1889-039)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg Nr. 21; † Horneburg, in seiner Wohnung
@@ -60885,7 +60911,7 @@
 1 DEAT
 2 DATE 4 JUL 1927
 2 AGE 57 Jahre
-2 SOUR @S41@
+2 SOUR @S42@
 3 PAGE STA_S_2206, Bild 78, Nr. 74: am vierten Juli 1927 vormittags um fünf Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02206%2Fmets.xml&tx_dlf[page]=78 (ID STA_S_1927-074)
 1 NOTE Sterbeeintrag Standesamt: Landwirt; Horneburg, Hauptstraße 36; † Horneburg, in letztgenannter Wohnung (Hauptstraße 36)
@@ -61190,6 +61216,14 @@
 3 PAGE KB008_2, Bild 56, S. 54: 1901 Nr.11: Tod 23. Sept. vormittags 7 Uhr; Begr. 26. Sept.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=56 (ID HOR_KB008_2-056-11)
 1 NOTE Sterbeeintrag: Wirt in Horneburg
+1 DEAT
+2 DATE 23 SEP 1901
+2 AGE 31 Jahre
+2 SOUR @S25@
+3 PAGE STA_S_2180, Bild 90, Nr. 87: am dreiundzwanzigsten September 1901 Vormittags um sieben Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02180%2Fmets.xml&tx_dlf[page]=90 (ID STA_S_1901-087)
+1 NOTE Sterbeeintrag Standesamt: Wirt; Horneburg Nr. 44; † Horneburg, in des Anzeigenden Gegenwart
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der zu Horneburg verstorbenen Eheleute Wirt Wilhelm Linder? und Antonetta geb. Bönte?; Ehe: ledig
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Sindern-7
 1 NOTE Identifizierung: Wilhelm Peter Sindern (auch Sinder), Sohn des Schenkwirts Johann Adolph Sindern und der Angela Elisabeth Meer, wurde am 24.9.1842 in Horneburg geboren und am 27.9.1842 getauft (HOR_KB
 2 CONC 006_1-015-08). Er heiratete am 25.11.1869 Antonia Elisabeth (Antonette) Bönte aus Suderwich (HOR_KB006_2-023-04); Kinder: Adolph 1870 (HOR_KB007-018-01), Heinrich Wilhelm 1872 (HOR_KB007-020-02), Joha
@@ -61198,6 +61232,8 @@
 2 CONC  Wilhelmine 1887 (HOR_KB007-046-08), Maria 1896 (HOR_KB007-062-07). Er starb als Wirt am 5.5.1899 in Horneburg Nr. 44 (HOR_KB008_2-053-09), (STA_S_1899-051); der Sterbeeintrag und die Standesamtsheira
 2 CONC t 1877 nennen seine Eltern Johann Adolf Sinder und Angela Elisabeth Meer, das Taufbuch vermerkt den Tod am Rand. Die Quellen schreiben bis 1876 Sindern, danach meist Sinder (von Jörg bestätigt 12/2026
 2 CONC ).
+1 NOTE Identifizierung: Adolph Sindern, getauft am 24.9.1870 als Sohn von Wilhelm Sindern und Antonette Bönte (HOR_KB007-018-01), starb am 23.9.1901 im Alter von 31 Jahren in Horneburg Nr. 44. Das Kirchenbuc
+2 CONC h nennt ihn Adolf Sindern (HOR_KB008_2-056-11), das Standesamt Adolf Linder? (Kurrent-S als L gelesen) (STA_S_1901-087).
 1 FAMC @F01577@
 0 @I05769@ INDI
 1 NAME Johannes Joseph /Pfliss/
@@ -61606,6 +61642,9 @@
 2 SOUR @S8@
 3 PAGE KB008_2, Bild 17, S. 15: 1872 Nr.10: Tod 11. Okt. nachmittags 3 Uhr; Begr. 15. Okt.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=17 (ID HOR_KB008_2-017-04)
+1 NOTE Identifizierung: Am 11.10.1872 starb ein nach der Nottaufe verstorbenes Söhnchen des Bäckers Hermann Sindern und der Bernardine Bönte (HOR_KB008_2-017-04). Die Eltern heirateten am 28.1.1862 in Horneb
+2 CONC urg (HOR_KB006_2-016-02).
+1 FAMC @F01544@
 0 @I05795@ INDI
 1 NAME Theodor Heinrich /Müschenborn/
 1 SEX M
@@ -62594,7 +62633,7 @@
 1 DEAT
 2 DATE 5 OCT 1916
 2 AGE 41 Jahre
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 169, Nr. 165: am fünften Oktober 1916 Vormittags um vier ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=169 (ID STA_S_1916-165)
 1 NOTE Sterbeeintrag Standesamt: Anstreicher; Horneburg, Hauptstraße 32; † Horneburg, Hauptstraße 32
@@ -62753,7 +62792,7 @@
 1 DEAT
 2 DATE 25 FEB 1907
 2 AGE 54 Jahre
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 24, Nr. 20: am fünf und zwanzigsten Februar 1907 Vormittags um zehn Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=24 (ID STA_S_1907-020)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg Nr. 13; † Horneburg Nr. 13
@@ -63488,7 +63527,7 @@
 1 DEAT
 2 DATE 6 APR 1916
 2 AGE 59 Jahre
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 62, Nr. 58: am sechsten April 1916 Vormittags um acht Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=62 (ID STA_S_1916-058)
 1 NOTE Sterbeeintrag Standesamt: Ackerer; Horneburg, Im Ort 5; † Horneburg, Im Ort 5
@@ -63496,6 +63535,8 @@
 1 NOTE Identifizierung: Heinrich (Johann) Sindern, geb. 25.10.1856 in Meckinghoven (DAT_KB024-024-04), Schneider, heiratete am 14.7.1877 Josephine Elisabeth Ketteler (HOR_KB008_1-004-02), (STA_H_1877-009). 1
 2 CONC 895 ließen Heinrich Sinder, Schneider und Tagelöhner, und Josephine Ketteler Augustin taufen (HOR_KB007-060-10), Vater, Mutter und Beruf wie bei den Geschwistern 1878–1892 (zuletzt (HOR_KB007-054-10))
 2 CONC ; Pate Wilhelm Stalherm stammt wohl aus der Familie seiner Mutter Elisabeth Stallherm. Ein anderes Paar dieses Namens ist nicht verzeichnet (von Jörg bestätigt 12/2026).
+1 NOTE Identifizierung: Am 25.5.1888 starb im Alter von einer halben Stunde ein unbenannter Sohn des Schneiders Heinrich Sindern und der Josephine geb. Ketteler in Horneburg Nr. 39 (STA_S_1888-049). Die Elte
+2 CONC rn heirateten am 14.7.1877 in Horneburg (HOR_KB008_1-004-02).
 1 FAMS @F01613@
 0 @I05902@ INDI
 1 NAME Anna Lina /Abenath/
@@ -63687,7 +63728,7 @@
 1 DEAT
 2 DATE 22 MAR 1889
 2 AGE 11 Jahre 1 Monat 10 Tage
-2 SOUR @S37@
+2 SOUR @S38@
 3 PAGE STA_S_2168, Bild 27, Nr. 24: am zwei und zwanzigsten März 1889 Vormittags um eins? Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=27 (ID STA_S_1889-024)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 35; † Horneburg Nr. 35, in seiner Wohnung
@@ -64217,7 +64258,7 @@
 1 DEAT
 2 DATE 2 MAY 1903
 2 AGE 54 Jahre
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 64, Nr. 61: am zweiten Mai 1903 Nachmittags um elf ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=64 (ID STA_S_1903-061)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg Nr. 41; † Horneburg, in der Wohnung des Anzeigenden
@@ -64497,6 +64538,8 @@
 2 CONC Wilhelm Hermann 1878 (HOR_KB007-030-08), Wilhelm 1880 (HOR_KB007-034-04), Anna Maria Sibilla 1882 (HOR_KB007-037-04), Henrietta Sybilla Carolina 1893 (HOR_KB007-056-10). Wilhelm (geb. 24.4.1880) heira
 2 CONC tete am 8.6.1905 als Sohn von Hermann Sinder und Sibilla geb. Sinder Martha Leopold; das Heiratsalter 25 J. 1 M. 15 T. ergibt genau seinen Geburtstag (HOR_KB009_1-005-04). Billa ist Kurzform von Sibil
 2 CONC la (von Jörg bestätigt 12/2026).
+1 NOTE Identifizierung: Hermann Adolf Sinder starb am 26.12.1907 im Alter von 1 Monat in Horneburg Nr. 34 (HOR_KB009_2-013-10). Das Standesamt nennt als Eltern den Bäcker Wilhelm Sinder? und Antonie Martha g
+2 CONC eb. Leupold? (STA_S_1907-169), identisch mit dem am 8.6.1905 getrauten Paar Wilhelm Sindern und Martha Leopold (HOR_KB009_1-005-04).
 1 FAMC @F01608@
 1 FAMS @F01885@
 0 @I05963@ INDI
@@ -65440,7 +65483,7 @@
 1 DEAT
 2 DATE 5 MAR 1889
 2 AGE 5 Jahre 1 Monat 5 Tage
-2 SOUR @S37@
+2 SOUR @S38@
 3 PAGE STA_S_2168, Bild 15, Nr. 12: am fünften März 1889 Vormittags um neun einhalb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=15 (ID STA_S_1889-012)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg; † Horneburg Nr. 35, in seiner Wohnung
@@ -65838,12 +65881,16 @@
 1 DEAT
 2 DATE 28 FEB 1915
 2 AGE 31 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 132, Nr. 128: am achtundzwanzigsten Februar 1915 Nachmittags um zwei ein halb Uhr gefallen
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=132 (ID STA_S_1915-128)
 1 NOTE Sterbeeintrag Standesamt: Gefreiter, Bergmann; Horneburg, Kreuzstraße 48; † im Gefecht bei Boureuilles (gefallen)
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der Eheleute Ackerer Heinrich Theodor Sindern und Johanna geb. Ketteler, wohnhaft in Horneburg; Ehe: verheiratet gewesen mit Auguste Friederike geb. Rothe, wohnhaft in Horneburg, Kreuzstraße 48
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Sindern-28
+1 NOTE Identifizierung: Franziska Wilhelmine Sindern starb am 14.10.1911 im Alter von 3 Monaten in Horneburg (HOR_KB009_2-031-02). Das Standesamt nennt als Eltern den Bergmann Wilhelm Sindern und Auguste Fri
+2 CONC ederike geb. Rohde? (STA_S_1911-156), identisch mit dem am 19.5.1908 getrauten Paar Wilhelm Sinder und Friederike Rothe (HOR_KB009_1-010-07).
+1 NOTE Identifizierung: Heinrich Wilhelm (standesamtlich Wilhelm Heinrich) Sindern starb am 4.11.1915 im Alter von 7 Monaten in Horneburg (HOR_KB009_2-049-08). Das Standesamt nennt als Eltern den am 28.2.191
+2 CONC 5 gefallenen Bergmann Wilhelm Sindern und Auguste Friederike geb. Rothe (STA_S_1915-254), getraut am 19.5.1908 (HOR_KB009_1-010-07).
 1 FAMC @F01613@
 1 FAMS @F01945@
 0 @I06044@ INDI
@@ -66098,7 +66145,7 @@
 1 DEAT
 2 DATE 30 JAN 1915
 2 AGE 62 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 17, Nr. 13: am dreißigsten Januar 1915 Nachmittags um vier Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=17 (ID STA_S_1915-013)
 1 NOTE Sterbeeintrag Standesamt: Ackerer; Horneburg, Südewiescherstraße? 60; † Horneburg, Südewiescherstraße? 60
@@ -67085,7 +67132,7 @@
 1 DEAT
 2 DATE 3 FEB 1903
 2 AGE 16 Jahre
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 21, Nr. 18: am dritten Februar 1903 Vormittags um vier Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=21 (ID STA_S_1903-018)
 1 NOTE Sterbeeintrag Standesamt: Näherin; Horneburg Nr. 40; † Horneburg, in der Wohnung des Anzeigenden
@@ -67521,7 +67568,7 @@
 1 DEAT
 2 DATE 24 SEP 1903
 2 AGE 15 Jahre 10 Monate
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 152, Nr. 149: am vier und zwanzigsten September 1903 Vormittags um neun Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=152 (ID STA_S_1903-149)
 1 NOTE Sterbeeintrag Standesamt: ohne besonderen Stand; Horneburg Nr. 4; † Horneburg, in der Wohnung des Anzeigenden
@@ -67651,6 +67698,9 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02167%2Fmets.xml&tx_dlf[page]=52 (ID STA_S_1888-049)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg; † Horneburg Nr. 39
 1 NOTE Standesamt: geb. 25.5.1888 Nachmittags 4 Uhr zu Horneburg; Eltern: Sohn des Schneiders Heinrich Sindern und der Josephine geb. Ketteler, zu Horneburg Nr. 39; Ehe: ledig
+1 NOTE Identifizierung: Am 25.5.1888 starb im Alter von einer halben Stunde ein unbenannter Sohn des Schneiders Heinrich Sindern und der Josephine geb. Ketteler in Horneburg Nr. 39 (STA_S_1888-049). Die Elte
+2 CONC rn heirateten am 14.7.1877 in Horneburg (HOR_KB008_1-004-02).
+1 FAMC @F01613@
 0 @I06151@ INDI
 1 NAME Joseph /Fischer/
 1 SEX M
@@ -67789,7 +67839,7 @@
 1 DEAT
 2 DATE 14 SEP 1914
 2 AGE 26 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 51, Nr. 47: am vierzehnten September 1914 gefallen (genaue Zeit nicht mitgeteilt)
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=51 (ID STA_S_1915-047)
 1 NOTE Sterbeeintrag Standesamt: Vizefeldwebel der Reserve, Lehrer; Horneburg, Schulstraße 5; † im Kampf bei Bois des Grelines (gefallen)
@@ -68072,7 +68122,7 @@
 1 DEAT
 2 DATE 22 JUL 1889
 2 AGE 84 Jahre
-2 SOUR @S37@
+2 SOUR @S38@
 3 PAGE STA_S_2168, Bild 48, Nr. 45: am zwei und zwanzigsten Juli 1889 Vormittags um sieben Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=48 (ID STA_S_1889-045)
 1 NOTE Sterbeeintrag Standesamt: Lumpensammler?; Horneburg Nr. 40; † Horneburg Nr. 40
@@ -68149,7 +68199,7 @@
 1 DEAT
 2 DATE 15 DEC 1889
 2 AGE 2 Monate 11 Tage
-2 SOUR @S37@
+2 SOUR @S38@
 3 PAGE STA_S_2168, Bild 92, Nr. 89: am fünfzehnten Dezember 1889 Vormittags um neun einhalb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=92 (ID STA_S_1889-089)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 30; † Horneburg Nr. 30, in seiner Wohnung
@@ -68197,7 +68247,7 @@
 1 DEAT
 2 DATE 30 DEC 1889
 2 AGE 57 Jahre 9 Monate 4 Tage
-2 SOUR @S37@
+2 SOUR @S38@
 3 PAGE STA_S_2168, Bild 102, Nr. 99: am dreißigsten Dezember 1889 Vormittags um ein einhalb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02168%2Fmets.xml&tx_dlf[page]=102 (ID STA_S_1889-099)
 1 NOTE Sterbeeintrag Standesamt: Schmied; Horneburg Nr. 22?; † Horneburg Nr. 22?, in seiner Wohnung
@@ -68326,7 +68376,7 @@
 1 DEAT
 2 DATE 2 DEC 1927
 2 AGE 37 Jahre
-2 SOUR @S41@
+2 SOUR @S42@
 3 PAGE STA_S_2206, Bild 132, Nr. 128: am zweiten Dezember 1927 vormittags um sechs Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02206%2Fmets.xml&tx_dlf[page]=132 (ID STA_S_1927-128)
 1 NOTE Sterbeeintrag Standesamt: Anstreichermeister; Horneburg, Hauptstraße 32; † Horneburg, Hauptstraße 32
@@ -70098,7 +70148,10 @@
 3 PAGE KB007, Bild 56, S. 54: 20. Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=56 (ID HOR_KB007-056-10)
 1 NOTE Taufeintrag unsicher: Pate2
+1 NOTE Identifizierung: Sybilla Sinder heiratete am 26.11.1921 in Recklinghausen (Pauluskirche) Arnold Fischbeck? (HOR_KB009_1-025-06). Sie ist identisch mit Henrietta Sybilla Carolina Sinder, geboren am 15.
+2 CONC 2.1893 und getauft am 20.2.1893 als Tochter von Hermann Sinder und Sybilla Sinder (HOR_KB007-056-10), deren Taufeintrag einen entsprechenden Heirats-Randvermerk für Recklinghausen-St. Paul 1921 trägt.
 1 FAMC @F01608@
+1 FAMS @F02089@
 0 @I06320@ INDI
 1 NAME Sybilla Josepha /Wegmann/
 1 SEX F
@@ -70426,7 +70479,7 @@
 1 DEAT
 2 DATE 25 SEP 1916
 2 AGE 23 Jahre
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 176, Nr. 172: in den Kämpfen an der Somme in Frankreich infolge Verwundung, Granatschuß, am fünfundzwanzigsten September 1916 Nachmitt
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=176 (ID STA_S_1916-172)
 1 NOTE Sterbeeintrag Standesamt: Unteroffizier der 3. Batterie Feldartillerie-Regiment 22, Sattler; Horneburg, Am breiten Teich 58; † an der Somme, Frankreich (gefallen)
@@ -71060,7 +71113,7 @@
 1 DEAT
 2 DATE 4 MAY 1916
 2 AGE 21 Jahre
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 91, Nr. 87: in den Kämpfen bei Verdun in Frankreich am vierten Mai 1916 infolge erhaltener Verwundung, Kopfschuß
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=91 (ID STA_S_1916-087)
 1 NOTE Sterbeeintrag Standesamt: Grenadier der 3. Kompagnie Grenadier-Regiment 1, Schuhmacher; Horneburg; † bei Verdun, Frankreich (gefallen)
@@ -71546,7 +71599,7 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Bergmann-829
 1 FAMS @F01722@
 0 @I06419@ INDI
-1 NAME Augustin /Sinder/
+1 NAME Augustin /Sindern/
 1 SEX M
 1 CHR
 2 DATE 29 AUG 1895
@@ -71558,7 +71611,13 @@
 1 NOTE Identifizierung: Heinrich (Johann) Sindern, geb. 25.10.1856 in Meckinghoven (DAT_KB024-024-04), Schneider, heiratete am 14.7.1877 Josephine Elisabeth Ketteler (HOR_KB008_1-004-02), (STA_H_1877-009). 1
 2 CONC 895 ließen Heinrich Sinder, Schneider und Tagelöhner, und Josephine Ketteler Augustin taufen (HOR_KB007-060-10), Vater, Mutter und Beruf wie bei den Geschwistern 1878–1892 (zuletzt (HOR_KB007-054-10))
 2 CONC ; Pate Wilhelm Stalherm stammt wohl aus der Familie seiner Mutter Elisabeth Stallherm. Ein anderes Paar dieses Namens ist nicht verzeichnet (von Jörg bestätigt 12/2026).
+1 NOTE Identifizierung: August Sindern, Sohn von Heinrich Sindern und Josephine Kettler in Horneburg, heiratete am 19.5.1920 Anna Bilke (HOR_KB009_1-022-03). Er ist identisch mit dem am 23.8.1895 geborenen u
+2 CONC nd am 29.8.1895 getauften Augustin Sinder, Sohn von Heinrich Sinder und Josephina Ketteler (HOR_KB007-060-10). Das bei der Trauung angegebene Alter (24 J. 9 M. 5 T.) weicht nur um 9 Tage ab.
+1 NOTE Identifizierung: Die Zuordnung zu diesen Eltern ist nicht ausdrücklich belegt, weil die Sterbeeinträge keine Eltern nennen. Der 10 Monate alte Heinrich Sinder starb am 11. bzw. 12.12.1921 in Horneburg
+2 CONC  (HOR_KB009_2-062-10) (STA_S_1921-116). Anzeigender war der Tischler August Sinder (Horneburg, Schulstraße 9, anerkannt auf Grund des Familienbuchs), und die rechnerische Geburt um Februar 1921 passt 
+2 CONC zur Trauung von August Sindern und Anna Bilke am 19.5.1920 (HOR_KB009_1-022-03). (von Jörg bestätigt 12/2026)
 1 FAMC @F01613@
+1 FAMS @F02057@
 0 @I06420@ INDI
 1 NAME (ohne Vornamen) /Esser/
 1 SEX F
@@ -71899,7 +71958,7 @@
 1 DEAT
 2 DATE 4 NOV 1916
 2 AGE 20 Jahre
-2 SOUR @S36@
+2 SOUR @S37@
 3 PAGE STA_S_2196, Bild 51, Nr. 47: am vierten November 1916 Nachmittags um neun ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02196%2Fmets.xml&tx_dlf[page]=51 (ID STA_S_1917-047)
 1 NOTE Sterbeeintrag Standesamt: Musketier der 3. Kompagnie Inf.-Rgt. 57, Heizer; Esch-Alzette in Luxemburg; † in den Kämpfen bei Douaumont vor Verdun in Frankreich, infolge Verwundung (Granatschuss)
@@ -72359,7 +72418,7 @@
 1 DEAT
 2 DATE 17 MAR 1917
 2 AGE 20 Jahre
-2 SOUR @S36@
+2 SOUR @S37@
 3 PAGE STA_S_2196, Bild 41, Nr. 37: am siebzehnten März 1917 Vormittags um vier Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02196%2Fmets.xml&tx_dlf[page]=41 (ID STA_S_1917-037)
 1 NOTE Sterbeeintrag Standesamt: ohne Beruf; Horneburg, Hauptstraße 13; † Horneburg, in seiner (des Anzeigenden) Wohnung
@@ -72888,7 +72947,7 @@
 1 DEAT
 2 DATE 15 OCT 1903
 2 AGE 27 Jahre
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 166, Nr. 163: am fünfzehnten October 1903 Vormittags um fünf Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=166 (ID STA_S_1903-163)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg Nr. 26; † Horneburg, in der Wohnung des Anzeigenden
@@ -75155,7 +75214,7 @@
 1 DEAT
 2 DATE 12 SEP 1907
 2 AGE 31 Jahre
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 112, Nr. 108: am zwölften September 1907 Vormittags um vier ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=112 (ID STA_S_1907-108)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg Nr. 41; † Horneburg, in des Anzeigenden Wohnung
@@ -75355,17 +75414,6 @@
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der Eheleute Bergmann Philipp Saarmann und Maria geb. Lipperheide, wohnhaft zu Horneburg Nr. 34; Ehe: ledig
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Saarmann-31
 1 FAMC @F01702@
-0 @I06715@ INDI
-1 NAME Adolf /Linder/
-1 SEX M
-1 DEAT
-2 DATE 23 SEP 1901
-2 AGE 31 Jahre
-2 SOUR @S25@
-3 PAGE STA_S_2180, Bild 90, Nr. 87: am dreiundzwanzigsten September 1901 Vormittags um sieben Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02180%2Fmets.xml&tx_dlf[page]=90 (ID STA_S_1901-087)
-1 NOTE Sterbeeintrag Standesamt: Wirt; Horneburg Nr. 44; † Horneburg, in des Anzeigenden Gegenwart
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der zu Horneburg verstorbenen Eheleute Wirt Wilhelm Linder? und Antonetta geb. Bönte?; Ehe: ledig
 0 @I06716@ INDI
 1 NAME Wilhelm Maria /Gößling/
 1 SEX M
@@ -75436,6 +75484,31 @@
 0 @I06723@ INDI
 1 NAME Elisabeth /Sinder/
 1 SEX F
+1 DEAT
+2 DATE 10 JAN 1905
+2 CAUS Schwindsucht
+2 AGE 22 J.
+2 SOUR @S26@
+3 PAGE KB009_2, Bild 5, S. 27: 1905 Nr. 1; 10. zehnten Januar 10½ Uhr vormittags; begr. 13. Januar (No 8)
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=5 (ID HOR_KB009_2-005-05)
+1 BURI
+2 DATE 13 JAN 1905
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S26@
+3 PAGE KB009_2, Bild 5, S. 27: 1905 Nr. 1; 10. zehnten Januar 10½ Uhr vormittags; begr. 13. Januar (No 8)
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=5 (ID HOR_KB009_2-005-05)
+1 NOTE Sterbeeintrag: Ehefrau; Horneburg; geb. Sindern
+1 DEAT
+2 DATE 10 JAN 1905
+2 AGE 22 Jahre
+2 SOUR @S56@
+3 PAGE STA_S_2184, Bild 14, Nr. 11: am zehnten Januar 1905 Vormittags um zehn einhalb Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02184%2Fmets.xml&tx_dlf[page]=14 (ID STA_S_1905-011)
+1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg Nr. 43; † Horneburg, in der Wohnung des Anzeigenden
+1 NOTE Standesamt: geb. zu Oberwiese; Eltern: Tochter der Eheleute Kötter Adolf Sindern und Elisabeth geb. Lehnke?, wohnhaft zu Oberwiese; Ehe: verheiratet mit dem Anzeigenden, Weber Hermann Koch
+1 NOTE Identifizierung: Elisabeth Koch geb. Sindern starb am 10.1.1905 im Alter von 22 Jahren in Horneburg Nr. 43 (HOR_KB009_2-005-05). Das Standesamt nennt sie als Ehefrau des Webers Hermann Koch, geboren z
+2 CONC u Oberwiese, Tochter des Kötters Adolf Sindern (STA_S_1905-011). Sie ist identisch mit Elisabeth Sinder (Tochter des Kötters Adolf Sinder in Oberwiese), die am 29.10.1901 Hermann Koch heiratete (HOR_K
+2 CONC B008_1-018-01).
 1 FAMS @F01786@
 0 @I06724@ INDI
 1 NAME Theodor /Plumpe/
@@ -75639,9 +75712,6 @@
 3 PAGE KB008_2, Bild 57, S. 55: 1901 Nr.14: Tod 30. Nov. vormittags 1 Uhr; Begr. 3. Dez.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=57 (ID HOR_KB008_2-057-01)
 1 NOTE Sterbeeintrag: Kind
-0 @I06743@ INDI
-1 NAME Wilhelm /Linder/
-1 SEX M
 1 DEAT
 2 DATE 30 NOV 1901
 2 AGE 9 1/2 Monate
@@ -75650,6 +75720,11 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02180%2Fmets.xml&tx_dlf[page]=112 (ID STA_S_1901-109)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 44; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Münster; Eltern: Sohn des Bautechnikers Wilhelm Linder? und Clementine geb. Müller, zu Horneburg Nr. 44; Ehe: -
+1 NOTE Identifizierung: Wilhelm Sinder starb am 30.11.1901 im Alter von 9 Monaten und 15 Tagen in Horneburg Nr. 44 (HOR_KB008_2-057-01). Das Standesamt führt denselben Sterbefall als Wilhelm Linder? (Kurrent
+2 CONC -S als L gelesen), Sohn des Bautechnikers Wilhelm Sinder und der Clementine geb. Müller (STA_S_1901-109).
+1 NOTE Identifizierung: Wilhelm Sinder starb am 30.11.1901 im Alter von 9 1/2 Monaten in Horneburg Nr. 44 (HOR_KB008_2-057-01). Das Standesamt nennt als Eltern den Bautechniker Wilhelm Sinder (gelesen Linder
+2 CONC ?) und Clementine geb. Müller (STA_S_1901-109), dieselbe Familie wie bei der Taufe der Tochter Clementina Maria 1902 (HOR_KB007-075-02).
+1 FAMC @F01797@
 0 @I06744@ INDI
 1 NAME Anton /Schulte/
 1 SEX M
@@ -75949,7 +76024,7 @@
 1 DEAT
 2 DATE 29 AUG 1903
 2 AGE 1 Jahr 5 Monate
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 132, Nr. 129: am neun und zwanzigsten August 1903 Nachmittags um sieben ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=132 (ID STA_S_1903-129)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 56; † Horneburg, in der Wohnung des Anzeigenden
@@ -76460,7 +76535,7 @@
 1 DEAT
 2 DATE 7 JUL 1903
 2 AGE 9 Monate
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 102, Nr. 99: am siebenten Juli 1903 Nachmittags um zwei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=102 (ID STA_S_1903-099)
 1 NOTE Sterbeeintrag Standesamt: Kind; Dorf Horneburg Nr. 9; † Horneburg, in der Wohnung des Anzeigenden
@@ -76622,7 +76697,7 @@
 1 DEAT
 2 DATE 12 FEB 1903
 2 AGE 27 Jahre
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 26, Nr. 23: am zwölften Februar 1903 Vormittags um acht ein Viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=26 (ID STA_S_1903-023)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Datteln; † Henrichenburg Nr. 17
@@ -76672,7 +76747,7 @@
 1 DEAT
 2 DATE 28 FEB 1903
 2 AGE 31 Jahre 11 Monate
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 39, Nr. 36: am acht und zwanzigsten Februar 1903 Vormittags um ein Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=39 (ID STA_S_1903-036)
 1 NOTE Sterbeeintrag Standesamt: Invalidenrentnerin; Horneburg Nr. 34; † Horneburg, in der Wohnung des Anzeigenden
@@ -76865,7 +76940,7 @@
 1 DEAT
 2 DATE 7 JUN 1903
 2 AGE 6 Wochen
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 80, Nr. 77: am siebenten Juni 1903 Vormittags um zehn Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=80 (ID STA_S_1903-077)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 40; † Horneburg
@@ -76890,7 +76965,7 @@
 1 DEAT
 2 DATE 29 APR 1903
 2 AGE 1 Stunde
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 60, Nr. 57: am neun und zwanzigsten April 1903 Nachmittags um sieben Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=60 (ID STA_S_1903-057)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 15; † Horneburg, in der Wohnung des Anzeigenden
@@ -76967,7 +77042,7 @@
 1 DEAT
 2 DATE 21 JUN 1903
 2 AGE 5 Wochen
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 91, Nr. 88: am ein und zwanzigsten Juni 1903 Vormittags um drei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=91 (ID STA_S_1903-088)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 41; † Horneburg, in der Wohnung des Anzeigenden
@@ -77076,7 +77151,7 @@
 1 DEAT
 2 DATE 21 AUG 1903
 2 AGE 7 Wochen
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 123, Nr. 120: am ein und zwanzigsten August 1903 Vormittags um drei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=123 (ID STA_S_1903-120)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 37; † Horneburg, in der Wohnung des Anzeigenden
@@ -77132,7 +77207,7 @@
 1 DEAT
 2 DATE 29 SEP 1903
 2 AGE 2 Monate
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 156, Nr. 153: am neun und zwanzigsten September 1903 Vormittags um zehn Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=156 (ID STA_S_1903-153)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 17; † Horneburg, in der Wohnung des Anzeigenden
@@ -77256,7 +77331,7 @@
 1 DEAT
 2 DATE 30 AUG 1903
 2 AGE 3 Jahre 7 Monate
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 133, Nr. 130: am dreißigsten August 1903 Nachmittags um vier Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=133 (ID STA_S_1903-130)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 35; † Horneburg, in der Wohnung des Anzeigenden
@@ -77325,7 +77400,7 @@
 1 DEAT
 2 DATE 19 OCT 1903
 2 AGE 1 Monat
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 167, Nr. 164: am neunzehnten October 1903 Nachmittags um sechs ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=167 (ID STA_S_1903-164)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 26; † Horneburg, in der Wohnung des Anzeigenden
@@ -77502,7 +77577,8 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=80 (ID HOR_KB007-080-02)
 1 FAMC @F01804@
 0 @I06908@ INDI
-1 NAME  /Sinder/
+1 NAME (ohne Vornamen) /Sinder/
+1 SEX F
 1 DEAT
 2 DATE 13 NOV 1903
 2 AGE 1/3 Tag (8 Stunden)
@@ -77516,17 +77592,19 @@
 3 PAGE KB008_2, Bild 61, S. 59: 1903 Nr.25: Tod 13. Nov. 3 Uhr vormittags; Begr. 16. Nov.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=61 (ID HOR_KB008_2-061-06)
 1 NOTE Sterbeeintrag: Kind
-0 @I06909@ INDI
-1 NAME (ohne Vornamen) /Linder/
-1 SEX F
 1 DEAT
 2 DATE 13 NOV 1903
 2 AGE 8 Stunden
-2 SOUR @S40@
+2 SOUR @S41@
 3 PAGE STA_S_2182, Bild 175, Nr. 172: am dreizehnten November 1903 Vormittags um drei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=175 (ID STA_S_1903-172)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg; † Horneburg Nr. 44, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Anzeigenden (Wirt Wilhelm Linder?) und seiner Ehefrau Clementine geb. Müller; Ehe: -
+1 NOTE Identifizierung: Am 13.11.1903 starb im Alter von 8 Stunden ein unbenanntes Mädchen des Wirts Wilhelm Sinder in Horneburg Nr. 44 (HOR_KB008_2-061-06). Das Standesamt führt denselben Sterbefall unter L
+2 CONC inder? (Kurrent-S als L gelesen) mit den Eltern Wirt Wilhelm Sinder und Clementine geb. Müller (STA_S_1903-172).
+1 NOTE Identifizierung: Das am 13.11.1903 im Alter von 8 Stunden verstorbene Mädchen (HOR_KB008_2-061-06) war laut Standesamt eine Tochter des Wirts Wilhelm Sinder (gelesen Linder?) und der Clementine geb. M
+2 CONC üller in Horneburg Nr. 44 (STA_S_1903-172), dieselbe Familie wie bei der Taufe 1902 (HOR_KB007-075-02).
+1 FAMC @F01797@
 0 @I06910@ INDI
 1 NAME Franz /Robert/
 1 SEX M
@@ -78565,7 +78643,7 @@
 1 DEAT
 2 DATE 11 NOV 1907
 2 AGE 3 Jahre
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 149, Nr. 145: am elften November 1907 Vormittags um elf drei viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=149 (ID STA_S_1907-145)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 26; † Horneburg, in des Anzeigenden Wohnung
@@ -78968,7 +79046,7 @@
 1 DEAT
 2 DATE 1 DEC 1915
 2 AGE 11 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 281, Nr. 277: am ersten Dezember 1915 Vormittags um zwei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=281 (ID STA_S_1915-277)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Im Ort 6; † Horneburg, in seiner (des Anzeigenden) Wohnung
@@ -79086,31 +79164,6 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02183%2Fmets.xml&tx_dlf[page]=175 (ID STA_S_1904-172)
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg Nr. 14; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: ; Eltern: Kind des Schreiners Heinrich Gremm und dessen Ehefrau Alwine? geb. Claus, beide kath., Horneburg Nr. 14; Ehe: -
-0 @I07074@ INDI
-1 NAME Elisabeth /Sindern/
-1 SEX F
-1 DEAT
-2 DATE 10 JAN 1905
-2 CAUS Schwindsucht
-2 AGE 22 J.
-2 SOUR @S26@
-3 PAGE KB009_2, Bild 5, S. 27: 1905 Nr. 1; 10. zehnten Januar 10½ Uhr vormittags; begr. 13. Januar (No 8)
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=5 (ID HOR_KB009_2-005-05)
-1 BURI
-2 DATE 13 JAN 1905
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S26@
-3 PAGE KB009_2, Bild 5, S. 27: 1905 Nr. 1; 10. zehnten Januar 10½ Uhr vormittags; begr. 13. Januar (No 8)
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=5 (ID HOR_KB009_2-005-05)
-1 NOTE Sterbeeintrag: Ehefrau; Horneburg; geb. Sindern
-1 DEAT
-2 DATE 10 JAN 1905
-2 AGE 22 Jahre
-2 SOUR @S56@
-3 PAGE STA_S_2184, Bild 14, Nr. 11: am zehnten Januar 1905 Vormittags um zehn einhalb Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02184%2Fmets.xml&tx_dlf[page]=14 (ID STA_S_1905-011)
-1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg Nr. 43; † Horneburg, in der Wohnung des Anzeigenden
-1 NOTE Standesamt: geb. zu Oberwiese; Eltern: Tochter der Eheleute Kötter Adolf Sindern und Elisabeth geb. Lehnke?, wohnhaft zu Oberwiese; Ehe: verheiratet mit dem Anzeigenden, Weber Hermann Koch
 0 @I07075@ INDI
 1 NAME Peter /Schwarz/
 1 SEX M
@@ -80219,7 +80272,7 @@
 1 DEAT
 2 DATE 21 APR 1907
 2 AGE totgeboren
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 48, Nr. 44: am ein und zwanzigsten April 1907 Nachmittags um elf Uhr (Totgeburt)
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=48 (ID STA_S_1907-044)
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg; † Horneburg, in der Wohnung des Ehemannes
@@ -80342,7 +80395,7 @@
 1 DEAT
 2 DATE 19 JUN 1907
 2 AGE 60 Jahre
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 73, Nr. 69: am neunzehnten Juni 1907 Nachmittags um vier Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=73 (ID STA_S_1907-069)
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg Nr. 67; † Horneburg, in des Anzeigenden Wohnung
@@ -80478,7 +80531,7 @@
 1 DEAT
 2 DATE 3 SEP 1907
 2 AGE 10 Monate
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 109, Nr. 105: am dritten September 1907 Nachmittags um sechs ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=109 (ID STA_S_1907-105)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 17; † Horneburg, in des Anzeigenden Wohnung
@@ -80539,7 +80592,7 @@
 1 DEAT
 2 DATE 9 SEP 1907
 2 AGE 3 Monate
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 111, Nr. 107: am neunten September 1907 Vormittags um sieben Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=111 (ID STA_S_1907-107)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 17; † Horneburg, in des Anzeigenden Wohnung
@@ -80575,7 +80628,7 @@
 1 DEAT
 2 DATE 21 SEP 1907
 2 AGE 10 Monate
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 119, Nr. 115: am ein und zwanzigsten September 1907 Nachmittags um elf ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=119 (ID STA_S_1907-115)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 34; † Horneburg, in des Anzeigenden Wohnung
@@ -80711,7 +80764,7 @@
 1 DEAT
 2 DATE 13 DEC 1907
 2 AGE 4 Monate
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 162, Nr. 158: am dreizehnten Dezember 1907 Vormittags um zehn Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=162 (ID STA_S_1907-158)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 41; † Horneburg, in des Anzeigenden Wohnung
@@ -80770,11 +80823,14 @@
 1 DEAT
 2 DATE 26 DEC 1907
 2 AGE 1 Monat
-2 SOUR @S35@
+2 SOUR @S36@
 3 PAGE STA_S_2186, Bild 173, Nr. 169: am sechs und zwanzigsten Dezember 1907 Vormittags um sechs ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=173 (ID STA_S_1907-169)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 34; † Horneburg Nr. 34
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bäckers Wilhelm Sinder? und dessen Ehefrau Antonie Martha geb. Leupold?, wohnhaft in Horneburg Nr. 34; Ehe: ledig (Kind)
+1 NOTE Identifizierung: Hermann Adolf Sinder starb am 26.12.1907 im Alter von 1 Monat in Horneburg Nr. 34 (HOR_KB009_2-013-10). Das Standesamt nennt als Eltern den Bäcker Wilhelm Sinder? und Antonie Martha g
+2 CONC eb. Leupold? (STA_S_1907-169), identisch mit dem am 8.6.1905 getrauten Paar Wilhelm Sindern und Martha Leopold (HOR_KB009_1-005-04).
+1 FAMC @F01885@
 0 @I07251@ INDI
 1 NAME Ignatius /Pawlak/
 1 SEX M
@@ -80881,7 +80937,7 @@
 1 DEAT
 2 DATE 23 JAN 1908
 2 AGE 79 Jahre
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 14, Nr. 10: am drei und zwanzigsten Januar 1908 Nachmittags um zwei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=14 (ID STA_S_1908-010)
 1 NOTE Sterbeeintrag Standesamt: Kaufmann; Horneburg Nr. 49; † Horneburg, in der Wohnung des Anzeigenden
@@ -80908,7 +80964,7 @@
 1 SEX F
 1 DEAT
 2 DATE 31 JAN 1908
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 15, Nr. 11: am ein und dreissigsten Januar 1908 Nachmittags um neun Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=15 (ID STA_S_1908-011)
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg Nr. 51; † Horneburg, in seiner (des Anzeigenden) Wohnung
@@ -81155,7 +81211,7 @@
 1 DEAT
 2 DATE 24 APR 1908
 2 AGE 4 Monate
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 65, Nr. 61: am vier und zwanzigsten April 1908 Vormittags um sechs Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=65 (ID STA_S_1908-061)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 13½; † Horneburg, in der Wohnung des Anzeigenden
@@ -81239,7 +81295,7 @@
 1 DEAT
 2 DATE 16 MAY 1908
 2 AGE 6 Tage
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 77, Nr. 73: am sechszehnten Mai 1908 Vormittags um halb zehn Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=77 (ID STA_S_1908-073)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 63; † Horneburg, in der Wohnung des Anzeigenden
@@ -81277,7 +81333,7 @@
 1 DEAT
 2 DATE 19 MAY 1908
 2 AGE 10 Monate
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 80, Nr. 76: am neunzehnten Mai 1908 Nachmittags um acht Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=80 (ID STA_S_1908-076)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 22; † Horneburg, in der Wohnung des Anzeigenden
@@ -81331,7 +81387,7 @@
 1 DEAT
 2 DATE 27 MAY 1908
 2 AGE 16 Tage
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 83, Nr. 79: am sieben und zwanzigsten Mai 1908 Vormittags um ein Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=83 (ID STA_S_1908-079)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 63; † Horneburg, in der Wohnung des Anzeigenden
@@ -81430,7 +81486,7 @@
 1 DEAT
 2 DATE 18 JUL 1908
 2 AGE 85 Jahre
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 109, Nr. 105: am achtzehnten Juli 1908 Nachmittags um ein Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=109 (ID STA_S_1908-105)
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg Nr. 53; † Horneburg, in der Wohnung des Anzeigenden
@@ -81471,7 +81527,7 @@
 1 DEAT
 2 DATE 24 JUL 1908
 2 AGE 6 Monate
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 115, Nr. 111: am vier und zwanzigsten Juli 1908 Vormittags um vier Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=115 (ID STA_S_1908-111)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 61; † Horneburg, in der Wohnung des Anzeigenden
@@ -81560,7 +81616,7 @@
 1 DEAT
 2 DATE 12 AUG 1908
 2 AGE 18 Jahre
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 129, Nr. 125: am zwölften August 1908 Nachmittags um elf Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=129 (ID STA_S_1908-125)
 1 NOTE Sterbeeintrag Standesamt: ohne Beruf; Horneburg; † Horneburg Nr. 32, in der Wohnung des Anzeigenden
@@ -81699,7 +81755,7 @@
 1 DEAT
 2 DATE 6 SEP 1908
 2 AGE 58 Jahre
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 141, Nr. 137: am sechsten September 1908 Vormittags um zehn ein viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=141 (ID STA_S_1908-137)
 1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg Nr. 30; † Horneburg Nr. 30, in des Anzeigenden Wohnung
@@ -81724,7 +81780,7 @@
 1 DEAT
 2 DATE 22 SEP 1908
 2 AGE 17 Jahre
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 148, Nr. 144: am zwei und zwanzigsten September 1908 Vormittags um halb zehn Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=148 (ID STA_S_1908-144)
 1 NOTE Sterbeeintrag Standesamt: Schreinerlehrling; Horneburg (Nr. 41); † Horneburg, in des Anzeigenden Wohnung
@@ -81875,7 +81931,7 @@
 1 DEAT
 2 DATE 22 DEC 1908
 2 AGE 7 Monate
-2 SOUR @S38@
+2 SOUR @S39@
 3 PAGE STA_S_2187, Bild 200, Nr. 196: am zwei und zwanzigsten Dezember 1908 Vormittags um fünf Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02187%2Fmets.xml&tx_dlf[page]=200 (ID STA_S_1908-196)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 35; † Horneburg, in des Anzeigenden Wohnung
@@ -84355,6 +84411,9 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02190%2Fmets.xml&tx_dlf[page]=160 (ID STA_S_1911-156)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Vinnumerstraße? 34; † Horneburg, in seiner Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Bergmanns Wilhelm Sindern und der Auguste Friederike geb. Rohde?; Ehe: ledig
+1 NOTE Identifizierung: Franziska Wilhelmine Sindern starb am 14.10.1911 im Alter von 3 Monaten in Horneburg (HOR_KB009_2-031-02). Das Standesamt nennt als Eltern den Bergmann Wilhelm Sindern und Auguste Fri
+2 CONC ederike geb. Rohde? (STA_S_1911-156), identisch mit dem am 19.5.1908 getrauten Paar Wilhelm Sinder und Friederike Rothe (HOR_KB009_1-010-07).
+1 FAMC @F01945@
 0 @I07525@ INDI
 1 NAME Johannes /Dzienny/
 1 SEX M
@@ -86938,7 +86997,7 @@
 1 DEAT
 2 DATE 12 APR 1915
 2 AGE tot geboren
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 78, Nr. 74: am zwölften April 1915 Nachmittags um sechs Uhr (tot geboren)
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=78 (ID STA_S_1915-074)
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg; † Horneburg, in seiner (des Anzeigenden) Wohnung
@@ -87005,7 +87064,7 @@
 1 DEAT
 2 DATE 23 MAY 1915
 2 AGE 15 Wochen
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 113, Nr. 109: am dreiundzwanzigsten Mai 1915 Nachmittags um zwei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=113 (ID STA_S_1915-109)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Im Ort 6; † Horneburg, Im Ort 6
@@ -87067,7 +87126,7 @@
 1 DEAT
 2 DATE 7 JUN 1915
 2 AGE 2 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 121, Nr. 117: am siebenten Juni 1915 Vormittags um zehn ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=121 (ID STA_S_1915-117)
 1 NOTE Sterbeeintrag Standesamt: Kind; Erkenschwick, Landgemeinde Recklinghausen; † Horneburg, Hauptstraße 42
@@ -87164,7 +87223,7 @@
 1 DEAT
 2 DATE 8 JUL 1915
 2 AGE 1 Jahr
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 143, Nr. 139: am achten Juli 1915 Nachmittags um fünf drei viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=143 (ID STA_S_1915-139)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Kreuzstraße 36; † Horneburg, in seiner (des Anzeigenden) Wohnung
@@ -87204,7 +87263,7 @@
 1 DEAT
 2 DATE 15 JUL 1915
 2 AGE 5 Monate
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 154, Nr. 150: am fünfzehnten Juli 1915 Vormittags um elf Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=154 (ID STA_S_1915-150)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Im Ort 6; † Horneburg, Im Ort 6
@@ -87227,7 +87286,7 @@
 1 DEAT
 2 DATE 21 JUL 1915
 2 AGE 25 Jahre
-2 SOUR @S36@
+2 SOUR @S37@
 3 PAGE STA_S_2196, Bild 78, Nr. 72: am einundzwanzigsten Juli 1915 (Todesstunde nicht näher mitgeteilt)
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02196%2Fmets.xml&tx_dlf[page]=78 (ID STA_S_1917-072)
 1 NOTE Sterbeeintrag Standesamt: Reservist der 13. Kompagnie Inf.-Rgt. 98, Bergmann; Horneburg, Kreuzstraße 19; † bei den Kämpfen in den Argonnen in Frankreich, an der erhaltenen Verwundung (Granatschuss)
@@ -87252,7 +87311,7 @@
 1 DEAT
 2 DATE 25 JUL 1915
 2 AGE 3 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 161, Nr. 157: am fünfundzwanzigsten Juli 1915 Vormittags um ein Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=161 (ID STA_S_1915-157)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 29; † Horneburg, Hauptstraße 29 (in letztgenannter Wohnung)
@@ -87276,7 +87335,7 @@
 1 DEAT
 2 DATE 12 AUG 1915
 2 AGE 95 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 181, Nr. 177: am zwölften August 1915 Vormittags um vier drei viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=181 (ID STA_S_1915-177)
 1 NOTE Sterbeeintrag Standesamt: Tagelöhner; Horneburg, Kreuzstraße 2; † Horneburg, in seiner Wohnung
@@ -87316,7 +87375,7 @@
 1 DEAT
 2 DATE 3 SEP 1915
 2 AGE 67 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 201, Nr. 197: am dritten September 1915 Vormittags um neun Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=201 (ID STA_S_1915-197)
 1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Hauptstraße 13; † Horneburg, in seiner Wohnung
@@ -87340,7 +87399,7 @@
 1 DEAT
 2 DATE 29 SEP 1915
 2 AGE 2 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 219, Nr. 215: am neunundzwanzigsten September 1915 Vormittags um drei ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=219 (ID STA_S_1915-215)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 26; † Horneburg, in seiner (des Anzeigenden) Wohnung
@@ -87428,7 +87487,7 @@
 1 DEAT
 2 DATE 29 OCT 1915
 2 AGE 3 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 253, Nr. 249: am neunundzwanzigsten Oktober 1915 Nachmittags um zwölf ein viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=253 (ID STA_S_1915-249)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Im Ort 6; † Horneburg, in seiner (des Anzeigenden) Wohnung
@@ -87452,7 +87511,7 @@
 1 DEAT
 2 DATE 1 NOV 1915
 2 AGE 1 Jahr
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 254, Nr. 250: am ersten November 1915 Nachmittags um acht Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=254 (ID STA_S_1915-250)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 21; † Horneburg, in seiner (des Anzeigenden) Wohnung
@@ -87476,11 +87535,14 @@
 1 DEAT
 2 DATE 4 NOV 1915
 2 AGE 7 Monate
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 258, Nr. 254: am vierten November 1915 Vormittags um drei ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=258 (ID STA_S_1915-254)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Kreuzstraße 34; † Horneburg, Kreuzstraße 34
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des † Bergmanns Wilhelm Sindern, zuletzt wohnhaft in Horneburg, und seiner Ehefrau Auguste Friederike geb. Rothe, wohnhaft in Horneburg; Ehe: ledig
+1 NOTE Identifizierung: Heinrich Wilhelm (standesamtlich Wilhelm Heinrich) Sindern starb am 4.11.1915 im Alter von 7 Monaten in Horneburg (HOR_KB009_2-049-08). Das Standesamt nennt als Eltern den am 28.2.191
+2 CONC 5 gefallenen Bergmann Wilhelm Sindern und Auguste Friederike geb. Rothe (STA_S_1915-254), getraut am 19.5.1908 (HOR_KB009_1-010-07).
+1 FAMC @F01945@
 0 @I07747@ INDI
 1 NAME Stanislaus /Grobelny/
 1 SEX M
@@ -87500,7 +87562,7 @@
 1 DEAT
 2 DATE 24 NOV 1915
 2 AGE 5 Monate
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 278, Nr. 274: am vierundzwanzigsten November 1915 Vormittags um elf ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=278 (ID STA_S_1915-274)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Kreuzstraße 17; † Horneburg, in ihrer (der Anzeigenden) Wohnung
@@ -87525,7 +87587,7 @@
 1 DEAT
 2 DATE 30 NOV 1915
 2 AGE 2 Jahre
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 282, Nr. 278: am dreißigsten November 1915 Nachmittags um vier ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=282 (ID STA_S_1915-278)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Am breiten Teich 57; † Horneburg, Am breiten Teich 57
@@ -87562,17 +87624,19 @@
 3 PAGE KB009_2, Bild 50, S. 70: 1915 Nr. 47; 11. Dezember 7½ Uhr nachmittags; begr. 15. Dezember Reihe XVI No 295
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=50 (ID HOR_KB009_2-050-03)
 1 NOTE Sterbeeintrag: Kind des Wirts Sinder in Horneburg
-0 @I07751@ INDI
-1 NAME Klemens /Sinder/
-1 SEX M
 1 DEAT
 2 DATE 11 DEC 1915
 2 AGE 1 Tag
-2 SOUR @S34@
+2 SOUR @S35@
 3 PAGE STA_S_2194, Bild 290, Nr. 286: am elften Dezember 1915 Nachmittags um sieben ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=290 (ID STA_S_1915-286)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 33; † Horneburg, in seiner (des Anzeigenden) Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Wirts Wilhelm Sinder und seiner Ehefrau Klementina geb. Müller; Ehe: ledig
+1 NOTE Identifizierung: Klemens Sinder starb am 11.12.1915 nachmittags um 7 1/2 Uhr im Alter von 1 Tag als Sohn des Wirts Wilhelm Sinder und der Klementina geb. Müller in Horneburg, Hauptstraße 33 (STA_S_191
+2 CONC 5-286). Das Kirchenbuch verzeichnet denselben Sterbefall zur selben Uhrzeit mit unsicher gelesenem Vornamen Hermann (HOR_KB009_2-050-03).
+1 NOTE Identifizierung: Klemens Sinder starb am 11.12.1915 im Alter von 1 Tag (HOR_KB009_2-050-03). Das Standesamt nennt als Eltern den Wirt Wilhelm Sinder und Klementina geb. Müller in Horneburg (STA_S_1915
+2 CONC -286), dieselbe Familie wie bei der Taufe 1902 (HOR_KB007-075-02).
+1 FAMC @F01797@
 0 @I07752@ INDI
 1 NAME Barbara /Urmetz/
 1 SEX F
@@ -87608,7 +87672,7 @@
 1 DEAT
 2 DATE 11 JAN 1916
 2 AGE 1 Jahr
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 17, Nr. 13: am elften Januar 1916 Nachmittags um elf drei viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=17 (ID STA_S_1916-013)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Kreuzstraße 16; † Horneburg, Kreuzstraße 16
@@ -87645,7 +87709,7 @@
 1 DEAT
 2 DATE 25 JAN 1916
 2 AGE 10 Monate
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 22, Nr. 18: am fünfundzwanzigsten Januar 1916 Vormittags um elf Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=22 (ID STA_S_1916-018)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Kreuzstraße 19; † Horneburg, in seiner Wohnung
@@ -87656,7 +87720,7 @@
 1 DEAT
 2 DATE 1 FEB 1916
 2 AGE 2 Jahre
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 26, Nr. 22: am ersten Februar 1916 Vormittags um elf Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=26 (ID STA_S_1916-022)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Kreuzstraße 16; † Horneburg, in seiner Wohnung
@@ -87680,7 +87744,7 @@
 1 DEAT
 2 DATE 10 FEB 1916
 2 AGE 1 Jahr
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 32, Nr. 28: am zehnten Februar 1916 Nachmittags um neun Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=32 (ID STA_S_1916-028)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Kreuzstraße 36; † Horneburg, Kreuzstraße 36
@@ -87704,7 +87768,7 @@
 1 DEAT
 2 DATE 15 FEB 1916
 2 AGE 10 Monate
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 36, Nr. 32: am fünfzehnten Februar 1916 Vormittags um sieben Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=36 (ID STA_S_1916-032)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 32; † Horneburg, Hauptstraße 32
@@ -87793,7 +87857,7 @@
 1 DEAT
 2 DATE 21 MAR 1916
 2 AGE 26 Jahre
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 54, Nr. 50: am einundzwanzigsten März 1916 Vormittags um sechs Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=54 (ID STA_S_1916-050)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg, Kreuzstraße 50; † Horneburg, in seiner Wohnung
@@ -87804,7 +87868,7 @@
 1 DEAT
 2 DATE 11 APR 1916
 2 AGE 28 Jahre
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 64, Nr. 60: am elften April 1916 Vormittags um fünf drei viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=64 (ID STA_S_1916-060)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg, Schulstraße 1; † Horneburg, in seiner Wohnung
@@ -87848,7 +87912,7 @@
 1 DEAT
 2 DATE 19 MAY 1916
 2 AGE 1 Jahr
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 86, Nr. 82: am neunzehnten Mai 1916 Vormittags um drei ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=86 (ID STA_S_1916-082)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 13; † Horneburg, in seiner Wohnung
@@ -87984,7 +88048,7 @@
 1 DEAT
 2 DATE 7 OCT 1916
 2 AGE 10 Monate
-2 SOUR @S42@
+2 SOUR @S34@
 3 PAGE STA_S_2195, Bild 172, Nr. 168: am siebenten Oktober 1916 Vormittags um vier Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=172 (ID STA_S_1916-168)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 42; † Horneburg, in seiner Wohnung
@@ -88015,30 +88079,6 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02198%2Fmets.xml&tx_dlf[page]=139 (ID STA_S_1919-133)
 1 NOTE Sterbeeintrag Standesamt: Musketier der 3. Kompagnie des Infanterie-Regiments 57 (Steiger?); Esch an der Alzette in Luxemburg; † in den Kämpfen vor Verdun infolge Verwundung
 1 NOTE Standesamt: geb. zu Horneburg, Kreis Recklinghausen; Eltern: Sohn der Eheleute Bergmann Karl Hüttner und Maria geb. van Neuen?, wohnhaft in Esch; Ehe: ledig
-0 @I07783@ INDI
-1 NAME Elisabeth Marie /Sindern/
-1 SEX F
-1 DEAT
-2 DATE 29 DEC 1916
-2 AGE 82 J.
-2 SOUR @S26@
-3 PAGE KB009_2, Bild 53, S. 73: 1917 Nr. 1; 29. Dezember (1916) 3¼ Uhr nachmittags; begr. 2. Januar 1917 Reihe XII No 150
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=53 (ID HOR_KB009_2-053-01)
-1 BURI
-2 DATE 2 JAN 1917
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S26@
-3 PAGE KB009_2, Bild 53, S. 73: 1917 Nr. 1; 29. Dezember (1916) 3¼ Uhr nachmittags; begr. 2. Januar 1917 Reihe XII No 150
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=53 (ID HOR_KB009_2-053-01)
-1 NOTE Sterbeeintrag: Witwe in Horneburg
-1 DEAT
-2 DATE 29 DEC 1916
-2 AGE 82 Jahre
-2 SOUR @S42@
-3 PAGE STA_S_2195, Bild 224, Nr. 220: am neunundzwanzigsten Dezember 1916 Nachmittags um drei ein viertel Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=224 (ID STA_S_1916-220)
-1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Hauptstraße 52; † Horneburg, Hauptstraße 52
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Namen der Eltern nicht bekannt; Ehe: Witwe (Name des Ehemanns nicht genannt)
 0 @I07784@ INDI
 1 NAME Maria Wilhelmine /Tönnes/
 1 SEX F
@@ -88074,7 +88114,7 @@
 1 DEAT
 2 DATE 12 JAN 1917
 2 AGE 63 Jahre
-2 SOUR @S36@
+2 SOUR @S37@
 3 PAGE STA_S_2196, Bild 11, Nr. 7: am zwölften Januar 1917 Vormittags um fünf ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02196%2Fmets.xml&tx_dlf[page]=11 (ID STA_S_1917-007)
 1 NOTE Sterbeeintrag Standesamt: Kötter und Ackerer; Horneburg, Hauptstraße 54; † Horneburg, in seiner Wohnung
@@ -88150,7 +88190,7 @@
 1 DEAT
 2 DATE 23 FEB 1917
 2 AGE 9 Jahre
-2 SOUR @S36@
+2 SOUR @S37@
 3 PAGE STA_S_2196, Bild 32, Nr. 28: am dreiundzwanzigsten Februar 1917 Vormittags um elf ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02196%2Fmets.xml&tx_dlf[page]=32 (ID STA_S_1917-028)
 1 NOTE Sterbeeintrag Standesamt: Kind, ledig; Horneburg, Hauptstraße 23; † Horneburg, in seiner (des Anzeigenden) Wohnung
@@ -88281,7 +88321,7 @@
 1 DEAT
 2 DATE 26 JUN 1917
 2 AGE 39 Jahre
-2 SOUR @S36@
+2 SOUR @S37@
 3 PAGE STA_S_2196, Bild 91, Nr. 85: am sechsundzwanzigsten Juni 1917 Nachmittags um acht Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02196%2Fmets.xml&tx_dlf[page]=91 (ID STA_S_1917-085)
 1 NOTE Sterbeeintrag Standesamt: Bergmann; Horneburg, Kreuzstraße 19; † Horneburg, in letztgenannter Wohnung (Kreuzstraße 19)
@@ -88305,7 +88345,7 @@
 1 DEAT
 2 DATE 14 JUL 1917
 2 AGE 83 Jahre
-2 SOUR @S36@
+2 SOUR @S37@
 3 PAGE STA_S_2196, Bild 99, Nr. 93: am vierzehnten Juli 1917 Nachmittags um zwei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02196%2Fmets.xml&tx_dlf[page]=99 (ID STA_S_1917-093)
 1 NOTE Sterbeeintrag Standesamt: Berginvalide; Horneburg, Hauptstraße 29 (Hausnr. bei „wohnhaft“ evtl. 20); † Horneburg, Hauptstraße 29
@@ -88390,7 +88430,7 @@
 1 DEAT
 2 DATE 20 NOV 1917
 2 AGE 73 Jahre
-2 SOUR @S36@
+2 SOUR @S37@
 3 PAGE STA_S_2196, Bild 176, Nr. 170: am zwanzigsten November 1917 Nachmittags um sieben ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02196%2Fmets.xml&tx_dlf[page]=176 (ID STA_S_1917-170)
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Hauptstraße 53; † Horneburg, in seiner (des Anzeigenden) Wohnung
@@ -89419,10 +89459,6 @@
 1 NAME Theresia /Schlinger/
 1 SEX F
 1 FAMS @F02056@
-0 @I07888@ INDI
-1 NAME August /Sindern/
-1 SEX M
-1 FAMS @F02057@
 0 @I07889@ INDI
 1 NAME Anna /Bilke/
 1 SEX F
@@ -90048,22 +90084,7 @@
 1 NAME Arnold /Fischbeck/
 1 SEX M
 1 FAMS @F02089@
-0 @I07968@ INDI
-1 NAME Sybilla /Sinder/
-1 SEX F
-1 FAMS @F02089@
 0 @I07969@ INDI
-1 NAME Heinrich /Linder/
-1 SEX M
-1 DEAT
-2 DATE 11 DEC 1921
-2 AGE 10 Monate
-2 SOUR @S53@
-3 PAGE STA_S_2200, Bild 122, Nr. 116: am elften Dezember 1921 Nachmittags um zehn ein viertel Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02200%2Fmets.xml&tx_dlf[page]=122 (ID STA_S_1921-116)
-1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Schulstraße 9; † Horneburg, in letztgenannter Wohnung (Schulstraße 9)
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Eltern nicht genannt; Ehe: -
-0 @I07970@ INDI
 1 NAME Heinrich /Sinder/
 1 SEX M
 1 DEAT
@@ -90079,6 +90100,20 @@
 3 PAGE KB009_2, Bild 62, S. 82: 1921 Nr. 14; 12. Dezember 10¼ Uhr nachmittags; begr. 15. Dezember (ohne Grabangabe)
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=62 (ID HOR_KB009_2-062-10)
 1 NOTE Sterbeeintrag: Kind in Horneburg (Rapen gestrichen)
+1 DEAT
+2 DATE 11 DEC 1921
+2 AGE 10 Monate
+2 SOUR @S53@
+3 PAGE STA_S_2200, Bild 122, Nr. 116: am elften Dezember 1921 Nachmittags um zehn ein viertel Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02200%2Fmets.xml&tx_dlf[page]=122 (ID STA_S_1921-116)
+1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Schulstraße 9; † Horneburg, in letztgenannter Wohnung (Schulstraße 9)
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Eltern nicht genannt; Ehe: -
+1 NOTE Identifizierung: Der 10 Monate alte Heinrich Sinder starb am 11. bzw. 12.12.1921 abends um 10 1/4 Uhr in Horneburg (HOR_KB009_2-062-10). Das Standesamt verzeichnet denselben Sterbefall am 11.12.1921 u
+2 CONC nter dem unsicher gelesenen Namen Heinrich Linder? (STA_S_1921-116).
+1 NOTE Identifizierung: Die Zuordnung zu diesen Eltern ist nicht ausdrücklich belegt, weil die Sterbeeinträge keine Eltern nennen. Der 10 Monate alte Heinrich Sinder starb am 11. bzw. 12.12.1921 in Horneburg
+2 CONC  (HOR_KB009_2-062-10) (STA_S_1921-116). Anzeigender war der Tischler August Sinder (Horneburg, Schulstraße 9, anerkannt auf Grund des Familienbuchs), und die rechnerische Geburt um Februar 1921 passt 
+2 CONC zur Trauung von August Sindern und Anna Bilke am 19.5.1920 (HOR_KB009_1-022-03). (von Jörg bestätigt 12/2026)
+1 FAMC @F02057@
 0 @I07971@ INDI
 1 NAME Helena /Szimczak/
 1 SEX F
@@ -90163,7 +90198,7 @@
 1 DEAT
 2 DATE 15 JAN 1922
 2 AGE 81 Jahre
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 22, Nr. 17: am fünfzehnten Januar 1922 vormittags um acht Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=22 (ID STA_S_1922-017)
 1 NOTE Sterbeeintrag Standesamt: Invalide; Horneburg, Hauptstraße 48; † Horneburg, Hauptstraße 48, in letztgenannter Wohnung
@@ -90185,7 +90220,7 @@
 1 SEX M
 1 DEAT
 2 DATE 21 MAR 1922
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 61, Nr. 56: am einundzwanzigsten März 1922 vormittags um sechs einviertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=61 (ID STA_S_1922-056)
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg, bei der Mutter (Hauptstraße 10); † Horneburg, Hauptstraße 10, in seiner (des Anzeigenden) Wohnung
@@ -90195,7 +90230,7 @@
 1 SEX F
 1 DEAT
 2 DATE 27 MAR 1922
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 64, Nr. 59: am siebenundzwanzigsten März 1922 vormittags um vier einhalb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=64 (ID STA_S_1922-059)
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg, bei der Mutter (Grenzstraße 36); † Horneburg, Grenzstraße 36, in seiner (des Anzeigenden) Wohnung
@@ -90222,7 +90257,7 @@
 1 DEAT
 2 DATE 9 APR 1922
 2 AGE 5 Monate
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 69, Nr. 64: am neunten April 1922 vormittags um fünf Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=69 (ID STA_S_1922-064)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Am breiten Teich 60 (bei dem Anzeigenden); † Horneburg, Am breiten Teich 60, in seiner (des Anzeigenden) Wohnung
@@ -90262,7 +90297,7 @@
 1 DEAT
 2 DATE 18 JUN 1922
 2 AGE 5 Monate
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 96, Nr. 91: am achtzehnten Juni 1922 nachmittags um neun einhalb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=96 (ID STA_S_1922-091)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 11; † Horneburg, Hauptstraße 11, in letztgenannter Wohnung
@@ -90286,7 +90321,7 @@
 1 DEAT
 2 DATE 24 JUN 1922
 2 AGE 8 Monate
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 97, Nr. 92: am vierundzwanzigsten Juni 1922 nachmittags um zwei einviertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=97 (ID STA_S_1922-092)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 29; † Horneburg, Hauptstraße 29, in seiner Wohnung
@@ -90309,7 +90344,7 @@
 1 NOTE Sterbeeintrag: Tochter des Lehrers Haerkötter?
 1 DEAT
 2 DATE 11 JUL 1922
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 103, Nr. 98: am elften Juli 1922 nachmittags um zwölf einhalb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=103 (ID STA_S_1922-098)
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg, in der Wohnung des Vaters (Schulstraße 1); † Horneburg, Schulstraße 1, in seiner (des Anzeigenden) Wohnung
@@ -90349,7 +90384,7 @@
 1 DEAT
 2 DATE 11 AUG 1922
 2 AGE 1 1/2 Jahr
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 120, Nr. 115: am elften August 1922 nachmittags um acht einhalb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=120 (ID STA_S_1922-115)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 20; † Horneburg, Hauptstraße 20, in letztgenannter Wohnung
@@ -90405,7 +90440,7 @@
 1 DEAT
 2 DATE 3 NOV 1922
 2 AGE 2 Monate
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 143, Nr. 138: am dritten November 1922 nachmittags um neun einhalb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=143 (ID STA_S_1922-138)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Kreuzstraße 17; † Horneburg, Kreuzstraße 17, in letztgenannter Wohnung
@@ -90432,7 +90467,7 @@
 1 DEAT
 2 DATE 25 DEC 1922
 2 AGE 80 Jahre
-2 SOUR @S39@
+2 SOUR @S40@
 3 PAGE STA_S_2201, Bild 165, Nr. 160: am fünfundzwanzigsten Dezember 1922 nachmittags um zwei Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02201%2Fmets.xml&tx_dlf[page]=165 (ID STA_S_1922-160)
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Hauptstraße 42; † Horneburg, Hauptstraße 42, in letztgenannter Wohnung
@@ -90914,7 +90949,7 @@
 1 DEAT
 2 DATE 4 FEB 1927
 2 AGE 2 1/4 Jahre
-2 SOUR @S41@
+2 SOUR @S42@
 3 PAGE STA_S_2206, Bild 23, Nr. 19: am vierten Februar 1927 vormittags um elf Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02206%2Fmets.xml&tx_dlf[page]=23 (ID STA_S_1927-019)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Grenzstraße 38; † Horneburg, in letztgenannter Wohnung (Grenzstraße 38)
@@ -90925,7 +90960,7 @@
 1 DEAT
 2 DATE 12 MAR 1927
 2 AGE 81 Jahre
-2 SOUR @S41@
+2 SOUR @S42@
 3 PAGE STA_S_2206, Bild 39, Nr. 35: am zwölften März 1927 nachmittags um zwölf drei viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02206%2Fmets.xml&tx_dlf[page]=39 (ID STA_S_1927-035)
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg, Im Ort 9; † Horneburg, in letztgenannter Wohnung (Im Ort 9)
@@ -90936,7 +90971,7 @@
 1 DEAT
 2 DATE 22 MAR 1927
 2 AGE 9 Monate
-2 SOUR @S41@
+2 SOUR @S42@
 3 PAGE STA_S_2206, Bild 44, Nr. 40: am zweiundzwanzigsten März 1927 vormittags um zehn Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02206%2Fmets.xml&tx_dlf[page]=44 (ID STA_S_1927-040)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 19; † Horneburg, in der Wohnung des Anzeigenden (Hauptstraße 19)
@@ -90947,7 +90982,7 @@
 1 DEAT
 2 DATE 3 APR 1927
 2 AGE 51 Jahre
-2 SOUR @S41@
+2 SOUR @S42@
 3 PAGE STA_S_2206, Bild 47, Nr. 43: am dritten April 1927 vormittags um sechs Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02206%2Fmets.xml&tx_dlf[page]=47 (ID STA_S_1927-043)
 1 NOTE Sterbeeintrag Standesamt: Berginvalide; Horneburg, Grenzstraße 38; † Waltrop, im Sankt Laurentiusstift
@@ -90958,7 +90993,7 @@
 1 DEAT
 2 DATE 22 MAY 1927
 2 AGE 11 Monate
-2 SOUR @S41@
+2 SOUR @S42@
 3 PAGE STA_S_2206, Bild 60, Nr. 56: am zweiundzwanzigsten Mai 1927 nachmittags um sechs Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02206%2Fmets.xml&tx_dlf[page]=60 (ID STA_S_1927-056)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, beim Anzeigenden (Hauptstraße 19); † Horneburg, in letztgenannter Wohnung (beim Anzeigenden, Hauptstraße 19)
@@ -90970,7 +91005,7 @@
 1 DEAT
 2 DATE 18 JUL 1927
 2 AGE 61 Jahre
-2 SOUR @S41@
+2 SOUR @S42@
 3 PAGE STA_S_2206, Bild 82, Nr. 78: am achtzehnten Juli 1927 vormittags um zwei ein viertel Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02206%2Fmets.xml&tx_dlf[page]=82 (ID STA_S_1927-078)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg, Hauptstraße 20; † Horneburg, Hauptstraße 20
@@ -90981,7 +91016,7 @@
 1 DEAT
 2 DATE 28 SEP 1927
 2 AGE 5 Monate
-2 SOUR @S41@
+2 SOUR @S42@
 3 PAGE STA_S_2206, Bild 110, Nr. 106: am achtundzwanzigsten September 1927 nachmittags um zehn ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02206%2Fmets.xml&tx_dlf[page]=110 (ID STA_S_1927-106)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Grenzstraße 28; † Horneburg, in letztgenannter Wohnung (Grenzstraße 28)
@@ -91320,7 +91355,7 @@
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Kreuzstraße 17; † Horneburg, Kreuzstraße 17
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bergmanns Josef Kollöchter, zu Horneburg, Kreuzstraße 17; Ehe: -
 0 @I08058@ INDI
-1 NAME August /Linder/
+1 NAME August /Sinder/
 1 SEX M
 1 DEAT
 2 DATE 19 JUN 1933
@@ -91329,7 +91364,7 @@
 3 PAGE STA_S_2212, Bild 74, Nr. 64: am neunzehnten Juni 1933 nachmittags um fünf ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02212%2Fmets.xml&tx_dlf[page]=74 (ID STA_S_1933-064)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Im Ort 5; † Horneburg, in seiner Wohnung (Im Ort 5)
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Landwirts Josef Linder, zu Horneburg, Im Ort 5; Ehe: ledig
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Landwirts Josef Sinder, zu Horneburg, Im Ort 5; Ehe: ledig
 0 @I08059@ INDI
 1 NAME  /Hoppe/
 1 SEX M
@@ -102882,6 +102917,7 @@
 3 PAGE KB006_2, Bild 16, S. 14: den acht und zwanzigsten 28 Januar [1862]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_2/?pg=16 (ID HOR_KB006_2-016-02)
 1 CHIL @I05591@
+1 CHIL @I05794@
 1 CHIL @I05823@
 0 @F01545@ FAM
 1 HUSB @I04795@
@@ -103727,6 +103763,7 @@
 1 CHIL @I05981@
 1 CHIL @I06043@
 1 CHIL @I06097@
+1 CHIL @I06150@
 1 CHIL @I06184@
 1 CHIL @I06277@
 1 CHIL @I06419@
@@ -105946,7 +105983,10 @@
 0 @F01797@ FAM
 1 HUSB @I05784@
 1 WIFE @I06778@
+1 CHIL @I06742@
 1 CHIL @I06777@
+1 CHIL @I06908@
+1 CHIL @I07750@
 0 @F01798@ FAM
 1 HUSB @I06787@
 1 WIFE @I06788@
@@ -106629,6 +106669,7 @@
 2 SOUR @S103@
 3 PAGE KB009_1, Bild 5, S. 3: 8. Juni 1905
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=5 (ID HOR_KB009_1-005-04)
+1 CHIL @I07250@
 0 @F01886@ FAM
 1 HUSB @I07097@
 1 WIFE @I07098@
@@ -107265,6 +107306,8 @@
 2 SOUR @S103@
 3 PAGE KB009_1, Bild 10, S. 8: 19. Mai 1908
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=10 (ID HOR_KB009_1-010-07)
+1 CHIL @I07524@
+1 CHIL @I07746@
 0 @F01946@ FAM
 1 HUSB @I06022@
 1 WIFE @I07296@
@@ -108467,7 +108510,7 @@
 3 PAGE KB009_1, Bild 22, S. 20: 19. Mai 1920
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=22 (ID HOR_KB009_1-022-02)
 0 @F02057@ FAM
-1 HUSB @I07888@
+1 HUSB @I06419@
 1 WIFE @I07889@
 1 MARR
 2 DATE 19 MAY 1920
@@ -108477,6 +108520,7 @@
 2 SOUR @S103@
 3 PAGE KB009_1, Bild 22, S. 20: 19. Mai 1920
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=22 (ID HOR_KB009_1-022-03)
+1 CHIL @I07969@
 0 @F02058@ FAM
 1 HUSB @I07890@
 1 WIFE @I07891@
@@ -108805,7 +108849,7 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=25 (ID HOR_KB009_1-025-05)
 0 @F02089@ FAM
 1 HUSB @I07967@
-1 WIFE @I07968@
+1 WIFE @I06319@
 1 MARR
 2 DATE 26 NOV 1921
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -109215,40 +109259,40 @@
 1 PUBL https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/P9/P9-13/~021/P9-13_02166/mets.xml
 1 NOTE Lizenz CC BY-SA 4.0
 0 @S34@ SOUR
+1 TITL Standesamt Waltrop, Sterberegister (Nebenregister), Landesarchiv NRW Abt. OWL, P 9/13 Nr. 2195
+1 PUBL https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/P9/P9-13/~021/P9-13_02195/mets.xml
+1 NOTE Lizenz CC BY-SA 4.0
+0 @S35@ SOUR
 1 TITL Standesamt Waltrop, Sterberegister (Nebenregister), Landesarchiv NRW Abt. OWL, P 9/13 Nr. 2194
 1 PUBL https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/P9/P9-13/~021/P9-13_02194/mets.xml
 1 NOTE Lizenz CC BY-SA 4.0
-0 @S35@ SOUR
+0 @S36@ SOUR
 1 TITL Standesamt Waltrop, Sterberegister (Nebenregister), Landesarchiv NRW Abt. OWL, P 9/13 Nr. 2186
 1 PUBL https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/P9/P9-13/~021/P9-13_02186/mets.xml
 1 NOTE Lizenz CC BY-SA 4.0
-0 @S36@ SOUR
+0 @S37@ SOUR
 1 TITL Standesamt Waltrop, Sterberegister (Nebenregister), Landesarchiv NRW Abt. OWL, P 9/13 Nr. 2196
 1 PUBL https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/P9/P9-13/~021/P9-13_02196/mets.xml
 1 NOTE Lizenz CC BY-SA 4.0
-0 @S37@ SOUR
+0 @S38@ SOUR
 1 TITL Standesamt Waltrop, Sterberegister (Nebenregister), Landesarchiv NRW Abt. OWL, P 9/13 Nr. 2168
 1 PUBL https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/P9/P9-13/~021/P9-13_02168/mets.xml
 1 NOTE Lizenz CC BY-SA 4.0
-0 @S38@ SOUR
+0 @S39@ SOUR
 1 TITL Standesamt Waltrop, Sterberegister (Nebenregister), Landesarchiv NRW Abt. OWL, P 9/13 Nr. 2187
 1 PUBL https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/P9/P9-13/~021/P9-13_02187/mets.xml
 1 NOTE Lizenz CC BY-SA 4.0
-0 @S39@ SOUR
+0 @S40@ SOUR
 1 TITL Standesamt Waltrop, Sterberegister (Nebenregister), Landesarchiv NRW Abt. OWL, P 9/13 Nr. 2201
 1 PUBL https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/P9/P9-13/~022/P9-13_02201/mets.xml
 1 NOTE Lizenz CC BY-SA 4.0
-0 @S40@ SOUR
+0 @S41@ SOUR
 1 TITL Standesamt Waltrop, Sterberegister (Nebenregister), Landesarchiv NRW Abt. OWL, P 9/13 Nr. 2182
 1 PUBL https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/P9/P9-13/~021/P9-13_02182/mets.xml
 1 NOTE Lizenz CC BY-SA 4.0
-0 @S41@ SOUR
+0 @S42@ SOUR
 1 TITL Standesamt Waltrop, Sterberegister (Nebenregister), Landesarchiv NRW Abt. OWL, P 9/13 Nr. 2206
 1 PUBL https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/P9/P9-13/~022/P9-13_02206/mets.xml
-1 NOTE Lizenz CC BY-SA 4.0
-0 @S42@ SOUR
-1 TITL Standesamt Waltrop, Sterberegister (Nebenregister), Landesarchiv NRW Abt. OWL, P 9/13 Nr. 2195
-1 PUBL https://www.landesarchiv-nrw.de/digitalisate/Abt_Ostwestfalen-Lippe/P9/P9-13/~021/P9-13_02195/mets.xml
 1 NOTE Lizenz CC BY-SA 4.0
 0 @S43@ SOUR
 1 TITL Standesamt Waltrop, Sterberegister (Nebenregister), Landesarchiv NRW Abt. OWL, P 9/13 Nr. 2203
