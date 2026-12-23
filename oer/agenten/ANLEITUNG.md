@@ -159,5 +159,13 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - „P. Mission.“ (Pater Missionarius) als Täufer in die Bemerkung.
 - Jahresvermerke 1769–1771: 30, 26 (davon 2 auswärtig), 23, alle passend.
 
+### Festlegungen aus den Bildern 82–87 (1772–1774)
+- Umstellziffern 1 und 2 über Namen: Felder nach den Ziffern ordnen, Wortlaut in die Bemerkung (083-04 `Winbers² condicta Boeckers¹`, 085-01 `Weisman² vulgo`).
+- Vertretene Person ohne eigenen Familiennamen: vom Bruder oder der Schwester im selben Eintrag übernehmen, Feld in Unsicher, sonst leer lassen.
+- Kind nur im Jahresvermerk genannt (Osterhoff 1773): `!`-Zeile „Nottaufe“, keine Nummer.
+- Wochentag oder Kirchenfest widerspricht dem Datum: Wortlaut des Datums übernehmen, `Datum` in Unsicher, Widerspruch in die Bemerkung.
+- Eltern verschieden geschrieben (`KornMuller`, `KornMühlers`): Beinamen mit früheren Taufen derselben Eltern vergleichen, abweichende Lesung melden.
+- Jahresvermerke: 1772 21, vorhanden 22 (ein Zwillingspaar, vielleicht als eine Taufe gezählt); 1773 39, passend.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
