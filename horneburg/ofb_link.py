@@ -471,6 +471,13 @@ for (q_, z_) in sorted(_pp):
             ra, rb = fam_uf.f(a), fam_uf.f(b)
             if not (ra.startswith("H:") and rb.startswith("H:") and ra != rb):
                 fam_uf.u(a, b) if rb.startswith("H:") else fam_uf.u(b, a)
+# Ebenso Person=Person für Bräutigam UND Braut zweier Heiratseinträge, z. B. Entlassschein = Trauung: eine Familie
+_h_ids = {h["ID"] for h in heiraten}
+for (q_, z_) in sorted(_pp):
+    mq, mz = re.match(r"H:(.+):B$", q_), re.match(r"H:(.+):B$", z_)
+    if mq and mz and {mq.group(1), mz.group(1)} <= _h_ids \
+            and ((f"H:{mq.group(1)}:F", f"H:{mz.group(1)}:F") in _pp or (f"H:{mz.group(1)}:F", f"H:{mq.group(1)}:F") in _pp):
+        fam_uf.u(f"H:{mq.group(1)}", f"H:{mz.group(1)}")
 
 # Personen der Familie vereinen: alle Väter/Bräutigame bzw. Mütter/Bräute einer Familie
 fam_mitgl = defaultdict(list)

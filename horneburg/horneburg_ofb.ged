@@ -32996,9 +32996,11 @@
 2 CONC  Johann Bäcker aus Castrop; als Vater wird Joseph Beisinghoff genannt (HOR_KB004-022-06). Johann Bäcker starb am 5.6.1825 (HOR_KB005-028-10). Am 19.9.1827 heiratete sie als Witwe mit 27 Jahren Franz B
 2 CONC erfort (HOR_KB004-024-03); sie starb am 13.12.1829 als 'Bernadina Beisinghoff genannt Berforth', 29 Jahre (HOR_KB005-031-05). Die Halbschwester Bernardina Amalia (getauft 1809 aus der zweiten Ehe des 
 2 CONC Vaters mit Elisabeth Jäger (HOR_KB003-029-11)) wäre 1823 erst 14 Jahre alt gewesen und kommt daher nicht in Frage.
+1 NOTE Identifizierung: Bernadina Beisinghoff, Witwe des Johann Bäcker aus Castrop (HOR_KB004-022-06), heiratete am 19.9.1827 Franz Bergforth genannt Küper (HOR_KB004-024-03). Der Entlassschein aus Castrop n
+2 CONC ennt sie Witwe Becker (HOR_KB004-005-01), die Taufe der Zwillinge 1828 Bernadina Beisinghoff genannt Bäcker (HOR_KB003-053-06). (von Jörg bestätigt 12/2026)
 1 FAMC @F01145@
 1 FAMS @F01312@
-1 FAMS @F01332@
+1 FAMS @F01334@
 0 @I03785@ INDI
 1 NAME Maria Henrica Josepha Wegmann /Wegmann/
 1 SEX F
@@ -44005,19 +44007,6 @@
 1 NOTE Sterbeeintrag: Ehefrau, Horneburg
 1 FAMC @F01316@
 1 FAMS @F01490@
-0 @I04580@ INDI
-1 NAME Franz /Küper/
-1 SEX M
-1 FAMS @F01331@
-0 @I04581@ INDI
-1 NAME Bernhardina /Beisinghoff/
-1 SEX F
-1 FAMS @F01331@
-0 @I04582@ INDI
-1 NAME Franz /Berfort/
-1 SEX M
-1 NOTE WikiTree: https://www.wikitree.com/wiki/Berfort-1
-1 FAMS @F01332@
 0 @I04583@ INDI
 1 NAME Franz Wilhelm /Möller/
 1 SEX M
@@ -44283,16 +44272,13 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Berfort-2
 1 NOTE Identifizierung: Hermann Bergforth wurde am 4.6.1828 als Zwilling geboren und am 5.6.1828 als Sohn von Franz Bergforth und Bernadina Beisinghoff gt. Bäcker getauft (HOR_KB003-053-06). Am 25.3.1829 sta
 2 CONC rb Hermann Berfort, Sohn des Holzschuhmachers Franz Berfort, im Alter von 9 Monaten und 22 Tagen (HOR_KB005-031-01), was auf den Tag genau zum Geburtsdatum passt.
+1 NOTE Identifizierung: Franz Bergforth genannt Küper, Holzschuhmacher in Horneburg, war ein Sohn des Hermann Berforth. Der Entlassschein der Pfarrei St. Lambertus Castrop vom September 1827 nennt ihn Franz 
+2 CONC Küper, Verlobter der Witwe Becker, Bernhardina Beisinghoff (HOR_KB004-005-01). Getraut wurde das Paar am 19.9.1827 in Horneburg unter dem Namen Franz Berfort (HOR_KB004-024-03). Bei der Taufe ihrer Zw
+2 CONC illinge am 5.6.1828 war Hermann Bergfort genannt Küper Pate (HOR_KB003-053-06), (HOR_KB003-053-07). Bernadina starb am 13.12.1829 (HOR_KB005-031-05). Als Witwer heiratete Franz am 27.5.1830 die Witwe 
+2 CONC Francisca Fleitmann. Beruf und Vater Hermann Berforth sind dieselben wie 1827, das Alter (27 und 30 Jahre) passt (HOR_KB004-024-09). Francisca starb am 24.10.1853 (HOR_KB006_3-026-07). Franz starb als
+2 CONC  Witwer am 6.12.1853, beide Einträge nennen drei minderjährige Kinder (HOR_KB006_3-026-10). Sein Sterbealter von 59 Jahren führt auf ein Geburtsjahr um 1794, die Altersangaben der Heiraten auf etwa 18
+2 CONC 00. (von Jörg bestätigt 12/2026)
 1 FAMC @F01334@
-0 @I04598@ INDI
-1 NAME Franz /Bergforth/
-1 SEX M
-1 FAMS @F01334@
-0 @I04599@ INDI
-1 NAME Bernadina /Beisinghoff/
-2 NICK Beisinghoff genannt Bäcker
-1 SEX F
-1 FAMS @F01334@
 0 @I04600@ INDI
 1 NAME Wilhelm Adolph /Bergforth/
 1 SEX M
@@ -44320,6 +44306,12 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Berfort-3
 1 NOTE Identifizierung: Wilhelm Adolph Bergforth wurde am 4.6.1828 als Zwilling geboren und am 5.6.1828 als Sohn von Franz Bergforth und Bernadina Beisinghoff gt. Bäcker getauft (HOR_KB003-053-07). Am 1.7.18
 2 CONC 29 starb Wilhelm Adolph Berforth, Sohn des Holzschuhmachers Franz Berforth, im Alter von 1 Jahr und 26 Tagen (HOR_KB005-031-03), was exakt zum Geburtsdatum passt.
+1 NOTE Identifizierung: Franz Bergforth genannt Küper, Holzschuhmacher in Horneburg, war ein Sohn des Hermann Berforth. Der Entlassschein der Pfarrei St. Lambertus Castrop vom September 1827 nennt ihn Franz 
+2 CONC Küper, Verlobter der Witwe Becker, Bernhardina Beisinghoff (HOR_KB004-005-01). Getraut wurde das Paar am 19.9.1827 in Horneburg unter dem Namen Franz Berfort (HOR_KB004-024-03). Bei der Taufe ihrer Zw
+2 CONC illinge am 5.6.1828 war Hermann Bergfort genannt Küper Pate (HOR_KB003-053-06), (HOR_KB003-053-07). Bernadina starb am 13.12.1829 (HOR_KB005-031-05). Als Witwer heiratete Franz am 27.5.1830 die Witwe 
+2 CONC Francisca Fleitmann. Beruf und Vater Hermann Berforth sind dieselben wie 1827, das Alter (27 und 30 Jahre) passt (HOR_KB004-024-09). Francisca starb am 24.10.1853 (HOR_KB006_3-026-07). Franz starb als
+2 CONC  Witwer am 6.12.1853, beide Einträge nennen drei minderjährige Kinder (HOR_KB006_3-026-10). Sein Sterbealter von 59 Jahren führt auf ein Geburtsjahr um 1794, die Altersangaben der Heiraten auf etwa 18
+2 CONC 00. (von Jörg bestätigt 12/2026)
 1 FAMC @F01334@
 0 @I04601@ INDI
 1 NAME Johann Hermann /Halstrick/
@@ -45046,10 +45038,32 @@
 0 @I04649@ INDI
 1 NAME Franz /Bergforth/
 1 SEX M
+1 DEAT
+2 DATE 6 DEC 1853
+2 CAUS Schwindsucht
+2 AGE 59 J.
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 26, S. 24: 1853 Nr. 10; 6 December 8 Uhr abends; begr. 10 December
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=26 (ID HOR_KB006_3-026-10)
+1 BURI
+2 DATE 10 DEC 1853
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 26, S. 24: 1853 Nr. 10; 6 December 8 Uhr abends; begr. 10 December
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=26 (ID HOR_KB006_3-026-10)
+1 NOTE Sterbeeintrag: Holzschuhmacher, Wittwer; Horneburg
+1 NOTE WikiTree: https://www.wikitree.com/wiki/Berfort-1
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Bergforth-4
 1 NOTE Identifizierung: Der Holzschuhmacher Franz Berforth heiratete am 27.5.1830 die Witwe Francisca Fleitmann (HOR_KB004-024-09). Die Taufe vom 24.3.1831 nennt als Eltern den Holzschuhmacher Franz Bergfort
 2 CONC  und Francisca Fleitmann genannt Schulte (HOR_KB003-057-04). Schulte war der Name ihres ersten Mannes (HOR_KB004-019-02). Auch beim Tod der Francisca ist der Ehemann Holzschuhmacher Franz Bergforth ge
 2 CONC nannt (HOR_KB006_3-026-07).
+1 NOTE Identifizierung: Franz Bergforth genannt Küper, Holzschuhmacher in Horneburg, war ein Sohn des Hermann Berforth. Der Entlassschein der Pfarrei St. Lambertus Castrop vom September 1827 nennt ihn Franz 
+2 CONC Küper, Verlobter der Witwe Becker, Bernhardina Beisinghoff (HOR_KB004-005-01). Getraut wurde das Paar am 19.9.1827 in Horneburg unter dem Namen Franz Berfort (HOR_KB004-024-03). Bei der Taufe ihrer Zw
+2 CONC illinge am 5.6.1828 war Hermann Bergfort genannt Küper Pate (HOR_KB003-053-06), (HOR_KB003-053-07). Bernadina starb am 13.12.1829 (HOR_KB005-031-05). Als Witwer heiratete Franz am 27.5.1830 die Witwe 
+2 CONC Francisca Fleitmann. Beruf und Vater Hermann Berforth sind dieselben wie 1827, das Alter (27 und 30 Jahre) passt (HOR_KB004-024-09). Francisca starb am 24.10.1853 (HOR_KB006_3-026-07). Franz starb als
+2 CONC  Witwer am 6.12.1853, beide Einträge nennen drei minderjährige Kinder (HOR_KB006_3-026-10). Sein Sterbealter von 59 Jahren führt auf ein Geburtsjahr um 1794, die Altersangaben der Heiraten auf etwa 18
+2 CONC 00. (von Jörg bestätigt 12/2026)
+1 FAMS @F01334@
 1 FAMS @F01342@
 0 @I04650@ INDI
 1 NAME Maria Catharina /Wegmann/
@@ -54686,24 +54700,6 @@
 3 PAGE KB006_3, Bild 26, S. 24: 1853 Nr. 9; den 13ten November Abends zehn Uhr; begr. 16ten November
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=26 (ID HOR_KB006_3-026-09)
 1 NOTE Sterbeeintrag: Ackerknecht, Jüngling; Horneburg
-0 @I05348@ INDI
-1 NAME Franz /Bergforth/
-2 NICK Bergforth gen. Küper
-1 SEX M
-1 DEAT
-2 DATE 6 DEC 1853
-2 CAUS Schwindsucht
-2 AGE 59 J.
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 26, S. 24: 1853 Nr. 10; 6 December 8 Uhr abends; begr. 10 December
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=26 (ID HOR_KB006_3-026-10)
-1 BURI
-2 DATE 10 DEC 1853
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 26, S. 24: 1853 Nr. 10; 6 December 8 Uhr abends; begr. 10 December
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=26 (ID HOR_KB006_3-026-10)
-1 NOTE Sterbeeintrag: Holzschuhmacher, Wittwer; Horneburg
 0 @I05349@ INDI
 1 NAME  /Stratmann/
 1 SEX F
@@ -55575,8 +55571,7 @@
 1 SEX F
 1 FAMS @F01512@
 0 @I05404@ INDI
-1 NAME Francisca Wilhelmina /Bergfort/
-2 NICK Bergfort genannt Küper
+1 NAME Francisca Wilhelmina /Küper/
 1 SEX F
 1 CHR
 2 DATE 26 JAN 1856
@@ -55587,12 +55582,29 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=34 (ID HOR_KB006_1-034-04)
 1 DEAT
 2 DATE 16 JUL 1899
+2 CAUS Schwindsucht
+2 AGE 43 J. 5 M. 19 T.
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 53, S. 51: 1899 Nr.8: Tod 16. Juli vormittags 5 1/2 Uhr; Begr. 18. Juli
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=53 (ID HOR_KB008_2-053-11)
+1 BURI
+2 DATE 18 JUL 1899
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 53, S. 51: 1899 Nr.8: Tod 16. Juli vormittags 5 1/2 Uhr; Begr. 18. Juli
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=53 (ID HOR_KB008_2-053-11)
+1 NOTE Sterbeeintrag: Witwe, Horneburg
+1 DEAT
+2 DATE 16 JUL 1899
 2 AGE 43 Jahre
 2 SOUR @S24@
 3 PAGE STA_S_2178, Bild 84, Nr. 81: am sechzehnten Juli 1899 Vormittags um fünf ein halb Uhr
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02178%2Fmets.xml&tx_dlf[page]=84 (ID STA_S_1899-081)
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg; † Horneburg, in Gegenwart des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des zu Horneburg verstorbenen Holzschuhmachers? Franz Bergfort und dessen Ehefrau Anna Maria geb. Burstedde, wohnhaft zu Horneburg; Ehe: Witwe des zu Horneburg verstorbenen Wirths Wilhelm Sinder
+1 NOTE Identifizierung: Francisca Wilhelmina Bergfort genannt Küper, getauft am 26.1.1856 (HOR_KB006_1-034-04), starb am 16.7.1899 vormittags um 5½ Uhr als Witwe des Wirts Wilhelm Sinder. Das Standesamt nenn
+2 CONC t sie Wilhelmine Sinder geborene Bergfort, Tochter des Franz Bergfort und der Anna Maria Burstedde (STA_S_1899-081), das Kirchenbuch Francisca Wilhelmina geborene Küper (HOR_KB008_2-053-11). (von Jörg
+2 CONC  bestätigt 12/2026)
 1 FAMC @F01508@
 1 FAMS @F01611@
 0 @I05405@ INDI
@@ -60684,6 +60696,8 @@
 3 PAGE KB007, Bild 15, S. 13: Meyer. 25 Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=15 (ID HOR_KB007-015-01)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Bergforth-10
+1 NOTE Identifizierung: Am 14.12.1899 wurde in Horneburg Nr. 11 ein Mädchen tot geboren. Eltern waren der Bergmann Hermann Küper und Maria geb. Bergmann (STA_S_1899-132), getraut am 27.8.1895 als Hermann Wer
+2 CONC ner Bergforth genannt Küper und Anna Maria Bergmann (HOR_KB008_1-015-01). (von Jörg bestätigt 12/2026)
 1 FAMC @F01562@
 1 FAMS @F01722@
 0 @I05734@ INDI
@@ -61904,6 +61918,16 @@
 3 PAGE KB007, Bild 22, S. 20: 3 December [1873]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=22 (ID HOR_KB007-022-02)
 1 NOTE Taufeintrag unsicher: Pate1
+1 DEAT
+2 DATE 24 OCT 1883
+2 AGE fast 10 Jahre
+2 SOUR @S11@
+3 PAGE STA_S_2162, Bild 88, Nr. 85: am vierundzwanzigsten October 1883 Nachmittags um elf ein halb Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02162%2Fmets.xml&tx_dlf[page]=88 (ID STA_S_1883-085)
+1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Haus Nr. 10; † Horneburg, in seiner Wohnung
+1 NOTE Standesamt: geb. zu Horneburg Haus Nr. 10; Eltern: Sohn des Holzschuhmachers Hermann Küper und der Catharina geb. Olde?, zu Horneburg Haus Nr. 10; Ehe: -
+1 NOTE Identifizierung: Bernard Bergforth genannt Küper, geboren am 1.12.1873, war ein Sohn des Holzschuhmachers Hermann Bergforth genannt Küper und der Maria Catharina Otte genannt Droste (HOR_KB007-022-02)
+2 CONC . Er starb am 24.10.1883 im Alter von fast 10 Jahren als Sohn des Holzschuhmachers Hermann Küper und der Catharina geb. Olde? (wohl Otte) (STA_S_1883-085). (von Jörg bestätigt 12/2026)
 1 FAMC @F01562@
 0 @I05811@ INDI
 1 NAME Johanna Josephina Catharina /Teichler/
@@ -64827,6 +64851,8 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Bergforth-7
 1 NOTE Identifizierung: Franz Küper (Heirat 1904, geboren um 1882 (Alter 22 bei Heirat 1904)) und der Täufling Franz Bergforth gt. Küper (1881-08-07, Eltern Hermann Godfrid Bergforth gt. Küper × Maria Cathar
 2 CONC ina Otte gt. Droste): dieselbe Person, von Jörg bestätigt. (HOR_KB009_1-003-08) (HOR_KB007-035-08)
+1 NOTE Identifizierung: Hermann Franz Küper starb am 5.10.1905 im Alter von 5 Monaten (HOR_KB009_2-007-03). Seine Eltern waren der Bergmann Franz Küper und Louise geb. Lettmann (STA_S_1905-137), getraut am 6
+2 CONC .7.1904 (HOR_KB009_1-003-08). (von Jörg bestätigt 12/2026)
 1 FAMC @F01562@
 1 FAMS @F01876@
 0 @I05983@ INDI
@@ -65745,17 +65771,6 @@
 1 NOTE Identifizierung: Anna Maria Lisette Wegmann wurde am 8.11.1818 geboren und am 10.11.1818 als Tochter des Leinewebers Johannes Henricus Wegmann und der Maria Elisabeth Havermann getauft (HOR_KB003-041-
 2 CONC 10). Am 27.9.1883 starb die ledige Anna Maria Wegmann, Tochter der verstorbenen Eheleute Weber Heinrich Wegmann, laut Standesamt 65 Jahre alt (HOR_KB008_2-035-08) (STA_S_1883-080).
 1 FAMC @F01288@
-0 @I06036@ INDI
-1 NAME Bernard /Küper/
-1 SEX M
-1 DEAT
-2 DATE 24 OCT 1883
-2 AGE fast 10 Jahre
-2 SOUR @S11@
-3 PAGE STA_S_2162, Bild 88, Nr. 85: am vierundzwanzigsten October 1883 Nachmittags um elf ein halb Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02162%2Fmets.xml&tx_dlf[page]=88 (ID STA_S_1883-085)
-1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Haus Nr. 10; † Horneburg, in seiner Wohnung
-1 NOTE Standesamt: geb. zu Horneburg Haus Nr. 10; Eltern: Sohn des Holzschuhmachers Hermann Küper und der Catharina geb. Olde?, zu Horneburg Haus Nr. 10; Ehe: -
 0 @I06037@ INDI
 1 NAME Hermann /Breukmann/
 1 SEX M
@@ -67267,6 +67282,9 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Bergforth-18
 1 NOTE Identifizierung: Am 3.11.1932 starb in Horneburg, Hauptstraße 30, das 11-jährige Kind Friedrich Bergfort, Sohn des Landwirts Friedrich Wilhelm Bergfort (Hauptstraße 30), der den Tod anzeigte (STA_S_19
 2 CONC 32-103). Friedrich Wilhelm Bergforth gt. Küper (* 1887 (HOR_KB007-046-01)) hatte am 4.2.1920 Anna Wehlmann geheiratet (HOR_KB009_1-021-07), was zeitlich genau zu dem um 1921 geborenen Sohn passt.
+1 NOTE Identifizierung: Die Zuordnung zu diesen Eltern ist nicht zweifelsfrei, weil die Sterbeeinträge keine Eltern nennen. Wilhelmine Bergfort starb am 22.12.1923 im Alter von drei Wochen in Horneburg (HOR_
+2 CONC KB009_2-066-05). Den Tod in der Wohnung Hauptstraße 30 zeigte der dort wohnende Landwirt Friedrich Wilhelm Bergfort an (STA_S_1923-170). Er hatte am 4.2.1920 Anna Wehlmann geheiratet (HOR_KB009_1-021-
+2 CONC 07), sein Sohn Friedrich starb 1932 im selben Haus (STA_S_1932-103). (von Jörg mit diesem Vorbehalt bestätigt 12/2026)
 1 FAMC @F01655@
 1 FAMS @F02050@
 0 @I06131@ INDI
@@ -73484,23 +73502,6 @@
 3 PAGE KB007, Bild 67, S. 65: 13. Juli [1899]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=67 (ID HOR_KB007-067-09)
 1 FAMC @F01650@
-0 @I06555@ INDI
-1 NAME Francisca Wilhelmina /Küper/
-1 SEX F
-1 DEAT
-2 DATE 16 JUL 1899
-2 CAUS Schwindsucht
-2 AGE 43 J. 5 M. 19 T.
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 53, S. 51: 1899 Nr.8: Tod 16. Juli vormittags 5 1/2 Uhr; Begr. 18. Juli
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=53 (ID HOR_KB008_2-053-11)
-1 BURI
-2 DATE 18 JUL 1899
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 53, S. 51: 1899 Nr.8: Tod 16. Juli vormittags 5 1/2 Uhr; Begr. 18. Juli
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=53 (ID HOR_KB008_2-053-11)
-1 NOTE Sterbeeintrag: Witwe, Horneburg
 0 @I06556@ INDI
 1 NAME Anna Josepha /Schulte/
 1 SEX F
@@ -73960,6 +73961,9 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02178%2Fmets.xml&tx_dlf[page]=135 (ID STA_S_1899-132)
 1 NOTE Sterbeeintrag Standesamt: Totgeburt; Horneburg Nr. 11; † Horneburg Nr. 11, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: ; Eltern: Kind des Anzeigenden (Bergmann Hermann Küper) und seiner Ehefrau Maria geb. Bergmann, beide kath., zu Horneburg; Ehe: -
+1 NOTE Identifizierung: Am 14.12.1899 wurde in Horneburg Nr. 11 ein Mädchen tot geboren. Eltern waren der Bergmann Hermann Küper und Maria geb. Bergmann (STA_S_1899-132), getraut am 27.8.1895 als Hermann Wer
+2 CONC ner Bergforth genannt Küper und Anna Maria Bergmann (HOR_KB008_1-015-01). (von Jörg bestätigt 12/2026)
+1 FAMC @F01722@
 0 @I06591@ INDI
 1 NAME Maria Josephina /Stratmann/
 1 SEX F
@@ -79380,6 +79384,9 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02184%2Fmets.xml&tx_dlf[page]=140 (ID STA_S_1905-137)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 10 (Dorf Horneburg); † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Anzeigenden (Bergmann Franz Küper) und seiner Ehefrau Louise geb. Lettmann; Ehe: -
+1 NOTE Identifizierung: Hermann Franz Küper starb am 5.10.1905 im Alter von 5 Monaten (HOR_KB009_2-007-03). Seine Eltern waren der Bergmann Franz Küper und Louise geb. Lettmann (STA_S_1905-137), getraut am 6
+2 CONC .7.1904 (HOR_KB009_1-003-08). (von Jörg bestätigt 12/2026)
+1 FAMC @F01876@
 0 @I07105@ INDI
 1 NAME Heinrich Johann /Heimeier/
 1 SEX M
@@ -90635,6 +90642,10 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02202%2Fmets.xml&tx_dlf[page]=174 (ID STA_S_1923-170)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 30; † Horneburg, in seiner Wohnung (Hauptstraße 30)
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Eltern nicht genannt; Ehe: -
+1 NOTE Identifizierung: Die Zuordnung zu diesen Eltern ist nicht zweifelsfrei, weil die Sterbeeinträge keine Eltern nennen. Wilhelmine Bergfort starb am 22.12.1923 im Alter von drei Wochen in Horneburg (HOR_
+2 CONC KB009_2-066-05). Den Tod in der Wohnung Hauptstraße 30 zeigte der dort wohnende Landwirt Friedrich Wilhelm Bergfort an (STA_S_1923-170). Er hatte am 4.2.1920 Anna Wehlmann geheiratet (HOR_KB009_1-021-
+2 CONC 07), sein Sohn Friedrich starb 1932 im selben Haus (STA_S_1932-103). (von Jörg mit diesem Vorbehalt bestätigt 12/2026)
+1 FAMC @F02050@
 0 @I08003@ INDI
 1 NAME Ferdinand /Buerstedde/
 1 SEX M
@@ -100797,9 +100808,14 @@
 2 SOUR @S79@
 3 PAGE KB004, Bild 24, S. 34-35: d. 15ten Mai [1827] (Nr. 2)
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=24 (ID HOR_KB004-024-02)
-0 @F01331@ FAM
-1 HUSB @I04580@
-1 WIFE @I04581@
+0 @F01333@ FAM
+1 HUSB @I04592@
+1 WIFE @I04593@
+1 CHIL @I04591@
+1 CHIL @I04656@
+0 @F01334@ FAM
+1 HUSB @I04649@
+1 WIFE @I03784@
 1 MARR
 2 DATE ABT SEP 1827
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -100807,9 +100823,6 @@
 2 SOUR @S79@
 3 PAGE KB004, Bild 5, S. VI (Beilage): 16ta? Septembris 1827 (Attest)
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=5 (ID HOR_KB004-005-01)
-0 @F01332@ FAM
-1 HUSB @I04582@
-1 WIFE @I03784@
 1 MARR
 2 DATE 19 SEP 1827
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -100818,14 +100831,6 @@
 2 SOUR @S79@
 3 PAGE KB004, Bild 24, S. 34-35: d. 19ten Septemb. [1827] (Nr. 3)
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=24 (ID HOR_KB004-024-03)
-0 @F01333@ FAM
-1 HUSB @I04592@
-1 WIFE @I04593@
-1 CHIL @I04591@
-1 CHIL @I04656@
-0 @F01334@ FAM
-1 HUSB @I04598@
-1 WIFE @I04599@
 1 CHIL @I04597@
 1 CHIL @I04600@
 0 @F01335@ FAM
@@ -105176,6 +105181,7 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02110%2Fmets.xml&tx_dlf[page]=50 (ID STA_H_1895-024)
 1 CHIL @I06457@
 1 CHIL @I06523@
+1 CHIL @I06590@
 1 CHIL @I06663@
 1 CHIL @I06797@
 0 @F01723@ FAM
@@ -106506,6 +106512,7 @@
 2 SOUR @S103@
 3 PAGE KB009_1, Bild 3, S. 1: 6. Juli 1904
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=3 (ID HOR_KB009_1-003-08)
+1 CHIL @I07104@
 0 @F01877@ FAM
 1 HUSB @I07061@
 1 WIFE @I07062@
@@ -108368,6 +108375,7 @@
 2 SOUR @S103@
 3 PAGE KB009_1, Bild 21, S. 19: 4. Februar 1920
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=21 (ID HOR_KB009_1-021-07)
+1 CHIL @I08002@
 1 CHIL @I08051@
 0 @F02051@ FAM
 1 HUSB @I06389@
