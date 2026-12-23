@@ -2069,15 +2069,31 @@ dash.draw('lead', (el) => {
     ? 'Die meisten Sterbefälle verzeichnen die Bücher ' + r.Spitzenjahr + ' mit ' + window.ofbZahl(r.Spitzenwert) + ' Toten.' : '';
   document.querySelector('#totgeburten').textContent = r.Totgeburten
     ? 'In den Sterbefällen enthalten: ' + window.ofbZahl(r.Totgeburten) + (r.Totgeburten === 1 ? ' Totgeburt.' : ' Totgeburten.') : '';
+  const vorhanden = window.ofbSerien.map(([k]) => k).filter((k) => r[k]);
+  const knoepfe = new Map();
+  const markiere = () => {
+    const sichtbar = window.ofbSichtbar(vorhanden);
+    knoepfe.forEach((b, k) => b.setAttribute('aria-pressed', sichtbar.includes(k)));
+  };
   for (const [i, [key, label]] of window.ofbSerien.entries()) {
     if (!r[key]) continue;
-    const eintrag = document.createElement('span');
+    const eintrag = document.createElement('button');
+    eintrag.type = 'button';
+    eintrag.disabled = vorhanden.length < 2;
+    eintrag.title = label + ' im Diagramm ein- oder ausblenden';
+    eintrag.addEventListener('click', () => {
+      window.ofbSchalte(key, vorhanden);
+      markiere();
+      dash.draw('jahrechart');
+    });
+    knoepfe.set(key, eintrag);
     eintrag.style.setProperty('--serie', dash.colors[i]);
     const zahl = document.createElement('b');
     zahl.textContent = window.ofbZahl(r[key]);
     eintrag.append(zahl, label);
     el.append(eintrag);
   }
+  markiere();
 });
 
 
@@ -2089,6 +2105,19 @@ window.ofbLeer = (el, text) => { el.replaceChildren(); el.classList.remove('dash
 <script src="js/wortwolke.js"></script>
 <script>
 window.ofbSerien = [['Taufen', 'Taufen'], ['Heiraten', 'Heiraten'], ['Sterbefaelle', 'Sterbefälle']];
+// Auswahl der Linien über die Zahlen: Sind alle sichtbar, zeigt ein Klick nur diese eine Reihe.
+// Sonst schaltet er die Reihe ein oder aus; nach der letzten sind wieder alle sichtbar.
+window.ofbAuswahl = new Set(window.ofbSerien.map(([k]) => k));
+window.ofbSichtbar = (vorhanden) => {
+  const s = vorhanden.filter((k) => window.ofbAuswahl.has(k));
+  return s.length ? s : vorhanden;
+};
+window.ofbSchalte = (key, vorhanden) => {
+  const s = window.ofbSichtbar(vorhanden);
+  const neu = s.length === vorhanden.length ? [key] : s.includes(key) ? s.filter((k) => k !== key) : [...s, key];
+  const alle = !neu.length || neu.length === vorhanden.length;
+  window.ofbAuswahl = new Set(alle ? window.ofbSerien.map(([k]) => k) : neu);
+};
 document.querySelectorAll('.ofb-sw').forEach((sw) => { sw.style.background = dash.colors[+sw.dataset.serie]; });
 document.querySelectorAll('#glaettung').forEach((s) => s.addEventListener('change', () => dash.draw('jahrechart')));
 
@@ -2158,20 +2187,22 @@ dash.draw('jahrechart', (el) => {
   };
   if (!roh.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind noch keine Einträge erfasst.'); return; }
   const reihen = roh.map((r, i) => ({Jahr: r.Jahr, roh: r, v: Object.fromEntries(window.ofbSerien.map(([k]) => [k, wert(i, k)]))}));
+  const sichtbar = window.ofbSichtbar(window.ofbSerien.map(([k]) => k).filter((k) => bereich[k]));
+  const serien = window.ofbSerien.map(([k, lab], i) => [k, lab, dash.colors[i]]).filter(([k]) => sichtbar.includes(k));
   const W = el.clientWidth, H = W < 600 ? 210 : 260, m = {t: 12, r: 18, b: 26, l: 30};
   const x = d3.scaleLinear().domain(d3.extent(reihen, (r) => r.Jahr)).range([m.l, W - m.r]);
-  const y = d3.scaleLinear().domain([0, d3.max(reihen, (r) => d3.max(window.ofbSerien, ([k]) => r.v[k] || 0))]).nice().range([H - m.b, m.t]);
+  const y = d3.scaleLinear().domain([0, d3.max(reihen, (r) => d3.max(serien, ([k]) => r.v[k] || 0))]).nice().range([H - m.b, m.t]);
   const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
-    .attr('aria-label', 'Linien der Taufen, Heiraten und Sterbefälle je Jahr in ' + window.ofbOrt());
+    .attr('aria-label', 'Linien je Jahr (' + serien.map(([, lab]) => lab).join(', ') + ') in ' + window.ofbOrt());
   svg.append('g').attr('class', 'ofb-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));
   svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format('d')));
   svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(W / 90))).tickFormat(d3.format('d')));
-  window.ofbSerien.forEach(([k], i) => {
-    svg.append('path').datum(reihen).attr('fill', 'none').attr('stroke-width', 1.4).style('stroke', dash.colors[i])
+  serien.forEach(([k, , farbe]) => {
+    svg.append('path').datum(reihen).attr('fill', 'none').attr('stroke-width', 1.4).style('stroke', farbe)
       .attr('d', d3.line().defined((r) => r.v[k] != null).x((r) => x(r.Jahr)).y((r) => y(r.v[k])));
   });
   const linie = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('visibility', 'hidden');
-  const punkte = window.ofbSerien.map((_, i) => svg.append('circle').attr('r', 3.5).style('fill', dash.colors[i]).attr('visibility', 'hidden'));
+  const punkte = serien.map(([, , farbe]) => svg.append('circle').attr('r', 3.5).style('fill', farbe).attr('visibility', 'hidden'));
   const tip = window.ofbTip(el);
   svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
     .on('pointermove pointerdown', (ev) => {
@@ -2179,11 +2210,11 @@ dash.draw('jahrechart', (el) => {
       const j = Math.round(x.invert(px));
       const r = reihen.find((q) => q.Jahr === j); if (!r) return;
       linie.attr('x1', x(j)).attr('x2', x(j)).attr('visibility', 'visible');
-      window.ofbSerien.forEach(([k], i) => {
+      serien.forEach(([k], i) => {
         if (r.v[k] == null) punkte[i].attr('visibility', 'hidden');
         else punkte[i].attr('cx', x(j)).attr('cy', y(r.v[k])).attr('visibility', 'visible');
       });
-      const zeilen = [[String(j)]].concat(window.ofbSerien.map(([k, lab]) => [lab, r.v[k] == null ? 'nicht erfasst' : (fenster === 1 ? window.ofbZahl(r.v[k]) : window.ofbFmt.format('.1f')(r.v[k]) + ' (Ø)')]));
+      const zeilen = [[String(j)]].concat(serien.map(([k, lab]) => [lab, r.v[k] == null ? 'nicht erfasst' : (fenster === 1 ? window.ofbZahl(r.v[k]) : window.ofbFmt.format('.1f')(r.v[k]) + ' (Ø)')]));
       tip.zeige(x(j), H / 2, zeilen);
     })
     .on('pointerleave', () => { linie.attr('visibility', 'hidden'); punkte.forEach((p) => p.attr('visibility', 'hidden')); tip.weg(); });
