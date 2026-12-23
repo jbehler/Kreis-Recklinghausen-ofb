@@ -55,6 +55,7 @@ Bei widersprüchlichen Sterbedaten bleiben die einzelnen Einträge im Zeitstrahl
 Die Liste gruppiert nach dem OFB-Familiennamen oder sortiert nach Nachname und Vorname
 bzw. nach WikiTree-ID. Bei gleicher WikiTree-ID zeigt die ID-Ansicht alle zugeordneten
 OFB-Namen neben einem gemeinsamen Link. Die Daten erzeugt `ds_wikitree()` aus der OFB-Personenliste.
+Für Ahsen stehen die IDs in `ahsen/wikitree_ids_manuell.csv` (Taufe-ID oder `Heirat-ID:B`/`:F`) und erscheinen im Familiennetz und auf der Personenkarte.
 
 **Wortwolke** – Die Positionen in `wortpositionen.json` folgen der Zeichenreihenfolge
 der PNG-Dateien. Diese Reihenfolge für die Klickflächen beibehalten, damit Namen in
