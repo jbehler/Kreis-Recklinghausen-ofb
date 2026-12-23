@@ -31,5 +31,15 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Todesdaten späterer Hand am Rand („obiit …“) in die Bemerkung.
 - Auf Bild 94 (1779) laufen die Zeilen über beide Seiten. Ab 1780 stehen links Kind und Eltern, rechts Geburt und Paten, auf gleicher Höhe lesen.
 
+### Festlegungen aus den Bildern 4–9 (1726–1728)
+- Zwei Hände: A schreibt „undt … Eheleudt … gevatteren“, B „ehlicher … gefatterren“. B schreibt nach Gehör (`Johanneß tehdohruß`, `ehngel`, `lisobet`, `pätterreß`). Wörtlich übernehmen. „kuß“ in `Jodochkuß`, `henrichkuß` ist die Endung -cus, kein Familienname.
+- Vater_NN und Mutter_NN: Familienname der Eheleute bei beiden wie geschrieben. Nennt das Buch einen eigenen Namen der Mutter (OER_KB003_1-009-01 `mechtildi reüssing`), diesen eintragen.
+- Mutter nur „seine Ehfrau“: Vorname leer, Vermerk in der Bemerkung. Mutter „witibe“ ohne Vater: Vater_VN leer, Vater_NN vom Kind, Vermerk.
+- Ort oder Hof beim Kind (`in siehpen`, `zu börste`): in Vater_Ort_Hof, Vermerk in der Bemerkung.
+- Zwillinge, nur einer benannt: benanntes Kind als Taufe, das andere als nummerierte `!`-Zeile.
+- 1727 fehlen Taufen zwischen 18.5. und 26.10. (Jahresvermerk 28, erhalten 18). Jahresvermerke („Hoc anno baptizati …“) immer mit der Zahl der Einträge vergleichen.
+- Häufige Namen: otten, schmitz, stübbe, hillebrandt, pilß, Drosten, Kop, Kordeß, schepperreß, priser, pätterreß, lehnerreß, appelhoff, marckfelt, fleitman, tägeman, Kösterß, Klein, Wilms, schulte.
+- Wird eine gespeicherte Rohdatei geändert, danach `python3 oer/oer2csv.py`, sonst stoppt `--speichern`.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
