@@ -240,7 +240,7 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Tag im Falz: „…“ vor dem Rest, ISO nur Jahr und Monat, Datum_Tod in Unsicher. Die moderne Randzahl steht in der Bemerkung und ersetzt die Lesung nicht.
 - Monat nicht wiederholt: aus der Folge ergänzen und in der Bemerkung nennen.
 - Nachträge außer der Folge behalten die ID nach der Stelle auf der Seite.
-- Verstorbene ohne Namen (011-86, Soldat): VN und NN leer, beide in Unsicher.
+- Verstorbene ohne Namen (011-86, Soldat): VN und NN leer, „Name nicht genannt“ in die Bemerkung.
 - Mit der Mutter gestorbene Kinder ohne eigenen Eintrag nur als `!`-Zeile, der Pastor zählt sie nicht mit.
 - „puer“ bei Mädchen wörtlich ins Alter, Geschlecht nach dem Vornamen.
 - Pastor Holz steht unter dem 14.1.1760 (011-41), das Taufbuch nennt den 11.1.1760. Vielleicht Todes- und Begräbnistag, offen.
