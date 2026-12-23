@@ -50,5 +50,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Jan stübbe ist Küster und oft Pate. Jodochkuß Wilhelmuß Schröder ist Vikar.
 - Weitere Namen: ridtbrock, Vhllenbrauck, wehnberres/Winbers, Marckfelt, Cordeß, gerdeß, ridder, rüpping, rüschellinghofft, oßenkamp, herbert, hilbrinck, beckhofft, melcherrs, Ehbinghauß, möllerreß.
 
+### Festlegungen aus den Bildern 16–21 (1731–1732)
+- Mutter nur „sein Ehfrau“: Vorname leer, Familienname des Mannes in Mutter_NN.
+- Kind und Eltern mit verschiedenem Familiennamen (OER_KB003_1-017-02 Kind „gehrdeß“, Eltern „alberreß“): Eltern nach Wortlaut, Name beim Kind in die Bemerkung, `Vater_NN` in Unsicher.
+- Eltern erst nach den Paten genannt: als Eltern erfassen, Vermerk.
+- Lateinische Beugung bei Vornamen (`Cattarinam`, `Ehlisobetten`) wörtlich.
+- Fehlt „ehlicher“: „Ehelichkeit nicht genannt“ in die Bemerkung.
+- Zwei Paten mit einer Ortsangabe am Schluss: Ort beim zweiten Paten, Vermerk.
+- Weitere Namen: Koch, alberreß, tichgeß, fortman, willemeß, redemanß, tehllemanß, scheffer, nirmanß, Köhpper, bröchcker, büchcker, bertelleß, spränner, forcks, Kampß.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
