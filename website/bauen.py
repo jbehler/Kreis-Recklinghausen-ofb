@@ -288,15 +288,20 @@ def rollen_ids(personen):
     return {k: next(iter(v)) for k, v in ids.items() if len(v) == 1 and v <= bekannt}
 
 
+def ahsen_pids():
+    """Erwähnung (T:<Taufe>:K, H:<Heirat>:B/F) -> feste Personen-ID AHS00001 …, vergeben von ahsen/ofb_link.py."""
+    return {z["Erwaehnung"]: z["PID"] for z in lies(AHS / "pid_register.csv")}
+
+
 def familienrollen_ahsen():
     """Nur bereits verknüpfte Trauungen und Kindertaufen aus dem Ahsener OFB."""
     pfad = AHS / "ofb_familien.csv"
     rollen = defaultdict(set)
     if pfad.exists():
+        pids = ahsen_pids()
         for f in lies(pfad):
             for partner, rolle, elternteil in (("Mann", "Bräutigam", "Vater"), ("Frau", "Braut", "Mutter")):
-                # Ohne eigene Taufe ist die Person nur innerhalb dieser Ehe bestimmt.
-                bezug = f[partner + "_Taufe_ID"] or f["Heirat_ID"] + ":" + rolle
+                bezug = pids[f"H:{f['Heirat_ID']}:{'B' if partner == 'Mann' else 'F'}"]
                 rollen[f["Heirat_ID"], rolle].add(bezug)
                 for taufe in f["Kinder_Taufe_IDs"].split(","):
                     if taufe.strip():
@@ -999,9 +1004,9 @@ def familiennetz_ahsen(ziel, namen):
     """Familiennetz für Ahsen aus ahsen/ofb_familien.csv im Aufbau von familiennetz.json.
 
     Enthalten sind alle Heiraten mit den zugeordneten Kindern. Taufen ohne zugeordnete Heirat der Eltern und
-    Sterbefälle fehlen, solange sie nicht verknüpft sind. Personen heißen nach ihrer Taufe (AHS_KB009-031-03), ohne
-    bekannte Taufe nach Heirat und Rolle (AHS_KB013-032-05:B Bräutigam, :F Braut), Familien nach der Heirat. Die
-    Adressen bleiben so nach einem neuen Verknüpfungslauf gültig, außer eine Person erhält erst dann ihre Taufe."""
+    Sterbefälle fehlen, solange sie nicht verknüpft sind. Beim Aufbau heißen Personen nach ihrer Taufe
+    (AHS_KB009-031-03), ohne bekannte Taufe nach Heirat und Rolle (AHS_KB013-032-05:B Bräutigam, :F Braut),
+    Familien nach der Heirat. Ausgegeben wird die feste Personen-ID (AHS00001) aus ahsen/pid_register.csv."""
     pfad = AHS / "ofb_familien.csv"
     if not pfad.exists():
         return
@@ -1080,6 +1085,9 @@ def familiennetz_ahsen(ziel, namen):
             lebensdaten[pid] = [geburt.isoformat() if geburt else "", p["Taufe"], ""]
     daten["lebensdaten"] = lebensdaten
 
+    register = ahsen_pids()
+    feste_id = {pid: register[f"T:{pid}:K" if pid in taufen else f"H:{pid}"] for pid in personen}
+
     def quelle(id_, art, tag):
         q = dict(art=art, ort="Ahsen", datum=tag, link=links[id_])
         if art == "Taufe" and lebensdaten.get(id_, [""])[0]:
@@ -1094,7 +1102,7 @@ def familiennetz_ahsen(ziel, namen):
         for f in p["ehen"]:
             reihe.append((f["Frau"] if f["Mann"] == pid else f["Mann"], "Ehepartner"))
             reihe += [(k, "Kind") for k in f["kinder"]]
-        return [dict(id=i, name=anzeige[i], rolle=rolle, daten=lebensdaten.get(i, [])) for i, rolle in dict.fromkeys(reihe)]
+        return [dict(id=feste_id[i], name=anzeige[i], rolle=rolle, daten=lebensdaten.get(i, [])) for i, rolle in dict.fromkeys(reihe)]
 
     daten["lebensjahre"], daten["quellenanzahl"] = {}, {}
     pakete = defaultdict(dict)
@@ -1125,20 +1133,27 @@ def familiennetz_ahsen(ziel, namen):
             eintrag["weitereNamen"] = andere
         if wikitree.get(pid):
             eintrag["wikitree"] = wikitree[pid]
-        # Ein Paket je Buchseite: AHS_KB009-031-03 und AHS_KB013-034-02:B -> AHS_KB009-031 bzw. AHS_KB013-034
-        pakete[pid.rsplit("-", 1)[0]][pid] = eintrag
+        pakete[feste_id[pid][:-2]][feste_id[pid]] = eintrag   # AHS00123 -> AHS001.json
     ordner = ziel / "personen"
     ordner.mkdir(exist_ok=True)
     for gruppe, paket in pakete.items():
         (ordner / (gruppe + ".json")).write_text(
             json.dumps(paket, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for k in daten["knoten"]:
+        k[0] = feste_id.get(k[0], k[0])
+    for feld in ("wikitree", "geschlecht", "lebensdaten", "lebensjahre", "quellenanzahl"):
+        daten[feld] = {feste_id[pid]: wert for pid, wert in daten[feld].items()}
+    # Taufe oder Heirat mit Rolle -> feste ID: für die Suche nach einem Eintrag und für Links aus der Zeit davor
+    eintraege = {k[2:].removesuffix(":K"): pid for k, pid in register.items()}
+    daten["eintraege"] = eintraege
+    (ziel / "ahsen_eintraege.json").write_text(json.dumps(eintraege, separators=(",", ":")), encoding="utf-8")
     (ziel / "familiennetz_ahsen.json").write_text(
         json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # Liste „WikiTree-Links“ um die Ahsener Profile ergänzen
     pfad = ziel / "wikitree.json"
     liste = json.loads(pfad.read_text(encoding="utf-8"))
     liste += [dict(Ort="Ahsen", nachname=personen[pid]["Familienname"], vorname=personen[pid]["Vorname"], profile=ids)
-              for pid, ids in daten["wikitree"].items()]
+              for pid, ids in wikitree.items() if ids]
     pfad.write_text(json.dumps(liste, ensure_ascii=False), encoding="utf-8")
 
 

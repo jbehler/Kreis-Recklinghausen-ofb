@@ -315,7 +315,7 @@ body.netz-vollbild-offen { overflow: hidden; }
   // gruppen: art "g" = getrennte Gruppe (Komponente), art "t" = Teilgruppe, in = zugehörige Gruppe.
   // Ansichten: gesamt | gruppe (g<n> Gruppe, t<n> Teilgruppe darin hervorgehoben) | person (Umfeld).
   // Je weiter vergrößert, desto mehr Namen: Gruppen → Teilgruppen → Familien → Personen.
-  // Die Adresse merkt sich die Ansicht: #Horneburg/netz/haupt (= g1), …/netz/g12, …/netz/t3, …/netz/I00123, #Ahsen/netz/AHS_KB009-031-03.
+  // Die Adresse merkt sich die Ansicht: #Horneburg/netz/haupt (= g1), …/netz/g12, …/netz/t3, …/netz/I00123, #Ahsen/netz/AHS00123.
   const MARKUP = `
     <div class="netz-zahlen" data-n="zahlen"></div>
     <div class="n-ansicht" data-n="ansicht">
@@ -507,6 +507,10 @@ body.netz-vollbild-offen { overflow: hidden; }
     const suchtext = vorschlaege.map(klein);
     const alteSuchtexte = knoten.map((_, i) => klein(nameMitId(i)));
     const nachId = new Map(knoten.map((k, i) => [k[0], i]));
+    // Ahsen: Personen auch über Taufe oder Heirat finden, ältere Links nennen diese statt der festen ID.
+    const eintraege = daten.eintraege || {};
+    for (const [eintrag, pid] of Object.entries(eintraege)) alteSuchtexte[nachId.get(pid)] += ' · ' + klein(eintrag);
+    ofbMerkliste.umstellen(eintraege);
     const alle = knoten.map((_, i) => i);
     const gruppeNachId = new Map(gruppen.map((g) => [g.id, g]));
     const sammeln = (feldNr) => {
@@ -972,7 +976,8 @@ body.netz-vollbild-offen { overflow: hidden; }
       if (t === 'gesamt') return {art: 'gesamt'};
       if (t === 'haupt') return {art: 'gruppe', gruppe: 'g1'};
       if (gruppeNachId.has(t) || (/^g\d+$/.test(t) && komponenten.has(Number(t.slice(1))))) return {art: 'gruppe', gruppe: t};
-      if (nachId.has(t)) return {art: 'person', person: nachId.get(t)};
+      const pid = Object.hasOwn(eintraege, t) ? eintraege[t] : t;
+      if (nachId.has(pid)) return {art: 'person', person: nachId.get(pid)};
       return null;
     }
     function pfadVon(v) {

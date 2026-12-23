@@ -6,7 +6,7 @@ window.ofbMerkliste = (() => {
   function lesen() {
     try {
       const ids = JSON.parse(localStorage.getItem(schluessel) || '[]');
-      if (Array.isArray(ids)) return new Set(ids.filter(id => typeof id === 'string' && /^(?:[IA]\d+|AHS_KB[\d_]+-\d+-\d+(?::[BF])?)$/.test(id)));
+      if (Array.isArray(ids)) return new Set(ids.filter(id => typeof id === 'string' && /^(?:(?:I|A|AHS)\d+|AHS_KB[\d_]+-\d+-\d+(?::[BF])?)$/.test(id)));
     } catch (fehler) {
       if (!(fehler instanceof SyntaxError)) dauerhaft = false;
     }
@@ -77,11 +77,20 @@ window.ofbMerkliste = (() => {
     }
   }
 
+  // Früher gemerkte Ahsener Personen (Taufe oder Heirat) auf die feste ID umstellen.
+  function umstellen(eintraege) {
+    for (const alt of [...personen]) {
+      if (!Object.hasOwn(eintraege, alt)) continue;
+      setzen(alt, false);
+      setzen(eintraege[alt], true);
+    }
+  }
+
   function beobachten(aktualisieren) {
     for (const pid of personen) aktualisieren(pid, true);
     const wechsel = ev => aktualisieren(ev.detail.pid, ev.detail.aktiv);
     ereignisse.addEventListener('wechsel', wechsel);
     return () => ereignisse.removeEventListener('wechsel', wechsel);
   }
-  return {setzen, verbinden, beobachten, kaestchen, get dauerhaft() { return dauerhaft; }};
+  return {setzen, verbinden, beobachten, umstellen, kaestchen, get dauerhaft() { return dauerhaft; }};
 })();
