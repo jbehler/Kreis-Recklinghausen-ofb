@@ -149,5 +149,15 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Jahresvermerke 1764–1768: 25, 32, 26, 19, 24 und 1 auswärtig, alle passend.
 - Berents (Sinsen, Speckhorn; `Berents cond: Isenbrants`) ist ein eigener Name, nicht Berenbrock.
 
+### Festlegungen aus den Bildern 76–81 (1769–1771)
+- Erwachsenentaufe (079-06): Name des Täuflings ganz ins Kindfeld, Vater- und Mutterfelder leer, wenn keine Eltern genannt sind. Herkunft, Alter und Stand in die Bemerkung. Eine frühere Religion nur nennen, wenn das Buch sie nennt, sonst als Vermutung kennzeichnen.
+- Unverbundener Hof- oder Beiname hinter „Conjugum“ (`Schulte`, `Lensman`): mit Komma beim Vater („Schulte, Lensman“), Wortlaut in die Bemerkung.
+- Zwilling nur als verstorben erwähnt, ohne eigene Taufe (079-12): in die Bemerkung des getauften Kindes, kein eigener Eintrag.
+- „in novo fonte“ zu Ostern und Pfingsten: „im neuen Taufwasser“.
+- Vom Pastor mit „a“ und „b“ berichtigte Reihenfolge: IDs nach der Stelle auf der Seite.
+- Beim Kind wiederholter Familienname: nur in die Bemerkung.
+- „P. Mission.“ (Pater Missionarius) als Täufer in die Bemerkung.
+- Jahresvermerke 1769–1771: 30, 26 (davon 2 auswärtig), 23, alle passend.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
