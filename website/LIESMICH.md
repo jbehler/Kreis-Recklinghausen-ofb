@@ -110,6 +110,12 @@ den Ausschnitt. Im Vollbild genügen ein Finger zum Verschieben und das Mausrad 
 Bei fokussierter Wolke verschieben Umschalt- und Pfeiltasten den Ausschnitt.
 „Einpassen“ oder die Taste 0 zeigt wieder das ganze Bild.
 
+**Teilgruppen im Familiennetz** – Eine farbige Linie verbindet eine Person mit einer
+Familie in einer anderen Teilgruppe. Jedes Ende trägt die Farbe seiner Teilgruppe.
+In der Gruppenübersicht hebt die Maus die direkten Nachbarn hervor. Nach Auswahl
+einer Teilgruppe sind dieselben Nachbarn unter dem Netz verlinkt. Grundlage sind
+die Kanten im Netz. Mehrere Kanten zur selben Gruppe ergeben nur einen Link.
+
 **Navigation im Familiennetz** – „Zurück“ neben dem Vollbildschalter und „Zurück“ am
 Navigationspfad verwenden denselben Verlauf. Ohne vorherigen Schritt im Netz geht
 es zur übergeordneten Gruppe. Der Pfeil ↑ führt unabhängig vom Verlauf eine Ebene
