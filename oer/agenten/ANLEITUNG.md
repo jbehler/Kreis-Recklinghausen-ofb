@@ -183,5 +183,18 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Jahresvermerke: 1778 38 mit 6 auswärtigen, passend; 1779 27, passend; 1780 29, vorhanden 30 (wohl ohne den Nachtrag 097-17).
 - Letzte Taufe 23.4.1781. Danach schreibt Pastor Schmitz nur noch im neuen Taufbuch (Beginn 177?, letzte Ziffer überschrieben), das bei Matricula nicht vorliegt.
 
+## KB003_2 Heiraten 1737–1781
+- Seitenzählung läuft vom Taufbuch weiter: Bild 2 = 96a/97, Bild 6 = 100a/101. S. 96a–97a „Nomina Dimissorum“ (1775–1781, Hand Pastor Schmitz), ab S. 98 „Nomina Conjugatorum“.
+- Dimissoriale und Taufscheine sind keine Trauungen: nummerierte `!`-Zeilen mit Wortlaut. Die Heiraten beginnen deshalb auf Bild 3 mit 003-08.
+- Eltern werden nicht genannt, Herkunft selten. Zeugen stehen im Buch im Ablativ, im Feld Vorname im Nominativ und Familienname in Buchform.
+- „rite proclamati“, „coram me“ (mit Namen des Pastors), Dispens, vorgelegte Dimissoriale und „adolescentes“ (beide ledig) in die Bemerkung.
+
+### Festlegungen aus den Bildern 1–6 (1737–1748)
+- Pastor Blanckenheim 22.1.1737–4.11.1745, danach Pastor Holz. Jahresvermerke 1737–1745 passen, nur 1742 nennt 9, vorhanden 10 (die Summe „50“ Ende 1743 bestätigt 10).
+- S. 100 f.: Holz trägt 1746–1750 aus dem Gedächtnis nach, weil die Einträge böswillig aus dem Buch genommen wurden (Notiz auf Bild 5). Nicht in Zeitfolge, wohl unvollständig. Kein Jahr belegbar: Datum_ISO leer, möglicher Zeitraum in der Bemerkung.
+- „Item“ ohne Datum: Datum vom Eintrag davor, `Datum` in Unsicher.
+- Gestrichene Einträge als `!`-Zeile mit Verweis auf die gültige Fassung.
+- Verweise auf spätere Notizen: Collard (005-02) „inter copulatos anno 1772“ (Ziffer verbessert, vielleicht 1774) und 005-06 „vide hic infra 1775?“. Bei diesen Jahren suchen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
