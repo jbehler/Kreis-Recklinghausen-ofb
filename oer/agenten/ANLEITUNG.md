@@ -167,5 +167,13 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Eltern verschieden geschrieben (`KornMuller`, `KornMühlers`): Beinamen mit früheren Taufen derselben Eltern vergleichen, abweichende Lesung melden.
 - Jahresvermerke: 1772 21, vorhanden 22 (ein Zwillingspaar, vielleicht als eine Taufe gezählt); 1773 39, passend.
 
+### Festlegungen aus den Bildern 88–93 (1774–1778)
+- Vaterschaft erst nach der Taufe bestritten (092-10): Taufe nach dem ursprünglichen Wortlaut mit Vater, `Vater_VN, Vater_NN` in Unsicher, die Erklärung als `!`-Zeile „Berichtigung“ mit ID. Steht schon im Taufeintrag selbst, dass der Ehemann das Kind nicht anerkennt, bleiben die Vaterfelder leer (Bilder 58–63).
+- Vater und Mutter an verschiedenen Orten: Vater_Ort_Hof leer, beides in die Bemerkung.
+- „in tantum legitimus“ (Eltern erst am Tauftag getraut): in die Bemerkung.
+- Nachträge außer der Folge: ID nach der Stelle auf der Seite.
+- „m.“ und „v.“ zwischen Namen (wohl „modo“, „vel/vulgo“) im Wortlaut lassen, Deutung in die Bemerkung.
+- Jahresvermerke: 1774 26 und ein Nachtrag, passend; 1775 24, passend; 1776 23, vorhanden 24; 1777 32, passend.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
