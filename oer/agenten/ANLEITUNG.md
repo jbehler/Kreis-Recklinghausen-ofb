@@ -120,7 +120,7 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Weitere Namen: schwacke, fleitman, crusen, goslick/gosling, wenber(s), redeman, steven, gaus, offer, lautermans, brinckman, Scholven, berckenkamps, geisman, priors, Herbet, feijrtag.
 
 ### Festlegungen aus den Bildern 58–63 (1754–1759)
-- Pastor Holz schreibt bis 31.8.1755 und stirbt. Danach eine sauberere Hand mit langem s in Kürzungen (`Joes`, `Patrinis`), Vornamen meist schon im Nominativ. Zusätze von Pastor J. J. Schmitz („addidi 28 Martii 1780“, Zeichen # oder +) zu Namen, Höfen und Stand: Ort oder Hof in Vater_Ort_Hof, Wortlaut in die Bemerkung.
+- Pastor Holz (Holtz) schreibt bis 31.8.1755, er starb am 11.1.1760 (Bericht auf Bild 65). Von September 1755 bis 12.11.1760 eine sauberere Hand, vielleicht Pater Juventius Everman, der dem Pastor einige Jahre half. Sie schreibt mit langem s in Kürzungen (`Joes`, `Patrinis`), Vornamen meist schon im Nominativ. Zusätze von Pastor J. J. Schmitz („addidi 28 Martii 1780“, Zeichen # oder +) zu Namen, Höfen und Stand: Ort oder Hof in Vater_Ort_Hof, Wortlaut in die Bemerkung.
 - `inquilini`, `Hürling` (Heuerling), `famulantes`: Hof in Vater_Ort_Hof, Stand in die Bemerkung.
 - Ehemann erkennt das Kind nicht an: Vaterfelder leer, `Vater_VN, Vater_NN` in Unsicher, Wortlaut in die Bemerkung.
 - Monat gestrichen und zwei Monate möglich: Datum_ISO nur Jahr.
@@ -128,6 +128,16 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Eintrag von zwei Händen: normale Taufe mit Vermerk.
 - Jahresvermerke: 1755 26 (29 Einträge, wohl ohne drei Nachträge), 1756 28, 1757 19, 1758 23.
 - Schreibung wechselt: Wenmer/wenber, Ribbrock/ridbroch, Schepers/Scepers/schoeffers, Uhlenbrock/ulenbroch, Tröschen/Trösken, seijlle/schille.
+
+### Festlegungen aus den Bildern 64–69 (1759–1764)
+- Ab 065-13 (14.12.1760) schreibt Pastor J. J. Schmitz, er tauft selbst ab 12.2.1761. Andere Täufer in die Bemerkung.
+- `s` mit Strich zwischen zwei Namen als „s“ schreiben, „sive“ nur in der Bemerkung.
+- Zweiter Familienname ohne Zeichen über der Zeile (`Schulte` über „et“ hinter dem Vater, 065-03; `Degener`, 065-08): nach der Stellung auf Vater und Mutter verteilen, `Vater_NN, Mutter_NN` in Unsicher, ursprünglicher Wortlaut in die Bemerkung. Steht der Zusatz nicht erkennbar bei einem Elternteil, bleibt der alte Wortlaut (057-16).
+- Vater eines unehelichen Kindes nur nach Angabe der Mutter: eintragen, `Vater_VN, Vater_NN` in Unsicher, Wortlaut in die Bemerkung.
+- Geburtstag genannt: „geb. T.M.JJJJ“ mit Wortlaut in die Bemerkung. Datum bleibt der Tauftag.
+- Pate vertreten: „X, vertreten durch Y“ im selben Patenfeld.
+- Jahresvermerke 1759–1763: 30, 24, 18, 28, 28, alle passend.
+- Weitere Beinamen: Kuiper alias Schulte, Kuiper alias Hermes, Otte s Bresser, Otte modo Burstede, Greve s Neuwirth, Schroeder s Otte, Beckman alias Straetner, Schwacke cond: Broichmans, Schulte cond: Ulpenichs.
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
