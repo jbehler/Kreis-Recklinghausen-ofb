@@ -361,5 +361,11 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Weichen Kind und Mutter im Familiennamen ab (097-05 Beckmann/Beckhoff): beides wörtlich lassen und vermerken.
 - „Tochter der Wittwe …“ in der Namensspalte: Mutter ins Feld Eltern. Fehlendes Alter: Feld leer, Vermerk.
 
+### Festlegungen aus den Bildern 100–108 (Mai 1845–November 1848)
+- Zwillinge unter einem Eintrag („17. et 18.“): zwei Datensätze mit gleichem Ausschnitt, gegenseitiger Verweis in der Bemerkung.
+- Gestrichener Eintrag, der an anderer Stelle gültig steht: nur unter Sonstiges. Angaben, die nur dort stehen (103-09 Eltern), in die Bemerkung des gültigen Eintrags, nicht ins Feld.
+- Abweichender Begräbnisort („in loco non benedicto“, 108-04): Wortlaut in die Bemerkung. „arm“ in der Spalte Stand ebenso.
+- Die Mutter in 098-08 („Hösster?“) heißt in 100-09 „Hörster“. „Markmann?“ (080-04) ist durch 102-02 gestützt. Lautermann/Lantermann (064-04, 072-03, 100-04, 103-02) ist noch am Bild zu vergleichen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
