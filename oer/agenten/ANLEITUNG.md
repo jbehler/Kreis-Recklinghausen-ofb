@@ -203,5 +203,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Kürzungen von Schmitz (Joan:, Henr:, Herman:) wörtlich. „eodem“ gilt als sicheres Datum, wenn der Tag davor sicher ist.
 - Eine Frau kann bei der Wiederheirat den Hofnamen des ersten Mannes tragen (010-15 Maria Bönte = Maria Sandmans, 008-01). Namen wie im Eintrag, Hinweis in die Bemerkung.
 
+### Festlegungen aus den Bildern 13–18 (1765–Januar 1773)
+- Durchgehend Pastor Schmitz. Jahresvermerke 1765–1772 zu den Paaren passen alle.
+- Tauf- und Ledigenzeugnisse gelten wie Dimissoriale, der Pastor zählt sie mit. Auswärts geschlossene Ehen, die er bei den Paaren mitzählt (013-02, 015-01), als Heirat erfassen, Trauort in die Bemerkung.
+- Erneuerung einer Ehe (013-12): nummerierte `!`-Zeile mit ID der Trauung, keine zweite Heirat.
+- Eintrag über zwei Seiten desselben Bildes: Ausschnitt der ersten Seite, Fortsetzung in der Bemerkung.
+- „s“ zwischen Namen (sive) wörtlich lassen. Küster ohne Vornamen: „Küster (Custos) Cremer“ im Zeugenfeld.
+- Passt der Wochentag nicht zum Datum, das Datum nach dem Wortlaut übernehmen und die Abweichung in der Bemerkung nennen.
+- Notiz zu Collard (005-02) gefunden: 017-13, 24.1.1772. Noch offen „1775?“ zu 005-06 und „177?“ zu OER_KB003_1-056-07.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
