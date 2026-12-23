@@ -21,6 +21,7 @@ window.dash = (() => {
     wikitree: 'daten/wikitree.json',
     familiennetz: 'daten/familiennetz.json',
     familiennetz_ahsen: 'daten/familiennetz_ahsen.json',
+    ortsstammbaeume: 'daten/ortsstammbaeume.json',
     kindersterblichkeit: 'daten/kindersterblichkeit.csv',
     erstes_kind: 'daten/erstes_kind.csv',
     lebensalter: 'daten/lebensalter.csv',

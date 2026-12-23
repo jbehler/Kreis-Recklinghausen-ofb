@@ -5,7 +5,7 @@
     python3 website/bauen.py --ohne-netz   Familiennetz überspringen (schneller, braucht kein numpy)
 
 Die Seite selbst (HTML/JS/CSS) liegt in website/seite/ und wird unverändert kopiert.
-Erzeugt werden nur die Datensätze in _site/daten/ und die Wortwolken in _site/bilder/.
+Datensätze, Wortwolken und PDF-Tafeln entstehen in _site/.
 _site/ wird nicht eingecheckt; GitHub Actions baut und veröffentlicht sie bei jedem Push auf main.
 
 Namen bleiben in den Quelldaten quellengetreu. Nur hier, für die Auswertung, werden
@@ -998,6 +998,8 @@ def familiennetz(ziel, namen, netznamen, wikitree):
     daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
                            if p["Geschlecht"] in ("m", "w")}
     (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    from ortsstammbaum import erzeugen
+    return erzeugen(ziel.parent, "Horneburg", daten, {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")})
 
 
 def familiennetz_ahsen(ziel, namen):
@@ -1009,7 +1011,7 @@ def familiennetz_ahsen(ziel, namen):
     Familien nach der Heirat. Ausgegeben wird die feste Personen-ID (AHS00001) aus ahsen/pid_register.csv."""
     pfad = AHS / "ofb_familien.csv"
     if not pfad.exists():
-        return
+        return []
     sys.path.insert(0, str(HOR))
     from netzwerk import netz_berechnen
     taufen = {t["ID"]: t for t in lies(AHS / "taufen_ahsen.csv")}
@@ -1155,6 +1157,8 @@ def familiennetz_ahsen(ziel, namen):
     liste += [dict(Ort="Ahsen", nachname=personen[pid]["Familienname"], vorname=personen[pid]["Vorname"], profile=ids)
               for pid, ids in wikitree.items() if ids]
     pfad.write_text(json.dumps(liste, ensure_ascii=False), encoding="utf-8")
+    from ortsstammbaum import erzeugen
+    return erzeugen(ziel.parent, "Ahsen", daten, {feste_id[pid]: p for pid, p in personen.items()})
 
 
 def belegte_jahre(geburt, eintraege):
@@ -1527,9 +1531,12 @@ def main():
     ds_entscheidungen(daten)
     ds_quellen_zeit(daten, ds_quellen(daten))
     wikitree = ds_wikitree(daten)
+    katalog = {}
     if not a.ohne_netz:
-        familiennetz(daten, namen, netznamen, wikitree)
-        familiennetz_ahsen(daten, namen)
+        katalog["Horneburg"] = familiennetz(daten, namen, netznamen, wikitree)
+        katalog["Ahsen"] = familiennetz_ahsen(daten, namen)
+    (daten / "ortsstammbaeume.json").write_text(
+        json.dumps(katalog, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     wortwolken(wolke, bilder, daten)
     (daten / "stand.json").write_text(json.dumps({"erzeugt": date.today().isoformat()}), encoding="utf-8")
     versionieren(ziel)
