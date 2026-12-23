@@ -283,5 +283,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Randbuchstaben a, b, c geben die richtige Reihenfolge an: IDs nach der Stelle auf der Seite, Reihenfolge in die Bemerkung.
 - Im Spicker oder Haus eines anderen (`in Boente Spick.`, `in Kuhrs Hauß`): in Stand_Beruf_Ort, kein Beiname.
 
+### Festlegungen aus den Bildern 13–18 (Oktober 1794–März 1800)
+- Pastor J. J. Schmitz starb im August 1796 (014-15). Die Hand vom 21.2.1794 schreibt weiter. Ende 1799 beglaubigt „Bornheim“, ob er der Schreiber ist, ist offen.
+- „obiit“, „defunctus“: vorn der Todestag. „sepultus est“: vorn der Begräbnistag. Ab April 1797 stehen meist beide Tage im Eintrag.
+- Tag im Falz: Lassen die lesbare Endung und das andere Datum nur einen Tag zu (`…5 Aug.`, begraben 27.), volles Datum, nichts in Unsicher, Vermerk in der Bemerkung. Bleiben mehrere Tage möglich, nur Jahr und Monat.
+- „nocte praecedente defuncta“: Tod am Vortag, beide Daten in Unsicher.
+- Verbesserter Vorname: gültige Fassung im Feld, die gestrichene in die Bemerkung.
+- „in campo martio“ (016-04, wohl als Soldat gefallen) in Todesursache.
+- 1794–1799 keine Jahreszahlen des Pastors, ein Abgleich ist nicht möglich.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
