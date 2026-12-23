@@ -45,8 +45,9 @@ Die Website übernimmt Titel, Datum und Seite aus dem Deutschen Zeitungsportal.
 **Familiennetz Ahsen** – `familiennetz_ahsen()` in `bauen.py` bildet Personen und Familien aus
 `ahsen/ofb_familien.csv` und nutzt für die Lage `netz_berechnen()` aus `horneburg/netzwerk.py`. Enthalten sind alle
 Heiraten mit den zugeordneten Kindern. Taufen ohne zugeordnete Heirat der Eltern und Sterbefälle fehlen noch.
-Personen-ID ist die Taufe (`AHS_KB009-031-03`), ohne bekannte Taufe die Heirat mit Rolle (`AHS_KB013-032-05:B`
-Bräutigam, `:F` Braut), Familien-ID ist die Heirat. Die Personenpakete liegen je Buchseite unter `daten/personen/`.
+Personen-ID ist die feste PID `AHS00001` … aus `ahsen/pid_register.csv`, Familien-ID ist die Heirat. Suche und ältere
+Links verstehen auch die Taufe (`AHS_KB009-031-03`) und die Heirat mit Rolle (`AHS_KB013-032-05:B` Bräutigam, `:F`
+Braut), die Zuordnung steht in `daten/ahsen_eintraege.json`.
 Welche Orte ein Netz haben, steht in `window.ofbNetze` in `index.html`. Beim Ortswechsel wird das Netz neu aufgebaut.
 
 **Personenseite** – Die Personenkarten in Familiennetz, Stammbäumen und Beziehungsdiagrammen
@@ -93,8 +94,7 @@ Person ins erste freie Feld. Bereits ausgewählte Personen werden nur fokussiert
 Sind alle drei Felder belegt, bleiben sie unverändert. „Verbindung zeigen“ startet die Suche.
 Das × im jeweiligen Suchfeld entfernt nur diese Person aus der Verbindung.
 Die übrigen Felder und die Merkliste bleiben erhalten.
-In Horneburg zählt die PID, in Ahsen die verknüpfte eigene Taufe oder die Rolle in
-einer bestimmten Ehe aus `ofb_familien.csv`. Die Zeitspanne bezeichnet die Jahre
+In Horneburg und Ahsen zählt die feste PID. Die Zeitspanne bezeichnet die Jahre
 der Nennungen. Einträge ohne Zuordnung stehen separat. „Chronologisch“ zeigt dieselben
 Nennungen in zeitlicher Folge und ist ohne Zuordnungen die einzige Ansicht.
 

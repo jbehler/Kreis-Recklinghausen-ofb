@@ -1,7 +1,7 @@
 (() => {
-  const {adresse, art, datumText, element, laden, link, ort, zeichnen, zuordnungstexte} = ofbPersonen;
+  const {adresse, art, datumText, element, festeId, laden, link, ort, zeichnen, zuordnungstexte} = ofbPersonen;
   const feld = id => document.getElementById('person-' + id);
-  const id = new URLSearchParams(location.search).get('id');
+  let id = new URLSearchParams(location.search).get('id');
   const netz = document.querySelector('.person-pfad a');
   netz.href = './#' + ort(id) + '/netz';
   netz.textContent = '← Familiennetz ' + ort(id);
@@ -133,6 +133,11 @@
     status.textContent = 'Personendaten werden geladen …';
     let person;
     try {
+      const neu = await festeId(id);
+      if (neu !== id) {
+        id = neu;
+        history.replaceState(null, '', adresse(id) + location.hash);
+      }
       person = await laden(id);
     } catch {
       const erneut = element('button', 'Erneut versuchen');

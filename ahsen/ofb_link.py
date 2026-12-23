@@ -32,6 +32,7 @@ sys.path.insert(0, str(WURZEL / "website"))
 
 import ofb
 from ofb import vorname_norm
+from feste_ids import feste_ids
 from bauen import Namen, namensschluessel, geburt_aus_bemerkung, alter_aus_angabe
 
 # Zusätzliche Vornamen-Normierungen (wie horneburg/ofb_link.py)
@@ -297,6 +298,32 @@ def lade_manuell():
             if ziel == "*":
                 nein.add((typ, q, "*"))
     return ja, nein
+
+
+def personen_ids(familien):
+    """Feste PID AHS00001 … für jede Person im Familiennetz, Register ahsen/pid_register.csv.
+
+    Erwähnungen wie in Horneburg: T:<Taufe>:K (Täufling), H:<Heirat>:B/F (Brautleute). Alle Heiraten derselben
+    Taufe gehören zu einer Person. Neue Personen erhalten die nächste freie Nummer nach Datum."""
+    erwaehnungen, datum = defaultdict(list), {}
+    for f in familien:
+        for partner, rolle in (("Mann", "B"), ("Frau", "F")):
+            heirat = f"H:{f['Heirat_ID']}:{rolle}"
+            taufe = f[partner + "_Taufe_ID"]
+            person = f"T:{taufe}:K" if taufe else heirat
+            erwaehnungen[person].append(heirat)
+            datum.setdefault(person, f["Heirat"] or "9999")
+        for kind in filter(None, f["Kinder_Taufe_IDs"].split(",")):
+            erwaehnungen[f"T:{kind}:K"]
+    taufdatum = {t["ID"]: t["Datum_ISO"] or "9999" for t in lies_csv(AHS / "taufen_ahsen.csv")}
+    gruppen, ordnung = [], []
+    for person, heiraten in erwaehnungen.items():
+        ist_taufe = person.startswith("T:")
+        gruppen.append(([person] if ist_taufe else []) + heiraten)
+        ordnung.append((taufdatum[person[2:-2]] if ist_taufe else datum[person], person))
+    ids = feste_ids(gruppen, ["AHS"] * len(gruppen), ordnung, {"AHS": 5}, AHS / "pid_register.csv",
+                    AHS / "pid_verlauf.csv", "Erwaehnung", "PID")
+    return len(ids)
 
 
 def main():
@@ -616,6 +643,8 @@ def main():
         fam_zeilen,
     )
 
+    n_personen = personen_ids(lies_csv(AHS / "ofb_familien.csv"))
+
     n_ht_auto = sum(1 for z in auto_zeilen if z[1] == "Heirat->Taufe")
     n_th_auto = sum(1 for z in auto_zeilen if z[1] == "Taufe->Heirat")
     n_ht_vor = sum(1 for z in vorschlag_zeilen if z[1] == "Heirat->Taufe")
@@ -625,6 +654,7 @@ def main():
     print(f"  Heirat->Taufe: {n_ht_auto} automatisch (von {len(heiraten)*2} Partnern), {n_ht_vor} Vorschläge")
     print(f"  Taufe->Heirat: {n_th_auto} automatisch, {n_th_vor} Vorschläge")
     print(f"  Familien mit Kindern: {fam_mit_kind} von {len(heiraten)} Ehen -> ofb_familien.csv")
+    print(f"  Personen mit fester ID: {n_personen} -> pid_register.csv")
 
 
 if __name__ == "__main__":
