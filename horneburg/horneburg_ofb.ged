@@ -16329,18 +16329,6 @@
 1 NAME Anna Maria /Hulsman/
 1 SEX F
 1 FAMS @F00793@
-0 @I02110@ INDI
-1 NAME Catharina Margaretha /Wetterkamp/
-1 SEX F
-1 CHR
-2 DATE 24 SEP 1730
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Joannes Plaas, Catharina Margaretha Bühlmans?
-2 SOUR @S4@
-3 PAGE KB002_1, Bild 9, S. 14: 24 7bris [1730]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=9 (ID HOR_KB002_1-009-04)
-1 NOTE Taufeintrag unsicher: Pate2
-1 FAMC @F00784@
 0 @I02111@ INDI
 1 NAME Franciscus /Clement/
 1 SEX M
@@ -21201,6 +21189,20 @@
 0 @I02621@ INDI
 1 NAME Catharina Margaretha /Wetterkamp/
 1 SEX F
+1 CHR
+2 DATE 24 SEP 1730
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Joannes Plaas, Catharina Margaretha Bühlmans?
+2 SOUR @S4@
+3 PAGE KB002_1, Bild 9, S. 14: 24 7bris [1730]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=9 (ID HOR_KB002_1-009-04)
+1 NOTE Taufeintrag unsicher: Pate2
+1 NOTE Identifizierung: Catharina Margaretha Wetterkamp, die am 4. Mai 1751 Wenceslaus Kiepe heiratete (HOR_KB002_2-015-06), wurde am 24. September 1730 als Tochter von Joannes Vincentius Wetterkamp und Anna
+2 CONC  Gertrudis Plaas getauft (HOR_KB002_1-009-04). Die Trauung nennt keine Eltern. Nur diese Horneburger Taufe stimmt in beiden Vornamen überein. Bei der Hochzeit war sie 20 Jahre alt, bei der Taufe der Z
+2 CONC willinge am 21. Juni 1761 (HOR_KB002_1-038-01) (HOR_KB002_1-038-02) war sie 30. Angelina Catharina (HOR_KB001_1-053-02) und Maria Margareta (HOR_KB001_1-054-03) wären damals bereits 54 bzw. 52 Jahre a
+2 CONC lt gewesen. Die Entlassung nach Datteln 1750 nennt nur Margaretha Wetterkamp (HOR_KB002_2-015-05). Auch die Patenschaft einer Catharina Margaretha Wetterkamp bei Martinus Mües und Catharina Elisabetha
+2 CONC  Budde im September 1751 (HOR_KB002_1-028-02) passt zum Familienzusammenhang.
+1 FAMC @F00784@
 1 FAMS @F00900@
 0 @I02622@ INDI
 1 NAME Elisabetha /Reckman/
@@ -95608,10 +95610,10 @@
 2 SOUR @S78@
 3 PAGE KB002_2, Bild 7, S. 109 (56): 1ma 9bris Anno 1729
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=7 (ID HOR_KB002_2-007-08)
-1 CHIL @I02110@
 1 CHIL @I02151@
 1 CHIL @I02215@
 1 CHIL @I02268@
+1 CHIL @I02621@
 0 @F00785@ FAM
 1 HUSB @I02085@
 1 WIFE @I02086@

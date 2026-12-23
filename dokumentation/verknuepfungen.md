@@ -12,6 +12,8 @@
 Benötigt: Python 3.10+, Pillow (für tile.py), python-gedcom (nur zur GEDCOM-Prüfung).
 ## Stand (Dezember 2026)
 
+- Mues und Schencke (Entscheidungsseite `mues_wetterkamp`, W1–W3 von Jörg bestätigt) sind über Wetterkamp und Kiepe mit dem Hauptnetz verbunden. Die Ehe von Hermannus Wetterkamp und Anna Margareta Schencke [[HOR_KB001_2-015-05]] gehört zur Taufe von Joes Vincentius [[HOR_KB001_1-048-12]]. Bei einer Taufe mit nur einem genannten Elternteil übernimmt `ofb_link.py` eine ausdrücklich bestätigte Zuordnung `Taufe->Heirat` in die Familie, ohne dem Taufbeleg einen weiteren Namen hinzuzufügen. Joes Vincentius heiratete Anna Gertrudis Plaas [[HOR_KB002_2-007-08]]. Ihre Tochter Catharina Margaretha [[HOR_KB002_1-009-04]] heiratete Wenceslaus Kiepe [[HOR_KB002_2-015-06]]. Die Begründungen stehen in `verknuepfungen_manuell.csv`, die Entscheidungen in `mues_wetterkamp_vorschlaege.csv`.
+
 - Die Trauung Kalb × Rothe 1923 wird aus dem Horneburger Taufvermerk als ergänzende Heirat [[HOR_KB007-052-10-H]] in `horneburg/auswaertige_eintraege.csv` geführt. Die Dattelner Sterbeurkunde [[DAT_STA_S_1994-028]] belegt dort die Identität der Braut und ist als Quelle im GEDCOM und in den WikiTree-Begründungen zitierbar. Der Scan liegt bei Jörg. Die Verknüpfungen der Ehepartner mit ihren Taufen und der Sterbeurkunde mit Maria Ida Rothe stehen als `Person=Person` in `verknuepfungen_manuell.csv`.
 
 - Offene Fälle mit konkurrierenden Zuordnungen stehen in `horneburg/offene_faelle.md` (Fall 17: Taufe Anna Maria Franziska Schwarzhof 1815 = Ehefrau Ketteler † 1893 oder Ehefrau Veidt † 1899 Hörde?).

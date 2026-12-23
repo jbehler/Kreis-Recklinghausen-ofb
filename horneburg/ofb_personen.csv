@@ -2153,7 +2153,6 @@ I02106;Henricus;Berse;m;;;1730-08-05 (HOR_KB002_2-007-10);;;;F00794;;;;
 I02107;Anna Catharina;Wehling;w;;;1730-08-05 (HOR_KB002_2-007-10);;;;F00794;;;;
 I02108;Wilhelmus;Theel;m;;;1730-09-05 (HOR_KB002_2-007-11);;;;F00793;;;;
 I02109;Anna Maria;Hulsman;w;;;1730-09-05 (HOR_KB002_2-007-11);;;;F00793;;;;
-I02110;Catharina Margaretha;Wetterkamp;w;1730-09-24;HOR_KB002_1-009-04;;;;F00784;;;;;
 I02111;Franciscus;Clement;m;1730-10-01;HOR_KB002_1-009-05;;;;F00791;;;;;
 I02112;Josephus;Clement;m;;;;;;;F00791;;;;
 I02113;Anna Maria;Stecke;w;;;;;;;F00791;;;;
@@ -2664,7 +2663,7 @@ I02617;Nicolaus Franciscus Josephus;Fleitman;m;1751-02-19;HOR_KB002_1-027-06;;17
 I02618;Johann Melchior;Schulte;m;;;1751-05 (HOR_KB002_2-015-07);;;;F00901;;;;
 I02619;Anna Gertrud;Kiepe;w;;;1751-05 (HOR_KB002_2-015-07);;;;F00901;;;;
 I02620;Joannes Wenceslaus;Kipe;m;;;1751-05-04 (HOR_KB002_2-015-06);;;;F00900;;;;
-I02621;Catharina Margaretha;Wetterkamp;w;;;1751-05-04 (HOR_KB002_2-015-06);;;;F00900;;;;
+I02621;Catharina Margaretha;Wetterkamp;w;1730-09-24;HOR_KB002_1-009-04;1751-05-04 (HOR_KB002_2-015-06);;;F00784;F00900;;;;
 I02622;Elisabetha;Reckman;w;;;;1751-05-09;HOR_KB002_3-018-11;;;;;;
 I02623;Maria Elisabetha;Hemman;w;1751-05-13;HOR_KB002_1-027-07;;;;F00857;;;;;
 I02624;Gertrudis;Hessgens;w;;;;1751-05-14;HOR_KB002_3-018-12;;;;;;
