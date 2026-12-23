@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Erzeugt aus verknuepfungen_manuell.csv (Spalte Begruendung) Texte für WikiTree-Biografien.
 python3 begruendung.py  -> wikitree_begruendungen.txt
+Dazu Texte je WikiTree-Profil aus wikitree_profile_begruendungen.csv.
 [[ID]] im Text wird zu einem <ref> mit Quellenangabe und Digitalisat-Link (Matricula bzw. DFG-Viewer/LAV NRW)."""
 import csv, os, re, sys
 D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
@@ -74,6 +75,12 @@ for r in L("verknuepfungen_manuell.csv"):
     fertig.add((r.get("Person"), b))
     bloecke.append("\n".join(["=" * 78, f"Profil: {r.get('Person')}", "-" * 78,
                               "=== Identifizierung ===", wikitext(b), "", "(Quellenliste: <references /> unter == Quellen ==)", ""]))
+# Begründungen je WikiTree-Profil (auch für automatisch verknüpfte Personen), wikitree_profile_begruendungen.csv
+if os.path.exists(os.path.join(D, "wikitree_profile_begruendungen.csv")):
+    for r in L("wikitree_profile_begruendungen.csv"):
+        bloecke.append("\n".join(["=" * 78, f"Profil: {r['Person']} (WikiTree: {r['WikiTree_ID']})", "-" * 78,
+                                  "=== Identifizierung ===", wikitext(r["Begruendung"].strip()), "",
+                                  "(Quellenliste: <references /> unter == Quellen ==)", ""]))
 if FEHLT:
     sys.exit("Quelle nicht gefunden (nichts geschrieben): " + ", ".join(sorted(set(FEHLT))))
 out = os.path.join(D, "wikitree_begruendungen.txt")

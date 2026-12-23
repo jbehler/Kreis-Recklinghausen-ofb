@@ -366,3 +366,34 @@ body:has(.wortvoll) { overflow: hidden; }
   .wortliste li { grid-template-columns: 1fr 1.5fr; font-size: 14px; }
   .wortliste li > :nth-child(2) { font-weight: 600; }
 }
+
+/* Die Tafeln im Netz und im Verzeichnis öffnen dieselbe Druckdatei. */
+#bereiche { flex-wrap: wrap; column-gap: clamp(14px, 2vw, 30px); }
+#ortsstammbaeume .baum-filter { display: flex; flex-wrap: wrap; gap: 12px; }
+#ortsstammbaeume > p { margin: 0; }
+#ortsstammbaeume > small { color: var(--color-fg-muted); }
+#ortsstammbaeume label { flex: 1 1 260px; display: grid; gap: 6px; min-width: 0; font-size: 14px; }
+#ortsstammbaeume :is(input, select) {
+  min-width: 0; width: 100%; padding: 10px; font: inherit; border-radius: 8px;
+  background: var(--color-panel); color: var(--color-fg); border: 1px solid var(--color-border-line);
+}
+#ortsstammbaeume [role=status] { color: var(--color-fg-muted); font-size: 14px; }
+#ortsstammbaeume ul { padding: 0; list-style: none; }
+#ortsstammbaeume li {
+  display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap;
+  border-top: 1px solid var(--color-border-line); padding: 14px 0;
+}
+#ortsstammbaeume li div { flex: 1 1 280px; min-width: 0; overflow-wrap: anywhere; }
+#ortsstammbaeume li strong { font: bold 19px/1.35 Georgia, serif; }
+#ortsstammbaeume li span { display: block; font-size: 14px; color: var(--color-fg-muted); margin-top: 4px; }
+#ortsstammbaeume a { color: var(--akzent); font-size: 15px; }
+#netz [data-n=tafel], #ortsstammbaeume .baum-pdf {
+  display: inline-flex; align-items: center; padding: 8px 12px; border-radius: 8px;
+  background: var(--akzent); color: var(--color-panel); font-weight: 600; text-decoration: none;
+}
+#netz [data-n=tafel]:hover, #ortsstammbaeume .baum-pdf:hover { text-decoration: underline; }
+@media (max-width: 740px) {
+  #bereiche { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 0 6px; }
+  #bereiche a { justify-content: center; }
+  #netz [data-n=tafel] { padding: 7px; font-size: 12px; }
+}

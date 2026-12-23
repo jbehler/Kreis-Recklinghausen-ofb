@@ -38,7 +38,7 @@ Datteln;KB003;Taufen;1668 - 1694;;offen;;https://data.matricula-online.eu/de/deu
 Datteln;KB006;Taufen;1695 - 1712;;offen;lateinischer Fließtext, Suche nach der Taufe von Bernardus Henricus Peler/Behler;https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB006/
 Datteln;KB007;Taufen;1712 - 1736;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB007/
 Datteln;KB009;Taufen;1737 - 1752;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB009/
-Datteln;KB011;Taufen;1753 - 1775;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB011/
+Datteln;KB011;Taufen;1753 - 1775;;offen;Nur Bilder 103 und 128 erfasst (1771 und 1774), Suche nach der Familie Uphoff gt. Berenbrock;https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB011/
 Datteln;KB012;Taufen;1775 - 1784;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB012/
 Datteln;KB013;Taufen;1784 - 1802;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB013/
 Datteln;KB014;Taufen;1802 - 1811;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB014/
@@ -158,3 +158,28 @@ Ahsen;KB017;Sterbefälle;1884 - 1918;;erfasst;Teile des Buches unterliegen der S
 Ahsen;KB019;Heiraten;1880 - 1948;;erfasst;Bilder 1–36 (1880–1924) erfasst, Bilder 37–64 (1925–1948) unterliegen der Schutzfrist;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
 Ahsen;R003_RS;Register Sterbefälle;1779 - 1828;;ergänzend;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/R003_RS/
 Ahsen;R004_RS;Register Sterbefälle;1739 - 1919;;ergänzend;;https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/R004_RS/
+Oer;KB003_1;Taufen;1726 - 1781;;erfasst;Mischbuch;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/KB003_1/
+Oer;KB003_2;Heiraten;1737 - 1781;;erfasst;Mischbuch, ab Bild 2 Entlassscheine (Dimissoriale) 1775–1781, auch Bild 3;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/KB003_2/
+Oer;KB003_3;Sterbefälle;1736 - 1746 1749 - 1781;;erfasst;Mischbuch, überschneidet sich 1779–1781 mit KB009, gemeinsame Sterbefälle zählen in der Statistik einmal;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/KB003_3/
+Oer;KB009;Sterbefälle;1779 - 1812 1815 - 1854;;offen;;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/KB009/
+Oer;ZR001;Taufen;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR001/
+Oer;ZR002;Taufen;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR002/
+Oer;ZR003;Taufen;1810;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR003/
+Oer;ZR004;Taufen;1810;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR004/
+Oer;ZR005;Taufen;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR005/
+Oer;ZR006;Taufen;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR006/
+Oer;ZR007;Heiraten;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR007/
+Oer;ZR008;Heiraten;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR008/
+Oer;ZR009;Heiraten;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR009/
+Oer;ZR010;Heiraten;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR010/
+Oer;ZR011;Heiraten;1810;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR011/
+Oer;ZR012;Heiraten;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR012/
+Oer;ZR013;Heiraten;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR013/
+Oer;ZR014;Heiraten;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR014/
+Oer;ZR015;Heiraten;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR015/
+Oer;ZR016;Sterbefälle;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR016/
+Oer;ZR017;Sterbefälle;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR017/
+Oer;ZR018;Sterbefälle;1810;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR018/
+Oer;ZR019;Sterbefälle;1810;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR019/
+Oer;ZR020;Sterbefälle;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR020/
+Oer;LAV_P7_00873;Taufen, Heiraten, Sterbefälle;1815 - 1874;;offen;Kirchenbuchduplikat, Landesarchiv NRW OWL, P 7 Nr. 873 (CC BY-SA 4.0);https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP7%2F~008%2F00873%2Fmets.xml

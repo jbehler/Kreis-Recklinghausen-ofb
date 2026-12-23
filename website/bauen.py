@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Baut die Website zu allen OFBs (Horneburg, Datteln, Waltrop, Ahsen) aus den CSV-Dateien des Repositorys.
+"""Baut die Website zu allen OFBs (Horneburg, Datteln, Waltrop, Ahsen, Oer) aus den CSV-Dateien des Repositorys.
 
     python3 website/bauen.py            -> website/_site/ (Seite + Daten + Bilder)
     python3 website/bauen.py --ohne-netz   Familiennetz überspringen (schneller, braucht kein numpy)
 
 Die Seite selbst (HTML/JS/CSS) liegt in website/seite/ und wird unverändert kopiert.
-Erzeugt werden nur die Datensätze in _site/daten/ und die Wortwolken in _site/bilder/.
+Datensätze, Wortwolken und PDF-Tafeln entstehen in _site/.
 _site/ wird nicht eingecheckt; GitHub Actions baut und veröffentlicht sie bei jedem Push auf main.
 
 Namen bleiben in den Quelldaten quellengetreu. Nur hier, für die Auswertung, werden
@@ -30,7 +30,8 @@ HOR = WURZEL / "horneburg"
 DAT = WURZEL / "datteln"
 WAL = WURZEL / "waltrop"
 AHS = WURZEL / "ahsen"
-ORTE = ["Horneburg", "Datteln", "Waltrop", "Ahsen"]
+OER = WURZEL / "oer"
+ORTE = ["Horneburg", "Datteln", "Waltrop", "Ahsen", "Oer"]
 MIN_JAHRZEHNT = 5   # Jahrzehnte mit weniger Einträgen fehlen in den Jahrzehnt-Grafiken (verzerren sonst die Anteile)
 
 
@@ -184,20 +185,22 @@ def ereignisse():
     for z in lies(HOR / "standesamt_sterbefaelle.csv"):
         if z["ID"] not in gleich:
             erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod_ISO"], z))
-    # Kirchenbücher von Datteln, Waltrop und Ahsen
+    # Kirchenbücher von Datteln, Waltrop, Ahsen und Oer
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
-                      ("Ahsen", AHS / "taufen_ahsen.csv")):
+                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Oer", OER / "taufen_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Taufen", z["Datum_ISO"], z))
-    for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),):   # jede Heirat einmal, siehe ahsen/heiraten2csv.py
+    for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),   # jede Heirat einmal, siehe ahsen/heiraten2csv.py
+                      ("Oer", OER / "heiraten_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Heiraten", z["Datum_ISO"], z))
-    # Derselbe Sterbefall in zwei Ahsener Büchern zählt nur einmal (Haupteinträge in KB008 und KB011)
-    dublette = {z["ID"] for z in lies(AHS / "sterbefaelle_ahsen_dubletten.csv")}
+    # Derselbe Sterbefall in zwei Büchern zählt nur einmal (Haupteinträge: Ahsen KB008 und KB011, Oer KB009)
+    dublette = {z["ID"] for p in (AHS / "sterbefaelle_ahsen_dubletten.csv", OER / "sterbefaelle_oer_dubletten.csv")
+                for z in lies(p)}
     for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
-                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
+                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv"), ("Oer", OER / "sterbefaelle_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 if z["ID"] not in dublette:
@@ -225,7 +228,7 @@ def sterbedatum(z):
 def taufen_je_ort():
     t = {"Horneburg": lies(HOR / "taufen.csv")}
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
-                      ("Ahsen", AHS / "taufen_ahsen.csv")):
+                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Oer", OER / "taufen_oer.csv")):
         t[ort] = lies(pfad) if pfad.exists() else []
     return t
 
@@ -876,18 +879,19 @@ def ds_quellen(ziel):
         for z in lies(HOR / datei):
             eintr[(ort, z["Signatur"])].append(jahr(z[dfeld]) or jahr(z.get("Datum_Begraebnis")))
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
-                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Ahsen", AHS / "heiraten_ahsen_alle.csv")):
+                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Ahsen", AHS / "heiraten_ahsen_alle.csv"),
+                      ("Oer", OER / "taufen_oer.csv"), ("Oer", OER / "heiraten_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(z["Datum_ISO"]))
     for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
-                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
+                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv"), ("Oer", OER / "sterbefaelle_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(sterbedatum(z)))
     sta = {"Sterbefälle": [jahr(z["Datum_Tod_ISO"]) for z in lies(HOR / "standesamt_sterbefaelle.csv")],
            "Heiraten": [jahr(z["Datum_ISO"]) for z in lies(HOR / "standesamt_heiraten.csv")]}
-    ordner = {"Horneburg": HOR, "Datteln": DAT, "Waltrop": WAL, "Ahsen": AHS}
+    ordner = {"Horneburg": HOR, "Datteln": DAT, "Waltrop": WAL, "Ahsen": AHS, "Oer": OER}
     fs = {o: fortschritt(p) for o, p in ordner.items()}
     zeilen = []
     for z in lies(WEB / "quellen_stamm.csv"):
@@ -977,6 +981,14 @@ def ds_wikitree(ziel):
     return nach_pid
 
 
+def netz_speichern(pfad, ort, daten, personen):
+    from ortsstammbaum import erzeugen
+    katalog = erzeugen(pfad.parent.parent, ort, daten, personen)
+    daten["ortsstammbaeume"] = [g["id"] for g in katalog]
+    pfad.write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return katalog
+
+
 def familiennetz(ziel, namen, netznamen, wikitree):
     with tempfile.TemporaryDirectory() as tmp:
         r = subprocess.run([sys.executable, str(HOR / "netzwerk.py"), tmp], capture_output=True, text=True)
@@ -997,7 +1009,8 @@ def familiennetz(ziel, namen, netznamen, wikitree):
     daten["wikitree"] = wikitree
     daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
                            if p["Geschlecht"] in ("m", "w")}
-    (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return netz_speichern(ziel / "familiennetz.json", "Horneburg", daten,
+                          {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")})
 
 
 def familiennetz_ahsen(ziel, namen):
@@ -1009,7 +1022,7 @@ def familiennetz_ahsen(ziel, namen):
     Familien nach der Heirat. Ausgegeben wird die feste Personen-ID (AHS00001) aus ahsen/pid_register.csv."""
     pfad = AHS / "ofb_familien.csv"
     if not pfad.exists():
-        return
+        return []
     sys.path.insert(0, str(HOR))
     from netzwerk import netz_berechnen
     taufen = {t["ID"]: t for t in lies(AHS / "taufen_ahsen.csv")}
@@ -1055,6 +1068,40 @@ def familiennetz_ahsen(ziel, namen):
             familie["kinder"].append(kind)
         familien.append(familie)
 
+    # Familien anderer Pfarreien (ahsen/auswaertige_familien.csv): Eltern und Geschwister eines Ahsener Brautpartners,
+    # nur zur Verbindung, gestrichelt und nicht mitgezählt. Die Taufe gehört zum Brautpartner in Spalte Person.
+    auswaertige, eigene_taufe, ausw_taufen = set(), {}, {}
+    if (AHS / "auswaertige_familien.csv").exists():
+        alle = {t["ID"]: t for t in lies(DAT / "taufen_datteln.csv")}
+        ausw_familien = {}
+        for z in lies(AHS / "auswaertige_familien.csv"):
+            f = ausw_familien.setdefault(z["FID"], dict(FID=z["FID"], Heirat="", kinder=[]))
+            if z["Rolle"] in ("Mann", "Frau"):
+                pid = f"{z['FID']}:{'B' if z['Rolle'] == 'Mann' else 'F'}"
+                p = person(pid, "m" if z["Rolle"] == "Mann" else "w")
+                p["Vorname"], p["Familienname"] = z["VN"], z["NN"]
+                p["ehen"].append(f)
+                f[z["Rolle"]] = pid
+                auswaertige.add(pid)
+            else:
+                t = ausw_taufen[z["Taufe_ID"]] = alle[z["Taufe_ID"]]
+                pid = z["Person"] or z["Taufe_ID"]
+                if z["Person"]:
+                    p = personen[pid]
+                    p["namen"].append(f"{t['Kind_Vorname']} {t['Vater_Nachname']}")
+                else:
+                    p = person(pid, t["Geschlecht"])
+                    p["Vorname"], p["Familienname"] = t["Kind_Vorname"], t["Vater_Nachname"]
+                    auswaertige.add(pid)
+                p["Taufe"] = t["Datum_ISO"]
+                p["eltern"] = f
+                eigene_taufe[pid] = t["ID"]
+                f["kinder"].append(pid)
+            stand = "Vorschlag, noch nicht bestätigt: " if z["Status"] == "vorschlag" else ""
+            p["texte"].append(stand + re.sub(r"\[\[([^\]]+)\]\]", r"(\1)", z["Begruendung"]))
+        familien += ausw_familien.values()
+        auswaertige |= set(ausw_familien)
+
     # WikiTree-IDs von Hand, Erwaehnung wie in Horneburg: T:<Taufe>:K, H:<Heirat>:B/:F. Andere Rollen (z. B.
     # H:<Heirat>:F:Mutter) und noch nicht verknüpfte Taufen haben im Netz keine eigene Person und fehlen hier.
     rollen = {f"H:{f['FID']}:{k}": f[partner] for f in familien for partner, k in (("Mann", "B"), ("Frau", "F"))}
@@ -1070,6 +1117,8 @@ def familiennetz_ahsen(ziel, namen):
     datensaetze = {pid: ("INDI", defaultdict(list, NAME=[anzeige[pid]])) for pid in personen}
     for f in familien:
         datensaetze[f["FID"]] = ("FAM", defaultdict(list, HUSB=[f["Mann"]], WIFE=[f["Frau"]], CHIL=f["kinder"]))
+    for k in auswaertige:
+        datensaetze[k][1]["_AUSW"] = ["J"]
     daten = netz_berechnen(datensaetze)[3]
     daten["netznamen"] = {}
     daten["wikitree"] = {pid: ids for pid, ids in wikitree.items() if ids}
@@ -1083,12 +1132,16 @@ def familiennetz_ahsen(ziel, namen):
             bemerkung, tag = taufen[pid]["Bemerkung"], datum(p["Taufe"])
             geburt = geburt_aus_bemerkung(bemerkung, tag) if tag else geburt_in_angabe(bemerkung)
             lebensdaten[pid] = [geburt.isoformat() if geburt else "", p["Taufe"], ""]
+        elif pid in eigene_taufe:
+            lebensdaten[pid] = ["", p["Taufe"], ""]
     daten["lebensdaten"] = lebensdaten
 
     register = ahsen_pids()
-    feste_id = {pid: register[f"T:{pid}:K" if pid in taufen else f"H:{pid}"] for pid in personen}
+    feste_id = {pid: register[f"T:{pid}:K" if pid in taufen or pid in ausw_taufen else f"H:{pid}"] for pid in personen}
 
     def quelle(id_, art, tag):
+        if id_ in ausw_taufen:
+            return dict(art=art, ort="Datteln", datum=tag, link=ausw_taufen[id_]["Link"])
         q = dict(art=art, ort="Ahsen", datum=tag, link=links[id_])
         if art == "Taufe" and lebensdaten.get(id_, [""])[0]:
             q["geburt"] = lebensdaten[id_][0]
@@ -1109,7 +1162,9 @@ def familiennetz_ahsen(ziel, namen):
     for pid, p in personen.items():
         belege = {}
         eintraege = [(taufen[pid], "Taufe")] if pid in taufen else []
-        eintraege += [(heiraten[f["FID"]], "Heirat") for f in p["ehen"]]
+        if pid in eigene_taufe:
+            belege[eigene_taufe[pid]] = quelle(eigene_taufe[pid], "Taufe", p["Taufe"])
+        eintraege += [(heiraten[f["FID"]], "Heirat") for f in p["ehen"] if f["FID"] in heiraten]
         for z, art in eintraege:
             for id_ in (z["ID"], *filter(None, (i.strip() for i in (z["Weitere_Quellen"] or "").split(",")))):
                 belege[id_] = quelle(id_, art, z["Datum_ISO"])
@@ -1117,17 +1172,18 @@ def familiennetz_ahsen(ziel, namen):
         weitere = {}
         for f in p["ehen"]:
             for kind in f["kinder"]:
-                weitere[kind] = "Kind · " + anzeige[kind]
-                belege[kind] = quelle(kind, "Taufe", personen[kind]["Taufe"])
-        if p["eltern"]:
+                taufe = eigene_taufe.get(kind, kind)
+                weitere[taufe] = "Kind · " + anzeige[kind]
+                belege[taufe] = quelle(taufe, "Taufe", personen[kind]["Taufe"])
+        if p["eltern"] and p["eltern"]["FID"] in heiraten:
             belege.setdefault(p["eltern"]["FID"], quelle(p["eltern"]["FID"], "Heirat", p["eltern"]["Heirat"]))
         zeitraum = belegte_jahre(lebensdaten.get(pid, [""])[0],
                                  [(belege[i]["art"], belege[i]["datum"]) for i in eigene])
         if zeitraum:
             daten["lebensjahre"][pid] = zeitraum
         daten["quellenanzahl"][pid] = [len(belege), len(weitere)]
-        eintrag = dict(name=anzeige[pid], daten=lebensdaten.get(pid, []), auswaertig=False, familie=angehoerige(pid, p),
-                       eigene=eigene, weitere=weitere, texte=p["texte"], quellen=belege)
+        eintrag = dict(name=anzeige[pid], daten=lebensdaten.get(pid, []), auswaertig=pid in auswaertige,
+                       familie=angehoerige(pid, p), eigene=eigene, weitere=weitere, texte=p["texte"], quellen=belege)
         andere = [n for n in dict.fromkeys(p["namen"]) if n and n != anzeige[pid]]
         if andere:
             eintrag["weitereNamen"] = andere
@@ -1147,14 +1203,14 @@ def familiennetz_ahsen(ziel, namen):
     eintraege = {k[2:].removesuffix(":K"): pid for k, pid in register.items()}
     daten["eintraege"] = eintraege
     (ziel / "ahsen_eintraege.json").write_text(json.dumps(eintraege, separators=(",", ":")), encoding="utf-8")
-    (ziel / "familiennetz_ahsen.json").write_text(
-        json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # Liste „WikiTree-Links“ um die Ahsener Profile ergänzen
     pfad = ziel / "wikitree.json"
     liste = json.loads(pfad.read_text(encoding="utf-8"))
     liste += [dict(Ort="Ahsen", nachname=personen[pid]["Familienname"], vorname=personen[pid]["Vorname"], profile=ids)
               for pid, ids in wikitree.items() if ids]
     pfad.write_text(json.dumps(liste, ensure_ascii=False), encoding="utf-8")
+    return netz_speichern(ziel / "familiennetz_ahsen.json", "Ahsen", daten,
+                          {feste_id[pid]: p for pid, p in personen.items()})
 
 
 def belegte_jahre(geburt, eintraege):
@@ -1527,9 +1583,12 @@ def main():
     ds_entscheidungen(daten)
     ds_quellen_zeit(daten, ds_quellen(daten))
     wikitree = ds_wikitree(daten)
+    katalog = {}
     if not a.ohne_netz:
-        familiennetz(daten, namen, netznamen, wikitree)
-        familiennetz_ahsen(daten, namen)
+        katalog["Horneburg"] = familiennetz(daten, namen, netznamen, wikitree)
+        katalog["Ahsen"] = familiennetz_ahsen(daten, namen)
+    (daten / "ortsstammbaeume.json").write_text(
+        json.dumps(katalog, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     wortwolken(wolke, bilder, daten)
     (daten / "stand.json").write_text(json.dumps({"erzeugt": date.today().isoformat()}), encoding="utf-8")
     versionieren(ziel)

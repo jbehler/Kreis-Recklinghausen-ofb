@@ -1,6 +1,6 @@
 # Website zu den Ortsfamilienbüchern
 
-Öffentliche Übersicht über alle OFBs (Horneburg, Datteln, Waltrop, Ahsen): Ereignisse je Jahr und Monat, Familiennamen, Wortwolke, Familiennetz, Kindersterblichkeit, Vornamen, Quellen und Bearbeitungsstand.
+Öffentliche Übersicht über alle OFBs (Horneburg, Datteln, Waltrop, Ahsen, Oer): Ereignisse je Jahr und Monat, Familiennamen, Wortwolke, Familiennetz, Kindersterblichkeit, Vornamen, Quellen und Bearbeitungsstand.
 Sie ersetzt das frühere Claude-Artefakt „Ortsfamilienbuch Horneburg – Übersicht“, damit alle Agenten (Claude, ChatGPT, Gemini) sie über das Repository pflegen können.
 
 ## So entsteht die Seite
@@ -43,6 +43,11 @@ Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen. Zeitungsbelege wer
 `horneburg/zeitung/website_zuordnungen.csv` über stabile eigene Eintrags-IDs zugeordnet.
 Mehrere Funde auf derselben Zeitungsseite erscheinen bei jeder Person als ein Link.
 Die Website übernimmt Titel, Datum und Seite aus dem Deutschen Zeitungsportal.
+
+**Oer** – `bauen.py` liest `oer/taufen_oer.csv`, `oer/heiraten_oer.csv` und `oer/sterbefaelle_oer.csv`. Die Sterbefälle
+1779–1781 stehen in KB003_3 und KB009. `oer/sterbefaelle_oer_dubletten.csv` (erzeugt `oer/sterbefaelle2csv.py` aus den
+Vermerken „auch OER_KB003_3-…“) sorgt dafür, dass sie nur einmal zählen, Haupteintrag ist KB009. Ein Familiennetz gibt es
+erst, wenn die Einträge verknüpft sind (`ofbNetze` in `index.html`).
 
 **Familiennetz Ahsen** – `familiennetz_ahsen()` in `bauen.py` bildet Personen und Familien aus
 `ahsen/ofb_familien.csv` und nutzt für die Lage `netz_berechnen()` aus `horneburg/netzwerk.py`. Enthalten sind alle
@@ -110,6 +115,12 @@ den Ausschnitt. Im Vollbild genügen ein Finger zum Verschieben und das Mausrad 
 Bei fokussierter Wolke verschieben Umschalt- und Pfeiltasten den Ausschnitt.
 „Einpassen“ oder die Taste 0 zeigt wieder das ganze Bild.
 
+**Teilgruppen im Familiennetz** – Eine farbige Linie verbindet eine Person mit einer
+Familie in einer anderen Teilgruppe. Jedes Ende trägt die Farbe seiner Teilgruppe.
+In der Gruppenübersicht hebt die Maus die direkten Nachbarn hervor. Nach Auswahl
+einer Teilgruppe sind dieselben Nachbarn unter dem Netz verlinkt. Grundlage sind
+die Kanten im Netz. Mehrere Kanten zur selben Gruppe ergeben nur einen Link.
+
 **Navigation im Familiennetz** – „Zurück“ neben dem Vollbildschalter und „Zurück“ am
 Navigationspfad verwenden denselben Verlauf. Ohne vorherigen Schritt im Netz geht
 es zur übergeordneten Gruppe. Der Pfeil ↑ führt unabhängig vom Verlauf eine Ebene
@@ -135,9 +146,29 @@ Suchart auf jedes Paar einzeln angewendet. Das Netz hebt die gefundenen Wege gem
 hervor. Blau verbindet Person 1 und 2, Grün 1 und 3, Violett 2 und 3.
 Auf gemeinsamen Strecken laufen die Farben nebeneinander. Jedes verbundene Paar hat ein eigenes Beziehungsdiagramm mit PNG-Export.
 
+**Ortsstammbäume** – Bei jedem vollständigen Bau erzeugt `ortsstammbaum.py`
+je Ort A0-Tafeln für die 15 größten Gruppen und Teilgruppen zusammen.
+Maßgeblich ist die Personenzahl im Familiennetz ohne Auswärtige. Bei gleicher
+Größe kommt zuerst Gruppe 1, danach entscheiden Titel und Kennung.
+Das Netz enthält weiter alle Gruppen. Nur für die im Feld `ortsstammbaeume`
+aufgeführten Kennungen erscheint ein PDF-Link. Die Links unter dem
+Netz und in der Rubrik „Ortsstammbäume“ öffnen dieselbe Datei unter
+`ortsstammbaeume/<ort>/g<Nr>.pdf` oder `t<Nr>.pdf`. Die Nummern gelten nur
+innerhalb eines Datenstands. Das Verzeichnis `daten/ortsstammbaeume.json`
+enthält die Familiennamen der ausgewählten Stammbäume für die Suche.
+Auswärtige werden getrennt ausgewiesen. Für Teilgruppen
+werden nur Kanten mit beiden Endpunkten in der Teilgruppe übernommen.
+
+Partner stehen in derselben Spalte, Kinder weiter rechts. Bei unterschiedlich
+langen Abstammungswegen überspringen Linien Generationen. Die Kennungen auf
+der Tafel verbinden Eltern mit Kindern und sind wie die Registerfelder
+anklickbar. Ein Widerspruch in der Generationenfolge stoppt den Bau.
+Mit `--ohne-netz` entfallen auch die PDFs. Lokaler Test mit
+`python -m unittest discover -s website -p "test_ortsstammbaum.py"`.
+
 ## Lokal ansehen
 ```
-pip install numpy wordcloud        # einmalig; ohne wordcloud fehlen nur die Wortwolken
+pip install numpy wordcloud "scipy>=1.9" "reportlab>=4.4,<5"   # einmalig
 python3 website/bauen.py
 cd website/_site && python3 -m http.server 8000   # dann http://localhost:8000
 ```
