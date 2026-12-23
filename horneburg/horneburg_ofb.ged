@@ -6054,7 +6054,7 @@
 2 CONC etauft (HOR_KB002_1-004-06); bei seiner Heirat 1747 war Joannes Hermannus Wetterkamp Trauzeuge (HOR_KB002_2-014-02). Die 1693 getaufte Anna Margareta, Tochter von Theodorus Schencke (HOR_KB001_1-043-0
 2 CONC 7), ist deshalb nicht die Braut von 1713.
 1 FAMC @F00314@
-1 FAMS @F00607@
+1 FAMS @F00604@
 1 FAMS @F00729@
 0 @I00759@ INDI
 1 NAME Anton /Schencke/
@@ -11312,7 +11312,10 @@
 0 @I01454@ INDI
 1 NAME Hermannus /Wetterkamp/
 1 SEX M
-1 FAMS @F00607@
+1 NOTE Identifizierung: Hermannus Wetterkamp und Anna Margareta Schencke heirateten am 16. Mai 1701 in Horneburg (HOR_KB001_2-015-05). Die Taufe ihres Sohnes Joes Vincentius am 28. September 1701 nennt nur d
+2 CONC en Vater Hermannus Wetterkamp (HOR_KB001_1-048-12). Für die Zuordnung sprechen der zeitliche Zusammenhang und der Pate Antonius Schencke, dessen Name mit dem des Brautvaters Anton Schencke übereinstim
+2 CONC mt (HOR_KB001_1-030-07).
+1 FAMS @F00604@
 0 @I01455@ INDI
 1 NAME Joes /EdelKirchen/
 1 SEX M
@@ -11384,21 +11387,6 @@
 1 NAME Vincentius /Bencke/
 1 SEX M
 1 FAMS @F00603@
-0 @I01464@ INDI
-1 NAME Joes Vincentius /Wetterkamp/
-1 SEX M
-1 CHR
-2 DATE 28 SEP 1701
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Antonius Schencke, Margareta Wetterkamp
-2 SOUR @S1@
-3 PAGE KB001_1, Bild 48, S. 93: 28. 7bris
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=48 (ID HOR_KB001_1-048-12)
-1 FAMC @F00604@
-0 @I01465@ INDI
-1 NAME Hermannus /Wetterkamp/
-1 SEX M
-1 FAMS @F00604@
 0 @I01466@ INDI
 1 NAME Anna Catharina /Hamphoff/
 1 SEX F
@@ -16124,8 +16112,22 @@
 1 NOTE Sterbeeintrag: legitimo thoro nata
 1 FAMC @F00769@
 0 @I02082@ INDI
-1 NAME Joannes Vincentius /Wetterkamp/
+1 NAME Joes Vincentius /Wetterkamp/
 1 SEX M
+1 CHR
+2 DATE 28 SEP 1701
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Antonius Schencke, Margareta Wetterkamp
+2 SOUR @S1@
+3 PAGE KB001_1, Bild 48, S. 93: 28. 7bris
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=48 (ID HOR_KB001_1-048-12)
+1 NOTE Identifizierung: Hermannus Wetterkamp und Anna Margareta Schencke heirateten am 16. Mai 1701 in Horneburg (HOR_KB001_2-015-05). Die Taufe ihres Sohnes Joes Vincentius am 28. September 1701 nennt nur d
+2 CONC en Vater Hermannus Wetterkamp (HOR_KB001_1-048-12). Für die Zuordnung sprechen der zeitliche Zusammenhang und der Pate Antonius Schencke, dessen Name mit dem des Brautvaters Anton Schencke übereinstim
+2 CONC mt (HOR_KB001_1-030-07).
+1 NOTE Identifizierung: Joannes Vincentius Wetterkamp heiratete am 1. November 1729 Anna Gertrudis Plaas (HOR_KB002_2-007-08). Der am 28. September 1701 in Horneburg getaufte Joes Vincentius Wetterkamp (HOR_
+2 CONC KB001_1-048-12) ist der einzige passende Täufling mit beiden Vornamen. Joes ist eine Kurzform von Joannes. Er war bei der Trauung 28 Jahre alt. Die Taufe der Tochter Catharina Margaretha nennt 1730 be
+2 CONC ide Ehepartner (HOR_KB002_1-009-04).
+1 FAMC @F00604@
 1 FAMS @F00784@
 0 @I02083@ INDI
 1 NAME Anna Gertrudis /Plaas/
@@ -16327,18 +16329,6 @@
 1 NAME Anna Maria /Hulsman/
 1 SEX F
 1 FAMS @F00793@
-0 @I02110@ INDI
-1 NAME Catharina Margaretha /Wetterkamp/
-1 SEX F
-1 CHR
-2 DATE 24 SEP 1730
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Joannes Plaas, Catharina Margaretha Bühlmans?
-2 SOUR @S4@
-3 PAGE KB002_1, Bild 9, S. 14: 24 7bris [1730]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=9 (ID HOR_KB002_1-009-04)
-1 NOTE Taufeintrag unsicher: Pate2
-1 FAMC @F00784@
 0 @I02111@ INDI
 1 NAME Franciscus /Clement/
 1 SEX M
@@ -21199,6 +21189,20 @@
 0 @I02621@ INDI
 1 NAME Catharina Margaretha /Wetterkamp/
 1 SEX F
+1 CHR
+2 DATE 24 SEP 1730
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Joannes Plaas, Catharina Margaretha Bühlmans?
+2 SOUR @S4@
+3 PAGE KB002_1, Bild 9, S. 14: 24 7bris [1730]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=9 (ID HOR_KB002_1-009-04)
+1 NOTE Taufeintrag unsicher: Pate2
+1 NOTE Identifizierung: Catharina Margaretha Wetterkamp, die am 4. Mai 1751 Wenceslaus Kiepe heiratete (HOR_KB002_2-015-06), wurde am 24. September 1730 als Tochter von Joannes Vincentius Wetterkamp und Anna
+2 CONC  Gertrudis Plaas getauft (HOR_KB002_1-009-04). Die Trauung nennt keine Eltern. Nur diese Horneburger Taufe stimmt in beiden Vornamen überein. Bei der Hochzeit war sie 20 Jahre alt, bei der Taufe der Z
+2 CONC willinge am 21. Juni 1761 (HOR_KB002_1-038-01) (HOR_KB002_1-038-02) war sie 30. Angelina Catharina (HOR_KB001_1-053-02) und Maria Margareta (HOR_KB001_1-054-03) wären damals bereits 54 bzw. 52 Jahre a
+2 CONC lt gewesen. Die Entlassung nach Datteln 1750 nennt nur Margaretha Wetterkamp (HOR_KB002_2-015-05). Auch die Patenschaft einer Catharina Margaretha Wetterkamp bei Martinus Mües und Catharina Elisabetha
+2 CONC  Budde im September 1751 (HOR_KB002_1-028-02) passt zum Familienzusammenhang.
+1 FAMC @F00784@
 1 FAMS @F00900@
 0 @I02622@ INDI
 1 NAME Elisabetha /Reckman/
@@ -94474,15 +94478,6 @@
 1 HUSB @I01463@
 1 CHIL @I01462@
 0 @F00604@ FAM
-1 HUSB @I01465@
-1 CHIL @I01464@
-0 @F00605@ FAM
-1 HUSB @I01467@
-1 CHIL @I01466@
-0 @F00606@ FAM
-1 HUSB @I01471@
-1 CHIL @I01470@
-0 @F00607@ FAM
 1 HUSB @I01454@
 1 WIFE @I00758@
 1 MARR
@@ -94493,6 +94488,13 @@
 2 SOUR @S77@
 3 PAGE KB001_2, Bild 15, S. 136: Novus annus 1701, 16 Maii copulati sunt
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_2/?pg=15 (ID HOR_KB001_2-015-05)
+1 CHIL @I02082@
+0 @F00605@ FAM
+1 HUSB @I01467@
+1 CHIL @I01466@
+0 @F00606@ FAM
+1 HUSB @I01471@
+1 CHIL @I01470@
 0 @F00608@ FAM
 1 HUSB @I01468@
 1 WIFE @I01469@
@@ -95608,10 +95610,10 @@
 2 SOUR @S78@
 3 PAGE KB002_2, Bild 7, S. 109 (56): 1ma 9bris Anno 1729
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=7 (ID HOR_KB002_2-007-08)
-1 CHIL @I02110@
 1 CHIL @I02151@
 1 CHIL @I02215@
 1 CHIL @I02268@
+1 CHIL @I02621@
 0 @F00785@ FAM
 1 HUSB @I02085@
 1 WIFE @I02086@
