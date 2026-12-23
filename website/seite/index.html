@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M7 8H25M16 8V24' stroke='%23297869' stroke-width='3'/%3E%3Cg fill='%23297869'%3E%3Ccircle cx='7' cy='8' r='6'/%3E%3Ccircle cx='25' cy='8' r='6'/%3E%3Ccircle cx='16' cy='24' r='6'/%3E%3C/g%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ortsfamilienbücher im Kreis Recklinghausen – Horneburg, Datteln, Waltrop, Ahsen</title>
-<meta name="description" content="Übersicht über die Ortsfamilienbücher Horneburg, Datteln, Waltrop und Ahsen aus Kirchenbüchern und Standesamtsregistern.">
+<title>Ortsfamilienbücher im Kreis Recklinghausen – Horneburg, Datteln, Waltrop, Ahsen, Oer</title>
+<meta name="description" content="Übersicht über die Ortsfamilienbücher Horneburg, Datteln, Waltrop, Ahsen und Oer aus Kirchenbüchern und Standesamtsregistern.">
 <link rel="stylesheet" href="css/basis.css">
 <!-- Seite: in website/seite/ bearbeiten. Daten erzeugt website/bauen.py, nicht von Hand ändern. -->
 <script src="lib/d3.v7.9.2.min.js"></script>
@@ -87,7 +87,7 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
         <div>Ortsfamilienbücher<small>Kreis Recklinghausen</small></div>
       </div>
       <select class="dash-select" id="ofb" aria-label="Ortsfamilienbuch wählen">
-        <option>Horneburg</option><option>Datteln</option><option>Waltrop</option><option>Ahsen</option>
+        <option>Horneburg</option><option>Datteln</option><option>Waltrop</option><option>Ahsen</option><option>Oer</option>
       </select>
     </div>
     <nav id="bereiche" aria-label="Hauptnavigation">
@@ -105,7 +105,7 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
   </div>
   <nav id="themen" aria-label="Themen" hidden></nav>
 <script>
-window.ofbOrte = ['Horneburg', 'Datteln', 'Waltrop', 'Ahsen'];
+window.ofbOrte = ['Horneburg', 'Datteln', 'Waltrop', 'Ahsen', 'Oer'];
 window.ofbNetze = ['Horneburg', 'Ahsen'];   // Orte mit Familiennetz
 window.ofbTafel = (ort, id) => {
   const version = document.documentElement.dataset.version;
@@ -136,6 +136,7 @@ window.ofbZeige = () => {
     <p class="ofb-note" data-ort="Datteln" hidden>Erfasst sind die Taufbücher KB028 (1878–1898) und KB024 (1854–1877) sowie die Anfänge von KB022 (ab 1840) und KB006 (ab 1695). Den genauen Stand zeigt der Bereich „Quellen“.</p>
     <p class="ofb-note" data-ort="Waltrop" hidden>Den Bearbeitungsstand der Tauf- und Sterbebücher zeigt der Bereich „Quellen“.</p>
     <p class="ofb-note" data-ort="Ahsen" hidden>Alle 7 Taufbücher (1715–1901, Dubletten der Parallelbücher KB003/KB004/KB005_1 zusammengeführt), die Heiratsbücher KB002_1, KB006, KB007, KB010, KB013 und KB019 (1746–1924) sowie die Sterbebücher KB002_4, KB005_2, KB008, KB011, KB014, KB016 und KB017 (1739–1918, ohne Juli 1828 bis 1832) sind erfasst. Heiraten und Sterbefälle, die in zwei Büchern stehen, zählen nur einmal. Den Stand zeigt der Bereich „Quellen“.</p>
+    <p class="ofb-note" data-ort="Oer" hidden>Erfasst sind die Taufen Ende 1725 bis April 1781 (KB003_1), die Heiraten 1736 bis April 1781 (KB003_2) und die Sterbefälle 1737 bis April 1781 (KB003_3). Das Sterbebuch KB009 (1779–1854) ist in Arbeit. In den Büchern fehlen Sterbefälle von Ende 1746 bis Oktober 1749 und von Mitte Juli 1812 bis Ende 1814. Für Taufen und Heiraten ab Mai 1781 gibt es bei Matricula nur die Zivilstandsregister 1809–1811, ab 1815 das Kirchenbuchduplikat im Landesarchiv. Diese Quellen sind noch nicht erfasst. Sterbefälle, die 1779–1781 in KB003_3 und KB009 stehen, zählen nur einmal. Neun Heiraten ohne Jahresangabe fehlen in den Zahlen. Den Stand zeigt der Bereich „Quellen“.</p>
     </details>
   </section>
 
@@ -189,14 +190,14 @@ window.ofbZeige = () => {
       </select>
     </div>
     <p class="ofb-note" data-ort="Horneburg">Je Jahrzehnt ein Feld; die Farbe zeigt von Rot über Gelb bis Grün die Zahl der Nennungen als Vater, Mutter, Brautleute oder Verstorbene. Neben dem Namen steht die Zahl der Nennungen, rechts die Zahl der Personen im OFB. Fährt man mit der Maus über einen Namen (oder tippt ihn an), erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl. Schreibvarianten sind zusammengefasst (z. B. Behler/Behlers/Belers, Fleitman/Fleitmann, Bergforth/Bergfort gen. Küper); Varianten mit abweichendem Laut wie Westkamp/Woestkamp noch nicht.</p>
-    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen" hidden>Je Jahrzehnt ein Feld. Die Farbe zeigt von Rot über Gelb bis Grün, wie oft der Name bei Eltern in Taufen, Brautleuten oder Verstorbenen vorkommt. Neben dem Namen steht die Gesamtzahl der Nennungen. Fährt man mit der Maus über einen Namen oder tippt ihn an, erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl.</p>
+    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen Oer" hidden>Je Jahrzehnt ein Feld. Die Farbe zeigt von Rot über Gelb bis Grün, wie oft der Name bei Eltern in Taufen, Brautleuten oder Verstorbenen vorkommt. Neben dem Namen steht die Gesamtzahl der Nennungen. Fährt man mit der Maus über einen Namen oder tippt ihn an, erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl.</p>
     <div class="ofb-chart ofb-h820 dash-skeleton" data-draw="famchart" data-source="familien familien_jahrzehnte"></div>
   </section>
 
   <section class="ofb-card" id="wolke">
     <h2>Wortwolke der Familiennamen</h2>
     <p class="ofb-note" data-ort="Horneburg">Je größer der Name, desto mehr Personen dieses Namens kennt das OFB Horneburg. Schreibvarianten sind wie oben zusammengefasst; abgebildet sind die 250 häufigsten Namen. Berse, Besse, Bersse und Berz sind nach Prüfung durch Jörg als eine Familie unter Berse zusammengefasst. Die Abbildung wird bei jeder Aktualisierung der Seite neu erzeugt.</p>
-    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen" hidden>Je größer der Name, desto häufiger kommt er in den erfassten Einträgen vor. Die Wortwolke zeigt bis zu 250 Familiennamen mit den oben beschriebenen Schreibvarianten.</p>
+    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen Oer" hidden>Je größer der Name, desto häufiger kommt er in den erfassten Einträgen vor. Die Wortwolke zeigt bis zu 250 Familiennamen mit den oben beschriebenen Schreibvarianten.</p>
     <div class="ofb-wolke" data-draw="wolke" data-source="nachnamen"></div>
   </section>
 
@@ -2055,7 +2056,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       <span><i class="ofb-sw" data-serie="0"></i>vor dem 5. Geburtstag gestorben</span>
     </div>
     <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="kinderchart" data-source="kindersterblichkeit" data-ort="Horneburg"></div>
-    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Diese Auswertung setzt voraus, dass die Sterbeeinträge den Taufen zugeordnet sind.</p>
+    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen Oer" hidden>Diese Auswertung setzt voraus, dass die Sterbeeinträge den Taufen zugeordnet sind.</p>
     <p class="ofb-note" data-ort="Horneburg">Anteil der Getauften mit vollständigem Taufdatum, deren Sterbeeintrag im OFB zugeordnet ist und die vor dem 1. bzw. 5. Lebensjahr starben. Es sind Mindestwerte: Kinder, deren Tod nicht verzeichnet oder nicht zugeordnet ist, zählen als überlebend. Hohle Punkte: weniger als 50 Getaufte im Jahrzehnt. In den 1650er–1670er und 1780er–1790er Jahren verzeichnen die Sterbebücher auffallend wenige Kinder; die niedrigen Werte dort sagen eher etwas über die Bücher als über die Sterblichkeit.</p>
   </section>
 
@@ -2073,7 +2074,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       <span><i class="ofb-sw" data-serie="5"></i>alle</span>
     </div>
     <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="lebenchart" data-source="lebensalter" data-ort="Horneburg"></div>
-    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Die Lebenserwartung nach Geburtsjahrzehnt wird bisher für Horneburg ausgewertet.</p>
+    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen Oer" hidden>Die Lebenserwartung nach Geburtsjahrzehnt wird bisher für Horneburg ausgewertet.</p>
     <p class="ofb-note" data-ort="Horneburg">Durchschnittlich erreichtes Alter der in Horneburg Gestorbenen, nach Jahrzehnt der Geburt; Totgeburten zählen nicht. Das Alter stammt aus Taufe und Tod, wenn beide im OFB derselben Person zugeordnet sind (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Altersangabe im Sterbeeintrag; das Geburtsjahr ist dann zurückgerechnet. Altersangaben ohne Zahl („infans“, „alt“) und unsichere Lesungen zählen nicht. Ein Todesfall, der im Kirchenbuch und beim Standesamt steht, aber im OFB nicht verknüpft ist, wird nur einmal gezählt (gleiches Geschlecht, gleicher erster Vorname, höchstens 3 Tage Abstand). Gezeigt werden nur Jahrzehnte, für die das Ergebnis tragfähig ist: Vor etwa 1810 nennen die Sterbebücher meist kein Alter, und die Sterbefälle sind nur bis 1938 erfasst, wer länger lebte, fehlt. Hohle Punkte: weniger als 20 Verstorbene oder Geburtsjahrzehnt, aus dem noch Lebende 1938 fehlen können. Wer fortzog und anderswo starb, fehlt ebenfalls. <span data-n="lebenstand"></span></p>
   </section>
 
@@ -2091,7 +2092,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       </select>
     </div>
     <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="tuchart" data-source="todesursachen" data-ort="Horneburg"></div>
-    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Die Todesursachen nach Jahrzehnt und Alter werden bisher für Horneburg ausgewertet.</p>
+    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen Oer" hidden>Die Todesursachen nach Jahrzehnt und Alter werden bisher für Horneburg ausgewertet.</p>
     <p class="ofb-note" data-ort="Horneburg">Anteil an den Sterbeeinträgen mit Todesursache im Jahrzehnt (und in der gewählten Altersklasse); rechts die Zahl der Fälle 1810–1909. Grundlage sind die Kirchenbücher der ganzen Pfarrei Horneburg (mit Rapen, Erkenschwick, Stenden usw.), das Standesamt nennt keine Ursache. Die Pfarrer schrieben auf, was Angehörige oder Arzt angaben, keine ärztlich gesicherte Diagnose. Die Begriffe sind deshalb die der Quelle und nicht in heutige Krankheiten übersetzt: „Auszehrung“ und „Schwindsucht“ bleiben getrennt, „Schwäche“ ist nach dem Alter geteilt (unter 1 Jahr Lebensschwäche, ab 50 Altersschwäche). Nennt ein Eintrag mehrere Ursachen, zählt die erste. Die Zuordnung der Schreibweisen steht in website/todesursachen_gruppen.csv (Vorschlag, noch nicht von Jörg geprüft). Totgeburten zählen nicht. Vor 1810 und ab 1910 nennen die Bücher kaum eine Ursache. Die letzte Zeile „Mutter starb um eine Geburt“ kommt zusätzlich hinzu und überschneidet sich mit den Ursachen darüber: Gezählt werden Frauen, die höchstens 42 Tage vor oder nach dem Tod ihres Kindes unter einem Jahr oder höchstens 42 Tage nach einer Geburt starben, und alle mit der Ursache Kindbett. Mutter und Kind müssen im OFB verknüpft sein, oder der Name der Frau steht bei den Eltern im Sterbeeintrag des Kindes, oder Jörg hat den Fall bestätigt (horneburg/mutter_kind_tod_pruefung.csv). Die Zahl ändert sich deshalb mit jeder neuen Verknüpfung. <span data-n="tustand"></span></p>
   </section>
 
@@ -2108,7 +2109,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       </select>
     </div>
     <div class="ofb-chart dash-skeleton" data-draw="berufchart" data-source="berufe" data-ort="Horneburg"></div>
-    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen" hidden>Für Datteln, Waltrop und Ahsen sind die Berufe noch nicht ausgewertet.</p>
+    <p class="ofb-err" data-ort="Datteln Waltrop Ahsen Oer" hidden>Für Datteln, Waltrop, Ahsen und Oer sind die Berufe noch nicht ausgewertet.</p>
     <p class="ofb-note" data-ort="Horneburg">Anteil an den Personen mit Berufsangabe im Jahrzehnt; die Zahl im Kästchen und rechts ist die Zahl der Personen. Jede Person zählt je Jahrzehnt einmal, mit dem dort am häufigsten genannten Beruf, auch wenn sie bei mehreren Taufen oder Sterbefällen genannt ist. Berufe stehen nur im Freitext: beim Vater in den Taufen (meist 1810–1910), beim Brautpaar und dessen Vätern in den Heiraten, beim Verstorbenen sowie bei Vater oder Ehemann in den Sterbefällen (Kirchenbücher der ganzen Pfarrei und Standesamt Waltrop für Horneburg). Gezählt wird ein Wort nur dort, wo ein Beruf steht, so dass Familiennamen wie Bergmann oder Schneider nicht mitzählen. Berufe verstorbener Eltern oder Ehemänner zählen im Jahrzehnt ihres Todes, wenn es bekannt ist, sonst nicht. Bei Frauen zählen nur eigene Berufe (Magd, Näherin, Haushälterin, Hebamme usw.), nicht „Ehefrau“, „Witwe“ oder „ohne Gewerbe“; Frauenberufe sind deshalb selten verzeichnet. Die Zuordnung der Schreibweisen zu Beruf und Berufsfeld steht in website/berufe_gruppen.csv (Vorschlag, noch nicht von Jörg geprüft). <span data-n="bstand"></span></p>
   </section>
 
@@ -2122,7 +2123,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="kindabstand" data-source="erstes_kind" data-ort="Horneburg Ahsen"></div>
     <h3 class="ofb-h3" data-ort="Horneburg Ahsen">Entwicklung je 50 Jahre (nach Jahr der Hochzeit)</h3>
     <div class="ofb-chart dash-skeleton" data-draw="kindzeit" data-source="erstes_kind" data-ort="Horneburg Ahsen"></div>
-    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Diese Auswertung braucht Heiraten, die mit den Taufen der Kinder zu Familien verknüpft sind.</p>
+    <p class="ofb-err" data-ort="Datteln Waltrop Oer" hidden>Diese Auswertung braucht Heiraten, die mit den Taufen der Kinder zu Familien verknüpft sind.</p>
     <p class="ofb-note" data-ort="Horneburg Ahsen">Familien des OFB mit genauem Heiratsdatum und mindestens einem getauften Kind mit genauem Datum. Gezählt wird das früheste bekannte Kind: sein Geburtsdatum, wenn es im Taufeintrag vermerkt ist (meist ab etwa 1800), sonst das Taufdatum (meist 0–3 Tage nach der Geburt). Ein früheres Kind, das anderswo getauft wurde, nicht verzeichnet oder nicht zugeordnet ist, fehlt; lange Abstände sind deshalb mit Vorsicht zu lesen. Kinder vor der Hochzeit stehen in einer eigenen Gruppe und zählen nicht zum Median. Hohle Punkte: weniger als 20 Familien im Zeitraum.</p>
   </section>
 
@@ -2139,7 +2140,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       <span><i class="ofb-sw" data-serie="1"></i>Frauen</span>
     </div>
     <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="heiratchart" data-source="heiratsalter" data-ort="Horneburg Ahsen"></div>
-    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Das Heiratsalter lässt sich berechnen, sobald die Heiratsbücher erfasst sind.</p>
+    <p class="ofb-err" data-ort="Datteln Waltrop Oer" hidden>Das Heiratsalter lässt sich berechnen, sobald Heiraten mit Altersangabe erfasst oder mit den Taufen verknüpft sind.</p>
     <p class="ofb-note" data-ort="Horneburg Ahsen">Durchschnittsalter von Bräutigam und Braut bei Hochzeiten (Kirchenbuch, in Horneburg ab 1874 auch Standesamt). Das Alter stammt aus der Taufe, wenn sie der Person im OFB zugeordnet ist (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Alters- oder Geburtsangabe im Heiratseintrag; die meisten Heiratseinträge vor etwa 1810 nennen kein Alter. Kirchliche und standesamtliche Trauung desselben Paares zählen einmal. Wiederheirat: Der Eintrag nennt Witwer oder Witwe, oder die Person hat im OFB schon früher geheiratet. Eine frühere Ehe anderswo ist nicht immer erkennbar, einzelne Wiederheiraten können deshalb als erste Ehe zählen. Wiederheiraten sind selten und deshalb je 50 Jahre zusammengefasst. Hohle Punkte: weniger als 20 Personen, Zeiträume mit weniger als 5 fehlen. <span data-n="heiratstand"></span></p>
   </section>
 
@@ -2173,7 +2174,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     </div>
     <p class="ofb-note">Alle Bücher der Pfarrei bei Matricula, Stand 7.12.2026, dazu die erfassten Standesamtsregister. Offen sind Tauf-, Heirats- und Sterbebücher, die noch nicht erfasst sind. Ergänzend sind Abschriften, Register, Firmungen und historische Einträge. Zeitraum laut Matricula; bei erfassten Büchern zeigt der Tooltip die Jahre der erfassten Einträge. KB014 Horneburg (Kinder-Sterbefälle, Aldekerk) ist ausgeschlossen.</p>
     <h3 class="ofb-h3">Verknüpfungsvorschläge</h3>
-    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Verknüpfungsvorschläge gibt es bisher für Horneburg und Ahsen. Für Datteln und Waltrop entstehen sie, sobald neben den Taufen auch Heiraten und Sterbefälle erfasst sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
+    <p class="ofb-err" data-ort="Datteln Waltrop Oer" hidden>Verknüpfungsvorschläge gibt es bisher für Horneburg und Ahsen. Für Datteln, Waltrop und Oer entstehen sie, sobald Taufen, Heiraten und Sterbefälle erfasst und verglichen sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
     <div class="ofb-legend" data-ort="Horneburg Ahsen">
       <span><i class="ofb-sw ofb-sw-dick" data-serie="1"></i>offen</span>
       <span><i class="ofb-sw ofb-sw-dick" data-serie="0"></i>Ja</span>
@@ -2189,6 +2190,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     <p data-ort="Datteln" hidden>Grundlage sind die Taufbücher von St. Amandus Datteln (Matricula, Bistumsarchiv Münster), wie sie im Projekt transkribiert sind. Gezählt wird nach dem Taufdatum. Die Familiennamen sind für diese Übersicht nach gleich klingenden Schreibweisen zusammengefasst; in den Daten bleiben sie quellengetreu.</p>
     <p data-ort="Waltrop" hidden>Grundlage sind die erfassten Taufen und die Sterbeeinträge (mit Totgeburten und namenlos verstorbenen Kindern) aus den Kirchenbüchern von St. Peter Waltrop (Matricula, Bistumsarchiv Münster). Gezählt wird nach dem Tauf- oder Sterbedatum. Fehlt das Sterbedatum, zählt das Begräbnisdatum.</p>
     <p data-ort="Ahsen" hidden>Grundlage sind die katholischen Kirchenbücher von St. Marien Ahsen (Matricula, Bistumsarchiv Münster): alle 7 Taufbücher (1715–1901, Dubletten zusammengeführt) sowie die erfassten Heirats- und Sterbebücher. Gezählt wird nach dem Datum des Eintrags (Taufe, Trauung, Tod bzw. Begräbnis); Taufen und Heiraten sind bereits automatisch verknüpft (eindeutige Fälle) bzw. als Vorschläge für Jörg aufbereitet.</p>
+    <p data-ort="Oer" hidden>Grundlage sind die katholischen Kirchenbücher von St. Peter und Paul in Oer (Matricula: Oer-Erkenschwick, Bistumsarchiv Münster), soweit sie erfasst sind. Gezählt wird nach dem Datum des Eintrags (Taufe, Trauung, Tod bzw. Begräbnis). Die Einträge sind noch nicht zu Personen und Familien verknüpft, deshalb gibt es für Oer noch kein Familiennetz. Die Familiennamen sind nur für diese Übersicht nach Schreibvarianten zusammengefasst. In den Daten bleiben sie quellengetreu.</p>
   </details>
 </div>
 
@@ -3119,7 +3121,7 @@ dash.draw('entschchart', (el) => {
 
 <footer class="ofb-fuss">
   <p>Projekt „Ortsfamilienbücher im Kreis Recklinghausen“ von Jörg Behler (WikiTree: Behler-24). Datenstand: <span id="datenstand">–</span>. Quelltext und Daten: <a href="https://github.com/jbehler/kreis-recklinghausen-ofb">GitHub</a>.</p>
-  <p>Quellen: Kirchenbücher der Pfarreien St. Maria Magdalena Horneburg, St. Amandus Datteln, St. Peter Waltrop und St. Marien Ahsen bei <a href="https://data.matricula-online.eu/">Matricula</a> (Bistumsarchiv Münster; Bilder dort, hier nur Links). Standesamt Waltrop: Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 9/13, über den <a href="https://dfg-viewer.de/">DFG-Viewer</a> (Digitalisate CC BY-SA 4.0). Grafiken mit <a href="https://d3js.org/">d3</a> (ISC-Lizenz).</p>
+  <p>Quellen: Kirchenbücher der Pfarreien St. Maria Magdalena Horneburg, St. Amandus Datteln, St. Peter Waltrop, St. Marien Ahsen und St. Peter und Paul Oer-Erkenschwick bei <a href="https://data.matricula-online.eu/">Matricula</a> (Bistumsarchiv Münster; Bilder dort, hier nur Links). Standesamt Waltrop: Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 9/13, über den <a href="https://dfg-viewer.de/">DFG-Viewer</a> (Digitalisate CC BY-SA 4.0). Grafiken mit <a href="https://d3js.org/">d3</a> (ISC-Lizenz).</p>
   <p>Abschriften, Daten und Auswertungen dieses Projekts: <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.de">CC0 1.0</a> – frei nutzbar ohne Bedingungen, eine Quellenangabe ist willkommen. Ausnahmen (Zeitungsauszüge, WikiTree) im <a href="https://github.com/jbehler/kreis-recklinghausen-ofb#lizenz">README</a>.</p>
 </footer>
 <script>

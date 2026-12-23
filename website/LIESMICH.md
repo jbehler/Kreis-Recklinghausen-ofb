@@ -1,6 +1,6 @@
 # Website zu den Ortsfamilienbüchern
 
-Öffentliche Übersicht über alle OFBs (Horneburg, Datteln, Waltrop, Ahsen): Ereignisse je Jahr und Monat, Familiennamen, Wortwolke, Familiennetz, Kindersterblichkeit, Vornamen, Quellen und Bearbeitungsstand.
+Öffentliche Übersicht über alle OFBs (Horneburg, Datteln, Waltrop, Ahsen, Oer): Ereignisse je Jahr und Monat, Familiennamen, Wortwolke, Familiennetz, Kindersterblichkeit, Vornamen, Quellen und Bearbeitungsstand.
 Sie ersetzt das frühere Claude-Artefakt „Ortsfamilienbuch Horneburg – Übersicht“, damit alle Agenten (Claude, ChatGPT, Gemini) sie über das Repository pflegen können.
 
 ## So entsteht die Seite
@@ -43,6 +43,11 @@ Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen. Zeitungsbelege wer
 `horneburg/zeitung/website_zuordnungen.csv` über stabile eigene Eintrags-IDs zugeordnet.
 Mehrere Funde auf derselben Zeitungsseite erscheinen bei jeder Person als ein Link.
 Die Website übernimmt Titel, Datum und Seite aus dem Deutschen Zeitungsportal.
+
+**Oer** – `bauen.py` liest `oer/taufen_oer.csv`, `oer/heiraten_oer.csv` und `oer/sterbefaelle_oer.csv`. Die Sterbefälle
+1779–1781 stehen in KB003_3 und KB009. `oer/sterbefaelle_oer_dubletten.csv` (erzeugt `oer/sterbefaelle2csv.py` aus den
+Vermerken „auch OER_KB003_3-…“) sorgt dafür, dass sie nur einmal zählen, Haupteintrag ist KB009. Ein Familiennetz gibt es
+erst, wenn die Einträge verknüpft sind (`ofbNetze` in `index.html`).
 
 **Familiennetz Ahsen** – `familiennetz_ahsen()` in `bauen.py` bildet Personen und Familien aus
 `ahsen/ofb_familien.csv` und nutzt für die Lage `netz_berechnen()` aus `horneburg/netzwerk.py`. Enthalten sind alle

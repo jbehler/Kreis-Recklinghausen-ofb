@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baut die Website zu allen OFBs (Horneburg, Datteln, Waltrop, Ahsen) aus den CSV-Dateien des Repositorys.
+"""Baut die Website zu allen OFBs (Horneburg, Datteln, Waltrop, Ahsen, Oer) aus den CSV-Dateien des Repositorys.
 
     python3 website/bauen.py            -> website/_site/ (Seite + Daten + Bilder)
     python3 website/bauen.py --ohne-netz   Familiennetz überspringen (schneller, braucht kein numpy)
@@ -30,7 +30,8 @@ HOR = WURZEL / "horneburg"
 DAT = WURZEL / "datteln"
 WAL = WURZEL / "waltrop"
 AHS = WURZEL / "ahsen"
-ORTE = ["Horneburg", "Datteln", "Waltrop", "Ahsen"]
+OER = WURZEL / "oer"
+ORTE = ["Horneburg", "Datteln", "Waltrop", "Ahsen", "Oer"]
 MIN_JAHRZEHNT = 5   # Jahrzehnte mit weniger Einträgen fehlen in den Jahrzehnt-Grafiken (verzerren sonst die Anteile)
 
 
@@ -184,20 +185,22 @@ def ereignisse():
     for z in lies(HOR / "standesamt_sterbefaelle.csv"):
         if z["ID"] not in gleich:
             erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod_ISO"], z))
-    # Kirchenbücher von Datteln, Waltrop und Ahsen
+    # Kirchenbücher von Datteln, Waltrop, Ahsen und Oer
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
-                      ("Ahsen", AHS / "taufen_ahsen.csv")):
+                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Oer", OER / "taufen_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Taufen", z["Datum_ISO"], z))
-    for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),):   # jede Heirat einmal, siehe ahsen/heiraten2csv.py
+    for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),   # jede Heirat einmal, siehe ahsen/heiraten2csv.py
+                      ("Oer", OER / "heiraten_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Heiraten", z["Datum_ISO"], z))
-    # Derselbe Sterbefall in zwei Ahsener Büchern zählt nur einmal (Haupteinträge in KB008 und KB011)
-    dublette = {z["ID"] for z in lies(AHS / "sterbefaelle_ahsen_dubletten.csv")}
+    # Derselbe Sterbefall in zwei Büchern zählt nur einmal (Haupteinträge: Ahsen KB008 und KB011, Oer KB009)
+    dublette = {z["ID"] for p in (AHS / "sterbefaelle_ahsen_dubletten.csv", OER / "sterbefaelle_oer_dubletten.csv")
+                for z in lies(p)}
     for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
-                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
+                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv"), ("Oer", OER / "sterbefaelle_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 if z["ID"] not in dublette:
@@ -225,7 +228,7 @@ def sterbedatum(z):
 def taufen_je_ort():
     t = {"Horneburg": lies(HOR / "taufen.csv")}
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
-                      ("Ahsen", AHS / "taufen_ahsen.csv")):
+                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Oer", OER / "taufen_oer.csv")):
         t[ort] = lies(pfad) if pfad.exists() else []
     return t
 
@@ -876,18 +879,19 @@ def ds_quellen(ziel):
         for z in lies(HOR / datei):
             eintr[(ort, z["Signatur"])].append(jahr(z[dfeld]) or jahr(z.get("Datum_Begraebnis")))
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
-                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Ahsen", AHS / "heiraten_ahsen_alle.csv")):
+                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Ahsen", AHS / "heiraten_ahsen_alle.csv"),
+                      ("Oer", OER / "taufen_oer.csv"), ("Oer", OER / "heiraten_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(z["Datum_ISO"]))
     for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
-                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
+                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv"), ("Oer", OER / "sterbefaelle_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(sterbedatum(z)))
     sta = {"Sterbefälle": [jahr(z["Datum_Tod_ISO"]) for z in lies(HOR / "standesamt_sterbefaelle.csv")],
            "Heiraten": [jahr(z["Datum_ISO"]) for z in lies(HOR / "standesamt_heiraten.csv")]}
-    ordner = {"Horneburg": HOR, "Datteln": DAT, "Waltrop": WAL, "Ahsen": AHS}
+    ordner = {"Horneburg": HOR, "Datteln": DAT, "Waltrop": WAL, "Ahsen": AHS, "Oer": OER}
     fs = {o: fortschritt(p) for o, p in ordner.items()}
     zeilen = []
     for z in lies(WEB / "quellen_stamm.csv"):
