@@ -1014,7 +1014,8 @@ def familiennetz_ahsen(ziel, namen):
     gruende = {(z["Quelle"], z["Ziel"]): z["Grund"] for z in lies(AHS / "verknuepfungen_auto.csv")}
     for z in lies(AHS / "verknuepfungen_manuell.csv"):
         if z["Entscheidung"] == "J":
-            gruende[z["Quelle"], z["Ziel"]] = z["Grund"] + "; von Hand bestätigt"
+            gruende[z["Quelle"], z["Ziel"]] = "; ".join(filter(None, (
+                z["Grund"], re.sub(r"\[\[([^\]]+)\]\]", r"\1", z["Begruendung"]) or "von Hand bestätigt")))
     personen, familien = {}, []
 
     def person(pid, geschlecht):
@@ -1049,14 +1050,15 @@ def familiennetz_ahsen(ziel, namen):
             familie["kinder"].append(kind)
         familien.append(familie)
 
-    # WikiTree-IDs von Hand: Erwaehnung ist eine Taufe oder Heirat:B/:F. Andere Rollen (z. B. Heirat:F:Mutter)
-    # haben im Netz noch keine eigene Person und bleiben hier unberücksichtigt.
-    rollen = {f"{f['FID']}:{k}": f[partner] for f in familien for partner, k in (("Mann", "B"), ("Frau", "F"))}
+    # WikiTree-IDs von Hand, Erwaehnung wie in Horneburg: T:<Taufe>:K, H:<Heirat>:B/:F. Andere Rollen (z. B.
+    # H:<Heirat>:F:Mutter) und noch nicht verknüpfte Taufen haben im Netz keine eigene Person und fehlen hier.
+    rollen = {f"H:{f['FID']}:{k}": f[partner] for f in familien for partner, k in (("Mann", "B"), ("Frau", "F"))}
+    rollen |= {f"T:{pid}:K": pid for pid in personen if pid in taufen}
     wikitree = defaultdict(list)
     if (AHS / "wikitree_ids_manuell.csv").exists():
         for z in lies(AHS / "wikitree_ids_manuell.csv"):
-            pid = rollen.get(z["Erwaehnung"], z["Erwaehnung"])
-            if pid in personen and z["WikiTree_ID"] not in wikitree[pid]:
+            pid = rollen.get(z["Erwaehnung"])
+            if pid and z["WikiTree_ID"] not in wikitree[pid]:
                 wikitree[pid].append(z["WikiTree_ID"])
 
     anzeige = {pid: (p["Vorname"] + " " + p["Familienname"]).strip() or "Name unbekannt" for pid, p in personen.items()}
@@ -1132,6 +1134,12 @@ def familiennetz_ahsen(ziel, namen):
             json.dumps(paket, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (ziel / "familiennetz_ahsen.json").write_text(
         json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # Liste „WikiTree-Links“ um die Ahsener Profile ergänzen
+    pfad = ziel / "wikitree.json"
+    liste = json.loads(pfad.read_text(encoding="utf-8"))
+    liste += [dict(Ort="Ahsen", nachname=personen[pid]["Familienname"], vorname=personen[pid]["Vorname"], profile=ids)
+              for pid, ids in daten["wikitree"].items()]
+    pfad.write_text(json.dumps(liste, ensure_ascii=False), encoding="utf-8")
 
 
 def belegte_jahre(geburt, eintraege):
