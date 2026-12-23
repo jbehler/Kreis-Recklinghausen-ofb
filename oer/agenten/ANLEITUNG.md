@@ -139,5 +139,15 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Jahresvermerke 1759–1763: 30, 24, 18, 28, 28, alle passend.
 - Weitere Beinamen: Kuiper alias Schulte, Kuiper alias Hermes, Otte s Bresser, Otte modo Burstede, Greve s Neuwirth, Schroeder s Otte, Beckman alias Straetner, Schwacke cond: Broichmans, Schulte cond: Ulpenichs.
 
+### Festlegungen aus den Bildern 70–75 (1764–1768)
+- „sub conditione“ (bedingungsweise getauft), „ab obstetrice baptizatum“ (Nottaufe durch die Hebamme), „caelibe/caelibibus“, Alter der Paten: in die Bemerkung mit kurzer Übersetzung.
+- Name der Patin fehlt, Vertreterin genannt: „(Name frei gelassen), vertreten durch X“.
+- Doppelname hinter beiden Eltern, dessen zweiter Teil der Name der Mutter ist (`Kuipers s Wingens`, 073-03): ganz beim Vater, `Mutter_NN` in Unsicher.
+- Todesvermerk im Falz nur mit der modernen Lesehilfe lesbar: in die Bemerkung, Herkunft nennen.
+- Mutter wohnt an einem Ort und hat in einem anderen Haus geboren: Vater_Ort_Hof leer, Wortlaut in die Bemerkung.
+- „et 1 extrin:“ im Jahresvermerk zählt auswärtige Eltern extra.
+- Jahresvermerke 1764–1768: 25, 32, 26, 19, 24 und 1 auswärtig, alle passend.
+- Berents (Sinsen, Speckhorn; `Berents cond: Isenbrants`) ist ein eigener Name, nicht Berenbrock.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
