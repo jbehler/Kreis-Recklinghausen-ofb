@@ -308,5 +308,16 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Totgeburten: VN „Infans“, NN vom Vater, Alter im Wortlaut, „totgeboren“ in der Bemerkung.
 - Jahresvermerk nur 1808 (42), passt.
 
+### Festlegungen aus den Bildern 37–45 (Juni 1818–März 1823)
+- 1818–1820 lateinische Spalten, Beglaubigung P. Thyrsus Liesbroek? (Januar 1819), danach Pastor Wilhelm Hemming.
+- Ab 1821 (Bild 40) deutsches Formular über beide Seiten: Nummer, Name, Stand, Alter, Arzt, Gatte und Kinder, Tag und Stunde des Todes, Krankheit, Anzeige, Begräbnis, Ort. Abschrift, beglaubigt von Pastor Franz Vethacke („gez. Wilhelm Hemming Pastor“).
+- **Bilder 44 und 45 sind vertauscht:** Bild 44 zeigt S. 43a/44 (1823 Nr. 1–12), Bild 45 S. 42a/43 (1822 Nr. 12–21). Im Buch fehlt nichts.
+- Datum_Quelle: „1823 Nr. 1: Tod 2. Januar Abends 10 Uhr; Begr. 4. Januar“. Bemerkung beginnt mit „Nr. 1/1823“, dann „Hinterl.: …; Arzt: mit/ohne; Anzeige: …; begr. im Dorfe Oer“. KB_Seite „43a/44“.
+- Gatte in Ehepartner, Eltern in Eltern (mit Beruf und Beiname wie geschrieben), alles Übrige der Spalte in „Hinterl.“. Sagt die Spalte das Verhältnis nicht, bleiben Eltern und Ehepartner leer, Vermerk „Verhältnis nicht genannt“.
+- „gnt …“ und „geb. …“ vollständig in NN.
+- Tag in Worten sichert eine Ziffer im Falz. Silben im Falz nach der modernen Lesehilfe ergänzen und das vermerken, bei Namen ohne lesbaren Rest mit `?`.
+- Totgeburt: VN im Wortlaut, NN vom Vater, Alter „Todtgeboren“.
+- Gestrichene Angaben innerhalb eines Eintrags nur in die Bemerkung.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
