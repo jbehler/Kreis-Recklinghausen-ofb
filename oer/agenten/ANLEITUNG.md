@@ -175,5 +175,13 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - „m.“ und „v.“ zwischen Namen (wohl „modo“, „vel/vulgo“) im Wortlaut lassen, Deutung in die Bemerkung.
 - Jahresvermerke: 1774 26 und ein Nachtrag, passend; 1775 24, passend; 1776 23, vorhanden 24; 1777 32, passend.
 
+### Festlegungen aus den Bildern 94–99 (1778–1781), Buchende
+- Zeilen über beide Seiten (Bilder 96 und 97): KB_Seite „92a/93“, Ausschnitt über beide Seiten.
+- Vaterschaft bestritten (093-16, 097-16): Vaterfelder leer, auch wenn der Genannte die Mutter später heiratete. Nur nach Angabe der Mutter und ohne Widerspruch (099-01): Vater eintragen, Felder in Unsicher.
+- Taufte ein anderer (17.7.–23.8.1778 Pater Fulgentius), steht das in der Bemerkung.
+- Deutsches B dieser Hand sieht wie F aus. „Früningborg“ (083-01, 088-07) ist wohl „Brüningborg“ (091-18), noch nicht geändert.
+- Jahresvermerke: 1778 38 mit 6 auswärtigen, passend; 1779 27, passend; 1780 29, vorhanden 30 (wohl ohne den Nachtrag 097-17).
+- Letzte Taufe 23.4.1781. Danach schreibt Pastor Schmitz nur noch im neuen Taufbuch (Beginn 177?, letzte Ziffer überschrieben), das bei Matricula nicht vorliegt.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
