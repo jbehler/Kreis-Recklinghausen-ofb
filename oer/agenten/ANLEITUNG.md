@@ -41,5 +41,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Häufige Namen: otten, schmitz, stübbe, hillebrandt, pilß, Drosten, Kop, Kordeß, schepperreß, priser, pätterreß, lehnerreß, appelhoff, marckfelt, fleitman, tägeman, Kösterß, Klein, Wilms, schulte.
 - Wird eine gespeicherte Rohdatei geändert, danach `python3 oer/oer2csv.py`, sonst stoppt `--speichern`.
 
+### Festlegungen aus den Bildern 10–15 (1729–1730)
+- Widerspricht der Monat der Folge (OER_KB003_1-014-06 „julius“ zwischen 4. und 11. Juni): Datum nach dem Wortlaut, `Datum` in Unsicher, Vermerk.
+- „sohn“ bei weiblichen Vornamen oder umgekehrt: Geschlecht nach den Vornamen, `Geschl` in Unsicher, Wortlaut in die Bemerkung.
+- Zwillinge, beide benannt: zwei Taufen, gegenseitiger Verweis in der Bemerkung.
+- Pate in Vertretung („in nahmen“): beide Namen in dasselbe Patenfeld, Vermerk.
+- Altersnotizen und andere späte Nachträge zu einem Täufling: in die Bemerkung der Taufe und zusätzlich als `!`-Zeile.
+- Jan stübbe ist Küster und oft Pate. Jodochkuß Wilhelmuß Schröder ist Vikar.
+- Weitere Namen: ridtbrock, Vhllenbrauck, wehnberres/Winbers, Marckfelt, Cordeß, gerdeß, ridder, rüpping, rüschellinghofft, oßenkamp, herbert, hilbrinck, beckhofft, melcherrs, Ehbinghauß, möllerreß.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
