@@ -13,7 +13,7 @@ Taufen liegen in `oer/agenten/`, Heiraten in `oer/agenten/heiraten/`, Sterbefäl
 ## Abdeckung
 | Zeit | Taufen | Heiraten | Sterbefälle |
 |---|---|---|---|
-| 1725/26–1781 | KB003_1 | KB003_2 (ab 1737) | KB003_3 (ab 1736, Lücke 1747–1748) |
+| 1725/26–1781 | KB003_1 | KB003_2 (ab 1737) | KB003_3 (ab 1737, Lücke Ende 1746 bis Oktober 1749) |
 | 1779–1808 | Lücke ab Mai 1781 | Lücke ab 1782 | KB009 |
 | 1809–1811 | ZR001–ZR006 | ZR007–ZR015 | ZR016–ZR020, KB009 |
 | 1812–1814 | Lücke | Lücke | KB009 (1812) |
@@ -253,6 +253,18 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Wochentag passt nicht zum Datum: Datum in Unsicher, außer ein Fest sichert es.
 - „vidua Koops“: Name des Mannes in Ehepartner.
 - Jahresvermerke 1765–1773 passen in der Summe. 1764 nennt 28, vorhanden sind 27 (ein Kind weniger). 1769 stimmt die Aufteilung nicht (genannt 7 verheiratet, 1 ledig, 6 Kinder, vorhanden 6, 1, 7).
+
+### Festlegungen aus den Bildern 19–26 (1774–April 1781), Buchende
+- Letzter Sterbefall 13.4.1781 (022-19), zusammen 976. Bild 22 rechts leer, Bild 25 rechts die leere S. 142a auf dem Kopf, Bild 26 moderner Zettel.
+- Datum vorn ohne „sepultus“: nach der Jahresüberschrift. 1775 „obierunt“ = Todestag, 1774 und ab 1776 „Sepulti“ = Begräbnistag.
+- Bild 23: Übersicht der Getauften und Gestorbenen 1760–1780, Listen der auswärtigen Taufen und Begräbnisse. Alle Einträge sind den IDs zugeordnet, daraus gesichert: OER_KB003_1-085-01/02 (17.6.1773), OER_KB003_3-011-76 (15.9.1761).
+- Bilder 24 und 25: Verordnung vom 27.2.1779. Getrennte Bücher ab 1.1.1779, jährliche Zweitschriften beim Gericht. Ob sie erhalten sind, ist offen.
+- „177?“ zu OER_KB003_1-056-07 („de quo testatus sum“) steht nicht am Buchende. Wohl nur das Jahr der Notiz, gemeint ist die Heirat OER_KB003_2-007-09.
+
+## KB009 Sterbefälle 1779–1854
+- 1779 bis 1781 stehen auch in KB003_3. Beide Bücher führt Pastor Schmitz, KB009 ist ausführlicher (Eltern, Todestag). Jeden Eintrag trotzdem vollständig erfassen, nach dem eigenen Wortlaut. Beim Eintrag „auch OER_KB003_3-…“ und Abweichungen in die Bemerkung. Lesungen in KB003_3 nicht ändern, sondern melden.
+- Bild 1 Einband, Bild 2 rechts = S. 1, Bild 3 = S. 1a und 2.
+- Spätestens 1831 (Bild 60) laufen Spalten über beide Seiten, mit laufender Nummer, Alter, Hinterbliebenen, Krankheit und Anzeigenden.
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
