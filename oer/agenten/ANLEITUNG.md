@@ -348,5 +348,12 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Namen mit ß wie im Bestand mit ss schreiben (Bussmann, Plessmann, Gössling).
 - Bischöfliche Visitation 9.7.1839 (Bild 81), die verwischte Unterschrift ist nicht sicher lesbar.
 
+### Festlegungen aus den Bildern 82–90 (Juli 1839–Mai 1842)
+- Uneheliches Kind: genannte Mutter ins Feld Eltern, „unehelich“ in die Bemerkung.
+- Nennt die Spalte bei einem Kind keine Eltern (ab Bild 86 oft): Eltern leer, „Eltern nicht genannt“.
+- Verbesserte Todestage: gültige Fassung ins Feld, die alte in die Bemerkung.
+- „Leichhauer“ (L, nicht T) ist durch 087-07 gestützt. Die älteren Lesungen mit `?` bleiben, bis sie am Bild verglichen sind.
+- 087-02 nennt die Frau Michelt „geb. Schäfers“, 046-02 „Wilms“: Widerspruch im Buch, nicht angleichen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
