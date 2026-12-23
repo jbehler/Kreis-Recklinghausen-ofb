@@ -327,5 +327,12 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - „geb.“ bei einem Mann wörtlich übernehmen, vermutlich Hofname, in der Bemerkung sagen.
 - Hinweise wie „wohl die Witwe von …“ nur in die Bemerkung, keine Verknüpfung.
 
+### Festlegungen aus den Bildern 55–63 (1829–1832)
+- Eintrag ohne Nummer (055-07, 056-06): Datum_Quelle „1829 ohne Nr.: Tod …“, Bemerkung beginnt mit „ohne Nummer“.
+- Kinder, die „gleich nach der Geburt gestorben“ sind: VN und Alter im Wortlaut, nicht als totgeboren vermerken.
+- Unterstrichenes „arm“ in die Bemerkung. Es gehört zu der Zeile, auf deren Höhe es steht.
+- Namentlich genannte Nachbarn (060-01 bis 061-08) unter „Anzeige: …“ in die Bemerkung.
+- Visitationen durch Landdechant Pfarrer Düsing (1830, 1834, 1836) unter Sonstiges.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
