@@ -61190,6 +61190,14 @@
 3 PAGE KB008_2, Bild 56, S. 54: 1901 Nr.11: Tod 23. Sept. vormittags 7 Uhr; Begr. 26. Sept.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=56 (ID HOR_KB008_2-056-11)
 1 NOTE Sterbeeintrag: Wirt in Horneburg
+1 DEAT
+2 DATE 23 SEP 1901
+2 AGE 31 Jahre
+2 SOUR @S25@
+3 PAGE STA_S_2180, Bild 90, Nr. 87: am dreiundzwanzigsten September 1901 Vormittags um sieben Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02180%2Fmets.xml&tx_dlf[page]=90 (ID STA_S_1901-087)
+1 NOTE Sterbeeintrag Standesamt: Wirt; Horneburg Nr. 44; † Horneburg, in des Anzeigenden Gegenwart
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der zu Horneburg verstorbenen Eheleute Wirt Wilhelm Linder? und Antonetta geb. Bönte?; Ehe: ledig
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Sindern-7
 1 NOTE Identifizierung: Wilhelm Peter Sindern (auch Sinder), Sohn des Schenkwirts Johann Adolph Sindern und der Angela Elisabeth Meer, wurde am 24.9.1842 in Horneburg geboren und am 27.9.1842 getauft (HOR_KB
 2 CONC 006_1-015-08). Er heiratete am 25.11.1869 Antonia Elisabeth (Antonette) Bönte aus Suderwich (HOR_KB006_2-023-04); Kinder: Adolph 1870 (HOR_KB007-018-01), Heinrich Wilhelm 1872 (HOR_KB007-020-02), Joha
@@ -61198,6 +61206,8 @@
 2 CONC  Wilhelmine 1887 (HOR_KB007-046-08), Maria 1896 (HOR_KB007-062-07). Er starb als Wirt am 5.5.1899 in Horneburg Nr. 44 (HOR_KB008_2-053-09), (STA_S_1899-051); der Sterbeeintrag und die Standesamtsheira
 2 CONC t 1877 nennen seine Eltern Johann Adolf Sinder und Angela Elisabeth Meer, das Taufbuch vermerkt den Tod am Rand. Die Quellen schreiben bis 1876 Sindern, danach meist Sinder (von Jörg bestätigt 12/2026
 2 CONC ).
+1 NOTE Identifizierung: Adolph Sindern, getauft am 24.9.1870 als Sohn von Wilhelm Sindern und Antonette Bönte (HOR_KB007-018-01), starb am 23.9.1901 im Alter von 31 Jahren in Horneburg Nr. 44. Das Kirchenbuc
+2 CONC h nennt ihn Adolf Sindern (HOR_KB008_2-056-11), das Standesamt Adolf Linder? (Kurrent-S als L gelesen) (STA_S_1901-087).
 1 FAMC @F01577@
 0 @I05769@ INDI
 1 NAME Johannes Joseph /Pfliss/
@@ -64497,6 +64507,8 @@
 2 CONC Wilhelm Hermann 1878 (HOR_KB007-030-08), Wilhelm 1880 (HOR_KB007-034-04), Anna Maria Sibilla 1882 (HOR_KB007-037-04), Henrietta Sybilla Carolina 1893 (HOR_KB007-056-10). Wilhelm (geb. 24.4.1880) heira
 2 CONC tete am 8.6.1905 als Sohn von Hermann Sinder und Sibilla geb. Sinder Martha Leopold; das Heiratsalter 25 J. 1 M. 15 T. ergibt genau seinen Geburtstag (HOR_KB009_1-005-04). Billa ist Kurzform von Sibil
 2 CONC la (von Jörg bestätigt 12/2026).
+1 NOTE Identifizierung: Hermann Adolf Sinder starb am 26.12.1907 im Alter von 1 Monat in Horneburg Nr. 34 (HOR_KB009_2-013-10). Das Standesamt nennt als Eltern den Bäcker Wilhelm Sinder? und Antonie Martha g
+2 CONC eb. Leupold? (STA_S_1907-169), identisch mit dem am 8.6.1905 getrauten Paar Wilhelm Sindern und Martha Leopold (HOR_KB009_1-005-04).
 1 FAMC @F01608@
 1 FAMS @F01885@
 0 @I05963@ INDI
@@ -71516,7 +71528,7 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Bergmann-829
 1 FAMS @F01722@
 0 @I06419@ INDI
-1 NAME Augustin /Sinder/
+1 NAME Augustin /Sindern/
 1 SEX M
 1 CHR
 2 DATE 29 AUG 1895
@@ -71528,7 +71540,10 @@
 1 NOTE Identifizierung: Heinrich (Johann) Sindern, geb. 25.10.1856 in Meckinghoven (DAT_KB024-024-04), Schneider, heiratete am 14.7.1877 Josephine Elisabeth Ketteler (HOR_KB008_1-004-02), (STA_H_1877-009). 1
 2 CONC 895 ließen Heinrich Sinder, Schneider und Tagelöhner, und Josephine Ketteler Augustin taufen (HOR_KB007-060-10), Vater, Mutter und Beruf wie bei den Geschwistern 1878–1892 (zuletzt (HOR_KB007-054-10))
 2 CONC ; Pate Wilhelm Stalherm stammt wohl aus der Familie seiner Mutter Elisabeth Stallherm. Ein anderes Paar dieses Namens ist nicht verzeichnet (von Jörg bestätigt 12/2026).
+1 NOTE Identifizierung: August Sindern, Sohn von Heinrich Sindern und Josephine Kettler in Horneburg, heiratete am 19.5.1920 Anna Bilke (HOR_KB009_1-022-03). Er ist identisch mit dem am 23.8.1895 geborenen u
+2 CONC nd am 29.8.1895 getauften Augustin Sinder, Sohn von Heinrich Sinder und Josephina Ketteler (HOR_KB007-060-10). Das bei der Trauung angegebene Alter (24 J. 9 M. 5 T.) weicht nur um 9 Tage ab.
 1 FAMC @F01613@
+1 FAMS @F02057@
 0 @I06420@ INDI
 1 NAME (ohne Vornamen) /Esser/
 1 SEX F
@@ -75322,17 +75337,6 @@
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der Eheleute Bergmann Philipp Saarmann und Maria geb. Lipperheide, wohnhaft zu Horneburg Nr. 34; Ehe: ledig
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Saarmann-31
 1 FAMC @F01702@
-0 @I06715@ INDI
-1 NAME Adolf /Linder/
-1 SEX M
-1 DEAT
-2 DATE 23 SEP 1901
-2 AGE 31 Jahre
-2 SOUR @S25@
-3 PAGE STA_S_2180, Bild 90, Nr. 87: am dreiundzwanzigsten September 1901 Vormittags um sieben Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02180%2Fmets.xml&tx_dlf[page]=90 (ID STA_S_1901-087)
-1 NOTE Sterbeeintrag Standesamt: Wirt; Horneburg Nr. 44; † Horneburg, in des Anzeigenden Gegenwart
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn der zu Horneburg verstorbenen Eheleute Wirt Wilhelm Linder? und Antonetta geb. Bönte?; Ehe: ledig
 0 @I06716@ INDI
 1 NAME Wilhelm Maria /Gößling/
 1 SEX M
@@ -75634,9 +75638,6 @@
 3 PAGE KB008_2, Bild 57, S. 55: 1901 Nr.14: Tod 30. Nov. vormittags 1 Uhr; Begr. 3. Dez.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=57 (ID HOR_KB008_2-057-01)
 1 NOTE Sterbeeintrag: Kind
-0 @I06743@ INDI
-1 NAME Wilhelm /Linder/
-1 SEX M
 1 DEAT
 2 DATE 30 NOV 1901
 2 AGE 9 1/2 Monate
@@ -75645,6 +75646,11 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02180%2Fmets.xml&tx_dlf[page]=112 (ID STA_S_1901-109)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 44; † Horneburg, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Münster; Eltern: Sohn des Bautechnikers Wilhelm Linder? und Clementine geb. Müller, zu Horneburg Nr. 44; Ehe: -
+1 NOTE Identifizierung: Wilhelm Sinder starb am 30.11.1901 im Alter von 9 Monaten und 15 Tagen in Horneburg Nr. 44 (HOR_KB008_2-057-01). Das Standesamt führt denselben Sterbefall als Wilhelm Linder? (Kurrent
+2 CONC -S als L gelesen), Sohn des Bautechnikers Wilhelm Sinder und der Clementine geb. Müller (STA_S_1901-109).
+1 NOTE Identifizierung: Wilhelm Sinder starb am 30.11.1901 im Alter von 9 1/2 Monaten in Horneburg Nr. 44 (HOR_KB008_2-057-01). Das Standesamt nennt als Eltern den Bautechniker Wilhelm Sinder (gelesen Linder
+2 CONC ?) und Clementine geb. Müller (STA_S_1901-109), dieselbe Familie wie bei der Taufe der Tochter Clementina Maria 1902 (HOR_KB007-075-02).
+1 FAMC @F01797@
 0 @I06744@ INDI
 1 NAME Anton /Schulte/
 1 SEX M
@@ -77509,7 +77515,8 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=80 (ID HOR_KB007-080-02)
 1 FAMC @F01804@
 0 @I06908@ INDI
-1 NAME  /Sinder/
+1 NAME (ohne Vornamen) /Sinder/
+1 SEX F
 1 DEAT
 2 DATE 13 NOV 1903
 2 AGE 1/3 Tag (8 Stunden)
@@ -77523,9 +77530,6 @@
 3 PAGE KB008_2, Bild 61, S. 59: 1903 Nr.25: Tod 13. Nov. 3 Uhr vormittags; Begr. 16. Nov.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=61 (ID HOR_KB008_2-061-06)
 1 NOTE Sterbeeintrag: Kind
-0 @I06909@ INDI
-1 NAME (ohne Vornamen) /Linder/
-1 SEX F
 1 DEAT
 2 DATE 13 NOV 1903
 2 AGE 8 Stunden
@@ -77534,6 +77538,11 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02182%2Fmets.xml&tx_dlf[page]=175 (ID STA_S_1903-172)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg; † Horneburg Nr. 44, in der Wohnung des Anzeigenden
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Anzeigenden (Wirt Wilhelm Linder?) und seiner Ehefrau Clementine geb. Müller; Ehe: -
+1 NOTE Identifizierung: Am 13.11.1903 starb im Alter von 8 Stunden ein unbenanntes Mädchen des Wirts Wilhelm Sinder in Horneburg Nr. 44 (HOR_KB008_2-061-06). Das Standesamt führt denselben Sterbefall unter L
+2 CONC inder? (Kurrent-S als L gelesen) mit den Eltern Wirt Wilhelm Sinder und Clementine geb. Müller (STA_S_1903-172).
+1 NOTE Identifizierung: Das am 13.11.1903 im Alter von 8 Stunden verstorbene Mädchen (HOR_KB008_2-061-06) war laut Standesamt eine Tochter des Wirts Wilhelm Sinder (gelesen Linder?) und der Clementine geb. M
+2 CONC üller in Horneburg Nr. 44 (STA_S_1903-172), dieselbe Familie wie bei der Taufe 1902 (HOR_KB007-075-02).
+1 FAMC @F01797@
 0 @I06910@ INDI
 1 NAME Franz /Robert/
 1 SEX M
@@ -80782,6 +80791,9 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02186%2Fmets.xml&tx_dlf[page]=173 (ID STA_S_1907-169)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg Nr. 34; † Horneburg Nr. 34
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bäckers Wilhelm Sinder? und dessen Ehefrau Antonie Martha geb. Leupold?, wohnhaft in Horneburg Nr. 34; Ehe: ledig (Kind)
+1 NOTE Identifizierung: Hermann Adolf Sinder starb am 26.12.1907 im Alter von 1 Monat in Horneburg Nr. 34 (HOR_KB009_2-013-10). Das Standesamt nennt als Eltern den Bäcker Wilhelm Sinder? und Antonie Martha g
+2 CONC eb. Leupold? (STA_S_1907-169), identisch mit dem am 8.6.1905 getrauten Paar Wilhelm Sindern und Martha Leopold (HOR_KB009_1-005-04).
+1 FAMC @F01885@
 0 @I07251@ INDI
 1 NAME Ignatius /Pawlak/
 1 SEX M
@@ -87567,9 +87579,6 @@
 3 PAGE KB009_2, Bild 50, S. 70: 1915 Nr. 47; 11. Dezember 7½ Uhr nachmittags; begr. 15. Dezember Reihe XVI No 295
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=50 (ID HOR_KB009_2-050-03)
 1 NOTE Sterbeeintrag: Kind des Wirts Sinder in Horneburg
-0 @I07751@ INDI
-1 NAME Klemens /Sinder/
-1 SEX M
 1 DEAT
 2 DATE 11 DEC 1915
 2 AGE 1 Tag
@@ -87578,6 +87587,11 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02194%2Fmets.xml&tx_dlf[page]=290 (ID STA_S_1915-286)
 1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Hauptstraße 33; † Horneburg, in seiner (des Anzeigenden) Wohnung
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Wirts Wilhelm Sinder und seiner Ehefrau Klementina geb. Müller; Ehe: ledig
+1 NOTE Identifizierung: Klemens Sinder starb am 11.12.1915 nachmittags um 7 1/2 Uhr im Alter von 1 Tag als Sohn des Wirts Wilhelm Sinder und der Klementina geb. Müller in Horneburg, Hauptstraße 33 (STA_S_191
+2 CONC 5-286). Das Kirchenbuch verzeichnet denselben Sterbefall zur selben Uhrzeit mit unsicher gelesenem Vornamen Hermann (HOR_KB009_2-050-03).
+1 NOTE Identifizierung: Klemens Sinder starb am 11.12.1915 im Alter von 1 Tag (HOR_KB009_2-050-03). Das Standesamt nennt als Eltern den Wirt Wilhelm Sinder und Klementina geb. Müller in Horneburg (STA_S_1915
+2 CONC -286), dieselbe Familie wie bei der Taufe 1902 (HOR_KB007-075-02).
+1 FAMC @F01797@
 0 @I07752@ INDI
 1 NAME Barbara /Urmetz/
 1 SEX F
@@ -89410,10 +89424,6 @@
 1 NAME Theresia /Schlinger/
 1 SEX F
 1 FAMS @F02056@
-0 @I07888@ INDI
-1 NAME August /Sindern/
-1 SEX M
-1 FAMS @F02057@
 0 @I07889@ INDI
 1 NAME Anna /Bilke/
 1 SEX F
@@ -90040,17 +90050,6 @@
 1 SEX F
 1 FAMS @F02089@
 0 @I07969@ INDI
-1 NAME Heinrich /Linder/
-1 SEX M
-1 DEAT
-2 DATE 11 DEC 1921
-2 AGE 10 Monate
-2 SOUR @S53@
-3 PAGE STA_S_2200, Bild 122, Nr. 116: am elften Dezember 1921 Nachmittags um zehn ein viertel Uhr
-3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02200%2Fmets.xml&tx_dlf[page]=122 (ID STA_S_1921-116)
-1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Schulstraße 9; † Horneburg, in letztgenannter Wohnung (Schulstraße 9)
-1 NOTE Standesamt: geb. zu Horneburg; Eltern: Eltern nicht genannt; Ehe: -
-0 @I07970@ INDI
 1 NAME Heinrich /Sinder/
 1 SEX M
 1 DEAT
@@ -90066,6 +90065,16 @@
 3 PAGE KB009_2, Bild 62, S. 82: 1921 Nr. 14; 12. Dezember 10¼ Uhr nachmittags; begr. 15. Dezember (ohne Grabangabe)
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=62 (ID HOR_KB009_2-062-10)
 1 NOTE Sterbeeintrag: Kind in Horneburg (Rapen gestrichen)
+1 DEAT
+2 DATE 11 DEC 1921
+2 AGE 10 Monate
+2 SOUR @S53@
+3 PAGE STA_S_2200, Bild 122, Nr. 116: am elften Dezember 1921 Nachmittags um zehn ein viertel Uhr
+3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~022%2FP9-13_02200%2Fmets.xml&tx_dlf[page]=122 (ID STA_S_1921-116)
+1 NOTE Sterbeeintrag Standesamt: Kind; Horneburg, Schulstraße 9; † Horneburg, in letztgenannter Wohnung (Schulstraße 9)
+1 NOTE Standesamt: geb. zu Horneburg; Eltern: Eltern nicht genannt; Ehe: -
+1 NOTE Identifizierung: Der 10 Monate alte Heinrich Sinder starb am 11. bzw. 12.12.1921 abends um 10 1/4 Uhr in Horneburg (HOR_KB009_2-062-10). Das Standesamt verzeichnet denselben Sterbefall am 11.12.1921 u
+2 CONC nter dem unsicher gelesenen Namen Heinrich Linder? (STA_S_1921-116).
 0 @I07971@ INDI
 1 NAME Helena /Szimczak/
 1 SEX F
@@ -105926,7 +105935,10 @@
 0 @F01797@ FAM
 1 HUSB @I05784@
 1 WIFE @I06778@
+1 CHIL @I06742@
 1 CHIL @I06777@
+1 CHIL @I06908@
+1 CHIL @I07750@
 0 @F01798@ FAM
 1 HUSB @I06787@
 1 WIFE @I06788@
@@ -106609,6 +106621,7 @@
 2 SOUR @S103@
 3 PAGE KB009_1, Bild 5, S. 3: 8. Juni 1905
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=5 (ID HOR_KB009_1-005-04)
+1 CHIL @I07250@
 0 @F01886@ FAM
 1 HUSB @I07097@
 1 WIFE @I07098@
@@ -108446,7 +108459,7 @@
 3 PAGE KB009_1, Bild 22, S. 20: 19. Mai 1920
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_1/?pg=22 (ID HOR_KB009_1-022-02)
 0 @F02057@ FAM
-1 HUSB @I07888@
+1 HUSB @I06419@
 1 WIFE @I07889@
 1 MARR
 2 DATE 19 MAY 1920

@@ -1788,7 +1788,7 @@ F01793;I06726;Joseph Sniadowski;I06727;Martha Küchmeister;1901-11 (HOR_KB008_1-
 F01794;I06760;Johann Baumeister;I06761;Olga Halfmann;;I06759, I07060;2;
 F01795;I06766;Johannes Bellers;I06767;Wilhelmina Klocke;;I06765;1;
 F01796;I06775;August Mehlbauer;I06776;Dina Lipporte;;I06774;1;
-F01797;I05784;Heinrich Wilhelm Sindern;I06778;Clementina Müller;;I06777;1;
+F01797;I05784;Heinrich Wilhelm Sindern;I06778;Clementina Müller;;I06742, I06777, I06908, I07750;4;
 F01798;I06787;Wilhelm Teves;I06788;Wilhelmina Büllhoff;;I06786;1;
 F01799;I06793;Theodor Hegemann;I06794;Carolina Sellinghoff;;I06792;1;
 F01800;I06802;Johann Strackemper;I06803;Josephine Neuhaus;;I06801;1;
@@ -1876,7 +1876,7 @@ F01881;I07080;Anton Jansen;I07081;Maria Agatha Mettemeyer;1905-03-02 (HOR_KB009_
 F01882;I07084;Heinrich Hennigfeld;I07085;Pauline Henriette Maus;1905-04-30 (HOR_KB009_1-005-01);;0;
 F01883;I07088;Wenzel Krimpmann;I07089;Maria Joemann;1905-05-14 (HOR_KB009_1-005-02);;0;
 F01884;I07090;Bernard Boelhauve;I07091;Elisabeth Schemberg (Schomberg);1905-05-14 (HOR_KB009_1-005-03);;0;
-F01885;I05962;Wilhelm Sindern;I07092;Martha Leopold;1905-06-08 (HOR_KB009_1-005-04);;0;
+F01885;I05962;Wilhelm Sindern;I07092;Martha Leopold;1905-06-08 (HOR_KB009_1-005-04);I07250;1;
 F01886;I07097;Franz Sander;I07098;Josephine Elfert;1905-08-23 (HOR_KB009_1-005-05);;0;
 F01887;I07100;Valentin Conradi;I07101;Bernardine Hemmann;1905-09-17 (HOR_KB009_1-005-11);;0;
 F01888;I07103;Anton Lobert;I06071;Josephine Havermann;1905-09-26 (HOR_KB009_1-005-06);;0;
@@ -2048,7 +2048,7 @@ F02053;I07883;Gerhard Stimberg;I07884;Johanna Brüske;1920-04-25 (HOR_KB009_1-02
 F02054;I07885;Theodor Neisen;I06637;Bernardina Lucas;1920-04-29 (HOR_KB009_1-021-10);;0;
 F02055;I07886;Johannes Wieland;I06368;Anna Stratmann;1920-05-16 (HOR_KB009_1-022-04);;0;
 F02056;I05981;Heinrich Joseph Sindern;I07887;Theresia Schlinger;1920-05-19 (HOR_KB009_1-022-02);;0;
-F02057;I07888;August Sindern;I07889;Anna Bilke;1920-05-19 (HOR_KB009_1-022-03);;0;
+F02057;I06419;Augustin Sindern;I07889;Anna Bilke;1920-05-19 (HOR_KB009_1-022-03);;0;
 F02058;I07890;August Schaepe;I07891;Johanna Voogd;1920-05-24 (HOR_KB009_1-022-05);;0;
 F02059;I07893;Theodor Tüllmann;I07894;Bernardine Jansen;1920-06-06 (HOR_KB009_1-022-06);;0;
 F02060;I07896;Johannes Krandiek;I07897;Emma Elfert;1920-06-27 (HOR_KB009_1-022-07);;0;
