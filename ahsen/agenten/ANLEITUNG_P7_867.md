@@ -46,3 +46,10 @@ Als Gegenprobe für Namen `ahsen/taufen_ahsen.csv` und `ahsen/heiraten_ahsen.csv
 - Vornamen auf beiden Hälften vergleichen (Joseph / Adolph Joseph), Abweichung in die Bemerkung.
 - In `!`-Zeilen kein Fragezeichen in der Bemerkung, auch nicht als Zitat, sonst verlangt die Prüfung einen Eintrag unter Unsicher.
 - Großes F mit Querstrich und weitem Bogen (Fadum, Franciscus), ck am Wortende als c und K mit langer Unterlänge.
+
+## Ergänzungen aus den Bildern 127–130
+- 1831 ist eine Abschrift, beglaubigt am 6.4.1853 von Pfarrer Niewöhner. Namen und Daten sind weniger verlässlich als in den gleichzeitigen Listen 1828–1830.
+- Diese Hand: o und ö sehen aus wie u und ü (Pohlschröder, Honacker, König), c vor k mit Häkchen (Breuckman), „ am Zeilenende ist ein Trennstrich.
+- Arzt in der Bemerkung als „Arzt: Ja“ oder „Arzt: Nein“ wie bei KB011.
+- Kind ohne Elternangabe: NN leer, Feld unter Unsicher, mögliche Taufe nur melden.
+- Begräbnis laut Buch vor dem Tod (129-01): Datum wie im Buch, Feld unter Unsicher, Grund in die Bemerkung.
