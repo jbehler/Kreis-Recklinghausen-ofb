@@ -89,5 +89,17 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Vermerke des Pastors zur Zahl der Taufen („in toto“, „hoc anno“, „Sum.“) in der Bemerkung oder als `!`-Zeile, Zahl vergleichen.
 - Beinamen: Wincken vulgo Küpper/Cüpers, Spraehner vulgo stalman, Bertelt vulgo Schmatter, Bertelt modo Schaefer, bellman nunc vero Ridder, Toegeman vulgo Kubbert.
 
+### Festlegungen aus den Bildern 40–45 (1738–1746)
+- Pastor Blanckenheim bis 4.11.1745 (045-19), ab 22.11.1745 wieder deutsch in anderer Hand. Dort gelten die Regeln für den Küster.
+- Endungszeichen hinter dem Tag als `ta`/`va`/`na` wie im Klartext der Nachbareinträge. „Eadem“ und „Item“ ohne Tag: Datum des Eintrags davor, bei „Item“ `Datum` in Unsicher.
+- `Xtophorus` als Christophorus, Kürzungszeichen für -us auflösen (Cornelius), Vermerk.
+- Zwillinge in einem gemeinsamen Eintrag: zwei Taufen mit demselben Ausschnitt.
+- Nachgetragene Taufe mit Einfügungszeichen (042-31): ID nach der Stelle auf der Seite, Datum nach dem Text.
+- Pate oder Familienname fehlt hinter „et“: Feld leer oder nur Vorname, Vermerk. „N. Name“ wörtlich.
+- Spätere Berichtigungen (Pastor Schmitz zu 042-11): Taufe nach dem ursprünglichen Wortlaut, Berichtigung als `!`-Zeile mit ID, Vermerk bei der Taufe.
+- „illegit.“ und spätere Legitimierung („per subsequens matrimonium“): in die Bemerkung, Wortlaut nennen.
+- Jahresvermerke 1738–1744: 23, 19, 21, 18, 28, 33, 31, alle passend. 1745 ohne Vermerk (21 Einträge).
+- 042-11 und 043-05 schreiben „lensing“ in klarer Schrift. Der Hof, der beim Küster wie „leußing“ aussieht, kann derselbe sein, die Lesung am jeweiligen Bild entscheiden.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
