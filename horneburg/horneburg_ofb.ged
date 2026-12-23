@@ -65040,21 +65040,21 @@
 1 NOTE Standesamt: geb. zu Merkinghoven?; Eltern: Namen der Eltern der Verstorbenen unbekannt; Ehe: verheiratet mit dem Invaliden August Köppelkamp, wohnhaft in Horneburg
 1 FAMS @F01628@
 0 @I05991@ INDI
-1 NAME Luise Theodora /Haverkamp/
+1 NAME Luise Theodora /Auverkamp/
 1 SEX F
 1 CHR
 2 DATE 14 DEC 1881
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Theodor Villis, Luise Haverkamp?
+2 NOTE Paten: Theodor Villis, Luise Auverkamp
 2 SOUR @S57@
 3 PAGE KB007, Bild 36, S. 34: 14 December [1881]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=36 (ID HOR_KB007-036-12)
-1 NOTE Taufeintrag unsicher: Vater_NN, Mutter_NN, Pate2
+1 NOTE Taufeintrag unsicher: Mutter_NN
 1 NOTE Identifizierung: Louise Auwerkamp heiratete am 18.8.1903 im Alter von 21 Jahren, 8 Monaten und 8 Tagen (rechnerisch geb. 10.12.1881) Stephan Kaczmarek (HOR_KB008_1-020-05), Vater Johann Auwerkamp, Zim
-2 CONC mermann in Horneburg. Sie ist eindeutig identisch mit der am 14.12.1881 in Horneburg getauften Luise Theodora Haverkamp? (Auverkamp), Tochter von Johannes Haverkamp? (Johann Henrich Auverkamp) und Mar
-2 CONC ia Agnes Behlat? (Behlert) (HOR_KB007-036-12). Entscheidung Jörg 12/2026.
-1 NOTE Identifizierung: Louise Averkamp, Mutter des am 7.8.1904 getauften Joseph Averkamp (Vater Stephan Averkamp, Patin Agnes Averkamp (HOR_KB007-084-03)), ist identisch mit Louise Auwerkamp, die am 18.8.19
-2 CONC 03 Stephan Kaczmarek geheiratet hatte (Randvermerk über Namensänderung Kaczmarek zu Auwerkamp (HOR_KB008_1-020-05)). Entscheidung Jörg 12/2026.
+2 CONC mermann in Horneburg. Sie ist eindeutig identisch mit der am 14.12.1881 in Horneburg getauften Luise Theodora Auverkamp, Tochter von Johannes Auverkamp (Johann Henrich Auverkamp) und Maria Agnes Behla
+2 CONC t? (Behlert) (HOR_KB007-036-12). Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Louise Auverkamp, Mutter des am 7.8.1904 getauften Joseph Auverkamp (Vater Stephan Auverkamp, Patin Agnes Auverkamp (HOR_KB007-084-03)), ist identisch mit Louise Auwerkamp, die am 18.
+2 CONC 8.1903 Stephan Kaczmarek geheiratet hatte (Randvermerk über Namensänderung Kaczmarek zu Auwerkamp (HOR_KB008_1-020-05)). Entscheidung Jörg 12/2026.
 1 FAMC @F01569@
 1 FAMS @F01835@
 1 FAMS @F01854@
@@ -77199,11 +77199,11 @@
 1 NOTE Taufeintrag unsicher: Pate2
 1 FAMC @F01777@
 0 @I06883@ INDI
-1 NAME Stephan /Kaczmarek/
+1 NAME Stephan /Auverkamp/
 1 SEX M
 1 NOTE Identifizierung: Stephan Kaczmarek heiratete am 18.8.1903 Louise Auwerkamp (HOR_KB008_1-020-05), der Heiratseintrag trägt den amtlichen Randvermerk vom 31.12.1921, dass Kaczmarek den Namen Auwerkamp a
-2 CONC ngenommen hat. Bei der Taufe des Sohnes Joseph am 7.8.1904 erscheinen die Eltern bereits als Stephan Averkamp und Louise Averkamp (HOR_KB007-084-03), Patin ist Louises Mutter Agnes Averkamp. Entscheid
-2 CONC ung Jörg 12/2026.
+2 CONC ngenommen hat. Bei der Taufe des Sohnes Joseph am 7.8.1904 erscheinen die Eltern bereits als Stephan Auverkamp und Louise Auverkamp (HOR_KB007-084-03), Patin ist Louises Mutter Agnes Auverkamp. Entsch
+2 CONC eidung Jörg 12/2026.
 1 FAMS @F01835@
 1 FAMS @F01854@
 0 @I06884@ INDI
@@ -78534,12 +78534,12 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB009_2/?pg=3 (ID HOR_KB009_2-003-06)
 1 NOTE Sterbeeintrag: Bergmann; Horneburg
 0 @I07027@ INDI
-1 NAME Joseph /Averkamp/
+1 NAME Joseph /Auverkamp/
 1 SEX M
 1 CHR
 2 DATE 7 AUG 1904
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Joseph Bussmann, Agnes Averkamp
+2 NOTE Paten: Joseph Bussmann, Agnes Auverkamp
 2 SOUR @S57@
 3 PAGE KB007, Bild 84, S. 82: 7. August 1904
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=84 (ID HOR_KB007-084-03)
