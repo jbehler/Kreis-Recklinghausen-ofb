@@ -334,5 +334,12 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Namentlich genannte Nachbarn (060-01 bis 061-08) unter „Anzeige: …“ in die Bemerkung.
 - Visitationen durch Landdechant Pfarrer Düsing (1830, 1834, 1836) unter Sonstiges.
 
+### Festlegungen aus den Bildern 64–72 (Ende 1832–1836)
+- Stehen Nummern im Buch in umgekehrter Folge (3/1834 vor 2/1834): ID nach der Stelle auf der Seite, Nummer des Buchs, Vermerk, mit `--luecke` begründen.
+- „mit Genehmigung des Arztes“ (065-02, 065-08) steht beim Begräbnis: Wortlaut in die Bemerkung. Beide wurden am zweiten Tag nach dem Tod begraben.
+- Wiederholungszeichen unter einer Hebamme (Bild 70): „nach dem Wortlaut durch die Hebamme …, wohl durch die Nachbarn“.
+- Ausschnitt so weit links beginnen, dass die Nummernspalte ganz drin ist (Bilder 68–71 ab 0.03).
+- Unterstrichene Familiennamen sind eine Hilfe des Schreibers und werden nicht vermerkt.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
