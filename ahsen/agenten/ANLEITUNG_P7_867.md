@@ -8,10 +8,10 @@ Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 7 Nr. 867, Kirchenbuchduplikat (CC B
 |---|---|---|
 | 1828 | 104 rechts, 105 | Nr. 1–15, Nr. 13–15 auf Bild 105 rechts, Abschluss von Pastor Schumacher |
 | 1829 | 110 rechts, 111 links | Nr. 1–12 |
-| 1830 | 117 rechts, 118 | ab Nr. 14 auf Bild 118 rechts („Fortsetzung“) |
+| 1830 | 117 rechts, 118 | Nr. 1–15 ohne Nr. 7, ab Nr. 14 auf Bild 118 rechts („Fortsetzung“) |
 | 1830 | 113 rechts | eigene Liste September bis Dezember für das Gericht, kein Register |
-| 1831 | 127 (Titel), 128–130 | Tabelle über beide Seiten |
-| 1832 | 137 (Titel), 138, 140 | Tabelle über beide Seiten, 139 leer |
+| 1831 | 127 (Titel), 128–130 | Nr. 1–19, Tabelle über beide Seiten, Abschrift von 1853 |
+| 1832 | 137 (Titel), 138, 140 | Nr. 1–12, Tabelle über beide Seiten, 139 leer |
 | 1832 | 141 rechts | Totenschein des Soldaten Ernst Echterhof aus Bensberg |
 
 - 1828–1830: Rechts stehen Nr., Name, Stand und Alter, die übrigen Spalten (Hinterbliebene, Todestag, Stunde, Krankheit, Pastor, Begräbnis, Kirchhof) auf dem **nächsten Bild links**. Beide Hälften über die laufende Nummer verbinden, nicht über die Zeilenhöhe.
@@ -53,3 +53,9 @@ Als Gegenprobe für Namen `ahsen/taufen_ahsen.csv` und `ahsen/heiraten_ahsen.csv
 - Arzt in der Bemerkung als „Arzt: Ja“ oder „Arzt: Nein“ wie bei KB011.
 - Kind ohne Elternangabe: NN leer, Feld unter Unsicher, mögliche Taufe nur melden.
 - Begräbnis laut Buch vor dem Tod (129-01): Datum wie im Buch, Feld unter Unsicher, Grund in die Bemerkung.
+
+## Ergänzungen aus den Bildern 137–141
+- 1832 hat eine andere Hand als 1831, abgeschlossen vom Küster F. Bilke zum 31.12.1832 und bestätigt vom Pfarrverwalter van de Pavert, ohne späteres Datum.
+- r am Wortende sieht wie n aus (Peter, Schlüter, Thier), F mit Querstrich, T ohne.
+- Die Spalte der Hinterbliebenen nennt bei Ledigen und Kindern die Eltern, auch verstorbene: ins Feld Eltern.
+- „Ehefrau“ steht auch bei Witwen: Wortlaut lassen, „demnach Witwe“ in die Bemerkung.
