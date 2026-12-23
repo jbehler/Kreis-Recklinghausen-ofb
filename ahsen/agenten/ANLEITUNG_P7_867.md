@@ -31,3 +31,12 @@ Die Einträge vom Januar bis Juni 1828 stehen auch in KB008 (`AHS_KB008-061-04` 
 
 ## Lesen
 Als Gegenprobe für Namen `ahsen/taufen_ahsen.csv` und `ahsen/heiraten_ahsen.csv` derselben Jahre nutzen, abweichende Schreibweisen nicht übernehmen.
+
+## Ergänzungen aus den Bildern 104–111
+- 1828/1829 schreibt durchgehend Pastor Franz Schumacher, deutsche und lateinische Schrift gemischt. W sieht wie „Sv“ aus (Witwe, Wenning), M am Wortanfang wie „ch“ (May, Merz), k und ck haben eine Unterlänge mit Schleife (Böcker, Bilke), r und d am Wortende enden in großen Bögen.
+- Abkürzungen: f. S. / S. = Franz Schumacher, A. = Kirchhof Ahsen, major:/minorennen = voll-/minderjährige Kinder, Xtoph = Christoph, losledig = ledig, j. m. t. = Jahre, Monate, Tage.
+- Alter in drei Spalten, ein Strich heißt keine Angabe. Stunden und Minuten stehen in der Spalte Tage.
+- Der Name läuft oft in die Spalte Stand über („Tochter des | Zimmermann …“), beide zusammen lesen. Bei Kindern steht der Familienname oft nur beim Vater.
+- In der Spalte der Hinterbliebenen stehen auch „Ein Kind“, „Losledig“, „Losledige Tochter“: in die Bemerkung.
+- Keine Spalten für Arzt und Sakramente. Die Abschlüsse 1828 und 1829 nennen keine Zahlen.
+- KB_Seite bleibt leer.
