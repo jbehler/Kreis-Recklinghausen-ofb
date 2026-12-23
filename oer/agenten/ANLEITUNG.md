@@ -59,5 +59,15 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Zwei Paten mit einer Ortsangabe am Schluss: Ort beim zweiten Paten, Vermerk.
 - Weitere Namen: Koch, alberreß, tichgeß, fortman, willemeß, redemanß, tehllemanß, scheffer, nirmanß, Köhpper, bröchcker, büchcker, bertelleß, spränner, forcks, Kampß.
 
+### Festlegungen aus den Bildern 22–27 (1732–1734)
+- Späterer Nachtrag einer vergessenen Taufe (OER_KB003_1-022-08): als Taufe mit eigener ID, Datum_ISO nur so genau wie der Text, `Datum` in Unsicher, Wortlaut in die Bemerkung.
+- Eltern gar nicht genannt: Familienname und Ort vom Kind in die Vaterfelder, Vermerk.
+- Uneheliches Kind, Vater anerkannt: als Vater eintragen, Wortlaut in die Bemerkung.
+- Mutter „witwe“ ohne Vater, aber „ehlicher sohn“: Vater_VN leer, Vater_NN vom Kind, Vermerk.
+- Firmvermerke („est confirmatus/confirmata“): nur in die Bemerkung, keine `!`-Zeile.
+- Tag ohne Monat: Datum aus der Folge, `Datum` in Unsicher.
+- 1734 heißt das Ehepaar aus 017-02 bernarduß gerdteß und Ehlisobet alberreß (027-07). Zusammengehöriges nur melden, die Lesung nicht angleichen.
+- Weitere Namen: beschihr/bischühr/bisicher, Kohn/Kohnneß (Pastor), oßenkamp/hassenKamp, dennighauß, Vohrwerckher, Cruhssen, merttemans, Cornelliß, backman, winchken, brester, stihmbergeß, huxzel, suchermans.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
