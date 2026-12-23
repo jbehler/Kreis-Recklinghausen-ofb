@@ -284,13 +284,21 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Im Spicker oder Haus eines anderen (`in Boente Spick.`, `in Kuhrs Hauß`): in Stand_Beruf_Ort, kein Beiname.
 
 ### Festlegungen aus den Bildern 13–18 (Oktober 1794–März 1800)
-- Pastor J. J. Schmitz starb im August 1796 (014-15). Die Hand vom 21.2.1794 schreibt weiter. Ende 1799 beglaubigt „Bornheim“, ob er der Schreiber ist, ist offen.
+- Pastor J. J. Schmitz starb im August 1796 (014-15). Die Hand vom 21.2.1794 schreibt weiter, nach dem Schriftbild Pastor Brandeburg (siehe Bilder 19–27).
 - „obiit“, „defunctus“: vorn der Todestag. „sepultus est“: vorn der Begräbnistag. Ab April 1797 stehen meist beide Tage im Eintrag.
 - Tag im Falz: Lassen die lesbare Endung und das andere Datum nur einen Tag zu (`…5 Aug.`, begraben 27.), volles Datum, nichts in Unsicher, Vermerk in der Bemerkung. Bleiben mehrere Tage möglich, nur Jahr und Monat.
 - „nocte praecedente defuncta“: Tod am Vortag, beide Daten in Unsicher.
 - Verbesserter Vorname: gültige Fassung im Feld, die gestrichene in die Bemerkung.
 - „in campo martio“ (016-04, wohl als Soldat gefallen) in Todesursache.
 - 1794–1799 keine Jahreszahlen des Pastors, ein Abgleich ist nicht möglich.
+
+### Festlegungen aus den Bildern 19–27 (März 1800–April 1808)
+- Schreiber ist Pastor Brandeburg: Unterschrift Ende 1807 (Bild 26), 024-05 und 025-17 nennen seinen Vater und seine zweite Mutter. „Bornheim“ beglaubigt 1799–1804 in anderer Hand, sein Amt ist nicht sicher lesbar.
+- Vorn steht der Todestag, das Begräbnis dahinter. Ausnahme 020-04 („sepulta est“).
+- „nocte praecedente“ oder „praenocte“ mit genanntem Begräbnistag: Datum_Tod ist der Vortag, nur Datum_Tod in Unsicher.
+- „parvula“, „puerulus“, „adolescens“ in Alter, wenn kein anderes Alter genannt ist.
+- Zusätze wie „née“, „nata“ und Beinamen vollständig in NN.
+- Jahresvermerk nur 1807: 21 (7 Männer, 4 Frauen, 6 Jungen, 4 Mädchen), passt.
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
