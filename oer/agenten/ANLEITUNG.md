@@ -181,7 +181,7 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Taufte ein anderer (17.7.–23.8.1778 Pater Fulgentius), steht das in der Bemerkung.
 - Deutsches B dieser Hand sieht wie F aus. „Früningborg“ (083-01, 088-07) ist wohl „Brüningborg“ (091-18), noch nicht geändert.
 - Jahresvermerke: 1778 38 mit 6 auswärtigen, passend; 1779 27, passend; 1780 29, vorhanden 30 (wohl ohne den Nachtrag 097-17).
-- Letzte Taufe 23.4.1781. Danach schreibt Pastor Schmitz nur noch im neuen Taufbuch (Beginn 177?, letzte Ziffer überschrieben), das bei Matricula nicht vorliegt.
+- Letzte Taufe 23.4.1781. Danach schreibt Pastor Schmitz nur noch im neuen Taufbuch (Beginn 1779, Ziffer dort überschrieben, bestätigt durch KB003_2 Bild 24), das bei Matricula nicht vorliegt.
 
 ## KB003_2 Heiraten 1737–1781
 - Seitenzählung läuft vom Taufbuch weiter: Bild 2 = 96a/97, Bild 6 = 100a/101. S. 96a–97a „Nomina Dimissorum“ (1775–1781, Hand Pastor Schmitz), ab S. 98 „Nomina Conjugatorum“.
@@ -211,6 +211,17 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - „s“ zwischen Namen (sive) wörtlich lassen. Küster ohne Vornamen: „Küster (Custos) Cremer“ im Zeugenfeld.
 - Passt der Wochentag nicht zum Datum, das Datum nach dem Wortlaut übernehmen und die Abweichung in der Bemerkung nennen.
 - Notiz zu Collard (005-02) gefunden: 017-13, 24.1.1772. Noch offen „1775?“ zu 005-06 und „177?“ zu OER_KB003_1-056-07.
+
+### Festlegungen aus den Bildern 19–26 (1773–1781 und 1736), Buchende
+- Letzte Heirat 26.4.1781 (024-03). Schlussnotiz: Schmitz führt seit 1779 neue Tauf-, Trau- und Sterbebücher nach einer Verordnung „in fine hujus Libri“. Sie steht nicht in KB003_2, am Ende von KB003_3 danach suchen.
+- Bilder 25 und 26: Pastor Blanckenheim, eingeführt 12.7.1736, nennt vier Trauungen vom Herbst 1736 (025-01 bis 04, nur Jahr) und alle Ehepaare nach Orten („102 paria“). Die Liste steht unter Sonstiges, je Ort eine Zeile.
+- Nennt das Buch nur einen gemeinsamen Familiennamen, bleibt Braut_NN leer und steht in Unsicher.
+- Zeilen über beide Seiten (Bild 23): KB_Seite „117a/118“, Ausschnitt über beide Seiten.
+- „1775?“ zu 005-06 ist 021-01 (Bramkamp). Offen bleibt nur „177?“ zu OER_KB003_1-056-07.
+- Nach Änderungen an Rohdateien der Heiraten `python3 oer/heiraten2csv.py`, der Sterbefälle `python3 oer/sterbefaelle2csv.py` ausführen.
+
+## KB003_3 Sterbefälle 1736–1781
+- Mischbuch, Seitenzählung läuft weiter: Bild 2 zeigt S. 120a (Heiratsbuch, schon erfasst) und S. 121 (Beginn der Sterbefälle).
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
