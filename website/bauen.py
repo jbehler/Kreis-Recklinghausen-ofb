@@ -1055,6 +1055,40 @@ def familiennetz_ahsen(ziel, namen):
             familie["kinder"].append(kind)
         familien.append(familie)
 
+    # Familien anderer Pfarreien (ahsen/auswaertige_familien.csv): Eltern und Geschwister eines Ahsener Brautpartners,
+    # nur zur Verbindung, gestrichelt und nicht mitgezählt. Die Taufe gehört zum Brautpartner in Spalte Person.
+    auswaertige, eigene_taufe, ausw_taufen = set(), {}, {}
+    if (AHS / "auswaertige_familien.csv").exists():
+        alle = {t["ID"]: t for t in lies(DAT / "taufen_datteln.csv")}
+        ausw_familien = {}
+        for z in lies(AHS / "auswaertige_familien.csv"):
+            f = ausw_familien.setdefault(z["FID"], dict(FID=z["FID"], Heirat="", kinder=[]))
+            if z["Rolle"] in ("Mann", "Frau"):
+                pid = f"{z['FID']}:{'B' if z['Rolle'] == 'Mann' else 'F'}"
+                p = person(pid, "m" if z["Rolle"] == "Mann" else "w")
+                p["Vorname"], p["Familienname"] = z["VN"], z["NN"]
+                p["ehen"].append(f)
+                f[z["Rolle"]] = pid
+                auswaertige.add(pid)
+            else:
+                t = ausw_taufen[z["Taufe_ID"]] = alle[z["Taufe_ID"]]
+                pid = z["Person"] or z["Taufe_ID"]
+                if z["Person"]:
+                    p = personen[pid]
+                    p["namen"].append(f"{t['Kind_Vorname']} {t['Vater_Nachname']}")
+                else:
+                    p = person(pid, t["Geschlecht"])
+                    p["Vorname"], p["Familienname"] = t["Kind_Vorname"], t["Vater_Nachname"]
+                    auswaertige.add(pid)
+                p["Taufe"] = t["Datum_ISO"]
+                p["eltern"] = f
+                eigene_taufe[pid] = t["ID"]
+                f["kinder"].append(pid)
+            stand = "Vorschlag, noch nicht bestätigt: " if z["Status"] == "vorschlag" else ""
+            p["texte"].append(stand + re.sub(r"\[\[([^\]]+)\]\]", r"(\1)", z["Begruendung"]))
+        familien += ausw_familien.values()
+        auswaertige |= set(ausw_familien)
+
     # WikiTree-IDs von Hand, Erwaehnung wie in Horneburg: T:<Taufe>:K, H:<Heirat>:B/:F. Andere Rollen (z. B.
     # H:<Heirat>:F:Mutter) und noch nicht verknüpfte Taufen haben im Netz keine eigene Person und fehlen hier.
     rollen = {f"H:{f['FID']}:{k}": f[partner] for f in familien for partner, k in (("Mann", "B"), ("Frau", "F"))}
@@ -1070,6 +1104,8 @@ def familiennetz_ahsen(ziel, namen):
     datensaetze = {pid: ("INDI", defaultdict(list, NAME=[anzeige[pid]])) for pid in personen}
     for f in familien:
         datensaetze[f["FID"]] = ("FAM", defaultdict(list, HUSB=[f["Mann"]], WIFE=[f["Frau"]], CHIL=f["kinder"]))
+    for k in auswaertige:
+        datensaetze[k][1]["_AUSW"] = ["J"]
     daten = netz_berechnen(datensaetze)[3]
     daten["netznamen"] = {}
     daten["wikitree"] = {pid: ids for pid, ids in wikitree.items() if ids}
@@ -1083,12 +1119,16 @@ def familiennetz_ahsen(ziel, namen):
             bemerkung, tag = taufen[pid]["Bemerkung"], datum(p["Taufe"])
             geburt = geburt_aus_bemerkung(bemerkung, tag) if tag else geburt_in_angabe(bemerkung)
             lebensdaten[pid] = [geburt.isoformat() if geburt else "", p["Taufe"], ""]
+        elif pid in eigene_taufe:
+            lebensdaten[pid] = ["", p["Taufe"], ""]
     daten["lebensdaten"] = lebensdaten
 
     register = ahsen_pids()
-    feste_id = {pid: register[f"T:{pid}:K" if pid in taufen else f"H:{pid}"] for pid in personen}
+    feste_id = {pid: register[f"T:{pid}:K" if pid in taufen or pid in ausw_taufen else f"H:{pid}"] for pid in personen}
 
     def quelle(id_, art, tag):
+        if id_ in ausw_taufen:
+            return dict(art=art, ort="Datteln", datum=tag, link=ausw_taufen[id_]["Link"])
         q = dict(art=art, ort="Ahsen", datum=tag, link=links[id_])
         if art == "Taufe" and lebensdaten.get(id_, [""])[0]:
             q["geburt"] = lebensdaten[id_][0]
@@ -1109,7 +1149,9 @@ def familiennetz_ahsen(ziel, namen):
     for pid, p in personen.items():
         belege = {}
         eintraege = [(taufen[pid], "Taufe")] if pid in taufen else []
-        eintraege += [(heiraten[f["FID"]], "Heirat") for f in p["ehen"]]
+        if pid in eigene_taufe:
+            belege[eigene_taufe[pid]] = quelle(eigene_taufe[pid], "Taufe", p["Taufe"])
+        eintraege += [(heiraten[f["FID"]], "Heirat") for f in p["ehen"] if f["FID"] in heiraten]
         for z, art in eintraege:
             for id_ in (z["ID"], *filter(None, (i.strip() for i in (z["Weitere_Quellen"] or "").split(",")))):
                 belege[id_] = quelle(id_, art, z["Datum_ISO"])
@@ -1117,17 +1159,18 @@ def familiennetz_ahsen(ziel, namen):
         weitere = {}
         for f in p["ehen"]:
             for kind in f["kinder"]:
-                weitere[kind] = "Kind · " + anzeige[kind]
-                belege[kind] = quelle(kind, "Taufe", personen[kind]["Taufe"])
-        if p["eltern"]:
+                taufe = eigene_taufe.get(kind, kind)
+                weitere[taufe] = "Kind · " + anzeige[kind]
+                belege[taufe] = quelle(taufe, "Taufe", personen[kind]["Taufe"])
+        if p["eltern"] and p["eltern"]["FID"] in heiraten:
             belege.setdefault(p["eltern"]["FID"], quelle(p["eltern"]["FID"], "Heirat", p["eltern"]["Heirat"]))
         zeitraum = belegte_jahre(lebensdaten.get(pid, [""])[0],
                                  [(belege[i]["art"], belege[i]["datum"]) for i in eigene])
         if zeitraum:
             daten["lebensjahre"][pid] = zeitraum
         daten["quellenanzahl"][pid] = [len(belege), len(weitere)]
-        eintrag = dict(name=anzeige[pid], daten=lebensdaten.get(pid, []), auswaertig=False, familie=angehoerige(pid, p),
-                       eigene=eigene, weitere=weitere, texte=p["texte"], quellen=belege)
+        eintrag = dict(name=anzeige[pid], daten=lebensdaten.get(pid, []), auswaertig=pid in auswaertige,
+                       familie=angehoerige(pid, p), eigene=eigene, weitere=weitere, texte=p["texte"], quellen=belege)
         andere = [n for n in dict.fromkeys(p["namen"]) if n and n != anzeige[pid]]
         if andere:
             eintrag["weitereNamen"] = andere

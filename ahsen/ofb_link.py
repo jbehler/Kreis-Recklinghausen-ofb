@@ -315,12 +315,26 @@ def personen_ids(familien):
             datum.setdefault(person, f["Heirat"] or "9999")
         for kind in filter(None, f["Kinder_Taufe_IDs"].split(",")):
             erwaehnungen[f"T:{kind}:K"]
+    # Auswärtige Familien (auswaertige_familien.csv): Die Taufe steht beim Brautpartner, den sie betrifft, übrige
+    # Kinder und die Eltern bekommen eine eigene ID.
+    auswaertig = lies_csv(AHS / "auswaertige_familien.csv") if (AHS / "auswaertige_familien.csv").exists() else []
+    for z in auswaertig:
+        if z["Rolle"] in ("Mann", "Frau"):
+            erwaehnungen[f"H:{z['FID']}:{'B' if z['Rolle'] == 'Mann' else 'F'}"]
+        elif not z["Person"]:
+            erwaehnungen[f"T:{z['Taufe_ID']}:K"]
+        else:
+            person = f"H:{z['Person']}"
+            if person not in erwaehnungen:   # Brautpartner hat schon eine Ahsener Taufe
+                raise SystemExit(f"auswaertige_familien.csv: {z['Person']} ist keine Person ohne Taufe im Netz")
+            erwaehnungen[person].append(f"T:{z['Taufe_ID']}:K")
     taufdatum = {t["ID"]: t["Datum_ISO"] or "9999" for t in lies_csv(AHS / "taufen_ahsen.csv")}
+    taufdatum |= {z["Taufe_ID"]: "9999" for z in auswaertig if z["Taufe_ID"]}
     gruppen, ordnung = [], []
     for person, heiraten in erwaehnungen.items():
         ist_taufe = person.startswith("T:")
-        gruppen.append(([person] if ist_taufe else []) + heiraten)
-        ordnung.append((taufdatum[person[2:-2]] if ist_taufe else datum[person], person))
+        gruppen.append(([] if person in heiraten else [person]) + heiraten)
+        ordnung.append((taufdatum[person[2:-2]] if ist_taufe else datum.get(person, "9999"), person))
     ids = feste_ids(gruppen, ["AHS"] * len(gruppen), ordnung, {"AHS": 5}, AHS / "pid_register.csv",
                     AHS / "pid_verlauf.csv", "Erwaehnung", "PID")
     return len(ids)
