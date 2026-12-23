@@ -1,0 +1,5 @@
+003|121a|Jahresvermerk||„hoc anno 18. cum prioribus 48.“ (in diesem Jahr 18, mit den früheren 48). Vorhanden sind 18 Einträge (002-31 bis 002-34 und 003-01 bis 003-14) und zusammen 48, passend (Datum_ISO=1739, Ausschnitt=0.13 0.282 0.515 0.313)
+003|121a|Jahresvermerk||„hoc anno 28.“ (in diesem Jahr 28). Vorhanden sind 28 Einträge (003-15 bis 003-42), passend (Datum_ISO=1740, Ausschnitt=0.13 0.861 0.515 0.892)
+003|121a|Vermerk||„Summa 76.“ am Fuß der Seite. 48 bis Ende 1739 und 28 im Jahr 1740 ergeben 76, passend (Datum_ISO=1740, Ausschnitt=0.13 0.879 0.515 0.91)
+003|122|Jahresvermerk||„hoc anno 26.“ (in diesem Jahr 26), Einerziffer verbessert. Vorhanden sind 26 Einträge (003-43 bis 003-68) mit dem Nachtrag am Rand (Melchior Hulsman), passend (Datum_ISO=1741, Ausschnitt=0.505 0.516 0.90 0.547)
+003|122|Vermerk||„Summa hucusque 118“ (Summe bis hierher) am Fuß der Seite, davor eine Zahl gestrichen und unleserlich. 76 bis Ende 1740, 26 im Jahr 1741 und 16 bis hier im Jahr 1742 (003-69 bis 003-84) ergeben 118, passend (Datum_ISO=1742, Ausschnitt=0.505 0.888 0.90 0.919)

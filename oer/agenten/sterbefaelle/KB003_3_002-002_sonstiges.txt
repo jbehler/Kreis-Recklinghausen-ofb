@@ -1,0 +1,5 @@
+002|120a|Verweis||S. 120a gehört zum Heiratsbuch und ist dort als OER_KB003_2, Bild 26, erfasst (Ende der Liste der Ehepaare 1736, darunter Notiz des Pastors J. J. Schmitz zu Gertrudis Gerts). Keine Sterbefälle, hier nicht erneut erfasst (Ausschnitt=0.16 0.009 0.545 0.649)
+002|121|Überschrift||„Nomina Defunctorum ex quo ego F. W. Blanckenheim Parochiae huic praefui. Anno 1737 obierunt“ (Namen der Verstorbenen, seit ich dieser Pfarrei vorstehe) (Datum_ISO=1737, Ausschnitt=0.545 0.009 0.92 0.086)
+002|121|Jahresvermerk||„hoc anno 14.“ (in diesem Jahr 14). Vorhanden sind 14 Einträge (002-01 bis 002-14), passend (Datum_ISO=1737, Ausschnitt=0.545 0.395 0.92 0.426)
+002|121|Jahresvermerk||„hoc anno 16. cum prioribus 30.“ (in diesem Jahr 16, mit den früheren 30). Vorhanden sind 16 Einträge (002-15 bis 002-30) und zusammen 30, passend (Datum_ISO=1738, Ausschnitt=0.545 0.768 0.92 0.798)
+002|121|Vermerk||Gestrichene Summe am Fuß der Seite: „Summa 34“. Die 30 Einträge bis Ende 1738 und die vier vom Januar und Februar 1739 ergeben 34, passend (Datum_ISO=1739, Unsicher=Bemerkung, Ausschnitt=0.545 0.88 0.92 0.91)
