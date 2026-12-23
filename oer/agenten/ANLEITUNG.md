@@ -119,5 +119,15 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Jahreszahlen ohne Vermerk des Pastors: 1750 27, 1751 28, 1752 19, 1753 31.
 - Weitere Namen: schwacke, fleitman, crusen, goslick/gosling, wenber(s), redeman, steven, gaus, offer, lautermans, brinckman, Scholven, berckenkamps, geisman, priors, Herbet, feijrtag.
 
+### Festlegungen aus den Bildern 58–63 (1754–1759)
+- Pastor Holz schreibt bis 31.8.1755 und stirbt. Danach eine sauberere Hand mit langem s in Kürzungen (`Joes`, `Patrinis`), Vornamen meist schon im Nominativ. Zusätze von Pastor J. J. Schmitz („addidi 28 Martii 1780“, Zeichen # oder +) zu Namen, Höfen und Stand: Ort oder Hof in Vater_Ort_Hof, Wortlaut in die Bemerkung.
+- `inquilini`, `Hürling` (Heuerling), `famulantes`: Hof in Vater_Ort_Hof, Stand in die Bemerkung.
+- Ehemann erkennt das Kind nicht an: Vaterfelder leer, `Vater_VN, Vater_NN` in Unsicher, Wortlaut in die Bemerkung.
+- Monat gestrichen und zwei Monate möglich: Datum_ISO nur Jahr.
+- Patin nur als Hebamme genannt: `obstetrix` ins Patenfeld.
+- Eintrag von zwei Händen: normale Taufe mit Vermerk.
+- Jahresvermerke: 1755 26 (29 Einträge, wohl ohne drei Nachträge), 1756 28, 1757 19, 1758 23.
+- Schreibung wechselt: Wenmer/wenber, Ribbrock/ridbroch, Schepers/Scepers/schoeffers, Uhlenbrock/ulenbroch, Tröschen/Trösken, seijlle/schille.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
