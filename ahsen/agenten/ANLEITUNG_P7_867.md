@@ -40,3 +40,9 @@ Als Gegenprobe für Namen `ahsen/taufen_ahsen.csv` und `ahsen/heiraten_ahsen.csv
 - In der Spalte der Hinterbliebenen stehen auch „Ein Kind“, „Losledig“, „Losledige Tochter“: in die Bemerkung.
 - Keine Spalten für Arzt und Sakramente. Die Abschlüsse 1828 und 1829 nennen keine Zahlen.
 - KB_Seite bleibt leer.
+
+## Ergänzungen aus den Bildern 113–118
+- 1830 hat 14 Einträge bei höchster Nr. 15: Nr. 7 ist gestrichen. Gestrichene Nummern als `!`-Zeile „Gestrichen“, speichern mit `--luecke`.
+- Vornamen auf beiden Hälften vergleichen (Joseph / Adolph Joseph), Abweichung in die Bemerkung.
+- In `!`-Zeilen kein Fragezeichen in der Bemerkung, auch nicht als Zitat, sonst verlangt die Prüfung einen Eintrag unter Unsicher.
+- Großes F mit Querstrich und weitem Bogen (Fadum, Franciscus), ck am Wortende als c und K mit langer Unterlänge.
