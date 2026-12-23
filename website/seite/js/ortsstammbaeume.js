@@ -4,14 +4,9 @@
   const neu = () => dash.draw('ortsstammbaeume');
   const norm = s => s.toLocaleLowerCase('de').trim();
   const anzahl = n => n.toLocaleString('de-DE');
-  let grenze = 30;
   let vorher;
-  function filtern() {
-    grenze = 30;
-    neu();
-  }
-  suche.addEventListener('input', filtern);
-  art.addEventListener('change', filtern);
+  suche.addEventListener('input', neu);
+  art.addEventListener('change', neu);
 
   function link(titel, href) {
     const a = document.createElement('a');
@@ -51,7 +46,6 @@
     if (vorher && vorher !== ort) {
       suche.value = '';
       art.value = 'liste';
-      grenze = 30;
     }
     vorher = ort;
     if (daten.status !== 'ok') {
@@ -59,31 +53,20 @@
       return;
     }
     const begriff = norm(suche.value);
-    const treffer = (daten.data[ort] || []).filter(g => {
-      if (art.value === 'liste' && !begriff && g.klein) return false;
-      if (art.value === 'klein' && !g.klein) return false;
+    const katalog = daten.data[ort] || [];
+    const treffer = katalog.filter(g => {
       if (['g', 't'].includes(art.value) && !g.id.startsWith(art.value)) return false;
       return !begriff || g.id === begriff || g.id.slice(1) === begriff ||
         norm(g.titel).includes(begriff) || g.namen.some(n => norm(n).includes(begriff));
     });
     const status = document.createElement('p');
     status.setAttribute('role', 'status');
-    status.textContent = treffer.length ? anzahl(treffer.length) + (treffer.length === 1 ? ' Stammbaum' : ' Stammbäume')
+    status.textContent = treffer.length && treffer.length === katalog.length
+      ? 'Die ' + anzahl(katalog.length) + ' größten Stammbäume'
+      : treffer.length ? anzahl(treffer.length) + ' von ' + anzahl(katalog.length) + ' Stammbäumen'
       : 'Keine Treffer. Prüfe den Namen oder ändere die Auswahl.';
     const liste = document.createElement('ul');
-    for (const g of treffer.slice(0, grenze)) liste.append(eintrag(g, ort));
+    for (const g of treffer) liste.append(eintrag(g, ort));
     el.replaceChildren(status, liste);
-    if (treffer.length > grenze) {
-      const mehr = document.createElement('button');
-      mehr.type = 'button';
-      mehr.textContent = 'Weitere Stammbäume anzeigen';
-      mehr.onclick = () => {
-        const index = grenze;
-        grenze += 30;
-        neu();
-        el.querySelectorAll('li')[index]?.querySelector('a').focus();
-      };
-      el.append(mehr);
-    }
   });
 })();

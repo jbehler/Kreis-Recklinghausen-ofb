@@ -667,6 +667,12 @@ class Tafel:
         self.c.save()
 
 
+def groesste_gruppen(gruppen):
+    """Gemeinsame Rangliste der Gruppen und Teilgruppen eines Ortes."""
+    return sorted(gruppen, key=lambda g: (-g["personen"], g["id"] != "g1",
+                                          " / ".join(g["namen"]), g["id"]))[:15]
+
+
 def erzeugen(ziel, ort, daten, personen):
     """Mitglieder und Kanten einmalig aufteilen. Bei Teilgruppen bleiben
     beide Enden jeder gedruckten Verbindung innerhalb der Auswahl.
@@ -674,34 +680,27 @@ def erzeugen(ziel, ort, daten, personen):
     knoten = daten["knoten"]
     verzeichnis = ziel / "ortsstammbaeume" / ort.lower()
     verzeichnis.mkdir(parents=True, exist_ok=True)
-    mitglieder = defaultdict(list)
-    kanten = defaultdict(list)
+    auswahl = groesste_gruppen(daten["gruppen"])
+    mitglieder = {g["id"]: [] for g in auswahl}
+    kanten = {g["id"]: [] for g in auswahl}
     for i, k in enumerate(knoten):
-        mitglieder[f"g{k[5]}"].append(i)
-        if k[6]:
-            mitglieder[f"t{k[6]}"].append(i)
+        for gid in (f"g{k[5]}", f"t{k[6]}"):
+            if gid in mitglieder:
+                mitglieder[gid].append(i)
     for a, b in daten["kanten"]:
-        kanten[f"g{knoten[a][5]}"].append((a, b))
-        if knoten[a][6] and knoten[a][6] == knoten[b][6]:
-            kanten[f"t{knoten[a][6]}"].append((a, b))
+        gruppe, teil = f"g{knoten[a][5]}", f"t{knoten[a][6]}"
+        if gruppe in kanten:
+            kanten[gruppe].append((a, b))
+        if teil in kanten and knoten[a][6] == knoten[b][6]:
+            kanten[teil].append((a, b))
 
-    gruppen = {g["id"]: g for g in daten["gruppen"]}
     katalog = []
-    for gid, auswahl in mitglieder.items():
-        baum = Stammbaum(knoten, auswahl, kanten[gid])
+    for gruppe in auswahl:
+        gid = gruppe["id"]
+        baum = Stammbaum(knoten, mitglieder[gid], kanten[gid])
         tafel = Tafel(baum, personen, daten)
         p = list(tafel.personen.values())
         suchnamen = sorted({eintrag["Familienname"] for eintrag in p if eintrag["Familienname"]})
-        if gid in gruppen:
-            gruppe = gruppen[gid]
-        else:
-            # Auch eine unterhalb der Auswahlschwelle liegende Gruppe hat
-            # eine eigene Netzadresse und ist über die Personensuche erreichbar.
-            jahre = [jahr(t) for person in p for t in (person["Taufe"], person["Tod"])]
-            jahre += [jahr(daten["heiraten"].get(knoten[f][0])) for f in baum.familien]
-            jahre = [int(j) for j in jahre if j]
-            gruppe = dict(art="g", nr=int(gid[1:]), namen=suchnamen[:2],
-                          von=min(jahre, default=None), bis=max(jahre, default=None))
         tafel.schreiben(verzeichnis / (gid + ".pdf"), ort, gruppe)
         titel = " / ".join(gruppe["namen"])
         if len(p) == 1:
@@ -710,6 +709,6 @@ def erzeugen(ziel, ort, daten, personen):
         katalog.append(dict(id=gid, titel=titel or "Name unbekannt", namen=suchnamen,
                             von=gruppe["von"], bis=gruppe["bis"], personen=len(p)-aus, auswaertig=aus,
                             generationen=len(baum.spalten),
-                            hauptgruppe=gruppe.get("in"), klein=gid not in gruppen))
+                            hauptgruppe=gruppe.get("in")))
     print(f"{ort}: {len(katalog)} Ortsstammbäume")
-    return sorted(katalog, key=lambda g: (g["id"] != "g1", -g["personen"], g["titel"], g["id"]))
+    return katalog
