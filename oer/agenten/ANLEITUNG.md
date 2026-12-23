@@ -78,5 +78,16 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Weitere Namen: Küpperreß, wincke/wincken (gruthöltter genandt wincken), bresser, spückkerbom, forcks/farcks, beckman, horst, röttger, frerickkeß, pippers, gertß, auerdunck, Kotte.
 - Orte: zu rappen, die lincker beckke (Linkerbeck), zu lewerickhausen, zu berghausen.
 
+### Festlegungen aus den Bildern 34–39 (1736–1738), Wechsel zu Pastor Blanckenheim
+- Ab Bild 37 schreibt Pastor F. W. Blanckenheim, lateinisch und gut lesbar. Er hat acht Einträge des Küsters (30.11.1736–20.1.1737, Bilder 35/36) gestrichen und auf Bild 37 neu geschrieben. Gestrichene Einträge mit Neufassung: `!`-Zeile „Gestrichener Eintrag“ mit Nummer, Wortlaut und ID der gültigen Fassung.
+- Latein des Pastors: Vornamen im Nominativ, Kürzungen wie `Joes` bleiben. Beim Küster bleibt die Beugung wörtlich. Familiennamen immer in Buchform. æ/œ als ae/oe.
+- Tauftag ohne Monat: Monat aus der Folge, `Datum` in Unsicher.
+- `vulgo`, `alias`, `modo`, `nunc vero`, `vel` gehören zum Familiennamen dessen, bei dem sie stehen. Steht der Beiname hinter beiden Eltern („… conjugum vulgo Schmatter“, „… vulgo Cüpers conjugum“), nur beim Vater eintragen, Vermerk „gilt für beide Eltern“. Nicht in Vater_Ort_Hof.
+- Patin vertreten: beide Namen in dasselbe Patenfeld. Pate „me ipsomet“: Wortlaut, Name des Pastors in Klammern.
+- Paten „utroque ex …“, „adolescentibus“, „ibidem“: Ort oder Stand in die Bemerkung.
+- Moderne Fußnoten am Rand der Aufnahme sind Lesehilfen: nur in der Bemerkung nennen, das Buch selbst lesen.
+- Vermerke des Pastors zur Zahl der Taufen („in toto“, „hoc anno“, „Sum.“) in der Bemerkung oder als `!`-Zeile, Zahl vergleichen.
+- Beinamen: Wincken vulgo Küpper/Cüpers, Spraehner vulgo stalman, Bertelt vulgo Schmatter, Bertelt modo Schaefer, bellman nunc vero Ridder, Toegeman vulgo Kubbert.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
