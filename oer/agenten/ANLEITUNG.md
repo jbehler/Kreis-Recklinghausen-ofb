@@ -1,0 +1,35 @@
+# Anleitung: Kirchenbücher Oer St. Peter und Paul
+
+Quellen:
+- Matricula, Pfarrei `oer-erkenschwick-st-peter-und-paul` (Bistumsarchiv Münster, Bilder CC BY-NC-ND, nicht ins Repository). Bücherliste `oer/buecher.csv`, Bildlisten `oer/scans/<SIG>/index.csv`.
+- Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 7 Nr. 873: Kirchenbuchduplikat 1815–1874, 602 Bilder (CC BY-SA 4.0), Bildliste `oer/scans/LAV_P7_00873/index.csv`.
+
+Ortskürzel `OER_`, z. B. `OER_KB003_1-003-01`. Arbeitsweise, Kurzform und Prüfung wie in [erfassung/README.md](../../erfassung/README.md):
+
+    python -X utf8 erfassung/paket.py oer KB003_1
+
+Taufen liegen in `oer/agenten/`, Heiraten in `oer/agenten/heiraten/`, Sterbefälle in `oer/agenten/sterbefaelle/`. Daraus entstehen `taufen_oer.csv` (`oer2csv.py`), `heiraten_oer.csv` und `sterbefaelle_oer.csv`. Stand: `python3 oer/status.py`.
+
+## Abdeckung
+| Zeit | Taufen | Heiraten | Sterbefälle |
+|---|---|---|---|
+| 1725/26–1781 | KB003_1 | KB003_2 (ab 1737) | KB003_3 (ab 1736, Lücke 1747–1748) |
+| 1779–1808 | Lücke ab Mai 1781 | Lücke ab 1782 | KB009 |
+| 1809–1811 | ZR001–ZR006 | ZR007–ZR015 | ZR016–ZR020, KB009 |
+| 1812–1814 | Lücke | Lücke | KB009 (1812) |
+| 1815–1874 | P 7 Nr. 873 | P 7 Nr. 873 | P 7 Nr. 873, KB009 bis 1854 |
+
+Angaben laut Matricula und Titel des Landesarchivs. P 7 Nr. 873 ist nur an Stichproben angesehen (Bilder 1–6, 60, 150, 250, 350, 450, 602: Taufen und Sterbefälle). Ob alle Jahrgänge und Heiraten enthalten sind, ist noch zu prüfen. Die Erfassung ist dafür noch nicht eingerichtet, weil der Band alle drei Arten mischt.
+Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Zweitschriften sind, ist noch zu prüfen. Jeder Eintrag steht bisher einzeln.
+
+## KB003_1 Taufen 1725–1781
+- Bild 1 Deckblatt, Bild 2 Titelblatt, ab Bild 3 Taufen. Erste Seiten fleckig, Ränder beschädigt.
+- Seitenzählung je Blatt: rechte Seite 1, folgende linke Seite 1a, dann 2, 2a …
+- Bild 3: Die Taufen beginnen im Dezember **1725**. „Anno 1727“ steht erst auf Bild 4 rechts. Erschlossene Jahre in der Bemerkung nennen.
+- Anfangs deutsch vom Küster („getaufft … Eheleudt … in anwesenheidt … alß gevatteren“), später lateinisch (`legit. filius`, `patrinis`).
+- Um 1775–1781 unterstreicht Pastor Schmitz den Hofnamen. Er steht oft hinter `vulgo` oder `cond.` und bei Vater oder Mutter. Vollständig übernehmen.
+- Todesdaten späterer Hand am Rand („obiit …“) in die Bemerkung.
+- Auf Bild 94 (1779) laufen die Zeilen über beide Seiten. Ab 1780 stehen links Kind und Eltern, rechts Geburt und Paten, auf gleicher Höhe lesen.
+
+## Orte
+Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.

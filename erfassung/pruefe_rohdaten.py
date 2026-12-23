@@ -10,13 +10,13 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def pruefen(basis):
     ids = set()
-    for ort, kuerzel in [("datteln", "DAT"), ("waltrop", "WAL"), ("ahsen", "AHS")]:
+    for ort, kuerzel in [("datteln", "DAT"), ("waltrop", "WAL"), ("ahsen", "AHS"), ("oer", "OER")]:
         for art in ("taufen", "heiraten", "sterbefaelle"):
             ordner = basis / ort / "agenten"
             if art != "taufen":
                 ordner /= art
-            for p in sorted(ordner.glob("KB*_*.txt")):
-                m = re.fullmatch(r"(KB[\d_]+)_(\d+)-(\d+)\.txt", p.name)
+            for p in sorted([*ordner.glob("KB*_*.txt"), *ordner.glob("ZR*_*.txt")]):
+                m = re.fullmatch(r"((?:KB|ZR)[\d_]+)_(\d+)-(\d+)\.txt", p.name)
                 if not m:
                     continue
                 for n, z in enumerate(p.read_text(encoding="utf-8-sig").splitlines(), 1):

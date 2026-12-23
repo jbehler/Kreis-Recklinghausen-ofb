@@ -10,7 +10,7 @@ from bilder import ausschnitte, original
 from kurz import folge, grenzen, lesen
 
 ROOT = Path(__file__).resolve().parents[1]
-ORTE = {"datteln": "DAT", "waltrop": "WAL", "ahsen": "AHS", "horneburg": "HOR"}
+ORTE = {"datteln": "DAT", "waltrop": "WAL", "ahsen": "AHS", "oer": "OER", "horneburg": "HOR"}
 ARTEN = {"Taufen": "taufen", "Heiraten": "heiraten", "Sterbefälle": "sterbefaelle"}
 
 
@@ -43,7 +43,7 @@ def main():
     gruppe.add_argument("--status", action="store_true")
     args = parser.parse_args()
     sig = args.signatur
-    if not re.fullmatch(r"KB\d{3}(_\d+)?", sig) or (args.ort == "horneburg" and sig.split("_")[0] == "KB014"):
+    if not re.fullmatch(r"KB\d{3}(_\d+)?|ZR\d{3}", sig) or (args.ort == "horneburg" and sig.split("_")[0] == "KB014"):
         parser.error("Unzulässige Signatur")
     if (args.blind or args.detail or args.pruefen or args.speichern) and not args.bild:
         parser.error("--bild erforderlich")
@@ -74,7 +74,7 @@ def main():
             parser.error("Keine unterstützte Buchart")
         art = ARTEN[eintrag["Art"]]
     ordner = ort / "agenten"
-    if args.ort == "ahsen" and art != "taufen":
+    if args.ort in {"ahsen", "oer"} and art != "taufen":
         ordner /= art
     anzahl = args.anzahl or (5 if buch in {"DAT_KB022", "WAL_KB028", "WAL_KB026", "WAL_KB022_1", "AHS_KB015"} else 3)
     davor = None
@@ -129,7 +129,8 @@ def main():
         grenzen(*args.detail)
     text = args.layout == "text" if args.layout else (
         buch in {"HOR_KB001_1", "HOR_KB002_1", "DAT_KB006", "DAT_KB007",
-                 "AHS_KB001", "AHS_KB003", "AHS_KB004", "AHS_KB005_1"}
+                 "AHS_KB001", "AHS_KB003", "AHS_KB004", "AHS_KB005_1",
+                 "OER_KB003_1", "OER_KB003_2", "OER_KB003_3"}
         or (buch == "HOR_KB003" and paket[0] < 49))
     for bild in paket:
         test = f"{buch}_{bild:03d}"
