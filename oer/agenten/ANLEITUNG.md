@@ -355,5 +355,11 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - „Leichhauer“ (L, nicht T) ist durch 087-07 gestützt. Die älteren Lesungen mit `?` bleiben, bis sie am Bild verglichen sind.
 - 087-02 nennt die Frau Michelt „geb. Schäfers“, 046-02 „Wilms“: Widerspruch im Buch, nicht angleichen.
 
+### Festlegungen aus den Bildern 91–99 (Mai 1842–Mai 1845)
+- Zusätze beim Begräbnis („mit ärztlicher Erlaubniß“, „mit … polizeilicher Bewilligung“) wörtlich in die Bemerkung.
+- Verwandtschaft überschrieben oder abgebrochen (095-05 Vater/Vetter, 093-03): Eltern leer, Wortlaut in die Bemerkung.
+- Weichen Kind und Mutter im Familiennamen ab (097-05 Beckmann/Beckhoff): beides wörtlich lassen und vermerken.
+- „Tochter der Wittwe …“ in der Namensspalte: Mutter ins Feld Eltern. Fehlendes Alter: Feld leer, Vermerk.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
