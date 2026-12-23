@@ -51,10 +51,11 @@ Sie zeigt belegte Lebensdaten, eine Zeitleiste mit Originalverweisen, verknüpft
 und Quellen einschließlich der Zuordnungsbegründungen. Familienlinks führen zu weiteren Personenseiten.
 Bei widersprüchlichen Sterbedaten bleiben die einzelnen Einträge im Zeitstrahl sichtbar.
 
-**WikiTree-Links** – Unter „Namen“ stehen die verknüpften Profile des OFB Horneburg.
+**WikiTree-Links** – Unter „Namen“ stehen die verknüpften Profile des OFB Horneburg und des Familiennetzes Ahsen.
 Die Liste gruppiert nach dem OFB-Familiennamen oder sortiert nach Nachname und Vorname
 bzw. nach WikiTree-ID. Bei gleicher WikiTree-ID zeigt die ID-Ansicht alle zugeordneten
 OFB-Namen neben einem gemeinsamen Link. Die Daten erzeugt `ds_wikitree()` aus der OFB-Personenliste.
+Für Ahsen stehen die IDs in `ahsen/wikitree_ids_manuell.csv` (Erwähnung wie in Horneburg: `T:<Taufe>:K`, `H:<Heirat>:B`/`:F`) und erscheinen in dieser Liste, im Familiennetz und auf der Personenkarte.
 
 **Wortwolke** – Die Positionen in `wortpositionen.json` folgen der Zeichenreihenfolge
 der PNG-Dateien. Diese Reihenfolge für die Klickflächen beibehalten, damit Namen in

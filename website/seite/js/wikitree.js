@@ -2,7 +2,7 @@
 (() => {
   const auswahl = document.querySelector('#wikitree-ansicht');
   const sortierung = new Intl.Collator('de', {numeric: true});
-  let letzterDatensatz, letzteAnsicht;
+  let letzterDatensatz, letzteAnsicht, letzterOrt;
 
   function name({nachname, vorname}) {
     return [nachname, vorname].filter(Boolean).join(', ') || 'Name unbekannt';
@@ -37,19 +37,22 @@
   dash.draw('wikitree', el => {
     const datensatz = dash.data('wikitree');
     const ansicht = auswahl.value;
-    if (datensatz === letzterDatensatz && ansicht === letzteAnsicht) return;
+    const ort = window.ofbOrt();
+    if (datensatz === letzterDatensatz && ansicht === letzteAnsicht && ort === letzterOrt) return;
     letzterDatensatz = datensatz;
     letzteAnsicht = ansicht;
+    letzterOrt = ort;
     if (datensatz.status !== 'ok') {
       el.textContent = datensatz.status === 'loading' ? 'WikiTree-Links werden geladen …' : 'WikiTree-Links konnten nicht geladen werden.';
       return;
     }
-    if (!datensatz.data.length) {
+    const daten = window.ofbF(datensatz.data);
+    if (!daten.length) {
       el.textContent = 'Keine WikiTree-Links hinterlegt.';
       return;
     }
 
-    const personen = [...datensatz.data].sort((a, b) =>
+    const personen = [...daten].sort((a, b) =>
       sortierung.compare(a.nachname, b.nachname) || sortierung.compare(a.vorname, b.vorname));
     const inhalt = document.createDocumentFragment();
     if (ansicht === 'id') {
