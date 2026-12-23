@@ -49,6 +49,24 @@ KB006;050;48;Notiz;1704-02-02;"Vater „Joes Bernardus“ Dunckewinckel? [[DAT_K
 KB006;051;48a;Notiz;1704-02-17;Vater Wilhelmus Winber [[DAT_KB006-051-01]] – vgl. Winpeler/Vrnipelers 1696–1700 (in früheren *_sonstiges), Name endet hier deutlich auf -ber, kein Peler
 KB006;051;49;Notiz;1704-03-09;Mutter Elisabeth zur Hove [[DAT_KB006-051-09]] – im-Hove-Spur, in querverweise.csv
 KB006;051;49;Notiz;1704-03;Abschrift AS001 (Bild 185) für Bild 051 durchgehend verglichen, Abweichungen in der Bemerkung
+KB012;1;;Titelblatt;;Datteln St. Amandus, Dieses Kirchenbuch nr. 12 von 77 Blättern enthält Taufen 1775-1784, Der Diözesanarchivar Dr. Börsting 13.7.39 (Datum_ISO=1775, Ausschnitt=0.00 0.15 1.00 0.45)
+KB012;8;7;Jahresabschluss;;Vermerk unter 1775: „gebohren [gestrichen] 90“, darunter Jahresüberschrift „1776.“ (Datum_ISO=1775, Ausschnitt=0.48 0.245 1.00 0.36)
+KB012;17;16;Jahresabschluss;;Vermerk unter 1776: „gebohren 79“, darunter Jahresüberschrift „1777.“ (Datum_ISO=1776, Ausschnitt=0.48 0.515 1.00 0.625)
+KB012;23;22;Jahresabschluss;;Vermerk am Fuß von Blatt 22: „in diesem Jahr gebohr 66“ (Datum_ISO=1777, Ausschnitt=0.48 0.925 1.00 0.975)
+KB012;32;30a;Jahresabschluss;;Vermerk unter 1778: „in diesem Jahr sind gebohren 94“, darunter Jahresüberschrift „1779“ (Datum_ISO=1778, Ausschnitt=0.00 0.47 0.52 0.595)
+KB012;33;32;Gestrichener Eintrag;24;Komplett gestrichener Entwurf für Maria Josepha Dorothea Westhof (Eltern Joes Casparus Westhof u. Joanna Maria Hamphof), darunter sauber neu eingetragen (DAT_KB012-033-07) (Datum_ISO=1779-02-24, Ausschnitt=0.48 0.03 1.00 0.185)
+KB012;41;39a;Jahresabschluss;;Vermerk oben auf S. 39a: „97 gebohren im vorigen Jahr“, darunter Jahresüberschrift „1780“ (Datum_ISO=1779, Ausschnitt=0.00 0.03 0.52 0.115)
+KB012;48;47;Jahresabschluss;;Vermerk unten auf S. 47: „In diesem Jahr sindt gebohren 80“ (Datum_ISO=1780, Ausschnitt=0.48 0.845 1.00 0.94)
+KB012;57;56;Vermerk;10ma Nov 1781;Vermerk zwischen den Einträgen auf S. 56: „finivit 10ma Nov 1781“ (Datum_ISO=1781-11-10, Ausschnitt=0.48 0.575 1.00 0.63)
+KB012;58;57;Nottaufe;23 Xbris;„23 Xbris baptiz. ab obstetrice illegitimus Elisabetha Wilms et sepult.“ (wohl Zwilling zu Nr. 07, namenlose Nottaufe durch die Hebamme) (Datum_ISO=1781-12-23, Ausschnitt=0.48 0.525 1.00 0.60)
+KB012;58;57;Jahresabschluss;;Vermerk unten auf S. 57: „97 gebohren“ (Datum_ISO=1781, Ausschnitt=0.48 0.895 1.00 0.96)
+KB012;66;64a;Leerseite;;Linke Seite (S. 64a) unbeschrieben (nur Durchschein von S. 64) (Datum_ISO=1782, Ausschnitt=0.00 0.05 0.52 0.95)
+KB012;67;66a;Jahresabschluss;;Vermerk unten auf S. 66a: „96 bapt.“ (Datum_ISO=1782, Ausschnitt=0.00 0.90 0.52 0.96)
+KB012;68;67a;Vermerk;21 Jan et 23 Jan;Verweis in freigelassenem, schräg durchstrichenem Abschnitt auf S. 67a: „# 21 Jan et 23 Jan Vide infra in Martio“ (Datum_ISO=1783-01, Ausschnitt=0.00 0.415 0.52 0.62)
+KB012;69;68a;Leerseite;;Linke Seite (S. 68a) unbeschrieben (nur Durchschein von S. 68 und Verweiszeichen „#“ oben rechts) (Datum_ISO=1783, Ausschnitt=0.00 0.05 0.52 0.95)
+KB012;74;74;Jahresabschluss;;Vermerk unter dem letzten Eintrag von 1783 auf S. 74: „83“ (Datum_ISO=1783, Ausschnitt=0.48 0.775 1.00 0.815)
+KB012;78;77a;Abschlussvermerk;9na Maji 1784;Vermerk unter dem letzten Eintrag auf S. 77a: „finitus 9na Maji 1784“ (Datum_ISO=1784-05-09, Ausschnitt=0.00 0.60 0.52 0.665)
+KB012;78;Nachsatz;Leerseite;;Rechte Seite (Nachsatzblatt / Einbandinnenseite) unbeschrieben (Datum_ISO=1784, Ausschnitt=0.48 0.05 1.00 0.95)
 KB016;105;101;Jahresabschluss 1808;1808;"Masculi 47, Foemellae 53, Sa 100 Kürzgen?; Begraben Männl. 52, Weibl. 43, Sa 95; also mehr gebohren 5 (Datum_ISO=1808, Unsicher=Bemerkung, Ausschnitt=0.48 0.068 1.00 0.208)"
 KB016;108;104;Jahresabschluss 1809;1809;"Masculi 60, Foemellae 54, Sa 114 baptizati; Begraben Männl. 41, Weibl. 44, Sa 85; also mehr gebohren 29; Unterschrift? „Küffgen?“ – Summe 114 stimmt mit den erfassten Taufen 1809 (Bilder 105–108) überein (Datum_ISO=1809, Unsicher=Bemerkung, Ausschnitt=0.48 0.13 1.00 0.30)"
 KB016;111;;Notiz;Xbr;Am Seitenende durchgestrichener Eintragsbeginn mit Randname „Sprenger“, auf der rechten Seite als Taufe vom 26 Xbr neu geschrieben (Datum_ISO=1810-12, Unsicher=Bemerkung, Ausschnitt=0.00 0.925 0.52 0.96)
