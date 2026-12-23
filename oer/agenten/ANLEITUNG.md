@@ -101,5 +101,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Jahresvermerke 1738–1744: 23, 19, 21, 18, 28, 33, 31, alle passend. 1745 ohne Vermerk (21 Einträge).
 - 042-11 und 043-05 schreiben „lensing“ in klarer Schrift. Der Hof, der beim Küster wie „leußing“ aussieht, kann derselbe sein, die Lesung am jeweiligen Bild entscheiden.
 
+### Festlegungen aus den Bildern 46–51 (1746–1750)
+- Ab Bild 46 (9.3.1746) schreibt Pastor Joes Theodorus Holz, lateinisch. 10.9.1748–11.10.1749 ist eine beglaubigte Abschrift von Pastor Joes Jacobus Schmitz aus dem Notizbuch des Küsters: normale Taufen, Vermerk in jeder Bemerkung.
+- Ist ein Name im Buch gestrichen und ersetzt (045-01, 047-20), gilt die Berichtigung in den Feldern, der gestrichene Wortlaut steht in der Bemerkung. Ist der alte Name nicht gestrichen und nur eine Anmerkung dazugesetzt (042-11), bleibt der ursprüngliche Wortlaut in den Feldern.
+- „famulus X“ beim Vater ohne Familiennamen: Vater_NN leer, „famulus X“ in Vater_Ort_Hof.
+- Name des Paten fehlt, Platz frei gelassen: nur Vorname, Vermerk.
+- Todesvermerke („obiit …“) neben der Taufe: in die Bemerkung mit Datum. Zuordnung unsicher: als solche kennzeichnen.
+- Kustoden (Tag des nächsten Eintrags am Fuß der Seite, etwa „13tia“) sind kein Eintrag.
+- Bild 49 verweist auf Nachträge am Ende von 1760 (oder 1766): dort nach Taufen von 1748 suchen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
