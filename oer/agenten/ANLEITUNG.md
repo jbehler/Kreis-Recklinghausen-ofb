@@ -223,5 +223,16 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 ## KB003_3 Sterbefälle 1736–1781
 - Mischbuch, Seitenzählung läuft weiter: Bild 2 zeigt S. 120a (Heiratsbuch, schon erfasst) und S. 121 (Beginn der Sterbefälle).
 
+### Festlegungen aus den Bildern 1–6 (1737–Juli 1750)
+- Schreiber: Blanckenheim 29.1.1737–18.11.1745, deutsche Hand (Küster) bis 7.2.1746, dann Pastor Holz. Alle nennen den Todestag, Datum_Begraebnis nur bei ausdrücklichem Begräbnis.
+- Alter: infans, puer, senex, vetula, anus und Jahre. Stand_Beruf_Ort: innupta filia, caelebs, vidua, adolescens, extraneus und Orte.
+- Sakramente ausgeschrieben („Sacramentis munita“). Besondere Todesumstände in Todesursache.
+- „Eadem“ gilt als sicheres Datum, bei „Item“ steht Datum_Tod in Unsicher.
+- Namenlose Kinder: VN filius, filia, infans oder „N.“, NN vom Vater, Nottaufe durch die Hebamme in die Bemerkung.
+- Randnachträge: ID auf der Seite, auf der sie stehen.
+- Jahresvermerke 1737–1744 und die Zwischensummen (zuletzt 195 am 18.11.1745) passen alle.
+- Blatt 124/124a ist bis auf einen Streifen abgerissen, deshalb fehlen Ende 1746 bis Oktober 1749. Bruchstücke mit Datum und Namensrest sind Sterbefälle mit „…“, der Rest steht unter Sonstiges.
+- Derselbe Hof heißt „am lensing“ (002-23, lateinische Schrift, klar mit n) und sonst oft „Leusing“ oder „Leüsing“. Wie im Eintrag schreiben, Entscheidung offen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
