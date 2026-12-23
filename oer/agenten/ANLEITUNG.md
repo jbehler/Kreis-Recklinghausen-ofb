@@ -168,7 +168,7 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Jahresvermerke: 1772 21, vorhanden 22 (ein Zwillingspaar, vielleicht als eine Taufe gezählt); 1773 39, passend.
 
 ### Festlegungen aus den Bildern 88–93 (1774–1778)
-- Vaterschaft erst nach der Taufe bestritten (092-10): Taufe nach dem ursprünglichen Wortlaut mit Vater, `Vater_VN, Vater_NN` in Unsicher, die Erklärung als `!`-Zeile „Berichtigung“ mit ID. Steht schon im Taufeintrag selbst, dass der Ehemann das Kind nicht anerkennt, bleiben die Vaterfelder leer (Bilder 58–63).
+- Vaterschaft bestritten, im Taufeintrag selbst oder in einer späteren Erklärung (092-10, dort auch von der Mutter bestätigt): Vaterfelder leer, `Vater_VN, Vater_NN` in Unsicher, den Ehemann mit dem Wortlaut des Taufeintrags in der Bemerkung nennen. Eine spätere Erklärung zusätzlich als `!`-Zeile „Berichtigung“ mit ID. Entscheidung von Jörg 12/2026.
 - Vater und Mutter an verschiedenen Orten: Vater_Ort_Hof leer, beides in die Bemerkung.
 - „in tantum legitimus“ (Eltern erst am Tauftag getraut): in die Bemerkung.
 - Nachträge außer der Folge: ID nach der Stelle auf der Seite.
