@@ -47,6 +47,7 @@ ahsen/                     Ahsen St. Marien – angelegt 12/2026, Erfassung durc
   scans/<Buch>/index.csv       Bildlisten aller Bücher (Bilder nicht geladen)
   agenten/ANLEITUNG_TAB.md, AUFTRAG_GEMINI.md, RUECKMELDUNGEN.md, fortschritt.txt
   status.py, bilder_laden.py, ahsen2csv.py   wie Waltrop (taufen_ahsen.csv)
+oer/                       Oer St. Peter und Paul – angelegt 12/2026, Beginn mit KB003_1 (Anleitung: oer/agenten/ANLEITUNG.md)
 website/                   öffentliche Übersicht über alle OFBs (GitHub Pages), Anleitung: website/LIESMICH.md
   seite/                       HTML/JS/CSS der Seite (hier gestalten)
   bauen.py                     erzeugt Datensätze und Wortwolken nach website/_site/ (nicht eingecheckt)

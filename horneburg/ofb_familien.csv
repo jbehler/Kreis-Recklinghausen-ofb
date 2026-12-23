@@ -1327,10 +1327,8 @@ F01327;I04574;Franz Plankermann;I04575;Francisca Schulte Meckinghoven;1827-05-08
 F01328;I03733;Joannes Henr. Theod. Meier;I04584;Anna Maria Hillebrand;1827-10-20 (HOR_KB004-024-04);I04607, I04796, I04842, I04926, I04934, I05102;6;
 F01329;I03876;Joannes Joseph. Anton. Neveling;I04585;Elisabeth Kleinmann;1827-11-29 (HOR_KB004-024-05);I04609, I04633, I04688, I04765, I04849, I04930, I05011, I05097, I05169, I05190, I05206;11;
 F01330;I04577;Friedrich Clemens;I04025;Maria Elisab. Josepha Plankermann;1827-05-15 (HOR_KB004-024-02);;0;
-F01331;I04580;Franz Küper;I04581;Bernhardina Beisinghoff;1827-09 (HOR_KB004-005-01);;0;
-F01332;I04582;Franz Berfort;I03784;Mar. Bernardina Wilhelmina Beisinghof Beisinghoff;1827-09-19 (HOR_KB004-024-03);;0;
 F01333;I04592;Henrich Hülsmann;I04593;Catharina Schepers;;I04591, I04656;2;
-F01334;I04598;Franz Bergforth;I04599;Bernadina Beisinghoff genannt Bäcker;;I04597, I04600;2;
+F01334;I04649;Franz Bergforth;I03784;Mar. Bernardina Wilhelmina Beisinghof Beisinghoff;1827-09 (HOR_KB004-005-01), 1827-09-19 (HOR_KB004-024-03);I04597, I04600;2;
 F01335;I04603;Wilhelm Wessels;I04604;Anna Catharina Langenstück;;I04602, I04727, I04820;3;
 F01336;I04626;Henrich Küper;I04627;Anna Maria Philips;;I04625;1;
 F01337;I04638;Johann Friderich Neudorf;I04131;Anna Maria Hasselberg;;I04637, I04665, I04739, I05086;4;
@@ -1717,7 +1715,7 @@ F01718;I06431;Heinrich Vortkamp;I06432;Anna Zuhorn;;I06430;1;
 F01719;I06435;Wilhelm Neuhaus;I06436;Bernardina Heger;;I06434, I06612, I06752, I06864;4;
 F01720;I06440;Wilhelm Hugendieck;I06441;Maria Holtröde;;I06439;1;
 F01721;I06406;Carl Hüttner;I06407;Maria van Ueven;1895-04-30 (HOR_KB008_1-014-08), 1895-04-29 (STA_H_1895-007);I06445, I06585;2;
-F01722;I05733;Hermann Werner Bergforth gt Küper;I06418;Anna Maria Bergmann;1895-08-27 (HOR_KB008_1-015-01), 1895-08-26 (STA_H_1895-024);I06457, I06523, I06663, I06797;4;
+F01722;I05733;Hermann Werner Bergforth gt Küper;I06418;Anna Maria Bergmann;1895-08-27 (HOR_KB008_1-015-01), 1895-08-26 (STA_H_1895-024);I06457, I06523, I06590, I06663, I06797;5;
 F01723;I06426;Ignatz Michalak;I06427;Elis. Antonia Drüing;1895-11 (HOR_KB008_1-015-02), 1895-11-16 (AHS_KB019-015-03);I06468, I06558, I06664, I06748, I06957;5;
 F01724;I05713;Heinrich Schulte;I06412;Maria Katharina Schmülling;1895-07-16 (HOR_KB008_1-014-10), 1895-07-15 (STA_H_1895-018);I06530, I06582, I06753, I07048;4;
 F01725;I06408;Clemens Kranefeld;I06409;Paulina Kurig;1895-06 (HOR_KB008_1-014-09);;0;
@@ -1870,7 +1868,7 @@ F01872;I06969;Heinrich Paus;I06970;Maria Adelheid Nienhaus;1904-02-09 (HOR_KB009
 F01873;I05835;Heinrich Hermann Havermann;I06971;Catharina Bleßmann;1904-02-09 (HOR_KB009_1-003-03);;0;
 F01874;I06991;Wilhelm Beckmann;I06992;Alwine Gertrud Lindemann;1904-05-10 (HOR_KB009_1-003-06);;0;
 F01875;I06999;Anton Kammermann;I07000;Regina Sprenger;1904-05-17 (HOR_KB009_1-003-07);;0;
-F01876;I05982;Franz Bergforth gt. Küper;I07013;Maria Louise Lettmann;1904-07-06 (HOR_KB009_1-003-08);;0;
+F01876;I05982;Franz Bergforth gt. Küper;I07013;Maria Louise Lettmann;1904-07-06 (HOR_KB009_1-003-08);I07104;1;
 F01877;I07061;Wilhelm Wolf;I07062;Susanna Backes;1904-11-15 (HOR_KB009_1-004-02);;0;
 F01878;I07075;Peter Schwarz;I07076;Regina Bassdorf;1905-01-15 (HOR_KB009_1-004-07);;0;
 F01879;I07077;Andreas Zachewicz;I06158;Elis. Josephine Beste;1905-01-31 (HOR_KB009_1-004-08);;0;
@@ -2044,7 +2042,7 @@ F02046;I07861;Wilhelm Heinrich Trachternach;I07862;Maria Meer;1919-11-12 (HOR_KB
 F02047;I07865;Franz Kostedde;I06184;Catharine Wilhelmine Sindern;1919-11-25 (HOR_KB009_1-021-05);;0;
 F02048;I07866;Hermann Spellbrink;I07867;Dorothea Zobel;1919-11-27 (HOR_KB009_1-021-06);;0;
 F02049;I07868;Wilhelm Teismann;I07869;Antonia Lissmann;1920 (HOR_KB009_1-022-01);;0;
-F02050;I06130;Friederich Wilhelm Bergforth gt. Küper;I07871;Anna Wehlmann;1920-02-04 (HOR_KB009_1-021-07);I08051;1;
+F02050;I06130;Friederich Wilhelm Bergforth gt. Küper;I07871;Anna Wehlmann;1920-02-04 (HOR_KB009_1-021-07);I08002, I08051;2;
 F02051;I06389;Julius Rombeck;I07873;Antonia Hartmann;1920-02-11 (HOR_KB009_1-021-08);;0;
 F02052;I07881;Franz Joseph Kraus;I07882;Maria Bernardine Pohlmann gen. Schürmann;1920-04-14 (HOR_KB009_1-021-09);;0;
 F02053;I07883;Gerhard Stimberg;I07884;Johanna Brüske;1920-04-25 (HOR_KB009_1-021-11);;0;
