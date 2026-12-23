@@ -16,7 +16,7 @@ Taufen liegen in `oer/agenten/`, Heiraten in `oer/agenten/heiraten/`, Sterbefäl
 | 1725/26–1781 | KB003_1 | KB003_2 (ab 1737) | KB003_3 (ab 1737, Lücke Ende 1746 bis Oktober 1749) |
 | 1779–1808 | Lücke ab Mai 1781 | Lücke ab 1782 | KB009 |
 | 1809–1811 | ZR001–ZR006 | ZR007–ZR015 | ZR016–ZR020, KB009 |
-| 1812–1814 | Lücke | Lücke | KB009 (1812) |
+| 1812–1814 | Lücke | Lücke | KB009 (bis 14.7.1812), danach Lücke |
 | 1815–1874 | P 7 Nr. 873 | P 7 Nr. 873 | P 7 Nr. 873, KB009 bis 1854 |
 
 Angaben laut Matricula und Titel des Landesarchivs. P 7 Nr. 873 ist nur an Stichproben angesehen (Bilder 1–6, 60, 150, 250, 350, 450, 602: Taufen und Sterbefälle). Ob alle Jahrgänge und Heiraten enthalten sind, ist noch zu prüfen. Die Erfassung ist dafür noch nicht eingerichtet, weil der Band alle drei Arten mischt.
@@ -299,6 +299,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - „parvula“, „puerulus“, „adolescens“ in Alter, wenn kein anderes Alter genannt ist.
 - Zusätze wie „née“, „nata“ und Beinamen vollständig in NN.
 - Jahresvermerk nur 1807: 21 (7 Männer, 4 Frauen, 6 Jungen, 4 Mädchen), passt.
+
+### Festlegungen aus den Bildern 28–36 (April 1808–Mai 1818)
+- Bild 31 und 32 zeigen dieselben Seiten 29a/30. S. 29a ist unter Bild 31 erfasst, S. 30 und der Zettel 29b (032-01) unter Bild 32. Die langen dünnen Schrägstriche sind nicht im Buch, sie kennzeichnen die doppelte Aufnahme. Wirklich gestrichen sind nur 030-27 und 030-28.
+- Pastor Joseph Brandeburg schreibt bis 14.7.1812 und starb am 5.2.1818 (036-06). Mitte Juli 1812 bis Ende 1814 fehlt.
+- Ab 1815 Spalten „Dies mortis, Dies sepulturae, Conjugatorum, Caelibum, Aetas“, neue Hand, wohl nach einer Liste geschrieben. Datum_Quelle: „Monat – Dies mortis x – Dies sepulturae y“. Alter: „Anni x, Menses y, Dies z“, leere Felder weglassen. Die Spalte (conjugatorum, caelibum) in Stand_Beruf_Ort. „cessat“ = kein Todesfall in dem Monat, `!`-Zeile.
+- Zeichen # verbindet einen Nachtrag mit der Stelle, an die er gehört. ID nach der Stelle auf der Seite.
+- Totgeburten: VN „Infans“, NN vom Vater, Alter im Wortlaut, „totgeboren“ in der Bemerkung.
+- Jahresvermerk nur 1808 (42), passt.
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
