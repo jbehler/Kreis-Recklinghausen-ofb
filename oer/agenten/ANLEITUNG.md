@@ -374,5 +374,11 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Lantermann steht auf den Bildern 112, 116 und 117 deutlich mit n.
 - Speckbraucks Witwe heißt in 110-11 „Hannacker?“, in 117-03 „Phlipps“: Widerspruch, nicht angleichen.
 
+### Festlegungen aus den Bildern 118–123 (Mai 1852–Januar 1854, Buchende)
+- Uneheliches Kind, beide Eltern genannt („Brautleute“, 120-06): beide ins Feld Eltern, Familienname wie im Buch unterstrichen.
+- Bild 123 ist ein moderner Vermerk zu Textverlust im Falz, keine Buchseite.
+- Gestützte ältere Lesungen: „Rülling“ (102-07) durch 120-01, „Lappe“ (108-02) durch 120-07, „Prior“ (070-02) durch 119-04.
+- KB009 ist damit vollständig erfasst: 1756 Sterbefälle.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
