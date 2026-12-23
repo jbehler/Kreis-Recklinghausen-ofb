@@ -110,5 +110,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Kustoden (Tag des nächsten Eintrags am Fuß der Seite, etwa „13tia“) sind kein Eintrag.
 - Bild 49 verweist auf Nachträge am Ende von 1760 (oder 1766): dort nach Taufen von 1748 suchen.
 
+### Festlegungen aus den Bildern 52–57 (1750–1754)
+- Nachträglich eingefügte zweite Familiennamen mit Umstellzeichen (`=`, `#`): Namen nach den Zeichen auf Vater und Mutter verteilen (054-13, 055-02), Wortlaut in die Bemerkung. Ohne Zeichen und ohne Streichung bleibt der alte Wortlaut, der Zusatz kommt in die Bemerkung (057-16).
+- Einzelnes „s“ zwischen zwei Namen (`schoeffers s haubmans`) wörtlich, Deutung „sive“ nur in der Bemerkung.
+- Ziffer im Falz verdeckt: „…“ vor dem Tag, Datum_ISO nur Jahr und Monat, `Datum` in Unsicher. Moderne Randzahlen der Aufnahme in der Bemerkung nennen.
+- `cond:` beim Vater gehört in Vater_NN. Eltern „ohne Zeugnis verheiratet“: Vermerk.
+- Vorname im Buch überschrieben, aber nicht gestrichen (055-14 Henricum/Bernardum): ursprünglicher Name im Feld, `Kind` in Unsicher, Zusatz in die Bemerkung.
+- Jahreszahlen ohne Vermerk des Pastors: 1750 27, 1751 28, 1752 19, 1753 31.
+- Weitere Namen: schwacke, fleitman, crusen, goslick/gosling, wenber(s), redeman, steven, gaus, offer, lautermans, brinckman, Scholven, berckenkamps, geisman, priors, Herbet, feijrtag.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
