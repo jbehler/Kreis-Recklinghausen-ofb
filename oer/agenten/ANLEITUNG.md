@@ -69,5 +69,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - 1734 heißt das Ehepaar aus 017-02 bernarduß gerdteß und Ehlisobet alberreß (027-07). Zusammengehöriges nur melden, die Lesung nicht angleichen.
 - Weitere Namen: beschihr/bischühr/bisicher, Kohn/Kohnneß (Pastor), oßenkamp/hassenKamp, dennighauß, Vohrwerckher, Cruhssen, merttemans, Cornelliß, backman, winchken, brester, stihmbergeß, huxzel, suchermans.
 
+### Festlegungen aus den Bildern 28–33 (1734–1736)
+- Unehelich, Vater nicht genannt: Vaterfelder leer, Name bei der Mutter. Ort beim Kind trotzdem in Vater_Ort_Hof.
+- Zusatz „genant …“ zwischen den Zeilen: an den Namen, zu dem er nach der Stellung gehört, Vermerk.
+- Patin nur mit weiblicher Namensform oder Verwandtschaft („strättersche … die scheffersche ihr süster“): Bezeichnung und Ort ins Patenfeld, Verwandtschaft in die Bemerkung.
+- Nachträglich unterstrichene Namen: nur in die Bemerkung.
+- „tochter“ oder „sohn“ ausgelassen: Geschlecht nach dem Vornamen, Vermerk.
+- Weitere Namen: Küpperreß, wincke/wincken (gruthöltter genandt wincken), bresser, spückkerbom, forcks/farcks, beckman, horst, röttger, frerickkeß, pippers, gertß, auerdunck, Kotte.
+- Orte: zu rappen, die lincker beckke (Linkerbeck), zu lewerickhausen, zu berghausen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
