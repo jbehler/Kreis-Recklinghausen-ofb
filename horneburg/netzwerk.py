@@ -146,6 +146,33 @@ def kraftlayout(anzahl, verbindungen, seed):
 TEILGRUPPEN_AB = 30   # Komponenten ab so vielen Knoten (Personen und Familien) erhalten Teilgruppen
 
 
+def gruppenzentren(radien, verbindungen, seed):
+    """Direkte Nachbarn zusammenziehen und zwischen den Gruppen Platz lassen."""
+    kanten = [(a, b, w) for (a, b), w in sorted(verbindungen.items())]
+    zentren = kraftlayout(len(radien), kanten, seed) * 44
+    if len(radien) < 2:
+        return zentren
+
+    a, b = np.triu_indices(len(radien), 1)
+    direkt = np.array([(i, j) in verbindungen for i, j in zip(a, b)])
+    mindestabstand = radien[a] + radien[b] + np.where(direkt, 9, 46)
+
+    # Beide Zentren verschieben. Am Schluss nur noch zu geringe Abstände
+    # korrigieren, damit der Zug entlang der Kanten keine Lücken schließt.
+    for runde in range(250):
+        zug = 0.13 * max(0, 1 - runde / 100)
+        delta = zentren[a] - zentren[b]
+        abstand = np.linalg.norm(delta, axis=1)
+        fehlt = mindestabstand - abstand
+        if not zug and fehlt.max() < 0.01:
+            break
+        schritt = np.maximum(fehlt, 0) * 0.25 + np.minimum(fehlt, 0) * direkt * zug
+        versatz = delta * (schritt / np.maximum(abstand, 1e-9))[:, None]
+        np.add.at(zentren, a, versatz)
+        np.add.at(zentren, b, -versatz)
+    return zentren
+
+
 def gruppenlayout(teil, nachbarn, seed):
     """Layout einer Komponente: Teilgruppen (Modularität) als Cluster, Cluster per Kraftlayout angeordnet."""
     gruppen = sorted(modularitaet(teil, nachbarn), key=lambda g: (-len(g), min(g)))
@@ -154,7 +181,8 @@ def gruppenlayout(teil, nachbarn, seed):
         (gruppen_id[k], gruppen_id[n])
         for k in teil for n in nachbarn[k] if gruppen_id[k] < gruppen_id[n]
     )
-    zentren = kraftlayout(len(gruppen), [(a, b, w) for (a, b), w in verbindungen.items()], seed)
+    radien = np.array([3 * sqrt(len(g)) for g in gruppen])
+    zentren = gruppenzentren(radien, verbindungen, seed)
     position = {}
     for i, gruppe in enumerate(gruppen):
         nummer = {k: j for j, k in enumerate(gruppe)}
@@ -163,7 +191,7 @@ def gruppenlayout(teil, nachbarn, seed):
             for n in sorted(nachbarn[k]) if n in nummer and j < nummer[n]
         ], i)
         radius = max(np.linalg.norm(lokal, axis=1).max(), 1)
-        position.update(zip(gruppe, lokal / radius * sqrt(len(gruppe)) * 3 + zentren[i] * 44))
+        position.update(zip(gruppe, lokal / radius * radien[i] + zentren[i]))
     return position, gruppen
 
 
@@ -171,7 +199,8 @@ def layout(teile, nachbarn):
     # Größere Komponenten (ab TEILGRUPPEN_AB Knoten) erhalten ein eigenes Layout mit Teilgruppen und
     # stehen oben in Reihen, die größte zuerst. Kleine Komponenten folgen darunter in einem Raster.
     spalten = max(1, ceil(sqrt(len(teile) - 1) * 1.5))   # eher breit als hoch, passend zum Bildausschnitt
-    breite_max = spalten * 27
+    raster = 40  # auch zwischen unverbundenen Kleingruppen Freiraum lassen
+    breite_max = spalten * raster
     position, teilgruppe = {}, {}
     x0 = y0 = zeilenhoehe = 0
     gross = [t for t in teile if len(t) >= TEILGRUPPEN_AB] or teile[:1]
@@ -197,7 +226,7 @@ def layout(teile, nachbarn):
             for n in sorted(nachbarn[k]) if j < nummer[n]
         ], i)
         radius = max(np.linalg.norm(lokal, axis=1).max(), 1)
-        mitte = np.array([i % spalten * 27, oben + i // spalten * 27])
+        mitte = np.array([i % spalten * raster, oben + i // spalten * raster])
         position.update(zip(teil, lokal / radius * min(11, sqrt(len(teil)) * 2.2) + mitte))
     return position, teilgruppe
 
