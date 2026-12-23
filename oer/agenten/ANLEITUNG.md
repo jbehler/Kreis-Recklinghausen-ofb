@@ -341,5 +341,38 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Ob es Z
 - Ausschnitt so weit links beginnen, dass die Nummernspalte ganz drin ist (Bilder 68–71 ab 0.03).
 - Unterstrichene Familiennamen sind eine Hilfe des Schreibers und werden nicht vermerkt.
 
+### Festlegungen aus den Bildern 73–81 (1837–Juli 1839)
+- Eltern in der Spalte Stand („Kind der Eheleute …“): ins Feld Eltern, Stand bleibt „Kind“, Wortlaut in der Bemerkung als „Spalte Stand: …“. Nur ein Vorname genannt: „Mutter nicht genannt“.
+- Hinterbliebenen-Spalte: „Spalte mit Strich“ und „Spalte leer“ unterscheiden.
+- 076-02 und 076-03 nennen den letzten Toten „an der kleinen“ und den ersten „an der großen Köster?/Rüster?“ (begraben 19.12.1837 und 10.1.1838). „Rüster“ (Ulme) ergäbe als Stelle auf dem Kirchhof einen Sinn, ist aber nicht gesichert.
+- Namen mit ß wie im Bestand mit ss schreiben (Bussmann, Plessmann, Gössling).
+- Bischöfliche Visitation 9.7.1839 (Bild 81), die verwischte Unterschrift ist nicht sicher lesbar.
+
+### Festlegungen aus den Bildern 82–90 (Juli 1839–Mai 1842)
+- Uneheliches Kind: genannte Mutter ins Feld Eltern, „unehelich“ in die Bemerkung.
+- Nennt die Spalte bei einem Kind keine Eltern (ab Bild 86 oft): Eltern leer, „Eltern nicht genannt“.
+- Verbesserte Todestage: gültige Fassung ins Feld, die alte in die Bemerkung.
+- „Leichhauer“ (L, nicht T) ist durch 087-07 gestützt. Die älteren Lesungen mit `?` bleiben, bis sie am Bild verglichen sind.
+- 087-02 nennt die Frau Michelt „geb. Schäfers“, 046-02 „Wilms“: Widerspruch im Buch, nicht angleichen.
+
+### Festlegungen aus den Bildern 91–99 (Mai 1842–Mai 1845)
+- Zusätze beim Begräbnis („mit ärztlicher Erlaubniß“, „mit … polizeilicher Bewilligung“) wörtlich in die Bemerkung.
+- Verwandtschaft überschrieben oder abgebrochen (095-05 Vater/Vetter, 093-03): Eltern leer, Wortlaut in die Bemerkung.
+- Weichen Kind und Mutter im Familiennamen ab (097-05 Beckmann/Beckhoff): beides wörtlich lassen und vermerken.
+- „Tochter der Wittwe …“ in der Namensspalte: Mutter ins Feld Eltern. Fehlendes Alter: Feld leer, Vermerk.
+
+### Festlegungen aus den Bildern 100–108 (Mai 1845–November 1848)
+- Zwillinge unter einem Eintrag („17. et 18.“): zwei Datensätze mit gleichem Ausschnitt, gegenseitiger Verweis in der Bemerkung.
+- Gestrichener Eintrag, der an anderer Stelle gültig steht: nur unter Sonstiges. Angaben, die nur dort stehen (103-09 Eltern), in die Bemerkung des gültigen Eintrags, nicht ins Feld.
+- Abweichender Begräbnisort („in loco non benedicto“, 108-04): Wortlaut in die Bemerkung. „arm“ in der Spalte Stand ebenso.
+- Die Mutter in 098-08 („Hösster?“) heißt in 100-09 „Hörster“. „Markmann?“ (080-04) ist durch 102-02 gestützt. Lautermann/Lantermann (064-04, 072-03, 100-04, 103-02) ist noch am Bild zu vergleichen.
+
+### Festlegungen aus den Bildern 109–117 (Dezember 1848–Mai 1852)
+- Todestag nicht sicher lesbar: nur Jahr und Monat, wenn mehrere Tage möglich sind. Ist eine Lesung deutlich wahrscheinlicher, volles Datum und Eintrag in Unsicher.
+- Totgeburt ohne Begräbnistag: Datum_Begraebnis leer, „Begr. Spalte leer“. „Bei der Geburt“ als Krankheit bei leerem Alter ist noch keine Totgeburt.
+- Ältere Lesungen, am Bild zu vergleichen: 108-02 „Tappe?“ wohl „Lappe“ (110-02, 113-04), 108-05 „Östing?“ wohl „Önting“ (111-06), 106-06 „Harding?“ wohl „Haddick“ (116-02). „Teigeler?“ (085-08) ist durch 113-01 gestützt.
+- Lantermann steht auf den Bildern 112, 116 und 117 deutlich mit n.
+- Speckbraucks Witwe heißt in 110-11 „Hannacker?“, in 117-03 „Phlipps“: Widerspruch, nicht angleichen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
