@@ -162,24 +162,26 @@ Oer;KB003_1;Taufen;1726 - 1781;;erfasst;Mischbuch;https://data.matricula-online.
 Oer;KB003_2;Heiraten;1737 - 1781;;erfasst;Mischbuch, ab Bild 2 Entlassscheine (Dimissoriale) 1775–1781, auch Bild 3;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/KB003_2/
 Oer;KB003_3;Sterbefälle;1736 - 1746 1749 - 1781;;erfasst;Mischbuch, überschneidet sich 1779–1781 mit KB009, gemeinsame Sterbefälle zählen in der Statistik einmal;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/KB003_3/
 Oer;KB009;Sterbefälle;1779 - 1812 1815 - 1854;;erfasst;;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/KB009/
-Oer;ZR001;Taufen;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR001/
-Oer;ZR002;Taufen;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR002/
-Oer;ZR003;Taufen;1810;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR003/
-Oer;ZR004;Taufen;1810;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR004/
-Oer;ZR005;Taufen;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR005/
-Oer;ZR006;Taufen;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR006/
-Oer;ZR007;Heiraten;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR007/
-Oer;ZR008;Heiraten;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR008/
-Oer;ZR009;Heiraten;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR009/
-Oer;ZR010;Heiraten;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR010/
-Oer;ZR011;Heiraten;1810;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR011/
-Oer;ZR012;Heiraten;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR012/
-Oer;ZR013;Heiraten;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR013/
-Oer;ZR014;Heiraten;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR014/
-Oer;ZR015;Heiraten;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR015/
-Oer;ZR016;Sterbefälle;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR016/
-Oer;ZR017;Sterbefälle;1809;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR017/
-Oer;ZR018;Sterbefälle;1810;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR018/
-Oer;ZR019;Sterbefälle;1810;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR019/
-Oer;ZR020;Sterbefälle;1811;;offen;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR020/
-Oer;LAV_P7_00873;Taufen, Heiraten, Sterbefälle;1815 - 1874;;offen;Kirchenbuchduplikat, Landesarchiv NRW OWL, P 7 Nr. 873 (CC BY-SA 4.0);https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP7%2F~008%2F00873%2Fmets.xml
+Oer;ZR001;Taufen;1809;;erfasst;Zivilstandsregister, Urkunde Nr. 4 fehlt in den Aufnahmen;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR001/
+Oer;ZR002;Taufen;1809;;offen;Zivilstandsregister, zweite Ausfertigung von ZR001;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR002/
+Oer;ZR003;Taufen;1810;;erfasst;Zivilstandsregister, Blatt 18 Rückseite und 19 Vorderseite fehlen in den Aufnahmen;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR003/
+Oer;ZR004;Taufen;1810;;offen;Zivilstandsregister, zweite Ausfertigung von ZR003;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR004/
+Oer;ZR005;Taufen;1811;;erfasst;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR005/
+Oer;ZR006;Taufen;1811;;offen;Zivilstandsregister, zweite Ausfertigung von ZR005;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR006/
+Oer;ZR007;Heiraten;1809;;erfasst;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR007/
+Oer;ZR008;Heiraten;1809;;offen;Zivilstandsregister, zweite Ausfertigung von ZR007;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR008/
+Oer;ZR009;Heiraten;1809;;offen;Zivilstandsregister, Aufgebote;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR009/
+Oer;ZR010;Heiraten;1809;;offen;Zivilstandsregister, Aufgebote;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR010/
+Oer;ZR011;Heiraten;1810;;erfasst;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR011/
+Oer;ZR012;Heiraten;1811;;offen;Zivilstandsregister, zweite Ausfertigung von ZR013;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR012/
+Oer;ZR013;Heiraten;1811;;erfasst;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR013/
+Oer;ZR014;Heiraten;1811;;offen;Zivilstandsregister, Aufgebote;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR014/
+Oer;ZR015;Heiraten;1811;;offen;Zivilstandsregister, Aufgebote;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR015/
+Oer;ZR016;Sterbefälle;1809;;erfasst;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR016/
+Oer;ZR017;Sterbefälle;1809;;offen;Zivilstandsregister, zweite Ausfertigung von ZR016;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR017/
+Oer;ZR018;Sterbefälle;1810;;erfasst;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR018/
+Oer;ZR019;Sterbefälle;1810;;offen;Zivilstandsregister, zweite Ausfertigung von ZR018;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR019/
+Oer;ZR020;Sterbefälle;1811;;erfasst;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR020/
+Oer;LA873_1;Taufen;1815 - 1828 1830 - 1874;;offen;Kirchenbuchduplikat, Landesarchiv NRW OWL, P 7 Nr. 873 (CC BY-SA 4.0), der Jahrgang 1829 fehlt;https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP7%2F~008%2F00873%2Fmets.xml
+Oer;LA873_2;Heiraten;1815 - 1828 1830 - 1849 1851 - 1874;;offen;Kirchenbuchduplikat, Landesarchiv NRW OWL, P 7 Nr. 873 (CC BY-SA 4.0), die Jahrgänge 1829 und 1850 fehlen;https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP7%2F~008%2F00873%2Fmets.xml
+Oer;LA873_3;Sterbefälle;1815 - 1874;;offen;Kirchenbuchduplikat, Landesarchiv NRW OWL, P 7 Nr. 873 (CC BY-SA 4.0), bis Januar 1854 aus KB009 erfasst;https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP7%2F~008%2F00873%2Fmets.xml
