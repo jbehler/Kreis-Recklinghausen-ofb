@@ -331,3 +331,34 @@ ZR005;15;22a;Indexzeile;17ten Juny;"„Christina Schulte“, „Wilhelm Schulte 
 ZR005;15;22a;Indexzeile;22ten Dezemb.;"„Peter Hermann Tiges“, „Hermann Tigges und Anna Catharina Kalfhaus“, „22ten Dezemb.“, folio „12“, unter „T“; Urkunde OER_ZR005-013-01; Abweichung: Urkunde Tigges (Ausschnitt=0.00 0.608 1.00 0.662)"
 ZR005;15;22a;Indexzeile;6ten July;"„Peter Uhlenbrock“, „Theodor Uhlenbrock und Elisabeth Otto“, „6ten July“, folio „7“, unter „U“; Urkunde OER_ZR005-008-01; Abweichung: Urkunde Uhlenbruck (Ausschnitt=0.00 0.672 1.00 0.73)"
 ZR005;15;22a;Index Schluss;;"Kein Schlussvermerk, Rest der Seite leer; gezählt 13 Zeilen auf Bild 14 und 9 auf Bild 15, zusammen 22, alle 22 Urkunden vorhanden (Ausschnitt=0.00 0.73 1.00 0.99)"
+ZR006;1;;Titel;;Archivzettel auf dem Einbanddeckel: „St. Peter u. Paul Oer-Erkenschwick Ziv.-Reg. Nr. 6, Taufen 1811, 26. Okt. 1992, Bistumsarchiv Münster“ (Ausschnitt=0.00 0.22 0.52 0.56)
+ZR006;1;1;Eröffnungsvermerk;;"„Erstes blatt. gegenwärtiges Register enthaltend Vier und zwantzig blätter für die einschreibung der geburts Akte der gemeinde Oer fürs jahr tausend achthundert eilf bestimmt, ist Von uns Præsidenten des Hertzogl. Ahrenbergschen Bezirksgerichts dahier zu Recklinghausen gemäß Art 41 des Cod. Nap. numerirt, und unter dem Nummer eines jeden blatts mit K paraphirt worden. Kinderman“; ohne Datum; Zweitschrift zu ZR005 (Unsicher=Bemerkung, Ausschnitt=0.48 0.04 1.00 0.34)"
+ZR006;2;1a;Leere Seite;;leer (Ausschnitt=0.00 0.00 0.52 1.00)
+ZR006;11;10a;Fortsetzung;;Schluss und Unterschriften der Geburtsurkunde OER_ZR006-010-02 (Ausschnitt=0.00 0.12 0.52 0.33)
+ZR006;12;11a;Fortsetzung;;Schluss und Unterschriften der Geburtsurkunde OER_ZR006-011-02 (Ausschnitt=0.00 0.10 0.52 0.52)
+ZR006;13;12a;Fortsetzung;;Angaben zum Kind, Schluss und Unterschriften der Geburtsurkunde OER_ZR006-012-02 (Ausschnitt=0.00 0.11 0.52 0.66)
+ZR006;13;13;Schlussvermerk;;"„Hiemit endiget sich das Register der Geburts Ackte des Pfarr Bezircks Oer für das Jahr tausent acht hundert eilf. Joseph Wulff Maire“; auf demselben Blatt oben der Schluss von OER_ZR006-013-01 (Ausschnitt=0.48 0.68 1.00 0.87)"
+ZR006;14;23;Index;;"Überschrift: „Index zum Geburts Register“, Spalten „Namen des Gebornen / Namen seiner Eltern / Tag der Aufnahme der Urkunde / folio des Registers“; Blatt 14 bis 22 sind nicht aufgenommen, linke obere Ecke abgerissen (Ausschnitt=0.00 0.00 1.00 0.16)"
+ZR006;14;23;Index;10ten July;"„Werner Aldenbrinck; Franz Aldenbrinck und Gertrud Möller; 10ten July; Folio 8“ = OER_ZR006-008-02 (Ausschnitt=0.00 0.195 1.00 0.254)"
+ZR006;14;23;Index;20ten July;"„Johanna Catharina Ader; Franz Ader und Josepha Reuter; 20ten July; Folio 9“ = OER_ZR006-010-01 (Ausschnitt=0.00 0.254 1.00 0.313)"
+ZR006;14;23;Index;4ten Merz;"„Joan Theodor Bomas; Wilhelm Bomas und Angela Beckmann; 4ten Merz; Folio 4“ = OER_ZR006-005-01 (Ausschnitt=0.00 0.313 1.00 0.372)"
+ZR006;14;23;Index;28ten April;"„Maria Elisabeth Berthold; Johan Henderich Bertold und Gertrud Boente; 28ten April; Folio 6“ = OER_ZR006-006-02 (Ausschnitt=0.00 0.372 1.00 0.431)"
+ZR006;14;23;Index;14ten July;"„Maria Christina Burstedde; Johan Henderich Burstedde und Elisabeth Beckmann; 14ten July; Folio 9“ = OER_ZR006-009-02 (Ausschnitt=0.00 0.431 1.00 0.49)"
+ZR006;14;23;Index;31ten Aug.;"„Elisabeth Bönte; Henrich Bönte und Elisabeth Hummeltberg; 31ten Aug.; Folio 10“ = OER_ZR006-010-02 (Ausschnitt=0.00 0.49 1.00 0.549)"
+ZR006;14;23;Index;30ten Octobr.;"„N: N: Bönte; Henrich Bönte und Elisabeth Schulte; 30ten Octobr.; Folio 11“ = OER_ZR006-012-01 (Ausschnitt=0.00 0.549 1.00 0.608)"
+ZR006;14;23;Index;22ten April;"„Catharina Magdalena Coerdts; Christoph Coerdts und Maria Catharina Jaspert; 22ten April; Folio 5“ = OER_ZR006-006-01 (Ausschnitt=0.00 0.608 1.00 0.667)"
+ZR006;14;23;Index;3ten Merz;"„Joan Caspar Dalhaus; Henrich Dalhaus und Anna Catharina Reiner; 3ten Merz; Folio 4“ = OER_ZR006-004-02 (Ausschnitt=0.00 0.667 1.00 0.726)"
+ZR006;14;23;Index;4ten Novemb.;"„Johan Henrich Feyertag; Theodor Feyertag und Maria Catharina Feyertag; 4ten Novemb.; Folio 12“ = OER_ZR006-012-02 (Ausschnitt=0.00 0.726 1.00 0.785)"
+ZR006;14;23;Index;16ten Jänner;"„Joan Wilhelm Hüsküs; Wilhelm Hüsküs und Maria Josepha Trockel; 16ten Jänner; Folio 3“ = OER_ZR006-003-02 (Ausschnitt=0.00 0.785 1.00 0.844)"
+ZR006;14;23;Index;1ten Jänner;"„Franz Knierim; Johan Henrich Knierim und Angela Lange; 1ten Jänner; Folio 2“ = OER_ZR006-002-01 (Ausschnitt=0.00 0.844 1.00 0.903)"
+ZR006;14;23;Index;4ten do;"„Anna Maria Elisabeth Koop; Joseph Koop und Adolphina Schulte; 4ten do; Folio 2“ = OER_ZR006-003-01 (Ausschnitt=0.00 0.903 1.00 0.962)"
+ZR006;15;23a;Index;;Spalten „Namen des Gebornen / Namen seiner Eltern / Tag der Aufnahme des Acts / Folio des Registers“ (Ausschnitt=0.00 0.06 1.00 0.15)
+ZR006;15;23a;Index;16ten April;"„Herman Kalfhaus; Melchior Kalfhaus und Anna Maria Lohoff; 16ten April; Folio 5“ = OER_ZR006-005-02 (Ausschnitt=0.00 0.155 1.00 0.226)"
+ZR006;15;23a;Index;12. July;"„Henrich Werner Lammert; Melchior Lammert und Gertrud Spickerbaum; 12. July; Folio 8“ = OER_ZR006-009-01 (Ausschnitt=0.00 0.226 1.00 0.297)"
+ZR006;15;23a;Index;2ten October;"„Henrich Lemloe; Joan Melchior Lemloe und Gertrud Hüver?; 2ten October; Folio 11“ = OER_ZR006-011-02 (Unsicher=Bemerkung, Ausschnitt=0.00 0.297 1.00 0.368)"
+ZR006;15;23a;Index;2ten May;"„Johan Theodor Mertmann; Joseph Mertmann geborn Coerdts und Anna M: Mertmann; 2ten May; Folio 6“ = OER_ZR006-007-01 (Ausschnitt=0.00 0.368 1.00 0.439)"
+ZR006;15;23a;Index;7ten Septemb.;"„Henderich Otto; Henderich Otto und Anna Maria Pöter; 7ten Septemb.; Folio 10“ = OER_ZR006-011-01 (Ausschnitt=0.00 0.439 1.00 0.51)"
+ZR006;15;23a;Index;2ten Merz;"„Bernard Joseph Schwacke; Bernard Joseph Schwacke und Agnes Toegemann; 2ten Merz; Folio 3“ = OER_ZR006-004-01 (Ausschnitt=0.00 0.51 1.00 0.581)"
+ZR006;15;23a;Index;17ten Juny;"„Christina Schulte; Wilhelm Schulte und Elisabeth Natrop; 17ten Juny; Folio 7“ = OER_ZR006-007-02 (Ausschnitt=0.00 0.581 1.00 0.652)"
+ZR006;15;23a;Index;22ten Dezemb.;"„Peter Hermann Tigges; Herman Tigges und Anna Catharina Kalfhaus; 22ten Dezemb.; Folio 12“ = OER_ZR006-013-01 (Ausschnitt=0.00 0.652 1.00 0.723)"
+ZR006;15;23a;Index;6ten July;"„Peter Uhlenbrock; Theodor Uhlenbrock und Elisabeth Otto; 6ten July; Folio 7“ = OER_ZR006-008-01 (Ausschnitt=0.00 0.723 1.00 0.794)"
