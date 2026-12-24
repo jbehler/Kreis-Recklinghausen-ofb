@@ -9895,7 +9895,13 @@
 0 @I01271@ INDI
 1 NAME Lucas /Bauman/
 1 SEX M
+1 NOTE Identifizierung: Am 19.2.1694 ließ Lucas Bauman (Quelle: Baumans) in Horneburg seinen Sohn Joes Christophorus taufen (HOR_KB001_1-044-01), der bereits drei Tage später am 22.2.1694 starb (HOR_KB001_3-
+2 CONC 012-34). Gut zwölf Monate später, am 8.3.1695, ließ Lucas Bauman (Quelle: Baumans) auf derselben Doppelseite des Taufbuchs seinen Sohn Gerhardus Hermannus taufen (HOR_KB001_1-044-11). In beiden frühen
+2 CONC  Einträgen ist keine Mutter genannt, weshalb sie nicht automatisch zusammengeführt wurden. Sowohl der Vorname Lucas als auch der Familienname Bauman sind im Horneburg des 17. und frühen 18. Jahrhunder
+2 CONC ts einzigartig, der Geburtsabstand nach dem frühen Tod des ersten Kindes passt gut und bei beiden Taufen stehen hochgestellte Persönlichkeiten Pate (1694 der Herr zu Henrichenburg aus dem Hause Gysenb
+2 CONC erg und Anna Catharina Fabritius, 1695 der Geistliche Gerhardus Hermannus Ophoff und Christina Maria Overbeck). Entscheidung Jörg 12/2026.
 1 FAMS @F00524@
+1 FAMS @F00535@
 0 @I01272@ INDI
 1 NAME Joes Henricus /Fischer/
 1 SEX M
@@ -10092,10 +10098,6 @@
 3 PAGE KB001_1, Bild 44, S. 85: Anno 1695 den 8 martij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=44 (ID HOR_KB001_1-044-11)
 1 FAMC @F00535@
-0 @I01299@ INDI
-1 NAME Lucas /Bauman/
-1 SEX M
-1 FAMS @F00535@
 0 @I01300@ INDI
 1 NAME Agata /Fleitman/
 1 SEX F
@@ -94218,7 +94220,7 @@
 1 HUSB @I01297@
 1 CHIL @I01296@
 0 @F00535@ FAM
-1 HUSB @I01299@
+1 HUSB @I01271@
 1 CHIL @I01298@
 0 @F00536@ FAM
 1 HUSB @I01301@
