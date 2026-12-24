@@ -1,6 +1,6 @@
 # Website zu den Ortsfamilienbüchern
 
-Öffentliche Übersicht über alle OFBs (Horneburg, Datteln, Waltrop, Ahsen): Ereignisse je Jahr und Monat, Familiennamen, Wortwolke, Familiennetz, Kindersterblichkeit, Vornamen, Quellen und Bearbeitungsstand.
+Öffentliche Übersicht über alle OFBs (Horneburg, Datteln, Waltrop, Ahsen, Oer): Ereignisse je Jahr und Monat, Familiennamen, Wortwolke, Familiennetz, Kindersterblichkeit, Vornamen, Quellen und Bearbeitungsstand.
 Sie ersetzt das frühere Claude-Artefakt „Ortsfamilienbuch Horneburg – Übersicht“, damit alle Agenten (Claude, ChatGPT, Gemini) sie über das Repository pflegen können.
 
 ## So entsteht die Seite
@@ -11,7 +11,7 @@ website/
     js/dash.js          lädt die Datensätze (Liste QUELLEN) und ruft die Zeichenfunktionen auf
     css/basis.css       Farben, Schriften, Hell/Dunkel
     lib/                d3 v7.9.2 (ISC-Lizenz)
-  bauen.py            erzeugt daraus website/_site/ mit daten/*.csv, familiennetz.json und bilder/wolke_*.png
+  bauen.py            erzeugt daraus website/_site/ mit daten/*.csv, familiennetz.json, familiennetz_ahsen.json und bilder/wolke_*.png
   quellen_stamm.csv   Bücherliste je Ort (Art, Zeitraum, Stand, Bemerkung, Link) – von Hand gepflegt
   namensgruppen.csv   Familiennamen, die zusätzlich zusammengefasst werden (z. B. Berse/Besse/Berz)
   vornamen_formen.csv lateinische/abgekürzte Vornamen -> eine Form (Henricus -> Heinrich)
@@ -19,6 +19,12 @@ website/
   berufe_gruppen.csv         Beruf im Wortlaut der Quelle -> Beruf und Berufsfeld, mit Hinweis (z. B. Kellner vor 1800 = Amt); Vorschlag, von Jörg noch zu prüfen. Ausgelesen von horneburg/berufe.py
 ```
 `website/_site/` wird **nicht** eingecheckt. Bei jedem Push auf `main` baut GitHub Actions (`.github/workflows/website.yml`) die Seite neu und veröffentlicht sie mit GitHub Pages.
+
+**Ereignisse im Zeitverlauf** – Die Zahlen über dem Diagramm schalten die Linien (Wunsch Jörg 12/2026): Sind alle sichtbar,
+zeigt ein Klick nur diese Ereignisart, die anderen Zahlen werden grau. Ein Klick auf eine graue Zahl blendet ihre Linie wieder ein,
+ein Klick auf eine farbige blendet sie aus. Nach der letzten erscheinen wieder alle. Der Maßstab der senkrechten Achse bleibt dabei fest (Jörg 12/2026).
+Die Zahlen sind als Schalter gerahmt: eingeschaltet Rand in Linienfarbe und gefüllter Punkt, ausgeschaltet grauer Rand und hohler Punkt.
+Hat ein Ort nur eine Ereignisart, entfällt der Rahmen.
 
 **Quellen im Zeitverlauf** (Übersicht, unter „Ereignisse im Zeitverlauf“) – `ds_quellen_zeit()` in `bauen.py` schreibt
 `daten/quellen_zeit.csv`: nur erfasste Bücher und Bücher in Arbeit (Wunsch Jörg 12/2026), gegliedert nach
@@ -38,16 +44,30 @@ Personen, Familien und GEDCOM aus demselben OFB-Lauf stammen. Zeitungsbelege wer
 Mehrere Funde auf derselben Zeitungsseite erscheinen bei jeder Person als ein Link.
 Die Website übernimmt Titel, Datum und Seite aus dem Deutschen Zeitungsportal.
 
+**Oer** – `bauen.py` liest `oer/taufen_oer.csv`, `oer/heiraten_oer.csv` und `oer/sterbefaelle_oer.csv`. Die Sterbefälle
+1779–1781 stehen in KB003_3 und KB009. `oer/sterbefaelle_oer_dubletten.csv` (erzeugt `oer/sterbefaelle2csv.py` aus den
+Vermerken „auch OER_KB003_3-…“) sorgt dafür, dass sie nur einmal zählen, Haupteintrag ist KB009. Ein Familiennetz gibt es
+erst, wenn die Einträge verknüpft sind (`ofbNetze` in `index.html`).
+
+**Familiennetz Ahsen** – `familiennetz_ahsen()` in `bauen.py` bildet Personen und Familien aus
+`ahsen/ofb_familien.csv` und nutzt für die Lage `netz_berechnen()` aus `horneburg/netzwerk.py`. Enthalten sind alle
+Heiraten mit den zugeordneten Kindern. Taufen ohne zugeordnete Heirat der Eltern und Sterbefälle fehlen noch.
+Personen-ID ist die feste PID `AHS00001` … aus `ahsen/pid_register.csv`, Familien-ID ist die Heirat. Suche und ältere
+Links verstehen auch die Taufe (`AHS_KB009-031-03`) und die Heirat mit Rolle (`AHS_KB013-032-05:B` Bräutigam, `:F`
+Braut), die Zuordnung steht in `daten/ahsen_eintraege.json`.
+Welche Orte ein Netz haben, steht in `window.ofbNetze` in `index.html`. Beim Ortswechsel wird das Netz neu aufgebaut.
+
 **Personenseite** – Die Personenkarten in Familiennetz, Stammbäumen und Beziehungsdiagrammen
 verlinken auf `person.html?id=…`. Die Seite nutzt dieselben Personenpakete wie die Quellenkarte.
 Sie zeigt belegte Lebensdaten, eine Zeitleiste mit Originalverweisen, verknüpfte Familienmitglieder
 und Quellen einschließlich der Zuordnungsbegründungen. Familienlinks führen zu weiteren Personenseiten.
 Bei widersprüchlichen Sterbedaten bleiben die einzelnen Einträge im Zeitstrahl sichtbar.
 
-**WikiTree-Links** – Unter „Namen“ stehen die verknüpften Profile des OFB Horneburg.
+**WikiTree-Links** – Unter „Namen“ stehen die verknüpften Profile des OFB Horneburg und des Familiennetzes Ahsen.
 Die Liste gruppiert nach dem OFB-Familiennamen oder sortiert nach Nachname und Vorname
 bzw. nach WikiTree-ID. Bei gleicher WikiTree-ID zeigt die ID-Ansicht alle zugeordneten
 OFB-Namen neben einem gemeinsamen Link. Die Daten erzeugt `ds_wikitree()` aus der OFB-Personenliste.
+Für Ahsen stehen die IDs in `ahsen/wikitree_ids_manuell.csv` (Erwähnung wie in Horneburg: `T:<Taufe>:K`, `H:<Heirat>:B`/`:F`) und erscheinen in dieser Liste, im Familiennetz und auf der Personenkarte.
 
 **Wortwolke** – Die Positionen in `wortpositionen.json` folgen der Zeichenreihenfolge
 der PNG-Dateien. Diese Reihenfolge für die Klickflächen beibehalten, damit Namen in
@@ -56,6 +76,8 @@ Sie funktioniert auch ohne das Paket wordcloud.
 Bei einer Auswahl bleibt die Wolke über der Quellenliste sichtbar. Nur der gewählte
 Name bleibt farbig, auch wenn weitere Namen in seinen Buchstabenlücken stehen.
 Die Liste lädt nur die Datei des ausgewählten Namens unter `daten/nennungen/`.
+Der Dateiname enthält einen Hash des Inhalts, damit sich bei geänderter Rangfolge
+keine Zuordnungen verschieben. Vor der Anzeige prüft die Seite Ort und Familiennamen.
 Sie verwendet dieselben Rollen und Schreibvarianten wie die Familiennamenauswertung.
 In Horneburg ordnen Quellen-ID und Rolle die Nennungen den Personen zu. Weitere
 Namensträger aus dem OFB stehen separat darunter. Das Familiennetz markiert die
@@ -79,8 +101,7 @@ Person ins erste freie Feld. Bereits ausgewählte Personen werden nur fokussiert
 Sind alle drei Felder belegt, bleiben sie unverändert. „Verbindung zeigen“ startet die Suche.
 Das × im jeweiligen Suchfeld entfernt nur diese Person aus der Verbindung.
 Die übrigen Felder und die Merkliste bleiben erhalten.
-In Horneburg zählt die PID, in Ahsen die verknüpfte eigene Taufe oder die Rolle in
-einer bestimmten Ehe aus `ofb_familien.csv`. Die Zeitspanne bezeichnet die Jahre
+In Horneburg und Ahsen zählt die feste PID. Die Zeitspanne bezeichnet die Jahre
 der Nennungen. Einträge ohne Zuordnung stehen separat. „Chronologisch“ zeigt dieselben
 Nennungen in zeitlicher Folge und ist ohne Zuordnungen die einzige Ansicht.
 
@@ -93,6 +114,12 @@ Ein Finger scrollt die Seite auch über der vergrößerten Wolke. Zwei Finger ve
 den Ausschnitt. Im Vollbild genügen ein Finger zum Verschieben und das Mausrad zum Zoomen.
 Bei fokussierter Wolke verschieben Umschalt- und Pfeiltasten den Ausschnitt.
 „Einpassen“ oder die Taste 0 zeigt wieder das ganze Bild.
+
+**Teilgruppen im Familiennetz** – Eine farbige Linie verbindet eine Person mit einer
+Familie in einer anderen Teilgruppe. Jedes Ende trägt die Farbe seiner Teilgruppe.
+In der Gruppenübersicht hebt die Maus die direkten Nachbarn hervor. Nach Auswahl
+einer Teilgruppe sind dieselben Nachbarn unter dem Netz verlinkt. Grundlage sind
+die Kanten im Netz. Mehrere Kanten zur selben Gruppe ergeben nur einen Link.
 
 **Navigation im Familiennetz** – „Zurück“ neben dem Vollbildschalter und „Zurück“ am
 Navigationspfad verwenden denselben Verlauf. Ohne vorherigen Schritt im Netz geht
@@ -119,9 +146,29 @@ Suchart auf jedes Paar einzeln angewendet. Das Netz hebt die gefundenen Wege gem
 hervor. Blau verbindet Person 1 und 2, Grün 1 und 3, Violett 2 und 3.
 Auf gemeinsamen Strecken laufen die Farben nebeneinander. Jedes verbundene Paar hat ein eigenes Beziehungsdiagramm mit PNG-Export.
 
+**Ortsstammbäume** – Bei jedem vollständigen Bau erzeugt `ortsstammbaum.py`
+je Ort A0-Tafeln für die 15 größten Gruppen und Teilgruppen zusammen.
+Maßgeblich ist die Personenzahl im Familiennetz ohne Auswärtige. Bei gleicher
+Größe kommt zuerst Gruppe 1, danach entscheiden Titel und Kennung.
+Das Netz enthält weiter alle Gruppen. Nur für die im Feld `ortsstammbaeume`
+aufgeführten Kennungen erscheint ein PDF-Link. Die Links unter dem
+Netz und in der Rubrik „Ortsstammbäume“ öffnen dieselbe Datei unter
+`ortsstammbaeume/<ort>/g<Nr>.pdf` oder `t<Nr>.pdf`. Die Nummern gelten nur
+innerhalb eines Datenstands. Das Verzeichnis `daten/ortsstammbaeume.json`
+enthält die Familiennamen der ausgewählten Stammbäume für die Suche.
+Auswärtige werden getrennt ausgewiesen. Für Teilgruppen
+werden nur Kanten mit beiden Endpunkten in der Teilgruppe übernommen.
+
+Partner stehen in derselben Spalte, Kinder weiter rechts. Bei unterschiedlich
+langen Abstammungswegen überspringen Linien Generationen. Die Kennungen auf
+der Tafel verbinden Eltern mit Kindern und sind wie die Registerfelder
+anklickbar. Ein Widerspruch in der Generationenfolge stoppt den Bau.
+Mit `--ohne-netz` entfallen auch die PDFs. Lokaler Test mit
+`python -m unittest discover -s website -p "test_ortsstammbaum.py"`.
+
 ## Lokal ansehen
 ```
-pip install numpy wordcloud        # einmalig; ohne wordcloud fehlen nur die Wortwolken
+pip install numpy wordcloud "scipy>=1.9" "reportlab>=4.4,<5"   # einmalig
 python3 website/bauen.py
 cd website/_site && python3 -m http.server 8000   # dann http://localhost:8000
 ```

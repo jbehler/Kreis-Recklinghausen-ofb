@@ -1,0 +1,5 @@
+033|31a|Aufnahmevermerk||Streifen „BLANK PAGES“ der Verfilmung am linken Bildrand. Zwischen Seite 30 (Bild 32) und Seite 31a sind also leere Seiten nicht aufgenommen, nach der Zählung 30a und 31 (Ausschnitt=0.00 0.33 0.07 0.70)
+033|31a|Überschrift|1815|„pro 1815.“, darunter der Spaltenkopf „Dies mortis / Dies sepulturae / Nomina Mortuorum: Conjugatorum, Caelibum / Aetas: anni, menses, Dies“. Seitenzahl 31a links oben in alter Hand. Neue Hand, der Schreiber nennt sich nicht (Datum_ISO=1815, Ausschnitt=0.055 0.085 0.50 0.182)
+033|31a|Vermerk|Juni et Juli|„Juni et Juli cessat“ (im Juni und Juli kein Sterbefall). Der August wird nicht erwähnt (Datum_ISO=1815, Ausschnitt=0.055 0.718 0.50 0.798)
+033|32|Vermerk|November|„November Cessat.“ (kein Sterbefall) (Datum_ISO=1815, Ausschnitt=0.492 0.245 0.94 0.305)
+033|32|Überschrift|1816|„pro 1816.“, darunter der Spaltenkopf wie 1815: „Dies mortis / Dies sepulturae / Nomina Mortuorum: Conjugatorum, Caelibum / Aetas: anni, menses, Dies“. Beleg für den Jahreswechsel (Datum_ISO=1816, Ausschnitt=0.492 0.66 0.94 0.778)

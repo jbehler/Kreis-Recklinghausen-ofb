@@ -22,6 +22,7 @@ import re
 import sys
 from collections import defaultdict
 from datetime import date
+from difflib import SequenceMatcher
 from pathlib import Path
 
 AHS = Path(__file__).resolve().parent
@@ -31,6 +32,7 @@ sys.path.insert(0, str(WURZEL / "website"))
 
 import ofb
 from ofb import vorname_norm
+from feste_ids import feste_ids
 from bauen import Namen, namensschluessel, geburt_aus_bemerkung, alter_aus_angabe
 
 # Zusätzliche Vornamen-Normierungen (wie horneburg/ofb_link.py)
@@ -132,6 +134,12 @@ def vn_vergleich(a, b):
     return "anders"
 
 
+def nur_zusatz(a, b):
+    """'Anna Maria' gegen 'Maria Elisabeth': nur Zusatznamen gemeinsam, und keine Seite ist in der anderen enthalten."""
+    A, B = ({"Anna" if x.lower() == "a" else x for x in vn_alle(n)} for n in (a, b))
+    return vn_vergleich(a, b) == "zusatz" and not (A <= B or B <= A)
+
+
 def nn_schluessel(namen_obj, nn, ist_braut=False):
     """Extrahiert alle relevanten Familienschlüssel (inkl. Genanntnamen-Teile).
     Bei Bräuten wird 'Wittwe ...' abgeschnitten (Geburtsname zählt)."""
@@ -156,7 +164,7 @@ def nn_schluessel(namen_obj, nn, ist_braut=False):
     return ergebnis
 
 
-def parse_alter_geb_aus_heirat(bemerkung, heirat_datum, rolle):
+def parse_alter_geb_aus_heirat(bemerkung, heirat_datum, rolle, herkunft=""):
     """Extrahiert für Rolle 'B' (Bräutigam) oder 'F' (Braut) aus Bemerkung:
     (exaktes_geb_datum_oder_None, alter_jahre_oder_None, alter_genau_bool)."""
     b = bemerkung or ""
@@ -187,7 +195,22 @@ def parse_alter_geb_aus_heirat(bemerkung, heirat_datum, rolle):
             if a is not None and 12 <= a <= 90:
                 genau = bool(re.search(r"\bM\b|Mon", txt))
                 return None, a, genau
+
+    # 3. Bei Herkunft/Stand (KB007 ab 1815): '24 annis natus', 'alt 34 Jahre', '22 annorum', 'nata 15.08.1792'
+    if m := re.search(r"\bnat(?:us|a)\b.*?\b(\d{2})\.(\d{2})\.(\d{4})", herkunft or ""):
+        g = parse_iso(f"{m.group(3)}-{m.group(2)}-{m.group(1)}")
+        if g:
+            return g, (heirat_datum - g).days / 365.25 if heirat_datum else None, True
+    if m := re.search(r"\b(\d{2})\s+(?:(?:circiter\s+)?ann(?:is|os|orum)|Jahre)\b", herkunft or ""):
+        return None, float(m.group(1)), False
     return None, None, False
+
+
+def nn_aehnlich(nn, woerter):
+    """Ähnliche Schreibung eines Familiennamens (Pille/Pill, Störker/Stöcker) unter den Wörtern einer Elternangabe."""
+    eigene = [w.lower() for w in re.findall(r"[^\W\d_]{4,}", nn or "") if w.lower() not in ofb.VORNAMEN]
+    andere = [w.lower() for w in woerter if len(w) >= 4 and w.lower() not in ofb.VORNAMEN]
+    return any(SequenceMatcher(None, a, b).ratio() >= 0.7 for a in eigene for b in andere)
 
 
 def eltern_in_text_pruefen(namen_obj, elterntext, v_vn, v_nn, m_vn, m_nn):
@@ -197,12 +220,12 @@ def eltern_in_text_pruefen(namen_obj, elterntext, v_vn, v_nn, m_vn, m_nn):
     if not txt or "unbekannt" in txt.lower():
         return False, False, False, ""
 
-    # Aufspalten in Vater-Teil und Mutter-Teil bei ' und ' oder ' u. '
-    teile = re.split(r"\s+(?:und|u\.)\s+", txt, maxsplit=1, flags=re.I)
+    # Aufspalten in Vater-Teil und Mutter-Teil bei ' und ', ' u. ' oder lateinisch ' et '
+    teile = re.split(r"\s+(?:und|u\.|et)\s+", txt, maxsplit=1, flags=re.I)
     v_txt = teile[0]
     m_txt = teile[1] if len(teile) > 1 else ""
 
-    # Wenn kein 'und'/'u.' aber Komma zwischen zwei Personen (z. B. 'Hermann Stücke, Bernardina Stork')
+    # Wenn kein 'und'/'u.'/'et' aber Komma zwischen zwei Personen (z. B. 'Hermann Stücke, Bernardina Stork')
     if not m_txt and "," in txt:
         komma_teile = [x.strip() for x in txt.split(",")]
         if len(komma_teile) == 2 and len(komma_teile[1].split()) >= 2:
@@ -228,6 +251,7 @@ def eltern_in_text_pruefen(namen_obj, elterntext, v_vn, v_nn, m_vn, m_nn):
     # Mutter prüfen (Vorname und/oder Nachname)
     m_ok = False
     m_widerspruch = False
+    m_aehnlich = False
     if m_txt:
         m_nn_keys = nn_schluessel(namen_obj, m_nn)
         # Alle Wörter im Mutter-Text als mögliche Nachnamen-Schlüssel prüfen
@@ -244,13 +268,17 @@ def eltern_in_text_pruefen(namen_obj, elterntext, v_vn, v_nn, m_vn, m_nn):
         elif m_vn_match and not m_nn_keys:
             m_ok = True
         elif m_nn_keys and m_woerter:
-            m_widerspruch = True
+            # 'Speckbroich' gegen 'Speckbruch': kein Widerspruch, aber auch nicht sicher -> höchstens Vorschlag
+            m_aehnlich = nn_aehnlich(m_nn, m_woerter)
+            m_widerspruch = not m_aehnlich
 
     detail = []
     if v_ok:
         detail.append("Vater passt")
     if m_ok:
         detail.append("Mutter passt")
+    if m_aehnlich:
+        detail.append(f"Mutter ähnlich geschrieben ({m_nn})")
     return v_ok, m_ok, (v_widerspruch or m_widerspruch), ", ".join(detail)
 
 
@@ -270,6 +298,46 @@ def lade_manuell():
             if ziel == "*":
                 nein.add((typ, q, "*"))
     return ja, nein
+
+
+def personen_ids(familien):
+    """Feste PID AHS00001 … für jede Person im Familiennetz, Register ahsen/pid_register.csv.
+
+    Erwähnungen wie in Horneburg: T:<Taufe>:K (Täufling), H:<Heirat>:B/F (Brautleute). Alle Heiraten derselben
+    Taufe gehören zu einer Person. Neue Personen erhalten die nächste freie Nummer nach Datum."""
+    erwaehnungen, datum = defaultdict(list), {}
+    for f in familien:
+        for partner, rolle in (("Mann", "B"), ("Frau", "F")):
+            heirat = f"H:{f['Heirat_ID']}:{rolle}"
+            taufe = f[partner + "_Taufe_ID"]
+            person = f"T:{taufe}:K" if taufe else heirat
+            erwaehnungen[person].append(heirat)
+            datum.setdefault(person, f["Heirat"] or "9999")
+        for kind in filter(None, f["Kinder_Taufe_IDs"].split(",")):
+            erwaehnungen[f"T:{kind}:K"]
+    # Auswärtige Familien (auswaertige_familien.csv): Die Taufe steht beim Brautpartner, den sie betrifft, übrige
+    # Kinder und die Eltern bekommen eine eigene ID.
+    auswaertig = lies_csv(AHS / "auswaertige_familien.csv") if (AHS / "auswaertige_familien.csv").exists() else []
+    for z in auswaertig:
+        if z["Rolle"] in ("Mann", "Frau"):
+            erwaehnungen[f"H:{z['FID']}:{'B' if z['Rolle'] == 'Mann' else 'F'}"]
+        elif not z["Person"]:
+            erwaehnungen[f"T:{z['Taufe_ID']}:K"]
+        else:
+            person = f"H:{z['Person']}"
+            if person not in erwaehnungen:   # Brautpartner hat schon eine Ahsener Taufe
+                raise SystemExit(f"auswaertige_familien.csv: {z['Person']} ist keine Person ohne Taufe im Netz")
+            erwaehnungen[person].append(f"T:{z['Taufe_ID']}:K")
+    taufdatum = {t["ID"]: t["Datum_ISO"] or "9999" for t in lies_csv(AHS / "taufen_ahsen.csv")}
+    taufdatum |= {z["Taufe_ID"]: "9999" for z in auswaertig if z["Taufe_ID"]}
+    gruppen, ordnung = [], []
+    for person, heiraten in erwaehnungen.items():
+        ist_taufe = person.startswith("T:")
+        gruppen.append(([] if person in heiraten else [person]) + heiraten)
+        ordnung.append((taufdatum[person[2:-2]] if ist_taufe else datum.get(person, "9999"), person))
+    ids = feste_ids(gruppen, ["AHS"] * len(gruppen), ordnung, {"AHS": 5}, AHS / "pid_register.csv",
+                    AHS / "pid_verlauf.csv", "Erwaehnung", "PID")
+    return len(ids)
 
 
 def main():
@@ -305,6 +373,8 @@ def main():
 
     auto_zeilen = []       # [Entscheidung, Typ, Quelle, Ziel, Grund]
     vorschlag_zeilen = []  # [Entscheidung, Typ, Quelle, Ziel, Punkte, Grund]
+    zeit_je = {}           # (Quelle, Taufe_ID) -> Punkte für Alter/Geburtsdatum
+    punkte_je = {}         # Quelle -> Punkte der automatischen Zuordnung
     auto_ht = {}           # (Heirat_ID, rolle) -> Taufe_ID
     auto_th = {}           # Taufe_ID -> Heirat_ID
 
@@ -331,7 +401,8 @@ def main():
             if not keys:
                 continue
 
-            geb_h, alt_h, alt_genau = parse_alter_geb_aus_heirat(h["Bemerkung"], hd, rolle)
+            geb_h, alt_h, alt_genau = parse_alter_geb_aus_heirat(
+                h["Bemerkung"], hd, rolle, h["Br_Herkunft_Stand" if rolle == "B" else "Braut_Herkunft_Stand"])
             kandidaten_pool = []
             gesehen = set()
             for k in keys:
@@ -414,6 +485,7 @@ def main():
                     grund_teile = [f"{t['Kind_Vorname']} ({t['Datum_ISO'] or t['_ref']})", zeit_txt]
                     if eltern_txt:
                         grund_teile.append(eltern_txt)
+                    zeit_je[quelle, t["ID"]] = zeit_punkte
                     kandidaten_pool.append((punkte, t, vn_res, v_ok, m_ok, "; ".join(grund_teile)))
 
             if not kandidaten_pool:
@@ -425,7 +497,7 @@ def main():
             # Eindeutigkeitskriterium
             eindeutig = False
             if len(kandidaten_pool) == 1:
-                if (geb_h and punkte >= 65) or (v_ok and m_ok and punkte >= 70) or (v_ok and punkte >= 65 and vn_res in ("gleich", "teil")):
+                if (geb_h and punkte >= 65) or (v_ok and m_ok and punkte >= 70) or (v_ok and punkte >= 65 and vn_res in ("gleich", "teil") and "ähnlich geschrieben" not in grund):
                     eindeutig = True
             else:
                 zweiter_punkte = kandidaten_pool[1][0]
@@ -436,10 +508,33 @@ def main():
             if eindeutig:
                 auto_ht[(h["ID"], rolle)] = t_best["ID"]
                 auto_zeilen.append(["", "Heirat->Taufe", quelle, t_best["ID"], grund])
+                punkte_je[quelle] = punkte
             else:
                 for p_k, t_k, _, _, _, g_k in kandidaten_pool[:3]:
                     if p_k >= 45:
                         vorschlag_zeilen.append(["", "Heirat->Taufe", quelle, t_k["ID"], p_k, g_k])
+
+    # Dieselbe Taufe bei zwei Heiraten passt nur, wenn die spätere als Wiederheirat gekennzeichnet ist. Sonst sind es
+    # zwei Personen: die Heirat mit dem schlechter passenden Alter wird zum Vorschlag.
+    je_taufe = defaultdict(list)
+    heirat_je_id = {h["ID"]: h for h in heiraten}
+    for z in auto_zeilen:
+        je_taufe[z[3]].append(z)
+    for tid, gruppe in je_taufe.items():
+        gruppe.sort(key=lambda z: heirat_je_id[z[2][:-2]]["Datum_ISO"])
+        for frueher, spaeter in zip(gruppe, gruppe[1:]):
+            a, b = (heirat_je_id[z[2][:-2]] for z in (frueher, spaeter))
+            stand = re.sub(r"\(.*?\)", "", b["Witwenstand"])
+            wer = r"beide|Bräutigam" if spaeter[2].endswith(":B") else r"beide|Braut\b"
+            if a["Datum_ISO"] == b["Datum_ISO"] or re.search(wer, stand):
+                continue
+            weg = min((frueher, spaeter), key=lambda z: zeit_je[z[2], tid])
+            if weg not in auto_zeilen:
+                continue
+            auto_zeilen.remove(weg)
+            del auto_ht[weg[2][:-2], weg[2][-1]]
+            vorschlag_zeilen.append(["", "Heirat->Taufe", weg[2], tid, punkte_je[weg[2]],
+                                     weg[4] + "; Taufe passt auch zu einer anderen Heirat ohne Hinweis auf Wiederheirat"])
 
     # ------------------------------------------------------------ 2. Taufe -> Heirat
     # Heiraten nach Bräutigam-Nachnamen indizieren
@@ -463,7 +558,7 @@ def main():
             fam_kinder[hid].append(t["ID"])
             continue
         tref = t["_ref"]
-        if not tref or tref.year < 1850:
+        if not tref:
             continue
         if not t["_v_keys"]:
             continue
@@ -509,7 +604,8 @@ def main():
         kand.sort(key=lambda x: (-x[0], abs(x[1]), x[3]["ID"]))
         p0, diff0, m_fehlt0, h0 = kand[0]
 
-        if len(kand) == 1 and diff0 >= 0 and not m_fehlt0 and p0 >= 75:
+        vn_unklar0 = (nur_zusatz(t["Vater_Vorname"], h0["Br_VN"]) or nur_zusatz(t["Mutter_Vorname"], h0["Braut_VN"]))
+        if len(kand) == 1 and diff0 >= 0 and not m_fehlt0 and not vn_unklar0 and p0 >= 75:
             auto_th[t["ID"]] = h0["ID"]
             fam_kinder[h0["ID"]].append(t["ID"])
             auto_zeilen.append([
@@ -523,6 +619,8 @@ def main():
                     hinw.append(f"Taufe {abs(diff_k)} T. vor Heirat")
                 if m_fehlt_k:
                     hinw.append("Mutter in Taufe ohne Nachname")
+                if nur_zusatz(t["Vater_Vorname"], h_k["Br_VN"]) or nur_zusatz(t["Mutter_Vorname"], h_k["Braut_VN"]):
+                    hinw.append(f"Vornamen weichen ab, in der Taufe {t['Vater_Vorname']} / {t['Mutter_Vorname']}")
                 if len(kand) > 1:
                     hinw.append(f"{len(kand)} mögliche Heiraten")
                 grund = f"Brautpaar {h_k['Br_VN']} {h_k['Br_NN']} ⚭ {h_k['Braut_VN']} {h_k['Braut_NN']} {h_k['Datum_ISO']}"
@@ -559,6 +657,8 @@ def main():
         fam_zeilen,
     )
 
+    n_personen = personen_ids(lies_csv(AHS / "ofb_familien.csv"))
+
     n_ht_auto = sum(1 for z in auto_zeilen if z[1] == "Heirat->Taufe")
     n_th_auto = sum(1 for z in auto_zeilen if z[1] == "Taufe->Heirat")
     n_ht_vor = sum(1 for z in vorschlag_zeilen if z[1] == "Heirat->Taufe")
@@ -568,6 +668,7 @@ def main():
     print(f"  Heirat->Taufe: {n_ht_auto} automatisch (von {len(heiraten)*2} Partnern), {n_ht_vor} Vorschläge")
     print(f"  Taufe->Heirat: {n_th_auto} automatisch, {n_th_vor} Vorschläge")
     print(f"  Familien mit Kindern: {fam_mit_kind} von {len(heiraten)} Ehen -> ofb_familien.csv")
+    print(f"  Personen mit fester ID: {n_personen} -> pid_register.csv")
 
 
 if __name__ == "__main__":

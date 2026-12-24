@@ -1,10 +1,146 @@
 ﻿Entscheidung;Typ;Quelle;Ziel;Punkte;Grund
+;Heirat->Taufe;AHS_KB006-002-03:B;AHS_KB001-041-02;50;"Joan. Henricus (1746-02-12); Alter bei Heirat 33.9 J.; Vater passt, Mutter ähnlich geschrieben (Pill)"
+;Heirat->Taufe;AHS_KB006-002-03:B;AHS_KB001-047-06;50;"Joannes Henricus (1750-04-18); Alter bei Heirat 29.8 J.; Vater passt, Mutter ähnlich geschrieben (Pill)"
+;Heirat->Taufe;AHS_KB006-002-03:F;AHS_KB001-054-03;70;"Catharina Elisabeth (1753-09-18); Alter bei Heirat 26.4 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-002-03:F;AHS_KB001-068-01;62;"Anna Maria Elisabetha (1759-12-16); Alter bei Heirat 20.1 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-002-05:B;AHS_KB001-052-05;70;"Joes Theodorus (1752-07-26); Alter bei Heirat 27.7 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-002-05:B;AHS_KB001-041-09;62;"Theodorus Wilhelmus (1746-04-18); Alter bei Heirat 34.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-004-05:B;AHS_KB001-060-03;50;"Joes Hermannus Nicolaus (1756-08-30); Alter bei Heirat 27.2 J.; Vater passt"
+;Heirat->Taufe;AHS_KB006-004-05:F;AHS_KB001-054-03;70;"Catharina Elisabeth (1753-09-18); Alter bei Heirat 30.1 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-004-05:F;AHS_KB001-068-01;62;"Anna Maria Elisabetha (1759-12-16); Alter bei Heirat 23.9 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-007-01:F;AHS_KB001-067-08;70;"Anna Maria Angela (1759-09-23); Alter bei Heirat 26.7 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-007-01:F;AHS_KB001-082-10;62;"Angela Gertrudis (1768-06-10); Alter bei Heirat 18.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-007-03:F;AHS_KB001-076-06;62;"Catharina Margaretha (1765-04-22); Alter bei Heirat 21.6 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-007-04:F;AHS_KB001-022-08;55;"Maria Cat. (1732-06-08); Alter bei Heirat 54.5 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-007-04:F;AHS_KB001-028-13;55;"Anna Catharina (1737-12-28); Alter bei Heirat 48.9 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-008-01:F;AHS_KB001-068-01;70;"Anna Maria Elisabetha (1759-12-16); Alter bei Heirat 27.4 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-008-01:F;AHS_KB001-054-03;62;"Catharina Elisabeth (1753-09-18); Alter bei Heirat 33.6 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-009-01:B;AHS_KB001-074-07;62;"Hermannus Ernestus (1764-10-20); Alter bei Heirat 23.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-009-01:F;AHS_KB001-073-07;55;"Anna Maria Elisabet (1764-01-24); Alter bei Heirat 23.8 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-009-02:B;AHS_KB001-065-05;62;"Gerhardus Henricus (1758-08-25); Alter bei Heirat 29.2 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-011-01:B;AHS_KB001-090-03;62;"Joes Christophorus Josephus Nicolaus (1772-09-18); Alter bei Heirat 17.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-012-04:B;AHS_KB001-060-07;62;"Franciscus Theodorus (1756-11-15); Alter bei Heirat 35.5 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-013-02:B;AHS_KB001-083-05;62;"Joes Bernardus Antonius (1769-01-01); Alter bei Heirat 23.9 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-014-01:B;AHS_KB001-065-02;62;"Theodorus Wilhelmus Antonius (1758-06-08); Alter bei Heirat 35.2 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-014-01:B;AHS_KB001-072-12;62;"Theodorus Wilhelmus (1763-08-21); Alter bei Heirat 30.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-014-04:B;AHS_KB001-073-01;62;"Bernardus (1763-08-24); Alter bei Heirat 30.4 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-015-01:F;AHS_KB001-079-01;50;"Anna Maria Elisabetha (1766-10-28); Alter bei Heirat 27.3 J.; Vater passt, Mutter ähnlich geschrieben (Blickman)"
+;Heirat->Taufe;AHS_KB006-015-03:F;AHS_KB001-032-09;55;"Maria Anna Gertrudis (1741-04-11); Alter bei Heirat 53.5 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-015-03:F;AHS_KB001-036-01;55;"Maria Elysabetha (1743-04-05); Alter bei Heirat 51.5 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-015-03:F;AHS_KB001-086-08;55;"Maria Wilhelmina Catharina (1770-09-15); Alter bei Heirat 24.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-015-05:F;AHS_KB001-083-01;50;"Maria Wilhelmina (1768-09-08); Alter bei Heirat 26.2 J.; Vater passt, Mutter ähnlich geschrieben (Swartzman)"
+;Heirat->Taufe;AHS_KB006-017-01:B;AHS_KB001-097-03;62;"Joes Henricus Christophorus (1775-08-28); Alter bei Heirat 21.7 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-017-03:B;AHS_KB001-098-06;62;"Christophorus Hermannus (1776-04-16); Alter bei Heirat 21.2 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-017-05:B;AHS_KB001-087-06;62;"Stephanus Wilhelmus (1771-03-04); Alter bei Heirat 26.6 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-017-07:F;AHS_KB001-088-07;55;"Anna Maria Elisabetha (1771-10-09); Alter bei Heirat 26.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-017-07:F;AHS_KB003-004-04;55;"Anna Maria Gertrudis (1780-12-24); Alter bei Heirat 16.8 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-018-01:F;AHS_KB001-095-08;50;"Anna Maria Agnes (1775-01-07); Alter bei Heirat 22.8 J.; Vater passt, Mutter ähnlich geschrieben (Speckbruch)"
+;Heirat->Taufe;AHS_KB006-018-02:B;AHS_KB001-103-02;50;"Joes Hermannus (1777-12-29); Alter bei Heirat 19.9 J.; Vater passt, Mutter ähnlich geschrieben (Mollier)"
+;Heirat->Taufe;AHS_KB006-018-04:F;AHS_KB001-082-02;55;"Anna Maria Gertrudis (1768-04-09); Alter bei Heirat 30.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-018-04:F;AHS_KB001-086-02;55;"Anna Maria Elisabetha (1770-03-16); Alter bei Heirat 28.1 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-019-03:F;AHS_KB001-068-01;55;"Anna Maria Elisabetha (1759-12-16); Alter bei Heirat 38.6 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-019-05:B;AHS_KB001-103-05;50;"Joes Theodorus (1778-03-14); Alter bei Heirat 20.9 J.; Vater passt, Mutter ähnlich geschrieben (Isbroick)"
+;Heirat->Taufe;AHS_KB006-021-01:F;AHS_KB001-091-06;62;"Joanna Christina Elisabetha (1773-02-23); Alter bei Heirat 27.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-021-03:F;AHS_KB001-070-08;70;"Anna Maria (1761-08-30); Alter bei Heirat 38.7 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-021-03:F;AHS_KB001-076-05;55;"Anna Margaretha (1765-04-18); Alter bei Heirat 35.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-021-03:F;AHS_KB001-083-03;55;"Anna Maria Gertrudis (1768-09-25); Alter bei Heirat 31.6 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-022-02:B;AHS_KB001-086-06;62;"Hermannus Henricus (1770-07-16); Alter bei Heirat 30.3 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-022-03:F;AHS_KB001-105-02;55;"Anna Maria Elisabeth (1778-09-08); Alter bei Heirat 22.3 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-022-03:F;AHS_KB003-003-07;55;"Maria Elisabetha (1780-03-21); Alter bei Heirat 20.8 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-022-04:F;AHS_KB001-093-03;70;"Catharina Elisabetha (1773-11-29); Alter bei Heirat 27.2 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-022-04:F;AHS_KB001-085-04;62;"Joanna Catharina (1769-12-01); Alter bei Heirat 31.2 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-023-02:F;AHS_KB001-085-04;70;"Joanna Catharina (1769-12-01); Alter bei Heirat 31.2 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-023-02:F;AHS_KB001-093-03;62;"Catharina Elisabetha (1773-11-29); Alter bei Heirat 27.2 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-023-04:B;AHS_KB001-096-09;62;"Franciscus Theodorus (1775-07-14); Alter bei Heirat 26.2 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-024-01:B;AHS_KB001-081-06;70;"Joes Henricus (1767-12-05); Alter bei Heirat 33.9 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-024-01:B;AHS_KB001-067-09;62;"Joannes Henricus Bernardus (1759-12-02); Alter bei Heirat 41.9 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-024-01:B;AHS_KB001-086-04;62;"Joes Henricus Bernardus (1770-05-21); Alter bei Heirat 31.5 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-025-01:B;AHS_KB001-092-07;62;"Franciscus Theodorus (1773-09-28); Alter bei Heirat 29.4 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-025-03:B;AHS_KB001-065-02;62;"Theodorus Wilhelmus Antonius (1758-06-08); Alter bei Heirat 44.9 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-025-03:B;AHS_KB001-072-12;62;"Theodorus Wilhelmus (1763-08-21); Alter bei Heirat 39.7 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-025-03:F;AHS_KB001-081-07;55;"Anna Maria Elisabetha (1767-12-21); Alter bei Heirat 35.3 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-025-03:F;AHS_KB001-084-05;55;"Maria Agnes (1769-08-11); Alter bei Heirat 33.7 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-026-01:B;AHS_KB001-101-04;62;"Joes Theodorus Henricus (1777-02-07); Alter bei Heirat 26.7 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-026-01:B;AHS_KB003-011-08;62;"Gerhardus Henricus (1786-12-29); Alter bei Heirat 16.8 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-029-01:B;AHS_KB001-102-05;62;"Joes Theodorus Wilhelmus (1777-09-13); Alter bei Heirat 28.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-029-01:F;AHS_KB003-007-14;50;"Maria Catharina (1783-10-03); Alter bei Heirat 22.0 J.; Vater passt, Mutter ähnlich geschrieben (Speckbruck)"
+;Heirat->Taufe;AHS_KB006-030-03:F;AHS_KB001-104-02;50;"Anna Maria Gertrudis (1778-05-13); Alter bei Heirat 28.6 J.; Vater passt, Mutter ähnlich geschrieben (Reer?)"
+;Heirat->Taufe;AHS_KB006-031-01:F;AHS_KB003-008-06;50;"Anna Maria Gertrudis (1784-03-09); Alter bei Heirat 23.2 J.; Vater passt, Mutter ähnlich geschrieben (Brune)"
+;Heirat->Taufe;AHS_KB006-032-03:B;AHS_KB003-007-12;62;"Franciscus Josephus (1783-08-04); Alter bei Heirat 25.6 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-032-03:F;AHS_KB001-105-02;70;"Anna Maria Elisabeth (1778-09-08); Alter bei Heirat 30.5 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-032-03:F;AHS_KB003-003-07;70;"Maria Elisabetha (1780-03-21); Alter bei Heirat 29.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-032-03:F;AHS_KB003-012-07;62;"Anna Maria Elisabetha Margaretha (1787-09-13); Alter bei Heirat 21.5 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-033-04:B;AHS_KB001-104-04;62;"Bernardus Theodorus (1778-05-26); Alter bei Heirat 31.5 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-034-01:B;AHS_KB003-003-09;50;"Joes Henricus (1780-04-01); Alter bei Heirat 29.7 J.; Vater passt, Mutter ähnlich geschrieben (Speckbruch)"
+;Heirat->Taufe;AHS_KB006-035-01:B;AHS_KB001-096-09;62;"Franciscus Theodorus (1775-07-14); Alter bei Heirat 34.9 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB006-035-02:B;AHS_KB003-004-06;62;"Franciscus Theodorus (1781-01-21); Alter bei Heirat 29.8 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB007-035-01:F;AHS_KB001-102-03;50;"Anna Maria Margaretha (1777-09-09); Alter bei Heirat 36.2 J.; Vater passt, Mutter ähnlich geschrieben (Mollier)"
+;Heirat->Taufe;AHS_KB007-035-02:B;AHS_KB001-106-03;50;"Joes Henricus (1778-12-22); Alter bei Heirat 34.9 J.; Vater passt, Mutter ähnlich geschrieben (Liemen)"
+;Heirat->Taufe;AHS_KB007-036-01:B;AHS_KB003-011-07;50;"Joes Theodorus (1786-12-26); Alter bei Heirat 27.9 J.; Vater passt, Mutter ähnlich geschrieben (Stöcker)"
+;Heirat->Taufe;AHS_KB007-041-02:B;AHS_KB003-021-11;62;"Joes Henricus Ernestus (1794-11-27); Alter passt (23.8 J. vs. 24.0 J.); Vater passt, Mutter ähnlich geschrieben (Langnes)"
+;Heirat->Taufe;AHS_KB007-041-02:B;AHS_KB003-024-08;55;"Joes Henricus (1797-01-18); Alter ~21.7 J. vs. 24.0 J.; Vater passt, Mutter ähnlich geschrieben (Langnes)"
+;Heirat->Taufe;AHS_KB007-042-02:B;AHS_KB003-020-01;50;"Joannes Engelbertus (1793-10-02); Alter passt (25.7 J. vs. 26.0 J.)"
+;Heirat->Taufe;AHS_KB007-047-01:B;AHS_KB003-037-04;62;"Joannes Josephus Ferdinandus (1803-02-20); Alter passt (18.9 J. vs. 19.0 J.); Vater passt, Mutter ähnlich geschrieben (Althoff vulgo Wenker)"
+;Heirat->Taufe;AHS_KB007-048-01:B;AHS_KB003-014-02;62;"Ernestus Wilhelmus Josephus (1788-08-14); Alter passt (34.5 J. vs. 34.0 J.); Vater passt, Mutter ähnlich geschrieben (Lagres)"
+;Heirat->Taufe;AHS_KB007-050-01:B;AHS_KB003-011-13;62;"Joes Franciscus Wilhelmus (1787-02-17); Alter passt (36.6 J. vs. 36.0 J.); Vater passt, Mutter ähnlich geschrieben (Pill condicta Tewes)"
+;Heirat->Taufe;AHS_KB007-053-01:F;AHS_KB003-018-08;75;"Maria Sybilla (1792-12-02); Alter ~34.0 J. vs. 32.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB007-057-01:B;AHS_KB003-041-10;62;"Joannes Josephus Theodorus (1805-07-02); Alter passt (23.4 J. vs. 24.0 J.); Vater passt, Mutter ähnlich geschrieben (Schürmann)"
+;Heirat->Taufe;AHS_KB007-059-03:B;AHS_KB003-030-07;82;"Joannes Henricus Bernardus (1800-06-26); Alter passt (30.6 J. vs. 30.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB007-059-03:B;AHS_KB003-036-04;75;"Joannes Henricus (1802-10-06); Alter ~28.3 J. vs. 30.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB007-059-03:B;AHS_KB003-028-06;67;"Henricus Wilhelmus (1799-03-18); Alter ~31.9 J. vs. 30.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB010-004-01:B;AHS_KB003-044-03;70;"Joannes Christophorus (1806-08-10); Alter passt (27.4 J. vs. 28.0 J.); Vater passt, Mutter ähnlich geschrieben (Schultenberg)"
+;Heirat->Taufe;AHS_KB010-005-06:B;AHS_KB001-106-01;62;"Joes Gerhardus Theodorus (1778-11-14); Alter passt (57.0 J. vs. 57.0 J.); Vater passt"
+;Heirat->Taufe;AHS_KB010-007-02:B;AHS_KB003-048-05;70;"Joannes Josephus (1807-12-30); Alter passt (29.3 J. vs. 30.0 J.); Vater passt, Mutter ähnlich geschrieben (Altenbrink)"
+;Heirat->Taufe;AHS_KB010-007-04:B;AHS_KB003-056-04;70;"Antonius Joannes (1810-03-31); Alter passt (27.1 J. vs. 27.0 J.); Vater passt, Mutter ähnlich geschrieben (Gützlohe)"
+;Heirat->Taufe;AHS_KB010-008-02:B;AHS_KB003-044-03;70;"Joannes Christophorus (1806-08-10); Alter passt (31.2 J. vs. 31.0 J.); Vater passt, Mutter ähnlich geschrieben (Schultenberg)"
+;Heirat->Taufe;AHS_KB010-009-08:B;AHS_KB003-055-05;70;"Joannes Henricus (1810-09-06); Alter passt (27.8 J. vs. 28.0 J.); Vater passt, Mutter ähnlich geschrieben (Lichtenfeld)"
+;Heirat->Taufe;AHS_KB010-012-04:B;AHS_KB003-067-04;70;"Franciscus (1814-05-13); Alter passt (25.5 J. vs. 25.0 J.); Vater passt, Mutter ähnlich geschrieben (Stevermüer)"
+;Heirat->Taufe;AHS_KB010-013-01:B;AHS_KB003-042-11;70;"Christophorus (1805-12-23); Alter passt (34.2 J. vs. 35.0 J.); Vater passt, Mutter ähnlich geschrieben (Streit)"
+;Heirat->Taufe;AHS_KB010-013-01:F;AHS_KB003-067-06;50;"Anna Maria Agnes (1814-08-03); Alter passt (25.6 J. vs. 26.0 J.)"
+;Heirat->Taufe;AHS_KB010-013-02:F;AHS_KB003-049-02;70;"Maria Agnes (1808-02-04); Alter passt (32.3 J. vs. 32.0 J.); Vater passt, Mutter ähnlich geschrieben (Feuweyer)"
+;Heirat->Taufe;AHS_KB010-014-02:B;AHS_KB003-055-03;62;"Fridericus Henricus (1810-08-25); Alter passt (30.3 J. vs. 30.0 J.); Vater passt, Mutter ähnlich geschrieben (Stevermüer)"
+;Heirat->Taufe;AHS_KB010-017-05:B;AHS_KB003-063-05;70;"Joannes Wilhelmus (1813-02-09); Alter passt (29.7 J. vs. 29.0 J.); Vater passt, Mutter ähnlich geschrieben (Gützlohe)"
+;Heirat->Taufe;AHS_KB010-017-05:B;AHS_KB003-074-01;47;"Joannes Henricus Wilhelmus (1816-04-10); Alter ~26.5 J. vs. 29.0 J.; Vater passt, Mutter ähnlich geschrieben (Gützlohe)"
+;Heirat->Taufe;AHS_KB010-019-04:B;AHS_KB003-074-01;70;"Joannes Henricus Wilhelmus (1816-04-10); Alter passt (27.4 J. vs. 27.0 J.); Vater passt, Mutter ähnlich geschrieben (Gützlohe)"
+;Heirat->Taufe;AHS_KB010-020-02:F;AHS_KB003-081-06;70;"Anna Maria Francisca (1819-04-13); Alter passt (24.6 J. vs. 25.0 J.); Vater passt, Mutter ähnlich geschrieben (Dreischhoff)"
+;Heirat->Taufe;AHS_KB010-022-04:B;AHS_KB003-075-01;70;"Henricus (1816-12-28); Alter passt (27.8 J. vs. 28.0 J.); Vater passt, Mutter ähnlich geschrieben (Schaper)"
+;Heirat->Taufe;AHS_KB010-024-04:B;AHS_KB003-057-03;70;"Joannes Hermannus Franciscus (1811-04-01); Alter passt (34.0 J. vs. 34.0 J.); Vater passt, Mutter ähnlich geschrieben (Pielmann condicta Möller)"
+;Heirat->Taufe;AHS_KB010-024-06:B;AHS_KB003-081-08;70;"Joannes Henricus Wilhelmus (1819-06-13); Alter passt (26.0 J. vs. 26.0 J.); Vater passt, Mutter ähnlich geschrieben (Stevermüer)"
+;Heirat->Taufe;AHS_KB010-032-01:B;AHS_KB003-100-05;90;"Henricus (1825-04-16); Alter passt (24.8 J. vs. 24.0 J.); Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB010-032-01:B;AHS_KB003-095-01;75;"Henricus (1823-09-24); Alter ~26.3 J. vs. 24.0 J.; Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB013-005-01:B;AHS_KB003-105-02;50;"Johannes Franciscus (1826-04-22); Alter passt (27.0 J. vs. 27.0 J.)"
+;Heirat->Taufe;AHS_KB013-005-04:F;AHS_KB004-115-05;70;"Maria Catharina (1831-10-28); Alter passt (21.7 J. vs. 22.0 J.); Vater passt, Mutter ähnlich geschrieben (Berkenkamp condicta Sädeler)"
+;Heirat->Taufe;AHS_KB013-008-06:B;AHS_KB003-057-03;70;"Joannes Hermannus Franciscus (1811-04-01); Alter passt (44.2 J. vs. 44.0 J.); Vater passt, Mutter ähnlich geschrieben (Pielmann condicta Möller)"
+;Heirat->Taufe;AHS_KB013-008-07:F;AHS_KB004-104-06;70;"Anna Maria Gertrudis (1828-08-22); Alter passt (27.0 J. vs. 27.0 J.); Vater passt, Mutter ähnlich geschrieben (Becker)"
 ;Heirat->Taufe;AHS_KB013-010-03:B;AHS_KB003-093-04;60;"Johannes Bernardus (1822-11-01); Alter exakt (33.2 J. vs. 33.2 J.)"
+;Heirat->Taufe;AHS_KB013-010-03:F;AHS_KB003-102-06;80;"Anna Gertrudis (1825-09-30); Alter exakt (30.3 J. vs. 30.3 J.); Vater passt, Mutter ähnlich geschrieben (Bertelt)"
+;Heirat->Taufe;AHS_KB013-010-03:F;AHS_KB003-095-05;47;"Anna Clara Gertrudis (1823-11-28); Alter ~32.2 J. vs. 30.3 J.; Vater passt, Mutter ähnlich geschrieben (Bertelt)"
+;Heirat->Taufe;AHS_KB013-014-04:B;AHS_KB003-082-06;62;"Wilhelmus Ernestus (1819-12-08); Alter passt (38.4 J. vs. 39.0 J.); Vater passt, Mutter ähnlich geschrieben (Damme)"
+;Heirat->Taufe;AHS_KB013-017-05:B;AHS_KB009-004-10;70;"Johann Bernard (1833-11-29); Alter passt (26.9 J. vs. 28.0 J.); Vater passt, Mutter ähnlich geschrieben (Hölter)"
+;Heirat->Taufe;AHS_KB013-022-04:F;AHS_KB009-017-06;55;"Maria Sophia (1838-09-30); Alter ~26.1 J. vs. 28.1 J.; Vater passt, Mutter ähnlich geschrieben (Schumann)"
+;Heirat->Taufe;AHS_KB013-043-07:B;AHS_KB012-013-05;70;"Wilhelm (1849-01-25); Alter passt (30.7 J. vs. 29.7 J.); Vater passt, Mutter ähnlich geschrieben (Stark)"
+;Heirat->Taufe;AHS_KB019-007-01:B;AHS_KB012-008-02;62;"Bernard Luis Eduard (1847-08-03); Alter passt (35.2 J. vs. 35.7 J.); Vater passt, Mutter ähnlich geschrieben (Knaup)"
 ;Heirat->Taufe;AHS_KB019-008-04:B;AHS_KB012-033-04;60;"Johann Franz Theodor (1853-10-13); Alter ~29.9 J. vs. 28.7 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-011-08:B;AHS_KB012-042-02;62;"Christoph Bernard (1856-04-29); Alter passt (29.1 J. vs. 27.9 J.); Vater passt, Mutter ähnlich geschrieben (Engelskamp)"
+;Heirat->Taufe;AHS_KB019-011-10:B;AHS_KB012-051-01;80;"Joseph Friederich (1858-11-11); Alter exakt (26.7 J. vs. 26.7 J.); Vater passt, Mutter ähnlich geschrieben (Schultholt)"
+;Heirat->Taufe;AHS_KB019-011-10:B;AHS_KB012-043-04;47;"Joseph (1856-09-23); Alter ~28.8 J. vs. 26.7 J.; Vater passt, Mutter ähnlich geschrieben (Schultholt)"
 ;Heirat->Taufe;AHS_KB019-012-02:B;AHS_KB012-036-03;92;"Franz Engelbert (1854-04-24); Alter exakt (31.5 J. vs. 31.5 J.); Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB019-012-02:B;AHS_KB012-043-06;75;"Franz (1856-10-09); Alter ~29.1 J. vs. 31.5 J.; Vater passt, Mutter passt"
 ;Heirat->Taufe;AHS_KB019-012-05:B;AHS_KB012-041-09;62;"Anton Wilhelm (1856-02-09); Alter bei Heirat 31.0 J.; Vater passt, Mutter passt"
+;Heirat->Taufe;AHS_KB019-013-02:B;AHS_KB015-013-03;80;"Johann Wilhelm (1863-11-17); Alter exakt (25.2 J. vs. 25.2 J.); Vater passt, Mutter ähnlich geschrieben (Hanfschmidt?)"
+;Heirat->Taufe;AHS_KB019-013-02:B;AHS_KB015-017-01;62;"Wilhelm Arnold (1865-01-05); Alter passt (24.1 J. vs. 25.2 J.); Vater passt, Mutter ähnlich geschrieben (Hanfschmidt?)"
+;Heirat->Taufe;AHS_KB019-013-02:B;AHS_KB015-021-09;55;"Johann Wilhelm (1866-10-17); Alter ~22.3 J. vs. 25.2 J.; Vater passt, Mutter ähnlich geschrieben (Hanfschmidt?)"
+;Heirat->Taufe;AHS_KB019-013-08:F;AHS_KB012-008-11;62;"Anna Maria (1847-10-27); Alter passt (42.1 J. vs. 42.0 J.); Vater passt, Mutter ähnlich geschrieben (Stuk)"
+;Heirat->Taufe;AHS_KB019-013-08:F;AHS_KB012-015-02;47;"Maria Johanna (1849-04-21); Alter ~40.6 J. vs. 42.0 J.; Vater passt, Mutter ähnlich geschrieben (Stuk)"
+;Heirat->Taufe;AHS_KB019-015-01:F;AHS_KB015-014-12;70;"Anna Maria (1864-06-17); Alter passt (28.9 J. vs. 28.0 J.); Vater passt, Mutter ähnlich geschrieben (Görde?)"
+;Heirat->Taufe;AHS_KB019-015-02:B;AHS_KB015-025-03;70;"Wilhelm (1868-06-07); Alter passt (24.9 J. vs. 25.0 J.); Vater passt, Mutter ähnlich geschrieben (Holrichter?)"
+;Heirat->Taufe;AHS_KB019-015-09:B;AHS_KB015-021-09;70;"Johann Wilhelm (1866-10-17); Alter passt (28.5 J. vs. 29.0 J.); Vater passt, Mutter ähnlich geschrieben (Hanfschmidt?)"
+;Heirat->Taufe;AHS_KB019-015-09:B;AHS_KB015-013-03;55;"Johann Wilhelm (1863-11-17); Alter ~31.4 J. vs. 29.0 J.; Vater passt, Mutter ähnlich geschrieben (Hanfschmidt?)"
+;Heirat->Taufe;AHS_KB019-015-09:B;AHS_KB015-017-01;47;"Wilhelm Arnold (1865-01-05); Alter ~30.3 J. vs. 29.0 J.; Vater passt, Mutter ähnlich geschrieben (Hanfschmidt?)"
+;Heirat->Taufe;AHS_KB019-016-05:B;AHS_KB015-033-12;62;"August Henrich (1871-10-28); Alter passt (25.6 J. vs. 26.0 J.); Vater passt, Mutter ähnlich geschrieben (Hanfschmidt?)"
+;Heirat->Taufe;AHS_KB019-016-05:F;AHS_KB015-040-04;70;"Maria Gertrud (1874-08-30); Alter passt (22.7 J. vs. 23.0 J.); Vater passt, Mutter ähnlich geschrieben (Saschen?)"
+;Heirat->Taufe;AHS_KB019-018-04:F;AHS_KB015-049-01;55;"Maria Elisabeth (1877-06-25); Alter passt (22.3 J. vs. 22.0 J.); Vater passt, Mutter ähnlich geschrieben (Joesmann)"
+;Heirat->Taufe;AHS_KB019-019-09:F;AHS_KB015-057-02;62;"Johanna Bernardina Antonia (1879-01-21); Alter passt (24.5 J. vs. 23.4 J.); Vater passt, Mutter ähnlich geschrieben (Hanfschmidt)"
 ;Heirat->Taufe;AHS_KB019-021-05:F;AHS_KB015-057-05;70;"Agnes Elisabeth Josephina (1879-02-19); Alter passt (26.3 J. vs. 26.0 J.); Vater passt"
 ;Heirat->Taufe;AHS_KB019-021-05:F;AHS_KB015-049-01;47;"Maria Elisabeth (1877-06-25); Alter ~28.0 J. vs. 26.0 J.; Vater passt"
 ;Heirat->Taufe;AHS_KB019-022-03:B;AHS_KB015-053-04;70;"Theodor Bernard (1878-02-16); Alter passt (27.7 J. vs. 27.0 J.); Vater passt"
@@ -38,9 +174,57 @@
 ;Heirat->Taufe;AHS_KB019-035-05:F;AHS_KB015-087-05;55;"Maria Paula (1893-03-10); Abstand zu geb. 1893-08-07: 153 T.; Vater passt"
 ;Heirat->Taufe;AHS_KB019-035-07:F;AHS_KB015-090-11;47;"Paula Wilhelmine (1895-02-14); Abstand zu geb. 1895-09-11: 213 T.; Vater passt"
 ;Heirat->Taufe;AHS_KB019-036-02:F;AHS_KB015-098-11;47;"Anna Maria (1899-06-18); Abstand zu geb. 1899-07-14: 30 T.; Vater passt"
+;Heirat->Taufe;AHS_KB007-052-03:B;AHS_KB003-042-03;75;"Joannes Henricus (1805-09-19); Alter ~21.2 J. vs. 24.0 J.; Vater passt, Mutter passt; Taufe passt auch zu einer anderen Heirat ohne Hinweis auf Wiederheirat"
+;Taufe->Heirat;AHS_KB001-060-07;AHS_KB002_1-010-04;75;Brautpaar Franciscus Theodorus Billicke ⚭ Anna Maria Breuckmans 1756-02-19 (Vornamen weichen ab, in der Taufe Franciscus Theodorus / Maria Catharina)
+;Taufe->Heirat;AHS_KB001-068-02;AHS_KB002_1-010-04;75;Brautpaar Franciscus Theodorus Billicke ⚭ Anna Maria Breuckmans 1756-02-19 (Vornamen weichen ab, in der Taufe Franciscus Theodorus / Maria Catharina)
+;Taufe->Heirat;AHS_KB001-071-05;AHS_KB002_1-015-03;70;Brautpaar Christoph. Haufschmid ⚭ Anna Maria Breuckman vulgo Schniders 1761-12-12 (Taufe 18 T. vor Heirat)
+;Taufe->Heirat;AHS_KB001-073-04;AHS_KB002_1-010-04;70;Brautpaar Franciscus Theodorus Billicke ⚭ Anna Maria Breuckmans 1756-02-19 (Vornamen weichen ab, in der Taufe Franciscus / Maria Catharina)
+;Taufe->Heirat;AHS_KB001-098-02;AHS_KB002_1-017-09;75;Brautpaar Wilhelmus Prenger ⚭ Anna Maria Heidkamp 1766-10-16 (Vornamen weichen ab, in der Taufe Wilhelmus / Anna Elisabetha)
+;Taufe->Heirat;AHS_KB001-105-01;AHS_KB002_1-017-04;80;Brautpaar Joes Theodorus Sontag ⚭ Anna Gertrudis Homan 1765-08-08 (Mutter in Taufe ohne Nachname)
+;Taufe->Heirat;AHS_KB003-008-06;AHS_KB002_1-026-01;75;Brautpaar Hermannus Bredeck ⚭ Anna Elisabetha Brune? 1778-05-12 (Vornamen weichen ab, in der Taufe Joes Hermanus / Anna Maria)
+;Taufe->Heirat;AHS_KB003-010-11;AHS_KB002_1-026-01;75;Brautpaar Hermannus Bredeck ⚭ Anna Elisabetha Brune? 1778-05-12 (Vornamen weichen ab, in der Taufe Hermannus / Anna Maria)
+;Taufe->Heirat;AHS_KB003-021-14;AHS_KB006-014-02;75;Brautpaar Joes Theodorus Redeman ⚭ Anna Maria Gödde 1793-10-08 (Vornamen weichen ab, in der Taufe Joes Theodorus / Anna Elisabeth)
+;Taufe->Heirat;AHS_KB003-022-01;AHS_KB006-015-02;75;Brautpaar Joannes Bernardus Schnieder ⚭ Anna Catharina Ifland? 1794-02-25 (Vornamen weichen ab, in der Taufe Joes Bernardus / Anna Maria)
+;Taufe->Heirat;AHS_KB003-025-05;AHS_KB006-014-02;75;Brautpaar Joes Theodorus Redeman ⚭ Anna Maria Gödde 1793-10-08 (Vornamen weichen ab, in der Taufe Joes Theodorus / Anna Elisabetha)
+;Taufe->Heirat;AHS_KB003-028-09;AHS_KB006-014-02;75;Brautpaar Joes Theodorus Redeman ⚭ Anna Maria Gödde 1793-10-08 (Vornamen weichen ab, in der Taufe Joes Theodorus / Anna Elisabetha)
+;Taufe->Heirat;AHS_KB003-031-09;AHS_KB006-014-02;75;Brautpaar Joes Theodorus Redeman ⚭ Anna Maria Gödde 1793-10-08 (Vornamen weichen ab, in der Taufe Joes Theodorus / Maria Elisabetha)
+;Taufe->Heirat;AHS_KB003-043-06;AHS_KB006-014-02;75;Brautpaar Joes Theodorus Redeman ⚭ Anna Maria Gödde 1793-10-08 (Vornamen weichen ab, in der Taufe Joannes Theodorus / Maria Elisabetha)
+;Taufe->Heirat;AHS_KB003-054-10;AHS_KB006-021-03;70;Brautpaar Bernardus Henricus Kuhlmann ⚭ Anna Maria Pille 1800-05-06
+;Taufe->Heirat;AHS_KB003-055-09;AHS_KB006-014-02;75;Brautpaar Joes Theodorus Redeman ⚭ Anna Maria Gödde 1793-10-08 (Vornamen weichen ab, in der Taufe Joannes Theodorus / Anna Elisabetha)
+;Taufe->Heirat;AHS_KB003-068-05;AHS_KB006-014-02;75;Brautpaar Joes Theodorus Redeman ⚭ Anna Maria Gödde 1793-10-08 (Vornamen weichen ab, in der Taufe Joannes Theodorus / Maria Elisabetha)
+;Taufe->Heirat;AHS_KB003-103-03;AHS_KB007-053-01;70;Brautpaar Henricus Schlarenwirth ⚭ Anna Sibilla Hülsmann 1826-11-21 (Taufe 389 T. vor Heirat)
+;Taufe->Heirat;AHS_KB009-004-11;AHS_KB010-003-06;90;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-004-11;AHS_KB007-052-03;90;Brautpaar Henricus Schlüter ⚭ Gertrudis Hölter 1826-11-21 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-010-06;AHS_KB010-003-06;90;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-010-06;AHS_KB007-052-03;90;Brautpaar Henricus Schlüter ⚭ Gertrudis Hölter 1826-11-21 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-015-11;AHS_KB010-003-06;90;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-015-11;AHS_KB007-052-03;90;Brautpaar Henricus Schlüter ⚭ Gertrudis Hölter 1826-11-21 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-016-07;AHS_KB010-009-08;70;Brautpaar Johann Henrich Kalfhaus ⚭ Maria Catharina Streil 1838-06-12 (Taufe 30 T. vor Heirat)
+;Taufe->Heirat;AHS_KB009-022-06;AHS_KB010-003-06;90;Brautpaar Johann Henrich Schlüter ⚭ Anna Maria Gertrud Hölter 1833-11-09 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-022-06;AHS_KB007-052-03;90;Brautpaar Henricus Schlüter ⚭ Gertrudis Hölter 1826-11-21 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-038-05;AHS_KB010-009-07;70;Brautpaar Johann Franz Henrich Prenger ⚭ Anna Maria Elizabeth König 1838-06-09
+;Taufe->Heirat;AHS_KB009-040-05;AHS_KB010-019-04;90;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-040-05;AHS_KB010-017-05;80;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-042-05;AHS_KB010-019-04;90;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-042-05;AHS_KB010-017-05;80;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-051-04;AHS_KB010-016-03;70;Brautpaar Johann Theodor Franz Bilke ⚭ Anna Maria Elizabet Prenger 1841-11-09
+;Taufe->Heirat;AHS_KB009-052-01;AHS_KB010-017-05;90;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB009-052-01;AHS_KB010-019-04;80;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB012-013-06;AHS_KB010-019-04;85;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB012-013-06;AHS_KB010-017-05;80;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB012-019-09;AHS_KB010-022-04;70;Brautpaar Henrich Weber ⚭ Anna Maria Stuck 1844-10-05
+;Taufe->Heirat;AHS_KB012-026-05;AHS_KB010-017-05;85;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB012-026-05;AHS_KB010-019-04;80;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB012-028-09;AHS_KB010-016-03;70;Brautpaar Johann Theodor Franz Bilke ⚭ Anna Maria Elizabet Prenger 1841-11-09
+;Taufe->Heirat;AHS_KB012-037-02;AHS_KB010-019-04;85;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB012-037-02;AHS_KB010-017-05;85;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB012-038-09;AHS_KB013-011-03;65;Brautpaar Johann Caspar Henrich Huseman ⚭ Anna Maria Catharina Wege 1856-09-27 (Taufe 525 T. vor Heirat)
+;Taufe->Heirat;AHS_KB012-039-09;AHS_KB013-008-03;90;Brautpaar Bernard Henrich Weber ⚭ Elisabeth Winterberg 1855-02-20 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB012-039-09;AHS_KB010-022-01;80;Brautpaar Johan Bernard Weber ⚭ Christina Elisabeth Winterberg 1844-04-30 (2 mögliche Heiraten)
 ;Taufe->Heirat;AHS_KB012-043-11;AHS_KB013-010-01;70;Brautpaar Bernard Anton Schulte-Eversum ⚭ Anna Maria Catharina Schäfer 1856-01-12
-;Taufe->Heirat;AHS_KB015-049-05;AHS_KB013-032-04;70;Brautpaar Franz Carl Prenger ⚭ Maria Catharina Mutz 1871-09-05
+;Taufe->Heirat;AHS_KB012-046-08;AHS_KB010-017-05;85;Brautpaar Johan Wilhelm Hans ⚭ Catharina Elisabeth Bellendorf 1842-10-18 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB012-046-08;AHS_KB010-019-04;80;Brautpaar Johan Henrich Wilhelm Hans ⚭ Angela Elisabeth Bellendorf 1843-08-29 (2 mögliche Heiraten)
+;Taufe->Heirat;AHS_KB015-049-05;AHS_KB013-032-04;70;Brautpaar Franz Carl Prenger ⚭ Maria Catharina Mutz 1871-09-05 (Vornamen weichen ab, in der Taufe Carl / Anna Maria)
 ;Taufe->Heirat;AHS_KB015-060-02;AHS_KB013-032-04;70;Brautpaar Franz Carl Prenger ⚭ Maria Catharina Mutz 1871-09-05
 ;Taufe->Heirat;AHS_KB015-060-05;AHS_KB019-004-03;70;Brautpaar Johann Stephan Feldhaus ⚭ Helene Dortmann 1881-02-26 (Taufe 376 T. vor Heirat)
 ;Taufe->Heirat;AHS_KB015-062-07;AHS_KB013-033-04;70;Brautpaar Johann Henrich Bernard Weber ⚭ Josephina Francisca Fryhoff 1872-04-11

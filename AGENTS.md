@@ -17,11 +17,12 @@ Lies diese Datei vollständig, bevor du etwas änderst.
 10. **Trennzeichen nie im Text.** In `querverweise.csv` kein Semikolon in Hinweis, Begründung usw. (Trennzeichen `;`, sonst verschieben sich die Spalten), stattdessen Komma oder Gedankenstrich; nach jeder Änderung `python3 pruefe_querverweise.py` (muss „0 fehlerhaft“ melden). In den Transkriptionsdateien (`*.txt`, Pipe-getrennt) kein `|` im Feldtext, stattdessen `/` oder Komma.
 
 ## IDs (seit Dezember 2026 mit Ortskürzel)
-- Kirchenbuch-Einträge: `<ORT>_<Signatur>-<Bild dreistellig>-<Nr. zweistellig>`, Ortskürzel `HOR_` Horneburg, `DAT_` Datteln, `WAL_` Waltrop, `AHS_` Ahsen (z. B. `HOR_KB007-046-03`, `DAT_KB024-071-05`, `WAL_KB022_1-062-11`). Die Spalte `Signatur` und die Ordner `scans/<Signatur>/` bleiben ohne Kürzel (Matricula-Signatur, daraus entstehen die Links).
+- Kirchenbuch-Einträge: `<ORT>_<Signatur>-<Bild dreistellig>-<Nr. zweistellig>`, Ortskürzel `HOR_` Horneburg, `DAT_` Datteln, `WAL_` Waltrop, `AHS_` Ahsen, `OER_` Oer (z. B. `HOR_KB007-046-03`, `DAT_KB024-071-05`, `WAL_KB022_1-062-11`). Die Spalte `Signatur` und die Ordner `scans/<Signatur>/` bleiben ohne Kürzel (Matricula-Signatur, daraus entstehen die Links).
 - Auswärtige Einträge (nur als Verbindung im Horneburger Familiennetz, `horneburg/auswaertige_eintraege.csv`): `EIK_` Eickel St. Marien (Erzbistum Paderborn) mit der Matricula-Signatur, z. B. `EIK_KB010-01-T-319-483` (Bild dreistellig, dann Nr.).
 - Standesamt: `STA_H_<Jahr>-<Nr>`, `STA_S_<Jahr>-<Nr>` ohne Ortskürzel (Register Standesamt Waltrop, gilt für alle Orte des Amts).
 - Zuordnung alte → neue IDs: `id_umstellung_2026-12.csv`.
 - Personen im OFB Horneburg: PID `I…` (auswärtige `A…`) ist der feste Schlüssel der Person. `ofb_link.py` hält sie in `horneburg/pid_register.csv` (Erwähnung → PID) fest und vergibt keine PID neu. Zusammengeführte PIDs stehen mit Nachfolger in `horneburg/pid_verlauf.csv`. Ebenso sind die Familien-IDs `F…`/`FA…` fest (`horneburg/fid_register.csv`: Heirat, Taufe oder auswärtiger Eintrag → FID, Verlauf `fid_verlauf.csv`). Register nie von Hand umnummerieren. Listen aus der Zeit vor 20.12.2026 mit `pid_umschluessel.py` umstellen.
+- Personen im Familiennetz Ahsen: feste PID `AHS00001` … nach denselben Regeln (`horneburg/feste_ids.py`). `ahsen/ofb_link.py` führt `ahsen/pid_register.csv` und bei Zusammenführungen `ahsen/pid_verlauf.csv`. IDs erhalten nur Personen aus `ahsen/ofb_familien.csv`. Für Datteln, Waltrop und Oer gibt es noch keine verknüpften Personen und deshalb keine PIDs.
 - `horneburg/taufen.csv` wird direkt gepflegt; `erfassung2csv.py` nicht mehr ohne Not ausführen (überschreibt Lesungskorrekturen, deshalb nur mit `--erzwingen`).
 
 ## Lizenzen

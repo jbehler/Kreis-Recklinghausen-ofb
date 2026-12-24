@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Baut die Website zu allen OFBs (Horneburg, Datteln, Waltrop, Ahsen) aus den CSV-Dateien des Repositorys.
+"""Baut die Website zu allen OFBs (Horneburg, Datteln, Waltrop, Ahsen, Oer) aus den CSV-Dateien des Repositorys.
 
     python3 website/bauen.py            -> website/_site/ (Seite + Daten + Bilder)
     python3 website/bauen.py --ohne-netz   Familiennetz überspringen (schneller, braucht kein numpy)
 
 Die Seite selbst (HTML/JS/CSS) liegt in website/seite/ und wird unverändert kopiert.
-Erzeugt werden nur die Datensätze in _site/daten/ und die Wortwolken in _site/bilder/.
+Datensätze, Wortwolken und PDF-Tafeln entstehen in _site/.
 _site/ wird nicht eingecheckt; GitHub Actions baut und veröffentlicht sie bei jedem Push auf main.
 
 Namen bleiben in den Quelldaten quellengetreu. Nur hier, für die Auswertung, werden
@@ -13,6 +13,7 @@ Schreibvarianten zusammengefasst (Funktion namensschluessel + website/namensgrup
 """
 import argparse
 import csv
+import hashlib
 import json
 import re
 import shutil
@@ -29,7 +30,8 @@ HOR = WURZEL / "horneburg"
 DAT = WURZEL / "datteln"
 WAL = WURZEL / "waltrop"
 AHS = WURZEL / "ahsen"
-ORTE = ["Horneburg", "Datteln", "Waltrop", "Ahsen"]
+OER = WURZEL / "oer"
+ORTE = ["Horneburg", "Datteln", "Waltrop", "Ahsen", "Oer"]
 MIN_JAHRZEHNT = 5   # Jahrzehnte mit weniger Einträgen fehlen in den Jahrzehnt-Grafiken (verzerren sonst die Anteile)
 
 
@@ -183,20 +185,22 @@ def ereignisse():
     for z in lies(HOR / "standesamt_sterbefaelle.csv"):
         if z["ID"] not in gleich:
             erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod_ISO"], z))
-    # Kirchenbücher von Datteln, Waltrop und Ahsen
+    # Kirchenbücher von Datteln, Waltrop, Ahsen und Oer
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
-                      ("Ahsen", AHS / "taufen_ahsen.csv")):
+                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Oer", OER / "taufen_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Taufen", z["Datum_ISO"], z))
-    for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),):
+    for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),   # jede Heirat einmal, siehe ahsen/heiraten2csv.py
+                      ("Oer", OER / "heiraten_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 erg[ort].append(("Heiraten", z["Datum_ISO"], z))
-    # Derselbe Sterbefall in zwei Ahsener Büchern zählt nur einmal (Haupteintrag in KB008)
-    dublette = {z["ID"] for z in lies(AHS / "sterbefaelle_ahsen_dubletten.csv")}
+    # Derselbe Sterbefall in zwei Büchern zählt nur einmal (Haupteinträge: Ahsen KB008 und KB011, Oer KB009)
+    dublette = {z["ID"] for p in (AHS / "sterbefaelle_ahsen_dubletten.csv", OER / "sterbefaelle_oer_dubletten.csv")
+                for z in lies(p)}
     for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
-                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
+                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv"), ("Oer", OER / "sterbefaelle_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 if z["ID"] not in dublette:
@@ -224,12 +228,16 @@ def sterbedatum(z):
 def taufen_je_ort():
     t = {"Horneburg": lies(HOR / "taufen.csv")}
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
-                      ("Ahsen", AHS / "taufen_ahsen.csv")):
+                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Oer", OER / "taufen_oer.csv")):
         t[ort] = lies(pfad) if pfad.exists() else []
     return t
 
 
 # ---------------------------------------------------------------- Datensätze
+# Ganze Jahre ohne überlieferte Quelle: in der Zeitreihe leer (Lücke) statt 0.
+OHNE_QUELLE = {("Oer", "Heiraten"): {*range(1782, 1809)}, ("Oer", "Sterbefälle"): {1747, 1748, 1813, 1814}}
+
+
 def ds_jahre(erg, ziel):
     zeilen = []
     for ort in ORTE:
@@ -246,7 +254,8 @@ def ds_jahre(erg, ziel):
         for j in range(min(n), max(n) + 1):
             c = n.get(j, Counter())
             tauf = c["Taufen"] if (c["Taufen"] or not nur_taufen) else ""
-            zeilen.append([ort, j, tauf, c["Heiraten"], c["Sterbefälle"], c["Totgeburten"]])
+            heir, sterb = (c[a] if c[a] or j not in OHNE_QUELLE.get((ort, a), ()) else "" for a in ("Heiraten", "Sterbefälle"))
+            zeilen.append([ort, j, tauf, heir, sterb, c["Totgeburten"]])
     schreib(ziel / "jahre.csv", ["Ort", "Jahr", "Taufen", "Heiraten", "Sterbefaelle", "Totgeburten"], zeilen)
 
 
@@ -287,15 +296,20 @@ def rollen_ids(personen):
     return {k: next(iter(v)) for k, v in ids.items() if len(v) == 1 and v <= bekannt}
 
 
+def ahsen_pids():
+    """Erwähnung (T:<Taufe>:K, H:<Heirat>:B/F) -> feste Personen-ID AHS00001 …, vergeben von ahsen/ofb_link.py."""
+    return {z["Erwaehnung"]: z["PID"] for z in lies(AHS / "pid_register.csv")}
+
+
 def familienrollen_ahsen():
     """Nur bereits verknüpfte Trauungen und Kindertaufen aus dem Ahsener OFB."""
     pfad = AHS / "ofb_familien.csv"
     rollen = defaultdict(set)
     if pfad.exists():
+        pids = ahsen_pids()
         for f in lies(pfad):
             for partner, rolle, elternteil in (("Mann", "Bräutigam", "Vater"), ("Frau", "Braut", "Mutter")):
-                # Ohne eigene Taufe ist die Person nur innerhalb dieser Ehe bestimmt.
-                bezug = f[partner + "_Taufe_ID"] or f["Heirat_ID"] + ":" + rolle
+                bezug = pids[f"H:{f['Heirat_ID']}:{'B' if partner == 'Mann' else 'F'}"]
                 rollen[f["Heirat_ID"], rolle].add(bezug)
                 for taufe in f["Kinder_Taufe_IDs"].split(","):
                     if taufe.strip():
@@ -371,15 +385,18 @@ def ds_familien(erg, ziel, namen):
             fam.append([ort, anzeige[k], anzahl[k], nennung[k], min(jj) if jj[0] else "", max(jj) if jj[0] else "", sw])
             for dz, v in sorted(dekaden[k].items()):
                 jz.append([ort, anzeige[k], dz, v])
-        for nr, k in enumerate(rang[:250]):
+        for k in rang[:250]:
             zeilen = sorted(belege[k], key=lambda b: (b["datum"] or "9999", b["id"]))
             genannt = {b["pid"] for b in zeilen if b["pid"]}
             weitere = {pid: name for pid, name in traeger[k].items() if pid not in genannt}
             if ort == "Horneburg":
                 netznamen[anzeige[k]] = sorted(genannt.union(weitere))
-            datei = f"{ort.lower()}_{nr}.json"
-            inhalt = dict(belege=zeilen, weitere=weitere, personen={pid: ofb_namen[pid] for pid in sorted(genannt)})
-            (ordner / datei).write_text(json.dumps(inhalt, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            inhalt = dict(ort=ort, familienname=anzeige[k], belege=zeilen, weitere=weitere,
+                          personen={pid: ofb_namen[pid] for pid in sorted(genannt)})
+            daten = json.dumps(inhalt, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+            # Bei Rangverschiebungen darf ein alter Link nie auf einen anderen Namen zeigen.
+            datei = f"{ort.lower()}_{hashlib.sha256(daten).hexdigest()[:20]}.json"
+            (ordner / datei).write_bytes(daten)
             andere = sorted(set(geschrieben[k] or schreibw[k]) - {anzeige[k]})
             wolke.append([ort, anzeige[k], anzahl[k], " / ".join(andere), datei])
     schreib(ziel / "familien.csv", ["Ort", "Familienname", "Personen", "Nennungen", "Von", "Bis", "Schreibweisen"], fam)
@@ -867,18 +884,19 @@ def ds_quellen(ziel):
         for z in lies(HOR / datei):
             eintr[(ort, z["Signatur"])].append(jahr(z[dfeld]) or jahr(z.get("Datum_Begraebnis")))
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
-                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Ahsen", AHS / "heiraten_ahsen.csv")):
+                      ("Ahsen", AHS / "taufen_ahsen.csv"), ("Ahsen", AHS / "heiraten_ahsen_alle.csv"),
+                      ("Oer", OER / "taufen_oer.csv"), ("Oer", OER / "heiraten_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(z["Datum_ISO"]))
     for ort, pfad in (("Waltrop", WAL / "sterbefaelle_waltrop.csv"),
-                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv")):
+                      ("Ahsen", AHS / "sterbefaelle_ahsen.csv"), ("Oer", OER / "sterbefaelle_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
                 eintr[(ort, z["Signatur"])].append(jahr(sterbedatum(z)))
     sta = {"Sterbefälle": [jahr(z["Datum_Tod_ISO"]) for z in lies(HOR / "standesamt_sterbefaelle.csv")],
            "Heiraten": [jahr(z["Datum_ISO"]) for z in lies(HOR / "standesamt_heiraten.csv")]}
-    ordner = {"Horneburg": HOR, "Datteln": DAT, "Waltrop": WAL, "Ahsen": AHS}
+    ordner = {"Horneburg": HOR, "Datteln": DAT, "Waltrop": WAL, "Ahsen": AHS, "Oer": OER}
     fs = {o: fortschritt(p) for o, p in ordner.items()}
     zeilen = []
     for z in lies(WEB / "quellen_stamm.csv"):
@@ -968,6 +986,14 @@ def ds_wikitree(ziel):
     return nach_pid
 
 
+def netz_speichern(pfad, ort, daten, personen):
+    from ortsstammbaum import erzeugen
+    katalog = erzeugen(pfad.parent.parent, ort, daten, personen)
+    daten["ortsstammbaeume"] = [g["id"] for g in katalog]
+    pfad.write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return katalog
+
+
 def familiennetz(ziel, namen, netznamen, wikitree):
     with tempfile.TemporaryDirectory() as tmp:
         r = subprocess.run([sys.executable, str(HOR / "netzwerk.py"), tmp], capture_output=True, text=True)
@@ -975,8 +1001,8 @@ def familiennetz(ziel, namen, netznamen, wikitree):
             sys.exit("netzwerk.py fehlgeschlagen:\n" + r.stderr)
         daten = json.loads((Path(tmp) / "horneburg-familiennetz.json").read_text(encoding="utf-8"))
     daten["netznamen"] = netznamen
-    daten["gruppen"] = netz_gruppen(daten["knoten"], namen)
-    daten["kurz"] = netz_kurznamen(daten["knoten"])
+    daten["gruppen"] = netz_gruppen(daten["knoten"], namen, "Horneburg", hor_ofb("ofb_personen.csv"))
+    daten["kurz"] = netz_kurznamen(daten["knoten"], lies(HOR / "ofb_personen.csv"), lies(HOR / "ofb_familien.csv"))
     # Ohne Traueintrag belegt ein gemeinsames Kind nur die Elternschaft.
     daten["heiraten"] = {}
     for f in lies(HOR / "ofb_familien.csv"):
@@ -988,7 +1014,208 @@ def familiennetz(ziel, namen, netznamen, wikitree):
     daten["wikitree"] = wikitree
     daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
                            if p["Geschlecht"] in ("m", "w")}
-    (ziel / "familiennetz.json").write_text(json.dumps(daten, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return netz_speichern(ziel / "familiennetz.json", "Horneburg", daten,
+                          {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")})
+
+
+def familiennetz_ahsen(ziel, namen):
+    """Familiennetz für Ahsen aus ahsen/ofb_familien.csv im Aufbau von familiennetz.json.
+
+    Enthalten sind alle Heiraten mit den zugeordneten Kindern. Taufen ohne zugeordnete Heirat der Eltern und
+    Sterbefälle fehlen, solange sie nicht verknüpft sind. Beim Aufbau heißen Personen nach ihrer Taufe
+    (AHS_KB009-031-03), ohne bekannte Taufe nach Heirat und Rolle (AHS_KB013-032-05:B Bräutigam, :F Braut),
+    Familien nach der Heirat. Ausgegeben wird die feste Personen-ID (AHS00001) aus ahsen/pid_register.csv."""
+    pfad = AHS / "ofb_familien.csv"
+    if not pfad.exists():
+        return []
+    sys.path.insert(0, str(HOR))
+    from netzwerk import netz_berechnen
+    taufen = {t["ID"]: t for t in lies(AHS / "taufen_ahsen.csv")}
+    heiraten = {h["ID"]: h for h in lies(AHS / "heiraten_ahsen.csv")}
+    links = {z["ID"]: z["Link"] for datei in ("taufen_ahsen_alle.csv", "heiraten_ahsen_alle.csv")
+             for z in lies(AHS / datei)}
+    gruende = {(z["Quelle"], z["Ziel"]): z["Grund"] for z in lies(AHS / "verknuepfungen_auto.csv")}
+    for z in lies(AHS / "verknuepfungen_manuell.csv"):
+        if z["Entscheidung"] == "J":
+            gruende[z["Quelle"], z["Ziel"]] = "; ".join(filter(None, (
+                z["Grund"], re.sub(r"\[\[([^\]]+)\]\]", r"\1", z["Begruendung"]) or "von Hand bestätigt")))
+    personen, familien = {}, []
+
+    def person(pid, geschlecht):
+        t = taufen.get(pid)
+        return personen.setdefault(pid, dict(
+            PID=pid, Taufe=t["Datum_ISO"] if t else "", Tod="", Heiraten="",
+            Vorname=t["Kind_Vorname"] if t else "", Familienname=t["Vater_Nachname"] or t["Mutter_Nachname"] if t else "",
+            Geschlecht=t["Geschlecht"] if t and t["Geschlecht"] in ("m", "w") else geschlecht,
+            namen=[], eltern=None, ehen=[], texte=[]))
+
+    for f in lies(pfad):
+        hid = f["Heirat_ID"]
+        familie = dict(FID=hid, Heirat=f["Heirat"], kinder=[])
+        for partner, kuerzel, geschlecht in (("Mann", "B", "m"), ("Frau", "F", "w")):
+            quelle = f"{hid}:{kuerzel}"
+            pid = f[partner + "_Taufe_ID"] or quelle
+            p = person(pid, geschlecht)
+            if pid == quelle:
+                p["Vorname"], p["Familienname"] = f[partner + "_VN"], f[partner + "_NN"]
+            else:
+                p["namen"].append((f[partner + "_VN"] + " " + f[partner + "_NN"]).strip())
+                p["texte"].append(f"Taufe ({pid}) und Heirat ({hid}) einander zugeordnet: "
+                                  + gruende.get((quelle, pid), "ohne Angabe"))
+            p["ehen"].append(familie)
+            p["Heiraten"] = ", ".join(filter(None, (p["Heiraten"], f["Heirat"])))
+            familie[partner] = pid
+        for kind in filter(None, (k.strip() for k in f["Kinder_Taufe_IDs"].split(","))):
+            p = person(kind, "")
+            p["eltern"] = familie
+            p["texte"].append(f"Taufe ({kind}) dem Elternpaar der Heirat ({hid}) zugeordnet: "
+                              + gruende.get((kind, hid), "ohne Angabe"))
+            familie["kinder"].append(kind)
+        familien.append(familie)
+
+    # Familien anderer Pfarreien (ahsen/auswaertige_familien.csv): Eltern und Geschwister eines Ahsener Brautpartners,
+    # nur zur Verbindung, gestrichelt und nicht mitgezählt. Die Taufe gehört zum Brautpartner in Spalte Person.
+    auswaertige, eigene_taufe, ausw_taufen = set(), {}, {}
+    if (AHS / "auswaertige_familien.csv").exists():
+        alle = {t["ID"]: t for t in lies(DAT / "taufen_datteln.csv")}
+        ausw_familien = {}
+        for z in lies(AHS / "auswaertige_familien.csv"):
+            f = ausw_familien.setdefault(z["FID"], dict(FID=z["FID"], Heirat="", kinder=[]))
+            if z["Rolle"] in ("Mann", "Frau"):
+                pid = f"{z['FID']}:{'B' if z['Rolle'] == 'Mann' else 'F'}"
+                p = person(pid, "m" if z["Rolle"] == "Mann" else "w")
+                p["Vorname"], p["Familienname"] = z["VN"], z["NN"]
+                p["ehen"].append(f)
+                f[z["Rolle"]] = pid
+                auswaertige.add(pid)
+            else:
+                t = ausw_taufen[z["Taufe_ID"]] = alle[z["Taufe_ID"]]
+                pid = z["Person"] or z["Taufe_ID"]
+                if z["Person"]:
+                    p = personen[pid]
+                    p["namen"].append(f"{t['Kind_Vorname']} {t['Vater_Nachname']}")
+                else:
+                    p = person(pid, t["Geschlecht"])
+                    p["Vorname"], p["Familienname"] = t["Kind_Vorname"], t["Vater_Nachname"]
+                    auswaertige.add(pid)
+                p["Taufe"] = t["Datum_ISO"]
+                p["eltern"] = f
+                eigene_taufe[pid] = t["ID"]
+                f["kinder"].append(pid)
+            stand = "Vorschlag, noch nicht bestätigt: " if z["Status"] == "vorschlag" else ""
+            p["texte"].append(stand + re.sub(r"\[\[([^\]]+)\]\]", r"(\1)", z["Begruendung"]))
+        familien += ausw_familien.values()
+        auswaertige |= set(ausw_familien)
+
+    # WikiTree-IDs von Hand, Erwaehnung wie in Horneburg: T:<Taufe>:K, H:<Heirat>:B/:F. Andere Rollen (z. B.
+    # H:<Heirat>:F:Mutter) und noch nicht verknüpfte Taufen haben im Netz keine eigene Person und fehlen hier.
+    rollen = {f"H:{f['FID']}:{k}": f[partner] for f in familien for partner, k in (("Mann", "B"), ("Frau", "F"))}
+    rollen |= {f"T:{pid}:K": pid for pid in personen if pid in taufen}
+    wikitree = defaultdict(list)
+    if (AHS / "wikitree_ids_manuell.csv").exists():
+        for z in lies(AHS / "wikitree_ids_manuell.csv"):
+            pid = rollen.get(z["Erwaehnung"])
+            if pid and z["WikiTree_ID"] not in wikitree[pid]:
+                wikitree[pid].append(z["WikiTree_ID"])
+
+    anzeige = {pid: (p["Vorname"] + " " + p["Familienname"]).strip() or "Name unbekannt" for pid, p in personen.items()}
+    datensaetze = {pid: ("INDI", defaultdict(list, NAME=[anzeige[pid]])) for pid in personen}
+    for f in familien:
+        datensaetze[f["FID"]] = ("FAM", defaultdict(list, HUSB=[f["Mann"]], WIFE=[f["Frau"]], CHIL=f["kinder"]))
+    for k in auswaertige:
+        datensaetze[k][1]["_AUSW"] = ["J"]
+    daten = netz_berechnen(datensaetze)[3]
+    daten["netznamen"] = {}
+    daten["wikitree"] = {pid: ids for pid, ids in wikitree.items() if ids}
+    daten["gruppen"] = netz_gruppen(daten["knoten"], namen, "Ahsen", personen.values())
+    daten["kurz"] = netz_kurznamen(daten["knoten"], personen.values(), familien)
+    daten["heiraten"] = {f["FID"]: f["Heirat"][:4] or "?" for f in familien}
+    daten["geschlecht"] = {pid: p["Geschlecht"] for pid, p in personen.items() if p["Geschlecht"]}
+    lebensdaten = {}
+    for pid, p in personen.items():
+        if pid in taufen:
+            bemerkung, tag = taufen[pid]["Bemerkung"], datum(p["Taufe"])
+            geburt = geburt_aus_bemerkung(bemerkung, tag) if tag else geburt_in_angabe(bemerkung)
+            lebensdaten[pid] = [geburt.isoformat() if geburt else "", p["Taufe"], ""]
+        elif pid in eigene_taufe:
+            lebensdaten[pid] = ["", p["Taufe"], ""]
+    daten["lebensdaten"] = lebensdaten
+
+    register = ahsen_pids()
+    feste_id = {pid: register[f"T:{pid}:K" if pid in taufen or pid in ausw_taufen else f"H:{pid}"] for pid in personen}
+
+    def quelle(id_, art, tag):
+        if id_ in ausw_taufen:
+            return dict(art=art, ort="Datteln", datum=tag, link=ausw_taufen[id_]["Link"])
+        q = dict(art=art, ort="Ahsen", datum=tag, link=links[id_])
+        if art == "Taufe" and lebensdaten.get(id_, [""])[0]:
+            q["geburt"] = lebensdaten[id_][0]
+        return q
+
+    def angehoerige(pid, p):
+        reihe = []
+        if p["eltern"]:
+            reihe += [(p["eltern"]["Mann"], "Vater"), (p["eltern"]["Frau"], "Mutter")]
+            reihe += [(k, "Geschwister") for k in p["eltern"]["kinder"] if k != pid]
+        for f in p["ehen"]:
+            reihe.append((f["Frau"] if f["Mann"] == pid else f["Mann"], "Ehepartner"))
+            reihe += [(k, "Kind") for k in f["kinder"]]
+        return [dict(id=feste_id[i], name=anzeige[i], rolle=rolle, daten=lebensdaten.get(i, [])) for i, rolle in dict.fromkeys(reihe)]
+
+    daten["lebensjahre"], daten["quellenanzahl"] = {}, {}
+    pakete = defaultdict(dict)
+    for pid, p in personen.items():
+        belege = {}
+        eintraege = [(taufen[pid], "Taufe")] if pid in taufen else []
+        if pid in eigene_taufe:
+            belege[eigene_taufe[pid]] = quelle(eigene_taufe[pid], "Taufe", p["Taufe"])
+        eintraege += [(heiraten[f["FID"]], "Heirat") for f in p["ehen"] if f["FID"] in heiraten]
+        for z, art in eintraege:
+            for id_ in (z["ID"], *filter(None, (i.strip() for i in (z["Weitere_Quellen"] or "").split(",")))):
+                belege[id_] = quelle(id_, art, z["Datum_ISO"])
+        eigene = list(belege)
+        weitere = {}
+        for f in p["ehen"]:
+            for kind in f["kinder"]:
+                taufe = eigene_taufe.get(kind, kind)
+                weitere[taufe] = "Kind · " + anzeige[kind]
+                belege[taufe] = quelle(taufe, "Taufe", personen[kind]["Taufe"])
+        if p["eltern"] and p["eltern"]["FID"] in heiraten:
+            belege.setdefault(p["eltern"]["FID"], quelle(p["eltern"]["FID"], "Heirat", p["eltern"]["Heirat"]))
+        zeitraum = belegte_jahre(lebensdaten.get(pid, [""])[0],
+                                 [(belege[i]["art"], belege[i]["datum"]) for i in eigene])
+        if zeitraum:
+            daten["lebensjahre"][pid] = zeitraum
+        daten["quellenanzahl"][pid] = [len(belege), len(weitere)]
+        eintrag = dict(name=anzeige[pid], daten=lebensdaten.get(pid, []), auswaertig=pid in auswaertige,
+                       familie=angehoerige(pid, p), eigene=eigene, weitere=weitere, texte=p["texte"], quellen=belege)
+        andere = [n for n in dict.fromkeys(p["namen"]) if n and n != anzeige[pid]]
+        if andere:
+            eintrag["weitereNamen"] = andere
+        if wikitree.get(pid):
+            eintrag["wikitree"] = wikitree[pid]
+        pakete[feste_id[pid][:-2]][feste_id[pid]] = eintrag   # AHS00123 -> AHS001.json
+    ordner = ziel / "personen"
+    ordner.mkdir(exist_ok=True)
+    for gruppe, paket in pakete.items():
+        (ordner / (gruppe + ".json")).write_text(
+            json.dumps(paket, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for k in daten["knoten"]:
+        k[0] = feste_id.get(k[0], k[0])
+    for feld in ("wikitree", "geschlecht", "lebensdaten", "lebensjahre", "quellenanzahl"):
+        daten[feld] = {feste_id[pid]: wert for pid, wert in daten[feld].items()}
+    # Taufe oder Heirat mit Rolle -> feste ID: für die Suche nach einem Eintrag und für Links aus der Zeit davor
+    eintraege = {k[2:].removesuffix(":K"): pid for k, pid in register.items()}
+    daten["eintraege"] = eintraege
+    (ziel / "ahsen_eintraege.json").write_text(json.dumps(eintraege, separators=(",", ":")), encoding="utf-8")
+    # Liste „WikiTree-Links“ um die Ahsener Profile ergänzen
+    pfad = ziel / "wikitree.json"
+    liste = json.loads(pfad.read_text(encoding="utf-8"))
+    liste += [dict(Ort="Ahsen", nachname=personen[pid]["Familienname"], vorname=personen[pid]["Vorname"], profile=ids)
+              for pid, ids in wikitree.items() if ids]
+    pfad.write_text(json.dumps(liste, ensure_ascii=False), encoding="utf-8")
+    return netz_speichern(ziel / "familiennetz_ahsen.json", "Ahsen", daten,
+                          {feste_id[pid]: p for pid, p in personen.items()})
 
 
 def belegte_jahre(geburt, eintraege):
@@ -1221,12 +1448,12 @@ def netz_lebensdaten():
     return daten
 
 
-def netz_kurznamen(knoten):
+def netz_kurznamen(knoten, personen, familien):
     """Kurzbeschriftung im Familiennetz für die mittleren Zoomstufen, quellengetreu wie im OFB:
     Familien mit den Familiennamen beider Partner, Personen mit erstem Vornamen und Familiennamen.
     Liste parallel zu knoten, leer, wenn nichts Kürzeres vorliegt."""
-    personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
-    familien = {f["FID"]: f for f in lies(HOR / "ofb_familien.csv")}
+    personen = {p["PID"]: p for p in personen}
+    familien = {f["FID"]: f for f in familien}
     kurz = []
     for k in knoten:
         f = familien.get(k[0]) if k[4] else None
@@ -1242,19 +1469,19 @@ def netz_kurznamen(knoten):
     return kurz
 
 
-def netz_gruppen(knoten, namen):
+def netz_gruppen(knoten, namen, ort, personen):
     """Benennt die Gruppen des Familiennetzes nach den zwei häufigsten Familiennamen (Schreibvarianten
     zusammengefasst wie bei den Familiennamen) und dem Zeitraum der Ereignisse ihrer Personen.
     Knoten: [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe (größere Gruppen), ...].
     Teilgruppen (art "t") tragen in "in" die Gruppe, zu der sie gehören.
     Auswärtige Personen (nur Verbindung) zählen weder bei den Namen noch bei der Personenzahl."""
-    personen = {p["PID"]: p for p in hor_ofb("ofb_personen.csv")}
+    personen = {p["PID"]: p for p in personen}
     schreibw = defaultdict(Counter)
     for p in personen.values():
         n = name_sauber(p["Familienname"])
         if n:
-            schreibw[namen.schluessel("Horneburg", n)][n] += 1
-    anzeige = {k: namen.anzeige.get(("Horneburg", k)) or namen.hauptname(k, v) for k, v in schreibw.items()}
+            schreibw[namen.schluessel(ort, n)][n] += 1
+    anzeige = {k: namen.anzeige.get((ort, k)) or namen.hauptname(k, v) for k, v in schreibw.items()}
 
     def beschreiben(art, nr, mitglieder):
         zaehler, jahre, fam = Counter(), [], 0
@@ -1267,7 +1494,7 @@ def netz_gruppen(knoten, namen):
                 continue
             n = name_sauber(p["Familienname"])
             if n:
-                zaehler[namen.schluessel("Horneburg", n)] += 1
+                zaehler[namen.schluessel(ort, n)] += 1
             for feld in (p["Taufe"], p["Tod"], *p["Heiraten"].split(",")):
                 j = jahr(feld.strip())
                 if j:
@@ -1319,7 +1546,6 @@ def wortwolken(wolke, ziel, daten):
 def versionieren(ziel):
     """Hängt an Skripte, CSS und Datendateien einen Versionsstempel (?v=...), damit Browser nach
     einer Aktualisierung nicht alte, zwischengespeicherte Dateien mit der neuen Seite mischen."""
-    import hashlib
     h = hashlib.sha256()
     for f in sorted(ziel.rglob("*")):
         if f.is_file():
@@ -1362,8 +1588,12 @@ def main():
     ds_entscheidungen(daten)
     ds_quellen_zeit(daten, ds_quellen(daten))
     wikitree = ds_wikitree(daten)
+    katalog = {}
     if not a.ohne_netz:
-        familiennetz(daten, namen, netznamen, wikitree)
+        katalog["Horneburg"] = familiennetz(daten, namen, netznamen, wikitree)
+        katalog["Ahsen"] = familiennetz_ahsen(daten, namen)
+    (daten / "ortsstammbaeume.json").write_text(
+        json.dumps(katalog, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     wortwolken(wolke, bilder, daten)
     (daten / "stand.json").write_text(json.dumps({"erzeugt": date.today().isoformat()}), encoding="utf-8")
     versionieren(ziel)

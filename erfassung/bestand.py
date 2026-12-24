@@ -37,8 +37,8 @@ def fertig(pfad, sig):
 
 
 def ziel(ort, art):
-    if ort.name == "ahsen" and art == "taufen":
-        return ort / "taufen_ahsen_alle.csv"
+    if ort.name == "ahsen" and art in ("taufen", "heiraten"):
+        return ort / f"{art}_ahsen_alle.csv"
     return ort / f"{art}_{ort.name}.csv"
 
 
@@ -129,11 +129,11 @@ def konvertieren(ort, ordner, art, sig, bild, lesung):
         basis = Path(tmp)
         kopie = basis / ordner.relative_to(ort)
         kopie.mkdir(parents=True)
-        for p in ordner.glob("KB*_*.txt"):
+        for p in (*ordner.glob("KB*_*.txt"), *ordner.glob("ZR*_*.txt"), *ordner.glob("LA*_*.txt")):
             shutil.copyfile(p, kopie / p.name)
         for p, daten in neu.items():
             (kopie / p.name).write_bytes(daten)
-        for name in (skript, "dubletten.py"):
+        for name in (skript, "dubletten.py", f"{art}_{ort.name}_dubletten.csv"):
             if (ort / name).exists():
                 shutil.copyfile(ort / name, basis / name)
         lauf = subprocess.run([sys.executable, "-X", "utf8", str(basis / skript)],
@@ -176,6 +176,7 @@ def sichern(ort, ordner, art, sig, bild, link, lesung):
         for p, daten in neu.items():
             if vorher[p] == daten:
                 continue
+            p.parent.mkdir(parents=True, exist_ok=True)   # erstes Bild einer neuen Buchart
             with tempfile.NamedTemporaryFile(dir=p.parent, delete=False) as f:
                 f.write(daten)
             temp = Path(f.name)

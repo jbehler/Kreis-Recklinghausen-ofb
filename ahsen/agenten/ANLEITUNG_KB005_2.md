@@ -15,3 +15,14 @@ Enthält nach Stichprobe dieselben Sterbefälle wie KB011 (1833–1845), hier al
 - Der erste Eintrag auf Bild 2 beginnt auf einer nicht vorhandenen oder verdeckten Seite: nur das Lesbare erfassen.
 - Mehrere Tote in einem Eintrag (z. B. zwei ertrunkene Brüder am 18.6.1838): je Person eine Zeile, gegenseitig verweisen.
 - Bild 17 enthält Geburten jüdischer Kinder: keine Sterbefälle, je Eintrag eine `!`-Zeile.
+
+## Ergänzungen aus den Bildern 1–6
+- Durchgehend dieselbe Hand. Die Einträge stehen in derselben Reihenfolge wie in KB011.
+- Einträge, die auf die nächste Seite laufen, am Beginn erfassen, Hinweis in der Bemerkung. Beginnt die Fortsetzung auf einem neuen Bild, dort eine `!`-Zeile „Fortsetzung“ mit der ID.
+- Überschriebene Zahlen und gestrichene Wörter in die Bemerkung. Offenbar Verschriebenes („5 Uhr und 19 Tage“ als Alter) wörtlich lassen, Vermutung in die Bemerkung.
+- Sterbeort wie im Buch, auch „bei Ahsen“.
+
+## Ergänzungen aus den Bildern 7–12
+- Steht deutlich ein offenbar falscher Monat im Buch (007-06, 012-04): Datum wie im Buch, Datum_Tod und Datum_Begraebnis unter Unsicher, Hinweis in der Bemerkung.
+- Ein Beiname („genannt …“), der nur beim Vater steht, kommt nicht in den Nachnamen des Kindes.
+- Überschriebene Tagesziffer ohne sichere Lesung: ISO-Datum nur Jahr und Monat.

@@ -18,6 +18,7 @@ D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, D)
 import ofb
 from ofb import vorname_norm, koelner_phonetik, sauber, stamm
+from feste_ids import feste_ids
 
 AUSGESCHLOSSEN = {"KB014"}
 ofb.VORNAMEN.update({"elis": "Elisabeth", "elisab": "Elisabeth", "lisette": "Elisabeth", "joh": "Johann", "jois": "Johann",
@@ -470,6 +471,30 @@ for (q_, z_) in sorted(_pp):
             ra, rb = fam_uf.f(a), fam_uf.f(b)
             if not (ra.startswith("H:") and rb.startswith("H:") and ra != rb):
                 fam_uf.u(a, b) if rb.startswith("H:") else fam_uf.u(b, a)
+# Ebenso Person=Person für Bräutigam UND Braut zweier Heiratseinträge, z. B. Entlassschein = Trauung: eine Familie
+_h_ids = {h["ID"] for h in heiraten}
+# Bei nur einem genannten Elternteil gibt es keinen automatischen Paarvergleich.
+# Eine bestätigte Ehe liefert die Familie, ohne den fehlenden Elternteil als
+# Erwähnung im Taufbuch zu erfinden.
+einzel_ehen = {}
+for typ, taufe, ehe in sorted(ERZWUNGEN):
+    if typ != "Taufe->Heirat" or ehe not in _h_ids:
+        continue
+    vater, mutter = f"T:{taufe}:V", f"T:{taufe}:M"
+    if (vater in info) == (mutter in info):
+        continue
+    if einzel_ehen.setdefault(taufe, ehe) != ehe:
+        raise ValueError(f"Widersprüchliche Elternfamilien für {taufe}")
+    if vater in info:
+        uf.u(vater, f"H:{ehe}:B")
+    else:
+        uf.u(mutter, f"H:{ehe}:F")
+    fam_uf.u(f"TC:{taufe}", f"H:{ehe}")
+for (q_, z_) in sorted(_pp):
+    mq, mz = re.match(r"H:(.+):B$", q_), re.match(r"H:(.+):B$", z_)
+    if mq and mz and {mq.group(1), mz.group(1)} <= _h_ids \
+            and ((f"H:{mq.group(1)}:F", f"H:{mz.group(1)}:F") in _pp or (f"H:{mz.group(1)}:F", f"H:{mq.group(1)}:F") in _pp):
+        fam_uf.u(f"H:{mq.group(1)}", f"H:{mz.group(1)}")
 
 # Personen der Familie vereinen: alle Väter/Bräutigame bzw. Mütter/Bräute einer Familie
 fam_mitgl = defaultdict(list)
@@ -831,7 +856,7 @@ heirat_by_id = {h_["ID"]: h_ for h_ in heiraten + heiraten_sta}
 KEINE_TAUFE = []
 _kj = defaultdict(list)
 for t_ in taufen:
-    if f"TC:{t_['ID']}" in tc_key and jahr(t_["Datum_ISO"]):
+    if (f"TC:{t_['ID']}" in tc_key or t_["ID"] in einzel_ehen) and jahr(t_["Datum_ISO"]):
         _kj[f"TC:{t_['ID']}"].append(jahr(t_["Datum_ISO"]))
 def kinderjahre(knoten):
     r = fam_uf.f(knoten)
@@ -1064,53 +1089,6 @@ if os.path.exists(P("wikitree_ids_manuell.csv")):
 def sortkey(k):
     q = info[k]["q"]
     return q.get("Datum_ISO") or q.get("Datum_Tod") or q.get("Datum_Begraebnis") or "9999"
-# Feste Schlüssel (mit Jörg abgestimmt 12/2026): Ein Register hält für jeden Schlüssel (Personen: Erwähnung,
-# Familien: Heirat/Taufe/auswärtiger Eintrag) die ID seiner Gruppe fest. Eine Gruppe behält die ID, die die meisten
-# ihrer Schlüssel schon tragen. Werden zwei Gruppen zusammengeführt, bleibt die ID mit mehr Schlüsseln (bei
-# Gleichstand die kleinere), die andere steht mit Nachfolger im Verlauf. Wird eine Gruppe getrennt, behält der Teil
-# mit mehr Schlüsseln die ID. Neue Gruppen bekommen die nächste freie Nummer (in der Reihenfolge `ordnung`).
-# Eine ID wird nie neu vergeben.
-def feste_ids(gruppen, praefixe, ordnung, stellen, register, verlauf_datei, schluessel_spalte, id_spalte):
-    reg = {z[schluessel_spalte]: z[id_spalte] for z in L(register)} if os.path.exists(P(register)) else {}
-    verlauf = L(verlauf_datei) if os.path.exists(P(verlauf_datei)) else []
-    pf_von = lambda x: re.match(r"[A-Z]*", x).group()
-    zaehl = []   # (Anzahl Schlüssel mit dieser ID, ID, Gruppe)
-    for i, g in enumerate(gruppen):
-        c = defaultdict(int)
-        for k in g:
-            if k in reg and pf_von(reg[k]) == praefixe[i]:
-                c[reg[k]] += 1
-        zaehl += [(n_, x, i) for x, n_ in c.items()]
-    ids, vergeben = {}, set()
-    for n_, x, i in sorted(zaehl, key=lambda z: (-z[0], z[1], z[2])):
-        if i not in ids and x not in vergeben:
-            ids[i] = x; vergeben.add(x)
-    benutzt = set(reg.values()) | {z[id_spalte] for z in verlauf} | {z["Nachfolger"] for z in verlauf}
-    naechste = {pf: max([int(x[len(pf):]) for x in benutzt if x and pf_von(x) == pf] or [0]) + 1 for pf in stellen}
-    for i in sorted((i for i in range(len(gruppen)) if i not in ids), key=lambda i: ordnung[i]):
-        pf = praefixe[i]
-        ids[i] = f"{pf}{naechste[pf]:0{stellen[pf]}d}"; naechste[pf] += 1
-    neu = {k: ids[i] for i, g in enumerate(gruppen) for k in g}
-    # IDs, die verschwinden: Nachfolger ist die ID, bei der die meisten ihrer Schlüssel jetzt stehen
-    alt = defaultdict(lambda: defaultdict(int))
-    for k, x in reg.items():
-        if k in neu:
-            alt[x][neu[k]] += 1
-    bekannt = {z[id_spalte] for z in verlauf}
-    heute = datetime.date.today().isoformat()
-    for x in sorted(set(reg.values()) - set(neu.values()) - bekannt):
-        nf = max(alt[x].items(), key=lambda z: (z[1], z[0]))[0] if alt[x] else ""
-        verlauf.append({id_spalte: x, "Nachfolger": nf, "Datum": heute,
-                        "Grund": "zusammengeführt" if nf else "kein Eintrag mehr"})
-    with open(P(register), "w", encoding="utf-8-sig", newline="") as f_:
-        w_ = csv.writer(f_, delimiter=";"); w_.writerow([schluessel_spalte, id_spalte])
-        w_.writerows(sorted(neu.items(), key=lambda z: (z[1], z[0])))
-    if verlauf:
-        with open(P(verlauf_datei), "w", encoding="utf-8-sig", newline="") as f_:
-            w_ = csv.DictWriter(f_, [id_spalte, "Nachfolger", "Datum", "Grund"], delimiter=";")
-            w_.writeheader(); w_.writerows(verlauf)
-    return [ids[i] for i in range(len(gruppen))]
-
 # Personen: Horneburger Personen I…, Personen nur aus auswärtigen Einträgen A… (eigene Zählung);
 # Register pid_register.csv (Erwähnung -> PID), Verlauf pid_verlauf.csv
 ist_aus = lambda k: k.startswith("A:")
@@ -1118,7 +1096,7 @@ gruppen = list(gruppen_p.values())
 _pf = ["A" if all(map(ist_aus, g)) else "I" for g in gruppen]
 _ord = [((min(sortkey(k) for k in g if not ist_aus(k)), "") if pf == "I" else (min(sortkey(k) for k in g), min(g)))
         for g, pf in zip(gruppen, _pf)]
-_ids = feste_ids(gruppen, _pf, _ord, {"I": 5, "A": 5}, "pid_register.csv", "pid_verlauf.csv", "Erwaehnung", "PID")
+_ids = feste_ids(gruppen, _pf, _ord, {"I": 5, "A": 5}, P("pid_register.csv"), P("pid_verlauf.csv"), "Erwaehnung", "PID")
 pid = {k: _ids[i] for i, g in enumerate(gruppen) for k in g}
 
 # Familien: jede fam_uf-Wurzel mit Mann/Frau-Personen
@@ -1131,6 +1109,9 @@ for t in taufen:
     tc = f"TC:{t['ID']}"
     if tc in tc_key:
         f = fam_von_knoten(tc, f"T:{t['ID']}:V", f"T:{t['ID']}:M")
+    elif t["ID"] in einzel_ehen:
+        ehe = einzel_ehen[t["ID"]]
+        f = fam_von_knoten(tc, f"H:{ehe}:B", f"H:{ehe}:F")
     else:
         # nur ein Elternteil bekannt -> eigene Familie je Taufe
         v, mu = f"T:{t['ID']}:V", f"T:{t['ID']}:M"
@@ -1169,6 +1150,11 @@ for z, mm, fm, km, ist_heirat in _einheiten:
                   and (g["mann"] == mann if mann else g["frau"] == frau)), None)
         if f is not None:
             f["aus"].append(z)
+        else:
+            # Horneburger Familie, in der das Kind getauft ist und die genau diesen Elternteil hat
+            # (z. B. Vater des Bräutigams im Dattelner Aufgebot 1886, DAT_KB025-108-09)
+            f = next((g for g in fam_paar.values() if pid[km] in {pid.get(f"T:{t['ID']}:K") for t in g["taufen"]}
+                      and (g["mann"] == mann if mann else g["frau"] == frau)), None)
     if f is None:
         schl = (mann, frau) if mann and frau else ("EINZEL", z["ID"], mann, frau)
         f = aus_fam.setdefault(schl, {"mann": mann, "frau": frau, "heirat": [], "taufen": [], "auswaertig": True,
@@ -1382,7 +1368,7 @@ for r in [r for r, f in familien.items() if f["auswaertig"] and _auf.f("FAM:" + 
 _fl = sorted(familien.values(), key=lambda f: f["id"])
 _fg = [[f"H:{h['ID']}" for h in f["heirat"]] + [f"T:{t['ID']}" for t in f["taufen"]] + f.get("anker", []) for f in _fl]
 _fids = feste_ids(_fg, ["FA" if f["auswaertig"] else "F" for f in _fl], [f["id"] for f in _fl], {"F": 5, "FA": 4},
-                  "fid_register.csv", "fid_verlauf.csv", "Schluessel", "FID")
+                  P("fid_register.csv"), P("fid_verlauf.csv"), "Schluessel", "FID")
 _neu = {f["id"]: x for f, x in zip(_fl, _fids)}
 for f in familien.values():
     f["id"] = _neu.get(f["id"], f["id"])
