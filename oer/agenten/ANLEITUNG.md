@@ -2,7 +2,7 @@
 
 Quellen:
 - Matricula, Pfarrei `oer-erkenschwick-st-peter-und-paul` (Bistumsarchiv Münster, Bilder CC BY-NC-ND, nicht ins Repository). Bücherliste `oer/buecher.csv`, Bildlisten `oer/scans/<SIG>/index.csv`.
-- Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 7 Nr. 873: Kirchenbuchduplikat 1815–1874, 602 Bilder (CC BY-SA 4.0), Bildliste `oer/scans/LAV_P7_00873/index.csv`. Für die Erfassung nach Art aufgeteilt in LA873_1 (Taufen), LA873_2 (Heiraten) und LA873_3 (Sterbefälle).
+- Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 7 Nr. 873: Kirchenbuchduplikat 1815–1874, 604 Bilder (CC BY-SA 4.0), Bildliste `oer/scans/LAV_P7_00873/index.csv`. Für die Erfassung nach Art aufgeteilt in LA873_1 (Taufen), LA873_2 (Heiraten) und LA873_3 (Sterbefälle).
 
 Ortskürzel `OER_`, z. B. `OER_KB003_1-003-01`. Arbeitsweise, Kurzform und Prüfung wie in [erfassung/README.md](../../erfassung/README.md):
 
@@ -458,9 +458,9 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Alle 15 Toten von 1811 stehen auch in KB009, vier mit „vielleicht“ (005-01, 005-02, 006-01, 008-01).
 
 ## LA873_1, LA873_2, LA873_3 Landesarchiv P 7 Nr. 873 (1815–1874)
-- Jährliche Abschriften für das Gericht, je Jahr Geborene, Getraute, Gestorbene. Die Bildnummer ist die Nummer im DFG-Viewer, sie zählt durch alle drei Teile. In jedem Teil fehlen deshalb Nummern, das ist kein Fehler. Kennung z. B. `OER_LA873_1-002-01`.
+- Jährliche Abschriften für das Gericht, je Jahr Geborene, Getraute, Gestorbene. Die Bildnummer ist die Nummer im DFG-Viewer, sie zählt durch alle drei Teile. Ab Bild 99 ist sie um 1, ab Bild 374 um 2 höher als die Nummer im Dateinamen des Archivs, weil es zwei Zusatzaufnahmen (098b, 372b) gibt. In jedem Teil fehlen deshalb Nummern, das ist kein Fehler. Kennung z. B. `OER_LA873_1-002-01`.
 - Bilder laden: `python3 oer/bilder_laden.py LA873_1 2`. `paket.py` lädt sie auch selbst.
-- Reihenfolge: LA873_1, dann LA873_2, dann LA873_3 ab Bild 396 (1854). Die Sterbefälle davor stehen in KB009 und werden vorerst nicht erfasst.
+- Reihenfolge: LA873_1, dann LA873_2, dann LA873_3 ab Bild 398 (1854). Die Sterbefälle davor stehen in KB009 und werden vorerst nicht erfasst.
 - Deckblätter und leere Seiten je als `!`-Zeile, dazu Beglaubigungen am Jahresende (Datum, Pfarrer).
 - Laufende Nummer als „Nr. x/Jahr“ in die Bemerkung. Fehlt die Nummernspalte (1817, 1818), nichts ergänzen.
 - KB_Seite: Eine Seitenzählung ist oft nicht vorhanden, dann `li` und `re` wie bei anderen Bildern ohne Zählung.
@@ -469,7 +469,7 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - „do“, „dito“ und Gänsefüßchen nur bei eindeutigem Bezug auflösen.
 - 1817 und 1818 lateinisch und ohne Vordruck, mit weniger Angaben. Ab 1819 wieder Tabelle.
 - Kinder ohne Namen, Totgeburten und gleich nach der Geburt Gestorbene: als Eintrag, wenn sie eine Zeile mit Nummer und Eltern haben (Kind_Vorname im Wortlaut), sonst `!`-Zeile.
-- Spätere Vermerke, Anerkennungen und eingelegte Zettel wörtlich in die Bemerkung oder als `!`-Zeile. Bild 146 ist ein Zettel zu einer Anerkennung.
+- Spätere Vermerke, Anerkennungen und eingelegte Zettel wörtlich in die Bemerkung oder als `!`-Zeile. Bild 147 ist ein Zettel zu einer Anerkennung.
 
 ### Festlegungen aus LA873_1 Bilder 1–49 (1815–1820)
 - 1817 nennt nur ein Datum je Kind: als Tauftag eintragen, Vermerk „Geburtstag nicht genannt“. 1818 Wiederholungszeichen beim Tauftag = Geburtstag.
