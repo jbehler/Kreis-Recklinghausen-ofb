@@ -388,5 +388,13 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Mutter mit Geburtsnamen in Mutter_NN, Beinamen („genannt …“) dazu. Stand und Wohnort des Vaters in Vater_Ort_Hof bzw. in die Bemerkung wie bei KB003_1.
 - Unterschriften und Handzeichen kurz in die Bemerkung.
 
+### Festlegungen aus den Bildern 1–15 (Nr. 1–16)
+- Seite nach Blattzahl: Vorderseite „5“, Rückseite „4a“. Eine Urkunde trägt die Seite, auf der sie beginnt.
+- Läuft die Urkunde auf der rechten Seite desselben Bildes weiter: nur Vermerk in der Bemerkung. Eine `!`-Zeile „Fortsetzung“ gibt es nur auf einem anderen Bild.
+- Mutter „X genannt Y“: ganz in Mutter_NN, Feld in Unsicher. Ob Y Geburtsname oder Beiname ist, sagt die Urkunde nicht.
+- Vater nicht genannt: Vaterfelder leer, Ort der Mutter in Vater_Ort_Hof mit Vermerk. Nur „der Vater“ ohne Namen (001-01): Familienname von Mutter und Kind, `Vater_Vorname` und `Vater_Nachname` in Unsicher.
+- Wohnort nur im Register am Schluss: eintragen, `Vater_Ort_Hof` in Unsicher, Vermerk.
+- Zwischen Bild 3 und 4 fehlt die Aufnahme mit Urkunde Nr. 4. Dieselbe Geburt steht in ZR002 auf Bild 4: Anna Maria Elisabeth Pill, Sinsen, geb. 30.4.1809. Sie ist noch nicht erfasst, die Entscheidung über die Zweitschriften steht aus.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
