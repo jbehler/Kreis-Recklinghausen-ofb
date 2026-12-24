@@ -857,12 +857,29 @@
 2 CONC .1652 wurde Antonius getauft, Sohn von Vincent Schenck, Pate Antonius Schenck (HOR_KB001_1-005-06); bei der Heirat war er damit etwa 21 Jahre alt. Eine andere Taufe eines Anton Schencke gibt es in Hor
 2 CONC neburg nicht. Das Paar ließ Anna Margaretha 1674 (Patin Margaretha Otto, Witwe Planckerman) (HOR_KB001_1-030-07), Vincentius 1677 (HOR_KB001_1-033-04), Wilhelmus 1682 (Pate Wilhelmus Planckerman) (HOR
 2 CONC _KB001_1-037-06) und Theodorus 1685 (HOR_KB001_1-039-05) taufen; 1674 stand die Mutter als „Catharina Elisabeth Schencke genandt Planckerman“ Patin (HOR_KB001_1-030-06).
+1 NOTE Identifizierung: Antonius Schencke (getauft 17.9.1652 (HOR_KB001_1-005-06)) und Theodorus Schenck (getauft 12.2.1655 (HOR_KB001_1-006-10)) waren Söhne des Vincent Schenck († 18.2.1667 (HOR_KB001_3-006
+2 CONC -06)), des einzigen Vincent Schenck in Horneburg in den 1650er Jahren. Antonius Schencke heiratete am 8.12.1673 Catharina Elisabeth Plankerman (HOR_KB001_2-010-01) und ließ am 7.10.1674 die Tochter An
+2 CONC na Margaretha taufen (HOR_KB001_1-030-07) (zehn Monate nach der Heirat, ohne Mutterangabe im Taufbuch, einziger Anton Schencke im KB001, vgl. auch die weiteren Kinder 1682 mit Pate Wilhelmus Planckerm
+2 CONC an (HOR_KB001_1-037-06) und 1685 mit Pate Theodorus Schencke (HOR_KB001_1-039-05)). Theodorus Schenck (* 1655) ist der einzige vor 1674 in Horneburg getaufte Träger dieses Namens. Beim ersten Kind The
+2 CONC odorus (* 19.8.1674 (HOR_KB001_1-030-06)) war Antons Frau Catharina Elisabeth Schencke genandt Planckerman Patin, 1689 und 1691 benannte er Söhne Vincentius nach seinem Vater (HOR_KB001_1-041-01) (HOR
+2 CONC _KB001_1-042-12), 1690 war Antonius Schencke sein Trauzeuge (HOR_KB001_2-013-10). Seine am 4.2.1684 ehelich getaufte Tochter Elisabetha (HOR_KB001_1-038-09) stammt zeitlich aus seiner Ehe von 1673 mit
+2 CONC  Margaretha Tilmans? (HOR_KB001_2-009-07) (acht Monate vor der Heirat eines weiteren Theodorus Schencke mit Catharina Ridders am 8.10.1684 (HOR_KB001_2-012-13)). Bei Elisabethas Tochter 1717 war Anton
+2 CONC s Schwiegersohn Georgius Mues Pate (HOR_KB002_1-006-01). Entscheidungsseite schulte_schenke (S01–S03 von Jörg bestätigt 12/2026).
 1 FAMC @F00025@
 1 FAMS @F00305@
 0 @I00058@ INDI
 1 NAME Vincent /Schenck/
 1 SEX M
+1 NOTE Identifizierung: Antonius Schencke (getauft 17.9.1652 (HOR_KB001_1-005-06)) und Theodorus Schenck (getauft 12.2.1655 (HOR_KB001_1-006-10)) waren Söhne des Vincent Schenck († 18.2.1667 (HOR_KB001_3-006
+2 CONC -06)), des einzigen Vincent Schenck in Horneburg in den 1650er Jahren. Antonius Schencke heiratete am 8.12.1673 Catharina Elisabeth Plankerman (HOR_KB001_2-010-01) und ließ am 7.10.1674 die Tochter An
+2 CONC na Margaretha taufen (HOR_KB001_1-030-07) (zehn Monate nach der Heirat, ohne Mutterangabe im Taufbuch, einziger Anton Schencke im KB001, vgl. auch die weiteren Kinder 1682 mit Pate Wilhelmus Planckerm
+2 CONC an (HOR_KB001_1-037-06) und 1685 mit Pate Theodorus Schencke (HOR_KB001_1-039-05)). Theodorus Schenck (* 1655) ist der einzige vor 1674 in Horneburg getaufte Träger dieses Namens. Beim ersten Kind The
+2 CONC odorus (* 19.8.1674 (HOR_KB001_1-030-06)) war Antons Frau Catharina Elisabeth Schencke genandt Planckerman Patin, 1689 und 1691 benannte er Söhne Vincentius nach seinem Vater (HOR_KB001_1-041-01) (HOR
+2 CONC _KB001_1-042-12), 1690 war Antonius Schencke sein Trauzeuge (HOR_KB001_2-013-10). Seine am 4.2.1684 ehelich getaufte Tochter Elisabetha (HOR_KB001_1-038-09) stammt zeitlich aus seiner Ehe von 1673 mit
+2 CONC  Margaretha Tilmans? (HOR_KB001_2-009-07) (acht Monate vor der Heirat eines weiteren Theodorus Schencke mit Catharina Ridders am 8.10.1684 (HOR_KB001_2-012-13)). Bei Elisabethas Tochter 1717 war Anton
+2 CONC s Schwiegersohn Georgius Mues Pate (HOR_KB002_1-006-01). Entscheidungsseite schulte_schenke (S01–S03 von Jörg bestätigt 12/2026).
 1 FAMS @F00025@
+1 FAMS @F00050@
 0 @I00059@ INDI
 1 NAME Theodorus /Schroers zu Meckinghoven/
 1 SEX M
@@ -1216,7 +1233,7 @@
 1 SEX M
 1 FAMS @F00049@
 0 @I00114@ INDI
-1 NAME Theodorus /Schenck/
+1 NAME Theodorus /Schencke/
 1 SEX M
 1 CHR
 2 DATE 12 FEB 1655
@@ -1225,11 +1242,16 @@
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 6, S. 9: Anno 1655 den 12 Februarij
 3 NOTE ~0.48 0.46 0.98 0.70 (ID HOR_KB001_1-006-10)
+1 NOTE Identifizierung: Antonius Schencke (getauft 17.9.1652 (HOR_KB001_1-005-06)) und Theodorus Schenck (getauft 12.2.1655 (HOR_KB001_1-006-10)) waren Söhne des Vincent Schenck († 18.2.1667 (HOR_KB001_3-006
+2 CONC -06)), des einzigen Vincent Schenck in Horneburg in den 1650er Jahren. Antonius Schencke heiratete am 8.12.1673 Catharina Elisabeth Plankerman (HOR_KB001_2-010-01) und ließ am 7.10.1674 die Tochter An
+2 CONC na Margaretha taufen (HOR_KB001_1-030-07) (zehn Monate nach der Heirat, ohne Mutterangabe im Taufbuch, einziger Anton Schencke im KB001, vgl. auch die weiteren Kinder 1682 mit Pate Wilhelmus Planckerm
+2 CONC an (HOR_KB001_1-037-06) und 1685 mit Pate Theodorus Schencke (HOR_KB001_1-039-05)). Theodorus Schenck (* 1655) ist der einzige vor 1674 in Horneburg getaufte Träger dieses Namens. Beim ersten Kind The
+2 CONC odorus (* 19.8.1674 (HOR_KB001_1-030-06)) war Antons Frau Catharina Elisabeth Schencke genandt Planckerman Patin, 1689 und 1691 benannte er Söhne Vincentius nach seinem Vater (HOR_KB001_1-041-01) (HOR
+2 CONC _KB001_1-042-12), 1690 war Antonius Schencke sein Trauzeuge (HOR_KB001_2-013-10). Seine am 4.2.1684 ehelich getaufte Tochter Elisabetha (HOR_KB001_1-038-09) stammt zeitlich aus seiner Ehe von 1673 mit
+2 CONC  Margaretha Tilmans? (HOR_KB001_2-009-07) (acht Monate vor der Heirat eines weiteren Theodorus Schencke mit Catharina Ridders am 8.10.1684 (HOR_KB001_2-012-13)). Bei Elisabethas Tochter 1717 war Anton
+2 CONC s Schwiegersohn Georgius Mues Pate (HOR_KB002_1-006-01). Entscheidungsseite schulte_schenke (S01–S03 von Jörg bestätigt 12/2026).
 1 FAMC @F00050@
-0 @I00115@ INDI
-1 NAME Vincent /Schenck/
-1 SEX M
-1 FAMS @F00050@
+1 FAMS @F00429@
 0 @I00116@ INDI
 1 NAME Theodorus /Rive/
 1 SEX M
@@ -6059,13 +6081,17 @@
 2 CONC de Bräute dieselbe Frau sind, zeigt ihr Sterbeeintrag vom 11.10.1746: „Anna Margaretha Schencke vidua Wetterkamp sive Mues“ (HOR_KB002_3-014-16). Aus der zweiten Ehe wurde 1715 Joannes Martinus Mues g
 2 CONC etauft (HOR_KB002_1-004-06); bei seiner Heirat 1747 war Joannes Hermannus Wetterkamp Trauzeuge (HOR_KB002_2-014-02). Die 1693 getaufte Anna Margareta, Tochter von Theodorus Schencke (HOR_KB001_1-043-0
 2 CONC 7), ist deshalb nicht die Braut von 1713.
-1 FAMC @F00314@
+1 NOTE Identifizierung: Antonius Schencke (getauft 17.9.1652 (HOR_KB001_1-005-06)) und Theodorus Schenck (getauft 12.2.1655 (HOR_KB001_1-006-10)) waren Söhne des Vincent Schenck († 18.2.1667 (HOR_KB001_3-006
+2 CONC -06)), des einzigen Vincent Schenck in Horneburg in den 1650er Jahren. Antonius Schencke heiratete am 8.12.1673 Catharina Elisabeth Plankerman (HOR_KB001_2-010-01) und ließ am 7.10.1674 die Tochter An
+2 CONC na Margaretha taufen (HOR_KB001_1-030-07) (zehn Monate nach der Heirat, ohne Mutterangabe im Taufbuch, einziger Anton Schencke im KB001, vgl. auch die weiteren Kinder 1682 mit Pate Wilhelmus Planckerm
+2 CONC an (HOR_KB001_1-037-06) und 1685 mit Pate Theodorus Schencke (HOR_KB001_1-039-05)). Theodorus Schenck (* 1655) ist der einzige vor 1674 in Horneburg getaufte Träger dieses Namens. Beim ersten Kind The
+2 CONC odorus (* 19.8.1674 (HOR_KB001_1-030-06)) war Antons Frau Catharina Elisabeth Schencke genandt Planckerman Patin, 1689 und 1691 benannte er Söhne Vincentius nach seinem Vater (HOR_KB001_1-041-01) (HOR
+2 CONC _KB001_1-042-12), 1690 war Antonius Schencke sein Trauzeuge (HOR_KB001_2-013-10). Seine am 4.2.1684 ehelich getaufte Tochter Elisabetha (HOR_KB001_1-038-09) stammt zeitlich aus seiner Ehe von 1673 mit
+2 CONC  Margaretha Tilmans? (HOR_KB001_2-009-07) (acht Monate vor der Heirat eines weiteren Theodorus Schencke mit Catharina Ridders am 8.10.1684 (HOR_KB001_2-012-13)). Bei Elisabethas Tochter 1717 war Anton
+2 CONC s Schwiegersohn Georgius Mues Pate (HOR_KB002_1-006-01). Entscheidungsseite schulte_schenke (S01–S03 von Jörg bestätigt 12/2026).
+1 FAMC @F00305@
 1 FAMS @F00604@
 1 FAMS @F00729@
-0 @I00759@ INDI
-1 NAME Anton /Schencke/
-1 SEX M
-1 FAMS @F00314@
 0 @I00760@ INDI
 1 NAME Jacob /Brüß/
 1 SEX M
@@ -8167,10 +8193,6 @@
 1 FAMC @F00429@
 1 FAMS @F00682@
 1 FAMS @F00756@
-0 @I01043@ INDI
-1 NAME Theodorus /Schencke/
-1 SEX M
-1 FAMS @F00429@
 0 @I01044@ INDI
 1 NAME Adolphus Henricus /Planckerman/
 1 SEX M
@@ -91911,7 +91933,7 @@
 1 HUSB @I00113@
 1 CHIL @I00112@
 0 @F00050@ FAM
-1 HUSB @I00115@
+1 HUSB @I00058@
 1 CHIL @I00114@
 0 @F00051@ FAM
 1 HUSB @I00117@
@@ -93114,6 +93136,7 @@
 2 SOUR @S77@
 3 PAGE KB001_2, Bild 10, S. 126: Anno 1673 den 8 Xbris copulirt
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_2/?pg=10 (ID HOR_KB001_2-010-01)
+1 CHIL @I00758@
 0 @F00306@ FAM
 1 HUSB @I00737@
 1 CHIL @I00736@
@@ -93139,9 +93162,6 @@
 0 @F00313@ FAM
 1 HUSB @I00756@
 1 CHIL @I00755@
-0 @F00314@ FAM
-1 HUSB @I00759@
-1 CHIL @I00758@
 0 @F00315@ FAM
 1 HUSB @I00767@
 1 CHIL @I00766@
@@ -93741,7 +93761,7 @@
 1 HUSB @I01041@
 1 CHIL @I01040@
 0 @F00429@ FAM
-1 HUSB @I01043@
+1 HUSB @I00114@
 1 CHIL @I01042@
 0 @F00430@ FAM
 1 HUSB @I01045@
