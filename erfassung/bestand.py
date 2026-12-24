@@ -129,7 +129,7 @@ def konvertieren(ort, ordner, art, sig, bild, lesung):
         basis = Path(tmp)
         kopie = basis / ordner.relative_to(ort)
         kopie.mkdir(parents=True)
-        for p in (*ordner.glob("KB*_*.txt"), *ordner.glob("ZR*_*.txt")):
+        for p in (*ordner.glob("KB*_*.txt"), *ordner.glob("ZR*_*.txt"), *ordner.glob("LA*_*.txt")):
             shutil.copyfile(p, kopie / p.name)
         for p, daten in neu.items():
             (kopie / p.name).write_bytes(daten)

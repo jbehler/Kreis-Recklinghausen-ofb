@@ -15,9 +15,17 @@ F = [
     "Todesursache", "Sakramente", "Unsicher", "Bemerkung", "Ausschnitt", "Link",
 ]
 BASE = "https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/"
+DFG = ("https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2F"
+       "Abt_Ostwestfalen-Lippe%2FP7%2F~008%2F00873%2Fmets.xml&tx_dlf[page]=")
+
+
+def link(sig, bild):
+    """LA873_1 bis LA873_3 = Landesarchiv NRW, P 7 Nr. 873 (Bildnummer im DFG-Viewer), sonst Matricula."""
+    return f"{DFG}{bild}" if sig.startswith("LA873") else f"{BASE}{sig}/?pg={bild}"
+
 
 rows, fehler, sonst = {}, [], []
-for f in sorted(glob.glob(f"{D}/agenten/sterbefaelle/[KZ]*_*.txt")):
+for f in sorted(glob.glob(f"{D}/agenten/sterbefaelle/[KLZ]*_*.txt")):
     if "_sonstiges" in f:
         sig = re.match(r"(.+)_\d+-\d+_sonstiges", os.path.basename(f)).group(1)
         for z in open(f, encoding="utf-8"):
@@ -32,12 +40,12 @@ for f in sorted(glob.glob(f"{D}/agenten/sterbefaelle/[KZ]*_*.txt")):
         if len(t) != 18:
             fehler.append(f"{os.path.basename(f)}:{n}: {len(t)} Felder (erwartet 18)")
             continue
-        m_sig = re.match(r"(?:[A-Z]+_)?((?:KB|ZR)[0-9A-Z_]+?)-\d+-\d+$", t[0])
+        m_sig = re.match(r"(?:[A-Z]+_)?((?:KB|ZR|LA)[0-9A-Z_]+?)-\d+-\d+$", t[0])
         sig = m_sig.group(1) if m_sig else t[0].split("-")[0]
         if t[0] in rows:
             fehler.append(f"{os.path.basename(f)}:{n}: doppelte ID {t[0]}")
         bild = int(re.sub(r"\D", "", t[1]) or 0)
-        rows[t[0]] = dict(zip(F, [sig, t[0], f"{bild:03d}"] + t[2:18] + [f"{BASE}{sig}/?pg={bild}"]))
+        rows[t[0]] = dict(zip(F, [sig, t[0], f"{bild:03d}"] + t[2:18] + [link(sig, bild)]))
 
 with open(f"{D}/sterbefaelle_oer.csv", "w", encoding="utf-8-sig", newline="") as fh:
     w = csv.DictWriter(fh, F, delimiter=";")

@@ -43,7 +43,7 @@ def main():
     gruppe.add_argument("--status", action="store_true")
     args = parser.parse_args()
     sig = args.signatur
-    if not re.fullmatch(r"KB\d{3}(_\d+)?|ZR\d{3}", sig) or (args.ort == "horneburg" and sig.split("_")[0] == "KB014"):
+    if not re.fullmatch(r"KB\d{3}(_\d+)?|ZR\d{3}|LA\d{3}_\d", sig) or (args.ort == "horneburg" and sig.split("_")[0] == "KB014"):
         parser.error("Unzulässige Signatur")
     if (args.blind or args.detail or args.pruefen or args.speichern) and not args.bild:
         parser.error("--bild erforderlich")
