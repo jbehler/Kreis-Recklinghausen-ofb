@@ -491,5 +491,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Nummern können außer der Reihe stehen oder „0“ lauten (namenlose oder totgeborene Kinder): Wortlaut behalten, `--luecke` mit Begründung. „0“ gilt als ohne Nummer.
 - Durchgestrichene Namen: gültige Fassung ins Feld, gestrichene in die Bemerkung.
 
+### Festlegungen aus LA873_1 Bilder 115–170 (1826–1832)
+- „X pro Y“ oder „X für Y“ bei Paten: Y ins Feld, X als Vertretung in die Bemerkung.
+- „geb.“ bei männlichen Paten wörtlich, Vermerk „vermutlich Hofname“.
+- „Derselbe“ und „Dieselbe“ bei Zwillingen: Eltern übernehmen, vermerken, Zwillinge gegenseitig verweisen.
+- Uneheliche Kinder: Wohnort der Mutter in Vater_Ort_Hof mit Vermerk.
+- Steht beim Kind der Familienname: „Kind im Buch „…““ in die Bemerkung.
+- Randvermerk zum Tod gegen KB009: Abweichung nur vermerken, nicht angleichen.
+- n und u sind in der Hand von Pfarrer Vethacke oft gleich (Rensing/Reusing, Önting/Öuting). Eine Entscheidung nur nach deutlichen Stellen, sonst `?`.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
