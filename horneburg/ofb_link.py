@@ -1150,6 +1150,11 @@ for z, mm, fm, km, ist_heirat in _einheiten:
                   and (g["mann"] == mann if mann else g["frau"] == frau)), None)
         if f is not None:
             f["aus"].append(z)
+        else:
+            # Horneburger Familie, in der das Kind getauft ist und die genau diesen Elternteil hat
+            # (z. B. Vater des Bräutigams im Dattelner Aufgebot 1886, DAT_KB025-108-09)
+            f = next((g for g in fam_paar.values() if pid[km] in {pid.get(f"T:{t['ID']}:K") for t in g["taufen"]}
+                      and (g["mann"] == mann if mann else g["frau"] == frau)), None)
     if f is None:
         schl = (mann, frau) if mann and frau else ("EINZEL", z["ID"], mann, frau)
         f = aus_fam.setdefault(schl, {"mann": mann, "frau": frau, "heirat": [], "taufen": [], "auswaertig": True,

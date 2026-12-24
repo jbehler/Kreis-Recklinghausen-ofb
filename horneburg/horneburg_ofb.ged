@@ -427,6 +427,12 @@
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0029@
+0 @A00048@ INDI
+1 NAME Theodor Wilhelm /Großhonacker/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0031@
 0 @I00001@ INDI
 1 NAME Wernerus /Wulf/
 1 SEX M
@@ -55362,6 +55368,8 @@
 3 PAGE KB008_2, Bild 7, S. 5: 1868 Nr.5: Tod 24. März morgens 7 1/2 Uhr; Begr. 27. März
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=7 (ID HOR_KB008_2-007-05)
 1 NOTE Sterbeeintrag: Witwer, Musikus u. Holzschuhmacher
+1 NOTE Identifizierung: Heinrich Lukas, Holzschuhmacher, heiratete 1855 Lisette Möller (HOR_KB006_2-012-07). Ihr Sohn Wilhelm wurde 1859 getauft (HOR_KB006_1-043-15). Das Dattelner Aufgebot 1886 nennt als Va
+2 CONC ter des Bräutigams Wilhelm Lukas den Holzschuhmacher Heinrich Lukas in Horneburg und beide Eltern als verstorben (DAT_KB025-108-09).
 1 FAMS @F01510@
 0 @I05386@ INDI
 1 NAME Lisette /Möller/
@@ -57412,17 +57420,6 @@
 3 PAGE KB006_3, Bild 36, S. 34: 1859 Nr. 11; am 19ten neunzehnten September Nachmittags 3 Uhr; begr. 23 Sept.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=36 (ID HOR_KB006_3-036-04)
 1 NOTE Sterbeeintrag: unverehelicht; Horneburg
-0 @I05528@ INDI
-1 NAME Wilhelm /Lukas/
-1 SEX M
-1 CHR
-2 DATE 22 SEP 1859
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Wilh. Möller, Elisabeth Lukas
-2 SOUR @S31@
-3 PAGE KB006_1, Bild 43, S. 41: 22 September [1859]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=43 (ID HOR_KB006_1-043-15)
-1 FAMC @F01510@
 0 @I05529@ INDI
 1 NAME Theodor Wilhelm /Schwalfenberg/
 1 SEX M
@@ -69565,6 +69562,18 @@
 0 @I06283@ INDI
 1 NAME Wilhelm /Lucas/
 1 SEX M
+1 CHR
+2 DATE 22 SEP 1859
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Wilh. Möller, Elisabeth Lukas
+2 SOUR @S31@
+3 PAGE KB006_1, Bild 43, S. 41: 22 September [1859]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=43 (ID HOR_KB006_1-043-15)
+1 NOTE Identifizierung: Wilhelm Lukas, getauft am 22.9.1859 in Horneburg, geboren am 20.9.1859, Sohn des Holzschuhmachers Heinrich Lukas und der Lisette Möller (HOR_KB006_1-043-15), wurde 1886 in Datteln mit
+2 CONC  Auguste Großhonacker aufgeboten und am 1. März nach Dortmund zur Trauung entlassen. Das Aufgebot nennt ihn 26 J. 5 M. 4 T. alt (passt genau zum Geburtstag 20.9.1859), Vater Heinrich Lukas Holzschuhma
+2 CONC cher in Horneburg, beide Eltern tot, die Braut 21 J. 2 M. 2 T., Tochter des Bergmanns Theodor Wilhelm Großhonacker in Dortmund (DAT_KB025-108-09). Er ist der Vater der ab 1887 getauften Kinder von Wil
+2 CONC helm Lucas und Auguste Großhonacker, z. B. Bernard 1892 (HOR_KB007-055-02).
+1 FAMC @F01510@
 1 FAMS @F01688@
 0 @I06284@ INDI
 1 NAME Auguste /Grosshonnacke/
@@ -69591,6 +69600,9 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02192%2Fmets.xml&tx_dlf[page]=119 (ID STA_S_1913-115)
 1 NOTE Sterbeeintrag Standesamt: Ehefrau; Horneburg, Hauptstraße 20; † Horneburg, in seiner (des Ehemanns) Wohnung
 1 NOTE Standesamt: geb. zu Dortmund; Eltern: Tochter der Eheleute Bergmann Theodor Großhohnacker und geb. Pennekamp (Vorname unbekannt), beide gestorben und zuletzt wohnhaft in Dortmund; Ehe: verheiratet mit Bote Wilhelm Lucas
+1 NOTE Identifizierung: Auguste Großhonacker, 1886 21 J. 2 M. 2 T. alt, Tochter des Bergmanns Theodor Wilhelm Großhonacker in Dortmund, wurde 1886 in Datteln mit Wilhelm Lukas aufgeboten (DAT_KB025-108-09). 
+2 CONC Sie ist die Mutter der Kinder von Wilhelm Lucas, z. B. Bernard 1892 (HOR_KB007-055-02).
+1 FAMC @FA0031@
 1 FAMS @F01688@
 0 @I06285@ INDI
 1 NAME Antonia Sophia /Fischer/
@@ -102600,8 +102612,8 @@
 3 PAGE KB006_2, Bild 12, S. 10: den achten, 8ten Mai [1855]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_2/?pg=12 (ID HOR_KB006_2-012-07)
 1 CHIL @I05420@
-1 CHIL @I05528@
 1 CHIL @I05609@
+1 CHIL @I06283@
 0 @F01511@ FAM
 1 HUSB @I05399@
 1 WIFE @I05400@
@@ -104838,6 +104850,12 @@
 0 @F01688@ FAM
 1 HUSB @I06283@
 1 WIFE @I06284@
+1 MARR
+2 DATE 1 MAR 1886
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA21@
+3 PAGE KB025, Bild 108, Nr. 9: Aufgebot 1886, aufgeboten und nach Dortmund entlassen den 1. März
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=108 (ID DAT_KB025-108-09)
 1 CHIL @I06282@
 1 CHIL @I06376@
 1 CHIL @I06466@
@@ -105259,7 +105277,7 @@
 2 DATE 16 NOV 1895
 2 PLAC Ahsen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilh. Bomholt, Bern. Bomholt
-2 SOUR @SA21@
+2 SOUR @SA22@
 3 PAGE KB019, Bild 15, Nr. 3: 1895, November d. 16. sechszehnten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/?pg=15 (ID AHS_KB019-015-03)
 1 CHIL @I06468@
@@ -107456,7 +107474,7 @@
 2 DATE 27 APR 1909
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Hugo Hoppmann, Theodor Michels
-2 SOUR @SA22@
+2 SOUR @SA23@
 3 PAGE KB031, Bild 86, Nr. 10: siebenundzwanzigsten (27.) April [1909]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/?pg=86 (ID DAT_KB031-086-10)
 0 @F01959@ FAM
@@ -108903,7 +108921,7 @@
 1 MARR
 2 DATE 26 APR 1828
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA23@
+2 SOUR @SA24@
 3 PAGE KB016-01-H, Bild 11, Nr. b: unter dem 26ten April [1828] an Hr. Pastorn zu Thülen Dimittirt
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/?pg=11 (ID BRI_KB016-01-H-011-04)
 1 _AUSW J
@@ -108930,7 +108948,7 @@
 1 MARR
 2 DATE 1 AUG 1867
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA24@
+2 SOUR @SA25@
 3 PAGE 3-02, Bild 109, Nr. 439: am ersten August [1867]
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/?pg=109 (ID HUE_3-02-109-439)
 1 _AUSW J
@@ -108950,7 +108968,7 @@
 2 DATE 6 FEB 1869
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Johann Schweden, Gertrud Schwartzhoff
-2 SOUR @SA25@
+2 SOUR @SA26@
 3 PAGE KB006-01-H, Bild 42, Nr. 4: 1869 (neun und sechzig), den sechsten (6) Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=42 (ID EIK_KB006-01-H-042-04)
 1 _AUSW J
@@ -108969,7 +108987,7 @@
 2 DATE 4 NOV 1871
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Lamm?, Bertha Waterkotte
-2 SOUR @SA25@
+2 SOUR @SA26@
 3 PAGE KB006-01-H, Bild 58, Nr. 28: den vierten (4) November 1871
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=58 (ID EIK_KB006-01-H-058-28)
 1 _AUSW J
@@ -108989,7 +109007,7 @@
 2 DATE 9 JUL 1872
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Schmidt, Hermann Sträterhoff
-2 SOUR @SA26@
+2 SOUR @SA21@
 3 PAGE KB025, Bild 47, Nr. 15: neunten – 9. – Juli [1872]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=47 (ID DAT_KB025-047-15)
 1 _AUSW J
@@ -109007,7 +109025,7 @@
 2 DATE 4 SEP 1877
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Michels, Caspar Schröder
-2 SOUR @SA26@
+2 SOUR @SA21@
 3 PAGE KB025, Bild 74, Nr. 13: vierten – 4. – September [1877]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=74 (ID DAT_KB025-074-13)
 1 _AUSW J
@@ -109030,7 +109048,7 @@
 2 DATE 23 FEB 1884
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Heinr. Waterkotte, Wilhelm ?
-2 SOUR @SA25@
+2 SOUR @SA26@
 3 PAGE KB006-01-H, Bild 207, Nr. 13: den drei und zwanzigsten (23) Februar 1884
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=207 (ID EIK_KB006-01-H-207-13)
 1 _AUSW J
@@ -109136,6 +109154,11 @@
 1 _AUSW J
 1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
 1 CHIL @I06216@
+0 @FA0031@ FAM
+1 HUSB @A00048@
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @I06284@
 0 @S1@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB001_1
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/
@@ -109603,23 +109626,23 @@
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB020
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/
 0 @SA21@ SOUR
-1 TITL Kath. Kirchenbuch Ahsen, St. Marien, KB019
-1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
-0 @SA22@ SOUR
-1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB031
-1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/
-0 @SA23@ SOUR
-1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB016-01-H
-1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/
-0 @SA24@ SOUR
-1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 3-02
-1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/
-0 @SA25@ SOUR
-1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB006-01-H
-1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/
-0 @SA26@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB025
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/
+0 @SA22@ SOUR
+1 TITL Kath. Kirchenbuch Ahsen, St. Marien, KB019
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
+0 @SA23@ SOUR
+1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB031
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/
+0 @SA24@ SOUR
+1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB016-01-H
+1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/
+0 @SA25@ SOUR
+1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 3-02
+1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/
+0 @SA26@ SOUR
+1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB006-01-H
+1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/
 0 @SA27@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB019-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/
