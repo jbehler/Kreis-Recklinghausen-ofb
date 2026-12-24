@@ -20,7 +20,7 @@ Taufen liegen in `oer/agenten/`, Heiraten in `oer/agenten/heiraten/`, Sterbefäl
 | 1815–1874 | P 7 Nr. 873 | P 7 Nr. 873 | P 7 Nr. 873, KB009 bis 1854 |
 
 Angaben laut Matricula und Titel des Landesarchivs. P 7 Nr. 873 ist nur an Stichproben angesehen (Bilder 1–6, 60, 150, 250, 350, 450, 602: Taufen und Sterbefälle). Ob alle Jahrgänge und Heiraten enthalten sind, ist noch zu prüfen. Die Erfassung ist dafür noch nicht eingerichtet, weil der Band alle drei Arten mischt.
-Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR003/ZR004, ZR005/ZR006, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Wie Zweitschriften erfasst werden, entscheidet Jörg. Bis dahin nur ZR001, ZR003 und ZR005.
+Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR003/ZR004, ZR005/ZR006, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Wie Zweitschriften erfasst werden, entscheidet Jörg. Bis dahin nur ZR001, ZR003, ZR005, ZR007 und ZR011. ZR014 und ZR015 (1811) sind wie ZR009/ZR010 Aufgebote, nicht Trauungen.
 
 ## KB003_1 Taufen 1725–1781
 - Bild 1 Deckblatt, Bild 2 Titelblatt, ab Bild 3 Taufen. Erste Seiten fleckig, Ränder beschädigt.
@@ -414,9 +414,20 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Mutter „X genannt Y“: Y ist nach mehreren Belegen meist ihr Geburtsname. ZR001-001-01 sagt „Ossenkamp gebohren Zumbrinck“, ZR003-019-02 „Ossenkamp genannt Zumbrinck“. Der Index von ZR005 nennt Adolphina Schulte, Gertrud Müller und Anna Catharina Kalfhaus, die in ZR001 „Koop genannt Schulte“, „Albrinck genannt Müller“ und „Tigges genannt Kalfus?“ heißen. Bis zur Entscheidung bleibt der Wortlaut im Feld.
 
 ### Hinweise zu ZR005 (1811)
-- Bis zum Frühjahr Urkunden von Pastor Brandeburg wie 1810. Spätestens im Juli 1811 führt die Mairie Recklinghausen das Register: andere Hände, der Vater zeigt selbst an, mehrere Unterschriften.
+- Bis zum 4. März 1811 Urkunden von Pastor Brandeburg wie 1810. Ab der Urkunde vom 16. April 1811 führt die Mairie Recklinghausen das Register: andere Hände, der Vater zeigt selbst an, mehrere Unterschriften.
 - Bilder 14 und 15: alphabetischer Index mit Kind, beiden Eltern, Tag der Urkunde und Blatt. Er nennt die Mütter mit eigenem Familiennamen. Steht dieser nicht in der Urkunde, nur in die Bemerkung.
 - Mutter in den späteren Urkunden nur mit einem Namen: diesen eintragen.
+
+### Festlegungen aus ZR005
+- Vollständig nach dem Index: 22 Urkunden, 22 Kinder. Der Index nennt bei allen fünf Müttern „X genannt Y“ den Namen Y.
+- Vater „X geborner Y“ ganz in Vater_Nachname. Kind, das gleich nach der Geburt starb und keinen Namen hat (012-01): Eintrag mit leerem Vornamen, keine `!`-Zeile.
+
+## ZR007 (1809) und ZR011 (1810) Trauungen
+- Erfassung als Heiraten in `oer/agenten/heiraten/`. Zivile Trauungsurkunden von Pastor Brandeburg vor der „hiesigen Zivilstandes Behörde“, Fließtext, je Seite eine Urkunde, der Schluss oft auf der nächsten Seite.
+- Datum_ISO ist der Tag der Trauung, Uhrzeit in die Bemerkung. Fehlt eine Nummer: „ohne Nummer“.
+- Alter in Jahren, Monaten und Tagen, Stand, Wohnort und Witwenstand vollständig. Eltern mit Stand, Ort und „verlebt“ in Br_Eltern und Braut_Eltern. Das Geburtsdatum nicht ausrechnen.
+- Meist vier Zeugen mit „verwandt“ oder „nicht verwandt“: drei in die Zeugenfelder, den vierten und die Verwandtschaft in die Bemerkung.
+- Vermerk über das Proklamationsregister (Seite) und fehlenden Einspruch in die Bemerkung. Randeinschübe an ihre Stelle im Text setzen und vermerken.
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
