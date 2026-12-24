@@ -29345,9 +29345,26 @@
 0 @I03446@ INDI
 1 NAME Gisbertina /Buse/
 1 SEX F
+1 DEAT
+2 DATE 12 DEC 1829
+2 CAUS Auszehrung
+2 AGE 70 J.
+2 SOUR @S5@
+3 PAGE KB005, Bild 31, S. 50-51: d. 12ten Xber [1829] Nachmittags 2 Uhr, begr. d. 14ten Xber
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-04)
+1 BURI
+2 DATE 14 DEC 1829
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 31, S. 50-51: d. 12ten Xber [1829] Nachmittags 2 Uhr, begr. d. 14ten Xber
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-04)
+1 NOTE Sterbeeintrag: Ehefrau
 1 NOTE Identifizierung: Bei der Heirat von Gisbertina Buse mit Gerhard Anton Wilhelm Rombeck am 17.10.1786 (HOR_KB004-009-05) und bei der Heirat von Loisa Buse (vidua Schwarzhof vulgo Klems) mit Franz Möller
 2 CONC  am 13.6.1796 (HOR_KB004-012-01) sind exakt dieselben Eltern Maximilian Friedrich Buse und Josina Christina Homburg genannt. Beim ersten Kind von Franz Möller und Maria Lovisa Buse am 22.3.1796 ist Gi
 2 CONC sbertina Buse condicta Rombeck Taufpatin (HOR_KB003-020-14). Herkunft und Heirat der Eltern sind als zukünftige Aufgabe in offene_faelle.md festgehalten. Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Gisbertina Buse, Tochter von Maximilian Friedrich Buse und Josina Christina Homburg, heiratete am 17.10.1786 in Horneburg Gerhard Anton Wilhelm Rombeck (HOR_KB004-009-05). Am 12.12.18
+2 CONC 29 starb in Horneburg die 70-jährige Ehefrau Gisbertina Buse genannt Rombeck und hinterließ ihren Gatten und einen majorennen Sohn (HOR_KB005-031-04). Ihr Ehemann Anton Rombeck starb 1836 als Witwer d
+2 CONC er Gisbertina Buse (HOR_KB006_3-006-02). Entscheidung Jörg 12/2026.
 1 FAMC @FA0021@
 1 FAMS @F01081@
 0 @I03447@ INDI
@@ -29610,20 +29627,22 @@
 1 NOTE Sterbeeintrag: No. 6
 1 FAMC @F01060@
 1 FAMS @F01211@
-0 @I03472@ INDI
-1 NAME Joannes Georgius Josephus /Buse/
-1 SEX M
-1 CHR
-2 DATE 8 OCT 1787
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Joannes Georgius Stratman, Angela Elisabetha Rombeck
-2 SOUR @S7@
-3 PAGE KB003, Bild 12, S. 15: 8va octobris [1787]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=12 (ID HOR_KB003-012-10)
-1 FAMC @F01086@
 0 @I03473@ INDI
 1 NAME Bernardina /Buse/
 1 SEX F
+1 DEAT
+2 DATE 17 NOV 1787
+2 SOUR @S5@
+3 PAGE KB005, Bild 7, S. 5: 17ma 9bris 1787, et 19 eiusd. sepulta
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=7 (ID HOR_KB005-007-23)
+1 BURI
+2 DATE 19 NOV 1787
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 7, S. 5: 17ma 9bris 1787, et 19 eiusd. sepulta
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=7 (ID HOR_KB005-007-23)
+1 NOTE Identifizierung: Bernardina Buse ließ am 8.10.1787 in Horneburg ihren unehelichen Sohn Joannes Georgius Josephus taufen (HOR_KB003-012-10). Knapp sechs Wochen später, am 17.11.1787, starb Bernardina B
+2 CONC use in Horneburg (HOR_KB005-007-23). Sie ist die einzige Namensträgerin in Horneburg. Entscheidung Jörg 12/2026.
 1 FAMS @F01086@
 0 @I03474@ INDI
 1 NAME Joannes Adolphus Christophorus /Behler/
@@ -29657,20 +29676,6 @@
 1 NAME Maria Margaretha /Rifte/
 1 SEX F
 1 FAMS @F01087@
-0 @I03478@ INDI
-1 NAME Bernardina /Buse/
-1 SEX F
-1 DEAT
-2 DATE 17 NOV 1787
-2 SOUR @S5@
-3 PAGE KB005, Bild 7, S. 5: 17ma 9bris 1787, et 19 eiusd. sepulta
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=7 (ID HOR_KB005-007-23)
-1 BURI
-2 DATE 19 NOV 1787
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 7, S. 5: 17ma 9bris 1787, et 19 eiusd. sepulta
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=7 (ID HOR_KB005-007-23)
 0 @I03479@ INDI
 1 NAME Caspar /Schulte Hubert/
 1 SEX M
@@ -40968,12 +40973,61 @@
 2 CONC 47 starb Elisabeth Möller geb. Tacke als Ehefrau des Fassbinders Wilhelm Möller (HOR_KB006_3-020-02). Entscheidung Jörg 12/2026.
 1 FAMC @F01279@
 0 @I04386@ INDI
-1 NAME Johann Georg Joseph /Buse/
+1 NAME Joannes Georgius Josephus /Buse/
 1 SEX M
+1 CHR
+2 DATE 8 OCT 1787
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Joannes Georgius Stratman, Angela Elisabetha Rombeck
+2 SOUR @S7@
+3 PAGE KB003, Bild 12, S. 15: 8va octobris [1787]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=12 (ID HOR_KB003-012-10)
+1 DEAT
+2 DATE 28 MAY 1867
+2 CAUS Altersschwäche
+2 AGE 81 J.
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 6, S. 4: 1867 Nr.6: Tod 28. Mai morgens 7 Uhr; Begr. 31. Mai
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=6 (ID HOR_KB008_2-006-03)
+1 BURI
+2 DATE 31 MAY 1867
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 6, S. 4: 1867 Nr.6: Tod 28. Mai morgens 7 Uhr; Begr. 31. Mai
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=6 (ID HOR_KB008_2-006-03)
+1 NOTE Sterbeeintrag: Witwer, Wollspinner?
+1 NOTE Identifizierung: Joannes Georgius Josephus Buse wurde am 8.10.1787 als Sohn der Bernardina Buse in Horneburg getauft (HOR_KB003-012-10). Am 8.9.1818 wurde der Jüngling Johann Georg Joseph Buse nach dr
+2 CONC eimaligem Aufgebot in Horneburg zur Trauung mit Catharina Benterbusch nach Datteln entlassen (HOR_KB004-020-06). Alle drei Vornamen stimmen exakt überein, und sein Alter von 56 Jahren bei der zweiten 
+2 CONC Ehe 1843 (HOR_KB006_2-007-08) führt ebenfalls auf 1787. Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Der Wollspinner Johann Georg Joseph Buse war seit dem Tod seiner ersten Frau Catharina Benterbusch am 14.12.1839 (HOR_KB006_3-011-06) Witwer (HOR_KB004-020-06). Am 17.6.1843 heiratete
+2 CONC  der 56-jährige Witwer und Wollspinner Joseph Buse in Horneburg in zweiter Ehe die Witwe Gertrud Scheimann genannt Jochem (HOR_KB006_2-007-08). Beruf, Witwerstand und das auf 1787 führende Alter stimm
+2 CONC en exakt überein. Bei der Taufe seines Enkels Gertrud Agnes Buse 1851 ist seine zweite Frau Gertrud Buse Patin (HOR_KB006_1-027-05). Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Am 28.5.1867 starb in Horneburg der 81-jährige Witwer und Wollspinner Joseph Buse, Witwer der Gertrud Falweiher, und hinterließ zwei majorenne Kinder (HOR_KB008_2-006-03). Beruf, Witw
+2 CONC erstand nach Gertruds Tod 1862 (HOR_KB006_3-043-05) und das Alter (getauft 8.10.1787 (HOR_KB003-012-10)) belegen die Identität mit dem 1843 zum zweiten Mal verheirateten Wollspinner Joseph Buse (HOR_K
+2 CONC B006_2-007-08). Entscheidung Jörg 12/2026.
+1 FAMC @F01086@
 1 FAMS @F01289@
+1 FAMS @F01446@
 0 @I04387@ INDI
 1 NAME Anna Cath. /Benterbusch/
 1 SEX F
+1 DEAT
+2 DATE 14 DEC 1839
+2 CAUS Gicht
+2 AGE 43 J.
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 11, S. 9: den vierzehnten December 1839 mittags ein Uhr; begr. 17. December
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=11 (ID HOR_KB006_3-011-06)
+1 BURI
+2 DATE 17 DEC 1839
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 11, S. 9: den vierzehnten December 1839 mittags ein Uhr; begr. 17. December
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=11 (ID HOR_KB006_3-011-06)
+1 NOTE Sterbeeintrag: Ehefrau
+1 NOTE Identifizierung: Catharina Benterbusch heiratete am 8.9.1818 Johann Georg Joseph Buse (HOR_KB004-020-06). Am 14.12.1839 starb in Horneburg die 43-jährige Ehefrau Catharina Buse geb. Benterbusch und hi
+2 CONC nterließ ihren Gatten und vier minorenne Kinder (HOR_KB006_3-011-06), genau die vier im Dezember 1839 noch lebenden Kinder der Eheleute (Friedrich Wilhelm, Licetta, Wilhelm und Maria Agnes). Entscheid
+2 CONC ung Jörg 12/2026.
 1 FAMS @F01289@
 0 @I04388@ INDI
 1 NAME Johann Heinrich /Schwarzhoff/
@@ -41888,17 +41942,6 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=44 (ID HOR_KB003-044-08)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Schulte-1817
 1 FAMC @F01273@
-0 @I04445@ INDI
-1 NAME Friderich Wilhelm /Buse/
-1 SEX M
-1 CHR
-2 DATE 25 MAR 1821
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Friderich Rombeck, Agnes Benterbusch
-2 SOUR @S7@
-3 PAGE KB003, Bild 44, S. 74: d. 25ten März
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=44 (ID HOR_KB003-044-09)
-1 FAMC @F01289@
 0 @I04446@ INDI
 1 NAME Theodor Henrich Wilhelm /Möller/
 1 SEX M
@@ -44856,23 +44899,6 @@
 1 NAME Wilhelmina /Stalherm/
 1 SEX F
 1 FAMS @F01339@
-0 @I04636@ INDI
-1 NAME Gisbertina /Buse/
-1 SEX F
-1 DEAT
-2 DATE 12 DEC 1829
-2 CAUS Auszehrung
-2 AGE 70 J.
-2 SOUR @S5@
-3 PAGE KB005, Bild 31, S. 50-51: d. 12ten Xber [1829] Nachmittags 2 Uhr, begr. d. 14ten Xber
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-04)
-1 BURI
-2 DATE 14 DEC 1829
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 31, S. 50-51: d. 12ten Xber [1829] Nachmittags 2 Uhr, begr. d. 14ten Xber
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-04)
-1 NOTE Sterbeeintrag: Ehefrau
 0 @I04637@ INDI
 1 NAME Georg Friderick /Neudorf/
 1 SEX M
@@ -47181,8 +47207,30 @@
 1 FAMS @F01371@
 0 @I04802@ INDI
 1 NAME Gertrud /Scheimann/
+2 NICK Scheimann genannt Jochem
 1 SEX F
+1 DEAT
+2 DATE 27 SEP 1862
+2 CAUS Schwindsucht
+2 AGE 60 J.
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 43, S. 41: 1862 Nr. 13; den sieben (acht gestr.) und zwanzigsten 27 September 1 Uhr Nachts; begr. 30 September
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=43 (ID HOR_KB006_3-043-05)
+1 BURI
+2 DATE 30 SEP 1862
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 43, S. 41: 1862 Nr. 13; den sieben (acht gestr.) und zwanzigsten 27 September 1 Uhr Nachts; begr. 30 September
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=43 (ID HOR_KB006_3-043-05)
+1 NOTE Sterbeeintrag: Ehefrau; Horneburg
+1 NOTE Identifizierung: Gertrud Scheimann war in erster Ehe mit dem Schneider Theodor Jochem verheiratet, mit dem sie 1835 die Tochter Maria Gertrud taufen ließ (HOR_KB006_1-006-04). Nach dem Tod ihres Manne
+2 CONC s am 9.8.1840 (HOR_KB006_3-012-05) heiratete die 40-jährige Witwe Gertrud Scheimann genannt Jochem am 17.6.1843 in Horneburg den Witwer und Wollspinner Joseph Buse (HOR_KB006_2-007-08). Entscheidung J
+2 CONC örg 12/2026.
+1 NOTE Identifizierung: Am 27.9.1862 starb in Horneburg im Alter von 60 Jahren Gertrud Falweiher, Ehefrau des Wollspinners Joseph Buse, und hinterließ ihren Gatten (HOR_KB006_3-043-05). Vorname, Alter (60 J.
+2 CONC  gegenüber 40 J. bei der Heirat 1843) und Ehemann passen exakt zu Gertrud Scheimann genannt Jochem (HOR_KB006_2-007-08). Die Lesung Falweiher (auch beim Tod ihres Mannes 1867 (HOR_KB008_2-006-03)) wur
+2 CONC de am Original bestätigt. Entscheidung Jörg 12/2026.
 1 FAMS @F01371@
+1 FAMS @F01446@
 0 @I04803@ INDI
 1 NAME Johannes Theodor Wilhelmus /Küper/
 2 NICK Küper genannt Keppeler
@@ -49054,23 +49102,6 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=12 (ID HOR_KB006_3-012-04)
 1 NOTE Sterbeeintrag: Kind
 1 FAMC @F01328@
-0 @I04935@ INDI
-1 NAME Catharina /Benterbusch/
-1 SEX F
-1 DEAT
-2 DATE 14 DEC 1839
-2 CAUS Gicht
-2 AGE 43 J.
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 11, S. 9: den vierzehnten December 1839 mittags ein Uhr; begr. 17. December
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=11 (ID HOR_KB006_3-011-06)
-1 BURI
-2 DATE 17 DEC 1839
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 11, S. 9: den vierzehnten December 1839 mittags ein Uhr; begr. 17. December
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=11 (ID HOR_KB006_3-011-06)
-1 NOTE Sterbeeintrag: Ehefrau
 0 @I04936@ INDI
 1 NAME Franz /Plumpe/
 1 SEX M
@@ -50977,15 +51008,6 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=20 (ID HOR_KB006_3-020-05)
 1 NOTE Sterbeeintrag: Kind
 1 FAMC @F01410@
-0 @I05088@ INDI
-1 NAME Joseph /Buse/
-1 SEX M
-1 FAMS @F01446@
-0 @I05089@ INDI
-1 NAME Gertrud /Scheimann/
-2 NICK Scheimann genannt Jochem
-1 SEX F
-1 FAMS @F01446@
 0 @I05090@ INDI
 1 NAME Anna Francisca /Auverkamp/
 1 SEX F
@@ -53174,6 +53196,13 @@
 0 @I05234@ INDI
 1 NAME Friderich Wilhelm /Buse/
 1 SEX M
+1 CHR
+2 DATE 25 MAR 1821
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Friderich Rombeck, Agnes Benterbusch
+2 SOUR @S7@
+3 PAGE KB003, Bild 44, S. 74: d. 25ten März
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=44 (ID HOR_KB003-044-09)
 1 DEAT
 2 DATE 24 OCT 1877
 2 CAUS Abzehrungs-Krankheit
@@ -53199,6 +53228,15 @@
 1 NOTE Identifizierung: Friderich Wilhelm Buse ⚭ Catharina Rottmann heirateten am 1.1849 in Horneburg (HOR_KB006_2-009-07). Die Kinder des Paares wurden in Horneburg getauft: Antonia Elisabeth 10.12.1861 (HO
 2 CONC R_KB006_1-047-04), Friedrich Wilhelm 15.2.1864 (HOR_KB007-005-01), Anna Maria 14.2.1866 (HOR_KB007-009-02), Johann Heinrich 26.3.1868 (HOR_KB007-013-06). In den Taufen heißt die Mutter Anna, Anna Cath
 2 CONC arina oder Anna Maria Rottmann, der Vater ist Dachdecker. Ein anderes Paar Buse und Rottmann gibt es in Horneburg nicht. (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Friderich Wilhelm Buse wurde am 24.3.1821 geboren und am 25.3.1821 als Sohn des Wollspinners Joseph Buse und der Catharina Benterbusch in Horneburg getauft (HOR_KB003-044-09). Im Janu
+2 CONC ar 1849 wurde Friderich Wilhelm Buse mit Catharina Rottmann nach Castrop zur Trauung entlassen (HOR_KB006_2-009-07). Beim Tod am 22./24.10.1877 nennt das Standesamt 56 Jahre und Geburtsort Horneburg (
+2 CONC STA_S_1877-090) (HOR_KB008_2-027-05), was exakt auf 1821 führt. Bei seinen ersten Kindern sind Großvater Joseph Buse 1849 (HOR_KB006_1-025-01) und Stiefgroßmutter Gertrud Buse 1851 (HOR_KB006_1-027-05
+2 CONC ) Paten. Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Wilhelm Buse, Dachdecker (22 J. 11 M. 20 T., geboren um Mai 1855), Sohn des Dachdeckers Friedrich Buse in Horneburg, heiratete am 14.5.1878 in Horneburg Maria Francisca Breukmann (Les
+2 CONC ung Buse am Original bestätigt) (HOR_KB008_1-005-01). Bereits am 25.10.1877 hatte der Schieferdecker Wilhelm Buse als Sohn den Tod seines Vaters Friedrich Wilhelm Buse angezeigt (STA_S_1877-090). Die 
+2 CONC Ahsener Taufe seines Sohnes Johann Wilhelm Christoph am 8.2.1880 nennt die Eltern Dachdecker Wilhelm Buse (Horneburg) und Maria Breuckmann sowie als Patin Anna Roßmann [Rottmann] Wittwe Buse (AHS_KB01
+2 CONC 5-060-04). Elternfamilie belegt durch (HOR_KB006_2-009-07). Entscheidung Jörg 12/2026.
+1 FAMC @F01289@
 1 FAMS @F01474@
 0 @I05235@ INDI
 1 NAME Anna Catharina /Rottmann/
@@ -56997,7 +57035,7 @@
 1 SEX F
 1 FAMS @F01531@
 0 @I05494@ INDI
-1 NAME Friedrich Wilhelm /Volkmann/
+1 NAME Friedrich Wilhelm /Vokmann/
 1 SEX M
 1 CHR
 2 DATE 4 DEC 1858
@@ -57006,10 +57044,28 @@
 2 SOUR @S31@
 3 PAGE KB006_1, Bild 41, S. 39: 4t Decemb [1858]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=41 (ID HOR_KB006_1-041-19)
-1 NOTE Taufeintrag unsicher: Vater_NN
+1 DEAT
+2 DATE 31 OCT 1859
+2 CAUS Abzehrungs Krankheit
+2 AGE 11 M.
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 36, S. 34: 1859 Nr. 13; den 31t ein und dreißigsten October Nachts 12 Uhr; begr. 4 November
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=36 (ID HOR_KB006_3-036-06)
+1 BURI
+2 DATE 4 NOV 1859
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 36, S. 34: 1859 Nr. 13; den 31t ein und dreißigsten October Nachts 12 Uhr; begr. 4 November
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=36 (ID HOR_KB006_3-036-06)
+1 NOTE Sterbeeintrag: Kind; Horneburg
+1 NOTE Identifizierung: Wilhelm Wegmann wurde am 4.11.1858 als Sohn des Leinwebers Franz Wegmann und der Elisabeth Schülken geboren und am 7.11.1858 getauft (HOR_KB006_1-040-17). Der Sterbeeintrag vom 31.10.
+2 CONC 1859 nennt dagegen Friedrich Wilhelm Vokmann?, 11 Monate, Sohn des Tagelöhners Joseph Vokmann? (HOR_KB006_3-036-06) – nicht dieselbe Person.
+1 NOTE Identifizierung: Friedrich Wilhelm Vokmann, Sohn des Tagelöhners Joseph Vokmann und der Elisabeth Buse, wurde am 1.12.1858 geboren und am 4.12.1858 in Horneburg getauft (HOR_KB006_1-041-19). Der Taufe
+2 CONC intrag trägt den Randvermerk gestorben 1859 31 Octob, exakt passend zum Sterbeeintrag vom 31.10.1859 im Alter von 11 Monaten (HOR_KB006_3-036-06). Beide Lesungen Vokmann am Original bestätigt. Entsche
+2 CONC idung Jörg 12/2026.
 1 FAMC @F01526@
 0 @I05495@ INDI
-1 NAME Joseph /Volkmann/
+1 NAME Joseph /Vokmann/
 1 SEX M
 1 FAMS @F01526@
 0 @I05496@ INDI
@@ -57502,6 +57558,9 @@
 3 PAGE KB006_3, Bild 36, S. 34: 1859 Nr. 14; den sechzehnten 16 December Mittags 12 Uhr; begr. 20 December
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=36 (ID HOR_KB006_3-036-07)
 1 NOTE Sterbeeintrag: Kind; Horneburg
+1 NOTE Identifizierung: Das am 16.12.1859 in Horneburg nach der Nottaufe gestorbene unbenannte Kind war laut Sterbeeintrag ein Kind des Tagelöhners Joseph Vokmann und der Elisabeth Buse (HOR_KB006_3-036-07) 
+2 CONC und gehört damit zur Familie der Taufe von 1858 (HOR_KB006_1-041-19). Lesung Vokmann am Original bestätigt. Entscheidung Jörg 12/2026.
+1 FAMC @F01526@
 0 @I05535@ INDI
 1 NAME Melchior /Tillmann/
 1 SEX M
@@ -57759,6 +57818,9 @@
 3 PAGE KB006_3, Bild 38, S. 36: 1860 Nr. 9; am 29 October Abends 9 Uhr; begr. 2 Nov.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=38 (ID HOR_KB006_3-038-02)
 1 NOTE Sterbeeintrag: Kind; Horneburg
+1 NOTE Identifizierung: Der am 29.10.1860 in Horneburg nach der Nottaufe gestorbene unbenannte Knabe war laut Sterbeeintrag ein Kind des Tagelöhners Joseph Vockmann und der Elisabeth Buse (HOR_KB006_3-038-02
+2 CONC ) und gehört damit zur Familie der Taufe von 1858 (HOR_KB006_1-041-19). Lesung Vockmann am Original bestätigt. Entscheidung Jörg 12/2026.
+1 FAMC @F01526@
 0 @I05553@ INDI
 1 NAME Hermann /Spörkel/
 1 SEX M
@@ -58556,23 +58618,6 @@
 1 NOTE Identifizierung: Das am 17.9.1862 auf die Geburt gestorbene Mädchen des Ackerers Bernard Abenhard und der Anna Maria Ortwerth (HOR_KB006_3-043-04) gehört zur Familie der am 17.9.1861 geschlossenen Ehe
 2 CONC  Bernard Abenhard × Anna Maria Elisabeth Orthwerth (HOR_KB006_2-016-01). Entscheidung Jörg 12/2026.
 1 FAMC @F01542@
-0 @I05599@ INDI
-1 NAME Gertrud /Falweiher/
-1 SEX F
-1 DEAT
-2 DATE 27 SEP 1862
-2 CAUS Schwindsucht
-2 AGE 60 J.
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 43, S. 41: 1862 Nr. 13; den sieben (acht gestr.) und zwanzigsten 27 September 1 Uhr Nachts; begr. 30 September
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=43 (ID HOR_KB006_3-043-05)
-1 BURI
-2 DATE 30 SEP 1862
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 43, S. 41: 1862 Nr. 13; den sieben (acht gestr.) und zwanzigsten 27 September 1 Uhr Nachts; begr. 30 September
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=43 (ID HOR_KB006_3-043-05)
-1 NOTE Sterbeeintrag: Ehefrau; Horneburg
 0 @I05600@ INDI
 1 NAME Wilhelm /Scholle/
 1 SEX M
@@ -60108,23 +60153,6 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Schlüter-450
 1 FAMC @F01563@
 1 FAMS @F01682@
-0 @I05697@ INDI
-1 NAME Joseph /Buse/
-1 SEX M
-1 DEAT
-2 DATE 28 MAY 1867
-2 CAUS Altersschwäche
-2 AGE 81 J.
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 6, S. 4: 1867 Nr.6: Tod 28. Mai morgens 7 Uhr; Begr. 31. Mai
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=6 (ID HOR_KB008_2-006-03)
-1 BURI
-2 DATE 31 MAY 1867
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 6, S. 4: 1867 Nr.6: Tod 28. Mai morgens 7 Uhr; Begr. 31. Mai
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=6 (ID HOR_KB008_2-006-03)
-1 NOTE Sterbeeintrag: Witwer, Wollspinner?
 0 @I05698@ INDI
 1 NAME Josephine /Fimpeler/
 1 SEX F
@@ -60493,8 +60521,12 @@
 1 NOTE Identifizierung: Friderich Wilhelm Buse ⚭ Catharina Rottmann heirateten am 1.1849 in Horneburg (HOR_KB006_2-009-07). Die Kinder des Paares wurden in Horneburg getauft: Antonia Elisabeth 10.12.1861 (HO
 2 CONC R_KB006_1-047-04), Friedrich Wilhelm 15.2.1864 (HOR_KB007-005-01), Anna Maria 14.2.1866 (HOR_KB007-009-02), Johann Heinrich 26.3.1868 (HOR_KB007-013-06). In den Taufen heißt die Mutter Anna, Anna Cath
 2 CONC arina oder Anna Maria Rottmann, der Vater ist Dachdecker. Ein anderes Paar Buse und Rottmann gibt es in Horneburg nicht. (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Johann Heinrich Buse, Schuhmacher, geboren am 24.3.1868 und getauft am 26.3.1868 als Sohn des Dachdeckers Friedrich Buse (HOR_KB007-013-06), heiratete am 14.8.1888 in Horneburg Maria 
+2 CONC Krimpmann, Tochter des Kötters Bernard Krimpmann in Meckinghoven (Lesung Buse am Original bestätigt) (HOR_KB008_1-010-04). Fünf Wochen später, am 23.9.1888, ließ der Schuhmacher Heinrich Buse in Horne
+2 CONC burg seine eheliche Tochter Anna Bernardina taufen, mit Brautvater Bernard Krimpmann als Paten (HOR_KB007-047-08). Im Taufeintrag steht als Vorname der Mutter versehentlich Anna statt Maria (Original 
+2 CONC von Jörg geprüft). Entscheidung Jörg 12/2026.
 1 FAMC @F01474@
-1 FAMS @F01666@
+1 FAMS @F01663@
 0 @I05717@ INDI
 1 NAME Johann Heinrich /Wiesmann/
 1 SEX M
@@ -63909,8 +63941,13 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Elfert-22
 1 FAMC @F01612@
 0 @I05918@ INDI
-1 NAME Wilhelm /Bese/
+1 NAME Wilhelm /Buse/
 1 SEX M
+1 NOTE Identifizierung: Wilhelm Buse, Dachdecker (22 J. 11 M. 20 T., geboren um Mai 1855), Sohn des Dachdeckers Friedrich Buse in Horneburg, heiratete am 14.5.1878 in Horneburg Maria Francisca Breukmann (Les
+2 CONC ung Buse am Original bestätigt) (HOR_KB008_1-005-01). Bereits am 25.10.1877 hatte der Schieferdecker Wilhelm Buse als Sohn den Tod seines Vaters Friedrich Wilhelm Buse angezeigt (STA_S_1877-090). Die 
+2 CONC Ahsener Taufe seines Sohnes Johann Wilhelm Christoph am 8.2.1880 nennt die Eltern Dachdecker Wilhelm Buse (Horneburg) und Maria Breuckmann sowie als Patin Anna Roßmann [Rottmann] Wittwe Buse (AHS_KB01
+2 CONC 5-060-04). Elternfamilie belegt durch (HOR_KB006_2-009-07). Entscheidung Jörg 12/2026.
+1 FAMC @F01474@
 1 FAMS @F01615@
 0 @I05919@ INDI
 1 NAME Maria Francisca /Breukmann/
@@ -67795,7 +67832,7 @@
 0 @I06160@ INDI
 1 NAME Maria /Krimpmann/
 1 SEX F
-1 FAMS @F01666@
+1 FAMS @F01663@
 0 @I06161@ INDI
 1 NAME Anna Bernardina /Buse/
 1 SEX F
@@ -67806,15 +67843,11 @@
 2 SOUR @S57@
 3 PAGE KB007, Bild 47, S. 45: 23 September [1888]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=47 (ID HOR_KB007-047-08)
+1 NOTE Identifizierung: Johann Heinrich Buse, Schuhmacher, geboren am 24.3.1868 und getauft am 26.3.1868 als Sohn des Dachdeckers Friedrich Buse (HOR_KB007-013-06), heiratete am 14.8.1888 in Horneburg Maria 
+2 CONC Krimpmann, Tochter des Kötters Bernard Krimpmann in Meckinghoven (Lesung Buse am Original bestätigt) (HOR_KB008_1-010-04). Fünf Wochen später, am 23.9.1888, ließ der Schuhmacher Heinrich Buse in Horne
+2 CONC burg seine eheliche Tochter Anna Bernardina taufen, mit Brautvater Bernard Krimpmann als Paten (HOR_KB007-047-08). Im Taufeintrag steht als Vorname der Mutter versehentlich Anna statt Maria (Original 
+2 CONC von Jörg geprüft). Entscheidung Jörg 12/2026.
 1 FAMC @F01663@
-0 @I06162@ INDI
-1 NAME Heinrich /Buse/
-1 SEX M
-1 FAMS @F01663@
-0 @I06163@ INDI
-1 NAME Anna /Krimpmann/
-1 SEX F
-1 FAMS @F01663@
 0 @I06164@ INDI
 1 NAME Maria Anna /Benke/
 1 SEX F
@@ -91665,25 +91698,6 @@
 1 NAME Elisabeth /Hamphoff/
 1 SEX F
 1 FAMS @F02094@
-0 @I08088@ INDI
-1 NAME Friedrich Wilhelm /Vokmann/
-1 SEX M
-1 DEAT
-2 DATE 31 OCT 1859
-2 CAUS Abzehrungs Krankheit
-2 AGE 11 M.
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 36, S. 34: 1859 Nr. 13; den 31t ein und dreißigsten October Nachts 12 Uhr; begr. 4 November
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=36 (ID HOR_KB006_3-036-06)
-1 BURI
-2 DATE 4 NOV 1859
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 36, S. 34: 1859 Nr. 13; den 31t ein und dreißigsten October Nachts 12 Uhr; begr. 4 November
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=36 (ID HOR_KB006_3-036-06)
-1 NOTE Sterbeeintrag: Kind; Horneburg
-1 NOTE Identifizierung: Wilhelm Wegmann wurde am 4.11.1858 als Sohn des Leinwebers Franz Wegmann und der Elisabeth Schülken geboren und am 7.11.1858 getauft (HOR_KB006_1-040-17). Der Sterbeeintrag vom 31.10.
-2 CONC 1859 nennt dagegen Friedrich Wilhelm Vokmann?, 11 Monate, Sohn des Tagelöhners Joseph Vokmann? (HOR_KB006_3-036-06) – nicht dieselbe Person.
 0 @F00001@ FAM
 1 HUSB @I00002@
 1 WIFE @I00003@
@@ -98569,7 +98583,7 @@
 1 CHIL @I03468@
 0 @F01086@ FAM
 1 WIFE @I03473@
-1 CHIL @I03472@
+1 CHIL @I04386@
 0 @F01087@ FAM
 1 HUSB @I03476@
 1 WIFE @I03477@
@@ -100420,13 +100434,13 @@
 3 PAGE KB004, Bild 20, S. 26-27: am 8ten 7ber [1818] (Nr. 4))
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=20 (ID HOR_KB004-020-06)
 1 CHIL @I04395@
-1 CHIL @I04445@
 1 CHIL @I04509@
 1 CHIL @I04576@
 1 CHIL @I04632@
 1 CHIL @I04717@
 1 CHIL @I04829@
 1 CHIL @I04852@
+1 CHIL @I05234@
 0 @F01290@ FAM
 1 HUSB @I04371@
 1 WIFE @I03326@
@@ -101915,8 +101929,8 @@
 3 PAGE KB006_2, Bild 7, S. 5: den Vierten Mai, d. 4ten Mai [1843]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_2/?pg=7 (ID HOR_KB006_2-007-07)
 0 @F01446@ FAM
-1 HUSB @I05088@
-1 WIFE @I05089@
+1 HUSB @I04386@
+1 WIFE @I04802@
 1 MARR
 2 DATE 17 JUN 1843
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -102204,6 +102218,7 @@
 1 CHIL @I05667@
 1 CHIL @I05716@
 1 CHIL @I05848@
+1 CHIL @I05918@
 0 @F01475@ FAM
 1 HUSB @I05257@
 1 WIFE @I05021@
@@ -102774,6 +102789,8 @@
 1 HUSB @I05495@
 1 WIFE @I05496@
 1 CHIL @I05494@
+1 CHIL @I05534@
+1 CHIL @I05552@
 0 @F01527@ FAM
 1 HUSB @I05575@
 1 WIFE @I05499@
@@ -103814,7 +103831,7 @@
 2 DATE 14 MAY 1878
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Adolph Neveling, Adolph Sindern
-2 NOTE Nr. 1; Name "Bese" (evtl. Buse/Berse); vgl. 010 Johann Heinrich Bese, Vater Friedrich Bese Dachdecker; nicht identisch mit Fam. Beste (Bild 007)
+2 NOTE Nr. 1; Lesung Buse (statt Bese?) am Original bestätigt (Jörg 12/2026); nicht identisch mit Fam. Beste (Bild 007)
 2 SOUR @S84@
 3 PAGE KB008_1, Bild 5, S. 2: vierzehnten (14) Mai [1878]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_1/?pg=5 (ID HOR_KB008_1-005-01)
@@ -104487,8 +104504,16 @@
 1 WIFE @I06149@
 1 CHIL @I06148@
 0 @F01663@ FAM
-1 HUSB @I06162@
-1 WIFE @I06163@
+1 HUSB @I05716@
+1 WIFE @I06160@
+1 MARR
+2 DATE 14 AUG 1888
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Zeugen: Adolph Neveling, Johannes Möller
+2 NOTE Jahr 1888 Nr. 3; Lesung Buse (statt Bese?) am Original bestätigt (Jörg 12/2026)
+2 SOUR @S84@
+3 PAGE KB008_1, Bild 10, S. 7: den (14) vierzehnten August [1888]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_1/?pg=10 (ID HOR_KB008_1-010-04)
 1 CHIL @I06161@
 0 @F01664@ FAM
 1 HUSB @I05413@
@@ -104539,17 +104564,6 @@
 1 CHIL @I06532@
 1 CHIL @I06617@
 1 CHIL @I06962@
-0 @F01666@ FAM
-1 HUSB @I05716@
-1 WIFE @I06160@
-1 MARR
-2 DATE 14 AUG 1888
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Zeugen: Adolph Neveling, Johannes Möller
-2 NOTE Jahr 1888 Nr. 3; Name evtl. Buse/Base
-2 SOUR @S84@
-3 PAGE KB008_1, Bild 10, S. 7: den (14) vierzehnten August [1888]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_1/?pg=10 (ID HOR_KB008_1-010-04)
 0 @F01667@ FAM
 1 HUSB @I06151@
 1 WIFE @I06152@
