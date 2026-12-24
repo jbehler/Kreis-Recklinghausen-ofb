@@ -248,6 +248,46 @@ ZR001;29;29a;Register Schlussvermerk;;"„weibliche Geschlecht = 12, in fidem. F
 ZR001;29;30;Leere Seite;;Blatt 30, nur „30ter“ und Paraphe des Richters (Ausschnitt=0.48 0.00 1.00 1.00)
 ZR001;30;41a;Leere Seite;;"Bild 30 links leer, Seite 41a nach der Blattzählung erschlossen; zwischen Bild 29 (rechts Blatt 30) und Bild 30 (rechts Blatt 42) sind die Blätter 31 bis 41 nicht aufgenommen, ob sie leer sind, ist nicht zu sehen, das Register endet mit Nr. 28 (Ausschnitt=0.00 0.00 0.52 1.00)"
 ZR001;30;42;Leere Seite;;Bild 30 rechts leer, oben „Zwey und vierzigstes Blatt“ mit der Paraphe des Richters, nach dem Eröffnungsvermerk das letzte Blatt (Ausschnitt=0.48 0.00 1.00 1.00)
+ZR002;1;1;Titel;;Archivzettel auf dem Einbanddeckel: „St. Peter u. Paul Oer-Erkenschwick Ziv.-Reg. Nr. 2, Taufen 1809, 26. Okt. 1992, Bistumsarchiv Münster“ (Ausschnitt=0.00 0.45 1.00 0.83)
+ZR002;1;1;Eröffnungsvermerk;am Neunzehnten Februar eintausend acht hundert und neun;"„erstes Blatt. Das gegenwärtige Register, welches zur Aufnahme der Civil Geburts Aeckte für das Jahr Eintausend achthundert und neun im Pfarrbezirk Oer mit dem ersten Februar anfangend bestimmt ist, und zwey und vierzig Blätter enthält, ist von mir dem Oberwestischen? Richter nach Vorschrift des Codex Napoleon art: 41 auf jedem Blatt gehörig cotirt und paraphirt worden. Gegeben Recklinghausen am Neunzehnten Februar eintausend acht hundert und neun. Der hiesige Richter Wesener?“; Zweitschrift zu ZR001 (Datum_ISO=1809-02-19, Unsicher=Bemerkung, Ausschnitt=0.00 0.03 1.00 0.45)"
+ZR002;2;1a;Fortsetzung;;Fortsetzung und Unterschriften der Geburtsurkunde OER_ZR002-001-01 (Ausschnitt=0.00 0.11 0.52 0.78)
+ZR002;3;2a;Fortsetzung;;Schluss und Unterschriften der Geburtsurkunde OER_ZR002-002-01 (Ausschnitt=0.00 0.11 0.52 0.27)
+ZR002;29;28a;Register;;Überschrift: „Register über die Geburts Urkunde männlichen Geschlechts in der Pfarr zu oer 1809. Name, und Zuname / Geburts ort. / Numer des register“ (Ausschnitt=0.00 0.02 0.52 0.18)
+ZR002;29;28a;Register;;"„Joan Adolph Ossenkamp, Sinsen, N. 1“ = OER_ZR002-001-01; Urkunde: Siepen (Ausschnitt=0.00 0.18 0.52 0.256)"
+ZR002;29;28a;Register;;"„Joan Henrich Ulenbroch, Siepen, N. 2“ = OER_ZR002-002-01; Ort fehlt in der Urkunde (Ausschnitt=0.00 0.256 0.52 0.332)"
+ZR002;29;28a;Register;;"„Theodor Wilhelm Becker, Gros Erckenzwick, N. 3“ = OER_ZR002-003-01; Ort fehlt in der Urkunde (Ausschnitt=0.00 0.332 0.52 0.408)"
+ZR002;29;28a;Register;;"„Joan Henrich Wolfinhoff, alten oer, N. 6“ = OER_ZR002-006-01; Urkunde: Wölfinghoff (Ausschnitt=0.00 0.408 0.52 0.484)"
+ZR002;29;28a;Register;;„Joan Henrich Tigges, alten oer, N. 7“ = OER_ZR002-007-01 (Ausschnitt=0.00 0.484 0.52 0.56)
+ZR002;29;28a;Register;;„Theodor Wilhelm Bertelt, Sinsen, N. 11“ = OER_ZR002-011-01 (Ausschnitt=0.00 0.56 0.52 0.636)
+ZR002;29;28a;Register;;„Theodor Henrich Mauss, oer, N. 12“ = OER_ZR002-012-01 (Ausschnitt=0.00 0.636 0.52 0.712)
+ZR002;29;28a;Register;;„Joan Joseph Lemloe, Siepen, N. 13“ = OER_ZR002-013-01 (Ausschnitt=0.00 0.712 0.52 0.788)
+ZR002;29;28a;Register;;„Henrich Wilhelm Osterhoff, Sinsen, N. 18“ = OER_ZR002-018-01 (Ausschnitt=0.00 0.788 0.52 0.864)
+ZR002;29;28a;Register;;„Hen. Christoph Treuhoff, alten oer, N. 19“ = OER_ZR002-019-01 (Ausschnitt=0.00 0.864 0.52 0.94)
+ZR002;29;29;Register;;Überschrift: „Männlich Geschlecht“ (Ausschnitt=0.50 0.02 1.00 0.10)
+ZR002;29;29;Register;;„Joan Franz Boente, Sinsen, N. 20“ = OER_ZR002-020-01 (Ausschnitt=0.50 0.18 1.00 0.267)
+ZR002;29;29;Register;;„Joan Theodor Hülsmann, Sinsen, N. 22“ = OER_ZR002-022-01 (Ausschnitt=0.50 0.267 1.00 0.354)
+ZR002;29;29;Register;;„Henrich Wilhelm Herbert, Sinsen, N. 23“ = OER_ZR002-023-01 (Ausschnitt=0.50 0.354 1.00 0.441)
+ZR002;29;29;Register;;"„Joan Wilhelm Franz Heinen, alten oer, N. 24“ = OER_ZR002-024-01; Ort fehlt in der Urkunde (Ausschnitt=0.50 0.441 1.00 0.528)"
+ZR002;29;29;Register;;„Peter Wilhelm Rüping, Sinsen, N. 25“ = OER_ZR002-025-01 (Ausschnitt=0.50 0.528 1.00 0.615)
+ZR002;29;29;Register;;"„Joan Bernard Backman, Dorf oer, N. 28“ = OER_ZR002-028-01; Urkunde: Joann (Ausschnitt=0.50 0.615 1.00 0.702)"
+ZR002;29;29;Register;;Schlussvermerk: „männlichen Geschlecht 16“ (Ausschnitt=0.50 0.71 1.00 0.83)
+ZR002;30;29a;Register;;Überschrift: „Register über die Geburts Urkunde weiblichen Geschlechts in der Pfarr zu oer 1809. Vor- und Zuname / Geburts ort. / Numer. des registers“ (Ausschnitt=0.00 0.02 0.52 0.21)
+ZR002;30;29a;Register;;„Anna Maria Elisab. Pill, Sinsen, N. 4“ = OER_ZR002-004-01 (Ausschnitt=0.00 0.21 0.52 0.272)
+ZR002;30;29a;Register;;„Anna Maria Koop, alten oer, N. 5“ = OER_ZR002-005-01 (Ausschnitt=0.00 0.272 0.52 0.334)
+ZR002;30;29a;Register;;"„Elisabet Goesling genannt fiertag, Dorf oer, N. 8“ = OER_ZR002-008-01; Familienname der Mutter, die Urkunde nennt den Vater Goerts sonsten Fÿertag (Ausschnitt=0.00 0.334 0.52 0.396)"
+ZR002;30;29a;Register;;„Cathar. Lammert, Sinsen, N. 9“ = OER_ZR002-009-01 (Ausschnitt=0.00 0.396 0.52 0.458)
+ZR002;30;29a;Register;;„Elis. Boente, Sinsen, N. 10“ = OER_ZR002-010-01 (Ausschnitt=0.00 0.458 0.52 0.52)
+ZR002;30;29a;Register;;"„Wilhelmin Elisa. Winbers, Siepen, N. 14“ = OER_ZR002-014-01; Urkunde: Wiebers (Ausschnitt=0.00 0.52 0.52 0.582)"
+ZR002;30;29a;Register;;„An. Mar. Wilhelmin Poertner, Dorf oer, N. 15“ = OER_ZR002-015-01 (Ausschnitt=0.00 0.582 0.52 0.644)
+ZR002;30;29a;Register;;„An. Mar. Elisab. Albrinck, Siepen, N. 16“ = OER_ZR002-016-01 (Ausschnitt=0.00 0.644 0.52 0.706)
+ZR002;30;29a;Register;;„An. Mar. Elisab. Breumen-Jans, Sinsen, N. 17“ = OER_ZR002-017-01 (Ausschnitt=0.00 0.706 0.52 0.768)
+ZR002;30;29a;Register;;„An. Mar. Bernardin Beckhof, Siepen, N. 21“ = OER_ZR002-021-01 (Ausschnitt=0.00 0.768 0.52 0.83)
+ZR002;30;29a;Register;;„Christin Elisabet Bierman, Steinrapen, N. 26“ = OER_ZR002-026-01 (Ausschnitt=0.00 0.83 0.52 0.892)
+ZR002;30;29a;Register;;„Mar. Catharin Boemer, Sinsen, N. 27“ = OER_ZR002-027-01 (Ausschnitt=0.00 0.892 0.52 0.954)
+ZR002;30;29a;Register;;Schlussvermerk: „weibliche Geschlecht = 12. in fidem F. J. Brandeburg? Pastor“, am unteren Bildrand angeschnitten (Unsicher=Bemerkung, Ausschnitt=0.00 0.94 0.52 1.00)
+ZR002;30;30;Leere Seite;;Blatt 30, leer bis auf Blattzahl und Namenszug des Richters (Ausschnitt=0.50 0.00 1.00 1.00)
+ZR002;31;;Leere Seite;;leer, ohne Blattzahl (Ausschnitt=0.00 0.00 0.52 1.00)
+ZR002;31;42;Leere Seite;;"„Zwey und vierzigstes Blatt“, leer bis auf Blattzahl und Namenszug des Richters; Blatt 31 bis 41 sind nicht aufgenommen (Ausschnitt=0.50 0.00 1.00 1.00)"
 ZR003;1;;Einband;;Bild 1 links: Innenseite des Umschlags mit Archivzettel „St. Peter u. Paul Oer-Erkenschwick Ziv.-Reg. Nr. 3, Taufen 1810“, Stempel 26. Okt. 1992 Bistumsarchiv Münster (Ausschnitt=0.00 0.00 0.52 1.00)
 ZR003;1;;Leeres Blatt;;Bild 1 rechts: leeres liniertes Blatt, steht auf dem Kopf (untere Linie, rechter Rand), oben rechts „Erstes Blatt“ mit Paraphe, beides durchgestrichen. Das gültige erste Blatt folgt auf Bild 2 (Ausschnitt=0.48 0.00 1.00 1.00)
 ZR003;2;;Leere Seite;;Bild 2 links: leere Rückseite des gestrichenen ersten Blattes (Ausschnitt=0.00 0.00 0.52 1.00)
