@@ -20,7 +20,7 @@ Taufen liegen in `oer/agenten/`, Heiraten in `oer/agenten/heiraten/`, Sterbefäl
 | 1815–1874 | P 7 Nr. 873 | P 7 Nr. 873 | P 7 Nr. 873, KB009 bis 1854 |
 
 Angaben laut Matricula und Titel des Landesarchivs. P 7 Nr. 873 ist nur an Stichproben angesehen (Bilder 1–6, 60, 150, 250, 350, 450, 602: Taufen und Sterbefälle). Ob alle Jahrgänge und Heiraten enthalten sind, ist noch zu prüfen. Die Erfassung ist dafür noch nicht eingerichtet, weil der Band alle drei Arten mischt.
-Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR003/ZR004, ZR005/ZR006, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Wie Zweitschriften erfasst werden, entscheidet Jörg. Bis dahin nur ZR001, ZR003, ZR005, ZR007, ZR011, ZR016, ZR018 und ZR020. ZR014 und ZR015 (1811) sind wie ZR009/ZR010 Aufgebote, nicht Trauungen.
+Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR003/ZR004, ZR005/ZR006, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Wie Zweitschriften erfasst werden, entscheidet Jörg. Bis dahin nur ZR001, ZR003, ZR005, ZR007, ZR011, ZR013, ZR016, ZR018 und ZR020. ZR012 und ZR013 enthalten dieselben zwei Trauungen, in ZR012 fehlt Blatt 2 mit dem Anfang der ersten. ZR014 und ZR015 (1811) sind wie ZR009/ZR010 Aufgebote, nicht Trauungen.
 
 ## KB003_1 Taufen 1725–1781
 - Bild 1 Deckblatt, Bild 2 Titelblatt, ab Bild 3 Taufen. Erste Seiten fleckig, Ränder beschädigt.
@@ -440,6 +440,17 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Geburtsjahr, Geburtsort und Angaben zu Vater und Mutter („längstens verstorben“, „noch wohnhaft“) vollständig. Alter nur eintragen, wenn es dasteht, nicht ausrechnen.
 - Derselbe Tote steht meist auch in KB009. Stimmen Name und Todestag, kommt „auch OER_KB009-BBB-NN“ in die Bemerkung des ZR-Eintrags, mit kurzer Angabe der Abweichungen. Bei anderem Tag oder deutlich anderem Namen „vielleicht OER_KB009-…“ und melden. KB009 bleibt unverändert und ist der Haupteintrag.
 - Register am Schluss von ZR016 wie bei ZR001 erfassen.
+
+### Festlegungen aus ZR016 und ZR018
+- Die Nummern im Register von ZR016 sind Blattzahlen. Urkunden daher „ohne Nummer“.
+- Steht das Alter oder der Wohnort nur im Register: eintragen, Feld in Unsicher, Vermerk. Nennt die Urkunde nur Geburtsangaben, bleibt das Alter leer.
+- Todestag ohne Monat: Monat nach dem Tag der Anzeige, Vermerk. Kein Todestag: Datum_Tod leer.
+- Kind ohne Namen: Wortlaut in VN, Name des Vaters in NN, „totgeboren“ nur, wenn es dasteht.
+- In ZR016 fehlt die Aufnahme zwischen Bild 2 und 3 (Blatt 2 Rückseite, Blatt 3 Vorderseite) mit Anna Maria Wilms und Theodor Breuer. Beide stehen in KB009 (029-09, 029-10).
+- 1809 und 1810 stehen alle 36 Toten auch in KB009. Sechs mit abweichendem Tag tragen „vielleicht“ und warten auf Entscheidung.
+
+### Hinweise zu ZR013 Trauungen 1811
+- Zwei Trauungen vor dem Maire Joseph Wulff in Recklinghausen am 20. November 1811, je über drei bis vier Seiten, dazu Schlussvermerk und Index. Vorgelegte Urkunden (Geburts- und Sterbescheine), Einwilligung der Eltern, Aufgebotstage und Unterschriften vollständig in die Bemerkung.
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
