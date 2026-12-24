@@ -500,5 +500,12 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Randvermerk zum Tod gegen KB009: Abweichung nur vermerken, nicht angleichen.
 - n und u sind in der Hand von Pfarrer Vethacke oft gleich (Rensing/Reusing, Önting/Öuting). Eine Entscheidung nur nach deutlichen Stellen, sonst `?`.
 
+### Festlegungen aus LA873_1 Bilder 177–229 (1833–1838)
+- Nach „pro“ lateinisch gebeugte Vornamen (Wilhelmo, Georgio) so im Patenfeld lassen, mit Vermerk.
+- Vier Paten in zwei Paaren: Pate1 bis Pate3 füllen, den vierten in die Bemerkung.
+- Totgeborene Kinder mit Nummer: Datum ist der Geburtstag, Datum_ISO in Unsicher, „totgeboren, kein Tauftag“ in die Bemerkung.
+- Langes ſ mit s als `ss` schreiben (Bussmann, Muss, Plessen), deutliches ß als `ß`.
+- „Rensing“ steht 1838 (228-10) und „Önting“ 1833 (179-05) deutlich. Ältere Stellen mit `?` bleiben, bis Jörg entscheidet.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
