@@ -2,7 +2,7 @@
 
 Quellen:
 - Matricula, Pfarrei `oer-erkenschwick-st-peter-und-paul` (Bistumsarchiv Münster, Bilder CC BY-NC-ND, nicht ins Repository). Bücherliste `oer/buecher.csv`, Bildlisten `oer/scans/<SIG>/index.csv`.
-- Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 7 Nr. 873: Kirchenbuchduplikat 1815–1874, 602 Bilder (CC BY-SA 4.0), Bildliste `oer/scans/LAV_P7_00873/index.csv`.
+- Landesarchiv NRW Abt. Ostwestfalen-Lippe, P 7 Nr. 873: Kirchenbuchduplikat 1815–1874, 604 Bilder (CC BY-SA 4.0), Bildliste `oer/scans/LAV_P7_00873/index.csv`. Für die Erfassung nach Art aufgeteilt in LA873_1 (Taufen), LA873_2 (Heiraten) und LA873_3 (Sterbefälle).
 
 Ortskürzel `OER_`, z. B. `OER_KB003_1-003-01`. Arbeitsweise, Kurzform und Prüfung wie in [erfassung/README.md](../../erfassung/README.md):
 
@@ -17,10 +17,10 @@ Taufen liegen in `oer/agenten/`, Heiraten in `oer/agenten/heiraten/`, Sterbefäl
 | 1779–1808 | Lücke ab Mai 1781 | Lücke ab 1782 | KB009 |
 | 1809–1811 | ZR001–ZR006 | ZR007–ZR015 | ZR016–ZR020, KB009 |
 | 1812–1814 | Lücke | Lücke | KB009 (bis 14.7.1812), danach Lücke |
-| 1815–1874 | P 7 Nr. 873 | P 7 Nr. 873 | P 7 Nr. 873, KB009 bis 1854 |
+| 1815–1874 | LA873_1 (1829 fehlt) | LA873_2 (1829 und 1850 fehlen) | KB009 bis Januar 1854, LA873_3 |
 
-Angaben laut Matricula und Titel des Landesarchivs. P 7 Nr. 873 ist nur an Stichproben angesehen (Bilder 1–6, 60, 150, 250, 350, 450, 602: Taufen und Sterbefälle). Ob alle Jahrgänge und Heiraten enthalten sind, ist noch zu prüfen. Die Erfassung ist dafür noch nicht eingerichtet, weil der Band alle drei Arten mischt.
-Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Wie Zweitschriften erfasst werden, entscheidet Jörg. Bis dahin nur ZR001.
+Angaben laut Matricula und Titel des Landesarchivs. P 7 Nr. 873 ist ganz durchgeblättert, die Aufteilung nach Art und Jahr steht in den Bildlisten (Label, z. B. `T_1838`). Er endet am 30. September 1874.
+Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR003/ZR004, ZR005/ZR006, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Zuerst erfasst sind ZR001, ZR003, ZR005, ZR007, ZR011, ZR013, ZR016, ZR018 und ZR020. Die Zweitschriften ZR002, ZR004, ZR006, ZR008, ZR012, ZR017 und ZR019 werden nach Jörgs Entscheidung (24.12.2026) ebenfalls voll erfasst und danach mit der ersten Ausfertigung abgeglichen. Beim Lesen die erste Ausfertigung nicht heranziehen, damit der Abgleich unabhängige Lesungen vergleicht. ZR012 und ZR013 enthalten dieselben zwei Trauungen, in ZR012 fehlt Blatt 2 mit dem Anfang der ersten. ZR014 und ZR015 (1811) sind wie ZR009/ZR010 Aufgebote, nicht Trauungen.
 
 ## KB003_1 Taufen 1725–1781
 - Bild 1 Deckblatt, Bild 2 Titelblatt, ab Bild 3 Taufen. Erste Seiten fleckig, Ränder beschädigt.
@@ -387,6 +387,151 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Anzeigende ist meist die Hebamme. Sie und die zwei Zeugen sind keine Paten: Patenfelder leer, Namen mit Alter, Stand und Ort wörtlich in die Bemerkung. Alter und Beiname der Hebamme nur bei Abweichung wiederholen.
 - Mutter mit Geburtsnamen in Mutter_NN, Beinamen („genannt …“) dazu. Stand und Wohnort des Vaters in Vater_Ort_Hof bzw. in die Bemerkung wie bei KB003_1.
 - Unterschriften und Handzeichen kurz in die Bemerkung.
+
+### Festlegungen aus den Bildern 1–15 (Nr. 1–16)
+- Seite nach Blattzahl: Vorderseite „5“, Rückseite „4a“. Eine Urkunde trägt die Seite, auf der sie beginnt.
+- Läuft die Urkunde auf der rechten Seite desselben Bildes weiter: nur Vermerk in der Bemerkung. Eine `!`-Zeile „Fortsetzung“ gibt es nur auf einem anderen Bild.
+- Mutter „X genannt Y“: ganz in Mutter_NN, Feld in Unsicher. Ob Y Geburtsname oder Beiname ist, sagt die Urkunde nicht.
+- Vater nicht genannt: Vaterfelder leer, Ort der Mutter in Vater_Ort_Hof mit Vermerk. Nur „der Vater“ ohne Namen (001-01): Familienname von Mutter und Kind, `Vater_Vorname` und `Vater_Nachname` in Unsicher.
+- Wohnort nur im Register am Schluss: eintragen, `Vater_Ort_Hof` in Unsicher, Vermerk.
+- Zwischen Bild 3 und 4 fehlt die Aufnahme mit Urkunde Nr. 4. Dieselbe Geburt steht in ZR002 auf Bild 4: Anna Maria Elisabeth Pill, Sinsen, geb. 30.4.1809. Sie wird mit der Zweitschrift ZR002 erfasst.
+
+### Festlegungen aus den Bildern 16–30 (Nr. 17–28, Register)
+- Register am Schluss: Überschrift, jede Zeile und Schlussvermerk als `!`-Zeilen, Nummer als „N. x“ ohne Jahr, mit ID der Urkunde und Abweichung.
+- Vater „X genannt Y“: ganz in Vater_Nachname.
+- Mutter ausdrücklich unverheiratet: Vaterfelder leer, auch wenn „der Vater“ die Namen beigelegt haben soll (027-01).
+- ZR001 ist damit bis auf Nr. 4 vollständig: 27 von 28 Urkunden.
+
+## ZR003 (1810) und ZR005 (1811) Geburtsurkunden
+- Aufbau, Schreiber und Festlegungen wie ZR001. Meist zwei Urkunden je Bild, auf jeder Seite eine. Eröffnungsvermerk von anderer Hand auf dem ersten Blatt.
+- Nummern aus dem Register am Schluss oder vom Rand. Gibt es keine, Nummer nicht selbst vergeben, sondern „ohne Nummer“ in die Bemerkung.
+
+### Festlegungen aus ZR003 (1810)
+- 34 Urkunden, 35 Kinder, kein Register. Kein Bild zeigt Blatt 18 Rückseite und Blatt 19 Vorderseite. Dieselbe Stelle fehlt in ZR004, auch dort ist die Urkunde vom 28.12.1810 die letzte.
+- Zwillinge in einer Urkunde: zwei Einträge mit gegenseitigem Verweis. Kind ohne Namen (015-02, auch in ZR004 ohne Namen): Eintrag mit leerem Kind_Vorname, Feld in Unsicher.
+- Ort nur als Randvermerk: in Vater_Ort_Hof, Wortlaut in die Bemerkung.
+- „X v. Y“ wörtlich in das Namensfeld, die Auflösung von „v.“ (wohl vulgo) in die Bemerkung.
+- Mutter „X genannt Y“: Y ist nach mehreren Belegen meist ihr Geburtsname. ZR001-001-01 sagt „Ossenkamp gebohren Zumbrinck“, ZR003-019-02 „Ossenkamp genannt Zumbrinck“. Der Index von ZR005 nennt Adolphina Schulte, Gertrud Müller und Anna Catharina Kalfhaus, die in ZR001 „Koop genannt Schulte“, „Albrinck genannt Müller“ und „Tigges genannt Kalfus?“ heißen. Der Wortlaut bleibt im Feld, wie in den Horneburger Büchern. Beim Verknüpfen zählen beide Namensteile. Steht vor „genannt“ der Familienname des Mannes, ist Y als ihr Geburtsname zu prüfen.
+
+### Hinweise zu ZR005 (1811)
+- Bis zum 4. März 1811 Urkunden von Pastor Brandeburg wie 1810. Ab der Urkunde vom 16. April 1811 führt die Mairie Recklinghausen das Register: andere Hände, der Vater zeigt selbst an, mehrere Unterschriften.
+- Bilder 14 und 15: alphabetischer Index mit Kind, beiden Eltern, Tag der Urkunde und Blatt. Er nennt die Mütter mit eigenem Familiennamen. Steht dieser nicht in der Urkunde, nur in die Bemerkung.
+- Mutter in den späteren Urkunden nur mit einem Namen: diesen eintragen.
+
+### Festlegungen aus ZR005
+- Vollständig nach dem Index: 22 Urkunden, 22 Kinder. Der Index nennt bei allen fünf Müttern „X genannt Y“ den Namen Y.
+- Vater „X geborner Y“ ganz in Vater_Nachname. Kind, das gleich nach der Geburt starb und keinen Namen hat (012-01): Eintrag mit leerem Vornamen, keine `!`-Zeile.
+
+## ZR007 (1809) und ZR011 (1810) Trauungen
+- Erfassung als Heiraten in `oer/agenten/heiraten/`. Zivile Trauungsurkunden von Pastor Brandeburg vor der „hiesigen Zivilstandes Behörde“, Fließtext, je Seite eine Urkunde, der Schluss oft auf der nächsten Seite.
+- Datum_ISO ist der Tag der Trauung, Uhrzeit in die Bemerkung. Fehlt eine Nummer: „ohne Nummer“.
+- Alter in Jahren, Monaten und Tagen, Stand, Wohnort und Witwenstand vollständig. Eltern mit Stand, Ort und „verlebt“ in Br_Eltern und Braut_Eltern. Das Geburtsdatum nicht ausrechnen.
+- Meist vier Zeugen mit „verwandt“ oder „nicht verwandt“: drei in die Zeugenfelder, den vierten und die Verwandtschaft in die Bemerkung.
+- Vermerk über das Proklamationsregister (Seite) und fehlenden Einspruch in die Bemerkung. Randeinschübe an ihre Stelle im Text setzen und vermerken.
+
+### Festlegungen aus ZR007 und ZR011
+- Entlassung zur Trauung an einen anderen Ort (ZR007-005-01, 009-01, ZR011-003-01): nummerierte `!`-Zeile „Entlassung nach …“ mit vollem Wortlaut, keine Heirat, auch wenn „getraut“ dasteht.
+- Zwei Daten in einer Urkunde (ZR011-003-02): Datum_ISO ist der Tag, der ausdrücklich bei der Trauung steht, `Datum` in Unsicher, beide in Datum_Quelle.
+- Fehlt ein Vorname, bleibt das Feld leer. Nicht aus Zeugen oder Geburtsurkunden ergänzen.
+
+## ZR016 (1809), ZR018 (1810) und ZR020 (1811) Sterbeurkunden
+- Erfassung als Sterbefälle in `oer/agenten/sterbefaelle/`. Fließtext, meist je Seite eine Urkunde von Pastor Brandeburg. Es zeigen zwei Nachbarn oder der vereidigte Bauerbote mit zwei Zeugen an.
+- Datum_Tod mit Uhrzeit in der Bemerkung. Ein Begräbnis nennt die Urkunde nicht: Datum_Begraebnis leer. Bemerkung beginnt „Sterbeurkunde, Begräbnis nicht genannt; angezeigt T.M.JJJJ“.
+- Geburtsjahr, Geburtsort und Angaben zu Vater und Mutter („längstens verstorben“, „noch wohnhaft“) vollständig. Alter nur eintragen, wenn es dasteht, nicht ausrechnen.
+- Derselbe Tote steht meist auch in KB009. Stimmen Name und Todestag, kommt „auch OER_KB009-BBB-NN“ in die Bemerkung des ZR-Eintrags, mit kurzer Angabe der Abweichungen. Bei anderem Tag oder deutlich anderem Namen „vielleicht OER_KB009-…“ und melden. KB009 bleibt unverändert und ist der Haupteintrag.
+- Register am Schluss von ZR016 wie bei ZR001 erfassen.
+
+### Festlegungen aus ZR016 und ZR018
+- Die Nummern im Register von ZR016 sind Blattzahlen. Urkunden daher „ohne Nummer“.
+- Steht das Alter oder der Wohnort nur im Register: eintragen, Feld in Unsicher, Vermerk. Nennt die Urkunde nur Geburtsangaben, bleibt das Alter leer.
+- Todestag ohne Monat: Monat nach dem Tag der Anzeige, Vermerk. Kein Todestag: Datum_Tod leer.
+- Kind ohne Namen: Wortlaut in VN, Name des Vaters in NN, „totgeboren“ nur, wenn es dasteht.
+- In ZR016 fehlt die Aufnahme zwischen Bild 2 und 3 (Blatt 2 Rückseite, Blatt 3 Vorderseite) mit Anna Maria Wilms und Theodor Breuer. Beide stehen in KB009 (029-09, 029-10).
+- 1809 und 1810 stehen alle 36 Toten auch in KB009. Sechs mit abweichendem Tag tragen „vielleicht“ und warten auf Entscheidung.
+
+### Hinweise zu ZR013 Trauungen 1811
+- Zwei Trauungen vor dem Maire Joseph Wulff in Recklinghausen am 20. November 1811, je über drei bis vier Seiten, dazu Schlussvermerk und Index. Vorgelegte Urkunden (Geburts- und Sterbescheine), Einwilligung der Eltern, Aufgebotstage und Unterschriften vollständig in die Bemerkung.
+
+### Festlegungen aus ZR020 und ZR013
+- 1811 führt Pastor Brandeburg das Sterberegister bis 17. März, ab 9. Mai der Maire Joseph Wulff in Recklinghausen.
+- Liegt die Todesstunde nach der Anzeige: Datum nach Wortlaut, Widerspruch in die Bemerkung.
+- Alle 15 Toten von 1811 stehen auch in KB009, vier mit „vielleicht“ (005-01, 005-02, 006-01, 008-01).
+
+## LA873_1, LA873_2, LA873_3 Landesarchiv P 7 Nr. 873 (1815–1874)
+- Jährliche Abschriften für das Gericht, je Jahr Geborene, Getraute, Gestorbene. Die Bildnummer ist die Nummer im DFG-Viewer, sie zählt durch alle drei Teile. Ab Bild 99 ist sie um 1, ab Bild 374 um 2 höher als die Nummer im Dateinamen des Archivs, weil es zwei Zusatzaufnahmen (098b, 372b) gibt. In jedem Teil fehlen deshalb Nummern, das ist kein Fehler. Kennung z. B. `OER_LA873_1-002-01`.
+- Bilder laden: `python3 oer/bilder_laden.py LA873_1 2`. `paket.py` lädt sie auch selbst.
+- Reihenfolge: LA873_1, dann LA873_2, dann LA873_3 ab Bild 398 (1854). Die Sterbefälle davor stehen in KB009 und werden vorerst nicht erfasst.
+- Deckblätter und leere Seiten je als `!`-Zeile, dazu Beglaubigungen am Jahresende (Datum, Pfarrer).
+- Laufende Nummer als „Nr. x/Jahr“ in die Bemerkung. Fehlt die Nummernspalte (1817, 1818), nichts ergänzen.
+- KB_Seite: Eine Seitenzählung ist oft nicht vorhanden, dann `li` und `re` wie bei anderen Bildern ohne Zählung.
+- Eine Zeile geht über beide Seiten. Ausschnitt über die ganze Breite, Bildkopf `#…|0|1`.
+- Taufen: Datum_ISO ist der Tauftag. Geburtstag, Stunde und ehelich/unehelich in die Bemerkung, der Beruf des Vaters ebenso. Vor 1817 steht beim Geburtstag kein Monat: nach dem Tauftag ergänzen und vermerken. Passt der Geburtstag nicht zur Taufe (1815 Nr. 2: geboren am 12., getauft am 11.), Wortlaut behalten und Widerspruch vermerken.
+- „do“, „dito“ und Gänsefüßchen nur bei eindeutigem Bezug auflösen.
+- 1817 und 1818 lateinisch und ohne Vordruck, mit weniger Angaben. Ab 1819 wieder Tabelle.
+- Kinder ohne Namen, Totgeburten und gleich nach der Geburt Gestorbene: als Eintrag, wenn sie eine Zeile mit Nummer und Eltern haben (Kind_Vorname im Wortlaut), sonst `!`-Zeile.
+- Spätere Vermerke, Anerkennungen und eingelegte Zettel wörtlich in die Bemerkung oder als `!`-Zeile. Bild 147 ist ein Zettel zu einer Anerkennung.
+
+### Festlegungen aus LA873_1 Bilder 1–49 (1815–1820)
+- 1817 nennt nur ein Datum je Kind: als Tauftag eintragen, Vermerk „Geburtstag nicht genannt“. 1818 Wiederholungszeichen beim Tauftag = Geburtstag.
+- Kein Tauftag: Geburtstag eintragen, Datum_ISO in Unsicher, Vermerk.
+- Zwillinge in einer Zeile: zwei Einträge mit Verweis. „Parentes iidem“: Eltern aus dem vorigen Eintrag übernehmen und vermerken.
+- Namenloses Kind mit eigener Nummer: Eintrag, Datum = Geburtstag. Ohne Nummer: `!`-Zeile.
+- „v“ und „s“ zwischen zwei Familiennamen (vulgo, sive) wörtlich ins Feld, Deutung nur in die Bemerkung.
+- „X geborne Y“ bei der Mutter: Y ins Feld, Wortlaut in die Bemerkung.
+- „W. H. P.“ ab 1819 ist Wilhelm Hemming, Pastor.
+
+### Festlegungen aus LA873_1 Bilder 57–112 (1821–1825)
+- Taufe erst im Januar des Folgejahres: Nummer im Geburtsjahr, Datum_ISO im neuen Jahr, Vermerk.
+- Tauftag in Worten und Ziffern verschieden: der Wert, der zu Geburtstag und Reihenfolge passt, Datum_ISO in Unsicher, beide in die Bemerkung.
+- Vertretene Paten: der eigentliche Pate ins Feld, die Vertretung in die Bemerkung.
+- „X genannt Y geborne Z“ bei Patinnen: ganzer Wortlaut im Patenfeld.
+
+### Hinweise zu LA873_1 ab 1826
+- Ab etwa 1830 gibt es eine Spalte Bemerkungen, oft mit dem Todestag des Kindes: wörtlich in die Bemerkung, Beginn „Randvermerk:“.
+- Nummern können außer der Reihe stehen oder „0“ lauten (namenlose oder totgeborene Kinder): Wortlaut behalten, `--luecke` mit Begründung. „0“ gilt als ohne Nummer.
+- Durchgestrichene Namen: gültige Fassung ins Feld, gestrichene in die Bemerkung.
+
+### Festlegungen aus LA873_1 Bilder 115–170 (1826–1832)
+- „X pro Y“ oder „X für Y“ bei Paten: Y ins Feld, X als Vertretung in die Bemerkung.
+- „geb.“ bei männlichen Paten wörtlich, Vermerk „vermutlich Hofname“.
+- „Derselbe“ und „Dieselbe“ bei Zwillingen: Eltern übernehmen, vermerken, Zwillinge gegenseitig verweisen.
+- Uneheliche Kinder: Wohnort der Mutter in Vater_Ort_Hof mit Vermerk.
+- Steht beim Kind der Familienname: „Kind im Buch „…““ in die Bemerkung.
+- Randvermerk zum Tod gegen KB009: Abweichung nur vermerken, nicht angleichen.
+- n und u sind in der Hand von Pfarrer Vethacke oft gleich (Rensing/Reusing, Önting/Öuting). Eine Entscheidung nur nach deutlichen Stellen, sonst `?`.
+
+### Festlegungen aus LA873_1 Bilder 177–229 (1833–1838)
+- Nach „pro“ lateinisch gebeugte Vornamen (Wilhelmo, Georgio) so im Patenfeld lassen, mit Vermerk.
+- Vier Paten in zwei Paaren: Pate1 bis Pate3 füllen, den vierten in die Bemerkung.
+- Totgeborene Kinder mit Nummer: Datum ist der Geburtstag, Datum_ISO in Unsicher, „totgeboren, kein Tauftag“ in die Bemerkung.
+- Langes ſ mit s als `ss` schreiben (Bussmann, Muss, Plessen), deutliches ß als `ß`.
+- „Rensing“ steht 1838 (228-10) und „Önting“ 1833 (179-05) deutlich. Ältere Stellen mit `?` bleiben, bis Jörg entscheidet.
+
+### Festlegungen aus LA873_1 Bilder 236–296 (1839–1844)
+- „testes“ unter den Paten: nur in die Bemerkung („Zeugen …“), nicht als Paten.
+- Durch spätere Heirat legitimierte Kinder: „unehelich“ bleibt, der Vermerk wörtlich in die Bemerkung.
+- Notgetaufte namenlose Kinder: Tauftag aus der Spalte, Hebamme in die Bemerkung. Fehlt der Tag, gilt der Geburtstag mit Datum_ISO in Unsicher.
+- Der Jahrgang 1843 ist eine Abschrift vom 1. März 1853. Lesefehler des Abschreibers sind möglich, „verstorben“ beim Vater kann den Stand von 1853 meinen: nur vermerken.
+- Der Zettel auf Bild 147 gehört zu 238-10 (1839). Lose Zettel können an falscher Stelle liegen.
+
+### Festlegungen aus LA873_1 Bilder 303–356 (1845–1850)
+- Tauftag nur teilweise lesbar: Datum_ISO als JJJJ-MM, in Unsicher vermerken.
+- Tauftag mit offenbar falschem Monat: Datum_ISO nach Geburtstag und Reihenfolge, Wortlaut in Datum_Quelle, beides vermerken.
+- Verdeckte oder ausgerissene Namen mit `…`. Aus anderen Jahrgängen nicht ergänzen, höchstens in der Bemerkung darauf verweisen.
+- „posthuma“ (nach dem Tod des Vaters geboren) wörtlich in die Bemerkung.
+- 1847 schreibt eine feine Hand n und u verschieden: „Reusing gnt Timpert“ (326-02) und „Rensing“ (325-01). Es können zwei Namen sein. Nichts angleichen.
+
+### Festlegungen aus LA873_1 Bilder 361–413 (1851–1856)
+- Ganz durchgestrichener Eintrag, der später gültig wiederkehrt: `!`-Zeile ohne „Nr. x/Jahr“, mit ID des gültigen Eintrags.
+- Unehelich, aber ein Mann steht ohne weiteren Vermerk in der Spalte Vater: eintragen und vermerken.
+- Tauftag vor dem Geburtstag ohne erkennbaren Fehler: Tauftag des Buches als Datum_ISO, in Unsicher, beide Tage in die Bemerkung.
+- Taufende, die nicht Pfarrer sind (Vikar, Kaplan, Pater, Hebamme, Nachbarin), wörtlich in die Bemerkung.
+
+## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
+- Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
+- Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
+- Bemerkung beginnt wie bei der ersten Ausfertigung, nach der Nummer kommt „Zweitschrift“.
+- Register und Index am Schluss als `!`-Zeilen. Leere Seiten ebenso.
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
