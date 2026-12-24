@@ -471,5 +471,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Kinder ohne Namen, Totgeburten und gleich nach der Geburt Gestorbene: als Eintrag, wenn sie eine Zeile mit Nummer und Eltern haben (Kind_Vorname im Wortlaut), sonst `!`-Zeile.
 - Spätere Vermerke, Anerkennungen und eingelegte Zettel wörtlich in die Bemerkung oder als `!`-Zeile. Bild 146 ist ein Zettel zu einer Anerkennung.
 
+### Festlegungen aus LA873_1 Bilder 1–49 (1815–1820)
+- 1817 nennt nur ein Datum je Kind: als Tauftag eintragen, Vermerk „Geburtstag nicht genannt“. 1818 Wiederholungszeichen beim Tauftag = Geburtstag.
+- Kein Tauftag: Geburtstag eintragen, Datum_ISO in Unsicher, Vermerk.
+- Zwillinge in einer Zeile: zwei Einträge mit Verweis. „Parentes iidem“: Eltern aus dem vorigen Eintrag übernehmen und vermerken.
+- Namenloses Kind mit eigener Nummer: Eintrag, Datum = Geburtstag. Ohne Nummer: `!`-Zeile.
+- „v“ und „s“ zwischen zwei Familiennamen (vulgo, sive) wörtlich ins Feld, Deutung nur in die Bemerkung.
+- „X geborne Y“ bei der Mutter: Y ins Feld, Wortlaut in die Bemerkung.
+- „W. H. P.“ ab 1819 ist Wilhelm Hemming, Pastor.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
