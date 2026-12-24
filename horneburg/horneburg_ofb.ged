@@ -433,6 +433,44 @@
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0031@
+0 @A00049@ INDI
+1 NAME Joseph Hermann /Lucas/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHR
+2 DATE 27 DEC 1829
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA10@
+3 PAGE KB019, Bild 42, Nr. 104: 27ten December [1829]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB019/?pg=42 (ID DAT_KB019-042-06)
+1 NOTE Identifizierung: Joseph Hermann Lucas, geboren am 26.12.1829 und getauft am 27.12.1829 in Datteln, Sohn von Hermann Lucas und Elisabeth Flögel in Meckinghoven (DAT_KB019-042-06), heiratete am 24.6.185
+2 CONC 6 in Datteln mit 27 Jahren Antonetta Oberhag (29 J. 1 M., Tochter von Henrich Oberhag und Elisabeth Schürmann bei Datteln) (DAT_KB020-125-15). Bei der Taufe seiner Tochter Antonetta Agnes 1860 in Datt
+2 CONC eln wird er kurz Hermann Lucas, Gastwirth in Meckinghoven, genannt (DAT_KB024-070-03).
+1 FAMC @F01455@
+1 FAMS @FA0032@
+0 @A00050@ INDI
+1 NAME Antonetta /Oberhag/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 NOTE Identifizierung: Joseph Hermann Lucas, geboren am 26.12.1829 und getauft am 27.12.1829 in Datteln, Sohn von Hermann Lucas und Elisabeth Flögel in Meckinghoven (DAT_KB019-042-06), heiratete am 24.6.185
+2 CONC 6 in Datteln mit 27 Jahren Antonetta Oberhag (29 J. 1 M., Tochter von Henrich Oberhag und Elisabeth Schürmann bei Datteln) (DAT_KB020-125-15). Bei der Taufe seiner Tochter Antonetta Agnes 1860 in Datt
+2 CONC eln wird er kurz Hermann Lucas, Gastwirth in Meckinghoven, genannt (DAT_KB024-070-03).
+1 FAMC @FA0033@
+1 FAMS @FA0032@
+0 @A00051@ INDI
+1 NAME Elisabeth /Schürmann/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0033@
+0 @A00052@ INDI
+1 NAME Henrich /Oberhag/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0033@
 0 @I00001@ INDI
 1 NAME Wernerus /Wulf/
 1 SEX M
@@ -47485,7 +47523,7 @@
 1 CHR
 2 DATE 29 JAN 1811
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA10@
+2 SOUR @SA11@
 3 PAGE KB016, Bild 111, Nr. 29: 29 Jan [1811]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB016/?pg=111 (ID DAT_KB016-111-29)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Hubbert-117
@@ -51864,10 +51902,16 @@
 0 @I05160@ INDI
 1 NAME Hermann /Lucas/
 1 SEX M
+1 NOTE Identifizierung: Hermann Lucas und Elisabeth Flögel in Meckinghoven sind im Horneburger Kirchenbuch bereits durch die Taufe ihres Sohnes Friderich Wilhelm 1845 belegt (HOR_KB003-072-07). Im Dattelner 
+2 CONC Tauf- und Heiratsbuch stehen ihre älteren Söhne Joseph Hermann (* 26.12.1829 (DAT_KB019-042-06), ⚭ 24.6.1856 Antonetta Oberhag (DAT_KB020-125-15)) und Henrich Joseph (* 14.9.1834 (DAT_KB019-089-11), ⚭
+2 CONC  8.5.1855 Lisette Möller (HOR_KB006_2-012-07)).
 1 FAMS @F01455@
 0 @I05161@ INDI
 1 NAME Elisabeth /Flögel/
 1 SEX F
+1 NOTE Identifizierung: Hermann Lucas und Elisabeth Flögel in Meckinghoven sind im Horneburger Kirchenbuch bereits durch die Taufe ihres Sohnes Friderich Wilhelm 1845 belegt (HOR_KB003-072-07). Im Dattelner 
+2 CONC Tauf- und Heiratsbuch stehen ihre älteren Söhne Joseph Hermann (* 26.12.1829 (DAT_KB019-042-06), ⚭ 24.6.1856 Antonetta Oberhag (DAT_KB020-125-15)) und Henrich Joseph (* 14.9.1834 (DAT_KB019-089-11), ⚭
+2 CONC  8.5.1855 Lisette Möller (HOR_KB006_2-012-07)).
 1 FAMS @F01455@
 0 @I05162@ INDI
 1 NAME Joseph Wilhelm Julius /Möller/
@@ -51978,7 +52022,7 @@
 1 CHR
 2 DATE 22 MAR 1816
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA11@
+2 SOUR @SA12@
 3 PAGE KB011-02-T, Bild 590, Nr. 31: den 21. März [1816] Nachts 11 Uhr geboren, den 22. getauft
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/?pg=590 (ID BRI_KB011-02-T-590-31)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Habbel-30
@@ -52741,7 +52785,7 @@
 1 CHR
 2 DATE 1 JAN 1827
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA12@
+2 SOUR @SA13@
 3 PAGE KB015-02-T, Bild 13, Nr. 1: 1827, geb. 31 December vorigen Jahrs [1826] Nachmittags 3 Uhr, get. 1. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=13 (ID BRI_KB015-02-T-013-01)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Isenberg-404
@@ -55370,8 +55414,19 @@
 3 PAGE KB008_2, Bild 7, S. 5: 1868 Nr.5: Tod 24. März morgens 7 1/2 Uhr; Begr. 27. März
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=7 (ID HOR_KB008_2-007-05)
 1 NOTE Sterbeeintrag: Witwer, Musikus u. Holzschuhmacher
+1 CHR
+2 DATE 15 SEP 1834
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA10@
+3 PAGE KB019, Bild 89, Nr. 78: 15ten [September 1834]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB019/?pg=89 (ID DAT_KB019-089-11)
 1 NOTE Identifizierung: Heinrich Lukas, Holzschuhmacher, heiratete 1855 Lisette Möller (HOR_KB006_2-012-07). Ihr Sohn Wilhelm wurde 1859 getauft (HOR_KB006_1-043-15). Das Dattelner Aufgebot 1886 nennt als Va
 2 CONC ter des Bräutigams Wilhelm Lukas den Holzschuhmacher Heinrich Lukas in Horneburg und beide Eltern als verstorben (DAT_KB025-108-09).
+1 NOTE Identifizierung: Henrich Joseph Lucas, geboren am 14.9.1834 und getauft am 15.9.1834 in Datteln, Sohn des Holzschuhmachers Hermann Lucas und der Elisabeth Flögel in Meckinghoven (DAT_KB019-089-11), wu
+2 CONC rde am 1.5.1855 in Datteln unter ausdrücklicher Nennung seines Geburtsdatums 14.9.1834 zur Trauung mit Elisabeth Moller nach Horneburg entlassen (DAT_KB020-122-09). Am 8.5.1855 heiratete er in Hornebu
+2 CONC rg als Heinrich Lukas, Holzschuhmacher, 21 J., Sohn von Hermann Lukas in Meckinghoven, Lisette Möller (HOR_KB006_2-012-07). Er starb am 24.3.1868 in Horneburg im Alter von 33 Jahren (HOR_KB008_2-007-0
+2 CONC 5).
+1 FAMC @F01455@
 1 FAMS @F01510@
 0 @I05386@ INDI
 1 NAME Lisette /Möller/
@@ -55390,6 +55445,10 @@
 3 PAGE KB008_2, Bild 7, S. 5: 1868 Nr.2: Tod 5. Febr. morgens 1 Uhr; Begr. 8. Febr.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=7 (ID HOR_KB008_2-007-02)
 1 NOTE Sterbeeintrag: Ehefrau
+1 NOTE Identifizierung: Henrich Joseph Lucas, geboren am 14.9.1834 und getauft am 15.9.1834 in Datteln, Sohn des Holzschuhmachers Hermann Lucas und der Elisabeth Flögel in Meckinghoven (DAT_KB019-089-11), wu
+2 CONC rde am 1.5.1855 in Datteln unter ausdrücklicher Nennung seines Geburtsdatums 14.9.1834 zur Trauung mit Elisabeth Moller nach Horneburg entlassen (DAT_KB020-122-09). Am 8.5.1855 heiratete er in Hornebu
+2 CONC rg als Heinrich Lukas, Holzschuhmacher, 21 J., Sohn von Hermann Lukas in Meckinghoven, Lisette Möller (HOR_KB006_2-012-07). Er starb am 24.3.1868 in Horneburg im Alter von 33 Jahren (HOR_KB008_2-007-0
+2 CONC 5).
 1 FAMS @F01510@
 0 @I05387@ INDI
 1 NAME Anna Maria /Stöve/
@@ -57790,7 +57849,7 @@
 1 CHR
 2 DATE 28 SEP 1829
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA12@
+2 SOUR @SA13@
 3 PAGE KB015-02-T, Bild 56, Nr. 93: 1829, geb. 27 September Nachmittags 3 Uhr, get. 28 September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=56 (ID BRI_KB015-02-T-056-93)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Isenberg-450
@@ -61742,7 +61801,7 @@
 1 CHR
 2 DATE 30 MAY 1849
 2 PLAC Henrichenburg, Westfalen, Deutschland
-2 SOUR @SA13@
+2 SOUR @SA14@
 3 PAGE KB009, Bild 3, Nr. 18: am dreißigsten (30.) May
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB009/?pg=3 (ID HEN_KB009-003-18)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Wesener-61
@@ -66530,6 +66589,17 @@
 0 @I06080@ INDI
 1 NAME Antonetta Agnes /Lucas/
 1 SEX F
+1 CHR
+2 DATE 19 DEC 1860
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA5@
+3 PAGE KB024, Bild 70, Nr. 100: 19ten [Dezember 1860]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB024/?pg=70 (ID DAT_KB024-070-03)
+1 NOTE Identifizierung: Antonetta Agnes Lucas, geboren am 14.12.1860 und getauft am 19.12.1860 in Datteln, Tochter des Gastwirts Hermann Lucas und der Antonetta Oberhag in Meckinghoven (DAT_KB024-070-03), he
+2 CONC iratete am 21.10.1885 standesamtlich in Waltrop den Horneburger Lehrer Johann Bernard Heinrich Gellenbeck (STA_H_1885-030). Die Heiratsurkunde nennt dieselben Eltern (Gastwirth Hermann Lucas und Anton
+2 CONC etta geb. Overhag in Meckinghoven) und als Geburtsdatum abweichend den 17.12.1860 (3 Tage Differenz). Über ihren Vater Joseph Hermann Lucas (⚭ 1856 (DAT_KB020-125-15)) ist sie eine Enkelin von Hermann
+2 CONC  Lucas und Elisabeth Flögel und Cousine von Wilhelm Lucas (⚭ 1886 Auguste Großhonacker (DAT_KB025-108-09)).
+1 FAMC @FA0032@
 1 FAMS @F01652@
 0 @I06081@ INDI
 1 NAME Arnold /Spörkel/
@@ -68635,7 +68705,7 @@
 1 CHR
 2 DATE 6 AUG 1864
 2 PLAC Haltern, Westfalen, Deutschland
-2 SOUR @SA14@
+2 SOUR @SA15@
 3 PAGE KB008, Bild 173, Nr. 73: 6 August
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/haltern-st-sixtus/KB008/?pg=173 (ID HAL_KB008-173-73)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Behlert-13
@@ -69962,7 +70032,7 @@
 1 CHR
 2 DATE 6 FEB 1872
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA15@
+2 SOUR @SA16@
 3 PAGE 2-03, Bild 19, Nr. 121: 1872, geb. fünfter Februar 5 1/2 Uhr Morgens, get. 6. Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=19 (ID HUE_2-03-019-121)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-1987
@@ -76732,7 +76802,7 @@
 1 CHR
 2 DATE 12 JAN 1879
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA15@
+2 SOUR @SA16@
 3 PAGE 2-03, Bild 62, Nr. 434: 1879, geb. zehnter Januar 3 Uhr Morgens, get. 12. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=62 (ID HUE_2-03-062-434)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-2266
@@ -81320,7 +81390,7 @@
 1 CHR
 2 DATE 21 MAY 1885
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA16@
+2 SOUR @SA17@
 3 PAGE KB010-01-T, Bild 124, Nr. 211: 1885, geb. 19. Mai 8 Uhr morgens, get. 21. Mai
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=124 (ID EIK_KB010-01-T-124-211)
 1 NOTE Identifizierung: Friederike, geboren am 19.5.1885 in Eickel, Tochter von Ernst Rothe und Friederica Waterkotte, getauft am 21.5.1885 in Eickel St. Marien, Randvermerk „getraut 19/5 1908 in Horneburg“ 
@@ -82227,7 +82297,7 @@
 1 CHR
 2 DATE 2 AUG 1882
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA17@
+2 SOUR @SA18@
 3 PAGE KB028, Bild 54, Nr. 77: 2. [August 1882]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/?pg=54 (ID DAT_KB028-054-07)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Michels-1212
@@ -83911,7 +83981,7 @@
 1 CHR
 2 DATE 23 SEP 1888
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA16@
+2 SOUR @SA17@
 3 PAGE KB010-01-T, Bild 319, Nr. 483: 1888, geb. 17. September 9 Uhr abends, get. 23. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=319 (ID EIK_KB010-01-T-319-483)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Watterkotte-1
@@ -88381,7 +88451,7 @@
 1 CHR
 2 DATE 29 JUN 1893
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA16@
+2 SOUR @SA17@
 3 PAGE KB010-01-T, Bild 591, Nr. 236: 1893, geb. dreiundzwanzigsten (23) Juni zwölf (12) Uhr vorm., get. 29. Juni
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=591 (ID EIK_KB010-01-T-591-236)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Watterkotte-15
@@ -99265,7 +99335,7 @@
 2 DATE 20 JAN 1798
 2 PLAC Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Bertram Genius, Franciscus Bosenius?
-2 SOUR @SA18@
+2 SOUR @SA19@
 3 PAGE KB008, Bild 37, Nr. 1: 20ma Januarii
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/recklinghausen-st-peter/KB008/?pg=37 (ID REC_KB008-037-01)
 0 @F01172@ FAM
@@ -99620,7 +99690,7 @@
 2 DATE 6 MAY 1804
 2 PLAC Selm, Westfalen, Deutschland
 2 NOTE Zeugen: Adolph Evers, Christoph. Wesener
-2 SOUR @SA19@
+2 SOUR @SA20@
 3 PAGE KB008, Bild 6, Nr. 5: im Monat May 1804, den Eben Sechsten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/selm-st-ludger/KB008/?pg=6 (ID SEL_KB008-006-05)
 1 CHIL @I04013@
@@ -101940,7 +102010,9 @@
 0 @F01455@ FAM
 1 HUSB @I05160@
 1 WIFE @I05161@
+1 CHIL @A00049@
 1 CHIL @I05159@
+1 CHIL @I05385@
 0 @F01456@ FAM
 1 HUSB @I04373@
 1 WIFE @I05167@
@@ -101948,7 +102020,7 @@
 2 DATE 28 JAN 1844
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Hanau?, Henrich Brauckmann
-2 SOUR @SA20@
+2 SOUR @SA21@
 3 PAGE KB020, Bild 74, Nr. 2: 1844 Januar acht und zwanzigsten 28ten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=74 (ID DAT_KB020-074-02)
 1 CHIL @I05166@
@@ -102613,6 +102685,12 @@
 2 SOUR @S80@
 3 PAGE KB006_2, Bild 12, S. 10: den achten, 8ten Mai [1855]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_2/?pg=12 (ID HOR_KB006_2-012-07)
+1 MARR
+2 DATE 1 MAY 1855
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA21@
+3 PAGE KB020, Bild 122, Nr. b: 1855, zur ehelichen Einsegnung dorthin entlassen den 1. Mai
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=122 (ID DAT_KB020-122-09)
 1 CHIL @I05420@
 1 CHIL @I05609@
 1 CHIL @I06283@
@@ -104855,7 +104933,7 @@
 1 MARR
 2 DATE 1 MAR 1886
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA21@
+2 SOUR @SA22@
 3 PAGE KB025, Bild 108, Nr. 9: Aufgebot 1886, aufgeboten und nach Dortmund entlassen den 1. März
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=108 (ID DAT_KB025-108-09)
 1 CHIL @I06282@
@@ -105279,7 +105357,7 @@
 2 DATE 16 NOV 1895
 2 PLAC Ahsen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilh. Bomholt, Bern. Bomholt
-2 SOUR @SA22@
+2 SOUR @SA23@
 3 PAGE KB019, Bild 15, Nr. 3: 1895, November d. 16. sechszehnten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/?pg=15 (ID AHS_KB019-015-03)
 1 CHIL @I06468@
@@ -107476,7 +107554,7 @@
 2 DATE 27 APR 1909
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Hugo Hoppmann, Theodor Michels
-2 SOUR @SA23@
+2 SOUR @SA24@
 3 PAGE KB031, Bild 86, Nr. 10: siebenundzwanzigsten (27.) April [1909]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/?pg=86 (ID DAT_KB031-086-10)
 0 @F01959@ FAM
@@ -108923,7 +109001,7 @@
 1 MARR
 2 DATE 26 APR 1828
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA24@
+2 SOUR @SA25@
 3 PAGE KB016-01-H, Bild 11, Nr. b: unter dem 26ten April [1828] an Hr. Pastorn zu Thülen Dimittirt
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/?pg=11 (ID BRI_KB016-01-H-011-04)
 1 _AUSW J
@@ -108950,7 +109028,7 @@
 1 MARR
 2 DATE 1 AUG 1867
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA25@
+2 SOUR @SA26@
 3 PAGE 3-02, Bild 109, Nr. 439: am ersten August [1867]
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/?pg=109 (ID HUE_3-02-109-439)
 1 _AUSW J
@@ -108970,7 +109048,7 @@
 2 DATE 6 FEB 1869
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Johann Schweden, Gertrud Schwartzhoff
-2 SOUR @SA26@
+2 SOUR @SA27@
 3 PAGE KB006-01-H, Bild 42, Nr. 4: 1869 (neun und sechzig), den sechsten (6) Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=42 (ID EIK_KB006-01-H-042-04)
 1 _AUSW J
@@ -108989,7 +109067,7 @@
 2 DATE 4 NOV 1871
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Lamm?, Bertha Waterkotte
-2 SOUR @SA26@
+2 SOUR @SA27@
 3 PAGE KB006-01-H, Bild 58, Nr. 28: den vierten (4) November 1871
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=58 (ID EIK_KB006-01-H-058-28)
 1 _AUSW J
@@ -109009,7 +109087,7 @@
 2 DATE 9 JUL 1872
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Schmidt, Hermann Sträterhoff
-2 SOUR @SA21@
+2 SOUR @SA22@
 3 PAGE KB025, Bild 47, Nr. 15: neunten – 9. – Juli [1872]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=47 (ID DAT_KB025-047-15)
 1 _AUSW J
@@ -109027,7 +109105,7 @@
 2 DATE 4 SEP 1877
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Michels, Caspar Schröder
-2 SOUR @SA21@
+2 SOUR @SA22@
 3 PAGE KB025, Bild 74, Nr. 13: vierten – 4. – September [1877]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=74 (ID DAT_KB025-074-13)
 1 _AUSW J
@@ -109050,7 +109128,7 @@
 2 DATE 23 FEB 1884
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Heinr. Waterkotte, Wilhelm ?
-2 SOUR @SA26@
+2 SOUR @SA27@
 3 PAGE KB006-01-H, Bild 207, Nr. 13: den drei und zwanzigsten (23) Februar 1884
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=207 (ID EIK_KB006-01-H-207-13)
 1 _AUSW J
@@ -109084,7 +109162,7 @@
 2 DATE 24 SEP 1896
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Joseph Kohlenberg, Franz Schweden
-2 SOUR @SA27@
+2 SOUR @SA28@
 3 PAGE KB019-01-H, Bild 105, Nr. 65: vierundzwanzigste (24) September 1896
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/?pg=105 (ID EIK_KB019-01-H-105-65)
 1 _AUSW J
@@ -109112,7 +109190,7 @@
 1 MARR
 2 DATE 5 FEB 1923
 2 PLAC Horneburg, Westfalen, Deutschland
-2 SOUR @SA28@
+2 SOUR @SA29@
 3 PAGE KB007, Bild 52, Nr. 10: Randvermerk zur Taufe Nr. 10: die 5. Febr. 1923 in Horneburg
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=52 (ID HOR_KB007-052-10-H)
 1 _AUSW J
@@ -109140,7 +109218,7 @@
 1 MARR
 2 DATE 14 NOV 1843
 2 PLAC Henrichenburg, Westfalen, Deutschland
-2 SOUR @SA29@
+2 SOUR @SA30@
 3 PAGE KB007, Bild 16, Nr. 6: vierzehnten (14.) November
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB007/?pg=16 (ID HEN_KB007-016-06)
 1 _AUSW J
@@ -109161,6 +109239,25 @@
 1 _AUSW J
 1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
 1 CHIL @I06284@
+0 @FA0032@ FAM
+1 HUSB @A00049@
+1 WIFE @A00050@
+1 MARR
+2 DATE 24 JUN 1856
+2 PLAC Datteln, Westfalen, Deutschland
+2 NOTE Zeugen: Henrich Koch, Joseph Schmitz
+2 SOUR @SA21@
+3 PAGE KB020, Bild 125, Nr. 15: 1856 Juni vier und zwanzigsten 24.
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=125 (ID DAT_KB020-125-15)
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @I06080@
+0 @FA0033@ FAM
+1 HUSB @A00052@
+1 WIFE @A00051@
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @A00050@
 0 @S1@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB001_1
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/
@@ -109595,63 +109692,66 @@
 1 TITL Kath. Kirchenbuch Henrichenburg, St. Lambertus, KB003
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB003/
 0 @SA10@ SOUR
+1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB019
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB019/
+0 @SA11@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB016
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB016/
-0 @SA11@ SOUR
+0 @SA12@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB011-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/
-0 @SA12@ SOUR
+0 @SA13@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB015-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/
-0 @SA13@ SOUR
+0 @SA14@ SOUR
 1 TITL Kath. Kirchenbuch Henrichenburg, St. Lambertus, KB009
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB009/
-0 @SA14@ SOUR
+0 @SA15@ SOUR
 1 TITL Kath. Kirchenbuch Haltern, St. Sixtus, KB008
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/haltern-st-sixtus/KB008/
-0 @SA15@ SOUR
+0 @SA16@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 2-03
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/
-0 @SA16@ SOUR
+0 @SA17@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB010-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/
-0 @SA17@ SOUR
+0 @SA18@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB028
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/
-0 @SA18@ SOUR
+0 @SA19@ SOUR
 1 TITL Kath. Kirchenbuch Recklinghausen, St. Peter, KB008
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/recklinghausen-st-peter/KB008/
-0 @SA19@ SOUR
+0 @SA20@ SOUR
 1 TITL Kath. Kirchenbuch Selm, St. Fabian und Sebastian, KB008
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/selm-st-ludger/KB008/
-0 @SA20@ SOUR
+0 @SA21@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB020
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/
-0 @SA21@ SOUR
+0 @SA22@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB025
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/
-0 @SA22@ SOUR
+0 @SA23@ SOUR
 1 TITL Kath. Kirchenbuch Ahsen, St. Marien, KB019
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
-0 @SA23@ SOUR
+0 @SA24@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB031
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/
-0 @SA24@ SOUR
+0 @SA25@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB016-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/
-0 @SA25@ SOUR
+0 @SA26@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 3-02
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/
-0 @SA26@ SOUR
+0 @SA27@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB006-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/
-0 @SA27@ SOUR
+0 @SA28@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB019-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/
-0 @SA28@ SOUR
+0 @SA29@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB007
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/
-0 @SA29@ SOUR
+0 @SA30@ SOUR
 1 TITL Kath. Kirchenbuch Henrichenburg, St. Lambertus, KB007
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB007/
 0 TRLR
