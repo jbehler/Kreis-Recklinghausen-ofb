@@ -18,6 +18,7 @@ Ausgenommen sind Inhalte Dritter:
 - **Zeitungsauszüge** in `horneburg/zeitung/` (Feld `kontext_ocr` in `zeitungsfunde.jsonl`, Spalte `Belegzitat_OCR`): OCR-Text aus dem Deutschen Zeitungsportal; Rechte je Ausgabe laut Rechteangabe des Datenpartners. Die Nachweise selbst (Titel, Datum, Seite, Bereitsteller) sind Metadaten der DDB und stehen dort unter CC0.
 - **WikiTree:** Im Repository stehen nur WikiTree-IDs und Links. Die Profilangaben werden nicht eingecheckt (`horneburg/wikitree_treffer_wt.csv` bleibt lokal), weil die WikiTree-Bedingungen (§ 6) Kopien nur für die eigene Forschung erlauben.
 - **d3** (`website/seite/lib/`): ISC-Lizenz, siehe `d3-LICENSE.txt`.
+- **Horneburger Weihnachtsbote** (`website/seite/weihnachtsbote-2026/`): Für die abgeschriebenen Zeitungstexte gilt dasselbe wie für die Zeitungsauszüge. Die eingebetteten Schriften Playfair Display, Old Standard TT und Source Sans 3 stehen unter der SIL Open Font License 1.1.
 
 ## Quellen
 
