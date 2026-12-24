@@ -555,6 +555,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - 1817 und 1818 lateinisch und ohne Nummern. „Cessat“ bei Monaten und Spalten heißt „entfällt“. 1829 und 1850 fehlen im Band.
 - Dimissoriale ohne Trauung in Oer: nummerierte `!`-Zeile wie in KB003_2.
 
+### Festlegungen aus LA873_2 Bilder 8–139 (1815–1828)
+- 1815 beginnt mit Nr. 6, Nr. 1–5 fehlen in den Aufnahmen. 1817 steht nur ein Auszug mit zwei Heiraten, 1818 beginnt im April.
+- „war Ackersmann“ ohne Todesvermerk ist kein „tot“, nur den Wortlaut übernehmen.
+- „aus X“ nach zwei Zeugen: beiden zuschreiben und vermerken, wenn der Satzbau nicht klar nur den zweiten meint.
+- Uneheliche Braut oder unehelicher Bräutigam: nur die genannten Eltern eintragen, „illegitimus“ in die Bemerkung.
+- Fehlt im Buch ein Name (042-01 Braut), Feld leer, in Unsicher, nichts aus anderen Büchern ergänzen.
+- Frühere Ehe im selben Band: ID der früheren Heirat in die Bemerkung („frühere Ehe OER_…“), wenn Name und Umstände klar passen, sonst „vielleicht“.
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
