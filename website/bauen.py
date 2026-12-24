@@ -234,6 +234,10 @@ def taufen_je_ort():
 
 
 # ---------------------------------------------------------------- Datensätze
+# Ganze Jahre ohne überlieferte Quelle: in der Zeitreihe leer (Lücke) statt 0.
+OHNE_QUELLE = {("Oer", "Heiraten"): {*range(1782, 1809)}, ("Oer", "Sterbefälle"): {1747, 1748, 1813, 1814}}
+
+
 def ds_jahre(erg, ziel):
     zeilen = []
     for ort in ORTE:
@@ -250,7 +254,8 @@ def ds_jahre(erg, ziel):
         for j in range(min(n), max(n) + 1):
             c = n.get(j, Counter())
             tauf = c["Taufen"] if (c["Taufen"] or not nur_taufen) else ""
-            zeilen.append([ort, j, tauf, c["Heiraten"], c["Sterbefälle"], c["Totgeburten"]])
+            heir, sterb = (c[a] if c[a] or j not in OHNE_QUELLE.get((ort, a), ()) else "" for a in ("Heiraten", "Sterbefälle"))
+            zeilen.append([ort, j, tauf, heir, sterb, c["Totgeburten"]])
     schreib(ziel / "jahre.csv", ["Ort", "Jahr", "Taufen", "Heiraten", "Sterbefaelle", "Totgeburten"], zeilen)
 
 
