@@ -20,7 +20,7 @@ Taufen liegen in `oer/agenten/`, Heiraten in `oer/agenten/heiraten/`, Sterbefäl
 | 1815–1874 | P 7 Nr. 873 | P 7 Nr. 873 | P 7 Nr. 873, KB009 bis 1854 |
 
 Angaben laut Matricula und Titel des Landesarchivs. P 7 Nr. 873 ist nur an Stichproben angesehen (Bilder 1–6, 60, 150, 250, 350, 450, 602: Taufen und Sterbefälle). Ob alle Jahrgänge und Heiraten enthalten sind, ist noch zu prüfen. Die Erfassung ist dafür noch nicht eingerichtet, weil der Band alle drei Arten mischt.
-Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Wie Zweitschriften erfasst werden, entscheidet Jörg. Bis dahin nur ZR001.
+Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR003/ZR004, ZR005/ZR006, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Wie Zweitschriften erfasst werden, entscheidet Jörg. Bis dahin nur ZR001, ZR003 und ZR005.
 
 ## KB003_1 Taufen 1725–1781
 - Bild 1 Deckblatt, Bild 2 Titelblatt, ab Bild 3 Taufen. Erste Seiten fleckig, Ränder beschädigt.
@@ -395,6 +395,16 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Vater nicht genannt: Vaterfelder leer, Ort der Mutter in Vater_Ort_Hof mit Vermerk. Nur „der Vater“ ohne Namen (001-01): Familienname von Mutter und Kind, `Vater_Vorname` und `Vater_Nachname` in Unsicher.
 - Wohnort nur im Register am Schluss: eintragen, `Vater_Ort_Hof` in Unsicher, Vermerk.
 - Zwischen Bild 3 und 4 fehlt die Aufnahme mit Urkunde Nr. 4. Dieselbe Geburt steht in ZR002 auf Bild 4: Anna Maria Elisabeth Pill, Sinsen, geb. 30.4.1809. Sie ist noch nicht erfasst, die Entscheidung über die Zweitschriften steht aus.
+
+### Festlegungen aus den Bildern 16–30 (Nr. 17–28, Register)
+- Register am Schluss: Überschrift, jede Zeile und Schlussvermerk als `!`-Zeilen, Nummer als „N. x“ ohne Jahr, mit ID der Urkunde und Abweichung.
+- Vater „X genannt Y“: ganz in Vater_Nachname.
+- Mutter ausdrücklich unverheiratet: Vaterfelder leer, auch wenn „der Vater“ die Namen beigelegt haben soll (027-01).
+- ZR001 ist damit bis auf Nr. 4 vollständig: 27 von 28 Urkunden.
+
+## ZR003 (1810) und ZR005 (1811) Geburtsurkunden
+- Aufbau, Schreiber und Festlegungen wie ZR001. Meist zwei Urkunden je Bild, auf jeder Seite eine. Eröffnungsvermerk von anderer Hand auf dem ersten Blatt.
+- Nummern aus dem Register am Schluss oder vom Rand. Gibt es keine, Nummer nicht selbst vergeben, sondern „ohne Nummer“ in die Bemerkung.
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
