@@ -480,5 +480,16 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - „X geborne Y“ bei der Mutter: Y ins Feld, Wortlaut in die Bemerkung.
 - „W. H. P.“ ab 1819 ist Wilhelm Hemming, Pastor.
 
+### Festlegungen aus LA873_1 Bilder 57–112 (1821–1825)
+- Taufe erst im Januar des Folgejahres: Nummer im Geburtsjahr, Datum_ISO im neuen Jahr, Vermerk.
+- Tauftag in Worten und Ziffern verschieden: der Wert, der zu Geburtstag und Reihenfolge passt, Datum_ISO in Unsicher, beide in die Bemerkung.
+- Vertretene Paten: der eigentliche Pate ins Feld, die Vertretung in die Bemerkung.
+- „X genannt Y geborne Z“ bei Patinnen: ganzer Wortlaut im Patenfeld.
+
+### Hinweise zu LA873_1 ab 1826
+- Ab etwa 1830 gibt es eine Spalte Bemerkungen, oft mit dem Todestag des Kindes: wörtlich in die Bemerkung, Beginn „Randvermerk:“.
+- Nummern können außer der Reihe stehen oder „0“ lauten (namenlose oder totgeborene Kinder): Wortlaut behalten, `--luecke` mit Begründung. „0“ gilt als ohne Nummer.
+- Durchgestrichene Namen: gültige Fassung ins Feld, gestrichene in die Bemerkung.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
