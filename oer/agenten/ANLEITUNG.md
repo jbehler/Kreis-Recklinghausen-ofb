@@ -406,5 +406,17 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Aufbau, Schreiber und Festlegungen wie ZR001. Meist zwei Urkunden je Bild, auf jeder Seite eine. Eröffnungsvermerk von anderer Hand auf dem ersten Blatt.
 - Nummern aus dem Register am Schluss oder vom Rand. Gibt es keine, Nummer nicht selbst vergeben, sondern „ohne Nummer“ in die Bemerkung.
 
+### Festlegungen aus ZR003 (1810)
+- 34 Urkunden, 35 Kinder, kein Register. Kein Bild zeigt Blatt 18 Rückseite und Blatt 19 Vorderseite. Dieselbe Stelle fehlt in ZR004, auch dort ist die Urkunde vom 28.12.1810 die letzte.
+- Zwillinge in einer Urkunde: zwei Einträge mit gegenseitigem Verweis. Kind ohne Namen (015-02, auch in ZR004 ohne Namen): Eintrag mit leerem Kind_Vorname, Feld in Unsicher.
+- Ort nur als Randvermerk: in Vater_Ort_Hof, Wortlaut in die Bemerkung.
+- „X v. Y“ wörtlich in das Namensfeld, die Auflösung von „v.“ (wohl vulgo) in die Bemerkung.
+- Mutter „X genannt Y“: Y ist nach mehreren Belegen meist ihr Geburtsname. ZR001-001-01 sagt „Ossenkamp gebohren Zumbrinck“, ZR003-019-02 „Ossenkamp genannt Zumbrinck“. Der Index von ZR005 nennt Adolphina Schulte, Gertrud Müller und Anna Catharina Kalfhaus, die in ZR001 „Koop genannt Schulte“, „Albrinck genannt Müller“ und „Tigges genannt Kalfus?“ heißen. Bis zur Entscheidung bleibt der Wortlaut im Feld.
+
+### Hinweise zu ZR005 (1811)
+- Bis zum Frühjahr Urkunden von Pastor Brandeburg wie 1810. Spätestens im Juli 1811 führt die Mairie Recklinghausen das Register: andere Hände, der Vater zeigt selbst an, mehrere Unterschriften.
+- Bilder 14 und 15: alphabetischer Index mit Kind, beiden Eltern, Tag der Urkunde und Blatt. Er nennt die Mütter mit eigenem Familiennamen. Steht dieser nicht in der Urkunde, nur in die Bemerkung.
+- Mutter in den späteren Urkunden nur mit einem Namen: diesen eintragen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
