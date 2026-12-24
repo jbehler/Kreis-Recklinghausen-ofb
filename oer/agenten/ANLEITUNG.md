@@ -20,7 +20,7 @@ Taufen liegen in `oer/agenten/`, Heiraten in `oer/agenten/heiraten/`, Sterbefäl
 | 1815–1874 | LA873_1 (1829 fehlt) | LA873_2 (1829 und 1850 fehlen) | KB009 bis Januar 1854, LA873_3 |
 
 Angaben laut Matricula und Titel des Landesarchivs. P 7 Nr. 873 ist ganz durchgeblättert, die Aufteilung nach Art und Jahr steht in den Bildlisten (Label, z. B. `T_1838`). Er endet am 30. September 1874.
-Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR003/ZR004, ZR005/ZR006, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Wie Zweitschriften erfasst werden, entscheidet Jörg. Bis dahin nur ZR001, ZR003, ZR005, ZR007, ZR011, ZR013, ZR016, ZR018 und ZR020. ZR012 und ZR013 enthalten dieselben zwei Trauungen, in ZR012 fehlt Blatt 2 mit dem Anfang der ersten. ZR014 und ZR015 (1811) sind wie ZR009/ZR010 Aufgebote, nicht Trauungen.
+Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR003/ZR004, ZR005/ZR006, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Zuerst erfasst sind ZR001, ZR003, ZR005, ZR007, ZR011, ZR013, ZR016, ZR018 und ZR020. Die Zweitschriften ZR002, ZR004, ZR006, ZR008, ZR012, ZR017 und ZR019 werden nach Jörgs Entscheidung (24.12.2026) ebenfalls voll erfasst und danach mit der ersten Ausfertigung abgeglichen. Beim Lesen die erste Ausfertigung nicht heranziehen, damit der Abgleich unabhängige Lesungen vergleicht. ZR012 und ZR013 enthalten dieselben zwei Trauungen, in ZR012 fehlt Blatt 2 mit dem Anfang der ersten. ZR014 und ZR015 (1811) sind wie ZR009/ZR010 Aufgebote, nicht Trauungen.
 
 ## KB003_1 Taufen 1725–1781
 - Bild 1 Deckblatt, Bild 2 Titelblatt, ab Bild 3 Taufen. Erste Seiten fleckig, Ränder beschädigt.
@@ -394,7 +394,7 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Mutter „X genannt Y“: ganz in Mutter_NN, Feld in Unsicher. Ob Y Geburtsname oder Beiname ist, sagt die Urkunde nicht.
 - Vater nicht genannt: Vaterfelder leer, Ort der Mutter in Vater_Ort_Hof mit Vermerk. Nur „der Vater“ ohne Namen (001-01): Familienname von Mutter und Kind, `Vater_Vorname` und `Vater_Nachname` in Unsicher.
 - Wohnort nur im Register am Schluss: eintragen, `Vater_Ort_Hof` in Unsicher, Vermerk.
-- Zwischen Bild 3 und 4 fehlt die Aufnahme mit Urkunde Nr. 4. Dieselbe Geburt steht in ZR002 auf Bild 4: Anna Maria Elisabeth Pill, Sinsen, geb. 30.4.1809. Sie ist noch nicht erfasst, die Entscheidung über die Zweitschriften steht aus.
+- Zwischen Bild 3 und 4 fehlt die Aufnahme mit Urkunde Nr. 4. Dieselbe Geburt steht in ZR002 auf Bild 4: Anna Maria Elisabeth Pill, Sinsen, geb. 30.4.1809. Sie wird mit der Zweitschrift ZR002 erfasst.
 
 ### Festlegungen aus den Bildern 16–30 (Nr. 17–28, Register)
 - Register am Schluss: Überschrift, jede Zeile und Schlussvermerk als `!`-Zeilen, Nummer als „N. x“ ohne Jahr, mit ID der Urkunde und Abweichung.
@@ -411,7 +411,7 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Zwillinge in einer Urkunde: zwei Einträge mit gegenseitigem Verweis. Kind ohne Namen (015-02, auch in ZR004 ohne Namen): Eintrag mit leerem Kind_Vorname, Feld in Unsicher.
 - Ort nur als Randvermerk: in Vater_Ort_Hof, Wortlaut in die Bemerkung.
 - „X v. Y“ wörtlich in das Namensfeld, die Auflösung von „v.“ (wohl vulgo) in die Bemerkung.
-- Mutter „X genannt Y“: Y ist nach mehreren Belegen meist ihr Geburtsname. ZR001-001-01 sagt „Ossenkamp gebohren Zumbrinck“, ZR003-019-02 „Ossenkamp genannt Zumbrinck“. Der Index von ZR005 nennt Adolphina Schulte, Gertrud Müller und Anna Catharina Kalfhaus, die in ZR001 „Koop genannt Schulte“, „Albrinck genannt Müller“ und „Tigges genannt Kalfus?“ heißen. Bis zur Entscheidung bleibt der Wortlaut im Feld.
+- Mutter „X genannt Y“: Y ist nach mehreren Belegen meist ihr Geburtsname. ZR001-001-01 sagt „Ossenkamp gebohren Zumbrinck“, ZR003-019-02 „Ossenkamp genannt Zumbrinck“. Der Index von ZR005 nennt Adolphina Schulte, Gertrud Müller und Anna Catharina Kalfhaus, die in ZR001 „Koop genannt Schulte“, „Albrinck genannt Müller“ und „Tigges genannt Kalfus?“ heißen. Der Wortlaut bleibt im Feld, wie in den Horneburger Büchern. Beim Verknüpfen zählen beide Namensteile. Steht vor „genannt“ der Familienname des Mannes, ist Y als ihr Geburtsname zu prüfen.
 
 ### Hinweise zu ZR005 (1811)
 - Bis zum 4. März 1811 Urkunden von Pastor Brandeburg wie 1810. Ab der Urkunde vom 16. April 1811 führt die Mairie Recklinghausen das Register: andere Hände, der Vater zeigt selbst an, mehrere Unterschriften.
