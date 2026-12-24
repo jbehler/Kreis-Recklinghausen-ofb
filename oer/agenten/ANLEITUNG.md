@@ -514,5 +514,12 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Der Jahrgang 1843 ist eine Abschrift vom 1. März 1853. Lesefehler des Abschreibers sind möglich, „verstorben“ beim Vater kann den Stand von 1853 meinen: nur vermerken.
 - Der Zettel auf Bild 147 gehört zu 238-10 (1839). Lose Zettel können an falscher Stelle liegen.
 
+### Festlegungen aus LA873_1 Bilder 303–356 (1845–1850)
+- Tauftag nur teilweise lesbar: Datum_ISO als JJJJ-MM, in Unsicher vermerken.
+- Tauftag mit offenbar falschem Monat: Datum_ISO nach Geburtstag und Reihenfolge, Wortlaut in Datum_Quelle, beides vermerken.
+- Verdeckte oder ausgerissene Namen mit `…`. Aus anderen Jahrgängen nicht ergänzen, höchstens in der Bemerkung darauf verweisen.
+- „posthuma“ (nach dem Tod des Vaters geboren) wörtlich in die Bemerkung.
+- 1847 schreibt eine feine Hand n und u verschieden: „Reusing gnt Timpert“ (326-02) und „Rensing“ (325-01). Es können zwei Namen sein. Nichts angleichen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
