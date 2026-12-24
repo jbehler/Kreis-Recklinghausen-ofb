@@ -521,5 +521,17 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - „posthuma“ (nach dem Tod des Vaters geboren) wörtlich in die Bemerkung.
 - 1847 schreibt eine feine Hand n und u verschieden: „Reusing gnt Timpert“ (326-02) und „Rensing“ (325-01). Es können zwei Namen sein. Nichts angleichen.
 
+### Festlegungen aus LA873_1 Bilder 361–413 (1851–1856)
+- Ganz durchgestrichener Eintrag, der später gültig wiederkehrt: `!`-Zeile ohne „Nr. x/Jahr“, mit ID des gültigen Eintrags.
+- Unehelich, aber ein Mann steht ohne weiteren Vermerk in der Spalte Vater: eintragen und vermerken.
+- Tauftag vor dem Geburtstag ohne erkennbaren Fehler: Tauftag des Buches als Datum_ISO, in Unsicher, beide Tage in die Bemerkung.
+- Taufende, die nicht Pfarrer sind (Vikar, Kaplan, Pater, Hebamme, Nachbarin), wörtlich in die Bemerkung.
+
+## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
+- Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
+- Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
+- Bemerkung beginnt wie bei der ersten Ausfertigung, nach der Nummer kommt „Zweitschrift“.
+- Register und Index am Schluss als `!`-Zeilen. Leere Seiten ebenso.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
