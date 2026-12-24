@@ -541,6 +541,20 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - „patrini in Cathechismo“ und „Patronin Catechismo“: Namen ins Patenfeld, Zusatz in die Bemerkung.
 - Spalte ehelich oder unehelich leer und kein Vater: beides leer lassen und vermerken, nicht als sicher unehelich einstufen.
 
+### Festlegungen aus LA873_1 Bilder 538–597 (1869–1874)
+- Tauftag „resp.“ mit zwei Tagen: erster Tag als Datum_ISO, in Unsicher, Wortlaut in Datum_Quelle.
+- Tag in Wort und Ziffer verschieden: der Wert, der zum Tauftag passt, beide in die Bemerkung.
+- „X gnt Y jetzt Z“ beim Vater: ganzer Wortlaut in Vater_Nachname. Zweiter Rufname in Klammern: in runden Klammern in Mutter_Vorname.
+- Die Taufen enden im September 1874, beglaubigt am 19. November 1874. LA873_1 ist damit vollständig (1944 Taufen).
+
+### Hinweise zu LA873_2 (Heiraten 1815–1874)
+- Je Zeile eine Heirat über beide Seiten: Bräutigam mit Stand und Wohnort, dessen Eltern, Alter, Einwilligung der Eltern, frühere Ehe, dann dasselbe für die Braut, Tag der Trauung, Pfarrer und Zeugen.
+- Datum_ISO ist der Tag der Trauung. Stand, Wohnort und Alter in Br_Herkunft_Stand und Braut_Herkunft_Stand, Eltern mit Stand, Wohnort und Vermerk „tot“ in Br_Eltern und Braut_Eltern.
+- Frühere Ehe und Name des verstorbenen Ehepartners in Witwenstand, Wortlaut in die Bemerkung. Einwilligung, Dimissoriale, Dispens und Aufgebote in die Bemerkung.
+- „Witwe X geborne Y“: Braut_NN im Wortlaut, Feld in Unsicher nur, wenn unklar ist, welcher Name der Geburtsname ist.
+- 1817 und 1818 lateinisch und ohne Nummern. „Cessat“ bei Monaten und Spalten heißt „entfällt“. 1829 und 1850 fehlen im Band.
+- Dimissoriale ohne Trauung in Oer: nummerierte `!`-Zeile wie in KB003_2.
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
