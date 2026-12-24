@@ -507,5 +507,12 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Langes ſ mit s als `ss` schreiben (Bussmann, Muss, Plessen), deutliches ß als `ß`.
 - „Rensing“ steht 1838 (228-10) und „Önting“ 1833 (179-05) deutlich. Ältere Stellen mit `?` bleiben, bis Jörg entscheidet.
 
+### Festlegungen aus LA873_1 Bilder 236–296 (1839–1844)
+- „testes“ unter den Paten: nur in die Bemerkung („Zeugen …“), nicht als Paten.
+- Durch spätere Heirat legitimierte Kinder: „unehelich“ bleibt, der Vermerk wörtlich in die Bemerkung.
+- Notgetaufte namenlose Kinder: Tauftag aus der Spalte, Hebamme in die Bemerkung. Fehlt der Tag, gilt der Geburtstag mit Datum_ISO in Unsicher.
+- Der Jahrgang 1843 ist eine Abschrift vom 1. März 1853. Lesefehler des Abschreibers sind möglich, „verstorben“ beim Vater kann den Stand von 1853 meinen: nur vermerken.
+- Der Zettel auf Bild 147 gehört zu 238-10 (1839). Lose Zettel können an falscher Stelle liegen.
+
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
