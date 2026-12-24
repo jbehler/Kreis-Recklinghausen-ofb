@@ -20,7 +20,7 @@ Taufen liegen in `oer/agenten/`, Heiraten in `oer/agenten/heiraten/`, Sterbefäl
 | 1815–1874 | P 7 Nr. 873 | P 7 Nr. 873 | P 7 Nr. 873, KB009 bis 1854 |
 
 Angaben laut Matricula und Titel des Landesarchivs. P 7 Nr. 873 ist nur an Stichproben angesehen (Bilder 1–6, 60, 150, 250, 350, 450, 602: Taufen und Sterbefälle). Ob alle Jahrgänge und Heiraten enthalten sind, ist noch zu prüfen. Die Erfassung ist dafür noch nicht eingerichtet, weil der Band alle drei Arten mischt.
-Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR003/ZR004, ZR005/ZR006, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Wie Zweitschriften erfasst werden, entscheidet Jörg. Bis dahin nur ZR001, ZR003, ZR005, ZR007 und ZR011. ZR014 und ZR015 (1811) sind wie ZR009/ZR010 Aufgebote, nicht Trauungen.
+Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach den ersten Seiten sind ZR001/ZR002, ZR003/ZR004, ZR005/ZR006, ZR007/ZR008, ZR009/ZR010 und ZR016/ZR017 je zwei Ausfertigungen derselben Einträge, ZR009/ZR010 enthalten wohl Aufgebote. Wie Zweitschriften erfasst werden, entscheidet Jörg. Bis dahin nur ZR001, ZR003, ZR005, ZR007, ZR011, ZR016, ZR018 und ZR020. ZR014 und ZR015 (1811) sind wie ZR009/ZR010 Aufgebote, nicht Trauungen.
 
 ## KB003_1 Taufen 1725–1781
 - Bild 1 Deckblatt, Bild 2 Titelblatt, ab Bild 3 Taufen. Erste Seiten fleckig, Ränder beschädigt.
@@ -428,6 +428,18 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Alter in Jahren, Monaten und Tagen, Stand, Wohnort und Witwenstand vollständig. Eltern mit Stand, Ort und „verlebt“ in Br_Eltern und Braut_Eltern. Das Geburtsdatum nicht ausrechnen.
 - Meist vier Zeugen mit „verwandt“ oder „nicht verwandt“: drei in die Zeugenfelder, den vierten und die Verwandtschaft in die Bemerkung.
 - Vermerk über das Proklamationsregister (Seite) und fehlenden Einspruch in die Bemerkung. Randeinschübe an ihre Stelle im Text setzen und vermerken.
+
+### Festlegungen aus ZR007 und ZR011
+- Entlassung zur Trauung an einen anderen Ort (ZR007-005-01, 009-01, ZR011-003-01): nummerierte `!`-Zeile „Entlassung nach …“ mit vollem Wortlaut, keine Heirat, auch wenn „getraut“ dasteht.
+- Zwei Daten in einer Urkunde (ZR011-003-02): Datum_ISO ist der Tag, der ausdrücklich bei der Trauung steht, `Datum` in Unsicher, beide in Datum_Quelle.
+- Fehlt ein Vorname, bleibt das Feld leer. Nicht aus Zeugen oder Geburtsurkunden ergänzen.
+
+## ZR016 (1809), ZR018 (1810) und ZR020 (1811) Sterbeurkunden
+- Erfassung als Sterbefälle in `oer/agenten/sterbefaelle/`. Fließtext, meist je Seite eine Urkunde von Pastor Brandeburg. Es zeigen zwei Nachbarn oder der vereidigte Bauerbote mit zwei Zeugen an.
+- Datum_Tod mit Uhrzeit in der Bemerkung. Ein Begräbnis nennt die Urkunde nicht: Datum_Begraebnis leer. Bemerkung beginnt „Sterbeurkunde, Begräbnis nicht genannt; angezeigt T.M.JJJJ“.
+- Geburtsjahr, Geburtsort und Angaben zu Vater und Mutter („längstens verstorben“, „noch wohnhaft“) vollständig. Alter nur eintragen, wenn es dasteht, nicht ausrechnen.
+- Derselbe Tote steht meist auch in KB009. Stimmen Name und Todestag, kommt „auch OER_KB009-BBB-NN“ in die Bemerkung des ZR-Eintrags, mit kurzer Angabe der Abweichungen. Bei anderem Tag oder deutlich anderem Namen „vielleicht OER_KB009-…“ und melden. KB009 bleibt unverändert und ist der Haupteintrag.
+- Register am Schluss von ZR016 wie bei ZR001 erfassen.
 
 ## Orte
 Dorf Oer, Alten Oer, Siepen, Sinsen, Rapen und Steinrapen, Groß- und Klein-Erkenschwick, Esel, Leusing?, Speckhorn, Börste.
