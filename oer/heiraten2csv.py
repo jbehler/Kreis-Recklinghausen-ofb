@@ -51,6 +51,14 @@ with open(f"{D}/heiraten_oer_sonstiges.csv", "w", encoding="utf-8-sig", newline=
         [["Signatur", "Bild", "Seite_oder_Art", "Inhalt", "..."]] + sonst
     )
 
+doppelt = sorted((k, m) for k in rows if rows[k]["Signatur"].startswith("ZR")
+                 for m in re.findall(r"Zweitschrift, auch (OER_ZR\d{3}-\d{3}-\d\d)", rows[k]["Bemerkung"]))
+for paar in doppelt:
+    if paar[1] not in rows:
+        fehler.append(f"{' / '.join(paar)}: Verweis auf unbekannten Eintrag {paar[1]}")
+with open(f"{D}/heiraten_oer_dubletten.csv", "w", encoding="utf-8-sig", newline="") as fh:
+    csv.writer(fh, delimiter=";").writerows([["ID", "Haupteintrag"]] + doppelt)
+
 print(f"{len(rows)} Heiraten -> heiraten_oer.csv; {len(sonst)} sonstige Einträge")
 for x in fehler:
     print("  !", x)

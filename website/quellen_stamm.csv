@@ -163,11 +163,11 @@ Oer;KB003_2;Heiraten;1737 - 1781;;erfasst;Mischbuch, ab Bild 2 Entlassscheine (D
 Oer;KB003_3;Sterbefälle;1736 - 1746 1749 - 1781;;erfasst;Mischbuch, überschneidet sich 1779–1781 mit KB009, gemeinsame Sterbefälle zählen in der Statistik einmal;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/KB003_3/
 Oer;KB009;Sterbefälle;1779 - 1812 1815 - 1854;;erfasst;;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/KB009/
 Oer;ZR001;Taufen;1809;;erfasst;Zivilstandsregister, Urkunde Nr. 4 fehlt in den Aufnahmen;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR001/
-Oer;ZR002;Taufen;1809;;offen;Zivilstandsregister, zweite Ausfertigung von ZR001;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR002/
+Oer;ZR002;Taufen;1809;;erfasst;Zivilstandsregister, zweite Ausfertigung von ZR001, zählt in der Statistik nicht doppelt;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR002/
 Oer;ZR003;Taufen;1810;;erfasst;Zivilstandsregister, Blatt 18 Rückseite und 19 Vorderseite fehlen in den Aufnahmen;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR003/
-Oer;ZR004;Taufen;1810;;offen;Zivilstandsregister, zweite Ausfertigung von ZR003;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR004/
+Oer;ZR004;Taufen;1810;;erfasst;Zivilstandsregister, zweite Ausfertigung von ZR003, zählt in der Statistik nicht doppelt;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR004/
 Oer;ZR005;Taufen;1811;;erfasst;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR005/
-Oer;ZR006;Taufen;1811;;offen;Zivilstandsregister, zweite Ausfertigung von ZR005;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR006/
+Oer;ZR006;Taufen;1811;;erfasst;Zivilstandsregister, zweite Ausfertigung von ZR005, zählt in der Statistik nicht doppelt;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR006/
 Oer;ZR007;Heiraten;1809;;erfasst;Zivilstandsregister;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR007/
 Oer;ZR008;Heiraten;1809;;offen;Zivilstandsregister, zweite Ausfertigung von ZR007;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR008/
 Oer;ZR009;Heiraten;1809;;offen;Zivilstandsregister, Aufgebote;https://data.matricula-online.eu/de/deutschland/muenster/oer-erkenschwick-st-peter-und-paul/ZR009/

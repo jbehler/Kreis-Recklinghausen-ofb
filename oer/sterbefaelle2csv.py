@@ -61,6 +61,9 @@ doppelt = [(m, k) for k in sorted(rows) if rows[k]["Signatur"] == "KB009"
            for m in re.findall(r"auch (OER_KB003_3-\d{3}-\d\d)", rows[k]["Bemerkung"])]
 doppelt += [(k, m) for k in sorted(rows) if rows[k]["Signatur"].startswith("ZR")
             for m in re.findall(r"auch (OER_KB009-\d{3}-\d\d)", rows[k]["Bemerkung"])]
+# Zweitschriften (ZR017, ZR019): Haupteintrag ist die erste Ausfertigung
+doppelt += [(k, m) for k in sorted(rows) if rows[k]["Signatur"].startswith("ZR")
+            for m in re.findall(r"Zweitschrift, auch (OER_ZR\d{3}-\d{3}-\d\d)", rows[k]["Bemerkung"])]
 for paar in doppelt:
     for i in paar:
         if i not in rows:
