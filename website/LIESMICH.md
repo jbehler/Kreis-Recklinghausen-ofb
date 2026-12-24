@@ -9,6 +9,8 @@ website/
   seite/              Seite selbst – hier wird gestaltet (HTML, JS, CSS, d3)
     index.html          alle Abschnitte und Zeichenfunktionen
     js/dash.js          lädt die Datensätze (Liste QUELLEN) und ruft die Zeichenfunktionen auf
+    impressum.html      Impressum und Datenschutz, verlinkt im Fuß von Übersicht und Personenseite
+    weihnachtsbote-2026/  Horneburger Weihnachtsbote 2026, eine fertige Datei, feste Ausgabe mit Stand 24.12.2026 (wird nicht neu berechnet)
     css/basis.css       Farben, Schriften, Hell/Dunkel
     lib/                d3 v7.9.2 (ISC-Lizenz)
   bauen.py            erzeugt daraus website/_site/ mit daten/*.csv, familiennetz.json, familiennetz_ahsen.json und bilder/wolke_*.png
