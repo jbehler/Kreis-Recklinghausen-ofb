@@ -527,6 +527,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Tauftag vor dem Geburtstag ohne erkennbaren Fehler: Tauftag des Buches als Datum_ISO, in Unsicher, beide Tage in die Bemerkung.
 - Taufende, die nicht Pfarrer sind (Vikar, Kaplan, Pater, Hebamme, Nachbarin), wörtlich in die Bemerkung.
 
+### Festlegungen aus LA873_1 Bilder 418–472 (1857–1862)
+- „X pro Y“ oder „X für Y“ bei den Paten: Y (der eigentliche Pate) ins Patenfeld, X mit Wortlaut in die Bemerkung. Fehlt bei Y der Vorname, nichts ergänzen.
+- „X pro patre“ oder „pro matre“: X vertritt den genannten Paten ebenso.
+- Geburtsmonat offenbar verschrieben: Wortlaut als Geburtstag stehen lassen, Vermutung in die Bemerkung, „Bemerkung“ in Unsicher.
+- Todestage in der Spalte Bemerkungen als „Randvermerk:“ übernehmen. Ebenso spätere Zusätze zu Heirat und Tod mit Registernummer, vollständig im Wortlaut.
+- Totgeborene mit Nummer sind normale Einträge, Datum_ISO ist der Geburtstag.
+- Stehen Nummern in vertauschter Folge, die Nummern des Buches behalten und mit `--luecke` belegen.
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
