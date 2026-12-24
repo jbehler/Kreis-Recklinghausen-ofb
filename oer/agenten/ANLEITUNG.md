@@ -535,6 +535,12 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Totgeborene mit Nummer sind normale Einträge, Datum_ISO ist der Geburtstag.
 - Stehen Nummern in vertauschter Folge, die Nummern des Buches behalten und mit `--luecke` belegen.
 
+### Festlegungen aus LA873_1 Bilder 479–531 (1863–1868)
+- Nottaufe mit späterer Ergänzung durch den Pfarrer („supplevit“, „complevit“): Datum_ISO ist der Tag der Nottaufe, Taufende die Hebamme, Tag und Wortlaut der Ergänzung in die Bemerkung.
+- „X, dafür Y“ bei den Paten: X ins Patenfeld, Y als Vertreter in die Bemerkung. „X für“ ohne weiteren Namen: Patenfeld leer, Wortlaut in die Bemerkung.
+- „patrini in Cathechismo“ und „Patronin Catechismo“: Namen ins Patenfeld, Zusatz in die Bemerkung.
+- Spalte ehelich oder unehelich leer und kein Vater: beides leer lassen und vermerken, nicht als sicher unehelich einstufen.
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
