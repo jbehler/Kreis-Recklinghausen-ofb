@@ -563,6 +563,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Fehlt im Buch ein Name (042-01 Braut), Feld leer, in Unsicher, nichts aus anderen Büchern ergänzen.
 - Frühere Ehe im selben Band: ID der früheren Heirat in die Bemerkung („frühere Ehe OER_…“), wenn Name und Umstände klar passen, sonst „vielleicht“.
 
+### Festlegungen aus LA873_2 Bilder 152–278 (1830–1842)
+- „Eltern todt“, „Vater todt“ in der Spalte der Einwilligung: „(tot)“ bei den Eltern, Wortlaut in die Bemerkung.
+- „X geb. Y“ beim Vater: wörtlich ins Elternfeld, vermutlich Geburtsname vor der Übernahme des Hofnamens, Vermerk.
+- „Wittwe X geb. Y“ bei der Braut: Braut_NN „Y Witwe X“, Wortlaut in die Bemerkung. Steht der Geburtsname zuerst („Y, Wittwe Henrich X“), so übernehmen.
+- Unmögliche Altersangabe (18 Monate) unverändert übernehmen, Feld in Unsicher.
+- Alter und Einwilligung in vertauschten Spalten: richtig zuordnen und vermerken.
+- Wohnort oder Stand nicht genannt: nur das Alter eintragen, nichts ergänzen.
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
