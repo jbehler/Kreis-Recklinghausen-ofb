@@ -573,6 +573,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Nur „die Mutter X“ genannt: so ins Elternfeld. „wohl unehelich, nur die Mutter genannt“ in die Bemerkung, „unehelich“ ohne „wohl“ nur, wenn es im Buch steht.
 - 1843 ist eine Abschrift vom 1. März 1853. 1846 steht Nr. 6 im Buch vor Nr. 5.
 
+### Festlegungen aus LA873_2 Bilder 365–474 (1851–1862)
+- Name von Braut und Vater verschieden geschrieben (Oberhach/Oberhag): beide wörtlich, Vermerk.
+- Als Witwe bezeichnet, in der Spalte aber „unverehelicht“: als Witwe führen, Widerspruch vermerken.
+- Im Buch freigelassener Name: `…` oder leeres Feld, Feld in Unsicher, „im Buch freigelassen“ in die Bemerkung.
+- Anderer Trauender als der Pfarrer: „getraut von …“ wörtlich in die Bemerkung, Verwandtschaft (frater sponsi, avunculus) mit Übersetzung.
+- „conversa“ (übergetreten), Dispens, Auswanderung und ähnliche Zusätze wörtlich in die Bemerkung.
+- Tod der Eltern steht nur in der Spalte der Einwilligung, nicht beim Namen.
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
