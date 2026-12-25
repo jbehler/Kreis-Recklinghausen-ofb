@@ -76,7 +76,7 @@ def main():
     ordner = ort / "agenten"
     if args.ort in {"ahsen", "oer", "datteln"} and art != "taufen":
         ordner /= art
-    anzahl = args.anzahl or (5 if buch in {"DAT_KB022", "WAL_KB028", "WAL_KB026", "WAL_KB022_1", "AHS_KB015"} else 3)
+    anzahl = args.anzahl or (5 if buch in {"DAT_KB013", "DAT_KB022", "WAL_KB028", "WAL_KB026", "WAL_KB022_1", "AHS_KB015"} else 3)
     davor = None
     if args.blind:
         paket = [args.bild]

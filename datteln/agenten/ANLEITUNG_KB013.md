@@ -1,6 +1,6 @@
 # Anleitung: Datteln St. Amandus KB013, Taufen 1784–1802
 
-188 Bilder, lateinischer Fließtext ohne laufende Nummern, je Bild zwei schmale Seiten. Bild 1 ist der Umschlag, die Taufen beginnen auf Bild 2 im Mai 1784 und schließen an KB012 an. Pakete zu drei Bildern. Schreiber wechseln, spätere Seiten beim ersten Auftreten neu einlesen.
+188 Bilder, lateinischer Fließtext ohne laufende Nummern, je Bild zwei schmale Seiten. Bild 1 ist der Umschlag, die Taufen beginnen auf Bild 2 im Mai 1784 und schließen an KB012 an. Pakete zu fünf Bildern (Jörg 12/2026, bis Bild 42 waren es drei). Schreiber wechseln, spätere Seiten beim ersten Auftreten neu einlesen.
 
 ## Ablauf
 1. `python3 -X utf8 erfassung/paket.py datteln KB013` lädt das nächste Paket und erzeugt je Bild sechs Ausschnitte (L1–L3, dann R1–R3). Sie sind nur 684 Pixel breit, zum Lesen auf etwa 1400 Pixel vergrößern und den Kontrast erhöhen.
