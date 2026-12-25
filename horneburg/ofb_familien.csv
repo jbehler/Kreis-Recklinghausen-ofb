@@ -860,7 +860,7 @@ F00860;I02435;Bernardus Frishoff;I02436;Anna Catharina Brüninghoff;1744-06-15 (
 F00861;I02437;Joannes Lehman;I02438;Anna Angela Pastman;1744-06-25 (HOR_KB002_2-011-08);;0;
 F00862;I02439;Gisbertus Leveman;I02440;Maria Elisabeth Woestkamp;1744-07-14 (HOR_KB002_2-011-09);;0;
 F00863;I02457;Joannes Franciscus Winckelman;I02458;Maria Margaretha zum Brinck;1745-03-02 (HOR_KB002_2-011-10);I02456, I02487, I02530, I02585, I02609, I02656, I02682, I02742, I02840, I02945;10;
-F00864;I02481;Joannes Nicolaus Hemerde;I02482;Anna Catharina Wißman;1745-11-13 (HOR_KB002_2-012-06);I02517, I02518, I02588, I02678, I02700, I02764, I03193;7;
+F00864;I02481;Joannes Nicolaus Hemerde;I02482;Anna Catharina Wißman;1745-11-13 (HOR_KB002_2-012-06);I02517, I02588, I02678, I02700, I02764, I03011, I03193;7;
 F00865;I02462;Theodorus Hartman;I02463;Anna Catharina Lichtenfelds;1745-05-09 (HOR_KB002_2-011-11);;0;
 F00866;I02466;Joannes Henricus Beckelman;I02467;Anna Catharina Reiners;1745-05-31 (HOR_KB002_2-012-01);;0;
 F00867;I02470;Joannes Henricus Thele;I02471;Anna Mechtildis Deitke;1745-08-29 (HOR_KB002_2-012-02);;0;
@@ -985,7 +985,7 @@ F00986;I02995;Johann Vincentius Bücht;I02996;Anna Gertrud Lanterman;1766-11-25 
 F00987;I02981;Johann Adolph Uphoff;I02982;Maria Brigitta Huxel gen. Bröss;1766-01-30 (HOR_KB002_2-022-05);;0;
 F00988;I02992;Anton Krumme;I02993;Maria Elisabeth Maij;1766-11 (HOR_KB002_2-023-01);;0;
 F00989;I02303;Joannes Henricus Josephus Antonius Wulf;I03018;Christina Elisabetha Hünewinckel;1767-11-13 (HOR_KB002_2-023-06);I03026;1;
-F00990;I02211;Adolphus Josephus Schulte;I03011;Maria Isabella Hemerde;1767-09-10 (HOR_KB002_2-023-04);I03028, I03064, I03127, I03185, I03233, I03342, I03414;7;
+F00990;I02211;Adolphus Josephus Schulte;I03011;Joanna Maria Isabella Hemerde;1767-09-10 (HOR_KB002_2-023-04);I03028, I03064, I03127, I03233, I03342, I03414, I04130;7;
 F00991;I03002;Johann Hermann Haans;I02428;Angela Margaretha Spörckel;1767-02-03 (HOR_KB002_2-023-03);;0;
 F00992;I03016;Johann Heinrich Möller;I03017;Christina Elisabeth Hallstrick gen. Grütholts;1767-11-10 (HOR_KB002_2-023-05);;0;
 F00993;I03030;Johann Franz Erlenkirchen;I03031;Anna Christina Wefers;1768-11 (HOR_KB002_2-023-07);;0;
@@ -1225,7 +1225,7 @@ F01227;I04120;Henricus Reinee;I04121;Anna Maria Bussman;;I04119;1;
 F01228;I04123;Adolphus Wiesmann;I04124;Catharina Elisabetha Grüting;;I04122, I04276;2;
 F01229;I04128;Josephus Peveling;I04129;Elisabetha Rombeck;;I04127, I04187, I04188;3;
 F01230;I04135;Fridericus Schwarzhof s. Clemens;I04136;Anna Maria Bago;;I04134;1;
-F01231;I04130;Adolphus Schulte;I03392;Anna Maria Sybilla Gertrudis Bröss;1808-05-11 (HOR_KB004-015-13);I04144, I04186, I04221, I04269;4;
+F01231;I04130;Franciscus Josephus Schulte;I03392;Anna Maria Sybilla Gertrudis Bröss;1808-05-11 (HOR_KB004-015-13);I04144, I04186, I04221, I04269;4;
 F01232;I03263;Joannes Theodorus Josephus Wilhelmus Sporkel;I04125;Maria Elisabeth Koch;1808-04-26 (HOR_KB004-015-12);I04145, I04183, I04218, I04256, I04331, I04404, I04405, I04450, I04451, I04484, I04542;11;
 F01233;I04117;Theodor Auerkamp;I04118;Anna Catharina Elisabeth Mues;1808-02-23 (HOR_KB004-015-11);;0;
 F01234;I04139;Bernardus Wilhelmus Michels;I04140;Engelberta Lettman;;I04138;1;
@@ -1267,7 +1267,7 @@ F01269;I04296;Franz Schulte Hubbert;I04297;Anna Maria Josepha Kramer;1815-09-03 
 F01270;I04306;Wilhelm Tringmann vulgo Jochem;I04307;Anna Maria Hinhaupe;;I04305;1;
 F01271;I04323;Jürgen Wilhelm Wellhermann;I04324;Josepha Reggeler;;I04322;1;
 F01272;I03678;Henricus Wilhelmus Stöve;I04329;Anna Maria Gertrud Jost;1816-11-26 (HOR_KB004-018-04);I04357, I04407, I04443, I04476, I04554, I04629, I04692, I04798;8;
-F01273;I03185;Franciscus Josephus Schulte;I04330;Anna Angela Elisabeth Winkelmann;1816-11-26 (HOR_KB004-018-03);I04372, I04444;2;
+F01273;I04130;Franciscus Josephus Schulte;I04330;Anna Angela Elisabeth Winkelmann;1816-11-26 (HOR_KB004-018-03);I04372, I04444;2;
 F01274;I03071;Joannes Christophorus Lugge;I04319;Anna Maria Serbert;1816-07-02 (HOR_KB004-018-01);;0;
 F01275;I04326;Johann Gisbert Markfeld;I04327;Bernhardine Stembrock;1816-10-22 (HOR_KB004-018-02);;0;
 F01276;I04338;Hermann Stöver;I04339;Anna Maria Vennemann;;I04337;1;
