@@ -69,9 +69,6 @@ N;Taufe->Heirat;HOR_KB001_1-016-04;HOR_KB001_2-004-09;60;Elternpaar = Brautpaar,
 ;Tod->Person;HOR_KB005-014-19;H:HOR_KB004-010-01:F;80;Ehefrau von Johann Bernhard Planckerman
 ;Tod->Person;HOR_KB005-014-19;T:HOR_KB003-029-12:M;80;Ehefrau von Bernardus Plankerman
 ;Tod->Person;HOR_KB005-014-19;H:HOR_KB004-015-14:F;80;Ehefrau von Johann Bernhard Planckerman
-;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-029-04:M;80;Ehefrau von Adolphus Schulte
-;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-010-01:K;60;"Taufe 1785, Geburtsjahr lt. Alter ≈1785; alle Vornamen / Rufname gleich"
-;Tod->Person;HOR_KB005-016-11;T:HOR_KB003-007-08:K;45;Taufe 1782, Geburtsjahr lt. Alter ≈1785
 ;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-043-05:V;80;Ehemann von Maria Elisabeth Havermann
 ;Tod->Person;HOR_KB006_3-022-07;T:HOR_KB003-017-09:K;60;"Taufe 1791, Geburtsjahr lt. Alter ≈1792; alle Vornamen / Rufname gleich"
 ;Tod->Person;HOR_KB006_3-025-05;H:HOR_KB006_2-004-02:F;80;Ehefrau von Theodor Spörckel
@@ -435,7 +432,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB002_2-022-06:B;HOR_KB002_1-024-02;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-022-07:B;HOR_KB002_1-018-12;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-023-02:B;HOR_KB002_1-011-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;HOR_KB002_2-023-04:F;HOR_KB002_1-023-05;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB002_2-023-07:B;HOR_KB002_1-021-06;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB002_2-024-01:B;HOR_KB002_1-015-12;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-024-03:F;HOR_KB002_1-012-10;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna); als einziger alle Vornamen gleich (andere nur Teilname)"
@@ -474,8 +470,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB004-015-07:F;HOR_KB002_1-048-02;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-015-11:F;HOR_KB002_1-024-10;30;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Heirat nennt andere Eltern"
 ;Heirat->Taufe;HOR_KB004-015-11:F;HOR_KB003-007-04;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
-;Heirat->Taufe;HOR_KB004-015-13:B;HOR_KB002_1-053-01;30;"Vorname+Familienname, Alter passt; alle Vornamen gleich; Heirat nennt andere Eltern; als einziger alle Vornamen gleich (andere nur Teilname)"
-;Heirat->Taufe;HOR_KB004-015-13:B;HOR_KB003-008-15;10;"Vorname+Familienname, Alter passt; Heirat nennt andere Eltern"
 ;Heirat->Taufe;HOR_KB004-016-02:F;HOR_KB003-010-10;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB004-016-06:F;HOR_KB003-019-11;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-016-06:F;HOR_KB003-019-05;70;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt"

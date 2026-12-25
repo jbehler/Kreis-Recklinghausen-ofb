@@ -17321,6 +17321,8 @@
 1 NOTE Identifizierung: Adolph Joseph Schulte heiratete 1767 Maria Isabella Hemerde (HOR_KB002_2-023-04). Der am 13.11.1734 getaufte Adolphus Josephus war Sohn von Eberhardus Schulte und Anna Elisabetha Wett
 2 CONC erkamp (HOR_KB002_1-012-13). Bei der Taufe eines Sohnes 1768 war Everhardus Schulte Pate (HOR_KB002_1-044-04), 1773 bei einer Tochter Angela Wetterkamp Patin (HOR_KB002_1-048-05). Im letzteren Eintrag
 2 CONC  heißt der Vater Joannes Adolphus. Die Verwandtschaft der Paten ist nicht ausdrücklich angegeben. Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Bei seiner Trauung mit Gertrud Bröss am 11.5.1808 wird Adolph Schulte ausdrücklich als Sohn von Adolph Schulte und Isabella Hemerde bezeichnet (HOR_KB004-015-13). Dieses Elternpaar he
+2 CONC iratete am 10.9.1767 (HOR_KB002_2-023-04). Bei der Taufe seiner Tochter Maria Gertrudis am 11.12.1810 war Maria Isabella Hemerde genannt Schulte Patin (HOR_KB003-030-11).
 1 FAMC @F00805@
 1 FAMS @F00990@
 0 @I02212@ INDI
@@ -20274,31 +20276,6 @@
 1 FAMC @F00864@
 1 FAMS @F00985@
 1 FAMS @F01156@
-0 @I02518@ INDI
-1 NAME Joanna Maria Isabella /Hemmerde/
-1 SEX F
-1 CHR
-2 DATE 24 FEB 1747
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Isabella Maria Hemerde, Joannes Wißman
-2 SOUR @S4@
-3 PAGE KB002_1, Bild 23, S. 40: 24ta Februarii [1747]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=23 (ID HOR_KB002_1-023-05)
-1 DEAT
-2 DATE 6 APR 1830
-2 CAUS Beinbruch
-2 AGE 83 J. 1 Mon. 12 Tage
-2 SOUR @S5@
-3 PAGE KB005, Bild 31, S. 50-51: d. 6ten April [1830] Morgens Acht Uhr, begr. d. 8ten April
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-08)
-1 BURI
-2 DATE 8 APR 1830
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 31, S. 50-51: d. 6ten April [1830] Morgens Acht Uhr, begr. d. 8ten April
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-08)
-1 NOTE Sterbeeintrag: Witwe
-1 FAMC @F00864@
 0 @I02519@ INDI
 1 NAME Maria Catharina /Schülte/
 1 SEX F
@@ -24845,8 +24822,34 @@
 1 NOTE Taufeintrag unsicher: Vater_NN
 1 FAMC @F00968@
 0 @I03011@ INDI
-1 NAME Maria Isabella /Hemerde/
+1 NAME Joanna Maria Isabella /Hemerde/
 1 SEX F
+1 CHR
+2 DATE 24 FEB 1747
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Isabella Maria Hemerde, Joannes Wißman
+2 SOUR @S4@
+3 PAGE KB002_1, Bild 23, S. 40: 24ta Februarii [1747]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=23 (ID HOR_KB002_1-023-05)
+1 DEAT
+2 DATE 6 APR 1830
+2 CAUS Beinbruch
+2 AGE 83 J. 1 Mon. 12 Tage
+2 SOUR @S5@
+3 PAGE KB005, Bild 31, S. 50-51: d. 6ten April [1830] Morgens Acht Uhr, begr. d. 8ten April
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-08)
+1 BURI
+2 DATE 8 APR 1830
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 31, S. 50-51: d. 6ten April [1830] Morgens Acht Uhr, begr. d. 8ten April
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-08)
+1 NOTE Sterbeeintrag: Witwe
+1 NOTE Identifizierung: Die am 24.2.1747 getaufte Joanna Maria Isabella war Tochter von Joannes Nicolaus Hemerde und Anna Catharina Wißman (HOR_KB002_1-023-05). Maria Isabella Hemerde heiratete am 10.9.1767 
+2 CONC Adolph Joseph Schulte (HOR_KB002_2-023-04). Bei ihren Kindern erscheinen Catharina Wissman genannt Hemerde 1768 (HOR_KB002_1-044-04) und Nicolaus Hemerde 1773 (HOR_KB002_1-048-05) als Paten. Die Witwe
+2 CONC  Isabella Schulte geb. Hemmerde starb am 6.4.1830 mit 83 Jahren, einem Monat und zwölf Tagen (HOR_KB005-031-08). Die 1769 gestorbene Maria Isabella Hemerde war ausdrücklich Ehefrau von Christoph Schul
+2 CONC te (HOR_KB002_3-027-07).
+1 FAMC @F00864@
 1 FAMS @F00990@
 0 @I03012@ INDI
 1 NAME Joannes Henricus Josephus /Beisinghoff/
@@ -26582,26 +26585,6 @@
 2 SOUR @S3@
 3 PAGE KB002_3, Bild 29, S. 102 re: 1ma 7bris [1775]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_3/?pg=29 (ID HOR_KB002_3-029-12)
-0 @I03185@ INDI
-1 NAME Franciscus Josephus /Schulte/
-1 SEX M
-1 CHR
-2 DATE 16 OCT 1775
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Wernerus Josephus ?, Francisca Becker?
-2 SOUR @S4@
-3 PAGE KB002_1, Bild 51, S. 95: 1775 16 [Monat: Oktober, Lesung Jörg]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=51 (ID HOR_KB002_1-051-06)
-1 NOTE Taufeintrag unsicher: Kind, Mutter_NN, Pate1, Pate2
-1 NOTE Identifizierung: Franz Adolph Joseph Schulte, Schuster zu Horneburg, Witwer, 41 Jahre alt, Sohn des verstorbenen Johann Adolph Schulte, heiratete am 26.11.1816 Anna Angela Elisabeth Winckelmann (HOR_K
-2 CONC B004-018-03). Das Alter passt zur Taufe von Franciscus Josephus am 16.10.1775 (Monat nach Lesung von Jörg 12/2026), Sohn von Joannes (Adolph) Schulte und Isabella Hemer… (HOR_KB002_1-051-06). Der eben
-2 CONC falls in Frage kommende Bruder Adolphus Josephus (getauft 1768 (HOR_KB002_1-044-04)) wäre 48 Jahre alt gewesen; er heiratete 1808 Gertrud Bröss (HOR_KB004-015-13).
-1 NOTE Identifizierung: Taufe des Franciscus Josephus am 16.10.1775 (HOR_KB002_1-051-06). Maria Isabella Hemerde, Witwe Steinkuhle, heiratete am 9.7.1765 Joannes Christophorus Schulte (HOR_KB002_2-022-04); i
-2 CONC hr Kind aus dieser Ehe wurde am 3.3.1767 getauft (HOR_KB002_1-042-08) und starb am 4.3.1767 (HOR_KB002_3-026-06). Am 10.9.1767 heiratete sie Adolphus Josephus Schulte (HOR_KB002_2-023-04). Die Kinder 
-2 CONC ab 1768 nennen als Vater Adolphus Josephus bzw. Joannes Adolphus Schulte; Franz Adolph Joseph (getauft 16.10.1775 (HOR_KB002_1-051-06)) wird 1816 als Sohn des verstorbenen Johann Adolph Schulte bezeic
-2 CONC hnet (HOR_KB004-018-03). Ein gleichnamiger Joannes Christophorus Schulte war 1775 mit Anna Catharina Kahlenbeck verheiratet (HOR_KB002_1-051-05). (von Jörg bestätigt 12/2026)
-1 FAMC @F00990@
-1 FAMS @F01273@
 0 @I03186@ INDI
 1 NAME Joannes Gregorius /Biesenbach/
 1 SEX M
@@ -28825,6 +28808,24 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 10, S. 10: 14ta Julij [1785]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=10 (ID HOR_KB003-010-01)
+1 DEAT
+2 DATE 12 FEB 1816
+2 CAUS Auszehrung, langwierig, unter ärztlicher Behandlung
+2 AGE 31 J.
+2 SOUR @S5@
+3 PAGE KB005, Bild 16, S. 21: Am zwölften Februar [1816] Nachmittags um 3 Uhr, am 13ten Februar begraben
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=16 (ID HOR_KB005-016-11)
+1 BURI
+2 DATE 13 FEB 1816
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 16, S. 21: Am zwölften Februar [1816] Nachmittags um 3 Uhr, am 13ten Februar begraben
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=16 (ID HOR_KB005-016-11)
+1 NOTE Sterbeeintrag: Ehefrau; No. 16
+1 NOTE Identifizierung: Die am 14.7.1785 getaufte Tochter von Joannes Wilhelmus Bröß und Anna Gertrudis Jacobs (HOR_KB003-010-01) heiratete am 11.5.1808 als Gertrud Bröss den Adolph Schulte (HOR_KB004-015-13
+2 CONC ). Ihre Kinder Angela Josepha und Franciscus Vincent. Adolphus wurden 1812 und 1814 mit Haus Nr. 16 eingetragen (HOR_KB003-034-01) (HOR_KB003-035-11). Dort starb am 12.2.1816 Maria Sibylla Gertrud Brö
+2 CONC ß, Ehefrau des Schusters Adolph Schulte, laut Eintrag 31 Jahre alt (HOR_KB005-016-11). Auch die Sterbeeinträge der beiden Kinder nennen den Schuster Adolph Schulte und Haus Nr. 16 (HOR_KB005-016-14) (
+2 CONC HOR_KB005-017-02).
 1 FAMC @F01066@
 1 FAMS @F01231@
 0 @I03393@ INDI
@@ -37259,9 +37260,34 @@
 1 NOTE Sterbeeintrag: Ehefrau
 1 FAMS @F01229@
 0 @I04130@ INDI
-1 NAME Adolphus /Schulte/
+1 NAME Franciscus Josephus /Schulte/
 1 SEX M
+1 CHR
+2 DATE 16 OCT 1775
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Wernerus Josephus ?, Francisca Becker?
+2 SOUR @S4@
+3 PAGE KB002_1, Bild 51, S. 95: 1775 16 [Monat: Oktober, Lesung Jörg]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=51 (ID HOR_KB002_1-051-06)
+1 NOTE Taufeintrag unsicher: Kind, Mutter_NN, Pate1, Pate2
+1 NOTE Identifizierung: Franz Adolph Joseph Schulte, Schuster zu Horneburg, Witwer, 41 Jahre alt, Sohn des verstorbenen Johann Adolph Schulte, heiratete am 26.11.1816 Anna Angela Elisabeth Winckelmann (HOR_K
+2 CONC B004-018-03). Das Alter passt zur Taufe von Franciscus Josephus am 16.10.1775 (Monat nach Lesung von Jörg 12/2026), Sohn von Joannes (Adolph) Schulte und Isabella Hemer… (HOR_KB002_1-051-06). Der 1768
+2 CONC  getaufte Bruder Adolphus Josephus (HOR_KB002_1-044-04) wäre bei dieser Trauung bereits 48 Jahre alt gewesen.
+1 NOTE Identifizierung: Taufe des Franciscus Josephus am 16.10.1775 (HOR_KB002_1-051-06). Maria Isabella Hemerde, Witwe Steinkuhle, heiratete am 9.7.1765 Joannes Christophorus Schulte (HOR_KB002_2-022-04); i
+2 CONC hr Kind aus dieser Ehe wurde am 3.3.1767 getauft (HOR_KB002_1-042-08) und starb am 4.3.1767 (HOR_KB002_3-026-06). Am 10.9.1767 heiratete sie Adolphus Josephus Schulte (HOR_KB002_2-023-04). Die Kinder 
+2 CONC ab 1768 nennen als Vater Adolphus Josephus bzw. Joannes Adolphus Schulte; Franz Adolph Joseph (getauft 16.10.1775 (HOR_KB002_1-051-06)) wird 1816 als Sohn des verstorbenen Johann Adolph Schulte bezeic
+2 CONC hnet (HOR_KB004-018-03). Ein gleichnamiger Joannes Christophorus Schulte war 1775 mit Anna Catharina Kahlenbeck verheiratet (HOR_KB002_1-051-05). (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Bei seiner Trauung mit Gertrud Bröss am 11.5.1808 wird Adolph Schulte ausdrücklich als Sohn von Adolph Schulte und Isabella Hemerde bezeichnet (HOR_KB004-015-13). Dieses Elternpaar he
+2 CONC iratete am 10.9.1767 (HOR_KB002_2-023-04). Bei der Taufe seiner Tochter Maria Gertrudis am 11.12.1810 war Maria Isabella Hemerde genannt Schulte Patin (HOR_KB003-030-11).
+1 NOTE Identifizierung: Adolph Schulte, Sohn von Adolph Schulte und Isabella Hemerde, heiratete am 11.5.1808 Gertrud Bröss (HOR_KB004-015-13). Sie starb am 12.2.1816 als Ehefrau des Schusters Adolph Schulte 
+2 CONC in Haus Nr. 16 (HOR_KB005-016-11). Am 26.11.1816 heiratete der 41-jährige Schuster und Witwer Franz Adolph Joseph Schulte die Anna Angela Elisabeth Winckelmann (HOR_KB004-018-03). Bei der Taufe ihres 
+2 CONC Sohnes 1821 heißt der Vater wieder nur Adolph Schulte, Schuhmacher (HOR_KB003-044-08). Alter, Familie, Beruf und zeitliche Abfolge sprechen dafür, dass beide Bräutigame der am 16.10.1775 getaufte Fran
+2 CONC ciscus Josephus ? waren (HOR_KB002_1-051-06). Die Zuordnung bleibt unsicher. Die Trauung von 1816 nennt die erste Frau nicht und in der Tauflesung von 1775 ist Adolph nicht belegt. Der am 26.10.1768 g
+2 CONC etaufte Bruder Adolphus Josephus (HOR_KB002_1-044-04) starb wahrscheinlich im März 1772. Der Sterbeeintrag nennt dieselben Eltern, aber das Kind heißt Joes Josephus Adolphus. Die Angabe „infans“ enthä
+2 CONC lt kein genaues Alter (HOR_KB002_3-028-09). Daher lässt sich der ältere Bruder als Bräutigam von 1808 nicht sicher ausschließen.
+1 FAMC @F00990@
 1 FAMS @F01231@
+1 FAMS @F01273@
 0 @I04131@ INDI
 1 NAME Anna Maria /Hasselberg/
 1 SEX F
@@ -39925,23 +39951,6 @@
 3 PAGE KB005, Bild 16, S. 21: Am siebenten Februar [1816] Morgens 5 Uhr, schon am 7ten Februar Abends nach 4 Uhr begraben
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=16 (ID HOR_KB005-016-10)
 1 NOTE Sterbeeintrag: Ehefrau eines Tagelöhners; No. 17
-0 @I04311@ INDI
-1 NAME Maria Sibylla Gertrud /Bröß/
-1 SEX F
-1 DEAT
-2 DATE 12 FEB 1816
-2 CAUS Auszehrung, langwierig, unter ärztlicher Behandlung
-2 AGE 31 J.
-2 SOUR @S5@
-3 PAGE KB005, Bild 16, S. 21: Am zwölften Februar [1816] Nachmittags um 3 Uhr, am 13ten Februar begraben
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=16 (ID HOR_KB005-016-11)
-1 BURI
-2 DATE 13 FEB 1816
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 16, S. 21: Am zwölften Februar [1816] Nachmittags um 3 Uhr, am 13ten Februar begraben
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=16 (ID HOR_KB005-016-11)
-1 NOTE Sterbeeintrag: Ehefrau; No. 16
 0 @I04312@ INDI
 1 NAME Peter /Le Cai/
 1 SEX M
@@ -96614,11 +96623,11 @@
 3 PAGE KB002_2, Bild 12, S. 118: 13tia 9bris [1745]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=12 (ID HOR_KB002_2-012-06)
 1 CHIL @I02517@
-1 CHIL @I02518@
 1 CHIL @I02588@
 1 CHIL @I02678@
 1 CHIL @I02700@
 1 CHIL @I02764@
+1 CHIL @I03011@
 1 CHIL @I03193@
 0 @F00865@ FAM
 1 HUSB @I02462@
@@ -97852,10 +97861,10 @@
 1 CHIL @I03028@
 1 CHIL @I03064@
 1 CHIL @I03127@
-1 CHIL @I03185@
 1 CHIL @I03233@
 1 CHIL @I03342@
 1 CHIL @I03414@
+1 CHIL @I04130@
 0 @F00991@ FAM
 1 HUSB @I03002@
 1 WIFE @I02428@
@@ -100333,7 +100342,7 @@
 1 CHIL @I04692@
 1 CHIL @I04798@
 0 @F01273@ FAM
-1 HUSB @I03185@
+1 HUSB @I04130@
 1 WIFE @I04330@
 1 MARR
 2 DATE 26 NOV 1816
