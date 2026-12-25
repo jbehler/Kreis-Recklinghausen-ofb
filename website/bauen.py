@@ -245,7 +245,7 @@ def taufen_je_ort():
 
 # ---------------------------------------------------------------- Datensätze
 # Ganze Jahre ohne überlieferte Quelle: in der Zeitreihe leer (Lücke) statt 0.
-OHNE_QUELLE = {("Oer", "Heiraten"): {*range(1782, 1809)}, ("Oer", "Sterbefälle"): {1747, 1748, 1813, 1814}}
+OHNE_QUELLE = {("Oer", "Heiraten"): {*range(1782, 1809), 1812, 1813, 1814, 1829, 1850}, ("Oer", "Sterbefälle"): {1747, 1748, 1813, 1814}}
 
 
 def ds_jahre(erg, ziel):

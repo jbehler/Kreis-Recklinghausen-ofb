@@ -433,6 +433,44 @@
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0031@
+0 @A00049@ INDI
+1 NAME Joseph Hermann /Lucas/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 CHR
+2 DATE 27 DEC 1829
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA10@
+3 PAGE KB019, Bild 42, Nr. 104: 27ten December [1829]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB019/?pg=42 (ID DAT_KB019-042-06)
+1 NOTE Identifizierung: Joseph Hermann Lucas, geboren am 26.12.1829 und getauft am 27.12.1829 in Datteln, Sohn von Hermann Lucas und Elisabeth Flögel in Meckinghoven (DAT_KB019-042-06), heiratete am 24.6.185
+2 CONC 6 in Datteln mit 27 Jahren Antonetta Oberhag (29 J. 1 M., Tochter von Henrich Oberhag und Elisabeth Schürmann bei Datteln) (DAT_KB020-125-15). Bei der Taufe seiner Tochter Antonetta Agnes 1860 in Datt
+2 CONC eln wird er kurz Hermann Lucas, Gastwirth in Meckinghoven, genannt (DAT_KB024-070-03).
+1 FAMC @F01455@
+1 FAMS @FA0032@
+0 @A00050@ INDI
+1 NAME Antonetta /Oberhag/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 NOTE Identifizierung: Joseph Hermann Lucas, geboren am 26.12.1829 und getauft am 27.12.1829 in Datteln, Sohn von Hermann Lucas und Elisabeth Flögel in Meckinghoven (DAT_KB019-042-06), heiratete am 24.6.185
+2 CONC 6 in Datteln mit 27 Jahren Antonetta Oberhag (29 J. 1 M., Tochter von Henrich Oberhag und Elisabeth Schürmann bei Datteln) (DAT_KB020-125-15). Bei der Taufe seiner Tochter Antonetta Agnes 1860 in Datt
+2 CONC eln wird er kurz Hermann Lucas, Gastwirth in Meckinghoven, genannt (DAT_KB024-070-03).
+1 FAMC @FA0033@
+1 FAMS @FA0032@
+0 @A00051@ INDI
+1 NAME Elisabeth /Schürmann/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0033@
+0 @A00052@ INDI
+1 NAME Henrich /Oberhag/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0033@
 0 @I00001@ INDI
 1 NAME Wernerus /Wulf/
 1 SEX M
@@ -857,12 +895,29 @@
 2 CONC .1652 wurde Antonius getauft, Sohn von Vincent Schenck, Pate Antonius Schenck (HOR_KB001_1-005-06); bei der Heirat war er damit etwa 21 Jahre alt. Eine andere Taufe eines Anton Schencke gibt es in Hor
 2 CONC neburg nicht. Das Paar ließ Anna Margaretha 1674 (Patin Margaretha Otto, Witwe Planckerman) (HOR_KB001_1-030-07), Vincentius 1677 (HOR_KB001_1-033-04), Wilhelmus 1682 (Pate Wilhelmus Planckerman) (HOR
 2 CONC _KB001_1-037-06) und Theodorus 1685 (HOR_KB001_1-039-05) taufen; 1674 stand die Mutter als „Catharina Elisabeth Schencke genandt Planckerman“ Patin (HOR_KB001_1-030-06).
+1 NOTE Identifizierung: Antonius Schencke (getauft 17.9.1652 (HOR_KB001_1-005-06)) und Theodorus Schenck (getauft 12.2.1655 (HOR_KB001_1-006-10)) waren Söhne des Vincent Schenck († 18.2.1667 (HOR_KB001_3-006
+2 CONC -06)), des einzigen Vincent Schenck in Horneburg in den 1650er Jahren. Antonius Schencke heiratete am 8.12.1673 Catharina Elisabeth Plankerman (HOR_KB001_2-010-01) und ließ am 7.10.1674 die Tochter An
+2 CONC na Margaretha taufen (HOR_KB001_1-030-07) (zehn Monate nach der Heirat, ohne Mutterangabe im Taufbuch, einziger Anton Schencke im KB001, vgl. auch die weiteren Kinder 1682 mit Pate Wilhelmus Planckerm
+2 CONC an (HOR_KB001_1-037-06) und 1685 mit Pate Theodorus Schencke (HOR_KB001_1-039-05)). Theodorus Schenck (* 1655) ist der einzige vor 1674 in Horneburg getaufte Träger dieses Namens. Beim ersten Kind The
+2 CONC odorus (* 19.8.1674 (HOR_KB001_1-030-06)) war Antons Frau Catharina Elisabeth Schencke genandt Planckerman Patin, 1689 und 1691 benannte er Söhne Vincentius nach seinem Vater (HOR_KB001_1-041-01) (HOR
+2 CONC _KB001_1-042-12), 1690 war Antonius Schencke sein Trauzeuge (HOR_KB001_2-013-10). Seine am 4.2.1684 ehelich getaufte Tochter Elisabetha (HOR_KB001_1-038-09) stammt zeitlich aus seiner Ehe von 1673 mit
+2 CONC  Margaretha Tilmans? (HOR_KB001_2-009-07) (acht Monate vor der Heirat eines weiteren Theodorus Schencke mit Catharina Ridders am 8.10.1684 (HOR_KB001_2-012-13)). Bei Elisabethas Tochter 1717 war Anton
+2 CONC s Schwiegersohn Georgius Mues Pate (HOR_KB002_1-006-01). Entscheidungsseite schulte_schenke (S01–S03 von Jörg bestätigt 12/2026).
 1 FAMC @F00025@
 1 FAMS @F00305@
 0 @I00058@ INDI
 1 NAME Vincent /Schenck/
 1 SEX M
+1 NOTE Identifizierung: Antonius Schencke (getauft 17.9.1652 (HOR_KB001_1-005-06)) und Theodorus Schenck (getauft 12.2.1655 (HOR_KB001_1-006-10)) waren Söhne des Vincent Schenck († 18.2.1667 (HOR_KB001_3-006
+2 CONC -06)), des einzigen Vincent Schenck in Horneburg in den 1650er Jahren. Antonius Schencke heiratete am 8.12.1673 Catharina Elisabeth Plankerman (HOR_KB001_2-010-01) und ließ am 7.10.1674 die Tochter An
+2 CONC na Margaretha taufen (HOR_KB001_1-030-07) (zehn Monate nach der Heirat, ohne Mutterangabe im Taufbuch, einziger Anton Schencke im KB001, vgl. auch die weiteren Kinder 1682 mit Pate Wilhelmus Planckerm
+2 CONC an (HOR_KB001_1-037-06) und 1685 mit Pate Theodorus Schencke (HOR_KB001_1-039-05)). Theodorus Schenck (* 1655) ist der einzige vor 1674 in Horneburg getaufte Träger dieses Namens. Beim ersten Kind The
+2 CONC odorus (* 19.8.1674 (HOR_KB001_1-030-06)) war Antons Frau Catharina Elisabeth Schencke genandt Planckerman Patin, 1689 und 1691 benannte er Söhne Vincentius nach seinem Vater (HOR_KB001_1-041-01) (HOR
+2 CONC _KB001_1-042-12), 1690 war Antonius Schencke sein Trauzeuge (HOR_KB001_2-013-10). Seine am 4.2.1684 ehelich getaufte Tochter Elisabetha (HOR_KB001_1-038-09) stammt zeitlich aus seiner Ehe von 1673 mit
+2 CONC  Margaretha Tilmans? (HOR_KB001_2-009-07) (acht Monate vor der Heirat eines weiteren Theodorus Schencke mit Catharina Ridders am 8.10.1684 (HOR_KB001_2-012-13)). Bei Elisabethas Tochter 1717 war Anton
+2 CONC s Schwiegersohn Georgius Mues Pate (HOR_KB002_1-006-01). Entscheidungsseite schulte_schenke (S01–S03 von Jörg bestätigt 12/2026).
 1 FAMS @F00025@
+1 FAMS @F00050@
 0 @I00059@ INDI
 1 NAME Theodorus /Schroers zu Meckinghoven/
 1 SEX M
@@ -1216,7 +1271,7 @@
 1 SEX M
 1 FAMS @F00049@
 0 @I00114@ INDI
-1 NAME Theodorus /Schenck/
+1 NAME Theodorus /Schencke/
 1 SEX M
 1 CHR
 2 DATE 12 FEB 1655
@@ -1225,11 +1280,16 @@
 2 SOUR @S1@
 3 PAGE KB001_1, Bild 6, S. 9: Anno 1655 den 12 Februarij
 3 NOTE ~0.48 0.46 0.98 0.70 (ID HOR_KB001_1-006-10)
+1 NOTE Identifizierung: Antonius Schencke (getauft 17.9.1652 (HOR_KB001_1-005-06)) und Theodorus Schenck (getauft 12.2.1655 (HOR_KB001_1-006-10)) waren Söhne des Vincent Schenck († 18.2.1667 (HOR_KB001_3-006
+2 CONC -06)), des einzigen Vincent Schenck in Horneburg in den 1650er Jahren. Antonius Schencke heiratete am 8.12.1673 Catharina Elisabeth Plankerman (HOR_KB001_2-010-01) und ließ am 7.10.1674 die Tochter An
+2 CONC na Margaretha taufen (HOR_KB001_1-030-07) (zehn Monate nach der Heirat, ohne Mutterangabe im Taufbuch, einziger Anton Schencke im KB001, vgl. auch die weiteren Kinder 1682 mit Pate Wilhelmus Planckerm
+2 CONC an (HOR_KB001_1-037-06) und 1685 mit Pate Theodorus Schencke (HOR_KB001_1-039-05)). Theodorus Schenck (* 1655) ist der einzige vor 1674 in Horneburg getaufte Träger dieses Namens. Beim ersten Kind The
+2 CONC odorus (* 19.8.1674 (HOR_KB001_1-030-06)) war Antons Frau Catharina Elisabeth Schencke genandt Planckerman Patin, 1689 und 1691 benannte er Söhne Vincentius nach seinem Vater (HOR_KB001_1-041-01) (HOR
+2 CONC _KB001_1-042-12), 1690 war Antonius Schencke sein Trauzeuge (HOR_KB001_2-013-10). Seine am 4.2.1684 ehelich getaufte Tochter Elisabetha (HOR_KB001_1-038-09) stammt zeitlich aus seiner Ehe von 1673 mit
+2 CONC  Margaretha Tilmans? (HOR_KB001_2-009-07) (acht Monate vor der Heirat eines weiteren Theodorus Schencke mit Catharina Ridders am 8.10.1684 (HOR_KB001_2-012-13)). Bei Elisabethas Tochter 1717 war Anton
+2 CONC s Schwiegersohn Georgius Mues Pate (HOR_KB002_1-006-01). Entscheidungsseite schulte_schenke (S01–S03 von Jörg bestätigt 12/2026).
 1 FAMC @F00050@
-0 @I00115@ INDI
-1 NAME Vincent /Schenck/
-1 SEX M
-1 FAMS @F00050@
+1 FAMS @F00429@
 0 @I00116@ INDI
 1 NAME Theodorus /Rive/
 1 SEX M
@@ -6059,13 +6119,17 @@
 2 CONC de Bräute dieselbe Frau sind, zeigt ihr Sterbeeintrag vom 11.10.1746: „Anna Margaretha Schencke vidua Wetterkamp sive Mues“ (HOR_KB002_3-014-16). Aus der zweiten Ehe wurde 1715 Joannes Martinus Mues g
 2 CONC etauft (HOR_KB002_1-004-06); bei seiner Heirat 1747 war Joannes Hermannus Wetterkamp Trauzeuge (HOR_KB002_2-014-02). Die 1693 getaufte Anna Margareta, Tochter von Theodorus Schencke (HOR_KB001_1-043-0
 2 CONC 7), ist deshalb nicht die Braut von 1713.
-1 FAMC @F00314@
+1 NOTE Identifizierung: Antonius Schencke (getauft 17.9.1652 (HOR_KB001_1-005-06)) und Theodorus Schenck (getauft 12.2.1655 (HOR_KB001_1-006-10)) waren Söhne des Vincent Schenck († 18.2.1667 (HOR_KB001_3-006
+2 CONC -06)), des einzigen Vincent Schenck in Horneburg in den 1650er Jahren. Antonius Schencke heiratete am 8.12.1673 Catharina Elisabeth Plankerman (HOR_KB001_2-010-01) und ließ am 7.10.1674 die Tochter An
+2 CONC na Margaretha taufen (HOR_KB001_1-030-07) (zehn Monate nach der Heirat, ohne Mutterangabe im Taufbuch, einziger Anton Schencke im KB001, vgl. auch die weiteren Kinder 1682 mit Pate Wilhelmus Planckerm
+2 CONC an (HOR_KB001_1-037-06) und 1685 mit Pate Theodorus Schencke (HOR_KB001_1-039-05)). Theodorus Schenck (* 1655) ist der einzige vor 1674 in Horneburg getaufte Träger dieses Namens. Beim ersten Kind The
+2 CONC odorus (* 19.8.1674 (HOR_KB001_1-030-06)) war Antons Frau Catharina Elisabeth Schencke genandt Planckerman Patin, 1689 und 1691 benannte er Söhne Vincentius nach seinem Vater (HOR_KB001_1-041-01) (HOR
+2 CONC _KB001_1-042-12), 1690 war Antonius Schencke sein Trauzeuge (HOR_KB001_2-013-10). Seine am 4.2.1684 ehelich getaufte Tochter Elisabetha (HOR_KB001_1-038-09) stammt zeitlich aus seiner Ehe von 1673 mit
+2 CONC  Margaretha Tilmans? (HOR_KB001_2-009-07) (acht Monate vor der Heirat eines weiteren Theodorus Schencke mit Catharina Ridders am 8.10.1684 (HOR_KB001_2-012-13)). Bei Elisabethas Tochter 1717 war Anton
+2 CONC s Schwiegersohn Georgius Mues Pate (HOR_KB002_1-006-01). Entscheidungsseite schulte_schenke (S01–S03 von Jörg bestätigt 12/2026).
+1 FAMC @F00305@
 1 FAMS @F00604@
 1 FAMS @F00729@
-0 @I00759@ INDI
-1 NAME Anton /Schencke/
-1 SEX M
-1 FAMS @F00314@
 0 @I00760@ INDI
 1 NAME Jacob /Brüß/
 1 SEX M
@@ -8167,10 +8231,6 @@
 1 FAMC @F00429@
 1 FAMS @F00682@
 1 FAMS @F00756@
-0 @I01043@ INDI
-1 NAME Theodorus /Schencke/
-1 SEX M
-1 FAMS @F00429@
 0 @I01044@ INDI
 1 NAME Adolphus Henricus /Planckerman/
 1 SEX M
@@ -9895,7 +9955,13 @@
 0 @I01271@ INDI
 1 NAME Lucas /Bauman/
 1 SEX M
+1 NOTE Identifizierung: Am 19.2.1694 ließ Lucas Bauman (Quelle: Baumans) in Horneburg seinen Sohn Joes Christophorus taufen (HOR_KB001_1-044-01), der bereits drei Tage später am 22.2.1694 starb (HOR_KB001_3-
+2 CONC 012-34). Gut zwölf Monate später, am 8.3.1695, ließ Lucas Bauman (Quelle: Baumans) auf derselben Doppelseite des Taufbuchs seinen Sohn Gerhardus Hermannus taufen (HOR_KB001_1-044-11). In beiden frühen
+2 CONC  Einträgen ist keine Mutter genannt, weshalb sie nicht automatisch zusammengeführt wurden. Sowohl der Vorname Lucas als auch der Familienname Bauman sind im Horneburg des 17. und frühen 18. Jahrhunder
+2 CONC ts einzigartig, der Geburtsabstand nach dem frühen Tod des ersten Kindes passt gut und bei beiden Taufen stehen hochgestellte Persönlichkeiten Pate (1694 der Herr zu Henrichenburg aus dem Hause Gysenb
+2 CONC erg und Anna Catharina Fabritius, 1695 der Geistliche Gerhardus Hermannus Ophoff und Christina Maria Overbeck). Entscheidung Jörg 12/2026.
 1 FAMS @F00524@
+1 FAMS @F00535@
 0 @I01272@ INDI
 1 NAME Joes Henricus /Fischer/
 1 SEX M
@@ -10092,10 +10158,6 @@
 3 PAGE KB001_1, Bild 44, S. 85: Anno 1695 den 8 martij
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/?pg=44 (ID HOR_KB001_1-044-11)
 1 FAMC @F00535@
-0 @I01299@ INDI
-1 NAME Lucas /Bauman/
-1 SEX M
-1 FAMS @F00535@
 0 @I01300@ INDI
 1 NAME Agata /Fleitman/
 1 SEX F
@@ -17259,6 +17321,8 @@
 1 NOTE Identifizierung: Adolph Joseph Schulte heiratete 1767 Maria Isabella Hemerde (HOR_KB002_2-023-04). Der am 13.11.1734 getaufte Adolphus Josephus war Sohn von Eberhardus Schulte und Anna Elisabetha Wett
 2 CONC erkamp (HOR_KB002_1-012-13). Bei der Taufe eines Sohnes 1768 war Everhardus Schulte Pate (HOR_KB002_1-044-04), 1773 bei einer Tochter Angela Wetterkamp Patin (HOR_KB002_1-048-05). Im letzteren Eintrag
 2 CONC  heißt der Vater Joannes Adolphus. Die Verwandtschaft der Paten ist nicht ausdrücklich angegeben. Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Bei seiner Trauung mit Gertrud Bröss am 11.5.1808 wird Adolph Schulte ausdrücklich als Sohn von Adolph Schulte und Isabella Hemerde bezeichnet (HOR_KB004-015-13). Dieses Elternpaar he
+2 CONC iratete am 10.9.1767 (HOR_KB002_2-023-04). Bei der Taufe seiner Tochter Maria Gertrudis am 11.12.1810 war Maria Isabella Hemerde genannt Schulte Patin (HOR_KB003-030-11).
 1 FAMC @F00805@
 1 FAMS @F00990@
 0 @I02212@ INDI
@@ -20212,31 +20276,6 @@
 1 FAMC @F00864@
 1 FAMS @F00985@
 1 FAMS @F01156@
-0 @I02518@ INDI
-1 NAME Joanna Maria Isabella /Hemmerde/
-1 SEX F
-1 CHR
-2 DATE 24 FEB 1747
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Isabella Maria Hemerde, Joannes Wißman
-2 SOUR @S4@
-3 PAGE KB002_1, Bild 23, S. 40: 24ta Februarii [1747]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=23 (ID HOR_KB002_1-023-05)
-1 DEAT
-2 DATE 6 APR 1830
-2 CAUS Beinbruch
-2 AGE 83 J. 1 Mon. 12 Tage
-2 SOUR @S5@
-3 PAGE KB005, Bild 31, S. 50-51: d. 6ten April [1830] Morgens Acht Uhr, begr. d. 8ten April
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-08)
-1 BURI
-2 DATE 8 APR 1830
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 31, S. 50-51: d. 6ten April [1830] Morgens Acht Uhr, begr. d. 8ten April
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-08)
-1 NOTE Sterbeeintrag: Witwe
-1 FAMC @F00864@
 0 @I02519@ INDI
 1 NAME Maria Catharina /Schülte/
 1 SEX F
@@ -24783,8 +24822,34 @@
 1 NOTE Taufeintrag unsicher: Vater_NN
 1 FAMC @F00968@
 0 @I03011@ INDI
-1 NAME Maria Isabella /Hemerde/
+1 NAME Joanna Maria Isabella /Hemerde/
 1 SEX F
+1 CHR
+2 DATE 24 FEB 1747
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Isabella Maria Hemerde, Joannes Wißman
+2 SOUR @S4@
+3 PAGE KB002_1, Bild 23, S. 40: 24ta Februarii [1747]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=23 (ID HOR_KB002_1-023-05)
+1 DEAT
+2 DATE 6 APR 1830
+2 CAUS Beinbruch
+2 AGE 83 J. 1 Mon. 12 Tage
+2 SOUR @S5@
+3 PAGE KB005, Bild 31, S. 50-51: d. 6ten April [1830] Morgens Acht Uhr, begr. d. 8ten April
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-08)
+1 BURI
+2 DATE 8 APR 1830
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 31, S. 50-51: d. 6ten April [1830] Morgens Acht Uhr, begr. d. 8ten April
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-08)
+1 NOTE Sterbeeintrag: Witwe
+1 NOTE Identifizierung: Die am 24.2.1747 getaufte Joanna Maria Isabella war Tochter von Joannes Nicolaus Hemerde und Anna Catharina Wißman (HOR_KB002_1-023-05). Maria Isabella Hemerde heiratete am 10.9.1767 
+2 CONC Adolph Joseph Schulte (HOR_KB002_2-023-04). Bei ihren Kindern erscheinen Catharina Wissman genannt Hemerde 1768 (HOR_KB002_1-044-04) und Nicolaus Hemerde 1773 (HOR_KB002_1-048-05) als Paten. Die Witwe
+2 CONC  Isabella Schulte geb. Hemmerde starb am 6.4.1830 mit 83 Jahren, einem Monat und zwölf Tagen (HOR_KB005-031-08). Die 1769 gestorbene Maria Isabella Hemerde war ausdrücklich Ehefrau von Christoph Schul
+2 CONC te (HOR_KB002_3-027-07).
+1 FAMC @F00864@
 1 FAMS @F00990@
 0 @I03012@ INDI
 1 NAME Joannes Henricus Josephus /Beisinghoff/
@@ -26520,26 +26585,6 @@
 2 SOUR @S3@
 3 PAGE KB002_3, Bild 29, S. 102 re: 1ma 7bris [1775]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_3/?pg=29 (ID HOR_KB002_3-029-12)
-0 @I03185@ INDI
-1 NAME Franciscus Josephus /Schulte/
-1 SEX M
-1 CHR
-2 DATE 16 OCT 1775
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Wernerus Josephus ?, Francisca Becker?
-2 SOUR @S4@
-3 PAGE KB002_1, Bild 51, S. 95: 1775 16 [Monat: Oktober, Lesung Jörg]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=51 (ID HOR_KB002_1-051-06)
-1 NOTE Taufeintrag unsicher: Kind, Mutter_NN, Pate1, Pate2
-1 NOTE Identifizierung: Franz Adolph Joseph Schulte, Schuster zu Horneburg, Witwer, 41 Jahre alt, Sohn des verstorbenen Johann Adolph Schulte, heiratete am 26.11.1816 Anna Angela Elisabeth Winckelmann (HOR_K
-2 CONC B004-018-03). Das Alter passt zur Taufe von Franciscus Josephus am 16.10.1775 (Monat nach Lesung von Jörg 12/2026), Sohn von Joannes (Adolph) Schulte und Isabella Hemer… (HOR_KB002_1-051-06). Der eben
-2 CONC falls in Frage kommende Bruder Adolphus Josephus (getauft 1768 (HOR_KB002_1-044-04)) wäre 48 Jahre alt gewesen; er heiratete 1808 Gertrud Bröss (HOR_KB004-015-13).
-1 NOTE Identifizierung: Taufe des Franciscus Josephus am 16.10.1775 (HOR_KB002_1-051-06). Maria Isabella Hemerde, Witwe Steinkuhle, heiratete am 9.7.1765 Joannes Christophorus Schulte (HOR_KB002_2-022-04); i
-2 CONC hr Kind aus dieser Ehe wurde am 3.3.1767 getauft (HOR_KB002_1-042-08) und starb am 4.3.1767 (HOR_KB002_3-026-06). Am 10.9.1767 heiratete sie Adolphus Josephus Schulte (HOR_KB002_2-023-04). Die Kinder 
-2 CONC ab 1768 nennen als Vater Adolphus Josephus bzw. Joannes Adolphus Schulte; Franz Adolph Joseph (getauft 16.10.1775 (HOR_KB002_1-051-06)) wird 1816 als Sohn des verstorbenen Johann Adolph Schulte bezeic
-2 CONC hnet (HOR_KB004-018-03). Ein gleichnamiger Joannes Christophorus Schulte war 1775 mit Anna Catharina Kahlenbeck verheiratet (HOR_KB002_1-051-05). (von Jörg bestätigt 12/2026)
-1 FAMC @F00990@
-1 FAMS @F01273@
 0 @I03186@ INDI
 1 NAME Joannes Gregorius /Biesenbach/
 1 SEX M
@@ -28763,6 +28808,24 @@
 2 SOUR @S7@
 3 PAGE KB003, Bild 10, S. 10: 14ta Julij [1785]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=10 (ID HOR_KB003-010-01)
+1 DEAT
+2 DATE 12 FEB 1816
+2 CAUS Auszehrung, langwierig, unter ärztlicher Behandlung
+2 AGE 31 J.
+2 SOUR @S5@
+3 PAGE KB005, Bild 16, S. 21: Am zwölften Februar [1816] Nachmittags um 3 Uhr, am 13ten Februar begraben
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=16 (ID HOR_KB005-016-11)
+1 BURI
+2 DATE 13 FEB 1816
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 16, S. 21: Am zwölften Februar [1816] Nachmittags um 3 Uhr, am 13ten Februar begraben
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=16 (ID HOR_KB005-016-11)
+1 NOTE Sterbeeintrag: Ehefrau; No. 16
+1 NOTE Identifizierung: Die am 14.7.1785 getaufte Tochter von Joannes Wilhelmus Bröß und Anna Gertrudis Jacobs (HOR_KB003-010-01) heiratete am 11.5.1808 als Gertrud Bröss den Adolph Schulte (HOR_KB004-015-13
+2 CONC ). Ihre Kinder Angela Josepha und Franciscus Vincent. Adolphus wurden 1812 und 1814 mit Haus Nr. 16 eingetragen (HOR_KB003-034-01) (HOR_KB003-035-11). Dort starb am 12.2.1816 Maria Sibylla Gertrud Brö
+2 CONC ß, Ehefrau des Schusters Adolph Schulte, laut Eintrag 31 Jahre alt (HOR_KB005-016-11). Auch die Sterbeeinträge der beiden Kinder nennen den Schuster Adolph Schulte und Haus Nr. 16 (HOR_KB005-016-14) (
+2 CONC HOR_KB005-017-02).
 1 FAMC @F01066@
 1 FAMS @F01231@
 0 @I03393@ INDI
@@ -29321,9 +29384,26 @@
 0 @I03446@ INDI
 1 NAME Gisbertina /Buse/
 1 SEX F
+1 DEAT
+2 DATE 12 DEC 1829
+2 CAUS Auszehrung
+2 AGE 70 J.
+2 SOUR @S5@
+3 PAGE KB005, Bild 31, S. 50-51: d. 12ten Xber [1829] Nachmittags 2 Uhr, begr. d. 14ten Xber
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-04)
+1 BURI
+2 DATE 14 DEC 1829
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 31, S. 50-51: d. 12ten Xber [1829] Nachmittags 2 Uhr, begr. d. 14ten Xber
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-04)
+1 NOTE Sterbeeintrag: Ehefrau
 1 NOTE Identifizierung: Bei der Heirat von Gisbertina Buse mit Gerhard Anton Wilhelm Rombeck am 17.10.1786 (HOR_KB004-009-05) und bei der Heirat von Loisa Buse (vidua Schwarzhof vulgo Klems) mit Franz Möller
 2 CONC  am 13.6.1796 (HOR_KB004-012-01) sind exakt dieselben Eltern Maximilian Friedrich Buse und Josina Christina Homburg genannt. Beim ersten Kind von Franz Möller und Maria Lovisa Buse am 22.3.1796 ist Gi
 2 CONC sbertina Buse condicta Rombeck Taufpatin (HOR_KB003-020-14). Herkunft und Heirat der Eltern sind als zukünftige Aufgabe in offene_faelle.md festgehalten. Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Gisbertina Buse, Tochter von Maximilian Friedrich Buse und Josina Christina Homburg, heiratete am 17.10.1786 in Horneburg Gerhard Anton Wilhelm Rombeck (HOR_KB004-009-05). Am 12.12.18
+2 CONC 29 starb in Horneburg die 70-jährige Ehefrau Gisbertina Buse genannt Rombeck und hinterließ ihren Gatten und einen majorennen Sohn (HOR_KB005-031-04). Ihr Ehemann Anton Rombeck starb 1836 als Witwer d
+2 CONC er Gisbertina Buse (HOR_KB006_3-006-02). Entscheidung Jörg 12/2026.
 1 FAMC @FA0021@
 1 FAMS @F01081@
 0 @I03447@ INDI
@@ -29586,20 +29666,22 @@
 1 NOTE Sterbeeintrag: No. 6
 1 FAMC @F01060@
 1 FAMS @F01211@
-0 @I03472@ INDI
-1 NAME Joannes Georgius Josephus /Buse/
-1 SEX M
-1 CHR
-2 DATE 8 OCT 1787
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Joannes Georgius Stratman, Angela Elisabetha Rombeck
-2 SOUR @S7@
-3 PAGE KB003, Bild 12, S. 15: 8va octobris [1787]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=12 (ID HOR_KB003-012-10)
-1 FAMC @F01086@
 0 @I03473@ INDI
 1 NAME Bernardina /Buse/
 1 SEX F
+1 DEAT
+2 DATE 17 NOV 1787
+2 SOUR @S5@
+3 PAGE KB005, Bild 7, S. 5: 17ma 9bris 1787, et 19 eiusd. sepulta
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=7 (ID HOR_KB005-007-23)
+1 BURI
+2 DATE 19 NOV 1787
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S5@
+3 PAGE KB005, Bild 7, S. 5: 17ma 9bris 1787, et 19 eiusd. sepulta
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=7 (ID HOR_KB005-007-23)
+1 NOTE Identifizierung: Bernardina Buse ließ am 8.10.1787 in Horneburg ihren unehelichen Sohn Joannes Georgius Josephus taufen (HOR_KB003-012-10). Knapp sechs Wochen später, am 17.11.1787, starb Bernardina B
+2 CONC use in Horneburg (HOR_KB005-007-23). Sie ist die einzige Namensträgerin in Horneburg. Entscheidung Jörg 12/2026.
 1 FAMS @F01086@
 0 @I03474@ INDI
 1 NAME Joannes Adolphus Christophorus /Behler/
@@ -29633,20 +29715,6 @@
 1 NAME Maria Margaretha /Rifte/
 1 SEX F
 1 FAMS @F01087@
-0 @I03478@ INDI
-1 NAME Bernardina /Buse/
-1 SEX F
-1 DEAT
-2 DATE 17 NOV 1787
-2 SOUR @S5@
-3 PAGE KB005, Bild 7, S. 5: 17ma 9bris 1787, et 19 eiusd. sepulta
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=7 (ID HOR_KB005-007-23)
-1 BURI
-2 DATE 19 NOV 1787
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 7, S. 5: 17ma 9bris 1787, et 19 eiusd. sepulta
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=7 (ID HOR_KB005-007-23)
 0 @I03479@ INDI
 1 NAME Caspar /Schulte Hubert/
 1 SEX M
@@ -37192,9 +37260,34 @@
 1 NOTE Sterbeeintrag: Ehefrau
 1 FAMS @F01229@
 0 @I04130@ INDI
-1 NAME Adolphus /Schulte/
+1 NAME Franciscus Josephus /Schulte/
 1 SEX M
+1 CHR
+2 DATE 16 OCT 1775
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Wernerus Josephus ?, Francisca Becker?
+2 SOUR @S4@
+3 PAGE KB002_1, Bild 51, S. 95: 1775 16 [Monat: Oktober, Lesung Jörg]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_1/?pg=51 (ID HOR_KB002_1-051-06)
+1 NOTE Taufeintrag unsicher: Kind, Mutter_NN, Pate1, Pate2
+1 NOTE Identifizierung: Franz Adolph Joseph Schulte, Schuster zu Horneburg, Witwer, 41 Jahre alt, Sohn des verstorbenen Johann Adolph Schulte, heiratete am 26.11.1816 Anna Angela Elisabeth Winckelmann (HOR_K
+2 CONC B004-018-03). Das Alter passt zur Taufe von Franciscus Josephus am 16.10.1775 (Monat nach Lesung von Jörg 12/2026), Sohn von Joannes (Adolph) Schulte und Isabella Hemer… (HOR_KB002_1-051-06). Der 1768
+2 CONC  getaufte Bruder Adolphus Josephus (HOR_KB002_1-044-04) wäre bei dieser Trauung bereits 48 Jahre alt gewesen.
+1 NOTE Identifizierung: Taufe des Franciscus Josephus am 16.10.1775 (HOR_KB002_1-051-06). Maria Isabella Hemerde, Witwe Steinkuhle, heiratete am 9.7.1765 Joannes Christophorus Schulte (HOR_KB002_2-022-04); i
+2 CONC hr Kind aus dieser Ehe wurde am 3.3.1767 getauft (HOR_KB002_1-042-08) und starb am 4.3.1767 (HOR_KB002_3-026-06). Am 10.9.1767 heiratete sie Adolphus Josephus Schulte (HOR_KB002_2-023-04). Die Kinder 
+2 CONC ab 1768 nennen als Vater Adolphus Josephus bzw. Joannes Adolphus Schulte; Franz Adolph Joseph (getauft 16.10.1775 (HOR_KB002_1-051-06)) wird 1816 als Sohn des verstorbenen Johann Adolph Schulte bezeic
+2 CONC hnet (HOR_KB004-018-03). Ein gleichnamiger Joannes Christophorus Schulte war 1775 mit Anna Catharina Kahlenbeck verheiratet (HOR_KB002_1-051-05). (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Bei seiner Trauung mit Gertrud Bröss am 11.5.1808 wird Adolph Schulte ausdrücklich als Sohn von Adolph Schulte und Isabella Hemerde bezeichnet (HOR_KB004-015-13). Dieses Elternpaar he
+2 CONC iratete am 10.9.1767 (HOR_KB002_2-023-04). Bei der Taufe seiner Tochter Maria Gertrudis am 11.12.1810 war Maria Isabella Hemerde genannt Schulte Patin (HOR_KB003-030-11).
+1 NOTE Identifizierung: Adolph Schulte, Sohn von Adolph Schulte und Isabella Hemerde, heiratete am 11.5.1808 Gertrud Bröss (HOR_KB004-015-13). Sie starb am 12.2.1816 als Ehefrau des Schusters Adolph Schulte 
+2 CONC in Haus Nr. 16 (HOR_KB005-016-11). Am 26.11.1816 heiratete der 41-jährige Schuster und Witwer Franz Adolph Joseph Schulte die Anna Angela Elisabeth Winckelmann (HOR_KB004-018-03). Bei der Taufe ihres 
+2 CONC Sohnes 1821 heißt der Vater wieder nur Adolph Schulte, Schuhmacher (HOR_KB003-044-08). Alter, Familie, Beruf und zeitliche Abfolge sprechen dafür, dass beide Bräutigame der am 16.10.1775 getaufte Fran
+2 CONC ciscus Josephus ? waren (HOR_KB002_1-051-06). Die Zuordnung bleibt unsicher. Die Trauung von 1816 nennt die erste Frau nicht und in der Tauflesung von 1775 ist Adolph nicht belegt. Der am 26.10.1768 g
+2 CONC etaufte Bruder Adolphus Josephus (HOR_KB002_1-044-04) starb wahrscheinlich im März 1772. Der Sterbeeintrag nennt dieselben Eltern, aber das Kind heißt Joes Josephus Adolphus. Die Angabe „infans“ enthä
+2 CONC lt kein genaues Alter (HOR_KB002_3-028-09). Daher lässt sich der ältere Bruder als Bräutigam von 1808 nicht sicher ausschließen.
+1 FAMC @F00990@
 1 FAMS @F01231@
+1 FAMS @F01273@
 0 @I04131@ INDI
 1 NAME Anna Maria /Hasselberg/
 1 SEX F
@@ -39858,23 +39951,6 @@
 3 PAGE KB005, Bild 16, S. 21: Am siebenten Februar [1816] Morgens 5 Uhr, schon am 7ten Februar Abends nach 4 Uhr begraben
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=16 (ID HOR_KB005-016-10)
 1 NOTE Sterbeeintrag: Ehefrau eines Tagelöhners; No. 17
-0 @I04311@ INDI
-1 NAME Maria Sibylla Gertrud /Bröß/
-1 SEX F
-1 DEAT
-2 DATE 12 FEB 1816
-2 CAUS Auszehrung, langwierig, unter ärztlicher Behandlung
-2 AGE 31 J.
-2 SOUR @S5@
-3 PAGE KB005, Bild 16, S. 21: Am zwölften Februar [1816] Nachmittags um 3 Uhr, am 13ten Februar begraben
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=16 (ID HOR_KB005-016-11)
-1 BURI
-2 DATE 13 FEB 1816
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 16, S. 21: Am zwölften Februar [1816] Nachmittags um 3 Uhr, am 13ten Februar begraben
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=16 (ID HOR_KB005-016-11)
-1 NOTE Sterbeeintrag: Ehefrau; No. 16
 0 @I04312@ INDI
 1 NAME Peter /Le Cai/
 1 SEX M
@@ -40944,12 +41020,61 @@
 2 CONC 47 starb Elisabeth Möller geb. Tacke als Ehefrau des Fassbinders Wilhelm Möller (HOR_KB006_3-020-02). Entscheidung Jörg 12/2026.
 1 FAMC @F01279@
 0 @I04386@ INDI
-1 NAME Johann Georg Joseph /Buse/
+1 NAME Joannes Georgius Josephus /Buse/
 1 SEX M
+1 CHR
+2 DATE 8 OCT 1787
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Joannes Georgius Stratman, Angela Elisabetha Rombeck
+2 SOUR @S7@
+3 PAGE KB003, Bild 12, S. 15: 8va octobris [1787]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=12 (ID HOR_KB003-012-10)
+1 DEAT
+2 DATE 28 MAY 1867
+2 CAUS Altersschwäche
+2 AGE 81 J.
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 6, S. 4: 1867 Nr.6: Tod 28. Mai morgens 7 Uhr; Begr. 31. Mai
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=6 (ID HOR_KB008_2-006-03)
+1 BURI
+2 DATE 31 MAY 1867
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S8@
+3 PAGE KB008_2, Bild 6, S. 4: 1867 Nr.6: Tod 28. Mai morgens 7 Uhr; Begr. 31. Mai
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=6 (ID HOR_KB008_2-006-03)
+1 NOTE Sterbeeintrag: Witwer, Wollspinner?
+1 NOTE Identifizierung: Joannes Georgius Josephus Buse wurde am 8.10.1787 als Sohn der Bernardina Buse in Horneburg getauft (HOR_KB003-012-10). Am 8.9.1818 wurde der Jüngling Johann Georg Joseph Buse nach dr
+2 CONC eimaligem Aufgebot in Horneburg zur Trauung mit Catharina Benterbusch nach Datteln entlassen (HOR_KB004-020-06). Alle drei Vornamen stimmen exakt überein, und sein Alter von 56 Jahren bei der zweiten 
+2 CONC Ehe 1843 (HOR_KB006_2-007-08) führt ebenfalls auf 1787. Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Der Wollspinner Johann Georg Joseph Buse war seit dem Tod seiner ersten Frau Catharina Benterbusch am 14.12.1839 (HOR_KB006_3-011-06) Witwer (HOR_KB004-020-06). Am 17.6.1843 heiratete
+2 CONC  der 56-jährige Witwer und Wollspinner Joseph Buse in Horneburg in zweiter Ehe die Witwe Gertrud Scheimann genannt Jochem (HOR_KB006_2-007-08). Beruf, Witwerstand und das auf 1787 führende Alter stimm
+2 CONC en exakt überein. Bei der Taufe seines Enkels Gertrud Agnes Buse 1851 ist seine zweite Frau Gertrud Buse Patin (HOR_KB006_1-027-05). Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Am 28.5.1867 starb in Horneburg der 81-jährige Witwer und Wollspinner Joseph Buse, Witwer der Gertrud Falweiher, und hinterließ zwei majorenne Kinder (HOR_KB008_2-006-03). Beruf, Witw
+2 CONC erstand nach Gertruds Tod 1862 (HOR_KB006_3-043-05) und das Alter (getauft 8.10.1787 (HOR_KB003-012-10)) belegen die Identität mit dem 1843 zum zweiten Mal verheirateten Wollspinner Joseph Buse (HOR_K
+2 CONC B006_2-007-08). Entscheidung Jörg 12/2026.
+1 FAMC @F01086@
 1 FAMS @F01289@
+1 FAMS @F01446@
 0 @I04387@ INDI
 1 NAME Anna Cath. /Benterbusch/
 1 SEX F
+1 DEAT
+2 DATE 14 DEC 1839
+2 CAUS Gicht
+2 AGE 43 J.
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 11, S. 9: den vierzehnten December 1839 mittags ein Uhr; begr. 17. December
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=11 (ID HOR_KB006_3-011-06)
+1 BURI
+2 DATE 17 DEC 1839
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 11, S. 9: den vierzehnten December 1839 mittags ein Uhr; begr. 17. December
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=11 (ID HOR_KB006_3-011-06)
+1 NOTE Sterbeeintrag: Ehefrau
+1 NOTE Identifizierung: Catharina Benterbusch heiratete am 8.9.1818 Johann Georg Joseph Buse (HOR_KB004-020-06). Am 14.12.1839 starb in Horneburg die 43-jährige Ehefrau Catharina Buse geb. Benterbusch und hi
+2 CONC nterließ ihren Gatten und vier minorenne Kinder (HOR_KB006_3-011-06), genau die vier im Dezember 1839 noch lebenden Kinder der Eheleute (Friedrich Wilhelm, Licetta, Wilhelm und Maria Agnes). Entscheid
+2 CONC ung Jörg 12/2026.
 1 FAMS @F01289@
 0 @I04388@ INDI
 1 NAME Johann Heinrich /Schwarzhoff/
@@ -41864,17 +41989,6 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=44 (ID HOR_KB003-044-08)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Schulte-1817
 1 FAMC @F01273@
-0 @I04445@ INDI
-1 NAME Friderich Wilhelm /Buse/
-1 SEX M
-1 CHR
-2 DATE 25 MAR 1821
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Paten: Friderich Rombeck, Agnes Benterbusch
-2 SOUR @S7@
-3 PAGE KB003, Bild 44, S. 74: d. 25ten März
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=44 (ID HOR_KB003-044-09)
-1 FAMC @F01289@
 0 @I04446@ INDI
 1 NAME Theodor Henrich Wilhelm /Möller/
 1 SEX M
@@ -44832,23 +44946,6 @@
 1 NAME Wilhelmina /Stalherm/
 1 SEX F
 1 FAMS @F01339@
-0 @I04636@ INDI
-1 NAME Gisbertina /Buse/
-1 SEX F
-1 DEAT
-2 DATE 12 DEC 1829
-2 CAUS Auszehrung
-2 AGE 70 J.
-2 SOUR @S5@
-3 PAGE KB005, Bild 31, S. 50-51: d. 12ten Xber [1829] Nachmittags 2 Uhr, begr. d. 14ten Xber
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-04)
-1 BURI
-2 DATE 14 DEC 1829
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S5@
-3 PAGE KB005, Bild 31, S. 50-51: d. 12ten Xber [1829] Nachmittags 2 Uhr, begr. d. 14ten Xber
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB005/?pg=31 (ID HOR_KB005-031-04)
-1 NOTE Sterbeeintrag: Ehefrau
 0 @I04637@ INDI
 1 NAME Georg Friderick /Neudorf/
 1 SEX M
@@ -47157,8 +47254,30 @@
 1 FAMS @F01371@
 0 @I04802@ INDI
 1 NAME Gertrud /Scheimann/
+2 NICK Scheimann genannt Jochem
 1 SEX F
+1 DEAT
+2 DATE 27 SEP 1862
+2 CAUS Schwindsucht
+2 AGE 60 J.
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 43, S. 41: 1862 Nr. 13; den sieben (acht gestr.) und zwanzigsten 27 September 1 Uhr Nachts; begr. 30 September
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=43 (ID HOR_KB006_3-043-05)
+1 BURI
+2 DATE 30 SEP 1862
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 43, S. 41: 1862 Nr. 13; den sieben (acht gestr.) und zwanzigsten 27 September 1 Uhr Nachts; begr. 30 September
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=43 (ID HOR_KB006_3-043-05)
+1 NOTE Sterbeeintrag: Ehefrau; Horneburg
+1 NOTE Identifizierung: Gertrud Scheimann war in erster Ehe mit dem Schneider Theodor Jochem verheiratet, mit dem sie 1835 die Tochter Maria Gertrud taufen ließ (HOR_KB006_1-006-04). Nach dem Tod ihres Manne
+2 CONC s am 9.8.1840 (HOR_KB006_3-012-05) heiratete die 40-jährige Witwe Gertrud Scheimann genannt Jochem am 17.6.1843 in Horneburg den Witwer und Wollspinner Joseph Buse (HOR_KB006_2-007-08). Entscheidung J
+2 CONC örg 12/2026.
+1 NOTE Identifizierung: Am 27.9.1862 starb in Horneburg im Alter von 60 Jahren Gertrud Falweiher, Ehefrau des Wollspinners Joseph Buse, und hinterließ ihren Gatten (HOR_KB006_3-043-05). Vorname, Alter (60 J.
+2 CONC  gegenüber 40 J. bei der Heirat 1843) und Ehemann passen exakt zu Gertrud Scheimann genannt Jochem (HOR_KB006_2-007-08). Die Lesung Falweiher (auch beim Tod ihres Mannes 1867 (HOR_KB008_2-006-03)) wur
+2 CONC de am Original bestätigt. Entscheidung Jörg 12/2026.
 1 FAMS @F01371@
+1 FAMS @F01446@
 0 @I04803@ INDI
 1 NAME Johannes Theodor Wilhelmus /Küper/
 2 NICK Küper genannt Keppeler
@@ -47483,7 +47602,7 @@
 1 CHR
 2 DATE 29 JAN 1811
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA10@
+2 SOUR @SA11@
 3 PAGE KB016, Bild 111, Nr. 29: 29 Jan [1811]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB016/?pg=111 (ID DAT_KB016-111-29)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Hubbert-117
@@ -49030,23 +49149,6 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=12 (ID HOR_KB006_3-012-04)
 1 NOTE Sterbeeintrag: Kind
 1 FAMC @F01328@
-0 @I04935@ INDI
-1 NAME Catharina /Benterbusch/
-1 SEX F
-1 DEAT
-2 DATE 14 DEC 1839
-2 CAUS Gicht
-2 AGE 43 J.
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 11, S. 9: den vierzehnten December 1839 mittags ein Uhr; begr. 17. December
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=11 (ID HOR_KB006_3-011-06)
-1 BURI
-2 DATE 17 DEC 1839
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 11, S. 9: den vierzehnten December 1839 mittags ein Uhr; begr. 17. December
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=11 (ID HOR_KB006_3-011-06)
-1 NOTE Sterbeeintrag: Ehefrau
 0 @I04936@ INDI
 1 NAME Franz /Plumpe/
 1 SEX M
@@ -50953,15 +51055,6 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=20 (ID HOR_KB006_3-020-05)
 1 NOTE Sterbeeintrag: Kind
 1 FAMC @F01410@
-0 @I05088@ INDI
-1 NAME Joseph /Buse/
-1 SEX M
-1 FAMS @F01446@
-0 @I05089@ INDI
-1 NAME Gertrud /Scheimann/
-2 NICK Scheimann genannt Jochem
-1 SEX F
-1 FAMS @F01446@
 0 @I05090@ INDI
 1 NAME Anna Francisca /Auverkamp/
 1 SEX F
@@ -51862,10 +51955,16 @@
 0 @I05160@ INDI
 1 NAME Hermann /Lucas/
 1 SEX M
+1 NOTE Identifizierung: Hermann Lucas und Elisabeth Flögel in Meckinghoven sind im Horneburger Kirchenbuch bereits durch die Taufe ihres Sohnes Friderich Wilhelm 1845 belegt (HOR_KB003-072-07). Im Dattelner 
+2 CONC Tauf- und Heiratsbuch stehen ihre älteren Söhne Joseph Hermann (* 26.12.1829 (DAT_KB019-042-06), ⚭ 24.6.1856 Antonetta Oberhag (DAT_KB020-125-15)) und Henrich Joseph (* 14.9.1834 (DAT_KB019-089-11), ⚭
+2 CONC  8.5.1855 Lisette Möller (HOR_KB006_2-012-07)).
 1 FAMS @F01455@
 0 @I05161@ INDI
 1 NAME Elisabeth /Flögel/
 1 SEX F
+1 NOTE Identifizierung: Hermann Lucas und Elisabeth Flögel in Meckinghoven sind im Horneburger Kirchenbuch bereits durch die Taufe ihres Sohnes Friderich Wilhelm 1845 belegt (HOR_KB003-072-07). Im Dattelner 
+2 CONC Tauf- und Heiratsbuch stehen ihre älteren Söhne Joseph Hermann (* 26.12.1829 (DAT_KB019-042-06), ⚭ 24.6.1856 Antonetta Oberhag (DAT_KB020-125-15)) und Henrich Joseph (* 14.9.1834 (DAT_KB019-089-11), ⚭
+2 CONC  8.5.1855 Lisette Möller (HOR_KB006_2-012-07)).
 1 FAMS @F01455@
 0 @I05162@ INDI
 1 NAME Joseph Wilhelm Julius /Möller/
@@ -51976,7 +52075,7 @@
 1 CHR
 2 DATE 22 MAR 1816
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA11@
+2 SOUR @SA12@
 3 PAGE KB011-02-T, Bild 590, Nr. 31: den 21. März [1816] Nachts 11 Uhr geboren, den 22. getauft
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/?pg=590 (ID BRI_KB011-02-T-590-31)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Habbel-30
@@ -52739,7 +52838,7 @@
 1 CHR
 2 DATE 1 JAN 1827
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA12@
+2 SOUR @SA13@
 3 PAGE KB015-02-T, Bild 13, Nr. 1: 1827, geb. 31 December vorigen Jahrs [1826] Nachmittags 3 Uhr, get. 1. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=13 (ID BRI_KB015-02-T-013-01)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Isenberg-404
@@ -53150,6 +53249,13 @@
 0 @I05234@ INDI
 1 NAME Friderich Wilhelm /Buse/
 1 SEX M
+1 CHR
+2 DATE 25 MAR 1821
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Paten: Friderich Rombeck, Agnes Benterbusch
+2 SOUR @S7@
+3 PAGE KB003, Bild 44, S. 74: d. 25ten März
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB003/?pg=44 (ID HOR_KB003-044-09)
 1 DEAT
 2 DATE 24 OCT 1877
 2 CAUS Abzehrungs-Krankheit
@@ -53175,6 +53281,15 @@
 1 NOTE Identifizierung: Friderich Wilhelm Buse ⚭ Catharina Rottmann heirateten am 1.1849 in Horneburg (HOR_KB006_2-009-07). Die Kinder des Paares wurden in Horneburg getauft: Antonia Elisabeth 10.12.1861 (HO
 2 CONC R_KB006_1-047-04), Friedrich Wilhelm 15.2.1864 (HOR_KB007-005-01), Anna Maria 14.2.1866 (HOR_KB007-009-02), Johann Heinrich 26.3.1868 (HOR_KB007-013-06). In den Taufen heißt die Mutter Anna, Anna Cath
 2 CONC arina oder Anna Maria Rottmann, der Vater ist Dachdecker. Ein anderes Paar Buse und Rottmann gibt es in Horneburg nicht. (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Friderich Wilhelm Buse wurde am 24.3.1821 geboren und am 25.3.1821 als Sohn des Wollspinners Joseph Buse und der Catharina Benterbusch in Horneburg getauft (HOR_KB003-044-09). Im Janu
+2 CONC ar 1849 wurde Friderich Wilhelm Buse mit Catharina Rottmann nach Castrop zur Trauung entlassen (HOR_KB006_2-009-07). Beim Tod am 22./24.10.1877 nennt das Standesamt 56 Jahre und Geburtsort Horneburg (
+2 CONC STA_S_1877-090) (HOR_KB008_2-027-05), was exakt auf 1821 führt. Bei seinen ersten Kindern sind Großvater Joseph Buse 1849 (HOR_KB006_1-025-01) und Stiefgroßmutter Gertrud Buse 1851 (HOR_KB006_1-027-05
+2 CONC ) Paten. Entscheidung Jörg 12/2026.
+1 NOTE Identifizierung: Wilhelm Buse, Dachdecker (22 J. 11 M. 20 T., geboren um Mai 1855), Sohn des Dachdeckers Friedrich Buse in Horneburg, heiratete am 14.5.1878 in Horneburg Maria Francisca Breukmann (Les
+2 CONC ung Buse am Original bestätigt) (HOR_KB008_1-005-01). Bereits am 25.10.1877 hatte der Schieferdecker Wilhelm Buse als Sohn den Tod seines Vaters Friedrich Wilhelm Buse angezeigt (STA_S_1877-090). Die 
+2 CONC Ahsener Taufe seines Sohnes Johann Wilhelm Christoph am 8.2.1880 nennt die Eltern Dachdecker Wilhelm Buse (Horneburg) und Maria Breuckmann sowie als Patin Anna Roßmann [Rottmann] Wittwe Buse (AHS_KB01
+2 CONC 5-060-04). Elternfamilie belegt durch (HOR_KB006_2-009-07). Entscheidung Jörg 12/2026.
+1 FAMC @F01289@
 1 FAMS @F01474@
 0 @I05235@ INDI
 1 NAME Anna Catharina /Rottmann/
@@ -55368,8 +55483,19 @@
 3 PAGE KB008_2, Bild 7, S. 5: 1868 Nr.5: Tod 24. März morgens 7 1/2 Uhr; Begr. 27. März
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=7 (ID HOR_KB008_2-007-05)
 1 NOTE Sterbeeintrag: Witwer, Musikus u. Holzschuhmacher
+1 CHR
+2 DATE 15 SEP 1834
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA10@
+3 PAGE KB019, Bild 89, Nr. 78: 15ten [September 1834]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB019/?pg=89 (ID DAT_KB019-089-11)
 1 NOTE Identifizierung: Heinrich Lukas, Holzschuhmacher, heiratete 1855 Lisette Möller (HOR_KB006_2-012-07). Ihr Sohn Wilhelm wurde 1859 getauft (HOR_KB006_1-043-15). Das Dattelner Aufgebot 1886 nennt als Va
 2 CONC ter des Bräutigams Wilhelm Lukas den Holzschuhmacher Heinrich Lukas in Horneburg und beide Eltern als verstorben (DAT_KB025-108-09).
+1 NOTE Identifizierung: Henrich Joseph Lucas, geboren am 14.9.1834 und getauft am 15.9.1834 in Datteln, Sohn des Holzschuhmachers Hermann Lucas und der Elisabeth Flögel in Meckinghoven (DAT_KB019-089-11), wu
+2 CONC rde am 1.5.1855 in Datteln unter ausdrücklicher Nennung seines Geburtsdatums 14.9.1834 zur Trauung mit Elisabeth Moller nach Horneburg entlassen (DAT_KB020-122-09). Am 8.5.1855 heiratete er in Hornebu
+2 CONC rg als Heinrich Lukas, Holzschuhmacher, 21 J., Sohn von Hermann Lukas in Meckinghoven, Lisette Möller (HOR_KB006_2-012-07). Er starb am 24.3.1868 in Horneburg im Alter von 33 Jahren (HOR_KB008_2-007-0
+2 CONC 5).
+1 FAMC @F01455@
 1 FAMS @F01510@
 0 @I05386@ INDI
 1 NAME Lisette /Möller/
@@ -55388,6 +55514,10 @@
 3 PAGE KB008_2, Bild 7, S. 5: 1868 Nr.2: Tod 5. Febr. morgens 1 Uhr; Begr. 8. Febr.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=7 (ID HOR_KB008_2-007-02)
 1 NOTE Sterbeeintrag: Ehefrau
+1 NOTE Identifizierung: Henrich Joseph Lucas, geboren am 14.9.1834 und getauft am 15.9.1834 in Datteln, Sohn des Holzschuhmachers Hermann Lucas und der Elisabeth Flögel in Meckinghoven (DAT_KB019-089-11), wu
+2 CONC rde am 1.5.1855 in Datteln unter ausdrücklicher Nennung seines Geburtsdatums 14.9.1834 zur Trauung mit Elisabeth Moller nach Horneburg entlassen (DAT_KB020-122-09). Am 8.5.1855 heiratete er in Hornebu
+2 CONC rg als Heinrich Lukas, Holzschuhmacher, 21 J., Sohn von Hermann Lukas in Meckinghoven, Lisette Möller (HOR_KB006_2-012-07). Er starb am 24.3.1868 in Horneburg im Alter von 33 Jahren (HOR_KB008_2-007-0
+2 CONC 5).
 1 FAMS @F01510@
 0 @I05387@ INDI
 1 NAME Anna Maria /Stöve/
@@ -56973,7 +57103,7 @@
 1 SEX F
 1 FAMS @F01531@
 0 @I05494@ INDI
-1 NAME Friedrich Wilhelm /Volkmann/
+1 NAME Friedrich Wilhelm /Vokmann/
 1 SEX M
 1 CHR
 2 DATE 4 DEC 1858
@@ -56982,10 +57112,28 @@
 2 SOUR @S31@
 3 PAGE KB006_1, Bild 41, S. 39: 4t Decemb [1858]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_1/?pg=41 (ID HOR_KB006_1-041-19)
-1 NOTE Taufeintrag unsicher: Vater_NN
+1 DEAT
+2 DATE 31 OCT 1859
+2 CAUS Abzehrungs Krankheit
+2 AGE 11 M.
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 36, S. 34: 1859 Nr. 13; den 31t ein und dreißigsten October Nachts 12 Uhr; begr. 4 November
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=36 (ID HOR_KB006_3-036-06)
+1 BURI
+2 DATE 4 NOV 1859
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 SOUR @S6@
+3 PAGE KB006_3, Bild 36, S. 34: 1859 Nr. 13; den 31t ein und dreißigsten October Nachts 12 Uhr; begr. 4 November
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=36 (ID HOR_KB006_3-036-06)
+1 NOTE Sterbeeintrag: Kind; Horneburg
+1 NOTE Identifizierung: Wilhelm Wegmann wurde am 4.11.1858 als Sohn des Leinwebers Franz Wegmann und der Elisabeth Schülken geboren und am 7.11.1858 getauft (HOR_KB006_1-040-17). Der Sterbeeintrag vom 31.10.
+2 CONC 1859 nennt dagegen Friedrich Wilhelm Vokmann?, 11 Monate, Sohn des Tagelöhners Joseph Vokmann? (HOR_KB006_3-036-06) – nicht dieselbe Person.
+1 NOTE Identifizierung: Friedrich Wilhelm Vokmann, Sohn des Tagelöhners Joseph Vokmann und der Elisabeth Buse, wurde am 1.12.1858 geboren und am 4.12.1858 in Horneburg getauft (HOR_KB006_1-041-19). Der Taufe
+2 CONC intrag trägt den Randvermerk gestorben 1859 31 Octob, exakt passend zum Sterbeeintrag vom 31.10.1859 im Alter von 11 Monaten (HOR_KB006_3-036-06). Beide Lesungen Vokmann am Original bestätigt. Entsche
+2 CONC idung Jörg 12/2026.
 1 FAMC @F01526@
 0 @I05495@ INDI
-1 NAME Joseph /Volkmann/
+1 NAME Joseph /Vokmann/
 1 SEX M
 1 FAMS @F01526@
 0 @I05496@ INDI
@@ -57478,6 +57626,9 @@
 3 PAGE KB006_3, Bild 36, S. 34: 1859 Nr. 14; den sechzehnten 16 December Mittags 12 Uhr; begr. 20 December
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=36 (ID HOR_KB006_3-036-07)
 1 NOTE Sterbeeintrag: Kind; Horneburg
+1 NOTE Identifizierung: Das am 16.12.1859 in Horneburg nach der Nottaufe gestorbene unbenannte Kind war laut Sterbeeintrag ein Kind des Tagelöhners Joseph Vokmann und der Elisabeth Buse (HOR_KB006_3-036-07) 
+2 CONC und gehört damit zur Familie der Taufe von 1858 (HOR_KB006_1-041-19). Lesung Vokmann am Original bestätigt. Entscheidung Jörg 12/2026.
+1 FAMC @F01526@
 0 @I05535@ INDI
 1 NAME Melchior /Tillmann/
 1 SEX M
@@ -57735,6 +57886,9 @@
 3 PAGE KB006_3, Bild 38, S. 36: 1860 Nr. 9; am 29 October Abends 9 Uhr; begr. 2 Nov.
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=38 (ID HOR_KB006_3-038-02)
 1 NOTE Sterbeeintrag: Kind; Horneburg
+1 NOTE Identifizierung: Der am 29.10.1860 in Horneburg nach der Nottaufe gestorbene unbenannte Knabe war laut Sterbeeintrag ein Kind des Tagelöhners Joseph Vockmann und der Elisabeth Buse (HOR_KB006_3-038-02
+2 CONC ) und gehört damit zur Familie der Taufe von 1858 (HOR_KB006_1-041-19). Lesung Vockmann am Original bestätigt. Entscheidung Jörg 12/2026.
+1 FAMC @F01526@
 0 @I05553@ INDI
 1 NAME Hermann /Spörkel/
 1 SEX M
@@ -57788,7 +57942,7 @@
 1 CHR
 2 DATE 28 SEP 1829
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA12@
+2 SOUR @SA13@
 3 PAGE KB015-02-T, Bild 56, Nr. 93: 1829, geb. 27 September Nachmittags 3 Uhr, get. 28 September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/?pg=56 (ID BRI_KB015-02-T-056-93)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Isenberg-450
@@ -58532,23 +58686,6 @@
 1 NOTE Identifizierung: Das am 17.9.1862 auf die Geburt gestorbene Mädchen des Ackerers Bernard Abenhard und der Anna Maria Ortwerth (HOR_KB006_3-043-04) gehört zur Familie der am 17.9.1861 geschlossenen Ehe
 2 CONC  Bernard Abenhard × Anna Maria Elisabeth Orthwerth (HOR_KB006_2-016-01). Entscheidung Jörg 12/2026.
 1 FAMC @F01542@
-0 @I05599@ INDI
-1 NAME Gertrud /Falweiher/
-1 SEX F
-1 DEAT
-2 DATE 27 SEP 1862
-2 CAUS Schwindsucht
-2 AGE 60 J.
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 43, S. 41: 1862 Nr. 13; den sieben (acht gestr.) und zwanzigsten 27 September 1 Uhr Nachts; begr. 30 September
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=43 (ID HOR_KB006_3-043-05)
-1 BURI
-2 DATE 30 SEP 1862
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 43, S. 41: 1862 Nr. 13; den sieben (acht gestr.) und zwanzigsten 27 September 1 Uhr Nachts; begr. 30 September
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=43 (ID HOR_KB006_3-043-05)
-1 NOTE Sterbeeintrag: Ehefrau; Horneburg
 0 @I05600@ INDI
 1 NAME Wilhelm /Scholle/
 1 SEX M
@@ -60084,23 +60221,6 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Schlüter-450
 1 FAMC @F01563@
 1 FAMS @F01682@
-0 @I05697@ INDI
-1 NAME Joseph /Buse/
-1 SEX M
-1 DEAT
-2 DATE 28 MAY 1867
-2 CAUS Altersschwäche
-2 AGE 81 J.
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 6, S. 4: 1867 Nr.6: Tod 28. Mai morgens 7 Uhr; Begr. 31. Mai
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=6 (ID HOR_KB008_2-006-03)
-1 BURI
-2 DATE 31 MAY 1867
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S8@
-3 PAGE KB008_2, Bild 6, S. 4: 1867 Nr.6: Tod 28. Mai morgens 7 Uhr; Begr. 31. Mai
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=6 (ID HOR_KB008_2-006-03)
-1 NOTE Sterbeeintrag: Witwer, Wollspinner?
 0 @I05698@ INDI
 1 NAME Josephine /Fimpeler/
 1 SEX F
@@ -60469,8 +60589,12 @@
 1 NOTE Identifizierung: Friderich Wilhelm Buse ⚭ Catharina Rottmann heirateten am 1.1849 in Horneburg (HOR_KB006_2-009-07). Die Kinder des Paares wurden in Horneburg getauft: Antonia Elisabeth 10.12.1861 (HO
 2 CONC R_KB006_1-047-04), Friedrich Wilhelm 15.2.1864 (HOR_KB007-005-01), Anna Maria 14.2.1866 (HOR_KB007-009-02), Johann Heinrich 26.3.1868 (HOR_KB007-013-06). In den Taufen heißt die Mutter Anna, Anna Cath
 2 CONC arina oder Anna Maria Rottmann, der Vater ist Dachdecker. Ein anderes Paar Buse und Rottmann gibt es in Horneburg nicht. (von Jörg bestätigt 12/2026)
+1 NOTE Identifizierung: Johann Heinrich Buse, Schuhmacher, geboren am 24.3.1868 und getauft am 26.3.1868 als Sohn des Dachdeckers Friedrich Buse (HOR_KB007-013-06), heiratete am 14.8.1888 in Horneburg Maria 
+2 CONC Krimpmann, Tochter des Kötters Bernard Krimpmann in Meckinghoven (Lesung Buse am Original bestätigt) (HOR_KB008_1-010-04). Fünf Wochen später, am 23.9.1888, ließ der Schuhmacher Heinrich Buse in Horne
+2 CONC burg seine eheliche Tochter Anna Bernardina taufen, mit Brautvater Bernard Krimpmann als Paten (HOR_KB007-047-08). Im Taufeintrag steht als Vorname der Mutter versehentlich Anna statt Maria (Original 
+2 CONC von Jörg geprüft). Entscheidung Jörg 12/2026.
 1 FAMC @F01474@
-1 FAMS @F01666@
+1 FAMS @F01663@
 0 @I05717@ INDI
 1 NAME Johann Heinrich /Wiesmann/
 1 SEX M
@@ -61740,7 +61864,7 @@
 1 CHR
 2 DATE 30 MAY 1849
 2 PLAC Henrichenburg, Westfalen, Deutschland
-2 SOUR @SA13@
+2 SOUR @SA14@
 3 PAGE KB009, Bild 3, Nr. 18: am dreißigsten (30.) May
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB009/?pg=3 (ID HEN_KB009-003-18)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Wesener-61
@@ -63885,8 +64009,13 @@
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Elfert-22
 1 FAMC @F01612@
 0 @I05918@ INDI
-1 NAME Wilhelm /Bese/
+1 NAME Wilhelm /Buse/
 1 SEX M
+1 NOTE Identifizierung: Wilhelm Buse, Dachdecker (22 J. 11 M. 20 T., geboren um Mai 1855), Sohn des Dachdeckers Friedrich Buse in Horneburg, heiratete am 14.5.1878 in Horneburg Maria Francisca Breukmann (Les
+2 CONC ung Buse am Original bestätigt) (HOR_KB008_1-005-01). Bereits am 25.10.1877 hatte der Schieferdecker Wilhelm Buse als Sohn den Tod seines Vaters Friedrich Wilhelm Buse angezeigt (STA_S_1877-090). Die 
+2 CONC Ahsener Taufe seines Sohnes Johann Wilhelm Christoph am 8.2.1880 nennt die Eltern Dachdecker Wilhelm Buse (Horneburg) und Maria Breuckmann sowie als Patin Anna Roßmann [Rottmann] Wittwe Buse (AHS_KB01
+2 CONC 5-060-04). Elternfamilie belegt durch (HOR_KB006_2-009-07). Entscheidung Jörg 12/2026.
+1 FAMC @F01474@
 1 FAMS @F01615@
 0 @I05919@ INDI
 1 NAME Maria Francisca /Breukmann/
@@ -66528,6 +66657,17 @@
 0 @I06080@ INDI
 1 NAME Antonetta Agnes /Lucas/
 1 SEX F
+1 CHR
+2 DATE 19 DEC 1860
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA5@
+3 PAGE KB024, Bild 70, Nr. 100: 19ten [Dezember 1860]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB024/?pg=70 (ID DAT_KB024-070-03)
+1 NOTE Identifizierung: Antonetta Agnes Lucas, geboren am 14.12.1860 und getauft am 19.12.1860 in Datteln, Tochter des Gastwirts Hermann Lucas und der Antonetta Oberhag in Meckinghoven (DAT_KB024-070-03), he
+2 CONC iratete am 21.10.1885 standesamtlich in Waltrop den Horneburger Lehrer Johann Bernard Heinrich Gellenbeck (STA_H_1885-030). Die Heiratsurkunde nennt dieselben Eltern (Gastwirth Hermann Lucas und Anton
+2 CONC etta geb. Overhag in Meckinghoven) und als Geburtsdatum abweichend den 17.12.1860 (3 Tage Differenz). Über ihren Vater Joseph Hermann Lucas (⚭ 1856 (DAT_KB020-125-15)) ist sie eine Enkelin von Hermann
+2 CONC  Lucas und Elisabeth Flögel und Cousine von Wilhelm Lucas (⚭ 1886 Auguste Großhonacker (DAT_KB025-108-09)).
+1 FAMC @FA0032@
 1 FAMS @F01652@
 0 @I06081@ INDI
 1 NAME Arnold /Spörkel/
@@ -67771,7 +67911,7 @@
 0 @I06160@ INDI
 1 NAME Maria /Krimpmann/
 1 SEX F
-1 FAMS @F01666@
+1 FAMS @F01663@
 0 @I06161@ INDI
 1 NAME Anna Bernardina /Buse/
 1 SEX F
@@ -67782,15 +67922,11 @@
 2 SOUR @S57@
 3 PAGE KB007, Bild 47, S. 45: 23 September [1888]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=47 (ID HOR_KB007-047-08)
+1 NOTE Identifizierung: Johann Heinrich Buse, Schuhmacher, geboren am 24.3.1868 und getauft am 26.3.1868 als Sohn des Dachdeckers Friedrich Buse (HOR_KB007-013-06), heiratete am 14.8.1888 in Horneburg Maria 
+2 CONC Krimpmann, Tochter des Kötters Bernard Krimpmann in Meckinghoven (Lesung Buse am Original bestätigt) (HOR_KB008_1-010-04). Fünf Wochen später, am 23.9.1888, ließ der Schuhmacher Heinrich Buse in Horne
+2 CONC burg seine eheliche Tochter Anna Bernardina taufen, mit Brautvater Bernard Krimpmann als Paten (HOR_KB007-047-08). Im Taufeintrag steht als Vorname der Mutter versehentlich Anna statt Maria (Original 
+2 CONC von Jörg geprüft). Entscheidung Jörg 12/2026.
 1 FAMC @F01663@
-0 @I06162@ INDI
-1 NAME Heinrich /Buse/
-1 SEX M
-1 FAMS @F01663@
-0 @I06163@ INDI
-1 NAME Anna /Krimpmann/
-1 SEX F
-1 FAMS @F01663@
 0 @I06164@ INDI
 1 NAME Maria Anna /Benke/
 1 SEX F
@@ -68633,7 +68769,7 @@
 1 CHR
 2 DATE 6 AUG 1864
 2 PLAC Haltern, Westfalen, Deutschland
-2 SOUR @SA14@
+2 SOUR @SA15@
 3 PAGE KB008, Bild 173, Nr. 73: 6 August
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/haltern-st-sixtus/KB008/?pg=173 (ID HAL_KB008-173-73)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Behlert-13
@@ -69960,7 +70096,7 @@
 1 CHR
 2 DATE 6 FEB 1872
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA15@
+2 SOUR @SA16@
 3 PAGE 2-03, Bild 19, Nr. 121: 1872, geb. fünfter Februar 5 1/2 Uhr Morgens, get. 6. Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=19 (ID HUE_2-03-019-121)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-1987
@@ -76730,7 +76866,7 @@
 1 CHR
 2 DATE 12 JAN 1879
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA15@
+2 SOUR @SA16@
 3 PAGE 2-03, Bild 62, Nr. 434: 1879, geb. zehnter Januar 3 Uhr Morgens, get. 12. Januar
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/?pg=62 (ID HUE_2-03-062-434)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Neumann-2266
@@ -81318,7 +81454,7 @@
 1 CHR
 2 DATE 21 MAY 1885
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA16@
+2 SOUR @SA17@
 3 PAGE KB010-01-T, Bild 124, Nr. 211: 1885, geb. 19. Mai 8 Uhr morgens, get. 21. Mai
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=124 (ID EIK_KB010-01-T-124-211)
 1 NOTE Identifizierung: Friederike, geboren am 19.5.1885 in Eickel, Tochter von Ernst Rothe und Friederica Waterkotte, getauft am 21.5.1885 in Eickel St. Marien, Randvermerk „getraut 19/5 1908 in Horneburg“ 
@@ -82225,7 +82361,7 @@
 1 CHR
 2 DATE 2 AUG 1882
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA17@
+2 SOUR @SA18@
 3 PAGE KB028, Bild 54, Nr. 77: 2. [August 1882]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/?pg=54 (ID DAT_KB028-054-07)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Michels-1212
@@ -83909,7 +84045,7 @@
 1 CHR
 2 DATE 23 SEP 1888
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA16@
+2 SOUR @SA17@
 3 PAGE KB010-01-T, Bild 319, Nr. 483: 1888, geb. 17. September 9 Uhr abends, get. 23. September
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=319 (ID EIK_KB010-01-T-319-483)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Watterkotte-1
@@ -88379,7 +88515,7 @@
 1 CHR
 2 DATE 29 JUN 1893
 2 PLAC Eickel, Westfalen, Deutschland
-2 SOUR @SA16@
+2 SOUR @SA17@
 3 PAGE KB010-01-T, Bild 591, Nr. 236: 1893, geb. dreiundzwanzigsten (23) Juni zwölf (12) Uhr vorm., get. 29. Juni
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/?pg=591 (ID EIK_KB010-01-T-591-236)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Watterkotte-15
@@ -91641,25 +91777,6 @@
 1 NAME Elisabeth /Hamphoff/
 1 SEX F
 1 FAMS @F02094@
-0 @I08088@ INDI
-1 NAME Friedrich Wilhelm /Vokmann/
-1 SEX M
-1 DEAT
-2 DATE 31 OCT 1859
-2 CAUS Abzehrungs Krankheit
-2 AGE 11 M.
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 36, S. 34: 1859 Nr. 13; den 31t ein und dreißigsten October Nachts 12 Uhr; begr. 4 November
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=36 (ID HOR_KB006_3-036-06)
-1 BURI
-2 DATE 4 NOV 1859
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 SOUR @S6@
-3 PAGE KB006_3, Bild 36, S. 34: 1859 Nr. 13; den 31t ein und dreißigsten October Nachts 12 Uhr; begr. 4 November
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_3/?pg=36 (ID HOR_KB006_3-036-06)
-1 NOTE Sterbeeintrag: Kind; Horneburg
-1 NOTE Identifizierung: Wilhelm Wegmann wurde am 4.11.1858 als Sohn des Leinwebers Franz Wegmann und der Elisabeth Schülken geboren und am 7.11.1858 getauft (HOR_KB006_1-040-17). Der Sterbeeintrag vom 31.10.
-2 CONC 1859 nennt dagegen Friedrich Wilhelm Vokmann?, 11 Monate, Sohn des Tagelöhners Joseph Vokmann? (HOR_KB006_3-036-06) – nicht dieselbe Person.
 0 @F00001@ FAM
 1 HUSB @I00002@
 1 WIFE @I00003@
@@ -91909,7 +92026,7 @@
 1 HUSB @I00113@
 1 CHIL @I00112@
 0 @F00050@ FAM
-1 HUSB @I00115@
+1 HUSB @I00058@
 1 CHIL @I00114@
 0 @F00051@ FAM
 1 HUSB @I00117@
@@ -93112,6 +93229,7 @@
 2 SOUR @S77@
 3 PAGE KB001_2, Bild 10, S. 126: Anno 1673 den 8 Xbris copulirt
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_2/?pg=10 (ID HOR_KB001_2-010-01)
+1 CHIL @I00758@
 0 @F00306@ FAM
 1 HUSB @I00737@
 1 CHIL @I00736@
@@ -93137,9 +93255,6 @@
 0 @F00313@ FAM
 1 HUSB @I00756@
 1 CHIL @I00755@
-0 @F00314@ FAM
-1 HUSB @I00759@
-1 CHIL @I00758@
 0 @F00315@ FAM
 1 HUSB @I00767@
 1 CHIL @I00766@
@@ -93739,7 +93854,7 @@
 1 HUSB @I01041@
 1 CHIL @I01040@
 0 @F00429@ FAM
-1 HUSB @I01043@
+1 HUSB @I00114@
 1 CHIL @I01042@
 0 @F00430@ FAM
 1 HUSB @I01045@
@@ -94218,7 +94333,7 @@
 1 HUSB @I01297@
 1 CHIL @I01296@
 0 @F00535@ FAM
-1 HUSB @I01299@
+1 HUSB @I01271@
 1 CHIL @I01298@
 0 @F00536@ FAM
 1 HUSB @I01301@
@@ -96508,11 +96623,11 @@
 3 PAGE KB002_2, Bild 12, S. 118: 13tia 9bris [1745]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB002_2/?pg=12 (ID HOR_KB002_2-012-06)
 1 CHIL @I02517@
-1 CHIL @I02518@
 1 CHIL @I02588@
 1 CHIL @I02678@
 1 CHIL @I02700@
 1 CHIL @I02764@
+1 CHIL @I03011@
 1 CHIL @I03193@
 0 @F00865@ FAM
 1 HUSB @I02462@
@@ -97746,10 +97861,10 @@
 1 CHIL @I03028@
 1 CHIL @I03064@
 1 CHIL @I03127@
-1 CHIL @I03185@
 1 CHIL @I03233@
 1 CHIL @I03342@
 1 CHIL @I03414@
+1 CHIL @I04130@
 0 @F00991@ FAM
 1 HUSB @I03002@
 1 WIFE @I02428@
@@ -98547,7 +98662,7 @@
 1 CHIL @I03468@
 0 @F01086@ FAM
 1 WIFE @I03473@
-1 CHIL @I03472@
+1 CHIL @I04386@
 0 @F01087@ FAM
 1 HUSB @I03476@
 1 WIFE @I03477@
@@ -99263,7 +99378,7 @@
 2 DATE 20 JAN 1798
 2 PLAC Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Bertram Genius, Franciscus Bosenius?
-2 SOUR @SA18@
+2 SOUR @SA19@
 3 PAGE KB008, Bild 37, Nr. 1: 20ma Januarii
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/recklinghausen-st-peter/KB008/?pg=37 (ID REC_KB008-037-01)
 0 @F01172@ FAM
@@ -99618,7 +99733,7 @@
 2 DATE 6 MAY 1804
 2 PLAC Selm, Westfalen, Deutschland
 2 NOTE Zeugen: Adolph Evers, Christoph. Wesener
-2 SOUR @SA19@
+2 SOUR @SA20@
 3 PAGE KB008, Bild 6, Nr. 5: im Monat May 1804, den Eben Sechsten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/selm-st-ludger/KB008/?pg=6 (ID SEL_KB008-006-05)
 1 CHIL @I04013@
@@ -100227,7 +100342,7 @@
 1 CHIL @I04692@
 1 CHIL @I04798@
 0 @F01273@ FAM
-1 HUSB @I03185@
+1 HUSB @I04130@
 1 WIFE @I04330@
 1 MARR
 2 DATE 26 NOV 1816
@@ -100398,13 +100513,13 @@
 3 PAGE KB004, Bild 20, S. 26-27: am 8ten 7ber [1818] (Nr. 4))
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB004/?pg=20 (ID HOR_KB004-020-06)
 1 CHIL @I04395@
-1 CHIL @I04445@
 1 CHIL @I04509@
 1 CHIL @I04576@
 1 CHIL @I04632@
 1 CHIL @I04717@
 1 CHIL @I04829@
 1 CHIL @I04852@
+1 CHIL @I05234@
 0 @F01290@ FAM
 1 HUSB @I04371@
 1 WIFE @I03326@
@@ -101893,8 +102008,8 @@
 3 PAGE KB006_2, Bild 7, S. 5: den Vierten Mai, d. 4ten Mai [1843]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_2/?pg=7 (ID HOR_KB006_2-007-07)
 0 @F01446@ FAM
-1 HUSB @I05088@
-1 WIFE @I05089@
+1 HUSB @I04386@
+1 WIFE @I04802@
 1 MARR
 2 DATE 17 JUN 1843
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
@@ -101938,7 +102053,9 @@
 0 @F01455@ FAM
 1 HUSB @I05160@
 1 WIFE @I05161@
+1 CHIL @A00049@
 1 CHIL @I05159@
+1 CHIL @I05385@
 0 @F01456@ FAM
 1 HUSB @I04373@
 1 WIFE @I05167@
@@ -101946,7 +102063,7 @@
 2 DATE 28 JAN 1844
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Hanau?, Henrich Brauckmann
-2 SOUR @SA20@
+2 SOUR @SA21@
 3 PAGE KB020, Bild 74, Nr. 2: 1844 Januar acht und zwanzigsten 28ten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=74 (ID DAT_KB020-074-02)
 1 CHIL @I05166@
@@ -102182,6 +102299,7 @@
 1 CHIL @I05667@
 1 CHIL @I05716@
 1 CHIL @I05848@
+1 CHIL @I05918@
 0 @F01475@ FAM
 1 HUSB @I05257@
 1 WIFE @I05021@
@@ -102611,6 +102729,12 @@
 2 SOUR @S80@
 3 PAGE KB006_2, Bild 12, S. 10: den achten, 8ten Mai [1855]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB006_2/?pg=12 (ID HOR_KB006_2-012-07)
+1 MARR
+2 DATE 1 MAY 1855
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA21@
+3 PAGE KB020, Bild 122, Nr. b: 1855, zur ehelichen Einsegnung dorthin entlassen den 1. Mai
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=122 (ID DAT_KB020-122-09)
 1 CHIL @I05420@
 1 CHIL @I05609@
 1 CHIL @I06283@
@@ -102752,6 +102876,8 @@
 1 HUSB @I05495@
 1 WIFE @I05496@
 1 CHIL @I05494@
+1 CHIL @I05534@
+1 CHIL @I05552@
 0 @F01527@ FAM
 1 HUSB @I05575@
 1 WIFE @I05499@
@@ -103792,7 +103918,7 @@
 2 DATE 14 MAY 1878
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Adolph Neveling, Adolph Sindern
-2 NOTE Nr. 1; Name "Bese" (evtl. Buse/Berse); vgl. 010 Johann Heinrich Bese, Vater Friedrich Bese Dachdecker; nicht identisch mit Fam. Beste (Bild 007)
+2 NOTE Nr. 1; Lesung Buse (statt Bese?) am Original bestätigt (Jörg 12/2026); nicht identisch mit Fam. Beste (Bild 007)
 2 SOUR @S84@
 3 PAGE KB008_1, Bild 5, S. 2: vierzehnten (14) Mai [1878]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_1/?pg=5 (ID HOR_KB008_1-005-01)
@@ -104465,8 +104591,16 @@
 1 WIFE @I06149@
 1 CHIL @I06148@
 0 @F01663@ FAM
-1 HUSB @I06162@
-1 WIFE @I06163@
+1 HUSB @I05716@
+1 WIFE @I06160@
+1 MARR
+2 DATE 14 AUG 1888
+2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
+2 NOTE Zeugen: Adolph Neveling, Johannes Möller
+2 NOTE Jahr 1888 Nr. 3; Lesung Buse (statt Bese?) am Original bestätigt (Jörg 12/2026)
+2 SOUR @S84@
+3 PAGE KB008_1, Bild 10, S. 7: den (14) vierzehnten August [1888]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_1/?pg=10 (ID HOR_KB008_1-010-04)
 1 CHIL @I06161@
 0 @F01664@ FAM
 1 HUSB @I05413@
@@ -104517,17 +104651,6 @@
 1 CHIL @I06532@
 1 CHIL @I06617@
 1 CHIL @I06962@
-0 @F01666@ FAM
-1 HUSB @I05716@
-1 WIFE @I06160@
-1 MARR
-2 DATE 14 AUG 1888
-2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
-2 NOTE Zeugen: Adolph Neveling, Johannes Möller
-2 NOTE Jahr 1888 Nr. 3; Name evtl. Buse/Base
-2 SOUR @S84@
-3 PAGE KB008_1, Bild 10, S. 7: den (14) vierzehnten August [1888]
-3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_1/?pg=10 (ID HOR_KB008_1-010-04)
 0 @F01667@ FAM
 1 HUSB @I06151@
 1 WIFE @I06152@
@@ -104853,7 +104976,7 @@
 1 MARR
 2 DATE 1 MAR 1886
 2 PLAC Datteln, Westfalen, Deutschland
-2 SOUR @SA21@
+2 SOUR @SA22@
 3 PAGE KB025, Bild 108, Nr. 9: Aufgebot 1886, aufgeboten und nach Dortmund entlassen den 1. März
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=108 (ID DAT_KB025-108-09)
 1 CHIL @I06282@
@@ -105277,7 +105400,7 @@
 2 DATE 16 NOV 1895
 2 PLAC Ahsen, Westfalen, Deutschland
 2 NOTE Zeugen: Wilh. Bomholt, Bern. Bomholt
-2 SOUR @SA22@
+2 SOUR @SA23@
 3 PAGE KB019, Bild 15, Nr. 3: 1895, November d. 16. sechszehnten
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/?pg=15 (ID AHS_KB019-015-03)
 1 CHIL @I06468@
@@ -107474,7 +107597,7 @@
 2 DATE 27 APR 1909
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Hugo Hoppmann, Theodor Michels
-2 SOUR @SA23@
+2 SOUR @SA24@
 3 PAGE KB031, Bild 86, Nr. 10: siebenundzwanzigsten (27.) April [1909]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/?pg=86 (ID DAT_KB031-086-10)
 0 @F01959@ FAM
@@ -108921,7 +109044,7 @@
 1 MARR
 2 DATE 26 APR 1828
 2 PLAC Brilon, Westfalen, Deutschland
-2 SOUR @SA24@
+2 SOUR @SA25@
 3 PAGE KB016-01-H, Bild 11, Nr. b: unter dem 26ten April [1828] an Hr. Pastorn zu Thülen Dimittirt
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/?pg=11 (ID BRI_KB016-01-H-011-04)
 1 _AUSW J
@@ -108948,7 +109071,7 @@
 1 MARR
 2 DATE 1 AUG 1867
 2 PLAC Hünfeld, Westfalen, Deutschland
-2 SOUR @SA25@
+2 SOUR @SA26@
 3 PAGE 3-02, Bild 109, Nr. 439: am ersten August [1867]
 3 NOTE https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/?pg=109 (ID HUE_3-02-109-439)
 1 _AUSW J
@@ -108968,7 +109091,7 @@
 2 DATE 6 FEB 1869
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Johann Schweden, Gertrud Schwartzhoff
-2 SOUR @SA26@
+2 SOUR @SA27@
 3 PAGE KB006-01-H, Bild 42, Nr. 4: 1869 (neun und sechzig), den sechsten (6) Februar
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=42 (ID EIK_KB006-01-H-042-04)
 1 _AUSW J
@@ -108987,7 +109110,7 @@
 2 DATE 4 NOV 1871
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Ferdinand Lamm?, Bertha Waterkotte
-2 SOUR @SA26@
+2 SOUR @SA27@
 3 PAGE KB006-01-H, Bild 58, Nr. 28: den vierten (4) November 1871
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=58 (ID EIK_KB006-01-H-058-28)
 1 _AUSW J
@@ -109007,7 +109130,7 @@
 2 DATE 9 JUL 1872
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Schmidt, Hermann Sträterhoff
-2 SOUR @SA21@
+2 SOUR @SA22@
 3 PAGE KB025, Bild 47, Nr. 15: neunten – 9. – Juli [1872]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=47 (ID DAT_KB025-047-15)
 1 _AUSW J
@@ -109025,7 +109148,7 @@
 2 DATE 4 SEP 1877
 2 PLAC Datteln, Westfalen, Deutschland
 2 NOTE Zeugen: Heinrich Michels, Caspar Schröder
-2 SOUR @SA21@
+2 SOUR @SA22@
 3 PAGE KB025, Bild 74, Nr. 13: vierten – 4. – September [1877]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/?pg=74 (ID DAT_KB025-074-13)
 1 _AUSW J
@@ -109048,7 +109171,7 @@
 2 DATE 23 FEB 1884
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Heinr. Waterkotte, Wilhelm ?
-2 SOUR @SA26@
+2 SOUR @SA27@
 3 PAGE KB006-01-H, Bild 207, Nr. 13: den drei und zwanzigsten (23) Februar 1884
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/?pg=207 (ID EIK_KB006-01-H-207-13)
 1 _AUSW J
@@ -109082,7 +109205,7 @@
 2 DATE 24 SEP 1896
 2 PLAC Eickel, Westfalen, Deutschland
 2 NOTE Zeugen: Joseph Kohlenberg, Franz Schweden
-2 SOUR @SA27@
+2 SOUR @SA28@
 3 PAGE KB019-01-H, Bild 105, Nr. 65: vierundzwanzigste (24) September 1896
 3 NOTE https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/?pg=105 (ID EIK_KB019-01-H-105-65)
 1 _AUSW J
@@ -109110,7 +109233,7 @@
 1 MARR
 2 DATE 5 FEB 1923
 2 PLAC Horneburg, Westfalen, Deutschland
-2 SOUR @SA28@
+2 SOUR @SA29@
 3 PAGE KB007, Bild 52, Nr. 10: Randvermerk zur Taufe Nr. 10: die 5. Febr. 1923 in Horneburg
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=52 (ID HOR_KB007-052-10-H)
 1 _AUSW J
@@ -109138,7 +109261,7 @@
 1 MARR
 2 DATE 14 NOV 1843
 2 PLAC Henrichenburg, Westfalen, Deutschland
-2 SOUR @SA29@
+2 SOUR @SA30@
 3 PAGE KB007, Bild 16, Nr. 6: vierzehnten (14.) November
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB007/?pg=16 (ID HEN_KB007-016-06)
 1 _AUSW J
@@ -109159,6 +109282,25 @@
 1 _AUSW J
 1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
 1 CHIL @I06284@
+0 @FA0032@ FAM
+1 HUSB @A00049@
+1 WIFE @A00050@
+1 MARR
+2 DATE 24 JUN 1856
+2 PLAC Datteln, Westfalen, Deutschland
+2 NOTE Zeugen: Henrich Koch, Joseph Schmitz
+2 SOUR @SA21@
+3 PAGE KB020, Bild 125, Nr. 15: 1856 Juni vier und zwanzigsten 24.
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=125 (ID DAT_KB020-125-15)
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @I06080@
+0 @FA0033@ FAM
+1 HUSB @A00052@
+1 WIFE @A00051@
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @A00050@
 0 @S1@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB001_1
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/
@@ -109593,63 +109735,66 @@
 1 TITL Kath. Kirchenbuch Henrichenburg, St. Lambertus, KB003
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB003/
 0 @SA10@ SOUR
+1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB019
+1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB019/
+0 @SA11@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB016
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB016/
-0 @SA11@ SOUR
+0 @SA12@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB011-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB011-02-T/
-0 @SA12@ SOUR
+0 @SA13@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB015-02-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB015-02-T/
-0 @SA13@ SOUR
+0 @SA14@ SOUR
 1 TITL Kath. Kirchenbuch Henrichenburg, St. Lambertus, KB009
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB009/
-0 @SA14@ SOUR
+0 @SA15@ SOUR
 1 TITL Kath. Kirchenbuch Haltern, St. Sixtus, KB008
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/haltern-st-sixtus/KB008/
-0 @SA15@ SOUR
+0 @SA16@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 2-03
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/2-03/
-0 @SA16@ SOUR
+0 @SA17@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB010-01-T
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB010-01-T/
-0 @SA17@ SOUR
+0 @SA18@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB028
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB028/
-0 @SA18@ SOUR
+0 @SA19@ SOUR
 1 TITL Kath. Kirchenbuch Recklinghausen, St. Peter, KB008
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/recklinghausen-st-peter/KB008/
-0 @SA19@ SOUR
+0 @SA20@ SOUR
 1 TITL Kath. Kirchenbuch Selm, St. Fabian und Sebastian, KB008
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/selm-st-ludger/KB008/
-0 @SA20@ SOUR
+0 @SA21@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB020
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/
-0 @SA21@ SOUR
+0 @SA22@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB025
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB025/
-0 @SA22@ SOUR
+0 @SA23@ SOUR
 1 TITL Kath. Kirchenbuch Ahsen, St. Marien, KB019
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/ahsen-st-marien/KB019/
-0 @SA23@ SOUR
+0 @SA24@ SOUR
 1 TITL Kath. Kirchenbuch Datteln, St. Amandus, KB031
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB031/
-0 @SA24@ SOUR
+0 @SA25@ SOUR
 1 TITL Kath. Kirchenbuch Brilon, St. Petrus und Andreas, KB016-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_61104/KB016-01-H/
-0 @SA25@ SOUR
+0 @SA26@ SOUR
 1 TITL Kath. Kirchenbuch Hünfeld, St. Jakobus, 3-02
 1 PUBL https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JEO/3-02/
-0 @SA26@ SOUR
+0 @SA27@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB006-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB006-01-H/
-0 @SA27@ SOUR
+0 @SA28@ SOUR
 1 TITL Kath. Kirchenbuch Eickel, St. Marien, KB019-01-H
 1 PUBL https://data.matricula-online.eu/de/deutschland/paderborn/DE_EBAP_54508/KB019-01-H/
-0 @SA28@ SOUR
+0 @SA29@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB007
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/
-0 @SA29@ SOUR
+0 @SA30@ SOUR
 1 TITL Kath. Kirchenbuch Henrichenburg, St. Lambertus, KB007
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/henrichenburg-st-lambertus/KB007/
 0 TRLR

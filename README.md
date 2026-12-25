@@ -5,7 +5,7 @@ Rekonstruktion der katholischen Familien aus Kirchenbüchern und Standesamtsregi
 - **Horneburg** (St. Maria Magdalena): Taufen, Heiraten, Sterbefälle aus den Kirchenbüchern (Matricula) und den Zweitschriften des Standesamts Waltrop (LAV NRW OWL, P 9/13); verknüpft zu Personen und Familien, Ausgabe als CSV und GEDCOM (`horneburg/horneburg_ofb.ged`).
 - **Datteln** (St. Amandus): Transkription der Taufbücher in Arbeit (`datteln/taufen_datteln.csv`).
 - **Waltrop** (St. Peter): angelegt (Bücherliste, Bildlisten, Anleitungsentwurf), Erfassung noch nicht begonnen.
-- **Oer** (St. Peter und Paul): Taufen bis 1781, 1809–1811 und 1815–1856, Heiraten bis 1781 und 1809–1811, Sterbefälle bis Januar 1854 erfasst (`oer/`).
+- **Oer** (St. Peter und Paul): Taufen und Heiraten bis 1781, 1809–1811 und 1815–1874, Sterbefälle bis 1874 erfasst, jeweils mit Lücken (`oer/`).
 
 Arbeitsweise, Regeln und aktueller Stand: siehe [AGENTS.md](AGENTS.md).
 Ausführliche Projektbeschreibung Horneburg: [horneburg/LIESMICH.md](horneburg/LIESMICH.md).
@@ -18,6 +18,7 @@ Ausgenommen sind Inhalte Dritter:
 - **Zeitungsauszüge** in `horneburg/zeitung/` (Feld `kontext_ocr` in `zeitungsfunde.jsonl`, Spalte `Belegzitat_OCR`): OCR-Text aus dem Deutschen Zeitungsportal; Rechte je Ausgabe laut Rechteangabe des Datenpartners. Die Nachweise selbst (Titel, Datum, Seite, Bereitsteller) sind Metadaten der DDB und stehen dort unter CC0.
 - **WikiTree:** Im Repository stehen nur WikiTree-IDs und Links. Die Profilangaben werden nicht eingecheckt (`horneburg/wikitree_treffer_wt.csv` bleibt lokal), weil die WikiTree-Bedingungen (§ 6) Kopien nur für die eigene Forschung erlauben.
 - **d3** (`website/seite/lib/`): ISC-Lizenz, siehe `d3-LICENSE.txt`.
+- **Horneburger Weihnachtsbote** (`website/seite/weihnachtsbote-2026/`): Für die abgeschriebenen Zeitungstexte gilt dasselbe wie für die Zeitungsauszüge. Die eingebetteten Schriften Playfair Display, Old Standard TT und Source Sans 3 stehen unter der SIL Open Font License 1.1.
 
 ## Quellen
 
