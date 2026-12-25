@@ -1,0 +1,37 @@
+DAT_KB016-132-01|132||1 9br|1819-11-01|An Mar|w|Wilh.|Oberhack|in Klostern|Gert|Löckman|Theod. Schlüter|An Mar Schoman|||Randname „Oberhack“; ehelich (Leg.)|0.00 0.015 0.52 0.068
+DAT_KB016-132-02|132||4 9br|1819-11-04|Frider|m|Wilh.|Weersman|in Marchfeld|Elsb.|Schmierman|Frid Weersman|Sibl. Schmierman|||Randname „Weersman“; ehelich (Leg.)|0.00 0.065 0.52 0.118
+DAT_KB016-132-03|132||6 9br|1819-11-06|Josepha|w|Wilh.|Brinckman|in Dattelen|Angla|Heidman|Henr. Breucker|Mar Sibl. Hünewinkel dta Witte|||Randname „Brinckman“; ehelich (Leg.)|0.00 0.115 0.52 0.168
+DAT_KB016-132-04|132||7 9br|1819-11-07|Mar. Angla|w|Ernst|Friding|in Natrop|An Mar|Brune|Henr. Hüser|Angla Brune|||Randname „Friding“; ehelich (Leg.)|0.00 0.165 0.52 0.218
+DAT_KB016-132-05|132||eod 7 9br|1819-11-07|Angla Berndna|w|Henr|Funcke|in Dattelen|Theres|Brinckman|Theod Quinkenstein|Angla Brinckman|||Randname „Funcke“; ehelich (Leg.)|0.00 0.215 0.52 0.268
+DAT_KB016-132-06|132||9 9br|1819-11-09|An Mar|w|Wilh|Lipperheide|in Hagem|Els|Schlüter|Henr Lipperheide|An Mar Döddelman dta Kinderman|||Randname „Lipperheide“; ehelich (Leg.)|0.00 0.265 0.52 0.318
+DAT_KB016-132-07|132||13 9br|1819-11-13|Henr. Wilh|m|Wilh.|Kivitt|in Pelkum|Mar Cath|Becker|Henr. Abbenhard|Elsb. Frerich|||Randname „Kivitt“; ehelich (Leg.)|0.00 0.315 0.52 0.375
+DAT_KB016-132-08|132||21 9br|1819-11-21|Joes Henr.|m|Jos.|Otte|in Dattelen|Wilhna|Brune|Henr. Ohm|Mar Cath. Brune dta Hünewinkel|||Randname „Otte“; ehelich (Leg.)|0.00 0.372 0.52 0.425
+DAT_KB016-132-09|132||24 9br|1819-11-24|An Mar.|w|Wilh.|Ellerman|in Dattelen|An Mar|Hülsdau|Franc Hülsdau|An Mar. Ellerman|||Randname „Ellerman“; ehelich (Leg.)|0.00 0.422 0.52 0.475
+DAT_KB016-132-10|132||29 9br|1819-11-29|An Mar|w|Casp|Kersen|in Pelkum|An Cath|Leikeband|Herm Grundman dto Leikeband|An Mar Hubbert dta Kersen|||Randname „Kersen“; ehelich (Leg.)|0.00 0.472 0.52 0.525
+DAT_KB016-132-11|132||1 Xbr|1819-12-01|Joes Wilh|m|Theod|Bockum|in Hagem|Elsb.|Meher|Joe Wilh. Meher|Elsb. Bockum|||Randname „Bockum“; ehelich (Leg.)|0.00 0.522 0.52 0.572
+DAT_KB016-132-12|132||5 Xbr|1819-12-05|Henr. Wilh.|m|Henr.|Koch|in Wentrop|An Mar.|Coolman|Nicol Stradman|Gert Uphoff dta Dorfschult|||Randname „Koch“; „Wilh“ über der Zeile; ehelich (Leg.)|0.00 0.57 0.52 0.622
+DAT_KB016-132-13|132||eod 5 Xbr|1819-12-05|Wilh.|m|Gerd|Fimpler|bei Dattelen|Gert.|Rehr|Wilh. Fimpler|Mar. Cath. Schlüter dta Rehr|||Randname „Fimpler“; ehelich (Leg.)|0.00 0.62 0.52 0.672
+DAT_KB016-132-14|132||6 Xbr|1819-12-06|Carolina|w|Henr|Albert|in Dattelen|An Mar.|Prein|D. Franc Gans?|Carolina Middeldorff||Pate1|Randname „Albert accathol.“; ehelich, akatholisch (accathol.)|0.00 0.67 0.52 0.725
+DAT_KB016-132-15|132||10 Xbr|1819-12-10|Henr. Wilh|m|Henr Wilh|Wehlman|in Klostern|Elsb.|Wilms|Henr. Wilms|Xtna Schmöl dta Wilms|||Randname „Wehlman“; ehelich (Leg.)|0.00 0.722 0.52 0.778
+DAT_KB016-132-16|132||14 Xbr|1819-12-14|Gert.|w|Theod|Linneman|in Hagem|Els.|Bockum|Joe Pet. Bockum|Gert Linneman|||Randname „Linneman“; ehelich (Leg.)|0.00 0.775 0.52 0.828
+DAT_KB016-132-17|132||15 Xbr|1819-12-15|Joes Henr|m|Jois Henr.|Bömer|in Bockum|An Mar.|Immekamp|Joe Henr Benterbusch|An Cath Immekamp|||Randname „Bömer“; ehelich (Leg.)|0.00 0.825 0.52 0.88
+DAT_KB016-132-18|132||20 Xbr|1819-12-20|Joes Henr.|m|Theod Henr|Fischer|in Dattelen|Elsb.|Siger|Henr. Fischer|Cath. Köper dta Siger|||Randname „Fischer“; ehelich (Leg.)|0.00 0.878 0.52 0.932
+DAT_KB016-132-19|132||eod 20 Xbr|1819-12-20|Ferdn.|m|Henr.|Schneider|in Meckinghoven|Angla|Westhof|Ferdn. Lucas|Gert. Schneider|||Randname „Schneider“; ehelich (Leg.)|0.00 0.93 0.52 0.985
+DAT_KB016-132-20|132|128|27 Xbr|1819-12-27|Mar. Elsb.|w|Henr.|Dalhaus|in Rapen|An Mar.|Berens|Henr. Ensberg|Elsb. Berkenkamp|||Randname „Dalhaus“; Kopf „1819 et 1820.“; darunter „Sa 109 – Kürfgen Pastor“; ehelich (Leg.)|0.48 0.02 1.00 0.085
+DAT_KB016-132-21|132|128|5 Janr|1820-01-05|Elisb.|w|Henr.|Rüping|in Meckinghoven|An Cath|Stichman|Wilh. Möller|Elsb. Stichman|||Randname „Rüping“; Jahreswechsel 1820; ehelich (Leg.)|0.48 0.305 1.00 0.362
+DAT_KB016-132-22|132|128|9 Janr|1820-01-09|Bernd Theod|m|Jois Bernd|Schoper|dti Brauckhoff in Hagem|Elisb.|Goos|Theod Hölscher|Gert. Goos|||Randname „Schoper dtus Brauckhoff“, darüber „Speckbrauck“; ehelich (Leg.)|0.48 0.36 1.00 0.412
+DAT_KB016-132-23|132|128|10 Janr|1820-01-10|Georg Henr.|m||||Mar Cath|Stimberg|Godfrid Lettman|Angla Huxel dta Stimberg|||unehelich (illeg.); Mutter in Bokum|0.48 0.41 1.00 0.46
+DAT_KB016-132-24|132|128|eod 10 Janr|1820-01-10|Elisb.|w|Henr|Schopergoos|in Bokum|Elsb|Herber|Henr. Herber|Elsb. Wever|||Randname „SchoperGoos“; ehelich (Leg.)|0.48 0.458 1.00 0.502
+DAT_KB016-132-25|132|128|20 Janr|1820-01-20|Theod Henr|m|Henr|Diekman|bei Datteln|An Cath.|Wessel|Theod Henr. Leineweber|Angla Freyhoff dta Peibman|||Randname „Diekman dtus Honerman“; ehelich (Leg.)|0.48 0.50 1.00 0.548
+DAT_KB016-132-26|132|128|21 Janr|1820-01-21|Joes Herm|m|Petri|Peveling|dti Schlüter in Hofstede|Mar Cath.|Evers|Herm. Rensing|Mar. Frca Peveling dta Ohm|||Randname „Peveling dtus Schlüter“; ehelich (Leg.)|0.48 0.545 1.00 0.59
+DAT_KB016-132-27|132|128|22 Janr|1820-01-22|Angla Elsb.|w|Jois|Möcklinghoff|in Datteln|Angla|Bockman|Michel Möcklinghoff|Angla Küper dta Bockman|||Randname „Möcklinghoff“; ehelich (Leg.)|0.48 0.588 1.00 0.632
+DAT_KB016-132-28|132|128|eod 22 Janr|1820-01-22|Mar. Cath.|w|Henr Wilh.|Scharman|in Pelger|Angla|Lammerkamp|Theod Siger dto Edelbusch|Cath. Reddeman dta Lammerkamp|||Randname „Scharman“; ehelich (Leg.)|0.48 0.63 1.00 0.675
+DAT_KB016-132-29|132|128|23 Janr|1820-01-23|Henr.|m|Henr.|Phlips|in Rapen|Gert.|Riethman|Henr. Küper|Angla Riethman dta Möller|||Randname „Phlips“; ehelich (Leg.)|0.48 0.672 1.00 0.715
+DAT_KB016-132-30|132|128|27 Janr|1820-01-27|Joes Theod|m|Jos.|Gravenkamp|in Marchfeld|Angla Els.|Grimm|Henr. Rehr|Angla Köster dta Kottman|||Randname „Gravenkamp“; ehelich (Leg.)|0.48 0.712 1.00 0.758
+DAT_KB016-132-31|132|128|eod 27 Janr|1820-01-27|Henr.|m|Henr|Tillman|dti Möller in Natrop|Elsb.|Prein|Henr. Prein|Elsb. Schulte Rüping dta Wulfinghoff|||Randname „Tillman dtus Möller“; ehelich (Leg.)|0.48 0.755 1.00 0.802
+DAT_KB016-132-32|132|128|30 Janr|1820-01-30|Mar. Cath.|w|Henr|Musshof|in Dattelen|Elsb|Möcklinghoff|Joe Henr Möcklinghoff|Mar. Cath. Wildöer dta Musshof|||Randname „Musshof“; ehelich (Leg.)|0.48 0.80 1.00 0.848
+DAT_KB016-132-33|132|128|3 febr|1820-02-03|Theod Rudolph|m|Henr|Schulte Bokum||Aloys.|Schulte Eversum|Theod Rudolph Schulte Schomberg|Cath Gert Feldman dta Schulte Eversum|||Randname „Schulte Bokum“; ehelich (Leg.)|0.48 0.845 1.00 0.892
+DAT_KB016-132-34|132|128|eod 3 feb|1820-02-03|Franc|m|Theod|Piper|im Rappen|Mar Cath.|Rüping|Franc Aldenbrinck|Mar. Cath. Rüping|||Randname „Piper“; ehelich (Leg.)|0.48 0.89 1.00 0.935
+DAT_KB016-132-35|132|128|6 febr|1820-02-06|Theod|m|Henr|Kordman|in Hagem|An Mar|Niehaus|Theod Niehaus|Els. Leushauer|||Randname „Kordman“; ehelich (Leg.)|0.48 0.932 1.00 0.965
+DAT_KB016-132-36|132|128|13 febr|1820-02-13|Lisetta|w|Henr.|Ohrman|in Dattelen|An Mar|Peveling|Carl Peibman|Xtna Elsb. Peveling|||Randname „Ohrman“; ehelich (Leg.)|0.48 0.962 1.00 0.985
+DAT_KB016-132-37|132|128|14 febr|1820-02-14|Elisb.|w|Wilh.|Bleiming|in Redde|Mar Cath.|Rüping|Casp. Mittel Viefhaus|Elsb. Mengelkamp dta Rüping|||Randname „Bleiming“; ehelich (Leg.)|0.48 0.982 1.00 1.00

@@ -1,0 +1,42 @@
+DAT_KB016-135-01|135|130a|1 Janr|1821-01-01|Henr.|m|Franc|Freyhoff|in Klostern|Mar Sibil.|Geisman|Henr. Breuer|Mar Xtna Freyhof|||Randname „Freyhoff“; Kopf „1821“; ehelich (Leg.)|0.00 0.015 0.52 0.068
+DAT_KB016-135-02|135|130a|6 Janr|1821-01-06|Mar Elsb.|w|Henr|Honacker|in Klostern|An Mar|Münch|Herm Münch dto Phlips|Elisb. Honacker|||Randname „Honacker“; ehelich (Leg.)|0.00 0.065 0.52 0.112
+DAT_KB016-135-03|135|130a|14 Janr|1821-01-14|Mar Cath.|w|Herm|Kifer|in Klostern|Agnetis|Höbeler|Wilh. Hanns|Mar Cath Godeman|||Randname „Kiffer“; ehelich (Leg.)|0.00 0.11 0.52 0.158
+DAT_KB016-135-04|135|130a|21 Janr|1821-01-21|Angla Elsb|w|Wilh.|Nierman|in Dattelen|Angla|Schoman|Henr. Oberhack|An Mar Schoman|||Randname „Nierman“; ehelich (Leg.)|0.00 0.155 0.52 0.202
+DAT_KB016-135-05|135|130a|22 Janr|1821-01-22|Angla|w|Henr|Köster|in Dattelen|Gert.|Storck|Melch. Bleckman|Angla Specht dta Funcke|||Randname „Köster“; ehelich (Leg.)|0.00 0.20 0.52 0.248
+DAT_KB016-135-06|135|130a|23 Janr|1821-01-23|Joes Henr|m|Herm|Goos|in Hackhausen|An Mar|Bens|Joe Henr Fimpler|Mar Cath. Bens|||Randname „Goos“; ehelich (Leg.)|0.00 0.245 0.52 0.292
+DAT_KB016-135-07|135|130a|30 Janr|1821-01-30|Wilh|m|Herm|Witte|in Dattelen|Xtna Elsb|Reiwinkel|Wilh. Witte|Wilhna Steinhof dta Reiwinkel|||Randname „Witte“; ehelich (Leg.)|0.00 0.29 0.52 0.335
+DAT_KB016-135-08|135|130a|31 Janr|1821-01-31|Jacob|m|Theod|Spikerbaum|in Dattelen|Mar Sibil.|Funcke|Jacob Witte|Frca Nathaus|||Randname „Spikerbaum“; ehelich (Leg.)|0.00 0.332 0.52 0.375
+DAT_KB016-135-09|135|130a|31 Janr|1821-01-31|Elisb.|w||||Angla|Beseman|Henr Dalhaus|Angla Hasenkamp|||unehelich (illeg.); Mutter in Hagem|0.00 0.372 0.52 0.415
+DAT_KB016-135-10|135|130a|eod 31 Janr|1821-01-31|Ernst|m|Bernd|Vorwerck|ex Rimbeck Ditionis Warburg|An Elisb.|Rastafie?|Ernst Pohlschröder|An Cath. Prenger||Mutter_NN|Randname „Vorwerck“; Vater „olim Militis Boruss. nunc veteris Musici vagabundi ex Rimbeck Ditionis Warburg“, „conjugum Vagab. Cath.“; ehelich (Leg.)|0.00 0.412 0.52 0.495
+DAT_KB016-135-11|135|130a|5 feb|1821-02-05|Ludowicus|m|Franc|Witte|in Datteln|An Mar|Hünewinkel|Ant. Beckman|Lucia Rölen dta Witte|||Randname „Witte“; ehelich (Leg.)|0.00 0.492 0.52 0.54
+DAT_KB016-135-12|135|130a|8 feb|1821-02-08|Wilh.|m|Franc|Berenbrock|in Natrop|Berndna|Kromer|Wilh. Kromer|Mar Cath Fimpler|||Randname „Berenbrock“; ehelich (Leg.)|0.00 0.538 0.52 0.582
+DAT_KB016-135-13|135|130a|10 feb|1821-02-10|Frca|w|Theod|Breiman|in Rapen|Elisb.|Schopers|Joe Theod Göcken dto Schopers|Elisb. Breyman|||Randname „Breyman“; ehelich (Leg.)|0.00 0.58 0.52 0.628
+DAT_KB016-135-14|135|130a|15 feb|1821-02-15|Joes Henr|m|Melch|Stemmer|in Klostern|Angla|Schordel|Henr Schulte Bockum|Agn. Breuckman|||Randname „Stemmer“; ehelich (Leg.)|0.00 0.625 0.52 0.672
+DAT_KB016-135-15|135|130a|eod 15 feb|1821-02-15|Joes Bernd|m|Theod Wilh|Brauckman|in Datteln|Elisb.|Lammerts|Joe Bernd Lammert|Angla Fischer dta Hessingfeld|||Randname „Brauckman“; ehelich (Leg.)|0.00 0.67 0.52 0.728
+DAT_KB016-135-16|135|130a|28 feb|1821-02-28|Elisb.|w|Casp.|Funcke|in Klostern|Clara|Schoman|Herm. Schoman|Elisb. Wilms dta Wehlman|||Randname „Funcke“; ehelich (Leg.)|0.00 0.725 0.52 0.775
+DAT_KB016-135-17|135|130a|4 Marz|1821-03-04|Gertrud|w|Henr|Stoltenbur|in Hagem|An Elisb.|Reinard|Pet Reinard|Gert Stoltenbur dta Schulte Hubbert|||Randname „Stoltenbur“; ehelich (Leg.)|0.00 0.772 0.52 0.835
+DAT_KB016-135-18|135|130a|13 Martz|1821-03-13|Christoph|m|Franc|Koch|in Datteln|Mar Sibill|Spikerbaum|Xtoph Haufschmid|Gert. Sindern dta Spikerbaum|||Randname „Koch“; ehelich (Leg.)|0.00 0.832 0.52 0.895
+DAT_KB016-135-19|135|130a|22 Martz|1821-03-22|Bernd|m|Wilh|Linneman|in Hagem|Berndna|Schumacher|Bernd Linneman|Elsb. Schumacher|||Randname „Linneman“; ehelich (Leg.)|0.00 0.892 0.52 0.94
+DAT_KB016-135-20|135|130a|23 Marz|1821-03-23|Elisb|w|Henr|Abbenhard|in Pelkum|An Cath|Erfman|Theod Erfman|Angla Elsb. Middeldorff|||Randname „Abbenhard“; ehelich (Leg.)|0.00 0.938 0.52 0.995
+DAT_KB016-135-21|135|131|29 Martz|1821-03-29|Adelheid|w|Wilh|Hauve|in Meckinghoven|Elsb|Schulte|Henr Nierhove|Mar Gert. Ulenbrock dta Schulte Meckinghoven|||Randname „Hauve“; ehelich (Leg.)|0.48 0.015 1.00 0.068
+DAT_KB016-135-22|135|131|30 Martz|1821-03-30|Conrad|m|Henr|Breuckman|in Dattelen|Berndna|Winzler|Conrad Breuckman|An Mar. Pohlschröder dta Witte|||Randname „Breuckman“; ehelich (Leg.)|0.48 0.065 1.00 0.112
+DAT_KB016-135-23|135|131|3 Apl|1821-04-03|Theod|m|Melch.|Hülsman|in Rapen|Cath.|Beckman|Theod Breyman|An Bömer|||Randname „Hülsman“; ehelich (Leg.)|0.48 0.11 1.00 0.158
+DAT_KB016-135-24|135|131|5 Apl|1821-04-05|Wilh|m|Henr|Nierhove|in Hagem|Mar An|Hauve|Wilh Hauve|Josepha Nierhove dta Westhoff|||Randname „Nierhove“; ehelich (Leg.)|0.48 0.155 1.00 0.202
+DAT_KB016-135-25|135|131|16 Apl|1821-04-16|Anna|w|Henr Wilh.|Küper|in Datteln|An Elsb|Brinckman|Ernst Brinckman|An Mar Jöman dta Küper|||Randname „Küper“; ehelich (Leg.)|0.48 0.20 1.00 0.248
+DAT_KB016-135-26|135|131|18 Apl|1821-04-18|Carolina|w|Henr|Schlüter|in Meckinghoven|Elsb|Hauve|Jos. Möller dto Hofstede|Wilhna Hauve|||Randname „Schlüter“; ehelich (Leg.)|0.48 0.245 1.00 0.292
+DAT_KB016-135-27|135|131|19 Apl|1821-04-19|An Cath.|w|Henr|Reiner|dti Passman in Rapen|An Mar|Passman|Herm Ridder|Cath Krüsemann|||Randname „Reiner dta Passman“; ehelich (Leg.)|0.48 0.29 1.00 0.335
+DAT_KB016-135-28|135|131|23 Apl|1821-04-23|Henr|m|Theod|Weßelbaum|in Pelkum|An Cath|Abbenhard|Henr. Abbenhard|Wilhna Beste|||Randname „Weßelbaum“; ehelich (Leg.)|0.48 0.332 1.00 0.375
+DAT_KB016-135-29|135|131|29 Apl|1821-04-29|Josepha|w|Xtoph|Holtfort|in Dattelen|Mar Xtna|Spikerbaum|Henr Wilh. Hünewinkel|Josepha Hüser|||Randname „Holtfort“; ehelich (Leg.)|0.48 0.372 1.00 0.418
+DAT_KB016-135-30|135|131|3 Maj|1821-05-03|An Mar|w|Pet|Leineweber|in Meckinghoven|Els|Jöman|Bernd Wilh. Hünewinkel|An Mar Schumacher dta Pilger|||Randname „Leineweber“; ehelich (Leg.)|0.48 0.415 1.00 0.462
+DAT_KB016-135-31|135|131|6 Maj.|1821-05-06|Mar Berndna|w|Wilh.|Kersen|in Hagem|Gert.|Hasenkamp|Henr. Kersen|Gert Hasenkamp dta Freyhoff|||Randname „Kersen“; ehelich (Leg.)|0.48 0.46 1.00 0.508
+DAT_KB016-135-32|135|131|8 Maj.|1821-05-08|Mar Jos|w|Henr|Oberhack|am Rosschem|Elsb|Schürman|Herm Leping|Mar Elsb Hülsman|||Randname „Oberhack“; ehelich (Leg.)|0.48 0.505 1.00 0.552
+DAT_KB016-135-33|135|131|16 Maj.|1821-05-16|Mar Carolin|w|Theod|Peibman|bei Datteln|Angl|Hasenkamp|Ant. Diekhöver dto Luthe|Gert. Döddelman dta Freyhof|||Randname „Peibman“; ehelich (Leg.)|0.48 0.55 1.00 0.598
+DAT_KB016-135-34|135|131|20 Maj.|1821-05-20|Joes Pet|m|Pet|Geldman|in Klostern|Wilhna|Peveling|Pet. Peveling|Gert. Geldman|||Randname „Geldman“; ehelich (Leg.)|0.48 0.595 1.00 0.642
+DAT_KB016-135-35|135|131|eod 20 Maj|1821-05-20|Mar Gert.|w||||Elisb.|Pöhel?|Henr Benterbusch|Gert Strang dta Schulte||Mutter_NN|unehelich (illeg.); Mutter in Dattelen|0.48 0.64 1.00 0.688
+DAT_KB016-135-36|135|131|3 Jun|1821-06-03|Mar An|w|Steph|Höbeler|in Pelkum|Angla Elsb.|Rensman|Herm Höbeler dto Pleggener|An Mar Brinckman dta Luthe|||Randname „Höbeler“; ehelich (Leg.)|0.48 0.685 1.00 0.735
+DAT_KB016-135-37|135|131|eod 3 Jun|1821-06-03|Mar An|w|Bernd Wilh|Michels|in Meckinghoven|Angla Elsb.|Lettman|Henr Rüping|Elsb. Lettman|||Randname „Michels“; ehelich (Leg.)|0.48 0.732 1.00 0.78
+DAT_KB016-135-38|135|131|16 Jun|1821-06-16|Aloysius|m|Aloys|Hondstein|in Dattelen|Gert|Grötken|Herm. Schwein|An Mar Grötken|||Randname „Hondstein“; ehelich (Leg.)|0.48 0.778 1.00 0.825
+DAT_KB016-135-39|135|131|21 Jun|1821-06-21|Bernd Henr|m|Theod|Seifer|in Klostern|Agn.|Heckman|Bernd Henr Heckman|Mar Theres. Beste|||Randname „Seifer“; ehelich (Leg.)|0.48 0.822 1.00 0.87
+DAT_KB016-135-40|135|131|28 Jun|1821-06-28|Angla Elsb|w|Jois Theod|Reissing|in Natrop|Angla|Brune|Ernst Friding|An Mar Els Rüttershove dta Reiss.|||Randname „Reissing“; ehelich (Leg.)|0.48 0.868 1.00 0.915
+DAT_KB016-135-41|135|131|1 Jul.|1821-07-01|Joes Herm|m|Ant.|Lüke|dti Wiesman in Rapen|Els|Linneman|Joe Herm Diekman dto Linnema|Els Diekhöver dta Lüke|||Randname „Lüke dtus Wiesman“; ehelich (Leg.)|0.48 0.912 1.00 0.958
+DAT_KB016-135-42|135|131|13 Jul.|1821-07-13|Mar Els.|w|Henr|Kinderman|in Hagem|An Mar|Döddelman|Pet. Pathe|Gert Döddelman dta Freyhof|||Randname „Kinderman“; ehelich (Leg.)|0.48 0.955 1.00 1.00
