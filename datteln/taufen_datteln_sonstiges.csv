@@ -119,6 +119,10 @@ KB013;51;50;Jahresabschluss;;"Zählung am Jahresende ohne Trennung nach Geschlec
 KB013;52;50a;Leerseite;;"Rückseite von S. 50, unbeschrieben, nur durchgedrückte Tinte; Seitenzahl nach Folge (Datum_ISO=1789, Ausschnitt=0.00 0.015 0.52 0.985)"
 KB013;55;53a;Leerseite;;Rückseite von S. 53 unbeschrieben, ohne Seitenzahl (53a nach Folge), nur durchgedrückte Tinte von S. 53 (Datum_ISO=1789, Ausschnitt=0.00 0.00 0.52 1.00)
 KB013;57;56;Fortsetzung;Majo 1789;Oben auf S. 56 die Paten der Taufe des Georgius Wilhelmus Rosenbaum vom 4. Mai (DAT_KB013-056-08) (Datum_ISO=1789-05-04, Ausschnitt=0.48 0.023 1.00 0.131)
+KB013;58;56a;Leerseite;;Rückseite von S. 56 unbeschrieben, ohne Seitenzahl (56a nach Folge), nur durchgedrückte Tinte von S. 56 (Datum_ISO=1789, Ausschnitt=0.00 0.00 0.52 1.00)
+KB013;60;58a;Leerseite;;Rückseite von S. 58 unbeschrieben, ohne Seitenzahl (58a nach Folge), nur durchgedrückte Tinte von S. 58 (Datum_ISO=1789, Ausschnitt=0.00 0.00 0.52 1.00)
+KB013;61;59a;Leerseite;;Rückseite von S. 59 unbeschrieben, ohne Seitenzahl (59a nach Folge), nur durchgedrückte Tinte von S. 59 (Datum_ISO=1789, Ausschnitt=0.00 0.00 0.52 1.00)
+KB013;62;61;Fortsetzung;1789;Oben auf S. 61 Schluss der Taufe des Casparus Henricus Josephus Kinderman vom 13. Oktober (DAT_KB013-061-06) mit den Paten (Datum_ISO=1789-10-13, Ausschnitt=0.48 0.029 1.00 0.174)
 KB016;105;101;Jahresabschluss 1808;1808;"Masculi 47, Foemellae 53, Sa 100 Kürzgen?; Begraben Männl. 52, Weibl. 43, Sa 95; also mehr gebohren 5 (Datum_ISO=1808, Unsicher=Bemerkung, Ausschnitt=0.48 0.068 1.00 0.208)"
 KB016;108;104;Jahresabschluss 1809;1809;"Masculi 60, Foemellae 54, Sa 114 baptizati; Begraben Männl. 41, Weibl. 44, Sa 85; also mehr gebohren 29; Unterschrift? „Küffgen?“ – Summe 114 stimmt mit den erfassten Taufen 1809 (Bilder 105–108) überein (Datum_ISO=1809, Unsicher=Bemerkung, Ausschnitt=0.48 0.13 1.00 0.30)"
 KB016;111;;Notiz;Xbr;Am Seitenende durchgestrichener Eintragsbeginn mit Randname „Sprenger“, auf der rechten Seite als Taufe vom 26 Xbr neu geschrieben (Datum_ISO=1810-12, Unsicher=Bemerkung, Ausschnitt=0.00 0.925 0.52 0.96)
