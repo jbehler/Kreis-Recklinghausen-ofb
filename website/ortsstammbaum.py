@@ -477,7 +477,7 @@ class Tafel:
         self.linie(15, 56, w-15, 56)
         self.linie(15, h-34, w-15, h-34)
         info = "Nur Personen und Beziehungen innerhalb der Teilgruppe." if art == "Teilgruppe" else "Alle Personen der ausgewählten Gruppe."
-        if ort == "Ahsen":
+        if ort in ("Ahsen", "Oer"):
             info += " Viele Zuordnungen beruhen auf einem rechnerischen Vergleich von Taufen und Heiraten."
         self.text(16, h-24, info, 4.1, w*.63, SERIF, TINTE, True)
         self.text(16, h-16, "Quelle   ·   Ortsfamilienbuch " + ort + "   ·   Kirchenbücher" +

@@ -6,7 +6,7 @@ window.ofbMerkliste = (() => {
   function lesen() {
     try {
       const ids = JSON.parse(localStorage.getItem(schluessel) || '[]');
-      if (Array.isArray(ids)) return new Set(ids.filter(id => typeof id === 'string' && /^(?:(?:I|A|AHS)\d+|AHS_KB[\d_]+-\d+-\d+(?::[BF])?)$/.test(id)));
+      if (Array.isArray(ids)) return new Set(ids.filter(id => typeof id === 'string' && /^(?:(?:I|A|AHS|OER)\d+|AHS_KB[\d_]+-\d+-\d+(?::[BF])?)$/.test(id)));
     } catch (fehler) {
       if (!(fehler instanceof SyntaxError)) dauerhaft = false;
     }
