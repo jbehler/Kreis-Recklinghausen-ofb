@@ -594,6 +594,15 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - „X geb. Y“ bei einem Mann (1854 Nr. 8, 1859 Nr. 5): Wortlaut ins Namensfeld, vermutlich Geburtsname vor der Übernahme des Hofnamens.
 - Totgeborene mit eigener Nummer sind Einträge. Fehlen Tage, Feld leer und Vermerk.
 
+#### Festlegungen 1854–1859 (LA873_3, Bilder 398–448)
+- 1855 bis 1859 steht beim Kind meist nur der Vater: Eltern = Vater, „Mutter nicht genannt“ in die Bemerkung.
+- Totgeburt ohne Todestag: `Datum_Tod` leer, Geburtstag aus LA873_1 nur mit ID in die Bemerkung. „Gleich nach der Geburt gestorben“ ist keine Totgeburt.
+- „Wwe X, jetzt Ehefrau Y“ als Elternangabe: Wortlaut ins Feld Eltern.
+- Zusätze wie „arm“ und „zuletzt ohne Arzt“ wörtlich in die Bemerkung.
+- Beglaubigung mit offenbar falschem Jahr (1856 statt 1857): gemeintes Datum in `Datum_ISO`, Feld in Unsicher, Wortlaut in die Bemerkung.
+- Zweite Lesung am Bild auch für Umschläge und Schreiben.
+- Familie Christopher Rensing gnt Timpert, Rademacher in Sinsen (Frauen Anna Maria Timpert und Francisca Vortmann, Kinder und Enkel): Jörg hat „Rensing“ festgelegt (12/2026). Bei dieser Familie „Rensing“ eintragen, eine andere Lesung in die Bemerkung. Für andere Personen gilt weiter das Bild.
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
