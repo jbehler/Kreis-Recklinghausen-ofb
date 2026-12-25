@@ -193,7 +193,8 @@ def ereignisse():
             for z in lies(pfad):
                 if z["ID"] not in zweit:
                     erg[ort].append(("Taufen", z["Datum_ISO"], z))
-    for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),   # jede Heirat einmal, siehe ahsen/heiraten2csv.py
+    for ort, pfad in (("Datteln", DAT / "heiraten_datteln.csv"),
+                      ("Ahsen", AHS / "heiraten_ahsen.csv"),   # jede Heirat einmal, siehe ahsen/heiraten2csv.py
                       ("Oer", OER / "heiraten_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
@@ -902,7 +903,8 @@ def ds_quellen(ziel):
                               ("Horneburg", "sterbefaelle.csv", "Datum_Tod")):
         for z in lies(HOR / datei):
             eintr[(ort, z["Signatur"])].append(jahr(z[dfeld]) or jahr(z.get("Datum_Begraebnis")))
-    for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
+    for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Datteln", DAT / "heiraten_datteln.csv"),
+                      ("Waltrop", WAL / "taufen_waltrop.csv"),
                       ("Ahsen", AHS / "taufen_ahsen.csv"), ("Ahsen", AHS / "heiraten_ahsen_alle.csv"),
                       ("Oer", OER / "taufen_oer.csv"), ("Oer", OER / "heiraten_oer.csv")):
         if pfad.exists():
