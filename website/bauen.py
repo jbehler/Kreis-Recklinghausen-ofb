@@ -663,8 +663,31 @@ def ds_lebensalter(ziel):
     print(f"Lebensalter: {len(zeilen)} Verstorbene, {ohne} ohne verwertbares Alter, {len(weg)} doppelte Todesfälle zusammengefasst")
 
 
+def heiratsalter_datteln():
+    """Alter aus dem Heiratseintrag ('Alter Br. 26, Braut 22', auch 'Alter Br. 27 J. 6 M. 11 T., Braut …').
+    Es gibt noch keine Verknüpfung mit den Taufen. Unsichere Angaben ('56?', '(26) 29 J.', 'Braut Witwe?') zählen nicht."""
+    zeilen = []
+    pfad = DAT / "heiraten_datteln.csv"
+    for h in sorted(lies(pfad) if pfad.exists() else [], key=lambda x: (x["Datum_ISO"], x["ID"])):
+        d = datum(h["Datum_ISO"])
+        m = re.search(r"Alter Br\.\s*([^,;]+),\s*Braut\s*([^,;]+)", h["Bemerkung"])
+        if not d or not m:
+            continue
+        stand = h["Witwenstand"]
+        for rolle, geschl, txt, witw in (("B", "m", m.group(1), r"beide|Bräutigam"), ("F", "w", m.group(2), r"beide|Braut\b")):
+            txt = txt.strip()
+            verwitwet = re.search(witw, stand, re.I)
+            if "(" in txt or (verwitwet and "?" in stand):
+                continue
+            alter = float(txt) if re.fullmatch(r"\d{2}", txt) else alter_aus_angabe(txt)
+            if alter is not None and 12 <= alter <= 90:
+                zeilen.append(["Datteln", h["ID"], d.isoformat(), f"{h['ID']}:{rolle}", geschl,
+                               "wieder" if verwitwet else "erste", round(alter, 2), "Heiratseintrag (Alter)"])
+    return zeilen
+
+
 def ds_heiratsalter(ziel):
-    """Alter bei der Heirat (Horneburg): aus der Taufe, sonst aus der Angabe im Heiratseintrag.
+    """Alter bei der Heirat (Horneburg, Ahsen, Datteln siehe heiratsalter_datteln): aus der Taufe, sonst aus der Angabe im Heiratseintrag.
     Ehe = 'wieder', wenn der Eintrag Witwer/Witwe nennt oder die Person im OFB schon früher geheiratet hat."""
     taufen = {t["ID"]: t for t in lies(HOR / "taufen.csv")}
     kb = {h["ID"]: h for h in lies(HOR / "heiraten.csv")}
@@ -756,6 +779,7 @@ def ds_heiratsalter(ziel):
                             alter, quelle = round(a, 2), "Heiratseintrag (Alter)"
                 if alter is not None:
                     zeilen.append(["Ahsen", h["ID"], d.isoformat(), tid or f"{h['ID']}:{rolle}", geschl, ehe, alter, quelle])
+    zeilen += heiratsalter_datteln()
     schreib(ziel / "heiratsalter.csv", ["Ort", "Heirat_ID", "Heirat", "PID", "Geschlecht", "Ehe", "Alter", "Alter_Art"], zeilen)
     print(f"Heiratsalter: {len(zeilen)} Eheschließungen mit Alter")
 
