@@ -1121,7 +1121,7 @@ F01123;I03628;Joannes Henricus Leve;I03629;Maria Elisabetha Thelman;;I03627;1;
 F01124;I03633;Nicolaus Hake;I03634;Anna Maria Schuls;;I03632;1;
 F01125;I03636;Joannes Everardus Niehaus;I03637;Maria Margaretha Neveling;;I03635;1;
 F01126;I03640;Joannes Nicolaus Luthe;I03641;Maria Sibilla Geibmans;;I03639;1;
-F01127;I03644;Joannes Hermannus Sindern;I03645;Maria Elisabetha Huxel;;I03643, I03710, I03762, I04007, I04077;5;
+F01127;I03644;Joannes Hermannus Sindern;I03645;Maria Elisabetha Huxel;;I03643, I03710, I03762, I04007, I04077, I04789, I04947, I05110;8;
 F01128;I03652;Joannes Wilhelmus Rüping genannt Möller;I03653;Maria Margaretha Hamphoff;;I03651;1;
 F01129;I03013;Joannes Franciscus Bernardus Fleitmann;I03049;Maria Catharina Wilhelmina Spörkel;1792-11-27 (HOR_KB004-011-02);I03718, I03791, I03877, I03958, I03982;5;
 F01130;I03673;Joannes Theodorus Jöeman;I03674;Maria Clara Saler aufm Damm;;I03672;1;
@@ -1401,7 +1401,7 @@ F01405;I04920;Peter Gösling;I04921;Francisca Biermann;;I04919, I05033, I05174;3
 F01406;I04939;Johannes Kessenböhmer;I04940;Catharina Krüselberg;;I04938, I05091;2;
 F01407;I04931;Melchior Tillmann;I04932;Anna Elisabeth Mehlmann;1839-10-27 (HOR_KB006_2-005-05);I04975, I05079, I05163, I05221;4;
 F01408;I04943;Hermann Coert;I04944;Agnes Schulte Meckinghoven;;I04942, I05030;2;
-F01409;I04947;Wilhelm Sindern;I04948;Carolina Schlüter;;I04946, I05020;2;
+F01409;I04947;Wilhelm Sindern;I04948;Carolina Schlüter;1840-01-14 (DAT_KB020-055-03);I04946, I05020, I05882;3;
 F01410;I04952;Wilhelm Möller;I04953;Clara Burbaum;;I04951, I05006, I05087, I05162, I05198, I05222, I05267, I05301, I05373;9;
 F01411;I04955;Johannes Grollmann;I04956;Maria Catharina Clemens;;I04954;1;
 F01412;I04959;Theodor Kottmann;I04960;Angela Elisabeth Lencken;;I04958, I05019, I05152;3;
@@ -1439,7 +1439,7 @@ F01443;I05105;Schmitz;I05106;Elisabeth Kotmann;;I05104;1;
 F01444;I05092;Johann Peter Hopmann;I04530;Gertrud Winkelmann;1843-08-08 (HOR_KB006_2-007-09);I05133, I05233, I05293, I05395, I05480, I05560, I05631;7;
 F01445;I05084;Bernard Joseph Buerbaum;I04230;Maria Adelheidis Henrietta Wesener;1843-05-04 (HOR_KB006_2-007-07);;0;
 F01446;I04386;Joannes Georgius Josephus Buse;I04802;Gertrud Scheimann genannt Jochem;1843-06-17 (HOR_KB006_2-007-08);;0;
-F01447;I05110;Joseph Sindern;I05111;Angela Meer;;I05109, I05218;2;
+F01447;I05110;Joseph Sindern;I05111;Angela Meer;1843-05-23 (DAT_KB020-071-01);I05109, I05218;2;
 F01448;I05113;Henrich Lindemann;I05114;Agnes Uhlenbrock;;I05112;1;
 F01449;I05117;Peter Nethövel;I05118;Elisabeth Speckbrauck;;I05116;1;
 F01450;I05123;Anton Luthe;I05124;Elisabeth Wehlmann;;I05122;1;
@@ -2117,3 +2117,7 @@ FA0030;;;I05709;Maria Agnes Behlert;;I06216;1;J
 FA0031;A00048;Theodor Wilhelm Großhonacker;;;;I06284;1;J
 FA0032;A00049;Joseph Hermann Lucas;A00050;Antonetta Oberhag;1856-06-24 (DAT_KB020-125-15);I06080;1;J
 FA0033;A00052;Henrich Oberhag;A00051;Elisabeth Schürmann;;A00050;1;J
+FA0034;A00054;Henrich Schlüter;A00053;Elisabeth Hauwe;;I04948;1;J
+FA0035;A00056;Wilh Meer;A00055;Elisabeth Hofzumberge;;I05111;1;J
+FA0036;A00058;Wilhelm Stallherm;;;;A00057;1;J
+FA0037;I05110;Joseph Sindern;A00057;Elisabeth Stallherm;1853-01-18 (DAT_KB020-115-01);I05901;1;J
