@@ -10,7 +10,7 @@
 ## Felder
 - Aufbau der Einträge meist: „<Tag> baptizatus/a <Kind> leg(itimus/a) <Vater> et <Mutter>, lev(antibus) <Pate> et <Patin>“. Die Fälle nicht umformen, wenn der Nominativ nicht sicher ist. Sonst wie in KB012: Namen in der Schreibweise des Buches, Vornamen nicht normalisieren.
 - `dictus`, `condictus`, `cdta`, `gnt` gehören zum Familiennamen des jeweiligen Feldes.
-- `Vater_Ort_Hof` nur füllen, wenn ein Ort dasteht.
+- `Vater_Ort_Hof` nur füllen, wenn beim Vater ein Ort dasteht. Überschriften wie „in Horneburg“ oder „in Ahsen“ nennen den **Taufort**: Feld leer lassen, in die Bemerkung „Taufort nach der Überschrift „in Horneburg““. Diese Taufen stehen in der Regel auch in Horneburg KB003, dort heißt der Wohnort oft Meckinghoven oder Rapen. Beim Melden die Dattelner ID nennen, nichts verknüpfen und die Dattelner Lesung nicht nach dem Horneburger Buch ändern.
 - `KB_Seite`: Zählung oben auf der Seite (z. B. 92a, 93), rechte und linke Seite mit eigenem Kopf.
 - Bemerkung: ehelich oder unehelich, Monat oder Jahr „nach Folge“, wenn nicht ausgeschrieben, Stellvertreter (loco), Streichungen, Zusätze, spätere Vermerke, andere Hand, Fortsetzung auf der nächsten Seite.
 - Abkürzungen von Joannes so schreiben, wie sie dastehen (Joes, Jois), nicht ausschreiben.
