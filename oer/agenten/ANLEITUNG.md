@@ -620,6 +620,12 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Vater nur in der Spalte Hinterbliebene genannt: ins Feld Eltern, Vermerk.
 - Tag in Wort und Ziffer verschieden: der zum Begräbnis passende Wert, Feld in Unsicher, beide in die Bemerkung.
 
+#### Festlegungen 1872–1874 (LA873_3, Bilder 575–604, Teil vollständig)
+- „Wittwe“ mit vollem Namen des Mannes: Ehepartner eintragen. Nur Familienname („Wittwe Kühler“) oder zweimal verwitwet: Ehepartner leer, Wortlaut in Stand_Beruf_Ort.
+- Todestag nicht zwischen zwei Tagen zu entscheiden: `Datum_Tod` nur Jahr und Monat, beide Tage in `Datum_Quelle`.
+- „todtgebornes“ gestrichen und durch „gleich gestorben“ ersetzt: keine Totgeburt.
+- 602-01 (Kind Feiertag, Tod 27.1.1874) und Taufe LA873_1-593-05 (geb. 29.1.1874): Widerspruch steht so im Buch, beide Bilder geprüft.
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
