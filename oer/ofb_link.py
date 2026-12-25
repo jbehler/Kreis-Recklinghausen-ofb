@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OFB Oer – verknüpft Taufen und Heiraten zu Personen und Familien (Grundlage des Familiennetzes).
+"""OFB Oer – verknüpft Taufen, Heiraten und Sterbefälle zu Personen und Familien (Grundlage des Familiennetzes).
 
 Namensvergleich wie in ahsen/ofb_link.py. Drei Dinge sind in Oer anders:
   * Für 1782–1808 und 1812–1814 fehlen Taufen und Heiraten. Kinder desselben Elternpaars bilden deshalb auch ohne
@@ -13,6 +13,7 @@ Verknüpfungstypen (Quelle -> Ziel):
   Eltern->Heirat   <Heirat>:B/F -> Heirat der dort genannten Eltern
   Geschwister      <Taufe> oder <Heirat>:B/F -> Eintrag eines Geschwisters (gleiche Eltern, keine Heirat gefunden)
   Heirat->Heirat   <Heirat>:B/F -> frühere Ehe derselben Person (<Heirat>:B/F), am Eintrag vermerkt
+  Tod->Person      Sterbefall -> Nennung des Verstorbenen (Regeln in oer/tod_link.py)
 
 Eindeutiges steht in verknuepfungen_auto.csv, der Rest in verknuepfung_vorschlaege.csv. Entscheidungen in
 verknuepfungen_manuell.csv (J / N / VERBOTEN) gehen immer vor und bleiben erhalten.
@@ -29,6 +30,8 @@ from pathlib import Path
 
 OER = Path(__file__).resolve().parent
 sys.path.insert(0, str(OER.parent / "ahsen"))
+sys.path.insert(1, str(OER))
+import tod_link  # noqa: E402
 import ofb_link as basis  # noqa: E402  (ahsen/ofb_link.py)
 from ofb_link import (feste_ids, geburt_aus_bemerkung, lies_csv, nn_aehnlich, nur_zusatz, ofb, parse_iso,  # noqa: E402
                       schreib_csv, vn_vergleich, Namen)
@@ -38,14 +41,14 @@ JAHR = 365.25
 NAMEN = Namen()
 SICHER = 70   # beide Familiennamen und mindestens ein Rufname stimmen, der andere Vorname ist im längeren enthalten
 
-KURZ = [(r"\bM\.", "Maria"), (r"\bA\.", "Anna"), (r"\bElis\.", "Elisabeth"), (r"\bBern\.", "Bernard")]
+KURZ = [(r"\bM\.", "Maria"), (r"\bA\.", "Anna"), (r"\bElis\.", "Elisabeth"), (r"\bBern\.", "Bernard"), (r"\bWm\b\.?", "Wilhelm"), (r"\bCath\w*:", "Catharina")]
 FUELLWORT = re.compile(r"^(?:dasige|hiesige|ehema?ls|ehmal|verlebte|noch|lebende|beide|die|der|den|des|verstorbene|"
                        r"Eheleuten?|und|unverehelichte|Kötter(?:in|n)?|Höfner(?:in|n)?|Wittib|Wittwe|Witwe|Vater|Mutter|Hürling)\s+", re.I)
 SCHLUSS = re.compile(r",|\s(?:in|im|aus|bei|auf|von|vom|zu|zum|jetzt|war|wohnhaft|ex)\s.*$|\s(?:in|aus)$")
 
 
 def vn_lang(vn):
-    vn = re.sub(r"[?…]", "", vn or "")
+    vn = re.sub(r"[?…]", "", vn or "").replace("ÿ", "y")
     for muster, lang in KURZ:
         vn = re.sub(muster, lang, vn)
     return vn
@@ -176,6 +179,11 @@ def main():
     auto, vorschlag = [], []
 
     # ------------------------------------------------------------ Einträge vorbereiten
+    weg = {z["ID"] for z in lies_csv(OER / "sterbefaelle_oer_dubletten.csv")}
+    sterbefaelle = [s for s in lies_csv(OER / "sterbefaelle_oer.csv") if s["ID"] not in weg]
+    tote = {s["ID"]: s for s in sterbefaelle}
+    for s in sterbefaelle:
+        s["_d"] = parse_iso(s["Datum_Tod"]) or parse_iso(s["Datum_Begraebnis"])
     index = defaultdict(list)
     for t in taufen:
         d = parse_iso(t["Datum_ISO"])
@@ -479,6 +487,79 @@ def main():
         for x in kinder:
             person.f(f"T:{x[2:]}:K" if x[0] == "T" else f"H:{x[2:]}")
 
+    def nennung(x):
+        """(Vorname, Familienname) einer Erwähnung."""
+        art, eid, *rolle = x.split(":")
+        if art == "S":
+            return tote[eid]["VN"], tote[eid]["NN"]
+        if art == "T":
+            t = tauf[eid]
+            return {"K": (t["Kind_Vorname"], t["Vater_Nachname"] or t["Mutter_Nachname"]), "V": (t["Vater_Vorname"], t["Vater_Nachname"]),
+                    "M": (t["Mutter_Vorname"], t["Mutter_Nachname"])}[rolle[0]]
+        p = partner[f"{eid}:{rolle[0]}"]
+        return (p["vn"], p["nn"]) if len(rolle) == 1 else p[{"V": "v", "M": "m"}[rolle[1]]]
+
+    # ------------------------------------------------------------ Sterbefälle
+    im_netz = set(person.p)
+    for t in taufen:   # auch Taufen ohne Familie, sonst landet der Tod bei der falschen Person
+        person.f(f"T:{t['ID']}:K")
+    erw = defaultdict(list)
+    for x in person.p:
+        erw[person.f(x)].append(x)
+    leute = {}
+    for x, reihe in erw.items():
+        t = next((tauf[y[2:-2]] for y in sorted(reihe) if y[0] == "T" and y.endswith(":K")), None)
+        ehen = sorted((y[2:] for y in reihe if re.fullmatch(r"H:[^:]+:[BF]", y)), key=lambda q: partner[q]["h"]["Datum_ISO"])
+        rolle = {y.rsplit(":", 1)[1] for y in reihe}
+        genannt = [n for y in reihe if (n := nennung(y))]
+        k = set().union(*(t["_kk"] if y.endswith(":K") else schluessel(nennung(y)[1], True) for y in reihe))
+        geb = (t["_d"], 0, not t["_geb"]) if t and t["_d"] else None
+        if not geb:
+            geb = min(((partner[q]["geb"], partner[q]["genau"], False) for q in ehen if partner[q]["geb"]), key=lambda g: g[1], default=None)
+        eltern_ = (t["Vater_Vorname"], t["_vk"], t["Mutter_Vorname"], t["_mk"], f"{t['Mutter_Vorname']} {t['Mutter_Nachname']}") if t else None
+        for q in ehen:
+            pv, pm = partner[q]["v"], partner[q]["m"]
+            if not eltern_ and (pv or pm):
+                eltern_ = (pv[0] if pv else "", schluessel(pv[1]) if pv else set(), pm[0] if pm else "", schluessel(pm[1]) if pm else set(),
+                           " ".join(pm or ()))
+        ziel = ehen[0] if ehen else t["ID"] if t else min(reihe)[2:]
+        leute[x] = dict(g="m" if rolle & {"B", "V"} else "w" if rolle & {"F", "M"} else t["Geschlecht"] if t else "",
+                        vn=[n[0] for n in genannt], k=k, nn=[t["Vater_Nachname"], t["Mutter_Nachname"]] if t else [n[1] for n in genannt], geb=geb, eltern=eltern_, ehen=[], kinder=[], ziel=ziel, taufe=bool(t),
+                        rand=tod_link.todestag_am_rand(t["Bemerkung"], t["_d"].year) if t and t["_d"] else None,
+                        ids=([t["ID"]] if t else []) + [q[:-2] for q in ehen])
+    for ehen, kinder in fam:
+        h = heir[ehen[0][2:]] if ehen else None
+        x = kinder[0] if kinder else None
+        a, b = ((f"H:{h['ID']}:{e}" if h else f"T:{x[2:]}:{r}" if x[0] == "T" else f"H:{x[2:]}:{r}") for r, e in (("V", "B"), ("M", "F")))
+        for i, j in ((a, b), (b, a)):
+            vn, nn = nennung(j)
+            leute[person.f(i)]["ehen"].append((vn, schluessel(nn, True), h["_d"] if h else None))
+            leute[person.f(i)]["kinder"] += [saetze[y]["d"] for y in kinder]
+    haeufig = Counter(w.strip(".,;:?").lower() for t in taufen for f in ("Kind_Vorname", "Vater_Vorname", "Mutter_Vorname") for w in t[f].split())
+    vorname = lambda w: ofb.ist_vorname(w) or haeufig[w.strip(".,;:?").lower()] >= 3   # noqa: E731
+    werkzeug = dict(schluessel=schluessel, vn_v=vn_v, aehnlich=nur_andere_schreibung, ist_vorname=vorname)
+    neu, neu_v, tod_von, taufhinweis = tod_link.zuordnen(sterbefaelle, leute, werkzeug, ja, verboten)
+    auto += neu
+    vorschlag += neu_v
+    for (typ, q), z in ja.items():
+        if typ == "Tod->Person":
+            tod_von[q] = person.f(f"T:{z}:K" if z in tauf else f"{'T' if z.split(':')[0] in tauf else 'H'}:{z}")
+    for x, y, sid, text in taufhinweis:   # der Sterbefall passt zur Heirat und auf den Tag zu einer noch freien Taufe
+        q, tid = leute[x]["ziel"], leute[y]["ziel"]
+        if q in partner and tid in tauf and not verboten("Heirat->Taufe", q, tid):
+            alt = next((z for z in vorschlag if z[1:4] == ["Heirat->Taufe", q, tid]), None)
+            if alt:
+                alt[4] += 30
+                alt[5] += f"; Sterbefall {sid} spricht dafür ({text})"
+            else:
+                vorschlag.append(["", "Heirat->Taufe", q, tid, 75, f"{tauf[tid]['Kind_Vorname']} ({tauf[tid]['Datum_ISO']}); Sterbefall {sid} nennt für die "
+                                  f"verheiratete Person ein Alter, das zu dieser Taufe passt ({text})"])
+    im_netz = {person.f(x) for x in im_netz}
+    person.p = {x: y for x, y in person.p.items() if person.f(x) in im_netz}
+    tod_von = {s: x for s, x in tod_von.items() if x in im_netz}
+    for sid, x in tod_von.items():
+        person.u(f"S:{sid}:T", x)
+
     fids = feste_ids([e + k for e, k in fam], ["OERF"] * len(fam), list(range(len(fam))), {"OERF": 5}, OER / "fid_register.csv",
                      OER / "fid_verlauf.csv", "Schluessel", "FID")
     gruppen = defaultdict(list)
@@ -487,23 +568,15 @@ def main():
     wurzeln = sorted(gruppen)
 
     def tag(x):
-        art, eid, rolle = re.match(r"([TH]):([^:]+):(.+)$", x).groups()
+        art, eid, rolle = re.match(r"([THS]):([^:]+):(.+)$", x).groups()
+        if art == "S":
+            return "9999", 9, x
         d = tauf[eid]["Datum_ISO"] if art == "T" else heir[eid]["Datum_ISO"]
         return (d or "9999", "K B F V M".split().index(rolle[0]), x)
     pids = dict(zip(wurzeln, feste_ids([sorted(gruppen[w]) for w in wurzeln], ["OER"] * len(wurzeln),
                                        [min(map(tag, gruppen[w])) for w in wurzeln], {"OER": 5},
                                        OER / "pid_register.csv", OER / "pid_verlauf.csv", "Erwaehnung", "PID")))
     pid = lambda x: pids[person.f(x)]   # noqa: E731
-
-    def nennung(x):
-        """(Vorname, Familienname) einer Erwähnung."""
-        art, eid, *rolle = x.split(":")
-        if art == "T":
-            t = tauf[eid]
-            return {"K": (t["Kind_Vorname"], t["Vater_Nachname"] or t["Mutter_Nachname"]), "V": (t["Vater_Vorname"], t["Vater_Nachname"]),
-                    "M": (t["Mutter_Vorname"], t["Mutter_Nachname"])}[rolle[0]]
-        p = partner[f"{eid}:{rolle[0]}"]
-        return (p["vn"], p["nn"]) if len(rolle) == 1 else p[{"V": "v", "M": "m"}[rolle[1]]]
 
     eltern, zeilen_f = {}, []
     for fid, (ehen, kinder) in zip(fids, fam):
@@ -526,23 +599,28 @@ def main():
             print("  ! mehrere Taufen einer Person:", k)
         ehen = [x[2:-2] for x in reihe if re.fullmatch(r"H:[^:]+:[BF]", x)]
         # Anzeigename: Taufe, sonst Heirat, sonst häufigste Nennung
-        namen = [tuple(n) for x in (k or [x for x in reihe if re.fullmatch(r"H:[^:]+:[BF]", x)] or reihe) for n in [nennung(x)]]
+        namen = [tuple(n) for x in (k or [x for x in reihe if re.fullmatch(r"H:[^:]+:[BF]", x)] or [x for x in reihe if x[0] != "S"]) for n in [nennung(x)]]
         name = Counter(namen).most_common(1)[0][0]
         weitere = [n for n in dict.fromkeys(" ".join(nennung(x)).strip() for x in reihe) if n and n != " ".join(name).strip()]
         rolle = {x.rsplit(":", 1)[1] for x in reihe}
+        gestorben = [tote[x[2:-2]] for x in reihe if x[0] == "S"]
+        if len(gestorben) > 1:
+            print("  ! mehrere Sterbefälle einer Person:", [s["ID"] for s in gestorben])
+        s = gestorben[0] if gestorben else None
         t = tauf[k[0][2:-2]] if k else None
         g = "m" if rolle & {"B", "V"} else "w" if rolle & {"F", "M"} else t["Geschlecht"] if t else ""
         if rolle & {"B", "V"} and rolle & {"F", "M"}:
             print("  ! Mann und Frau in einer Person:", reihe[:4])
         eigene_t[pids[w]] = t["ID"] if t else ""
         zeilen_p.append([pids[w], *name, g if g in ("m", "w") else "", t["ID"] if t else "", t["Datum_ISO"] if t else "",
-                         t["_geb"].isoformat() if t and t["_geb"] else "", ",".join(ehen), eltern.get(pids[w], ""), " | ".join(weitere)])
+                         t["_geb"].isoformat() if t and t["_geb"] else "", ",".join(ehen), s["ID"] if s else "",
+                         (s["Datum_Tod"] or s["Datum_Begraebnis"]) if s else "", eltern.get(pids[w], ""), " | ".join(weitere)])
     for z in zeilen_f:
         z[5:5] = [eigene_t[z[3]], eigene_t[z[4]]]
     # Zwei Einträge derselben Person (zwei Ehen, Taufe und Heirat) sind keine Geschwister
     selbst = lambda x: person.f(f"H:{x}" if x[-2] == ":" else f"T:{x}:K")   # noqa: E731
     auto, vorschlag = ([z for z in liste if z[1] != "Geschwister" or selbst(z[2]) != selbst(z[3])] for liste in (auto, vorschlag))
-    schreib_csv(OER / "ofb_personen.csv", ["PID", "Vorname", "Familienname", "Geschlecht", "Taufe_ID", "Taufe", "Geburt", "Heirat_IDs",
+    schreib_csv(OER / "ofb_personen.csv", ["PID", "Vorname", "Familienname", "Geschlecht", "Taufe_ID", "Taufe", "Geburt", "Heirat_IDs", "Tod_ID", "Tod",
                                           "Eltern_FID", "Weitere_Namen"], zeilen_p)
     schreib_csv(OER / "ofb_familien.csv", ["FID", "Heirat_ID", "Heirat", "Mann_PID", "Frau_PID", "Mann_Taufe_ID", "Frau_Taufe_ID",
                                           "Kinder_Anzahl", "Kinder_PIDs", "Kinder_Taufe_IDs"], zeilen_f)
@@ -551,6 +629,7 @@ def main():
                 sorted(vorschlag, key=lambda z: (z[1], z[2], -z[4], z[3])))
     print(f"Oer: {len(heiraten)} Heiraten, {len(taufen)} Taufen -> {len(zeilen_p)} Personen, {len(zeilen_f)} Familien "
           f"({sum(1 for z in zeilen_f if not z[1])} ohne Heiratseintrag, {sum(1 for z in zeilen_f if z[7])} mit Kindern)")
+    print(f"  {sum(1 for s in sterbefaelle if s['ID'] in tod_von)} von {len(sterbefaelle)} Sterbefällen bei Personen im Netz")
     for name, liste in (("automatisch", auto), ("Vorschläge", vorschlag)):
         print(f"  {name}:", ", ".join(f"{t} {n}" for t, n in sorted(Counter(z[1] for z in liste).items())))
 

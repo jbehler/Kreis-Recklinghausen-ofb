@@ -51,6 +51,7 @@ Die Website übernimmt Titel, Datum und Seite aus dem Deutschen Zeitungsportal.
 Vermerken „auch OER_KB003_3-…“) sorgt dafür, dass sie nur einmal zählen, Haupteintrag ist KB009. Das
 Familiennetz (`familiennetz_oer()`) entsteht aus `oer/ofb_personen.csv` und `oer/ofb_familien.csv` (`oer/ofb_link.py`).
 Es enthält auch Familien ohne Heiratseintrag, Personen-ID ist `OER00001` …, Familien-ID `OERF00001` ….
+Sterbefälle kommen aus der Spalte `Tod_ID`.
 `ortsnetz_ausgeben()` ist der gemeinsame Teil für Ahsen und Oer.
 
 **Familiennetz Ahsen** – `familiennetz_ahsen()` in `bauen.py` bildet Personen und Familien aus
