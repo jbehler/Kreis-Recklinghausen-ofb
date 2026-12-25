@@ -51,6 +51,12 @@ A00049;Joseph Hermann;Lucas;m;;;;;;F01455;FA0032;;;J;DAT_KB019-042-06, DAT_KB020
 A00050;Antonetta;Oberhag;w;;;;;;FA0033;FA0032;;;J;DAT_KB020-125-15, DAT_KB024-070-03
 A00051;Elisabeth;Schürmann;w;;;;;;;FA0033;;;J;DAT_KB020-125-15
 A00052;Henrich;Oberhag;m;;;;;;;FA0033;;;J;DAT_KB020-125-15
+A00053;Elisabeth;Hauwe;w;;;;;;;FA0034;;;J;DAT_KB020-055-03
+A00054;Henrich;Schlüter;m;;;;;;;FA0034;;;J;DAT_KB020-055-03
+A00055;Elisabeth;Hofzumberge;w;;;;;;;FA0035;;;J;DAT_KB020-071-01
+A00056;Wilh;Meer;m;;;;;;;FA0035;;;J;DAT_KB020-071-01
+A00057;Elisabeth;Stallherm;w;;;;;;FA0036;FA0037;;;J;DAT_KB020-115-01, DAT_KB024-024-04
+A00058;Wilhelm;Stallherm;m;;;;;;;FA0036;;;J;DAT_KB020-115-01
 I00001;Wernerus;Wulf;m;1642-02-15;HOR_KB001_1-003-01;;;;F00001;;;;;
 I00002;Wenceslaus;Wulf;m;;;;;;;F00001;;;;
 I00003;Margaretha Sibilla;Schulten;w;;;;;;;F00001;;;;
@@ -3677,8 +3683,8 @@ I03640;Joannes Nicolaus;Luthe;m;;;;;;;F01126;;;;
 I03641;Maria Sibilla;Geibmans;w;;;;;;;F01126;;;;
 I03642;Maria Francisca Wilhelmina;Peffeling;w;1792-04-10;HOR_KB003-018-08;;;;F01078;;;;;
 I03643;Maria Cristina Elisabetha;Sindern;w;1792-04-11;HOR_KB003-018-09;;;;F01127;;;;;
-I03644;Joannes Hermannus;Sindern;m;;;;;;;F01127;;;;
-I03645;Maria Elisabetha;Huxel;w;;;;;;;F01127;;;;
+I03644;Joannes Hermannus;Sindern;m;;;;;;;F01127;;;;DAT_KB016-114-01, DAT_KB020-055-03, DAT_KB020-071-01
+I03645;Maria Elisabetha;Huxel;w;;;;;;;F01127;;;;DAT_KB016-114-01, DAT_KB020-055-03, DAT_KB020-071-01
 I03646;Anna Maria;Funcke gen. Döhne;w;;;;1792-04-13;HOR_KB005-008-22;;;;;;
 I03647;Anna Maria Wilhelmina;Auferkamp;w;;;;1792-04-14;HOR_KB005-008-23;;;;;;
 I03649;Joannes Wilhelmus;Bencke;m;;;;1792-04-24;HOR_KB005-008-25;;;;;;
@@ -4803,7 +4809,7 @@ I04785;Angela;Buerstedde;w;1835-05-16;HOR_KB003-061-10;;;;F01370;;;;;
 I04786;Theodor;Buerstedde;m;;;;;;;F01370;;;;
 I04787;Maria Elisabeth;Brendick;w;;;;;;;F01370;;;;
 I04788;Franz Adolph;Beste;m;1835-05-25;HOR_KB006_1-005-06;1861-01-22 (HOR_KB006_2-015-05);1897-04-13;HOR_KB008_2-052-04, STA_S_1897-056;F01300;F01541;Beste-185;;;
-I04789;Johann Adolph Henrich;Sindern;m;;;1835-07-02 (HOR_KB006_2-003-06);1872-02-14;HOR_KB008_2-016-03;;F01375;Sindern-6;;;
+I04789;Johann Adolph Henrich;Sindern;m;;;1835-07-02 (HOR_KB006_2-003-06);1872-02-14;HOR_KB008_2-016-03;F01127;F01375;Sindern-6;;;
 I04790;Angela Elisabeth;Meer;w;;;1835-07-02 (HOR_KB006_2-003-06);1870-11-30;HOR_KB008_2-012-06;;F01375;Meer-65;;;
 I04791;Carl Theodor;Hubbert;m;1835-07-08;HOR_KB006_1-005-07;;1856-05-04;HOR_KB006_3-029-05;F01287;;;;;
 I04792;Sibilla Josephina Antonetta;Möller;w;1835-07-15;HOR_KB006_1-005-08;1862-05-27 (HOR_KB006_2-016-03);;;F01347;F01546;;;;
@@ -4960,8 +4966,8 @@ I04943;Hermann;Coert;m;;;;;;;F01408;;;;
 I04944;Agnes;Schulte Meckinghoven;w;;;;;;;F01408;;;;
 I04945;Elisabeth Catharina;Borgmann;w;1840-01-26;HOR_KB006_1-012-01;;;;F01364;;;;;
 I04946;Henrich Wilhelm;Sindern;m;1840-02-01;HOR_KB003-065-04;;;;F01409;;;;;
-I04947;Wilhelm;Sindern;m;;;;;;;F01409;;;;
-I04948;Carolina;Schlüter;w;;;;;;;F01409;;;;
+I04947;Wilhelm;Sindern;m;;;;;;F01127;F01409;;;;DAT_KB020-055-03, DAT_KB024-029-02
+I04948;Carolina;Schlüter;w;;;;;;FA0034;F01409;;;;DAT_KB020-055-03, DAT_KB024-029-02
 I04949;Gertrud Catharina;Koppelkamp;w;1840-02-02;HOR_KB006_1-012-02;;;;F01313;;;;;
 I04950;Wilhelm;Tönnis gen. Lötte;m;1840-02-13;HOR_KB003-065-05;;1915-05-04;HOR_KB009_2-047-01;F01354;;;;;
 I04951;Theodor Felix Wilhelm;Möller;m;1840-02-22;HOR_KB006_1-012-03;;1867-02-23;HOR_KB008_2-005-03;F01410;;;;;
@@ -5120,8 +5126,8 @@ I05106;Elisabeth;Kotmann;w;;;;;;;F01443;;;;
 I05107;Johann Henrich;Stöve;m;1844-01-04;HOR_KB006_1-017-01;;1844-05-26;HOR_KB006_3-016-04;F01418;;;;;
 I05108;Johanna Josephina;Schwalvenberg;w;1844-01-27;HOR_KB006_1-017-02;;;;F01376;;;;;
 I05109;Christopher;Sindern;m;1844-02-01;HOR_KB003-068-05;;;;F01447;;;;;
-I05110;Joseph;Sindern;m;;;;;;;F01447;;;;
-I05111;Angela;Meer;w;;;;;;;F01447;;;;
+I05110;Joseph;Sindern;m;;;;;;F01127;F01447, FA0037;;;;DAT_KB016-114-01, DAT_KB020-071-01, DAT_KB020-115-01, DAT_KB024-024-04
+I05111;Angela;Meer;w;;;;;;FA0035;F01447;;;;DAT_KB020-071-01
 I05112;Franz Joseph;Lindemann;m;1844-02-04;HOR_KB003-068-06;;;;F01448;;;;;
 I05113;Henrich;Lindemann;m;;;;;;;F01448;;;;
 I05114;Agnes;Uhlenbrock;w;;;;;;;F01448;;;;
@@ -5230,7 +5236,7 @@ I05216;Josepha Bernadina Francisca;Elfert;w;1848-01-23;HOR_KB006_1-022-05;;;;F01
 I05217;Theodora Elisabeth;Frohnen;w;1848-01-27;HOR_KB006_1-022-06;;;;F01461;;;;;
 I05218;Antonia Sibilla;Sindern;w;1848-02-29;HOR_KB003-037-03;;;;F01447;;;;;
 I05219;Johann Henrich;Stoltenbur;m;1848-03-07;HOR_KB006_1-022-07;;;;F01462;;;;;
-I05220;Maria Agnes;Ketteler;w;1848-03-11;HOR_KB006_1-022-08;;1888-02-05;HOR_KB008_2-041-05, STA_S_1888-012;F01433;F01587;Ketteler-23;;;
+I05220;Maria Agnes;Ketteler;w;1848-03-11;HOR_KB006_1-022-08;;1888-02-05;HOR_KB008_2-041-05, STA_S_1888-012;F01433;F01587, F01659;Ketteler-23;;;
 I05221;Henrich Adolph;Tillmann;m;1848-03-12;HOR_KB006_1-022-09;;1878-06-16;HOR_KB008_2-028-04, STA_S_1878-059;F01407;;;;;
 I05222;Julia Josephina Henrietta Clara;Möller;w;1848-05-25;HOR_KB006_1-023-01;;;;F01410;;;;;
 I05223;Josepha;Spörkel;w;1848-06-19;HOR_KB006_1-023-02;;1861-01-21;HOR_KB006_3-039-03;F01383;;;;;
@@ -5885,7 +5891,7 @@ I05878;Elisabeth;Idelmann gt. Schönebeck;w;1876-08-21;HOR_KB007-027-03;;1878-05
 I05879;Theodor;Idelmann gt. Schönebeck;m;;;1881-11-08 (HOR_KB008_1-006-04), 1897-11-09 (HOR_KB008_1-016-03), 1897-11-08 (STA_H_1897-035);1904-12-01;HOR_KB009_2-004-09, STA_S_1904-160;;F01606, F01627, F01740;;;;
 I05880;Anna Maria;Lippe;w;;;;1880-08-10;HOR_KB008_2-032-01, STA_S_1880-058;;F01606;;;;
 I05881;Anna Catharina;Averkamp;w;1876-08-26;HOR_KB007-027-04;;;;F01569;;;;;
-I05882;Maria Sibilla;Sindern;w;;;1876-09-12 (HOR_KB006_2-027-01), 1876-09-09 (STA_H_1876-017);;;;F01608;Sindern-11;;;
+I05882;Maria Sibilla;Sindern;w;;;1876-09-12 (HOR_KB006_2-027-01), 1876-09-09 (STA_H_1876-017);;;F01409;F01608;Sindern-11;;;DAT_KB024-029-02
 I05883;Francisca Johanna;Wieland;w;1876-10-16;HOR_KB007-027-05;1908-11-10 (HOR_KB009_1-011-08);;;F01607;F01952;;;;
 I05884;Theodor;Sindern;m;1876-10-18;HOR_KB007-027-06;;1877-03-04;HOR_KB008_2-026-03, STA_S_1877-023;F01577;;Sindern-9;;;
 I05885;Gerhard Heinrich;Westhoff gt. Hullern;m;1876-11-04;HOR_KB007-027-07;;;;F01602;;;;;
@@ -5904,7 +5910,7 @@ I05897;Theodor;Maier;m;1877-06-04;HOR_KB007-028-05;;1879-05-02;HOR_KB008_2-030-0
 I05898;Cath. Gertrud;Papenhoff;w;;;1877-06-05 (HOR_KB008_1-004-01);1882-12-01;HOR_KB008_2-035-03;;F01612;Papenhoff-1;;;
 I05899;Carl Joseph;Tüllmann;m;1877-06-09;HOR_KB007-028-06;1902-10 (HOR_KB008_1-018-09);;;F01584;F01804;;;;
 I05900;Johann Heinrich;Tönnes;m;1877-07-02;HOR_KB007-028-07;;1884-01-27;HOR_KB008_2-036-03, STA_S_1884-004;F01585;;;;;
-I05901;Heinrich Theodor;Sindern;m;;;1877-07-14 (HOR_KB008_1-004-02), 1877-07-09 (STA_H_1877-009);1916-04-06;HOR_KB009_2-051-06, STA_S_1916-058;;F01613;;;;
+I05901;Heinrich Theodor;Sindern;m;;;1877-07-14 (HOR_KB008_1-004-02), 1877-07-09 (STA_H_1877-009);1916-04-06;HOR_KB009_2-051-06, STA_S_1916-058;FA0037;F01613;;;;DAT_KB024-024-04
 I05902;Anna Lina;Abenath;w;1877-08-06;HOR_KB007-028-08;1893-08-29 (HOR_KB008_1-013-08), 1893-08-28 (STA_H_1893-019);;;F01589;F01705;Abennardt-1;;;
 I05903;;Sindern;m;;;;1877-09-01;HOR_KB008_2-027-03, STA_S_1877-077;F01613;;;;;
 I05904;Wilhelm Gustav;Elfert;m;1877-09-12;HOR_KB007-029-01;;;;F01590;;;;;
@@ -6126,8 +6132,7 @@ I06121;Antonia Bernardine;Wieland;w;1887-03-08;HOR_KB007-045-07;1914-07-08 (HOR_
 I06122;Antonette;Gellenbeck;w;1887-03-13;HOR_KB007-045-08;1912-05-14 (HOR_KB009_1-016-03);;;F01652;F01998;Gellenbeck-14;;;
 I06123;Gertrud Josephine;Rombeck;w;1887-04-17;HOR_KB007-045-09;1909-06-16 (HOR_KB009_1-012-06);;;F01630;F01960;;;;
 I06124;Maria Louise;Schulte;w;1887-04-26;HOR_KB007-045-10;;;;F01625;;;;;
-I06126;Wilhelm;Feigeler geb. Ketteler;m;1887-05-11;HOR_KB007-045-11;;;;F01659;;;;;
-I06127;Agnes;Ketteler;w;;;;;;;F01659;;;;
+I06126;Wilhelm;Teigeler geb. Ketteler;m;1887-05-11;HOR_KB007-045-11;;;;F01659;;;;;
 I06128;Elisabeth;Schönebeck;w;;;;1887-05-11;HOR_KB008_2-040-06, STA_S_1887-048;;;;;;
 I06129;Clara;Lugge;w;;;;1887-05-11;STA_S_1887-049;;;;;;
 I06130;Friederich Wilhelm;Bergforth gt. Küper;m;1887-05-25;HOR_KB007-046-01;1920-02-04 (HOR_KB009_1-021-07);;;F01655;F02050;Bergforth-18;;;

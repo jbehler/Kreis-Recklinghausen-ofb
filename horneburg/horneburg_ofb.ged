@@ -471,6 +471,48 @@
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0033@
+0 @A00053@ INDI
+1 NAME Elisabeth /Hauwe/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0034@
+0 @A00054@ INDI
+1 NAME Henrich /Schlüter/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0034@
+0 @A00055@ INDI
+1 NAME Elisabeth /Hofzumberge/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0035@
+0 @A00056@ INDI
+1 NAME Wilh /Meer/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0035@
+0 @A00057@ INDI
+1 NAME Elisabeth /Stallherm/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 NOTE Identifizierung: Heinrich Johann (in Horneburg Heinrich Theodor) Sindern wurde am 25.10.1856 in Meckinghoven geboren und am 27.10.1856 in Datteln als Sohn des Schusters Joseph Sindern und der Elisabet
+2 CONC h Stallherm (gelesen Stallkemm?) getauft (DAT_KB024-024-04). Seine Eltern hatten am 18.1.1853 in Datteln geheiratet (DAT_KB020-115-01). Am 9.7.1877 (standesamtlich (STA_H_1877-009)) bzw. 14.7.1877 (ki
+2 CONC rchlich (HOR_KB008_1-004-02)) heiratete er in Horneburg Josephine Elisabeth Ketteler; beide Einträge stimmen in Geburtsdatum (25.10.1856), Geburtsort Meckinghoven und dem Vater Joseph Sindern (Schuhma
+2 CONC cher in Meckinghoven) exakt überein. Über seinen Vater Heinrich Joseph Sindern (DAT_KB016-114-01) war er ein Enkel des Meckinghovener Stammvaters Johann Hermann Wilhelm Sindern und der Maria Elisabeth
+2 CONC a Huxel ( (HOR_KB003-018-09)) und damit ein Cousin 1. Grades von Wilhelm Peter Sindern (HOR_KB006_1-015-08) und Johann Hermann Sindern (HOR_KB006_1-009-01).
+1 FAMC @FA0036@
+1 FAMS @FA0037@
+0 @A00058@ INDI
+1 NAME Wilhelm /Stallherm/
+1 SEX M
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0036@
 0 @I00001@ INDI
 1 NAME Wernerus /Wulf/
 1 SEX M
@@ -31453,10 +31495,32 @@
 0 @I03644@ INDI
 1 NAME Joannes Hermannus /Sindern/
 1 SEX M
+1 NOTE Identifizierung: Heinrich Joseph Sindern wurde am 23.12.1811 in Datteln als Sohn von Hermann Sindern und Elisabeth Huxel in Meckinghoven getauft (DAT_KB016-114-01). Nach einer ersten Ehe 1841 (Christi
+2 CONC na Elisabeth Dieckhöver gen. Luthe) heiratete er als Witwer am 23.5.1843 in Datteln Maria Angela Meer, Tochter von Colon Wilhelm Meer und Elisabeth Hofzumberge in Henrichenburg (DAT_KB020-071-01) – ei
+2 CONC ne Schwester von Angela Elisabeth Meer, der Ehefrau seines Bruders Johann Adolph Henrich Sindern (HOR_KB006_2-003-06). Zwei Kinder dieser Ehe stehen auch im Horneburger Kirchenbuch ( (HOR_KB003-068-05
+2 CONC ), (HOR_KB003-037-03)). Am 18.1.1853 heiratete der Schuster Joseph Sinder als Witwer (42 Jahre 1 Monat) in dritter Ehe Elisabeth Stallherm in Datteln (DAT_KB020-115-01). Dieser Eintrag nennt als Vater
+2 CONC  den Ackersmann Hermann Wilhelm Sinder in Meckinghoven und beweist damit endgültig, dass Hermann Sindern ( (HOR_KB003-018-09)) und Johann Wilhelm Sindern ( (HOR_KB006_2-003-06), (DAT_KB020-055-03)) de
+2 CONC rselbe Stammvater sind.
+1 NOTE Identifizierung: Wilhelm Sindern aus Meckinghoven heiratete am 14.1.1840 in Datteln im Alter von 34 Jahren und 1 Monat Caroline Schlüter (DAT_KB020-055-03). Der Heiratseintrag nennt als Eltern den ver
+2 CONC storbenen Ackersmann Wilhelm Sindern und Elisabeth Huxel in Meckinghoven und verknüpft ihn mit dem bereits im Horneburger Kirchenbuch (Meckinghovener Taufen 1840–1841, (HOR_KB003-065-04), (HOR_KB003-0
+2 CONC 66-06)) belegten Ehepaar Wilhelm Sindern und Carolina Schlüter. Durch die dritte Heirat seines Bruders Joseph Sinder am 18.1.1853 mit der Vaterangabe Ackersmann Hermann Wilhelm Sinder (DAT_KB020-115-0
+2 CONC 1) ist gesichert, dass Wilhelm Sindern († vor 1840) und Joannes Hermannus Sindern ( (HOR_KB003-018-09) bis (HOR_KB003-027-14), verheiratet mit Maria Elisabetha Huxel) derselbe Stammvater sind. Wilhelm
+2 CONC  Sindern war somit ein Bruder von Johann Adolph Henrich Sindern (HOR_KB006_2-003-06) und von Heinrich Joseph Sindern (DAT_KB016-114-01).
 1 FAMS @F01127@
 0 @I03645@ INDI
 1 NAME Maria Elisabetha /Huxel/
 1 SEX F
+1 NOTE Identifizierung: Heinrich Joseph Sindern wurde am 23.12.1811 in Datteln als Sohn von Hermann Sindern und Elisabeth Huxel in Meckinghoven getauft (DAT_KB016-114-01). Nach einer ersten Ehe 1841 (Christi
+2 CONC na Elisabeth Dieckhöver gen. Luthe) heiratete er als Witwer am 23.5.1843 in Datteln Maria Angela Meer, Tochter von Colon Wilhelm Meer und Elisabeth Hofzumberge in Henrichenburg (DAT_KB020-071-01) – ei
+2 CONC ne Schwester von Angela Elisabeth Meer, der Ehefrau seines Bruders Johann Adolph Henrich Sindern (HOR_KB006_2-003-06). Zwei Kinder dieser Ehe stehen auch im Horneburger Kirchenbuch ( (HOR_KB003-068-05
+2 CONC ), (HOR_KB003-037-03)). Am 18.1.1853 heiratete der Schuster Joseph Sinder als Witwer (42 Jahre 1 Monat) in dritter Ehe Elisabeth Stallherm in Datteln (DAT_KB020-115-01). Dieser Eintrag nennt als Vater
+2 CONC  den Ackersmann Hermann Wilhelm Sinder in Meckinghoven und beweist damit endgültig, dass Hermann Sindern ( (HOR_KB003-018-09)) und Johann Wilhelm Sindern ( (HOR_KB006_2-003-06), (DAT_KB020-055-03)) de
+2 CONC rselbe Stammvater sind.
+1 NOTE Identifizierung: Wilhelm Sindern aus Meckinghoven heiratete am 14.1.1840 in Datteln im Alter von 34 Jahren und 1 Monat Caroline Schlüter (DAT_KB020-055-03). Der Heiratseintrag nennt als Eltern den ver
+2 CONC storbenen Ackersmann Wilhelm Sindern und Elisabeth Huxel in Meckinghoven und verknüpft ihn mit dem bereits im Horneburger Kirchenbuch (Meckinghovener Taufen 1840–1841, (HOR_KB003-065-04), (HOR_KB003-0
+2 CONC 66-06)) belegten Ehepaar Wilhelm Sindern und Carolina Schlüter. Durch die dritte Heirat seines Bruders Joseph Sinder am 18.1.1853 mit der Vaterangabe Ackersmann Hermann Wilhelm Sinder (DAT_KB020-115-0
+2 CONC 1) ist gesichert, dass Wilhelm Sindern († vor 1840) und Joannes Hermannus Sindern ( (HOR_KB003-018-09) bis (HOR_KB003-027-14), verheiratet mit Maria Elisabetha Huxel) derselbe Stammvater sind. Wilhelm
+2 CONC  Sindern war somit ein Bruder von Johann Adolph Henrich Sindern (HOR_KB006_2-003-06) und von Heinrich Joseph Sindern (DAT_KB016-114-01).
 1 FAMS @F01127@
 0 @I03646@ INDI
 1 NAME Anna Maria /Funcke/
@@ -47026,6 +47090,14 @@
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_2/?pg=16 (ID HOR_KB008_2-016-03)
 1 NOTE Sterbeeintrag: Witwer, Schenkwirth
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Sindern-6
+1 NOTE Identifizierung: Johann Adolph Henrich Sindern (geboren um April 1798, gestorben am 14.2.1872 im Alter von 73 Jahren und 10 Monaten (HOR_KB008_2-016-03)) heiratete am 2.7.1835 in Horneburg Angela Elis
+2 CONC abeth Meer (HOR_KB006_2-003-06). Der Heiratseintrag nennt als Vater den Ackersmann Johann Wilhelm Sindern in Meckinghoven und als Trauzeugen Hermann Sindern. Die Dattelner Heiraten seiner Geschwister 
+2 CONC belegen, dass derselbe Meckinghovener Ackersmann vollständig Johann Hermann Wilhelm Sindern/Sinder hieß und mit Maria Elisabeth Huxel verheiratet war: Bei der dritten Heirat seines Bruders Joseph Sind
+2 CONC er am 18.1.1853 steht ausdrücklich Vater Ackersmann Hermann Wilhelm Sinder in Meckinghoven (DAT_KB020-115-01), während er bei anderen Kindern teils als Hermann Sindern ( (HOR_KB003-018-09) bis (HOR_KB
+2 CONC 003-027-14), (DAT_KB016-114-01), (DAT_KB020-071-01)) und teils als Wilhelm Sindern ( (DAT_KB020-055-03)) eingetragen wurde. Johann Adolph Henrich passt genau in die Geburtenlücke zwischen 1796 und 180
+2 CONC 2 dieser Familie. Zusätzlich war er Taufpate bei seinen Brüdern Wilhelm Sindern (1846), Carl Sindern (1847) und Joseph Sindern (1848), und seine Ehefrau Angela Elisabeth Meer war eine Schwester von Ma
+2 CONC ria Angela Meer, der zweiten Ehefrau seines Bruders Heinrich Joseph Sindern (DAT_KB020-071-01) (beide Töchter von Wilhelm Meer in Becklem/Henrichenburg).
+1 FAMC @F01127@
 1 FAMS @F01375@
 0 @I04790@ INDI
 1 NAME Angela Elisabeth /Meer/
@@ -49272,10 +49344,32 @@
 0 @I04947@ INDI
 1 NAME Wilhelm /Sindern/
 1 SEX M
+1 NOTE Identifizierung: Wilhelm Sindern aus Meckinghoven heiratete am 14.1.1840 in Datteln im Alter von 34 Jahren und 1 Monat Caroline Schlüter (DAT_KB020-055-03). Der Heiratseintrag nennt als Eltern den ver
+2 CONC storbenen Ackersmann Wilhelm Sindern und Elisabeth Huxel in Meckinghoven und verknüpft ihn mit dem bereits im Horneburger Kirchenbuch (Meckinghovener Taufen 1840–1841, (HOR_KB003-065-04), (HOR_KB003-0
+2 CONC 66-06)) belegten Ehepaar Wilhelm Sindern und Carolina Schlüter. Durch die dritte Heirat seines Bruders Joseph Sinder am 18.1.1853 mit der Vaterangabe Ackersmann Hermann Wilhelm Sinder (DAT_KB020-115-0
+2 CONC 1) ist gesichert, dass Wilhelm Sindern († vor 1840) und Joannes Hermannus Sindern ( (HOR_KB003-018-09) bis (HOR_KB003-027-14), verheiratet mit Maria Elisabetha Huxel) derselbe Stammvater sind. Wilhelm
+2 CONC  Sindern war somit ein Bruder von Johann Adolph Henrich Sindern (HOR_KB006_2-003-06) und von Heinrich Joseph Sindern (DAT_KB016-114-01).
+1 NOTE Identifizierung: Maria Sibilla Sindern wurde am 25.4.1857 in Meckinghoven geboren und am 27.4.1857 in Datteln als Tochter von Wilhelm Sindern und Carolina Schlüter getauft (DAT_KB024-029-02). Am 9.9.1
+2 CONC 876 (standesamtlich (STA_H_1876-017)) bzw. 12.9.1876 (kirchlich (HOR_KB006_2-027-01)) heiratete sie in Horneburg den Bäcker und Witwer Johann Hermann Sindern. Beide Einträge nennen exakt dasselbe Gebu
+2 CONC rtsdatum (25.4.1857), den Geburtsort Meckinghoven und die Eltern Wilhelm Sindern und Carolina Schlüter (verheiratet am 14.1.1840 in Datteln (DAT_KB020-055-03)). Da ihr Vater Wilhelm Sindern und ihr Sc
+2 CONC hwiegervater Johann Adolph Henrich Sindern (HOR_KB006_2-003-06) Brüder waren (beide Söhne des Meckinghovener Ackersmanns Johann Hermann Wilhelm Sindern und der Maria Elisabetha Huxel), waren Maria Sib
+2 CONC illa Sindern und ihr Ehemann Johann Hermann Sindern Cousin und Cousine 1. Grades.
+1 FAMC @F01127@
 1 FAMS @F01409@
 0 @I04948@ INDI
 1 NAME Carolina /Schlüter/
 1 SEX F
+1 NOTE Identifizierung: Wilhelm Sindern aus Meckinghoven heiratete am 14.1.1840 in Datteln im Alter von 34 Jahren und 1 Monat Caroline Schlüter (DAT_KB020-055-03). Der Heiratseintrag nennt als Eltern den ver
+2 CONC storbenen Ackersmann Wilhelm Sindern und Elisabeth Huxel in Meckinghoven und verknüpft ihn mit dem bereits im Horneburger Kirchenbuch (Meckinghovener Taufen 1840–1841, (HOR_KB003-065-04), (HOR_KB003-0
+2 CONC 66-06)) belegten Ehepaar Wilhelm Sindern und Carolina Schlüter. Durch die dritte Heirat seines Bruders Joseph Sinder am 18.1.1853 mit der Vaterangabe Ackersmann Hermann Wilhelm Sinder (DAT_KB020-115-0
+2 CONC 1) ist gesichert, dass Wilhelm Sindern († vor 1840) und Joannes Hermannus Sindern ( (HOR_KB003-018-09) bis (HOR_KB003-027-14), verheiratet mit Maria Elisabetha Huxel) derselbe Stammvater sind. Wilhelm
+2 CONC  Sindern war somit ein Bruder von Johann Adolph Henrich Sindern (HOR_KB006_2-003-06) und von Heinrich Joseph Sindern (DAT_KB016-114-01).
+1 NOTE Identifizierung: Maria Sibilla Sindern wurde am 25.4.1857 in Meckinghoven geboren und am 27.4.1857 in Datteln als Tochter von Wilhelm Sindern und Carolina Schlüter getauft (DAT_KB024-029-02). Am 9.9.1
+2 CONC 876 (standesamtlich (STA_H_1876-017)) bzw. 12.9.1876 (kirchlich (HOR_KB006_2-027-01)) heiratete sie in Horneburg den Bäcker und Witwer Johann Hermann Sindern. Beide Einträge nennen exakt dasselbe Gebu
+2 CONC rtsdatum (25.4.1857), den Geburtsort Meckinghoven und die Eltern Wilhelm Sindern und Carolina Schlüter (verheiratet am 14.1.1840 in Datteln (DAT_KB020-055-03)). Da ihr Vater Wilhelm Sindern und ihr Sc
+2 CONC hwiegervater Johann Adolph Henrich Sindern (HOR_KB006_2-003-06) Brüder waren (beide Söhne des Meckinghovener Ackersmanns Johann Hermann Wilhelm Sindern und der Maria Elisabetha Huxel), waren Maria Sib
+2 CONC illa Sindern und ihr Ehemann Johann Hermann Sindern Cousin und Cousine 1. Grades.
+1 FAMC @FA0034@
 1 FAMS @F01409@
 0 @I04949@ INDI
 1 NAME Gertrud Catharina /Koppelkamp/
@@ -51347,10 +51441,36 @@
 0 @I05110@ INDI
 1 NAME Joseph /Sindern/
 1 SEX M
+1 CHR
+2 DATE 23 DEC 1811
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA11@
+3 PAGE KB016, Bild 114, Nr. 1: 23 Xbr [1811]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB016/?pg=114 (ID DAT_KB016-114-01)
+1 NOTE Identifizierung: Heinrich Joseph Sindern wurde am 23.12.1811 in Datteln als Sohn von Hermann Sindern und Elisabeth Huxel in Meckinghoven getauft (DAT_KB016-114-01). Nach einer ersten Ehe 1841 (Christi
+2 CONC na Elisabeth Dieckhöver gen. Luthe) heiratete er als Witwer am 23.5.1843 in Datteln Maria Angela Meer, Tochter von Colon Wilhelm Meer und Elisabeth Hofzumberge in Henrichenburg (DAT_KB020-071-01) – ei
+2 CONC ne Schwester von Angela Elisabeth Meer, der Ehefrau seines Bruders Johann Adolph Henrich Sindern (HOR_KB006_2-003-06). Zwei Kinder dieser Ehe stehen auch im Horneburger Kirchenbuch ( (HOR_KB003-068-05
+2 CONC ), (HOR_KB003-037-03)). Am 18.1.1853 heiratete der Schuster Joseph Sinder als Witwer (42 Jahre 1 Monat) in dritter Ehe Elisabeth Stallherm in Datteln (DAT_KB020-115-01). Dieser Eintrag nennt als Vater
+2 CONC  den Ackersmann Hermann Wilhelm Sinder in Meckinghoven und beweist damit endgültig, dass Hermann Sindern ( (HOR_KB003-018-09)) und Johann Wilhelm Sindern ( (HOR_KB006_2-003-06), (DAT_KB020-055-03)) de
+2 CONC rselbe Stammvater sind.
+1 NOTE Identifizierung: Heinrich Johann (in Horneburg Heinrich Theodor) Sindern wurde am 25.10.1856 in Meckinghoven geboren und am 27.10.1856 in Datteln als Sohn des Schusters Joseph Sindern und der Elisabet
+2 CONC h Stallherm (gelesen Stallkemm?) getauft (DAT_KB024-024-04). Seine Eltern hatten am 18.1.1853 in Datteln geheiratet (DAT_KB020-115-01). Am 9.7.1877 (standesamtlich (STA_H_1877-009)) bzw. 14.7.1877 (ki
+2 CONC rchlich (HOR_KB008_1-004-02)) heiratete er in Horneburg Josephine Elisabeth Ketteler; beide Einträge stimmen in Geburtsdatum (25.10.1856), Geburtsort Meckinghoven und dem Vater Joseph Sindern (Schuhma
+2 CONC cher in Meckinghoven) exakt überein. Über seinen Vater Heinrich Joseph Sindern (DAT_KB016-114-01) war er ein Enkel des Meckinghovener Stammvaters Johann Hermann Wilhelm Sindern und der Maria Elisabeth
+2 CONC a Huxel ( (HOR_KB003-018-09)) und damit ein Cousin 1. Grades von Wilhelm Peter Sindern (HOR_KB006_1-015-08) und Johann Hermann Sindern (HOR_KB006_1-009-01).
+1 FAMC @F01127@
 1 FAMS @F01447@
+1 FAMS @FA0037@
 0 @I05111@ INDI
 1 NAME Angela /Meer/
 1 SEX F
+1 NOTE Identifizierung: Heinrich Joseph Sindern wurde am 23.12.1811 in Datteln als Sohn von Hermann Sindern und Elisabeth Huxel in Meckinghoven getauft (DAT_KB016-114-01). Nach einer ersten Ehe 1841 (Christi
+2 CONC na Elisabeth Dieckhöver gen. Luthe) heiratete er als Witwer am 23.5.1843 in Datteln Maria Angela Meer, Tochter von Colon Wilhelm Meer und Elisabeth Hofzumberge in Henrichenburg (DAT_KB020-071-01) – ei
+2 CONC ne Schwester von Angela Elisabeth Meer, der Ehefrau seines Bruders Johann Adolph Henrich Sindern (HOR_KB006_2-003-06). Zwei Kinder dieser Ehe stehen auch im Horneburger Kirchenbuch ( (HOR_KB003-068-05
+2 CONC ), (HOR_KB003-037-03)). Am 18.1.1853 heiratete der Schuster Joseph Sinder als Witwer (42 Jahre 1 Monat) in dritter Ehe Elisabeth Stallherm in Datteln (DAT_KB020-115-01). Dieser Eintrag nennt als Vater
+2 CONC  den Ackersmann Hermann Wilhelm Sinder in Meckinghoven und beweist damit endgültig, dass Hermann Sindern ( (HOR_KB003-018-09)) und Johann Wilhelm Sindern ( (HOR_KB006_2-003-06), (DAT_KB020-055-03)) de
+2 CONC rselbe Stammvater sind.
+1 FAMC @FA0035@
 1 FAMS @F01447@
 0 @I05112@ INDI
 1 NAME Franz Joseph /Lindemann/
@@ -53001,8 +53121,13 @@
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg; † Horneburg Nr. 13/2
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Händlers Joseph Ketteler und der Franziska Schwarzhoff; Ehe: Witwe des Schneiders Heinrich Teigeler
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Ketteler-23
+1 NOTE Identifizierung: Maria Agnes Ketteler, getauft am 11.3.1848 (HOR_KB006_1-022-08), war die Ehefrau des am 1.4.1879 verstorbenen Schneiders Heinrich Teigeler (HOR_KB008_2-030-04) (STA_S_1879-020). Am 5.
+2 CONC 5.1887 brachte sie als Witwe einen unehelichen Sohn Wilhelm zur Welt, getauft am 11.5.1887 (HOR_KB007-045-11) (Mutter „Wittwe Agnes Teigeler geb. Ketteler“, zuvor mit Kurrent-T als Feigeler? gelesen, 
+2 CONC ebenso beim Tod ihrer Tochter Francisca am 2.5.1887 (HOR_KB008_2-040-04) und bei ihrem eigenen Tod am 5.2.1888 (HOR_KB008_2-041-05) (STA_S_1888-012)). (Lesung und Verknüpfung von Jörg bestätigt 12/202
+2 CONC 6)
 1 FAMC @F01433@
 1 FAMS @F01587@
+1 FAMS @F01659@
 0 @I05221@ INDI
 1 NAME Henrich Adolph /Tillmann/
 1 SEX M
@@ -63282,7 +63407,19 @@
 0 @I05882@ INDI
 1 NAME Maria Sibilla /Sindern/
 1 SEX F
+1 CHR
+2 DATE 27 APR 1857
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA5@
+3 PAGE KB024, Bild 29, Nr. 37: 27ten April [1857]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB024/?pg=29 (ID DAT_KB024-029-02)
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Sindern-11
+1 NOTE Identifizierung: Maria Sibilla Sindern wurde am 25.4.1857 in Meckinghoven geboren und am 27.4.1857 in Datteln als Tochter von Wilhelm Sindern und Carolina Schlüter getauft (DAT_KB024-029-02). Am 9.9.1
+2 CONC 876 (standesamtlich (STA_H_1876-017)) bzw. 12.9.1876 (kirchlich (HOR_KB006_2-027-01)) heiratete sie in Horneburg den Bäcker und Witwer Johann Hermann Sindern. Beide Einträge nennen exakt dasselbe Gebu
+2 CONC rtsdatum (25.4.1857), den Geburtsort Meckinghoven und die Eltern Wilhelm Sindern und Carolina Schlüter (verheiratet am 14.1.1840 in Datteln (DAT_KB020-055-03)). Da ihr Vater Wilhelm Sindern und ihr Sc
+2 CONC hwiegervater Johann Adolph Henrich Sindern (HOR_KB006_2-003-06) Brüder waren (beide Söhne des Meckinghovener Ackersmanns Johann Hermann Wilhelm Sindern und der Maria Elisabetha Huxel), waren Maria Sib
+2 CONC illa Sindern und ihr Ehemann Johann Hermann Sindern Cousin und Cousine 1. Grades.
+1 FAMC @F01409@
 1 FAMS @F01608@
 0 @I05883@ INDI
 1 NAME Francisca Johanna /Wieland/
@@ -63653,11 +63790,23 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02195%2Fmets.xml&tx_dlf[page]=62 (ID STA_S_1916-058)
 1 NOTE Sterbeeintrag Standesamt: Ackerer; Horneburg, Im Ort 5; † Horneburg, Im Ort 5
 1 NOTE Standesamt: geb. zu Meckinghoven; Eltern: Sohn des verstorbenen Schuhmachers Josef Sindern, zuletzt wohnhaft in Meckinghoven, und seiner verstorbenen Ehefrau Elisabeth geb. Stallherm, zuletzt wohnhaft in Recklinghausen; Ehe: verheiratet mit Josephine Elisabeth geb. Ketteler, wohnhaft in Horneburg, Im Ort 5
+1 CHR
+2 DATE 27 OCT 1856
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA5@
+3 PAGE KB024, Bild 24, Nr. 66: 27ten Oktober [1856]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB024/?pg=24 (ID DAT_KB024-024-04)
 1 NOTE Identifizierung: Heinrich (Johann) Sindern, geb. 25.10.1856 in Meckinghoven (DAT_KB024-024-04), Schneider, heiratete am 14.7.1877 Josephine Elisabeth Ketteler (HOR_KB008_1-004-02), (STA_H_1877-009). 1
 2 CONC 895 ließen Heinrich Sinder, Schneider und Tagelöhner, und Josephine Ketteler Augustin taufen (HOR_KB007-060-10), Vater, Mutter und Beruf wie bei den Geschwistern 1878–1892 (zuletzt (HOR_KB007-054-10))
 2 CONC ; Pate Wilhelm Stalherm stammt wohl aus der Familie seiner Mutter Elisabeth Stallherm. Ein anderes Paar dieses Namens ist nicht verzeichnet (von Jörg bestätigt 12/2026).
 1 NOTE Identifizierung: Am 25.5.1888 starb im Alter von einer halben Stunde ein unbenannter Sohn des Schneiders Heinrich Sindern und der Josephine geb. Ketteler in Horneburg Nr. 39 (STA_S_1888-049). Die Elte
 2 CONC rn heirateten am 14.7.1877 in Horneburg (HOR_KB008_1-004-02).
+1 NOTE Identifizierung: Heinrich Johann (in Horneburg Heinrich Theodor) Sindern wurde am 25.10.1856 in Meckinghoven geboren und am 27.10.1856 in Datteln als Sohn des Schusters Joseph Sindern und der Elisabet
+2 CONC h Stallherm (gelesen Stallkemm?) getauft (DAT_KB024-024-04). Seine Eltern hatten am 18.1.1853 in Datteln geheiratet (DAT_KB020-115-01). Am 9.7.1877 (standesamtlich (STA_H_1877-009)) bzw. 14.7.1877 (ki
+2 CONC rchlich (HOR_KB008_1-004-02)) heiratete er in Horneburg Josephine Elisabeth Ketteler; beide Einträge stimmen in Geburtsdatum (25.10.1856), Geburtsort Meckinghoven und dem Vater Joseph Sindern (Schuhma
+2 CONC cher in Meckinghoven) exakt überein. Über seinen Vater Heinrich Joseph Sindern (DAT_KB016-114-01) war er ein Enkel des Meckinghovener Stammvaters Johann Hermann Wilhelm Sindern und der Maria Elisabeth
+2 CONC a Huxel ( (HOR_KB003-018-09)) und damit ein Cousin 1. Grades von Wilhelm Peter Sindern (HOR_KB006_1-015-08) und Johann Hermann Sindern (HOR_KB006_1-009-01).
+1 FAMC @FA0037@
 1 FAMS @F01613@
 0 @I05902@ INDI
 1 NAME Anna Lina /Abenath/
@@ -67400,8 +67549,8 @@
 2 CONC .1887 (HOR_KB007-045-10). Die Mutter heißt in der Taufe Dina von der Wiede, Dina ist die Kurzform von Bernardine. Der Vater ist wie in der Heirat Kaufmann. (von Jörg bestätigt 12/2026)
 1 FAMC @F01625@
 0 @I06126@ INDI
-1 NAME Wilhelm /Feigeler/
-2 NICK Feigeler geb. Ketteler
+1 NAME Wilhelm /Teigeler/
+2 NICK Teigeler geb. Ketteler
 1 SEX M
 1 CHR
 2 DATE 11 MAY 1887
@@ -67410,12 +67559,8 @@
 2 SOUR @S57@
 3 PAGE KB007, Bild 45, S. 43: 11 Mai [1887]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=45 (ID HOR_KB007-045-11)
-1 NOTE Taufeintrag unsicher: Mutter_NN, Pate2, Bemerkung
+1 NOTE Taufeintrag unsicher: Pate2, Bemerkung
 1 FAMC @F01659@
-0 @I06127@ INDI
-1 NAME Agnes /Ketteler/
-1 SEX F
-1 FAMS @F01659@
 0 @I06128@ INDI
 1 NAME Elisabeth /Schönebeck/
 1 SEX F
@@ -98960,6 +99105,9 @@
 1 CHIL @I03762@
 1 CHIL @I04007@
 1 CHIL @I04077@
+1 CHIL @I04789@
+1 CHIL @I04947@
+1 CHIL @I05110@
 0 @F01128@ FAM
 1 HUSB @I03652@
 1 WIFE @I03653@
@@ -101688,8 +101836,16 @@
 0 @F01409@ FAM
 1 HUSB @I04947@
 1 WIFE @I04948@
+1 MARR
+2 DATE 14 JAN 1840
+2 PLAC Datteln, Westfalen, Deutschland
+2 NOTE Zeugen: Hermann Schulte, Henrich Luthe
+2 SOUR @SA21@
+3 PAGE KB020, Bild 55, Nr. 3: 14ten Januar [1840]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=55 (ID DAT_KB020-055-03)
 1 CHIL @I04946@
 1 CHIL @I05020@
+1 CHIL @I05882@
 0 @F01410@ FAM
 1 HUSB @I04952@
 1 WIFE @I04953@
@@ -102021,6 +102177,13 @@
 0 @F01447@ FAM
 1 HUSB @I05110@
 1 WIFE @I05111@
+1 MARR
+2 DATE 23 MAY 1843
+2 PLAC Datteln, Westfalen, Deutschland
+2 NOTE Zeugen: Carl Sindern, Hermann Pathe
+2 SOUR @SA21@
+3 PAGE KB020, Bild 71, Nr. 4: 23ten Mai [1843]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=71 (ID DAT_KB020-071-01)
 1 CHIL @I05109@
 1 CHIL @I05218@
 0 @F01448@ FAM
@@ -104552,7 +104715,7 @@
 3 PAGE STA_H_2101, Bild 50, Nr. 24: Waltrop am fünfzehnten November 1886
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02101%2Fmets.xml&tx_dlf[page]=50 (ID STA_H_1886-024)
 0 @F01659@ FAM
-1 WIFE @I06127@
+1 WIFE @I05220@
 1 CHIL @I06126@
 0 @F01660@ FAM
 1 HUSB @I06132@
@@ -109301,6 +109464,36 @@
 1 _AUSW J
 1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
 1 CHIL @A00050@
+0 @FA0034@ FAM
+1 HUSB @A00054@
+1 WIFE @A00053@
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @I04948@
+0 @FA0035@ FAM
+1 HUSB @A00056@
+1 WIFE @A00055@
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @I05111@
+0 @FA0036@ FAM
+1 HUSB @A00058@
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @A00057@
+0 @FA0037@ FAM
+1 HUSB @I05110@
+1 WIFE @A00057@
+1 MARR
+2 DATE 18 JAN 1853
+2 PLAC Datteln, Westfalen, Deutschland
+2 NOTE Zeugen: Henrich Stallherm, Wilhelm Brendick
+2 SOUR @SA21@
+3 PAGE KB020, Bild 115, Nr. 1: 18. Januar [1853]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB020/?pg=115 (ID DAT_KB020-115-01)
+1 _AUSW J
+1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
+1 CHIL @I05901@
 0 @S1@ SOUR
 1 TITL Kath. Kirchenbuch Horneburg, St. Maria Magdalena, KB001_1
 1 PUBL https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB001_1/
