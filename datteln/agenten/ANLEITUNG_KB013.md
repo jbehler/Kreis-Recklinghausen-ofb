@@ -3,7 +3,7 @@
 188 Bilder, lateinischer Fließtext ohne laufende Nummern, je Bild zwei schmale Seiten. Bild 1 ist der Umschlag, die Taufen beginnen auf Bild 2 im Mai 1784 und schließen an KB012 an. Pakete zu drei Bildern. Schreiber wechseln, spätere Seiten beim ersten Auftreten neu einlesen.
 
 ## Ablauf
-1. `python3 -X utf8 erfassung/paket.py datteln KB013` lädt das nächste Paket und erzeugt je Bild sechs Ausschnitte (L1–L3, dann R1–R3).
+1. `python3 -X utf8 erfassung/paket.py datteln KB013` lädt das nächste Paket und erzeugt je Bild sechs Ausschnitte (L1–L3, dann R1–R3). Sie sind nur 684 Pixel breit, zum Lesen auf etwa 1400 Pixel vergrößern und den Kontrast erhöhen.
 2. Je Bild `tiles/erfassung/DAT_KB013_<Bild>/lesung.kurz` schreiben, mit `--pruefen` prüfen, am Bild nachsehen, mit `--speichern` übernehmen. Erst danach das nächste Bild.
 3. Es gelten [erfassung/README.md](../../erfassung/README.md) und `AGENTS.md`.
 
@@ -13,6 +13,9 @@
 - `Vater_Ort_Hof` nur füllen, wenn ein Ort dasteht.
 - `KB_Seite`: Zählung oben auf der Seite (z. B. 92a, 93), rechte und linke Seite mit eigenem Kopf.
 - Bemerkung: ehelich oder unehelich, Monat oder Jahr „nach Folge“, wenn nicht ausgeschrieben, Stellvertreter (loco), Streichungen, Zusätze, spätere Vermerke, andere Hand, Fortsetzung auf der nächsten Seite.
+- Abkürzungen von Joannes so schreiben, wie sie dastehen (Joes, Jois), nicht ausschreiben.
+- „###“ am Eintrag kennzeichnet Nachträge außerhalb der Datumsfolge. Reihenfolge des Buches beibehalten und in der Bemerkung vermerken. Zwillinge als zwei Zeilen.
+- Jahresabschlüsse („47 Knaben, 47 Mädchen“) unter `!` erfassen und mit dem Bestand vergleichen, Abweichungen melden, nicht ausgleichen.
 - Eodem = gleicher Tag. 7bris/8bris/9bris/Xbris = September bis Dezember.
 - Durchgedrückte Tinte der Rückseite nicht als Text lesen. Unsicheres mit `?` am Wort und Feldname in `Unsicher`.
 
