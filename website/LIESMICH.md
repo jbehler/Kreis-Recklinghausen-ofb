@@ -48,8 +48,11 @@ Die Website übernimmt Titel, Datum und Seite aus dem Deutschen Zeitungsportal.
 
 **Oer** – `bauen.py` liest `oer/taufen_oer.csv`, `oer/heiraten_oer.csv` und `oer/sterbefaelle_oer.csv`. Die Sterbefälle
 1779–1781 stehen in KB003_3 und KB009. `oer/sterbefaelle_oer_dubletten.csv` (erzeugt `oer/sterbefaelle2csv.py` aus den
-Vermerken „auch OER_KB003_3-…“) sorgt dafür, dass sie nur einmal zählen, Haupteintrag ist KB009. Ein Familiennetz gibt es
-erst, wenn die Einträge verknüpft sind (`ofbNetze` in `index.html`).
+Vermerken „auch OER_KB003_3-…“) sorgt dafür, dass sie nur einmal zählen, Haupteintrag ist KB009. Das
+Familiennetz (`familiennetz_oer()`) entsteht aus `oer/ofb_personen.csv` und `oer/ofb_familien.csv` (`oer/ofb_link.py`).
+Es enthält auch Familien ohne Heiratseintrag, Personen-ID ist `OER00001` …, Familien-ID `OERF00001` ….
+Sterbefälle kommen aus der Spalte `Tod_ID`.
+`ortsnetz_ausgeben()` ist der gemeinsame Teil für Ahsen und Oer.
 
 **Familiennetz Ahsen** – `familiennetz_ahsen()` in `bauen.py` bildet Personen und Familien aus
 `ahsen/ofb_familien.csv` und nutzt für die Lage `netz_berechnen()` aus `horneburg/netzwerk.py`. Enthalten sind alle

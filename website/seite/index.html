@@ -106,7 +106,7 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
   <nav id="themen" aria-label="Themen" hidden></nav>
 <script>
 window.ofbOrte = ['Horneburg', 'Datteln', 'Waltrop', 'Ahsen', 'Oer'];
-window.ofbNetze = ['Horneburg', 'Ahsen'];   // Orte mit Familiennetz
+window.ofbNetze = ['Horneburg', 'Ahsen', 'Oer'];   // Orte mit Familiennetz
 window.ofbTafel = (ort, id) => {
   const version = document.documentElement.dataset.version;
   return 'ortsstammbaeume/' + ort.toLowerCase() + '/' + id + '.pdf' + (version ? '?v=' + version : '');
@@ -133,10 +133,10 @@ window.ofbZeige = () => {
     <p id="spitze"></p>
     <p id="totgeburten"></p>
     <p class="ofb-note" data-ort="Horneburg">Taufen sind bis 1904 erfasst, Heiraten bis 1922, Sterbefälle bis 1938 (ab 1925 nur aus dem Standesamt Waltrop). Standesamtliche Sterbefälle, die einem Kirchenbucheintrag zugeordnet sind, zählen nur einmal. KB014 (Aldekerk) ist nicht enthalten.</p>
-    <p class="ofb-note" data-ort="Datteln" hidden>Erfasst sind die Taufbücher KB028 (1878–1898) und KB024 (1854–1877) sowie die Anfänge von KB022 (ab 1840) und KB006 (ab 1695). Den genauen Stand zeigt der Bereich „Quellen“.</p>
+    <p class="ofb-note" data-ort="Datteln" hidden>Erfasst sind die Taufbücher KB012 (1775–1784), KB019 (1826–1839), KB022 (1840–1853), KB024 (1854–1877) und KB028 (1878–1898) sowie Teile von KB006, KB011 und KB016. Das Heiratsbuch KB020 (ab 1826) ist in Arbeit. Den genauen Stand zeigt der Bereich „Quellen“.</p>
     <p class="ofb-note" data-ort="Waltrop" hidden>Den Bearbeitungsstand der Tauf- und Sterbebücher zeigt der Bereich „Quellen“.</p>
     <p class="ofb-note" data-ort="Ahsen" hidden>Alle 7 Taufbücher (1715–1901, Dubletten der Parallelbücher KB003/KB004/KB005_1 zusammengeführt), die Heiratsbücher KB002_1, KB006, KB007, KB010, KB013 und KB019 (1746–1924) sowie die Sterbebücher KB002_4, KB005_2, KB008, KB011, KB014, KB016 und KB017 (1739–1918, ohne Juli 1828 bis 1832) sind erfasst. Heiraten und Sterbefälle, die in zwei Büchern stehen, zählen nur einmal. Den Stand zeigt der Bereich „Quellen“.</p>
-    <p class="ofb-note" data-ort="Oer" hidden>Erfasst sind die Taufen Ende 1725 bis April 1781 (KB003_1), die Heiraten 1736 bis April 1781 (KB003_2) und die Sterbefälle 1737 bis April 1781 (KB003_3). Das Sterbebuch KB009 reicht von 1779 bis Januar 1854. In den Büchern fehlen Sterbefälle von Ende 1746 bis Oktober 1749 und von Mitte Juli 1812 bis Ende 1814. Für Mai 1781 bis 1808 sowie 1812 bis 1814 ist keine Quelle für Taufen und Heiraten bekannt. Die Zivilstandsregister 1809–1811 sind in der ersten Ausfertigung erfasst, die zweite Ausfertigung folgt. Geburtsurkunden zählen dort als Taufen. Ab 1815 gibt es das Kirchenbuchduplikat im Landesarchiv (LA873): Daraus sind die Taufen bis 1856 erfasst, der Jahrgang 1829 fehlt im Band. Heiraten ab 1815 und Sterbefälle ab 1854 stehen noch aus. Sterbefälle, die in zwei Quellen stehen, zählen nur einmal. Neun Heiraten ohne Jahresangabe fehlen in den Zahlen. Den Stand zeigt der Bereich „Quellen“.</p>
+    <p class="ofb-note" data-ort="Oer" hidden>Erfasst sind die Taufen Ende 1725 bis April 1781 (KB003_1), die Heiraten 1736 bis April 1781 (KB003_2) und die Sterbefälle 1737 bis April 1781 (KB003_3). Das Sterbebuch KB009 reicht von 1779 bis Januar 1854. In den Büchern fehlen Sterbefälle von Ende 1746 bis Oktober 1749 und von Mitte Juli 1812 bis Ende 1814. Für Mai 1781 bis 1808 sowie 1812 bis 1814 ist keine Quelle für Taufen und Heiraten bekannt. Die Zivilstandsregister 1809–1811 sind in beiden Ausfertigungen erfasst. Eine Urkunde in beiden Ausfertigungen zählt nur einmal. Geburtsurkunden zählen dort als Taufen. Ab 1815 gibt es das Kirchenbuchduplikat im Landesarchiv (LA873): Daraus sind die Taufen und Heiraten 1815 bis 1874 und die Sterbefälle 1854 bis September 1874 erfasst. Im Band fehlen die Taufen und Heiraten von 1829 und die Heiraten von 1850. Vier Aufgebotsregister von 1809 und 1811 stehen noch aus. Sterbefälle, die in zwei Quellen stehen, zählen nur einmal. Neun Heiraten ohne Jahresangabe fehlen in den Zahlen. Den Stand zeigt der Bereich „Quellen“.</p>
     </details>
   </section>
 
@@ -230,15 +230,16 @@ window.ofbZeige = () => {
       </label>
     </div>
     <div data-draw="ortsstammbaeume" data-source="ortsstammbaeume"></div>
-    <p class="ofb-note" data-ort="Ahsen">In Ahsen beruhen viele Zuordnungen auf dem rechnerischen Vergleich von Taufen und Heiraten. Die Begründungen stehen bei der jeweiligen Person im Familiennetz.</p>
+    <p class="ofb-note" data-ort="Ahsen Oer">In Ahsen und Oer beruhen viele Zuordnungen auf dem rechnerischen Vergleich von Taufen und Heiraten. Die Begründungen stehen bei der jeweiligen Person im Familiennetz.</p>
   </section>
   <section class="ofb-card" id="netz">
     <div class="diagrammkopf">
       <h2>Familiennetz</h2>
       <a class="netz-link" data-seite="netz">Netz öffnen ↗</a>
     </div>
-    <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg Ahsen">—</div>
+    <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg Ahsen Oer">—</div>
     <p class="ofb-note" data-ort="Ahsen" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Taufen ohne passende Heirat und Sterbefälle fehlen noch. Die meisten Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person. Wer mehrmals heiratete und dessen Taufe nicht gefunden ist, erscheint mehrfach.</p>
+    <p class="ofb-note" data-ort="Oer" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Für 1782 bis 1808 fehlen Taufen und Heiraten, deshalb verbinden sich ältere und jüngere Familien selten. Eltern ohne Heiratseintrag stehen im Netz, wenn sie mehrere Kinder mit denselben Eltern haben oder ein Kind später in Oer heiratete. Brautleute ohne gefundene Taufe hängen an den Eltern, die ihr Heiratseintrag nennt. Bis etwa 1770 heißt die Mutter meist nur nach ihrem Mann, solche Taufen fehlen noch im Netz. Sterbefälle stehen bei der Person, wenn Alter, Eltern oder Ehepartner eindeutig passen. Vor 1821 gelingt das selten, weil die Einträge meist nur Name und Tag nennen. Die Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person.</p>
     <details class="hinweise"><summary>So liest du das Familiennetz</summary>
       <p>Für die größten Gruppen und Teilgruppen öffnet „Ortsstammbaum PDF“ die Druckvorlage. Sie enthält alle Generationen der Auswahl, auch bei aktivem Zeitstrahl.</p>
       <p>Kreise stehen für Personen, Rauten für Familien. Linien verbinden Personen mit ihren Familien. Gestrichelte Verbindungen stammen aus anderen Pfarreien. Die Farben unterscheiden Teilgruppen. Ihre Namen zeigen die häufigsten Familiennamen und den Zeitraum.</p>
@@ -336,7 +337,7 @@ body.netz-vollbild-offen { overflow: hidden; }
 </style>
 <script>
 (() => {
-  // Familiennetz Horneburg und Ahsen. Daten: daten/familiennetz.json bzw. familiennetz_ahsen.json
+  // Familiennetze. Daten: daten/familiennetz.json (Horneburg), familiennetz_ahsen.json, familiennetz_oer.json
   // (horneburg/netzwerk.py, Gruppen- und Kurznamen von website/bauen.py). Beim Ortswechsel wird das Netz neu aufgebaut.
   // knoten[i] = [ID, Name, x, y, ist_familie, komponente (1 = größte Gruppe), teilgruppe (größere Gruppen), verbundene Familien,
   //   auswärtig (1 = Person/Familie nur aus Kirchenbüchern anderer Pfarreien: verbindet Teilbäume, zählt aber nicht mit)]
@@ -538,7 +539,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     const suchtext = vorschlaege.map(klein);
     const alteSuchtexte = knoten.map((_, i) => klein(nameMitId(i)));
     const nachId = new Map(knoten.map((k, i) => [k[0], i]));
-    // Ahsen: Personen auch über Taufe oder Heirat finden, ältere Links nennen diese statt der festen ID.
+    // Ahsen und Oer: Personen auch über Taufe oder Heirat finden, ältere Links nennen diese statt der festen ID.
     const eintraege = daten.eintraege || {};
     for (const [eintrag, pid] of Object.entries(eintraege)) alteSuchtexte[nachId.get(pid)] += ' · ' + klein(eintrag);
     ofbMerkliste.umstellen(eintraege);
@@ -2036,7 +2037,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         el.classList.add('dash-skeleton');
         el.textContent = '—';
       }
-      const d = dash.data(ort === 'Horneburg' ? 'familiennetz' : 'familiennetz_ahsen');
+      const d = dash.data(ort === 'Horneburg' ? 'familiennetz' : 'familiennetz_' + ort.toLowerCase());
       if (d.status === 'loading') return;
       el.classList.remove('dash-skeleton');
       if (d.status !== 'ok' || !d.data || !Array.isArray(d.data.knoten)) {
@@ -2129,19 +2130,19 @@ body.netz-vollbild-offen { overflow: hidden; }
 
   <section class="ofb-card" id="heiratsalter">
     <h2>Heiratsalter nach Zeitpunkt der Hochzeit</h2>
-    <div class="ofb-bar" data-ort="Horneburg Ahsen">
+    <div class="ofb-bar" data-ort="Horneburg Datteln Ahsen">
       <select class="dash-select" id="ehe" aria-label="Welche Ehen">
         <option value="erste">erste Ehe</option>
         <option value="wieder">Wiederheirat (Witwer, Witwen)</option>
       </select>
     </div>
-    <div class="ofb-legend" data-ort="Horneburg Ahsen">
+    <div class="ofb-legend" data-ort="Horneburg Datteln Ahsen">
       <span><i class="ofb-sw" data-serie="0"></i>Männer</span>
       <span><i class="ofb-sw" data-serie="1"></i>Frauen</span>
     </div>
-    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="heiratchart" data-source="heiratsalter" data-ort="Horneburg Ahsen"></div>
-    <p class="ofb-err" data-ort="Datteln Waltrop Oer" hidden>Das Heiratsalter lässt sich berechnen, sobald Heiraten mit Altersangabe erfasst oder mit den Taufen verknüpft sind.</p>
-    <p class="ofb-note" data-ort="Horneburg Ahsen">Durchschnittsalter von Bräutigam und Braut bei Hochzeiten (Kirchenbuch, in Horneburg ab 1874 auch Standesamt). Das Alter stammt aus der Taufe, wenn sie der Person im OFB zugeordnet ist (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Alters- oder Geburtsangabe im Heiratseintrag; die meisten Heiratseinträge vor etwa 1810 nennen kein Alter. Kirchliche und standesamtliche Trauung desselben Paares zählen einmal. Wiederheirat: Der Eintrag nennt Witwer oder Witwe, oder die Person hat im OFB schon früher geheiratet. Eine frühere Ehe anderswo ist nicht immer erkennbar, einzelne Wiederheiraten können deshalb als erste Ehe zählen. Wiederheiraten sind selten und deshalb je 50 Jahre zusammengefasst. Hohle Punkte: weniger als 20 Personen, Zeiträume mit weniger als 5 fehlen. <span data-n="heiratstand"></span></p>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="heiratchart" data-source="heiratsalter" data-ort="Horneburg Datteln Ahsen"></div>
+    <p class="ofb-err" data-ort="Waltrop Oer" hidden>Das Heiratsalter lässt sich berechnen, sobald Heiraten mit Altersangabe erfasst oder mit den Taufen verknüpft sind.</p>
+    <p class="ofb-note" data-ort="Horneburg Datteln Ahsen">Durchschnittsalter von Bräutigam und Braut bei Hochzeiten (Kirchenbuch, in Horneburg ab 1874 auch Standesamt). Das Alter stammt aus der Taufe, wenn sie der Person im OFB zugeordnet ist (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Alters- oder Geburtsangabe im Heiratseintrag; die meisten Heiratseinträge vor etwa 1810 nennen kein Alter. In Datteln stammt das Alter bisher immer aus dem Heiratseintrag, weil die Heiraten noch nicht mit den Taufen verknüpft sind; unsicher gelesene Angaben zählen nicht. Kirchliche und standesamtliche Trauung desselben Paares zählen einmal. Wiederheirat: Der Eintrag nennt Witwer oder Witwe, oder die Person hat im OFB schon früher geheiratet. Eine frühere Ehe anderswo ist nicht immer erkennbar, einzelne Wiederheiraten können deshalb als erste Ehe zählen. Wiederheiraten sind selten und deshalb je 50 Jahre zusammengefasst. Hohle Punkte: weniger als 20 Personen, Zeiträume mit weniger als 5 fehlen. <span data-n="heiratstand"></span></p>
   </section>
 
   <section class="ofb-card" id="vornamen">
@@ -2174,20 +2175,20 @@ body.netz-vollbild-offen { overflow: hidden; }
     </div>
     <p class="ofb-note">Alle Bücher der Pfarrei bei Matricula, Stand 7.12.2026, dazu die erfassten Standesamtsregister. Offen sind Tauf-, Heirats- und Sterbebücher, die noch nicht erfasst sind. Ergänzend sind Abschriften, Register, Firmungen und historische Einträge. Zeitraum laut Matricula; bei erfassten Büchern zeigt der Tooltip die Jahre der erfassten Einträge. KB014 Horneburg (Kinder-Sterbefälle, Aldekerk) ist ausgeschlossen.</p>
     <h3 class="ofb-h3">Verknüpfungsvorschläge</h3>
-    <p class="ofb-err" data-ort="Datteln Waltrop Oer" hidden>Verknüpfungsvorschläge gibt es bisher für Horneburg und Ahsen. Für Datteln, Waltrop und Oer entstehen sie, sobald Taufen, Heiraten und Sterbefälle erfasst und verglichen sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
-    <div class="ofb-legend" data-ort="Horneburg Ahsen">
+    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Verknüpfungsvorschläge gibt es bisher für Horneburg, Ahsen und Oer. Für Datteln und Waltrop entstehen sie, sobald Taufen, Heiraten und Sterbefälle erfasst und verglichen sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
+    <div class="ofb-legend" data-ort="Horneburg Ahsen Oer">
       <span><i class="ofb-sw ofb-sw-dick" data-serie="1"></i>offen</span>
       <span><i class="ofb-sw ofb-sw-dick" data-serie="0"></i>Ja</span>
       <span><i class="ofb-sw ofb-sw-dick" data-serie="2"></i>Nein</span>
     </div>
-    <div class="ofb-chart dash-skeleton" data-draw="entschchart" data-source="entscheidungen" data-ort="Horneburg Ahsen"></div>
-    <p class="ofb-note" data-ort="Horneburg Ahsen">Offen sind Vorschläge aus verknuepfung_vorschlaege.csv ohne Entscheidung und Einträge mit „?“ in verknuepfungen_manuell.csv. Ja/Nein: Entscheidungen von Jörg.</p>
+    <div class="ofb-chart dash-skeleton" data-draw="entschchart" data-source="entscheidungen" data-ort="Horneburg Ahsen Oer"></div>
+    <p class="ofb-note" data-ort="Horneburg Ahsen Oer">Offen sind Vorschläge aus verknuepfung_vorschlaege.csv ohne Entscheidung und Einträge mit „?“ in verknuepfungen_manuell.csv. Ja/Nein: Entscheidungen von Jörg.</p>
   </section>
 
   <details id="methode">
     <summary>Quellen und Methode</summary>
     <p data-ort="Horneburg">Grundlage sind die katholischen Kirchenbücher von St. Maria Magdalena Horneburg (Matricula, Bistumsarchiv Münster) und für die Sterbefälle 1874–1938 die Register des Standesamts Waltrop (Landesarchiv NRW), wie sie im Projekt transkribiert sind. Gezählt wird nach dem Datum des Eintrags (Taufe, Trauung, Tod bzw. Begräbnis). Lücken und Sprünge in den Kurven können auch an fehlenden oder schwer lesbaren Seiten liegen. Die Familiennamen sind für diese Übersicht nach Schreibvarianten zusammengefasst; in den Daten bleiben sie quellengetreu.</p>
-    <p data-ort="Datteln" hidden>Grundlage sind die Taufbücher von St. Amandus Datteln (Matricula, Bistumsarchiv Münster), wie sie im Projekt transkribiert sind. Gezählt wird nach dem Taufdatum. Die Familiennamen sind für diese Übersicht nach gleich klingenden Schreibweisen zusammengefasst; in den Daten bleiben sie quellengetreu.</p>
+    <p data-ort="Datteln" hidden>Grundlage sind die Tauf- und Heiratsbücher von St. Amandus Datteln (Matricula, Bistumsarchiv Münster), wie sie im Projekt transkribiert sind. Gezählt wird nach dem Tauf- bzw. Heiratsdatum. Die Familiennamen sind für diese Übersicht nach gleich klingenden Schreibweisen zusammengefasst; in den Daten bleiben sie quellengetreu.</p>
     <p data-ort="Waltrop" hidden>Grundlage sind die erfassten Taufen und die Sterbeeinträge (mit Totgeburten und namenlos verstorbenen Kindern) aus den Kirchenbüchern von St. Peter Waltrop (Matricula, Bistumsarchiv Münster). Gezählt wird nach dem Tauf- oder Sterbedatum. Fehlt das Sterbedatum, zählt das Begräbnisdatum.</p>
     <p data-ort="Ahsen" hidden>Grundlage sind die katholischen Kirchenbücher von St. Marien Ahsen (Matricula, Bistumsarchiv Münster): alle 7 Taufbücher (1715–1901, Dubletten zusammengeführt) sowie die erfassten Heirats- und Sterbebücher. Gezählt wird nach dem Datum des Eintrags (Taufe, Trauung, Tod bzw. Begräbnis); Taufen und Heiraten sind bereits automatisch verknüpft (eindeutige Fälle) bzw. als Vorschläge für Jörg aufbereitet.</p>
     <p data-ort="Oer" hidden>Grundlage sind die katholischen Kirchenbücher von St. Peter und Paul in Oer (Matricula: Oer-Erkenschwick, Bistumsarchiv Münster), soweit sie erfasst sind. Gezählt wird nach dem Datum des Eintrags (Taufe, Trauung, Tod bzw. Begräbnis). Die Einträge sind noch nicht zu Personen und Familien verknüpft, deshalb gibt es für Oer noch kein Familiennetz. Die Familiennamen sind nur für diese Übersicht nach Schreibvarianten zusammengefasst. In den Daten bleiben sie quellengetreu.</p>
