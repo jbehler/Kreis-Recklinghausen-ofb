@@ -76,7 +76,7 @@ def main():
     ordner = ort / "agenten"
     if args.ort in {"ahsen", "oer", "datteln"} and art != "taufen":
         ordner /= art
-    anzahl = args.anzahl or (5 if buch in {"DAT_KB022", "WAL_KB028", "WAL_KB026", "WAL_KB022_1", "AHS_KB015"} else 3)
+    anzahl = args.anzahl or (5 if buch in {"DAT_KB013", "DAT_KB022", "WAL_KB028", "WAL_KB026", "WAL_KB022_1", "AHS_KB015"} else 3)
     davor = None
     if args.blind:
         paket = [args.bild]
@@ -128,7 +128,7 @@ def main():
     if args.detail:
         grenzen(*args.detail)
     text = args.layout == "text" if args.layout else (
-        buch in {"HOR_KB001_1", "HOR_KB002_1", "DAT_KB006", "DAT_KB007",
+        buch in {"HOR_KB001_1", "HOR_KB002_1", "DAT_KB006", "DAT_KB007", "DAT_KB013",
                  "AHS_KB001", "AHS_KB003", "AHS_KB004", "AHS_KB005_1",
                  "OER_KB003_1", "OER_KB003_2", "OER_KB003_3"}
         or buch.startswith("OER_ZR")

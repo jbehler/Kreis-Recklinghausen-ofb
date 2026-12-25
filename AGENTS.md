@@ -35,7 +35,7 @@ Scans werden deshalb **nicht** eingecheckt; sie lassen sich mit den Download-Skr
 
 ## Nur den passenden Arbeitsablauf laden
 
-- Kirchenbücher erfassen mit `python erfassung/paket.py <ort> <Signatur>`. Es gelten die Buchregeln im ausgegebenen Auftrag und [die Anleitung](erfassung/README.md). Je Bild prüfen und speichern, danach erst die Fertigmeldung. Bei vereinbarten Buchpaketen deren Größe einhalten, z. B. Datteln KB006 drei, KB022 fünf, Waltrop KB028 fünf. Fortschritt gezielt abfragen, große Dateien filtern.
+- Kirchenbücher erfassen mit `python erfassung/paket.py <ort> <Signatur>`. Es gelten die Buchregeln im ausgegebenen Auftrag und [die Anleitung](erfassung/README.md). Je Bild prüfen und speichern, danach erst die Fertigmeldung. Bei vereinbarten Buchpaketen deren Größe einhalten, z. B. Datteln KB006 drei, KB013 und KB022 fünf, Waltrop KB028 fünf. Fortschritt gezielt abfragen, große Dateien filtern.
 - [Aufbau und bisherige Abläufe](dokumentation/aufbau.md), [Buchbesonderheiten, Querverweise und P 7](dokumentation/projektstand.md), [Familienforschung](dokumentation/familienforschung.md). Für den aktuellen Stand gelten die Dateien vor historischen Notizen.
 - [Verknüpfungen](dokumentation/verknuepfungen.md) vor Änderungen am OFB lesen. Bei Änderungen an `ofb_link.py` mit `PYTHONHASHSEED=0` vorher und nachher vergleichen und `pruefe.py` ausführen.
 - Website nach [Arbeitsablauf](dokumentation/website.md) und `website/LIESMICH.md` bearbeiten. Bauen, lokal prüfen und Pull Request auf main erstellen.

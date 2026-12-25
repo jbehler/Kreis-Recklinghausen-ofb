@@ -8,6 +8,7 @@ REGELN = {
 }
 BESONDERHEITEN = {
     "DAT_KB006": "Unnummeriert. Seitenwechsel und Fortsetzungen vermerken. Alle Taufen erfassen. Suchauftrag Peler/Behler und Nebenfunde laut ANLEITUNG_KB006.md beachten.",
+    "DAT_KB013": "Latein, unnummeriert, je Bild zwei schmale Seiten. ANLEITUNG_KB013.md beachten, vor allem den Suchauftrag Johann Adolph Henrich Sindern (geb. um 1798) und alle Sindern-Nennungen.",
     "DAT_KB022": "Nummerierte namenlose Not-/Totgeburten mitzählen. Weber? und Höfner? laut Buchanleitung markieren.",
     "WAL_KB028": "Auch namenlose Totgeburten zählen für Bildposition und Jahrgang. Begräbnisort festhalten. Kleine Daten beim Alter übernehmen.",
     "WAL_KB026": "1874 schließt an KB022_1 an. Wohnort-Abkürzungen beibehalten.",
