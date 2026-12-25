@@ -5,7 +5,7 @@ Rekonstruktion der katholischen Familien aus Kirchenbüchern und Standesamtsregi
 - **Horneburg** (St. Maria Magdalena): Taufen, Heiraten, Sterbefälle aus den Kirchenbüchern (Matricula) und den Zweitschriften des Standesamts Waltrop (LAV NRW OWL, P 9/13); verknüpft zu Personen und Familien, Ausgabe als CSV und GEDCOM (`horneburg/horneburg_ofb.ged`).
 - **Datteln** (St. Amandus): Transkription der Taufbücher in Arbeit (`datteln/taufen_datteln.csv`).
 - **Waltrop** (St. Peter): angelegt (Bücherliste, Bildlisten, Anleitungsentwurf), Erfassung noch nicht begonnen.
-- **Oer** (St. Peter und Paul): Taufen bis 1781, 1809–1811 und 1815–1856, Heiraten bis 1781 und 1809–1811, Sterbefälle bis Januar 1854 erfasst (`oer/`).
+- **Oer** (St. Peter und Paul): Taufen und Heiraten bis 1781, 1809–1811 und 1815–1874, Sterbefälle bis 1874 erfasst, jeweils mit Lücken (`oer/`).
 
 Arbeitsweise, Regeln und aktueller Stand: siehe [AGENTS.md](AGENTS.md).
 Ausführliche Projektbeschreibung Horneburg: [horneburg/LIESMICH.md](horneburg/LIESMICH.md).

@@ -185,17 +185,20 @@ def ereignisse():
     for z in lies(HOR / "standesamt_sterbefaelle.csv"):
         if z["ID"] not in gleich:
             erg["Horneburg"].append(("Sterbefälle", z["Datum_Tod_ISO"], z))
-    # Kirchenbücher von Datteln, Waltrop, Ahsen und Oer
+    # Kirchenbücher von Datteln, Waltrop, Ahsen und Oer; Zweitschriften der Oerer Zivilstandsregister zählen nicht mit
+    zweit = oer_zweitschriften()
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
                       ("Ahsen", AHS / "taufen_ahsen.csv"), ("Oer", OER / "taufen_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
-                erg[ort].append(("Taufen", z["Datum_ISO"], z))
+                if z["ID"] not in zweit:
+                    erg[ort].append(("Taufen", z["Datum_ISO"], z))
     for ort, pfad in (("Ahsen", AHS / "heiraten_ahsen.csv"),   # jede Heirat einmal, siehe ahsen/heiraten2csv.py
                       ("Oer", OER / "heiraten_oer.csv")):
         if pfad.exists():
             for z in lies(pfad):
-                erg[ort].append(("Heiraten", z["Datum_ISO"], z))
+                if z.get("ID") not in zweit:
+                    erg[ort].append(("Heiraten", z["Datum_ISO"], z))
     # Derselbe Sterbefall in zwei Büchern zählt nur einmal (Haupteinträge: Ahsen KB008 und KB011, Oer KB009)
     dublette = {z["ID"] for p in (AHS / "sterbefaelle_ahsen_dubletten.csv", OER / "sterbefaelle_oer_dubletten.csv")
                 for z in lies(p)}
@@ -225,17 +228,24 @@ def sterbedatum(z):
     return z["Datum_Tod"] or z["Datum_Begraebnis"]
 
 
+def oer_zweitschriften():
+    """IDs der Taufen und Heiraten in Oer, die nur die zweite Ausfertigung einer Urkunde sind."""
+    return {z["ID"] for p in (OER / "taufen_oer_dubletten.csv", OER / "heiraten_oer_dubletten.csv") if p.exists() for z in lies(p)}
+
+
 def taufen_je_ort():
     t = {"Horneburg": lies(HOR / "taufen.csv")}
     for ort, pfad in (("Datteln", DAT / "taufen_datteln.csv"), ("Waltrop", WAL / "taufen_waltrop.csv"),
                       ("Ahsen", AHS / "taufen_ahsen.csv"), ("Oer", OER / "taufen_oer.csv")):
         t[ort] = lies(pfad) if pfad.exists() else []
+    zweit = oer_zweitschriften()
+    t["Oer"] = [z for z in t["Oer"] if z["ID"] not in zweit]
     return t
 
 
 # ---------------------------------------------------------------- Datensätze
 # Ganze Jahre ohne überlieferte Quelle: in der Zeitreihe leer (Lücke) statt 0.
-OHNE_QUELLE = {("Oer", "Heiraten"): {*range(1782, 1809)}, ("Oer", "Sterbefälle"): {1747, 1748, 1813, 1814}}
+OHNE_QUELLE = {("Oer", "Heiraten"): {*range(1782, 1809), 1812, 1813, 1814, 1829, 1850}, ("Oer", "Sterbefälle"): {1747, 1748, 1813, 1814}}
 
 
 def ds_jahre(erg, ziel):

@@ -527,6 +527,105 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Tauftag vor dem Geburtstag ohne erkennbaren Fehler: Tauftag des Buches als Datum_ISO, in Unsicher, beide Tage in die Bemerkung.
 - Taufende, die nicht Pfarrer sind (Vikar, Kaplan, Pater, Hebamme, Nachbarin), wörtlich in die Bemerkung.
 
+### Festlegungen aus LA873_1 Bilder 418–472 (1857–1862)
+- „X pro Y“ oder „X für Y“ bei den Paten: Y (der eigentliche Pate) ins Patenfeld, X mit Wortlaut in die Bemerkung. Fehlt bei Y der Vorname, nichts ergänzen.
+- „X pro patre“ oder „pro matre“: X vertritt den genannten Paten ebenso.
+- Geburtsmonat offenbar verschrieben: Wortlaut als Geburtstag stehen lassen, Vermutung in die Bemerkung, „Bemerkung“ in Unsicher.
+- Todestage in der Spalte Bemerkungen als „Randvermerk:“ übernehmen. Ebenso spätere Zusätze zu Heirat und Tod mit Registernummer, vollständig im Wortlaut.
+- Totgeborene mit Nummer sind normale Einträge, Datum_ISO ist der Geburtstag.
+- Stehen Nummern in vertauschter Folge, die Nummern des Buches behalten und mit `--luecke` belegen.
+
+### Festlegungen aus LA873_1 Bilder 479–531 (1863–1868)
+- Nottaufe mit späterer Ergänzung durch den Pfarrer („supplevit“, „complevit“): Datum_ISO ist der Tag der Nottaufe, Taufende die Hebamme, Tag und Wortlaut der Ergänzung in die Bemerkung.
+- „X, dafür Y“ bei den Paten: X ins Patenfeld, Y als Vertreter in die Bemerkung. „X für“ ohne weiteren Namen: Patenfeld leer, Wortlaut in die Bemerkung.
+- „patrini in Cathechismo“ und „Patronin Catechismo“: Namen ins Patenfeld, Zusatz in die Bemerkung.
+- Spalte ehelich oder unehelich leer und kein Vater: beides leer lassen und vermerken, nicht als sicher unehelich einstufen.
+
+### Festlegungen aus LA873_1 Bilder 538–597 (1869–1874)
+- Tauftag „resp.“ mit zwei Tagen: erster Tag als Datum_ISO, in Unsicher, Wortlaut in Datum_Quelle.
+- Tag in Wort und Ziffer verschieden: der Wert, der zum Tauftag passt, beide in die Bemerkung.
+- „X gnt Y jetzt Z“ beim Vater: ganzer Wortlaut in Vater_Nachname. Zweiter Rufname in Klammern: in runden Klammern in Mutter_Vorname.
+- Die Taufen enden im September 1874, beglaubigt am 19. November 1874. LA873_1 ist damit vollständig (1944 Taufen).
+
+### Hinweise zu LA873_2 (Heiraten 1815–1874)
+- Je Zeile eine Heirat über beide Seiten: Bräutigam mit Stand und Wohnort, dessen Eltern, Alter, Einwilligung der Eltern, frühere Ehe, dann dasselbe für die Braut, Tag der Trauung, Pfarrer und Zeugen.
+- Datum_ISO ist der Tag der Trauung. Stand, Wohnort und Alter in Br_Herkunft_Stand und Braut_Herkunft_Stand, Eltern mit Stand, Wohnort und Vermerk „tot“ in Br_Eltern und Braut_Eltern.
+- Frühere Ehe und Name des verstorbenen Ehepartners in Witwenstand, Wortlaut in die Bemerkung. Einwilligung, Dimissoriale, Dispens und Aufgebote in die Bemerkung.
+- „Witwe X geborne Y“: Braut_NN im Wortlaut, Feld in Unsicher nur, wenn unklar ist, welcher Name der Geburtsname ist.
+- 1817 und 1818 lateinisch und ohne Nummern. „Cessat“ bei Monaten und Spalten heißt „entfällt“. 1829 und 1850 fehlen im Band.
+- Dimissoriale ohne Trauung in Oer: nummerierte `!`-Zeile wie in KB003_2.
+
+### Festlegungen aus LA873_2 Bilder 8–139 (1815–1828)
+- 1815 beginnt mit Nr. 6, Nr. 1–5 fehlen in den Aufnahmen. 1817 steht nur ein Auszug mit zwei Heiraten, 1818 beginnt im April.
+- „war Ackersmann“ ohne Todesvermerk ist kein „tot“, nur den Wortlaut übernehmen.
+- „aus X“ nach zwei Zeugen: beiden zuschreiben und vermerken, wenn der Satzbau nicht klar nur den zweiten meint.
+- Uneheliche Braut oder unehelicher Bräutigam: nur die genannten Eltern eintragen, „illegitimus“ in die Bemerkung.
+- Fehlt im Buch ein Name (042-01 Braut), Feld leer, in Unsicher, nichts aus anderen Büchern ergänzen.
+- Frühere Ehe im selben Band: ID der früheren Heirat in die Bemerkung („frühere Ehe OER_…“), wenn Name und Umstände klar passen, sonst „vielleicht“.
+
+### Festlegungen aus LA873_2 Bilder 152–278 (1830–1842)
+- „Eltern todt“, „Vater todt“ in der Spalte der Einwilligung: „(tot)“ bei den Eltern, Wortlaut in die Bemerkung.
+- „X geb. Y“ beim Vater: wörtlich ins Elternfeld, vermutlich Geburtsname vor der Übernahme des Hofnamens, Vermerk.
+- „Wittwe X geb. Y“ bei der Braut: Braut_NN „Y Witwe X“, Wortlaut in die Bemerkung. Steht der Geburtsname zuerst („Y, Wittwe Henrich X“), so übernehmen.
+- Unmögliche Altersangabe (18 Monate) unverändert übernehmen, Feld in Unsicher.
+- Alter und Einwilligung in vertauschten Spalten: richtig zuordnen und vermerken.
+- Wohnort oder Stand nicht genannt: nur das Alter eintragen, nichts ergänzen.
+- Nur „die Mutter X“ genannt: so ins Elternfeld. „wohl unehelich, nur die Mutter genannt“ in die Bemerkung, „unehelich“ ohne „wohl“ nur, wenn es im Buch steht.
+- 1843 ist eine Abschrift vom 1. März 1853. 1846 steht Nr. 6 im Buch vor Nr. 5.
+
+### Festlegungen aus LA873_2 Bilder 365–474 (1851–1862)
+- Name von Braut und Vater verschieden geschrieben (Oberhach/Oberhag): beide wörtlich, Vermerk.
+- Als Witwe bezeichnet, in der Spalte aber „unverehelicht“: als Witwe führen, Widerspruch vermerken.
+- Im Buch freigelassener Name: `…` oder leeres Feld, Feld in Unsicher, „im Buch freigelassen“ in die Bemerkung.
+- Anderer Trauender als der Pfarrer: „getraut von …“ wörtlich in die Bemerkung, Verwandtschaft (frater sponsi, avunculus) mit Übersetzung.
+- „conversa“ (übergetreten), Dispens, Auswanderung und ähnliche Zusätze wörtlich in die Bemerkung.
+- Tod der Eltern steht nur in der Spalte der Einwilligung, nicht beim Namen.
+
+### Festlegungen aus LA873_2 Bilder 483–600 (1863–1874)
+- Name im Falz oder am Rand abgerissen: nur das Sichtbare und `…`, Feld in Unsicher. Den Rest nicht aus der Taufe ergänzen, sondern in der Bemerkung nennen (524-04 „Maria Anton…“).
+- Nur die Väter genannt (1863, 1868, 1869): nur diese eintragen. „Eltern todt“ dann nur beim Vater als (tot).
+- 1871 andere Hand in lateinischer Schulschrift, die 7 sieht wie eine 9 aus.
+- 1869 steht Nr. 8 vor Nr. 7. LA873_2 ist vollständig erfasst.
+
+### Hinweise zu LA873_3 (Sterbefälle ab 1854)
+- Tabelle wie KB009, eine Zeile über beide Seiten: Nummer, Name, Stand, Alter (Jahre, Monate, Tage), Hinterbliebene, Tag und Stunde des Todes, Krankheit, Arzt, Tag der Beerdigung, Ort. Felder und Bemerkung wie bei KB009 (Festlegungen dort).
+- 1854 Nr. 1–3 stehen auch in KB009 (121-09, 121-10, 122-01): vollständig nach dem eigenen Wortlaut erfassen, „auch OER_KB009-…“ mit den Abweichungen in die Bemerkung. KB009 nicht ändern.
+- Ab 1857 steht beim Kind oft nur der Vorname, der Familienname steht beim Vater: NN vom Vater übernehmen und vermerken.
+- „X geb. Y“ bei einem Mann (1854 Nr. 8, 1859 Nr. 5): Wortlaut ins Namensfeld, vermutlich Geburtsname vor der Übernahme des Hofnamens.
+- Totgeborene mit eigener Nummer sind Einträge. Fehlen Tage, Feld leer und Vermerk.
+
+#### Festlegungen 1854–1859 (LA873_3, Bilder 398–448)
+- 1855 bis 1859 steht beim Kind meist nur der Vater: Eltern = Vater, „Mutter nicht genannt“ in die Bemerkung.
+- Totgeburt ohne Todestag: `Datum_Tod` leer, Geburtstag aus LA873_1 nur mit ID in die Bemerkung. „Gleich nach der Geburt gestorben“ ist keine Totgeburt.
+- „Wwe X, jetzt Ehefrau Y“ als Elternangabe: Wortlaut ins Feld Eltern.
+- Zusätze wie „arm“ und „zuletzt ohne Arzt“ wörtlich in die Bemerkung.
+- Beglaubigung mit offenbar falschem Jahr (1856 statt 1857): gemeintes Datum in `Datum_ISO`, Feld in Unsicher, Wortlaut in die Bemerkung.
+- Zweite Lesung am Bild auch für Umschläge und Schreiben.
+- Familie Christopher Rensing gnt Timpert, Rademacher in Sinsen (Frauen Anna Maria Timpert und Francisca Vortmann, Kinder und Enkel): Jörg hat „Rensing“ festgelegt (12/2026). Bei dieser Familie „Rensing“ eintragen, eine andere Lesung in die Bemerkung. Für andere Personen gilt weiter das Bild.
+
+#### Festlegungen 1860–1865 (LA873_3, Bilder 455–508)
+- Offensichtlich falscher Begräbnismonat: gemeintes Datum in `Datum_Begraebnis`, Feld in Unsicher, Wortlaut in `Datum_Quelle` und Bemerkung.
+- Begräbnis im Folgejahr: im ISO-Feld das Jahr des Begräbnisses.
+- Vater ausdrücklich Witwer: „(Wittwer)“ hinter dem Beruf im Feld Eltern.
+- „jetzige Ehefrau des …“ bei der Mutter: Wortlaut in Eltern, NN von der Mutter.
+- Schreibfehler des Buchs stehen lassen und vermerken. Stehen Nummern vertauscht, Nummern des Buchs behalten und mit `--luecke` belegen.
+- Beglaubigung ohne Tag: `Datum_ISO` nur Jahr und Monat.
+- Weicht der Vorname bei Taufe und Tod ab, beide Lesungen stehen lassen, „wohl das Kind aus …“ in die Bemerkung (496-01 Maria Angela, Taufe 482-09 Maria Augusta, beide am Bild bestätigt).
+
+#### Festlegungen 1866–1871 (LA873_3, Bilder 515–568)
+- Ab 1870 steht bei Ehefrauen oft der Geburtsname in der Namensspalte und der Ehename beim Stand („Ehefrau X“): NN = Name der Namensspalte, „Ehefrau X“ in Stand_Beruf_Ort, Vermerk in die Bemerkung. Bis 1869 lautet NN „X geb. Y“. Bei Auswertungen beides beachten.
+- Schräge Linien in der Spalte Hinterbliebene ordnen linke und rechte Seite einander zu, wenn die rechte Seite verrutscht ist (567, Nr. 17–22, am Bild bestätigt). Mit Geburt + Alter = Todestag gegenprüfen und je Eintrag vermerken.
+- „gnt“ vor einem Rufnamen gehört ins Feld VN.
+- Kind einer Witwe: Eltern = Wortlaut zur Mutter, NN = ihr Ehename.
+- Vater nur in der Spalte Hinterbliebene genannt: ins Feld Eltern, Vermerk.
+- Tag in Wort und Ziffer verschieden: der zum Begräbnis passende Wert, Feld in Unsicher, beide in die Bemerkung.
+
+#### Festlegungen 1872–1874 (LA873_3, Bilder 575–604, Teil vollständig)
+- „Wittwe“ mit vollem Namen des Mannes: Ehepartner eintragen. Nur Familienname („Wittwe Kühler“) oder zweimal verwitwet: Ehepartner leer, Wortlaut in Stand_Beruf_Ort.
+- Todestag nicht zwischen zwei Tagen zu entscheiden: `Datum_Tod` nur Jahr und Monat, beide Tage in `Datum_Quelle`.
+- „todtgebornes“ gestrichen und durch „gleich gestorben“ ersetzt: keine Totgeburt.
+- 602-01 (Kind Feiertag, Tod 27.1.1874) und Taufe LA873_1-593-05 (geb. 29.1.1874): Widerspruch steht so im Buch, beide Bilder geprüft.
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.

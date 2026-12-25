@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Fügt die Agenten-Transkriptionen der Oerer Taufbücher (St. Peter und Paul) zu taufen_oer.csv zusammen
 (Spaltenformat wie ahsen/taufen_ahsen_alle.csv).
-Doppelt geführte Bücher (Zivilstandsregister) sind noch nicht abgeglichen, jeder Eintrag steht einzeln.
+Erzeugt außerdem taufen_oer_dubletten.csv: Urkunden der Zweitschriften (ZR002, ZR004, ZR006) mit dem Vermerk
+„Zweitschrift, auch OER_ZR…“ in der Bemerkung. Haupteintrag ist die erste Ausfertigung.
 Aufruf: python3 oer/oer2csv.py   (Dateien oer/agenten/<SIG>_<von>-<bis>.txt)
 """
 import csv, glob, os, re
@@ -51,6 +52,14 @@ with open(f"{D}/taufen_oer_sonstiges.csv", "w", encoding="utf-8-sig", newline=""
     csv.writer(fh, delimiter=";").writerows(
         [["Signatur", "Bild", "Seite_oder_Art", "Inhalt", "..."]] + sonst
     )
+
+doppelt = sorted((k, m) for k in rows if rows[k]["Signatur"].startswith("ZR")
+                 for m in re.findall(r"Zweitschrift, auch (OER_ZR\d{3}-\d{3}-\d\d)", rows[k]["Bemerkung"]))
+for paar in doppelt:
+    if paar[1] not in rows:
+        fehler.append(f"{' / '.join(paar)}: Verweis auf unbekannten Eintrag {paar[1]}")
+with open(f"{D}/taufen_oer_dubletten.csv", "w", encoding="utf-8-sig", newline="") as fh:
+    csv.writer(fh, delimiter=";").writerows([["ID", "Haupteintrag"]] + doppelt)
 
 print(f"{len(rows)} Taufen -> taufen_oer.csv; {len(sonst)} sonstige Einträge")
 for x in fehler:
