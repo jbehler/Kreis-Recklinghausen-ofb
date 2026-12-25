@@ -581,6 +581,19 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - „conversa“ (übergetreten), Dispens, Auswanderung und ähnliche Zusätze wörtlich in die Bemerkung.
 - Tod der Eltern steht nur in der Spalte der Einwilligung, nicht beim Namen.
 
+### Festlegungen aus LA873_2 Bilder 483–600 (1863–1874)
+- Name im Falz oder am Rand abgerissen: nur das Sichtbare und `…`, Feld in Unsicher. Den Rest nicht aus der Taufe ergänzen, sondern in der Bemerkung nennen (524-04 „Maria Anton…“).
+- Nur die Väter genannt (1863, 1868, 1869): nur diese eintragen. „Eltern todt“ dann nur beim Vater als (tot).
+- 1871 andere Hand in lateinischer Schulschrift, die 7 sieht wie eine 9 aus.
+- 1869 steht Nr. 8 vor Nr. 7. LA873_2 ist vollständig erfasst.
+
+### Hinweise zu LA873_3 (Sterbefälle ab 1854)
+- Tabelle wie KB009, eine Zeile über beide Seiten: Nummer, Name, Stand, Alter (Jahre, Monate, Tage), Hinterbliebene, Tag und Stunde des Todes, Krankheit, Arzt, Tag der Beerdigung, Ort. Felder und Bemerkung wie bei KB009 (Festlegungen dort).
+- 1854 Nr. 1–3 stehen auch in KB009 (121-09, 121-10, 122-01): vollständig nach dem eigenen Wortlaut erfassen, „auch OER_KB009-…“ mit den Abweichungen in die Bemerkung. KB009 nicht ändern.
+- Ab 1857 steht beim Kind oft nur der Vorname, der Familienname steht beim Vater: NN vom Vater übernehmen und vermerken.
+- „X geb. Y“ bei einem Mann (1854 Nr. 8, 1859 Nr. 5): Wortlaut ins Namensfeld, vermutlich Geburtsname vor der Übernahme des Hofnamens.
+- Totgeborene mit eigener Nummer sind Einträge. Fehlen Tage, Feld leer und Vermerk.
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
