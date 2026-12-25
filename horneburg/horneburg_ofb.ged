@@ -53121,8 +53121,13 @@
 1 NOTE Sterbeeintrag Standesamt: Witwe; Horneburg; † Horneburg Nr. 13/2
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Tochter des Händlers Joseph Ketteler und der Franziska Schwarzhoff; Ehe: Witwe des Schneiders Heinrich Teigeler
 1 NOTE WikiTree: https://www.wikitree.com/wiki/Ketteler-23
+1 NOTE Identifizierung: Maria Agnes Ketteler, getauft am 11.3.1848 (HOR_KB006_1-022-08), war die Ehefrau des am 1.4.1879 verstorbenen Schneiders Heinrich Teigeler (HOR_KB008_2-030-04) (STA_S_1879-020). Am 5.
+2 CONC 5.1887 brachte sie als Witwe einen unehelichen Sohn Wilhelm zur Welt, getauft am 11.5.1887 (HOR_KB007-045-11) (Mutter „Wittwe Agnes Teigeler geb. Ketteler“, zuvor mit Kurrent-T als Feigeler? gelesen, 
+2 CONC ebenso beim Tod ihrer Tochter Francisca am 2.5.1887 (HOR_KB008_2-040-04) und bei ihrem eigenen Tod am 5.2.1888 (HOR_KB008_2-041-05) (STA_S_1888-012)). (Lesung und Verknüpfung von Jörg bestätigt 12/202
+2 CONC 6)
 1 FAMC @F01433@
 1 FAMS @F01587@
+1 FAMS @F01659@
 0 @I05221@ INDI
 1 NAME Henrich Adolph /Tillmann/
 1 SEX M
@@ -67544,8 +67549,8 @@
 2 CONC .1887 (HOR_KB007-045-10). Die Mutter heißt in der Taufe Dina von der Wiede, Dina ist die Kurzform von Bernardine. Der Vater ist wie in der Heirat Kaufmann. (von Jörg bestätigt 12/2026)
 1 FAMC @F01625@
 0 @I06126@ INDI
-1 NAME Wilhelm /Feigeler/
-2 NICK Feigeler geb. Ketteler
+1 NAME Wilhelm /Teigeler/
+2 NICK Teigeler geb. Ketteler
 1 SEX M
 1 CHR
 2 DATE 11 MAY 1887
@@ -67554,12 +67559,8 @@
 2 SOUR @S57@
 3 PAGE KB007, Bild 45, S. 43: 11 Mai [1887]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB007/?pg=45 (ID HOR_KB007-045-11)
-1 NOTE Taufeintrag unsicher: Mutter_NN, Pate2, Bemerkung
+1 NOTE Taufeintrag unsicher: Pate2, Bemerkung
 1 FAMC @F01659@
-0 @I06127@ INDI
-1 NAME Agnes /Ketteler/
-1 SEX F
-1 FAMS @F01659@
 0 @I06128@ INDI
 1 NAME Elisabeth /Schönebeck/
 1 SEX F
@@ -104714,7 +104715,7 @@
 3 PAGE STA_H_2101, Bild 50, Nr. 24: Waltrop am fünfzehnten November 1886
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02101%2Fmets.xml&tx_dlf[page]=50 (ID STA_H_1886-024)
 0 @F01659@ FAM
-1 WIFE @I06127@
+1 WIFE @I05220@
 1 CHIL @I06126@
 0 @F01660@ FAM
 1 HUSB @I06132@
