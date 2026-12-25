@@ -5236,7 +5236,7 @@ I05216;Josepha Bernadina Francisca;Elfert;w;1848-01-23;HOR_KB006_1-022-05;;;;F01
 I05217;Theodora Elisabeth;Frohnen;w;1848-01-27;HOR_KB006_1-022-06;;;;F01461;;;;;
 I05218;Antonia Sibilla;Sindern;w;1848-02-29;HOR_KB003-037-03;;;;F01447;;;;;
 I05219;Johann Henrich;Stoltenbur;m;1848-03-07;HOR_KB006_1-022-07;;;;F01462;;;;;
-I05220;Maria Agnes;Ketteler;w;1848-03-11;HOR_KB006_1-022-08;;1888-02-05;HOR_KB008_2-041-05, STA_S_1888-012;F01433;F01587;Ketteler-23;;;
+I05220;Maria Agnes;Ketteler;w;1848-03-11;HOR_KB006_1-022-08;;1888-02-05;HOR_KB008_2-041-05, STA_S_1888-012;F01433;F01587, F01659;Ketteler-23;;;
 I05221;Henrich Adolph;Tillmann;m;1848-03-12;HOR_KB006_1-022-09;;1878-06-16;HOR_KB008_2-028-04, STA_S_1878-059;F01407;;;;;
 I05222;Julia Josephina Henrietta Clara;Möller;w;1848-05-25;HOR_KB006_1-023-01;;;;F01410;;;;;
 I05223;Josepha;Spörkel;w;1848-06-19;HOR_KB006_1-023-02;;1861-01-21;HOR_KB006_3-039-03;F01383;;;;;
@@ -6132,8 +6132,7 @@ I06121;Antonia Bernardine;Wieland;w;1887-03-08;HOR_KB007-045-07;1914-07-08 (HOR_
 I06122;Antonette;Gellenbeck;w;1887-03-13;HOR_KB007-045-08;1912-05-14 (HOR_KB009_1-016-03);;;F01652;F01998;Gellenbeck-14;;;
 I06123;Gertrud Josephine;Rombeck;w;1887-04-17;HOR_KB007-045-09;1909-06-16 (HOR_KB009_1-012-06);;;F01630;F01960;;;;
 I06124;Maria Louise;Schulte;w;1887-04-26;HOR_KB007-045-10;;;;F01625;;;;;
-I06126;Wilhelm;Feigeler geb. Ketteler;m;1887-05-11;HOR_KB007-045-11;;;;F01659;;;;;
-I06127;Agnes;Ketteler;w;;;;;;;F01659;;;;
+I06126;Wilhelm;Teigeler geb. Ketteler;m;1887-05-11;HOR_KB007-045-11;;;;F01659;;;;;
 I06128;Elisabeth;Schönebeck;w;;;;1887-05-11;HOR_KB008_2-040-06, STA_S_1887-048;;;;;;
 I06129;Clara;Lugge;w;;;;1887-05-11;STA_S_1887-049;;;;;;
 I06130;Friederich Wilhelm;Bergforth gt. Küper;m;1887-05-25;HOR_KB007-046-01;1920-02-04 (HOR_KB009_1-021-07);;;F01655;F02050;Bergforth-18;;;
