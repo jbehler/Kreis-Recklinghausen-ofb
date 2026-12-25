@@ -17,6 +17,7 @@
 ;Eltern->Heirat;OER_LA873_2-366-07:F;OER_LA873_2-139-02;Eltern = Brautpaar (Franz Joseph Albrink ⚭ Maria Wilhelmina Hans gnt Welmann 1828-02-04), 3.9 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-366-08:F;OER_LA873_2-041-01;Eltern = Brautpaar (Henrich Ossenkamp ⚭ Elisabeth Hillebrand 1819-01-19), 6.2 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-376-04:F;OER_LA873_2-051-02;Eltern = Brautpaar (Wilhelm Osterhoff ⚭ Gertrud Lemloe geborne Höver 1820-05-30), 6.2 Jahre nach der Heirat
+;Eltern->Heirat;OER_LA873_2-376-06:F;OER_LA873_2-104-01;Eltern = Brautpaar (Henrich Göddeken gnt Osterhoff ⚭ Anna Maria Sÿbilla Imenkamp 1824-11-01), 3.2 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-377-02:B;OER_LA873_2-051-01;Eltern = Brautpaar (Christopher Kyckum genannt Hölscher ⚭ Francisca Ostrop 1820-04-25), 1.3 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-377-05:B;OER_LA873_2-089-01;Eltern = Brautpaar (Friederich Bertel ⚭ Maria Sybilla Önting? 1823-04-29), 4.3 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-397-02:B;OER_LA873_2-010-04;Eltern = Brautpaar (Caspar Kuhr ⚭ Agnes Schwacke 1816-11-14), 7.2 Jahre nach der Heirat
@@ -27,6 +28,7 @@
 ;Eltern->Heirat;OER_LA873_2-415-02:B;OER_LA873_2-051-04;Eltern = Brautpaar (Joannes Joseph Melchior Wilms genannt Schaefers ⚭ Maria Catharina Koop genannt Backmerhoff 1820-10-31), 1.1 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-415-04:B;OER_LA873_2-041-05;Eltern = Brautpaar (Henrich Vortmann ⚭ Maria Catharina Albrink 1819-05-09), 5.9 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-423-01:F;OER_LA873_2-090-01;Eltern = Brautpaar (Melchior Gerts gnt Feiertag ⚭ Elisabeth Elfert 1823-06-05), 3.7 Jahre nach der Heirat
+;Eltern->Heirat;OER_LA873_2-423-03:F;OER_LA873_2-103-01;Eltern = Brautpaar (Franz Joseph Appelhoff ⚭ Sÿbilla Withöft 1824-05-04), 4.1 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-423-05:F;OER_LA873_2-172-02;Eltern = Brautpaar (Johann Henrich Kühler ⚭ Anna Elisabeth Cruse gnt Frohnen 1832-08-30), 0.3 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-433-03:B;OER_LA873_2-131-02;Eltern = Brautpaar (Hermann Hilbring ⚭ Bernardina Coerts 1827-07-31), 0.9 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-433-05:B;OER_LA873_2-163-06;Eltern = Brautpaar (Joh. Henrich Cruse ⚭ Elisabeth Heck 1831-10-25), 0.0 Jahre nach der Heirat
@@ -44,6 +46,7 @@
 ;Eltern->Heirat;OER_LA873_2-464-07:B;OER_LA873_2-090-01;Eltern = Brautpaar (Melchior Gerts gnt Feiertag ⚭ Elisabeth Elfert 1823-06-05), 7.4 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-474-01:B;OER_LA873_2-201-08;Eltern = Brautpaar (Fr. Henrich Brüninghoff gnt Bönte ⚭ Maria Catharina Rensing 1835-11-24), 0.3 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-474-02:B;OER_LA873_2-211-07;Eltern = Brautpaar (Henrich Wember ⚭ Anna Maria Elisabeth Uhlenbrock 1836-11-22), 1.4 Jahre nach der Heirat
+;Eltern->Heirat;OER_LA873_2-474-04:B;OER_LA873_2-103-01;Eltern = Brautpaar (Franz Joseph Appelhoff ⚭ Sÿbilla Withöft 1824-05-04), 1.6 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-474-06:B;OER_LA873_2-153-02;Eltern = Brautpaar (Henrich Lehners ⚭ Anna Maria Elisabeth (Angela gnt) Maÿ 1830-02-16), 0.9 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-474-06:F;OER_LA873_2-211-03;Eltern = Brautpaar (Joh. Henrich Frohnen gnt Cruse ⚭ Anna Maria Josepha Klodt gnt Rietmann 1836-10-16), 0.9 Jahre nach der Heirat
 ;Eltern->Heirat;OER_LA873_2-474-08:F;OER_LA873_2-201-10;Eltern = Brautpaar (Franz Beckhoff ⚭ Angela Elisabeth Hörster 1835-11-24), 4.6 Jahre nach der Heirat
@@ -190,6 +193,7 @@
 ;Geschwister;OER_LA873_1-038-11;OER_LA873_2-254-05:B;gleiche Eltern (Franz Albrink und Gert. Burstedde alias Müller), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-039-01;OER_LA873_2-288-06:F;gleiche Eltern (Henrich Hillbrand und Angela Schmatter), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-039-04;OER_ZR001-025-01;gleiche Eltern (Theodor Biermann und Christina Biermann genannt Joist), keine Heirat gefunden
+;Geschwister;OER_LA873_1-048-04;OER_LA873_1-028-07;gleiche Eltern (Henrich Lantermann und Maria Catharina Bressers), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-048-06;OER_ZR003-011-01;gleiche Eltern (Henrich Forck und Angela Forck genannt Hülsman), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-048-07;OER_ZR003-019-01;gleiche Eltern (Wilhelm Backmerhoff und Gertrud Backmerhoff genannt Redeman), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-048-08;OER_LA873_2-120-03:F;gleiche Eltern (Joseph Huxel und Elisabeth Böhmer), keine Heirat gefunden
@@ -252,7 +256,6 @@
 ;Geschwister;OER_LA873_1-111-11;OER_LA873_1-101-01;gleiche Eltern (Theodor Kühlmann und Angela Leichohr), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-112-04;OER_LA873_1-074-03;gleiche Eltern (Joseph Corts gnt Merten und Anna Maria Mertens), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-112-05;OER_ZR001-024-01;gleiche Eltern (Melchior Rüping und Anna Maria Rüping genannt Wisen), keine Heirat gefunden
-;Geschwister;OER_LA873_1-112-06;OER_LA873_1-099-09;gleiche Eltern (Franz Albrinck und Maria Sÿbilla Schwacke), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-117-02;OER_LA873_1-048-09;gleiche Eltern (Henrich Göddeken genannt Denninghaus und Gertrud Vollmer), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-117-04;OER_ZR001-025-01;gleiche Eltern (Theodor Biermann und Christina Biermann genannt Joist), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-117-07;OER_LA873_1-028-07;gleiche Eltern (Henrich Lantermann und Maria Catharina Bressers), keine Heirat gefunden
@@ -268,7 +271,6 @@
 ;Geschwister;OER_LA873_1-128-01;OER_LA873_2-474-05:F;gleiche Eltern (Theodor Denninghaus und M. Cath. Dobbeling), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-128-06;OER_LA873_2-454-11:B;gleiche Eltern (Wilhelm Köper und Elisabeth Kranefeld), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-128-08;OER_LA873_1-110-05;gleiche Eltern (Theodor Ader und Anna Maria Schneider), keine Heirat gefunden
-;Geschwister;OER_LA873_1-128-09;OER_LA873_1-111-05;gleiche Eltern (Friederich Bertel und Maria Sÿbilla Öüting), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-129-04;OER_LA873_2-288-04:F;gleiche Eltern (Wilhelm Michelt und Gertrud Schäfers), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-129-05;OER_LA873_1-074-03;gleiche Eltern (Joseph Corts gnt Merten und Anna Maria Mertens), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-129-08;OER_LA873_1-086-04;gleiche Eltern (Franz Ridder gnt Böcker und Elisabeth Böcker), keine Heirat gefunden
@@ -298,7 +300,6 @@
 ;Geschwister;OER_LA873_1-161-02;OER_LA873_1-137-05;gleiche Eltern (Wilhelm Heuver und Angela Hummeltenberg), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-169-03;OER_LA873_1-128-04;gleiche Eltern (Johann Joseph Bocken gnt Joist und Gertrud Joist), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-169-06;OER_LA873_1-074-01;gleiche Eltern (Wilhelm Sonnenschein und Theresia Piper), keine Heirat gefunden
-;Geschwister;OER_LA873_1-169-08;OER_LA873_1-099-09;gleiche Eltern (Franz Albrinck und Maria Sÿbilla Schwacke), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-169-09;OER_LA873_2-474-05:F;gleiche Eltern (Theodor Denninghaus und M. Cath. Dobbeling), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-169-11;OER_LA873_1-128-05;gleiche Eltern (Christopher Rüping gnt Huxel und Elisabeth Huxel), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-170-02;OER_LA873_2-433-06:B;gleiche Eltern (Henrich Vortmann und Angela Gremm), keine Heirat gefunden
@@ -323,7 +324,6 @@
 ;Geschwister;OER_LA873_1-198-07;OER_LA873_1-039-05;gleiche Eltern (Henrich Hake und Elisabeth Prior), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-198-08;OER_LA873_1-039-05;gleiche Eltern (Henrich Hake und Elisabeth Prior), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-198-09;OER_LA873_1-188-03;gleiche Eltern (Christopher Rensing gnt Timpert und Francisca Vortmann), keine Heirat gefunden
-;Geschwister;OER_LA873_1-198-10;OER_LA873_2-474-04:B;gleiche Eltern (Franz Appelhoff und Sibilla Witthöft), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-198-11;OER_LA873_1-128-07;gleiche Eltern (Ferdinand Wellmann und Magdalena Backhaus), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-207-01;OER_LA873_1-074-01;gleiche Eltern (Wilhelm Sonnenschein und Theresia Piper), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-207-04;OER_LA873_1-151-02;gleiche Eltern (Franz Ader und Elisabeth Merten), keine Heirat gefunden
@@ -333,7 +333,6 @@
 ;Geschwister;OER_LA873_1-207-11;OER_LA873_2-397-05:B;gleiche Eltern (Joh. Stephan Trottenberg und Angela Wilms), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-208-05;OER_LA873_1-128-04;gleiche Eltern (Johann Joseph Bocken gnt Joist und Gertrud Joist), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-208-10;OER_LA873_1-129-02;gleiche Eltern (Friderich Kemna und Anna Maria Osterhoff), keine Heirat gefunden
-;Geschwister;OER_LA873_1-209-06;OER_LA873_1-188-04;gleiche Eltern (Reinold Schürmann und Sibilla Degener), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-217-02;OER_LA873_1-189-06;gleiche Eltern (Melchior Hasenkamp und Angela Otto), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-217-07;OER_LA873_1-169-02;gleiche Eltern (Johann Kühler und Elisabeth Melchers), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-217-08;OER_LA873_1-150-06;gleiche Eltern (Hermann Otto und Francisca Ridbrock), keine Heirat gefunden
@@ -346,12 +345,10 @@
 ;Geschwister;OER_LA873_1-227-01;OER_LA873_1-188-02;gleiche Eltern (Henrich Schröder und Maria Cathar. Havermann), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-227-10;OER_LA873_1-086-04;gleiche Eltern (Franz Ridder gnt Böcker und Elisabeth Böcker), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-228-04;OER_LA873_1-208-09;gleiche Eltern (Johann Hesterkamp und Wilhelmina Merten), keine Heirat gefunden
-;Geschwister;OER_LA873_1-228-09;OER_LA873_1-197-11;gleiche Eltern (Hermann Hedding gnt Bertelt und Maria Sibilla Önting), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-228-12;OER_LA873_1-151-02;gleiche Eltern (Franz Ader und Elisabeth Merten), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-229-01;OER_LA873_1-217-05;gleiche Eltern (Johann Olfens gnt Hummeltenberg und Anna Maria Catharina Lappe), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-237-06;OER_LA873_1-128-04;gleiche Eltern (Johann Joseph Bocken gnt Joist und Gertrud Joist), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-237-12;OER_LA873_1-129-02;gleiche Eltern (Friderich Kemna und Anna Maria Osterhoff), keine Heirat gefunden
-;Geschwister;OER_LA873_1-237-15;OER_LA873_1-188-04;gleiche Eltern (Reinold Schürmann und Sibilla Degener), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-238-08;OER_LA873_2-504-08:B;gleiche Eltern (Friderich Baals und Elisabeth Beckhoff), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-238-09;OER_LA873_1-169-02;gleiche Eltern (Johann Kühler und Elisabeth Melchers), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-238-12;OER_LA873_1-149-08;gleiche Eltern (Leonard Pieper und Gertrud Redemann), keine Heirat gefunden
@@ -364,7 +361,6 @@
 ;Geschwister;OER_LA873_1-249-05;OER_LA873_1-188-02;gleiche Eltern (Henrich Schröder und Maria Cathar. Havermann), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-250-01;OER_LA873_1-219-02;gleiche Eltern (Joseph Cruse gnt Plessen und Elisabeth Merten), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-250-03;OER_LA873_1-117-08;gleiche Eltern (Wilhelm Heüwer und Angela Humelten), keine Heirat gefunden
-;Geschwister;OER_LA873_1-250-05;OER_LA873_1-197-11;gleiche Eltern (Hermann Hedding gnt Bertelt und Maria Sibilla Önting), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-250-08;OER_LA873_2-397-05:B;gleiche Eltern (Joh. Stephan Trottenberg und Angela Wilms), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-251-01;OER_LA873_1-128-04;gleiche Eltern (Johann Joseph Bocken gnt Joist und Gertrud Joist), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-251-07;OER_LA873_1-227-02;gleiche Eltern (Wilhelm Schämann und Catharina Elisabeth Honneken), keine Heirat gefunden
@@ -372,7 +368,6 @@
 ;Geschwister;OER_LA873_1-251-10;OER_LA873_1-228-05;gleiche Eltern (Johann Stöve und Anna Maria Sieger), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-252-05;OER_LA873_1-217-05;gleiche Eltern (Johann Olfens gnt Hummeltenberg und Anna Maria Catharina Lappe), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-260-08;OER_LA873_1-208-09;gleiche Eltern (Johann Hesterkamp und Wilhelmina Merten), keine Heirat gefunden
-;Geschwister;OER_LA873_1-262-02;OER_LA873_1-188-04;gleiche Eltern (Reinold Schürmann und Sibilla Degener), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-262-05;OER_LA873_1-219-02;gleiche Eltern (Joseph Cruse gnt Plessen und Elisabeth Merten), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-262-08;OER_LA873_2-464-06:F;gleiche Eltern (Anton Fimbler und Theresia Hils), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-263-04;OER_LA873_1-180-05;gleiche Eltern (Joseph Frentrop gnt Dickmann und Elisabeth Biermann), keine Heirat gefunden
@@ -390,7 +385,6 @@
 ;Geschwister;OER_LA873_1-285-05;OER_LA873_2-464-06:F;gleiche Eltern (Anton Fimbler und Theresia Hils), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-285-12;OER_LA873_1-208-09;gleiche Eltern (Johann Hesterkamp und Wilhelmina Merten), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-286-01;OER_LA873_1-217-05;gleiche Eltern (Johann Olfens gnt Hummeltenberg und Anna Maria Catharina Lappe), keine Heirat gefunden
-;Geschwister;OER_LA873_1-286-02;OER_LA873_1-188-04;gleiche Eltern (Reinold Schürmann und Sibilla Degener), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-286-05;OER_LA873_1-238-10;gleiche Eltern (Henrich Rüping und Anna Maria Fork), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-286-08;OER_LA873_1-252-03;gleiche Eltern (Wilhelm Ferlmann? und Gertrud Bockloh), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-286-15;OER_LA873_1-188-03;gleiche Eltern (Christopher Rensing gnt Timpert und Francisca Vortmann), keine Heirat gefunden
@@ -582,7 +576,6 @@
 ;Geschwister;OER_LA873_1-572-07;OER_LA873_1-460-01;gleiche Eltern (Johann Teigeler und Gertrud Schornberg), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-572-08;OER_LA873_1-561-04;gleiche Eltern (Johann Henrich Rölver gnt Rüping und Anna Maria Hülsmann), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-572-09;OER_LA873_1-539-03;gleiche Eltern (Reinold Schürmann und Antonetta Schulte), keine Heirat gefunden
-;Geschwister;OER_LA873_1-585-07;OER_LA873_1-560-02;gleiche Eltern (Joseph Brinkmann und Aloysia Uhlenbrock), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-585-08;OER_LA873_1-540-08;gleiche Eltern (Henrich Luog und Aloysia Schmidt), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-585-09;OER_LA873_1-550-02;gleiche Eltern (Wilhelm Schwill und Gertrud Knepper), keine Heirat gefunden
 ;Geschwister;OER_LA873_1-586-09;OER_LA873_1-460-01;gleiche Eltern (Johann Teigeler und Gertrud Schornberg), keine Heirat gefunden
@@ -698,7 +691,6 @@
 ;Geschwister;OER_LA873_2-415-07:B;OER_LA873_2-376-05:F;gleiche Eltern (Henrich Melchers und Gertrud Schäpers), keine Heirat gefunden
 ;Geschwister;OER_LA873_2-415-07:F;OER_LA873_1-002-07;gleiche Eltern (Hermann Brochman und Mari Josepha Bresser), keine Heirat gefunden
 ;Geschwister;OER_LA873_2-423-02:B;OER_LA873_1-061-06;gleiche Eltern (Henrich Ridder und Mechtildis Hülsenbusch), keine Heirat gefunden
-;Geschwister;OER_LA873_2-423-03:F;OER_LA873_2-474-04:B;gleiche Eltern (Franz Appelhoff und Sibilla Witthöft), keine Heirat gefunden
 ;Geschwister;OER_LA873_2-423-04:F;OER_LA873_2-474-05:F;gleiche Eltern (Theodor Denninghaus und M. Cath. Dobbeling), keine Heirat gefunden
 ;Geschwister;OER_LA873_2-433-01:B;OER_LA873_2-254-08:F;gleiche Eltern (Henr. Wember und Wilhelmina Klud?), keine Heirat gefunden
 ;Geschwister;OER_LA873_2-433-04:B;OER_LA873_2-474-05:F;gleiche Eltern (Theodor Denninghaus und M. Cath. Dobbeling), keine Heirat gefunden
@@ -869,6 +861,7 @@
 ;Heirat->Taufe;OER_LA873_2-366-07:F;OER_LA873_1-169-01;"Anna Maria Elisabeth (1832-01-09); errechneter Geburtstag 1832-01-09 passt (1 Tage Abstand); Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-366-08:B;OER_LA873_1-086-07;"Franz (1823-09-20); errechneter Geburtstag 1823-09-19 passt (0 Tage Abstand); Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-366-08:F;OER_LA873_1-110-06;"Anna Maria (1825-03-28); errechneter Geburtstag 1825-03-27 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Heirat->Taufe;OER_LA873_2-376-06:F;OER_LA873_1-127-01;"Anna Maria Gertrudis (1827-01-27); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-377-02:B;OER_LA873_1-060-04;"Joannes Christopher (1821-08-05); errechneter Geburtstag 1821-08-04 passt (1 Tage Abstand); Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-377-04:B;OER_LA873_1-111-04;"Henrich Ignatius (1825-08-21); errechneter Geburtstag 1825-08-19 passt (0 Tage Abstand); Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-377-04:F;OER_LA873_1-100-08;"Maria Josepha (1824-08-20); errechneter Geburtstag 1824-08-19 passt (0 Tage Abstand); Vater passt; Mutter passt"
@@ -895,7 +888,7 @@
 ;Heirat->Taufe;OER_LA873_2-415-04:B;OER_LA873_1-110-04;"Hermann (1825-03-18); errechneter Geburtstag 1825-03-17 passt (0 Tage Abstand); Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-415-05:F;OER_LA873_1-118-04;"Anna Maria Josephina (1826-08-10); errechneter Geburtstag 1826-08-08 passt (0 Tage Abstand); Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-415-08:B;OER_LA873_1-149-03;"Henrich (1830-01-09); errechneter Geburtstag 1830-01-07 passt (0 Tage Abstand); Vater passt; Mutter heißt in der Taufe Anna Maria Leichhauer"
-;Heirat->Taufe;OER_LA873_2-423-03:F;OER_LA873_1-136-01;"Maria Sÿbilla Catharina (1828-06-22); errechneter Geburtstag 1828-06-21 passt (0 Tage Abstand); Vater passt; Mutter heißt in der Taufe Sÿbilla Witthöft"
+;Heirat->Taufe;OER_LA873_2-423-03:F;OER_LA873_1-136-01;"Maria Sÿbilla Catharina (1828-06-22); errechneter Geburtstag 1828-06-21 passt (0 Tage Abstand); Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-423-04:F;OER_LA873_1-073-01;"Anna Maria Gertrudis (1822-03-12); errechneter Geburtstag 1822-03-11 passt (0 Tage Abstand); Vater passt; Mutter heißt in der Taufe Maria Elisabeth Dobbeling"
 ;Heirat->Taufe;OER_LA873_2-423-05:F;OER_LA873_1-170-11;"Gertrudis (1832-12-19); errechneter Geburtstag 1832-12-20 passt (1 Tage Abstand); Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-433-01:F;OER_LA873_1-237-03;"Maria Sibilla (1839-01-22); errechneter Geburtstag 1839-01-23 passt (2 Tage Abstand); Vater passt; Mutter heißt in der Taufe Anna Maria Beckmann"
@@ -932,7 +925,7 @@
 ;Heirat->Taufe;OER_LA873_2-474-01:B;OER_LA873_1-207-08;"Johann Henrich (1836-03-02); errechneter Geburtstag 1836-03-01 passt (0 Tage Abstand); Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-474-02:B;OER_LA873_1-228-01;"Johann Henrich (1838-04-30); errechneter Geburtstag 1838-04-29 passt; Vorname des Vaters passt, Mutter passt; Familienname weicht ab, in der Taufe Henrich Wenber und Elisabeth Uhlenbrock"
 ;Heirat->Taufe;OER_LA873_2-474-03:F;OER_LA873_1-199-02;"Anna Maria Elisabeth (1835-08-24); errechneter Geburtstag 1835-08-24 passt (1 Tage Abstand); Vater passt; Mutter heißt in der Taufe Anna Maria Vogelsang"
-;Heirat->Taufe;OER_LA873_2-474-04:B;OER_LA873_1-112-03;"Joannes Hermann (1825-12-05); errechneter Geburtstag 1825-12-04 passt (0 Tage Abstand); Vater passt; Mutter heißt in der Taufe Maria Sÿbilla Withöff"
+;Heirat->Taufe;OER_LA873_2-474-04:B;OER_LA873_1-112-03;"Joannes Hermann (1825-12-05); errechneter Geburtstag 1825-12-04 passt (0 Tage Abstand); Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-474-06:B;OER_LA873_1-159-01;"Josephus (1831-01-02); errechneter Geburtstag 1831-01-01 passt (0 Tage Abstand); Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-474-06:F;OER_LA873_1-218-11;"Maria Elisabeth (1837-09-13); Alter passt auf 10 Tage; Vater passt; Mutter passt"
 ;Heirat->Taufe;OER_LA873_2-474-07:B;OER_LA873_1-028-14;"Johan Henrich Nicolaus (1818-10-06); errechneter Geburtstag 1818-10-06 passt (0 Tage Abstand); Vater passt; Mutter passt"
@@ -1262,6 +1255,7 @@
 ;Taufe->Heirat;OER_LA873_1-099-01;OER_LA873_2-042-03;Eltern = Brautpaar (Henrich Hillebrand ⚭ Angela Schmatter 1819-12-05), 4.1 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-099-03;OER_LA873_2-010-04;Eltern = Brautpaar (Caspar Kuhr ⚭ Agnes Schwacke 1816-11-14), 7.2 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-099-08;OER_LA873_2-041-04;Eltern = Brautpaar (Theodor Göddeken genannt Dennighaus ⚭ Maria Catharina Dolbelings 1819-02-21), 5.1 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-099-09;OER_LA873_2-089-05;Eltern = Brautpaar (Franz Albrinck ⚭ Maria Sybilla Schwacke 1823-06-03), 0.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-099-10;OER_LA873_2-089-03;Eltern = Brautpaar (Henrich Joseph Breumen gnt Jans ⚭ Anna Maria Gahlmann 1823-05-13), 0.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-100-01;OER_LA873_2-032-05;Eltern = Brautpaar (Peter Breker ⚭ Maria Fleitmann 1818-11-18), 5.4 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-100-02;OER_LA873_2-051-02;Eltern = Brautpaar (Wilhelm Osterhoff ⚭ Gertrud Lemloe geborne Höver 1820-05-30), 3.9 Jahre nach der Heirat
@@ -1276,9 +1270,11 @@
 ;Taufe->Heirat;OER_LA873_1-110-08;OER_LA873_2-103-02;Eltern = Brautpaar (Henrich Schwacke ⚭ Anna Maria Albrinck 1824-05-25), 0.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-111-02;OER_LA873_2-104-01;Eltern = Brautpaar (Henrich Göddeken gnt Osterhoff ⚭ Anna Maria Sÿbilla Imenkamp 1824-11-01), 0.7 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-111-03;OER_LA873_2-114-02;Eltern = Brautpaar (Joannes Schmatter ⚭ Francisca Leimkühler 1825-06-12), 0.2 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-111-05;OER_LA873_2-089-01;Eltern = Brautpaar (Friederich Bertel ⚭ Maria Sybilla Önting? 1823-04-29), 2.4 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-111-07;OER_LA873_2-104-02;Eltern = Brautpaar (Joseph Ronte? ⚭ Angela Forcke 1824-11-23), 0.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-112-02;OER_LA873_2-042-03;Eltern = Brautpaar (Henrich Hillebrand ⚭ Angela Schmatter 1819-12-05), 6.0 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-112-03;OER_LA873_2-103-01;Eltern = Brautpaar (Franz Joseph Appelhoff ⚭ Sÿbilla Withöft 1824-05-04), 1.6 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-112-06;OER_LA873_2-089-05;Eltern = Brautpaar (Franz Albrinck ⚭ Maria Sybilla Schwacke 1823-06-03), 2.5 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-112-07;OER_LA873_2-051-01;Eltern = Brautpaar (Christopher Kyckum genannt Hölscher ⚭ Francisca Ostrop 1820-04-25), 5.7 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-117-03;OER_LA873_2-103-04;Eltern = Brautpaar (Hermann Herenpoth ⚭ Anna Maria Francisca Sÿbilla Hilbrinck 1824-10-21), 1.3 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-117-05;OER_LA873_2-041-06;Eltern = Brautpaar (Theodor Lantermann ⚭ Gertrud Beckmann 1819-05-18), 6.8 Jahre nach der Heirat
@@ -1292,6 +1288,7 @@
 ;Taufe->Heirat;OER_LA873_1-127-07;OER_LA873_2-103-02;Eltern = Brautpaar (Henrich Schwacke ⚭ Anna Maria Albrinck 1824-05-25), 2.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-128-02;OER_LA873_2-104-02;Eltern = Brautpaar (Joseph Ronte? ⚭ Angela Forcke 1824-11-23), 2.6 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-128-03;OER_LA873_2-114-04;Eltern = Brautpaar (Henrich Cornelis ⚭ Anna Maria Elisabeth Dobbeling 1825-07-17), 2.0 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-128-09;OER_LA873_2-089-01;Eltern = Brautpaar (Friederich Bertel ⚭ Maria Sybilla Önting? 1823-04-29), 4.3 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-128-10;OER_LA873_2-120-05;Eltern = Brautpaar (Joes Henrich Straetner gnt Beckmann ⚭ Anna Maria Wember 1826-11-28), 0.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-129-06;OER_LA873_2-090-03;Eltern = Brautpaar (Henrich Steven ⚭ Maria Catharina Berns 1823-06-26), 4.4 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-135-02;OER_LA873_2-139-02;Eltern = Brautpaar (Franz Joseph Albrink ⚭ Maria Wilhelmina Hans gnt Welmann 1828-02-04), 0.1 Jahre nach der Heirat
@@ -1333,6 +1330,7 @@
 ;Taufe->Heirat;OER_LA873_1-169-04;OER_LA873_2-103-04;Eltern = Brautpaar (Hermann Herenpoth ⚭ Anna Maria Francisca Sÿbilla Hilbrinck 1824-10-21), 7.4 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-169-05;OER_LA873_2-089-04;Eltern = Brautpaar (Christopher Rensing gnt Backmann? ⚭ Anna Maria Timpert 1823-06-03), 8.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-169-07;OER_LA873_2-163-02;Eltern = Brautpaar (Johann Hofmann ⚭ Elisabeth Bönte 1831-05-08), 0.9 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-169-08;OER_LA873_2-089-05;Eltern = Brautpaar (Franz Albrinck ⚭ Maria Sybilla Schwacke 1823-06-03), 8.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-169-10;OER_LA873_2-163-04;Eltern = Brautpaar (Johann Brune ⚭ Anna Maria Schmudde gnt Stübbe 1831-07-05), 0.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-169-12;OER_LA873_2-010-04;Eltern = Brautpaar (Caspar Kuhr ⚭ Agnes Schwacke 1816-11-14), 15.5 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-170-01;OER_LA873_2-163-03;Eltern = Brautpaar (Joh. Hermann Hedding ⚭ Maria Sÿbilla Önting Witwe Bertelt 1831-05-31), 1.3 Jahre nach der Heirat
@@ -1356,6 +1354,7 @@
 ;Taufe->Heirat;OER_LA873_1-180-03;OER_LA873_2-114-01;Eltern = Brautpaar (Johann Christopher Ludwig Schütze ⚭ Maria Catharina Leichauer 1825-01-16), 8.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-180-04;OER_LA873_2-153-04;Eltern = Brautpaar (Johann Theodor Herenpoth ⚭ Anna Maria Ridbrock 1830-08-10), 3.2 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-188-01;OER_LA873_2-163-02;Eltern = Brautpaar (Johann Hofmann ⚭ Elisabeth Bönte 1831-05-08), 2.7 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-188-04;OER_LA873_2-172-03;Eltern = Brautpaar (Johann Reinold Schüermann ⚭ Elisabeth Sÿbilla Degener 1832-11-27), 1.3 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-188-05;OER_LA873_2-090-01;Eltern = Brautpaar (Melchior Gerts gnt Feiertag ⚭ Elisabeth Elfert 1823-06-05), 10.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-188-07;OER_LA873_2-120-05;Eltern = Brautpaar (Joes Henrich Straetner gnt Beckmann ⚭ Anna Maria Wember 1826-11-28), 7.3 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-188-10;OER_LA873_2-051-05;Eltern = Brautpaar (Hermann Rötger ⚭ Elisabeth Kyckum genannt Hölscher 1820-11-21), 13.5 Jahre nach der Heirat
@@ -1379,8 +1378,10 @@
 ;Taufe->Heirat;OER_LA873_1-197-08;OER_LA873_2-139-03;Eltern = Brautpaar (Joannes Jodocus Wilhelmus Brinkmann ⚭ Anna Maria Wiedenhöfer 1828-04-27), 6.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-197-09;OER_LA873_2-032-05;Eltern = Brautpaar (Peter Breker ⚭ Maria Fleitmann 1818-11-18), 16.2 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-197-10;OER_LA873_2-163-08;Eltern = Brautpaar (Joh. Henrich Joseph Schröder ⚭ Anna Isabella Brauckmann 1831-11-15), 3.3 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-197-11;OER_LA873_2-163-03;Eltern = Brautpaar (Joh. Hermann Hedding ⚭ Maria Sÿbilla Önting Witwe Bertelt 1831-05-31), 3.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-198-01;OER_LA873_2-131-02;Eltern = Brautpaar (Hermann Hilbring ⚭ Bernardina Coerts 1827-07-31), 7.6 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-198-03;OER_LA873_2-182-10;Eltern = Brautpaar (Johann Teigeler ⚭ Maria Cath. Wölters 1833-11-26), 1.3 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-198-10;OER_LA873_2-103-01;Eltern = Brautpaar (Franz Joseph Appelhoff ⚭ Sÿbilla Withöft 1824-05-04), 11.2 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-199-01;OER_LA873_2-191-08;Eltern = Brautpaar (Joseph Leichhauer ⚭ Josepha Luig 1834-11-25), 0.7 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-199-02;OER_LA873_2-191-07;Eltern = Brautpaar (Christopher Kloodt gnt Böcker ⚭ Anna Maria Vogelsang 1834-11-25), 0.7 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-199-03;OER_LA873_2-191-05;Eltern = Brautpaar (Wilhelm Rüping ⚭ Elisabeth Michelt 1834-11-11), 0.8 Jahre nach der Heirat
@@ -1407,6 +1408,7 @@
 ;Taufe->Heirat;OER_LA873_1-209-03;OER_LA873_2-191-01;Eltern = Brautpaar (Johann Tappe ⚭ Elisabeth Honeken 1834-02-11), 2.6 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-209-04;OER_LA873_2-201-06;Eltern = Brautpaar (Wilhelm Schulte ⚭ Elisabeth Tögemann 1835-11-17), 0.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-209-05;OER_LA873_2-211-01;Eltern = Brautpaar (Henrich Lemloe ⚭ Maria Catharina Schemann 1836-07-10), 0.3 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-209-06;OER_LA873_2-172-03;Eltern = Brautpaar (Johann Reinold Schüermann ⚭ Elisabeth Sÿbilla Degener 1832-11-27), 4.0 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-209-07;OER_LA873_2-182-09;Eltern = Brautpaar (Henrich Köper ⚭ Maria Elisab. Schlüter 1833-11-24), 3.0 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-209-08;OER_LA873_2-201-07;Eltern = Brautpaar (Johann Joseph Lemloe ⚭ Catharina Prüsener 1835-11-19), 1.0 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-209-09;OER_LA873_2-153-02;Eltern = Brautpaar (Henrich Lehners ⚭ Anna Maria Elisabeth (Angela gnt) Maÿ 1830-02-16), 6.8 Jahre nach der Heirat
@@ -1441,6 +1443,7 @@
 ;Taufe->Heirat;OER_LA873_1-228-03;OER_LA873_2-201-07;Eltern = Brautpaar (Johann Joseph Lemloe ⚭ Catharina Prüsener 1835-11-19), 2.6 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-228-06;OER_LA873_2-139-03;Eltern = Brautpaar (Joannes Jodocus Wilhelmus Brinkmann ⚭ Anna Maria Wiedenhöfer 1828-04-27), 10.2 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-228-07;OER_LA873_2-182-07;Eltern = Brautpaar (Joh. Bernard Wm Böcker gnt Schäfers ⚭ Maria Cath. Wilms gnt Schäfers 1833-10-15), 4.8 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-228-09;OER_LA873_2-163-03;Eltern = Brautpaar (Joh. Hermann Hedding ⚭ Maria Sÿbilla Önting Witwe Bertelt 1831-05-31), 7.3 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-228-10;OER_LA873_2-201-08;Eltern = Brautpaar (Fr. Henrich Brüninghoff gnt Bönte ⚭ Maria Catharina Rensing 1835-11-24), 2.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-228-11;OER_LA873_2-191-02;Eltern = Brautpaar (Hermann Grudmann ⚭ Anna Maria Magdalena Kötte gnt Bussmann 1834-05-13), 4.3 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-229-02;OER_LA873_2-221-08;Eltern = Brautpaar (Henr. Wilhelm Koop gnt Backerhoff ⚭ Anna Maria Angela Evers gnt Hardick 1837-11-21), 0.9 Jahre nach der Heirat
@@ -1461,6 +1464,7 @@
 ;Taufe->Heirat;OER_LA873_1-237-11;OER_LA873_2-042-03;Eltern = Brautpaar (Henrich Hillebrand ⚭ Angela Schmatter 1819-12-05), 19.2 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-237-13;OER_LA873_2-077-01;Eltern = Brautpaar (Christopher Ulenbrok ⚭ Regina Berlin 1822-02-14), 17.1 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-237-14;OER_LA873_2-114-01;Eltern = Brautpaar (Johann Christopher Ludwig Schütze ⚭ Maria Catharina Leichauer 1825-01-16), 14.2 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-237-15;OER_LA873_2-172-03;Eltern = Brautpaar (Johann Reinold Schüermann ⚭ Elisabeth Sÿbilla Degener 1832-11-27), 6.3 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-238-02;OER_LA873_2-139-02;Eltern = Brautpaar (Franz Joseph Albrink ⚭ Maria Wilhelmina Hans gnt Welmann 1828-02-04), 11.2 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-238-03;OER_LA873_2-231-03;Eltern = Brautpaar (Johann Plessmann ⚭ Anna Maria Catharina Kranefeld 1838-05-20), 0.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-238-04;OER_LA873_2-231-07;Eltern = Brautpaar (Theodor Rensmann ⚭ Maria Catharina Biermann 1838-10-07), 0.5 Jahre nach der Heirat
@@ -1496,6 +1500,7 @@
 ;Taufe->Heirat;OER_LA873_1-249-10;OER_LA873_2-163-08;Eltern = Brautpaar (Joh. Henrich Joseph Schröder ⚭ Anna Isabella Brauckmann 1831-11-15), 8.5 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-250-02;OER_LA873_2-201-10;Eltern = Brautpaar (Franz Beckhoff ⚭ Angela Elisabeth Hörster 1835-11-24), 4.6 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-250-04;OER_LA873_2-232-02;Eltern = Brautpaar (Joseph Lemloe ⚭ Elisabeth Krimper gnt Jochems 1838-11-25), 1.7 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-250-05;OER_LA873_2-163-03;Eltern = Brautpaar (Joh. Hermann Hedding ⚭ Maria Sÿbilla Önting Witwe Bertelt 1831-05-31), 9.2 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-250-06;OER_LA873_2-242-01;Eltern = Brautpaar (Johann Brune gnt Stübbe ⚭ Anna Maria Ossenkamp 1839-07-30), 1.0 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-250-09;OER_LA873_2-182-10;Eltern = Brautpaar (Johann Teigeler ⚭ Maria Cath. Wölters 1833-11-26), 6.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-250-10;OER_LA873_2-191-08;Eltern = Brautpaar (Joseph Leichhauer ⚭ Josepha Luig 1834-11-25), 5.8 Jahre nach der Heirat
@@ -1525,6 +1530,7 @@
 ;Taufe->Heirat;OER_LA873_1-261-10;OER_LA873_2-231-02;Eltern = Brautpaar (Henrich Ossenkamp ⚭ Wilhelmina Wember 1838-05-15), 3.0 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-261-11;OER_LA873_2-242-05;Eltern = Brautpaar (Johann Joseph Halfmann ⚭ Anna Maria Catharina Francisca Rüping 1839-11-12), 1.5 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-262-01;OER_LA873_2-254-05;Eltern = Brautpaar (Franz Joseph Albrink ⚭ Anna Maria Agnes Cuhr 1840-07-28), 0.8 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-262-02;OER_LA873_2-172-03;Eltern = Brautpaar (Johann Reinold Schüermann ⚭ Elisabeth Sÿbilla Degener 1832-11-27), 8.6 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-262-03;OER_LA873_2-266-02;Eltern = Brautpaar (Hermann Neuhaus ⚭ Elisabeth Muss 1841-06-08), 0.0 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-262-04;OER_LA873_2-221-02;Eltern = Brautpaar (Johann Theodor Todtmann ⚭ Agnes Klein gnt Pieper 1837-05-02), 4.2 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-262-06;OER_LA873_2-201-06;Eltern = Brautpaar (Wilhelm Schulte ⚭ Elisabeth Tögemann 1835-11-17), 5.6 Jahre nach der Heirat
@@ -1584,6 +1590,7 @@
 ;Taufe->Heirat;OER_LA873_1-285-11;OER_LA873_2-221-08;Eltern = Brautpaar (Henr. Wilhelm Koop gnt Backerhoff ⚭ Anna Maria Angela Evers gnt Hardick 1837-11-21), 5.7 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-285-14;OER_LA873_2-254-08;Eltern = Brautpaar (Joh. Theodor Hahns gnt Welmann ⚭ Angela Elisabeth Wember 1840-11-15), 2.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-285-15;OER_LA873_2-266-03;Eltern = Brautpaar (Caspar Melchior Schäfers gnt Hopmann ⚭ Angela Schröder 1841-09-14), 2.1 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-286-02;OER_LA873_2-172-03;Eltern = Brautpaar (Johann Reinold Schüermann ⚭ Elisabeth Sÿbilla Degener 1832-11-27), 10.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-286-03;OER_LA873_2-254-10;Eltern = Brautpaar (Franz Heine ⚭ Maria Agnes Fork 1840-11-24), 2.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-286-04;OER_LA873_2-103-02;Eltern = Brautpaar (Henrich Schwacke ⚭ Anna Maria Albrinck 1824-05-25), 19.4 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-286-06;OER_LA873_2-231-08;Eltern = Brautpaar (Christopher Dräghoff ⚭ Anna Maria Appelhoff 1838-10-07), 5.1 Jahre nach der Heirat
@@ -2284,6 +2291,7 @@
 ;Taufe->Heirat;OER_LA873_1-559-09;OER_LA873_2-504-01;Eltern = Brautpaar (Johann Henrich Korte ⚭ Elisabeth Ag… Feiertag 1865-04-25), 5.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-559-13;OER_LA873_2-563-04;Eltern = Brautpaar (Wilhelm Plesmann ⚭ Maria Agnes s.? Antonette? Wellmann 1871-02-21), 0.1 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-560-01;OER_LA873_2-524-01;Eltern = Brautpaar (Henrich Cruse ⚭ Maria Elisabeth Föcker 1867-02-19), 4.2 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-560-02;OER_LA873_2-553-02;Eltern = Brautpaar (Joseph Brinkmann ⚭ Maria Aloÿsia Uhlenbrock 1870-06-14), 0.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-560-04;OER_LA873_2-406-04;Eltern = Brautpaar (Henrich Röttger ⚭ A. M. Bernardina Hülsmann 1855-10-23), 15.6 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-560-06;OER_LA873_2-514-03;Eltern = Brautpaar (Wilhelm Reddemann ⚭ Maria Wilhelmina Ossenkamp 1866-06-05), 5.1 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-560-07;OER_LA873_2-553-07;Eltern = Brautpaar (Henrich Allbrink ⚭ Gertrud Steinhausen 1870-09-22), 0.8 Jahre nach der Heirat
@@ -2338,6 +2346,7 @@
 ;Taufe->Heirat;OER_LA873_1-585-03;OER_LA873_2-504-01;Eltern = Brautpaar (Johann Henrich Korte ⚭ Elisabeth Ag… Feiertag 1865-04-25), 7.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-585-04;OER_LA873_2-574-02;Eltern = Brautpaar (Hermann Cruse ⚭ Paulina Elisabeth Kühler 1872-06-16), 0.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-585-06;OER_LA873_2-514-01;Eltern = Brautpaar (Johann Adolph Hemmers gnt Köne ⚭ Maria Francisca Oberhag 1866-02-13), 7.2 Jahre nach der Heirat
+;Taufe->Heirat;OER_LA873_1-585-07;OER_LA873_2-553-02;Eltern = Brautpaar (Joseph Brinkmann ⚭ Maria Aloÿsia Uhlenbrock 1870-06-14), 2.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-585-10;OER_LA873_2-388-08;Eltern = Brautpaar (Johann Henrich Sonnenschein ⚭ Maria Elisabeth Salm 1853-11-22), 19.6 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-586-01;OER_LA873_2-494-03;Eltern = Brautpaar (Henrich Clemens August Schulte Strathaus ⚭ Ida Tögemann, Wittwe Henrich Wember 1864-09-20), 8.9 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-586-02;OER_LA873_2-564-02;Eltern = Brautpaar (Henrich Schütze ⚭ Elisabeth Gertrud Schlüter 1871-11-21), 1.8 Jahre nach der Heirat
@@ -2370,3 +2379,872 @@
 ;Taufe->Heirat;OER_LA873_1-597-02;OER_LA873_2-588-05;Eltern = Brautpaar (Henrich Wilhelm Godde ⚭ Maria Francisca Rensing 1873-11-18), 0.8 Jahre nach der Heirat
 ;Taufe->Heirat;OER_LA873_1-597-03;OER_LA873_2-484-04;Eltern = Brautpaar (Johann Theodor Wellmann ⚭ Agnes Erfmann gnt Kock 1863-07-14), 11.2 Jahre nach der Heirat
 ;Taufe->Heirat;OER_ZR003-006-02;OER_ZR007-003-01;Eltern = Brautpaar (Henrich Burstedt genannt Leimküler ⚭ Elisabet Beckman 1809-05-18), 0.8 Jahre nach der Heirat
+;Tod->Person;OER_KB003_3-012-36;OER_KB003_1-068-21;"Joes Henric: Bernardus Weymans, gest. 1763-09-28; errechneter Geburtstag 1763-09-28 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB003_3-012-43;OER_KB003_1-069-06;"Joes Herman: Winber, gest. 1763-12-22; errechneter Geburtstag 1763-12-14 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB003_3-013-23;OER_KB003_1-064-20;"Henricus Josephus Ruping, gest. 1765-02-16; Alter passt ungefähr, geboren 1760-03-13, genannt 4 annorum; Vater passt; Mutter passt"
+;Tod->Person;OER_KB003_3-014-18;OER_KB003_1-074-02;"Petrus Xtophor: Burstede s Otte, gest. 1767-03-18; errechneter Geburtstag 1767-03-08 passt (2 Tage Abstand); Familienname in der Taufe Burstede alias Otte / Burstede"
+;Tod->Person;OER_KB003_3-014-36;OER_KB003_1-074-17;"Hermannus Pill, gest. 1768-02-14; errechneter Geburtstag 1768-01-25 passt (1 Tage Abstand); Familienname in der Taufe Pils"
+;Tod->Person;OER_KB003_3-015-01;OER_KB003_1-075-01;"Anna Maria Angela Berents, gest. 1768-04-10; errechneter Geburtstag 1768-04-04 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB003_3-015-17;OER_KB003_1-076-16;"Petrus Melchior Steeven, gest. 1769-08-16; errechneter Geburtstag 1769-08-16 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB003_3-015-25;OER_KB003_1-074-20;"Joes Herman Wilhelmus Schroeder, gest. 1770-04-04; am Taufeintrag ist der Todestag 1770-04-04 vermerkt; Alter passt auf 4 Tage"
+;Tod->Person;OER_KB003_3-016-05;OER_KB003_1-079-08;"An: Cath: Elisab: Schaefers, gest. 1770-06-21; errechneter Geburtstag 1770-06-13 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB003_3-017-02;OER_KB003_1-081-08;"Petrus Henricus Ridtbroich, gest. 1771-11-24; errechneter Geburtstag 1771-11-14 passt (3 Tage Abstand); Familienname in der Taufe Schroeder / Ridtbroichs"
+;Tod->Person;OER_KB003_3-017-14;OER_KB003_1-082-10;"Joes Theodorus Josephus Grem, gest. 1772-05-10; errechneter Geburtstag 1772-05-02 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB003_3-017-33;OER_KB003_1-064-13;"Herman: Joseph: Röttger, gest. 1773-02-17; Alter passt ungefähr, geboren 1759-12-11, genannt 14 ann:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB003_3-018-02;OER_KB003_1-080-01;"An: Mar: Angela Otte, gest. 1773-03-23; Alter passt ungefähr, geboren 1770-09-25, genannt 3 annor:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB003_3-018-05;OER_KB003_1-084-05;"Joes Petrus Ridtbroich, gest. 1773-05-11; errechneter Geburtstag 1773-05-03 passt (0 Tage Abstand); Familienname in der Taufe Schroeder / Ridtbroichs"
+;Tod->Person;OER_KB003_3-018-06;OER_KB003_1-084-06;"Joes Wilhelmus Ridtbroich, gest. 1773-05-11; errechneter Geburtstag 1773-05-03 passt (0 Tage Abstand); Familienname in der Taufe Schroeder / Ridtbroichs"
+;Tod->Person;OER_KB003_3-018-07;OER_KB003_1-080-10;"Gertrud Spickerbaum, gest. 1773-06-14; Alter passt ungefähr, geboren 1771-03-31, genannt circit: 2 annor:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB003_3-019-14;OER_KB003_1-087-09;"J: Henr: Ader, gest. 1774-08-30; errechneter Geburtstag 1774-08-22 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB003_3-020-46;OER_KB003_1-092-13;"Joes Ebbingkus, gest. 1777-11-29; errechneter Geburtstag 1777-11-26 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB003_3-020-51;OER_KB003_1-093-02;"Joes Wilhelm: Ridder, gest. 1778-01-16; errechneter Geburtstag 1778-01-10 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-002-06;OER_KB003_1-095-01;"Theodor Ridtbroich, gest. 1779-01-25; errechneter Geburtstag 1779-01-17 passt (0 Tage Abstand); Vater passt; Familienname in der Taufe Schroeder / Ridtbroichs"
+;Tod->Person;OER_KB009-003-08;OER_KB003_1-095-15;"Joes Theodorus Siepen, gest. 1779-05-17; errechneter Geburtstag 1779-05-02 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-003-12;OER_KB003_1-094-09;"Joes Henricus Josephus Cornelis, gest. 1779-10-12; Alter passt auf 8 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-003-17;OER_KB003_1-092-12;"Anna Maria Osterhoffs, gest. 1780-01-01; Alter passt ungefähr, geboren 1777-11-03, genannt infans 2. annor:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-003-18;OER_KB003_1-097-17;"Anna Maria Foricks, gest. 1780-01-15; errechneter Geburtstag 1780-01-13 passt (2 Tage Abstand); Vater passt; Familienname in der Taufe Forcks / "
+;Tod->Person;OER_KB009-003-28;OER_KB003_1-097-11;"Anna Maria Angela Cornelis, gest. 1780-04-26; errechneter Geburtstag 1780-04-14 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-003-30;OER_KB003_1-097-08;"Anna Maria Mertens, gest. 1780-05-31; Alter passt auf 12 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-004-13;OER_KB003_1-085-14;"Wilhelm Mauss, gest. 1781-01-03; Alter passt ungefähr, geboren 1773-09-23, genannt infans 8 annor:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-004-15;OER_KB003_1-094-02;"Maria Catharina Mauss, gest. 1781-01-11; Alter passt ungefähr, geboren 1778-07-17, genannt infans 3 annor:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-004-18;OER_KB003_1-098-20;"Joes Henricus Mauss, gest. 1781-03-05; errechneter Geburtstag 1781-03-03 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-004-19;OER_KB003_1-098-17;"Joes Jodocus Beckhoff, gest. 1781-03-15; am Taufeintrag ist der Todestag 1781-03-15 vermerkt; Alter passt auf 3 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-004-23;OER_KB003_1-099-05;"Anna Maria Gertrudis Lemloe, gest. 1781-06-14; Alter passt auf 8 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-004-24;OER_KB003_1-093-03;"Franciscus Antonius Zumbrinck, gest. 1781-07-28; Alter passt ungefähr, geboren 1778-01-18, genannt infans 4. annorum; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-005-01;OER_KB003_1-097-05;"Herman Bramkamp, gest. 1781-09-07; Alter passt ungefähr, geboren 1780-03-07, genannt infans 1 1/2 annor:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-005-14;OER_KB003_1-093-18;"Joseph Lemloe, gest. 1782-04-16; Alter passt ungefähr, geboren 1778-05-24, genannt 5 annor:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-006-22;OER_KB003_1-096-01;"Anna Maria Backmans, gest. 1784-03-26; Alter passt ungefähr, geboren 1779-09-02, genannt 5 annor:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-007-10;OER_KB003_1-091-08;"Anna Maria Angela Broichman, gest. 1784-09-03; Alter passt ungefähr, geboren 1777-03-16, genannt 7 annorum complet:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-007-13;OER_KB003_1-091-01;"Bernardina Luidtbroichs, gest. 1784-12-13; Alter passt ungefähr, geboren 1776-11-20, genannt 8 annor:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-007-22;OER_KB003_1-098-09;"Wilhelmus Kloever, gest. 1785-04-14; Alter passt ungefähr, geboren 1780-09-20, genannt 5 annor:; Vater passt; Mutter hier Elisabetha Joist, dort Elisabetha Joist s Niermans"
+;Tod->Person;OER_KB009-008-17;OER_KB003_1-078-02;"Anna Maria Pils, gest. 1786-10-06; Alter passt ungefähr, geboren 1770-01-02, genannt 17 annor:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-010-20;OER_KB003_1-097-15;"Melchior Broichman, gest. 1790-06-11; Alter passt ungefähr, geboren 1780-05-29, genannt 10 ann: complet:; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-011-06;OER_KB003_2-022-03:F;"Angela Cornelis cond: Piepers, gest. 1791-11-14; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-011-16;OER_KB003_2-015-08:F;"Gertrud Hoelscher condicta Lettrings, gest. 1792-03-20; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-011-29;OER_KB003_1-098-13;"J: Henric: Theodor: Breuer, gest. 1792-08-15; Alter passt auf 10 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-030-01;OER_ZR003-007-02;"Henrich Wilhelm Ulenbroch, gest. 1810-03-15; errechneter Geburtstag 1810-03-09 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-030-11;OER_ZR003-006-02;"Henrich Burstedt, gest. 1810-08-18; errechneter Geburtstag 1810-02-28 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-031-05;OER_ZR005-005-02;"Joan Herman Kalfus, gest. 1811-08-21; errechneter Geburtstag 1811-04-17 passt (3 Tage Abstand); Familienname in der Taufe Kalfhaus / Lohoff"
+;Tod->Person;OER_KB009-033-03;OER_LA873_1-002-02;"Leonard Portner, gest. 1815-01-27; errechneter Geburtstag 1815-01-12 passt (1 Tage Abstand); Familienname in der Taufe Poertner v Conelis / Poertner"
+;Tod->Person;OER_KB009-033-05;OER_LA873_1-002-09;"Joseph Reiners, gest. 1815-03-16; errechneter Geburtstag 1815-03-01 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-033-12;OER_LA873_1-004-04;"Wilhelm Frans Tigges, gest. 1815-10-13; errechneter Geburtstag 1815-10-03 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-034-04;OER_LA873_1-005-03;"Maria Sibilla Beckhoff, gest. 1816-02-14; errechneter Geburtstag 1816-01-26 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-034-07;OER_LA873_1-005-04;"Henrich Joseph Fork, gest. 1816-03-02; errechneter Geburtstag 1816-02-05 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB009-034-09;OER_LA873_1-004-08;"Peter Wessels, gest. 1816-03-08; errechneter Geburtstag 1815-11-18 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB009-034-16;OER_LA873_1-002-04;"Gertrud Togemann, gest. 1816-04-06; errechneter Geburtstag 1815-02-19 passt (6 Tage Abstand)"
+;Tod->Person;OER_KB009-034-18;OER_LA873_1-004-05;"Johann Henr: Mus, gest. 1816-04-25; errechneter Geburtstag 1815-10-15 passt (4 Tage Abstand); Familienname in der Taufe Mauss / Buscher"
+;Tod->Person;OER_KB009-035-03;OER_LA873_1-006-08;"Henrich Jos. Reiners, gest. 1816-09-09; errechneter Geburtstag 1816-07-12 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB009-035-07;OER_LA873_1-007-04;"Maria Agnes Hillebrand, gest. 1816-11-24; errechneter Geburtstag 1816-10-07 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-037-12;OER_LA873_1-028-08;"Anna Catharina Schwacke cond: Cremer, gest. 1819-01-02; errechneter Geburtstag 1818-07-24 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-038-07;OER_LA873_1-038-02;"Johann Henr: Wilhelm Honecken? cond: Brecker, gest. 1819-08-27; errechneter Geburtstag 1819-04-07 passt (0 Tage Abstand); Familienname in der Taufe Honick genannt Breucker / Kalfhaus"
+;Tod->Person;OER_KB009-038-18;OER_LA873_1-048-01;"Angela Breker cond: Fleitmann, gest. 1820-02-14; errechneter Geburtstag 1820-02-04 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB009-038-19;OER_LA873_1-038-10;"Joseph Drögehoff?, gest. 1820-02-16; errechneter Geburtstag 1819-06-29 passt (1 Tage Abstand); Familienname in der Taufe Drogerhoff / Gösling"
+;Tod->Person;OER_KB009-039-02;OER_LA873_1-038-11;"Johann Adolph Albrink, gest. 1820-03-03; errechneter Geburtstag 1819-07-18 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-039-06;OER_LA873_1-038-04;"Johann Theodor Ossenkamp, gest. 1820-04-10; errechneter Geburtstag 1819-04-28 passt (5 Tage Abstand)"
+;Tod->Person;OER_KB009-040-05;OER_KB003_1-049-10;"Maria Catharina Halfmann geborne Ossenkamp, gest. 1821-02-27; am Taufeintrag ist der Todestag 1821-02-27 vermerkt; Alter passt auf 366 Tage"
+;Tod->Person;OER_KB009-041-06;OER_LA873_1-059-06;"Gertrudis Francisca Asbeck, gest. 1821-05-16; errechneter Geburtstag 1821-05-16 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-043-04;OER_LA873_1-048-07;"Theodor Koop gnt Backmerhoff, gest. 1822-02-02; errechneter Geburtstag 1820-04-08 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-043-07;OER_LA873_1-039-07;"Bernardina Koop, gest. 1822-03-29; errechneter Geburtstag 1819-10-27 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-043-08;OER_LA873_1-072-02;"Anna Maria Francisca Cornelis, gest. 1822-04-29; errechneter Geburtstag 1822-01-14 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-043-09;OER_LA873_1-058-07;"Christina Aleff, gest. 1822-05-15; Alter passt auf 15 Tage; Vater passt"
+;Tod->Person;OER_KB009-043-11;OER_LA873_1-073-03;"Anna Maria Angela Lantermann, gest. 1822-07-15; errechneter Geburtstag 1822-05-13 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-045-03;OER_LA873_1-061-04;"Joannes Wilhelmus Niehuss, gest. 1822-10-04; errechneter Geburtstag 1821-10-10 passt (3 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-045-05;OER_LA873_2-288-05:F:V;"Melchior Brüninghoff gnt Kalfhaus, gest. 1822-11-21; Ehepartner passt"
+;Tod->Person;OER_KB009-045-06;OER_LA873_1-074-01;"Bernardina Sonnenschein, gest. 1822-12-26; Alter passt auf 33 Tage; Vater passt"
+;Tod->Person;OER_KB009-045-10;OER_LA873_1-037-09:V;"Franciscus Heinen, gest. 1822-12-29; Ehepartner passt"
+;Tod->Person;OER_KB009-046-02;OER_LA873_1-058-05;"Johann Wilhelm Michelt, gest. 1823-04-06; errechneter Geburtstag 1821-02-18 passt (1 Tage Abstand); Vater passt; Mutter hier Gertrud Wilms, dort Gertrudis Schaefers"
+;Tod->Person;OER_KB009-046-08;OER_LA873_2-120-03:F:M;"Elisabeth Huxel geb. Böhmer, gest. 1823-10-28; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-046-11;OER_LA873_1-038-03:M;"Anna Catharina Göddeken geb. Osterhoff, gest. 1823-12-18; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-047-06;OER_LA873_1-087-03;"Henrich Wilhelm Hilbring, gest. 1824-03-17; errechneter Geburtstag 1823-10-29 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-047-07;OER_LA873_1-100-01;"Franz Joseph Breucker?, gest. 1824-04-22; errechneter Geburtstag 1824-04-03 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-047-08;OER_LA873_1-086-01;"Gertrud Fork, gest. 1824-04-29; errechneter Geburtstag 1823-06-15 passt (2 Tage Abstand); Vater passt; Familienname in der Taufe Forcke / Hülsmann"
+;Tod->Person;OER_KB009-048-02;OER_LA873_1-099-09;"Henrich Albrink, gest. 1824-05-19; Alter passt auf 0 Tage; Vater passt"
+;Tod->Person;OER_KB009-048-06;OER_LA873_1-100-07;"Ein Kind männlichen Geschlechtes Schröder, gest. 1824-08-07; errechneter Geburtstag 1824-08-07 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-048-07;OER_LA873_2-221-10:F:M;"Gertrud Schröder geb. Ellinghaus, gest. 1824-08-08; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-048-09;OER_LA873_1-101-01;"Anna Maria Elisabetha Angela Kuhlmann, gest. 1824-12-22; errechneter Geburtstag 1824-11-01 passt (1 Tage Abstand); Vater passt; Mutter hier Angela Teichhanes, dort Angela Leichohr"
+;Tod->Person;OER_KB009-049-05;OER_LA873_2-163-07:B:M;"Angela Redemann geb. Lensmann, gest. 1825-03-14; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-049-10;OER_LA873_1-099-04;"Melchior Goss gnt Lehners, gest. 1825-11-08; Alter passt auf 0 Tage; Vater passt"
+;Tod->Person;OER_KB009-050-01;OER_LA873_1-117-02;"Johann Hermann Göddeken, gest. 1826-01-22; errechneter Geburtstag 1826-01-12 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-050-03;OER_LA873_2-139-02:B:V;"Franz Albrink, gest. 1826-02-04; Ehepartner passt"
+;Tod->Person;OER_KB009-050-04;OER_LA873_1-117-04;"Adolph Biermann, gest. 1826-02-18; errechneter Geburtstag 1826-02-18 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-050-06;OER_LA873_1-002-03:V;"Melchior Ossenkamp, gest. 1826-03-13; Ehepartner passt"
+;Tod->Person;OER_KB009-050-07;OER_LA873_1-111-02;"Johann Theodor Göddeken, gest. 1826-03-14; Alter passt ungefähr, geboren 1825-07-30, genannt 9? M. 14? T.; Vater passt"
+;Tod->Person;OER_KB009-050-08;OER_LA873_1-085-07;"Maria Cath: Michelt, gest. 1826-03-22; errechneter Geburtstag 1823-05-31 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-051-04;OER_LA873_1-087-06;"Elisabeth Luig, gest. 1826-07-08; Alter passt auf 30 Tage; Vater passt"
+;Tod->Person;OER_KB009-051-06;OER_LA873_1-111-07;"Maria Gertrud Ronte, gest. 1826-08-02; errechneter Geburtstag 1825-09-18 passt (3 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-051-08;OER_LA873_1-111-05;"Henrich Bertels, gest. 1826-08-09; Alter passt auf 1 Tage; Vater passt"
+;Tod->Person;OER_KB009-051-09;OER_LA873_1-087-01;"Gertrud Lautermann, gest. 1826-08-11; errechneter Geburtstag 1823-10-08 passt (1 Tage Abstand); Vater passt; Familienname in der Taufe Lantermann / Beckmann"
+;Tod->Person;OER_KB009-051-11;OER_LA873_1-117-03;"Henrich Hermann Herenpoth, gest. 1826-08-18; Alter passt auf 6 Tage; Vater passt"
+;Tod->Person;OER_KB009-051-12;OER_LA873_1-118-03;"Anna Maria Wilhelmina Göddeken, gest. 1826-08-22; errechneter Geburtstag 1826-08-01 passt (4 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-051-13;OER_LA873_1-112-04;"Magdalena Cordts, gest. 1826-09-03; Alter passt auf 6 Tage; Vater passt"
+;Tod->Person;OER_KB009-051-14;OER_LA873_1-111-08;"Anna Maria Elisab. Luig, gest. 1826-09-12; Alter passt ungefähr, geboren 1825-09-16, genannt 1? M. 26 T.; Vater passt"
+;Tod->Person;OER_KB009-051-15;OER_LA873_1-117-05;"Anna Maria Lautermann, gest. 1826-09-24; errechneter Geburtstag 1826-02-26 passt (4 Tage Abstand); Vater passt; Familienname in der Taufe Lantermann / Backmann?"
+;Tod->Person;OER_KB009-052-07;OER_KB003_1-080-05;"Gertrud Lammert, gest. 1827-04-21; errechneter Geburtstag 1771-02-20 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-052-09;OER_LA873_1-073-08;"Gertrud Mauss, gest. 1827-05-14; errechneter Geburtstag 1822-10-31 passt (1 Tage Abstand); Vater passt; Familienname in der Taufe Mues / Buss"
+;Tod->Person;OER_KB009-052-10;OER_LA873_2-221-04:B:V;"Johann Henrich Hülsmann, gest. 1827-05-21; Ehepartner passt"
+;Tod->Person;OER_KB009-053-01;OER_LA873_1-127-02;"Maria Francisca Herenpoth, gest. 1827-05-27; errechneter Geburtstag 1827-03-04 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-053-02;OER_KB003_1-042-17;"Angela Freÿtag geb. Huxel, gest. 1827-06-11; errechneter Geburtstag 1742-09-19 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-053-05;OER_LA873_2-103-01:B:M;"Margaretha Appelhoff geb. Hilbring, gest. 1827-08-04; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-053-06;OER_LA873_1-128-08;"Johann Theodor Ader, gest. 1827-08-28; errechneter Geburtstag 1827-08-28 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-053-07;OER_LA873_1-129-01;"Johann Hermann Böcker, gest. 1827-10-15; errechneter Geburtstag 1827-09-24 passt (3 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-053-09;OER_LA873_1-021-15;"Sibilla Reiners, gest. 1827-12-03; errechneter Geburtstag 1817-12-26 passt (2 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-054-02;OER_KB003_1-064-07;"Henrich Schwacke gnt Cremer, gest. 1828-01-26; errechneter Geburtstag 1759-11-11 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-054-05;OER_LA873_1-135-09;"Anna Maria Angela Uhlenbrock, gest. 1828-07-10; Alter passt auf 28 Tage; Vater passt"
+;Tod->Person;OER_KB009-054-09;OER_LA873_1-110-01;"Johann Henrich Otto gnt Droste, gest. 1828-10-10; errechneter Geburtstag 1825-01-30 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-054-10;OER_LA873_1-137-04;"Franz Joseph Lautermann gnt Bresser, gest. 1828-11-11; errechneter Geburtstag 1828-11-11 passt (2 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-054-12;OER_LA873_1-101-03;"Maria Angela Rensing, gest. 1828-12-21; errechneter Geburtstag 1824-12-12 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-054-13;OER_KB003_1-044-26;"Johann Franz Hasenkamp, gest. 1828-12-22; errechneter Geburtstag 1744-11-30 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-055-04;OER_KB003_1-049-16;"Johann Jodocus Beckhoff, gest. 1829-02-01; errechneter Geburtstag 1748-11-13 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-055-05;OER_KB003_1-079-10;"Johann Wilhelm Peter Niermann gnt Schmandschmidt, gest. 1829-02-19; errechneter Geburtstag 1770-08-17 passt (3 Tage Abstand)"
+;Tod->Person;OER_KB009-055-10;OER_LA873_2-201-06:B:M;"Elisabeth Schulte geb. Natrop, gest. 1829-03-19; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-055-12;OER_LA873_1-135-08;"Joseph Uhlenbrock, gest. 1829-04-24; Alter passt auf 0 Tage; Vater passt"
+;Tod->Person;OER_KB009-055-13;OER_LA873_1-129-06;"Johann Theodor Steven, gest. 1829-05-05; errechneter Geburtstag 1827-11-26 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-056-04;OER_LA873_1-137-06;"Johann Joseph Kickum gnt Hölscher, gest. 1829-06-29; errechneter Geburtstag 1828-11-23 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-056-10;OER_KB003_1-089-10;"Theodor Biermann, gest. 1829-11-15; errechneter Geburtstag 1775-10-31 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-057-01;OER_LA873_1-117-10;"Anna Maria Bernardina Albert, gest. 1830-01-20; errechneter Geburtstag 1826-05-18 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-057-02;OER_LA873_2-191-01:F:M;"Elisabeth Honneken geb. Kalfhaus gnt Pieper, gest. 1830-02-03; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-057-04;OER_LA873_1-135-02;"Anna Maria Gertrud Albrink, gest. 1830-02-28; errechneter Geburtstag 1828-03-08 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-057-06;OER_LA873_1-149-07;"Johann Hinrich Uhlenbrock, gest. 1830-05-04; Alter passt ungefähr, geboren 1830-02-20, genannt 1? J. 2 M. 14 T.; Vater passt"
+;Tod->Person;OER_KB009-057-07;OER_LA873_1-129-04;"Anna Maria Cath. Michelt, gest. 1830-05-07; Alter passt auf 6 Tage; Vater passt"
+;Tod->Person;OER_KB009-057-08;OER_LA873_1-128-03;"Henrich Wilhelm Cornels, gest. 1830-05-07; errechneter Geburtstag 1827-07-20 passt (1 Tage Abstand); Vater passt; Familienname in der Taufe Cornelis / Döbbeling"
+;Tod->Person;OER_KB009-057-10;OER_LA873_1-060-05;"Anna Gertrud Breucker, gest. 1830-05-09; errechneter Geburtstag 1821-08-05 passt (0 Tage Abstand); Vater passt; Familienname in der Taufe Brecker / Fleitmann"
+;Tod->Person;OER_KB009-057-12;OER_LA873_1-136-10;"Johann Assbeck, gest. 1830-05-11; errechneter Geburtstag 1828-09-20 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-057-13;OER_LA873_1-135-07;"Hermann Hagen, gest. 1830-05-11; errechneter Geburtstag 1828-04-14 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-057-14;OER_LA873_1-129-08;"Franz Ridder gnt Koop, gest. 1830-05-14; errechneter Geburtstag 1827-12-19 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-058-01;OER_KB003_1-060-06;"Joseph Albert [gn]t Schneiders, gest. 1830-05-23; errechneter Geburtstag 1755-08-16 passt (1 Tage Abstand); Familienname in der Taufe alberts"
+;Tod->Person;OER_KB009-058-02;OER_LA873_1-135-10;"Anna Maria Angela Elisabeth Rensing, gest. 1830-05-31; errechneter Geburtstag 1828-06-17 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-058-05;OER_LA873_1-150-02;"Johann Schulte, gest. 1830-06-14; errechneter Geburtstag 1830-06-12 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-058-08;OER_KB003_1-085-05;"Adolph Merten, gest. 1830-09-22; errechneter Geburtstag 1773-08-15 passt (3 Tage Abstand)"
+;Tod->Person;OER_KB009-058-09;OER_LA873_1-150-05;"Wilhelm Lemloe, gest. 1830-10-13; errechneter Geburtstag 1830-09-17 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-059-04;OER_LA873_2-051-05:B:V;"Johann Henrich Röttger, gest. 1831-01-15; Ehepartner passt"
+;Tod->Person;OER_KB009-059-07;OER_LA873_1-159-03;"Johann Friderich Cruse, gest. 1831-02-05; errechneter Geburtstag 1831-02-05 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-060-01;OER_LA873_2-131-03:F;"Anna Maria Cruse geborne Bertelt, gest. 1831-03-21; Alter passt ungefähr, geboren 1788-10-30, genannt 42 J. 5 M.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-060-02;OER_KB003_1-063-10;"Henrich Uhlenbrock, gest. 1831-03-26; errechneter Geburtstag 1758-12-05 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-060-03;OER_LA873_1-150-04;"Anna Maria Carolina Herenpoth, gest. 1831-03-27; errechneter Geburtstag 1830-08-18 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-060-04;OER_LA873_1-137-07;"Johann Theodor Berlin, gest. 1831-04-10; errechneter Geburtstag 1828-12-21 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-061-01;OER_LA873_1-159-07;"Anna Maria Sÿbilla Appelhoff, gest. 1831-09-22; errechneter Geburtstag 1831-03-16 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-061-04;OER_LA873_1-160-02;"Theodor Hilbrink, gest. 1831-10-27; errechneter Geburtstag 1831-04-23 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-061-06;OER_LA873_2-163-02:F:M;"Elisabeth Bönte geb. Hummeltenberg, gest. 1832-01-20; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-062-03;OER_LA873_1-150-03;"Johann Wilhelm Hesterkamp, gest. 1832-03-15; errechneter Geburtstag 1830-06-24 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-062-04;OER_LA873_1-169-03;"Francisca Elisabetha Bocken gnt Joist, gest. 1832-03-15; errechneter Geburtstag 1832-02-08 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-062-07;OER_LA873_1-169-09;"Anna Maria Gertrud Denninghaus, gest. 1832-04-24; errechneter Geburtstag 1832-04-14 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-062-09;OER_LA873_1-160-09;"Joannes Wilhelmus Uhlenbrock, gest. 1832-05-02; Alter passt ungefähr, geboren 1831-08-07, genannt 8? M. 28? T.; Vater passt"
+;Tod->Person;OER_KB009-063-04;OER_KB003_1-075-17;"Henrich Cornelis?, gest. 1832-06-07; errechneter Geburtstag 1768-11-05 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-063-05;OER_LA873_1-169-13;"Maria Catharina Schröer, gest. 1832-07-26; errechneter Geburtstag 1832-07-11 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-063-08;OER_LA873_1-170-01;"Johann Nicolaus Wilhelm Hedding gnt Bertelt, gest. 1832-09-12; errechneter Geburtstag 1832-09-04 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-063-10;OER_LA873_2-423-03:B:M;"Maria Catharina Hasenkamp geb. Bröer, gest. 1832-10-17; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-063-11;OER_LA873_2-089-04:F;"Anna Maria Rensing geb. Timpert, gest. 1832-11-18; Alter passt ungefähr, geboren 1797-06-03, genannt 34 J. 9 M. 9 T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-064-04;OER_KB003_1-077-04;"Elisabeth Niermann geborne Cornelis, gest. 1833-02-07; errechneter Geburtstag 1769-08-28 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-065-01;OER_LA873_1-150-06;"Maria Catharina Francisca Otto, gest. 1833-03-28; errechneter Geburtstag 1830-10-11 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-065-02;OER_LA873_1-159-04;"Anna Maria Steven, gest. 1833-04-09; errechneter Geburtstag 1831-02-05 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-065-03;OER_LA873_1-169-05;"Anna Maria Elisabeth Rensing gnt Timpert, gest. 1833-04-25; errechneter Geburtstag 1832-03-04 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-065-08;OER_LA873_1-179-04;"Ein Kind weiblichen Geschlechtes Cruse, gest. 1833-08-02; errechneter Geburtstag 1833-08-02 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-065-10;OER_LA873_1-179-06;"Sibilla Bocken gnt Joist, gest. 1833-08-20; errechneter Geburtstag 1833-08-20 passt (2 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-066-02;OER_LA873_1-179-05;"Anton Peter Hedding gnt Bertelt, gest. 1833-08-26; Alter passt auf 15 Tage; Vater passt"
+;Tod->Person;OER_KB009-066-03;OER_KB003_1-060-19;"Elisabeth Merten gnt Hölscher geb. Stübbe, gest. 1833-09-08; am Taufeintrag ist der Todestag 1833-09-08 vermerkt; errechneter Geburtstag 1755-12-31 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB009-066-06;OER_LA873_1-178-02;"Hermann Joseph Ridder, gest. 1833-12-07; Alter passt auf 30 Tage; Vater passt"
+;Tod->Person;OER_KB009-066-08;OER_LA873_2-338-09:B:M;"Mechtildis Ridder geborne Hülsenbusch, gest. 1834-01-19; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-066-09;OER_KB003_1-053-16;"Henrich Herenpoth, gest. 1834-03-01; errechneter Geburtstag 1751-04-25 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-066-10;OER_LA873_1-188-03;"Ein todtgebornes Kind Rensing gnt Timpert, gest. 1834-02-12; errechneter Geburtstag 1834-02-12 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-067-02;OER_LA873_1-170-09;"Wilhelm Joseph Lehners, gest. 1834-04-05; errechneter Geburtstag 1832-11-25 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-067-03;OER_LA873_2-090-01:B;"Melchior Feiertag, gest. 1834-04-26; Alter passt ungefähr, geboren 1797-06-05, genannt 37 J. 3 M. 9 T.; Ehepartner passt"
+;Tod->Person;OER_KB009-067-04;OER_KB003_1-074-05;"Henrich Timpert, gest. 1834-04-28; errechneter Geburtstag 1767-05-18 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-067-05;OER_LA873_1-151-02;"Johann Franz Ader, gest. 1834-04-28; errechneter Geburtstag 1830-12-12 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-067-06;OER_LA873_2-172-02:B;"Henrich Kühler, gest. 1834-04-29; Alter passt auf 31 Tage; Ehepartner passt"
+;Tod->Person;OER_KB009-067-07;OER_LA873_1-135-01;"Elisabeth Schäfer gnt Hoppmann, gest. 1834-05-26; errechneter Geburtstag 1828-01-08 passt (0 Tage Abstand); Vater passt; Familienname in der Taufe Schäfer s Hoppmann / Stübbe"
+;Tod->Person;OER_KB009-067-08;OER_LA873_2-318-06:B:V;"Henrich Göddeken gnt Denninghaus, gest. 1834-07-01; Ehepartner passt"
+;Tod->Person;OER_KB009-067-09;OER_KB003_1-072-13;"Angela Weimann, gest. 1834-07-25; am Taufeintrag ist der Todestag 1834-07-25 vermerkt; errechneter Geburtstag 1766-02-04 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-068-01;OER_LA873_1-178-03;"Franz Joseph Welmann, gest. 1834-08-15; errechneter Geburtstag 1833-02-14 passt (2 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-068-02;OER_LA873_1-189-03;"Ein Kind weiblichen Geschlechtes Brune, gest. 1834-08-27; errechneter Geburtstag 1834-08-27 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-068-03;OER_LA873_1-179-09;"Johann Henrich Denninghaus, gest. 1834-08-28; errechneter Geburtstag 1833-09-29 passt (0 Tage Abstand); Mutter passt"
+;Tod->Person;OER_KB009-068-04;OER_LA873_1-189-02;"Anna Maria Gertrudis Herbert, gest. 1834-08-31; errechneter Geburtstag 1834-08-21 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-068-07;OER_LA873_1-087-03:V;"Franz Hilbrink, gest. 1834-11-23; Ehepartner passt"
+;Tod->Person;OER_KB009-068-08;OER_KB003_1-073-11;"Wilhelm Bohmas, gest. 1834-11-30; errechneter Geburtstag 1766-12-06 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-069-01;OER_LA873_1-135-03;"Joh. Franz Henrich Herenpoth, gest. 1835-01-09; errechneter Geburtstag 1828-03-20 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-069-02;OER_LA873_2-308-04:F:M;"Anna Maria Ader geb. Schneiders, gest. 1835-01-14; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-069-06;OER_LA873_1-197-07;"Henrich Grundmann, gest. 1835-02-26; errechneter Geburtstag 1835-02-10 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-069-08;OER_LA873_2-089-02:F;"Anna Maria Peters gnt Kalfhaus geb. Lohoff, gest. 1835-03-24; Alter passt ungefähr, geboren 1783-05-11, genannt 52 J. 7? M. 18? T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-069-10;OER_LA873_1-198-01;"Maria Paulina Hilbrink s. Cordts, gest. 1835-04-19; errechneter Geburtstag 1835-03-21 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-070-01;OER_LA873_2-131-02:F;"Bernardina Hilbrink geborne und genannt Cordts, gest. 1835-04-22; Alter passt ungefähr, geboren 1806-07-31, genannt 28 J. 6 M. 13 T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-070-02;OER_LA873_1-198-08;"Ein todtgebornes Kind weiblichen Geschlechtes Hacke, gest. 1835-05-02; errechneter Geburtstag 1835-05-02 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-070-03;OER_LA873_1-027-03;"Wilhelm Albers, gest. 1835-05-20; errechneter Geburtstag 1818-03-25 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-070-04;OER_LA873_1-178-05;"Anna Maria Elisabeth Kühler, gest. 1835-06-01; errechneter Geburtstag 1833-03-03 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-070-05;OER_LA873_1-188-13;"Josephina Albrink, gest. 1835-06-09; errechneter Geburtstag 1834-08-13 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-070-07;OER_LA873_1-178-09;"Maria Catharina Steven, gest. 1835-07-13; errechneter Geburtstag 1833-04-07 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-070-08;OER_LA873_1-087-08;"Johann Hermann Kickum gnt Hölscher, gest. 1835-09-20; errechneter Geburtstag 1823-12-13 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-070-09;OER_KB003_1-072-14;"Elisabeth Brüninghoff geb. Zumbrink, gest. 1835-10-06; am Taufeintrag ist der Todestag 1835-10-06 vermerkt; errechneter Geburtstag 1766-02-15 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB009-070-10;OER_LA873_1-199-06;"Ein Kind weiblichen Geschlechtes Brune, gest. 1835-10-08; errechneter Geburtstag 1835-10-08 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-070-11;OER_KB003_1-071-11;"Hermann Beckhoff, gest. 1835-11-15; am Taufeintrag ist der Todestag 1835-11-15 vermerkt; errechneter Geburtstag 1765-07-25 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-070-12;OER_KB003_1-065-08;"Maria Sibilla Hillbrinck geb. Degener?, gest. 1835-12-02; errechneter Geburtstag 1760-10-22 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-071-06;OER_LA873_2-182-06:B:M;"Maria Christina Alfs geb. Olfens, gest. 1836-02-14; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-071-07;OER_LA873_1-197-03;"Johann Wilhelm Tappe, gest. 1836-03-24; errechneter Geburtstag 1835-02-01 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-071-10;OER_LA873_1-207-04;"Elisabeth Gertrud Ader, gest. 1836-05-08; Alter passt ungefähr, geboren 1836-01-28, genannt 3 M. 10? T.; Vater passt"
+;Tod->Person;OER_KB009-072-02;OER_LA873_1-197-09;"Henrich Breucker, gest. 1836-05-18; errechneter Geburtstag 1835-02-15 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-072-03;OER_LA873_1-178-08;"Wilhelm Lautermann, gest. 1836-05-22; errechneter Geburtstag 1833-04-04 passt (0 Tage Abstand); Vater passt; Familienname in der Taufe Lanterman / Beckman"
+;Tod->Person;OER_KB009-072-04;OER_LA873_2-201-05:F;"Anna Maria Ader geborne Pflips, gest. 1836-05-25; Alter passt auf 6 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-072-07;OER_LA873_1-160-04;"Anna Maria Catharina Otto gnt Droste, gest. 1836-06-26; Alter passt ungefähr, geboren 1831-05-01, genannt 5 J. 1 M. 25? T.; Vater passt"
+;Tod->Person;OER_KB009-072-09;OER_LA873_1-169-02;"Johann Melchior Kühler, gest. 1836-08-15; errechneter Geburtstag 1832-02-02 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-072-10;OER_LA873_1-198-05;"Anna Maria Vortmann, gest. 1836-11-03; errechneter Geburtstag 1835-04-13 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-072-11;OER_LA873_2-041-01:F;"Anna Maria Elisabeth Ossenkamp geborne Hillbrand, gest. 1836-11-08; Alter passt ungefähr, geboren 1793-01-19, genannt 43 J. 8 M. 23 T.; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-073-01;OER_LA873_1-199-04;"Anna Maria Angela Möller, gest. 1837-01-10; errechneter Geburtstag 1835-09-23 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-073-02;OER_LA873_1-208-07;"Johann Ferdinand Uhlenbrock, gest. 1837-02-17; errechneter Geburtstag 1836-06-22 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-073-05;OER_LA873_2-103-01:F;"Maria Sibilla Appelhoff geborne Withöft?, gest. 1837-02-22; Alter passt auf 0 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-073-07;OER_KB003_1-053-01;"Henrich Fleitmann, gest. 1837-03-31; am Taufeintrag ist der Todestag 1837-03-31 vermerkt; errechneter Geburtstag 1750-09-13 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-073-09;OER_LA873_1-217-04;"Peter Röttger, gest. 1837-04-08; errechneter Geburtstag 1837-03-02 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-073-10;OER_LA873_1-180-03;"Joseph Schütze, gest. 1837-04-18; errechneter Geburtstag 1833-11-01 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-074-02;OER_LA873_2-201-01:F;"Sibilla Stratmann gnt Hilbrink geb. Sebel, gest. 1837-04-28; Alter weicht um 3.5 Jahre ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-074-03;OER_LA873_1-209-03;"Anna Elisabeth Tappe, gest. 1837-05-02; errechneter Geburtstag 1836-09-15 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-074-07;OER_LA873_1-170-08;"Anna Maria Angela Appelhoff, gest. 1837-06-14; errechneter Geburtstag 1832-11-18 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-074-08;OER_ZR001-005-01;"Johann Henrich Wölfinghoff, gest. 1837-06-28; errechneter Geburtstag 1809-05-25 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-074-09;OER_LA873_1-198-09;"Francisca Catharina Rensing, gest. 1837-06-28; errechneter Geburtstag 1835-05-27 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-075-01;OER_LA873_1-198-06;"Johann Wilhelm Rüping gnt Huxel, gest. 1837-07-28; errechneter Geburtstag 1835-04-30 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-075-02;OER_LA873_2-139-07:F;"Anna Maria Ossenkamp geborne Uhlenbrock, gest. 1837-08-22; errechneter Geburtstag 1800-10-01 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-075-03;OER_LA873_2-254-11:B:V;"Adolph Gertz, gest. 1837-08-26; Ehepartner passt"
+;Tod->Person;OER_KB009-075-04;OER_LA873_1-208-09;"Anna Maria Hesterkamp, gest. 1837-09-19; errechneter Geburtstag 1836-07-23 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-075-08;OER_LA873_1-135-05;"Hermann Hilbrand, gest. 1837-10-19; Alter passt auf 30 Tage; Vater passt"
+;Tod->Person;OER_KB009-075-10;OER_LA873_1-149-10;"Werner Hilbrand, gest. 1837-11-20; errechneter Geburtstag 1830-04-01 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-076-02;OER_LA873_1-178-01;"Johann Wilhelm Reddemann, gest. 1837-12-16; errechneter Geburtstag 1833-01-19 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-076-05;OER_LA873_1-189-10;"Anna Maria Elisabeth Elfert, gest. 1838-02-13; errechneter Geburtstag 1834-11-29 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-076-08;OER_LA873_1-227-08;"Adolph Möller, gest. 1838-03-18; errechneter Geburtstag 1838-03-11 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-077-02;OER_KB003_1-094-16;"Wilhelm Dÿckerhoff gnt Bäcker, gest. 1838-04-08; am Taufeintrag ist der Todestag 1838-04-08 vermerkt; errechneter Geburtstag 1778-11-28 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-077-05;OER_LA873_1-207-09;"Johann Reinold Ridder, gest. 1838-05-07; errechneter Geburtstag 1836-03-17 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-077-08;OER_LA873_1-207-10;"Anna Maria Ridder, gest. 1838-07-31; errechneter Geburtstag 1836-03-16 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-077-09;OER_LA873_1-217-12;"Bernard Joseph Cuhr, gest. 1838-09-23; errechneter Geburtstag 1837-06-02 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-077-10;OER_LA873_1-199-01;"Anna Maria Josepha Leichhauer?, gest. 1838-09-29; errechneter Geburtstag 1835-08-11 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-078-01;OER_LA873_1-217-03;"Johann Wilhelm Henrich Havermann, gest. 1838-10-13; Alter passt auf 0 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-078-02;OER_LA873_1-229-08;"Ein todtgebornes Kind männlichen Geschlechtes Schäfers, gest. 1838-11-22; errechneter Geburtstag 1838-11-22 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-078-03;OER_KB003_1-074-07;"Elisabeth Köper? geb. Ridder, gest. 1838-12-02; errechneter Geburtstag 1767-08-10 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-078-06;OER_LA873_2-139-03:F;"Anna Maria Brinkmann geb. Wiedenhöfer, gest. 1838-12-20; Alter passt ungefähr, geboren 1796-04-27, genannt 42 J. 10 M. 20 T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-078-07;OER_LA873_1-228-09;"Johann Hermann Henrich Hedding gnt Bertelt, gest. 1839-01-06; errechneter Geburtstag 1838-09-02 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-078-09;OER_LA873_1-229-06;"Elisabeth Francisca Herenpoth, gest. 1839-01-12; errechneter Geburtstag 1838-11-08 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB009-079-01;OER_LA873_2-010-04:F;"Agnes Cuhr geborne Schwacke, gest. 1839-01-31; Alter passt ungefähr, geboren 1794-11-14, genannt 44 J. 8 T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-079-02;OER_LA873_1-229-07;"Johann Henrich Kalfhaus, gest. 1839-02-21; errechneter Geburtstag 1838-11-08 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-079-05;OER_LA873_1-217-08;"Johann Melchior Otto, gest. 1839-03-06; errechneter Geburtstag 1837-04-26 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-079-07;OER_LA873_1-209-02;"Anna Maria Angela Schütze, gest. 1839-03-11; errechneter Geburtstag 1836-08-30 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-079-08;OER_KB003_1-087-02;"Maria Gertrud Kieckum gnt Hölscher geb. Spieckerbaum, gest. 1839-03-14; am Taufeintrag ist der Todestag 1839-03-14 vermerkt; errechneter Geburtstag 1774-03-31 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-079-09;OER_LA873_1-228-06;"Maria Francisca Brinkmann, gest. 1839-03-25; Alter passt auf 12 Tage; Vater passt"
+;Tod->Person;OER_KB009-080-02;OER_LA873_1-237-13;"Johann Hermann Uhlenbrock, gest. 1839-03-26; am Taufeintrag ist der Todestag 1839-03-26 vermerkt; errechneter Geburtstag 1839-03-15 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-080-03;OER_KB003_1-077-12;"Elisabeth Wilms geborne Joist, gest. 1839-04-04; am Taufeintrag ist der Todestag 1839-04-04 vermerkt; errechneter Geburtstag 1769-12-15 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB009-080-04;OER_LA873_1-237-09;"Heinrich Ridder, gest. 1839-04-05; am Taufeintrag ist der Todestag 1839-04-05 vermerkt; errechneter Geburtstag 1839-02-23 passt (2 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-080-05;OER_LA873_2-163-04:F;"Anna Maria Brune geb. Schmudde gnt Stübbe, gest. 1839-04-07; Alter passt auf 29 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-080-06;OER_LA873_1-237-05;"Anna Maria Höving, gest. 1839-04-09; am Taufeintrag ist der Todestag 1839-04-09 vermerkt; errechneter Geburtstag 1839-02-14 passt (2 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-080-08;OER_LA873_1-218-02;"Angela Elisabeth Schnetger gnt Reiners, gest. 1839-04-12; errechneter Geburtstag 1837-07-07 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-080-09;OER_LA873_2-232-01:B:V;"Adolph Burrichter, gest. 1839-04-21; Ehepartner passt"
+;Tod->Person;OER_KB009-081-03;OER_LA873_1-003-02;"Johann Henrich Hagen, gest. 1839-06-18; Alter passt auf 21 Tage; Vater passt"
+;Tod->Person;OER_KB009-081-04;OER_LA873_1-219-02;"Joseph Cruse sive Plessen, gest. 1839-07-03; errechneter Geburtstag 1837-10-25 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-081-06;OER_LA873_2-139-04:F;"Anna Maria Josepha Hilbrand gnt Brauckmann geb. Bresser, gest. 1839-07-10; Alter passt ungefähr, geboren 1790-06-01, genannt 49 J. 2 M. 25 T.; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-081-07;OER_LA873_1-239-02;"Johann Friderich Trottenberg, gest. 1839-07-11; am Taufeintrag ist der Todestag 1839-07-11 vermerkt; errechneter Geburtstag 1839-07-08 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-081-08;OER_LA873_1-239-05;"Anton Theodor Hehrenpoth gnt Ridbrock, gest. 1839-07-14; am Taufeintrag ist der Todestag 1839-07-14 vermerkt; errechneter Geburtstag 1839-07-09 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-082-01;OER_LA873_2-443-11:F:M;"Maria Francisca Otto geb. Ridbrock, gest. 1839-07-23; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-082-02;OER_LA873_1-237-10;"Anna Maria Todtmann, gest. 1839-08-07; am Taufeintrag ist der Todestag 1839-08-07 vermerkt; errechneter Geburtstag 1839-02-23 passt (2 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-082-04;OER_LA873_1-239-03;"Maria Sibilla Küper, gest. 1839-08-18; am Taufeintrag ist der Todestag 1839-08-18 vermerkt; errechneter Geburtstag 1839-07-08 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-082-05;OER_LA873_2-231-04:B;"Johann Henrich Höving, gest. 1839-08-19; errechneter Geburtstag 1811-01-01 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_KB009-082-06;OER_LA873_1-237-15;"Hermann Adolph Schürmann, gest. 1839-08-26; am Taufeintrag ist der Todestag 1839-08-26 vermerkt; errechneter Geburtstag 1839-03-22 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-082-09;OER_LA873_1-189-09;"Maria Sibilla Cuhr, gest. 1839-09-07; errechneter Geburtstag 1834-11-26 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-082-10;OER_LA873_1-237-06;"Henrich Theodor Becken, gest. 1839-09-15; errechneter Geburtstag 1839-02-15 passt (2 Tage Abstand); Vater passt; Familienname in der Taufe Bocken / Joist"
+;Tod->Person;OER_KB009-083-01;OER_LA873_1-227-04;"Wilhelm Leichhauer, gest. 1839-12-12; errechneter Geburtstag 1838-02-12 passt (2 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-083-02;OER_LA873_1-209-05;"Gertrud Lemloe, gest. 1839-12-29; errechneter Geburtstag 1836-10-27 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-083-03;OER_LA873_1-248-01;"Joseph Theodor Cruse, gest. 1840-02-01; am Taufeintrag ist der Todestag 1840-02-01 vermerkt; errechneter Geburtstag 1840-01-11 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-083-05;OER_LA873_1-248-06;"Ein Kind männlichen Geschlechtes Havermann, gest. 1840-02-03; errechneter Geburtstag 1840-02-03 passt (0 Tage Abstand); Vater passt; Mutter hier Maria Cathar. Schrieders, dort Maria Catharina Schnieders"
+;Tod->Person;OER_KB009-083-06;OER_LA873_1-207-05;"Elisabeth Josephina Grundmann, gest. 1840-03-01; errechneter Geburtstag 1836-02-25 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-083-07;OER_LA873_1-049-09;"Wilhelm Lemloe gnt? Osterhoff, gest. 1840-03-13; errechneter Geburtstag 1820-12-19 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-083-08;OER_LA873_1-007-03:M;"Anna Maria Schäfers sive Hopmann geb. Stübbe, gest. 1840-03-25; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-084-01;OER_LA873_1-248-02;"Henrich Joseph Lammert, gest. 1840-03-28; am Taufeintrag ist der Todestag 1840-03-28 vermerkt; errechneter Geburtstag 1840-01-11 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-084-02;OER_LA873_2-231-09:B:V;"Henrich Kalfhaus, gest. 1840-03-31; Ehepartner passt"
+;Tod->Person;OER_KB009-084-05;OER_LA873_2-221-08:B:M;"Anna Maria Gertrud Koop gnt Backmerhoff geb. Reddemann, gest. 1840-04-10; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-084-06;OER_LA873_1-238-16;"Hermann Ossenkamp, gest. 1840-04-12; errechneter Geburtstag 1839-07-07 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-084-07;OER_LA873_1-249-07;"Henrich Hölscher, gest. 1840-04-13; errechneter Geburtstag 1840-04-13 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-084-08;OER_LA873_2-139-02:F;"Maria Wilhelmina Albrink geborne Hahns gnt Welmann, gest. 1840-04-22; Alter passt ungefähr, geboren 1801-02-04, genannt 39 J. 7 M. 17 T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-084-09;OER_LA873_1-217-11;"Maria Sibilla Rüping gnt Huxel, gest. 1840-04-24; errechneter Geburtstag 1837-06-01 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-085-01;OER_LA873_1-118-09;"Henrich Wilhelm Alfs, gest. 1840-05-06; errechneter Geburtstag 1826-11-30 passt (0 Tage Abstand); Vater passt; Familienname in der Taufe Aleff / Olfen"
+;Tod->Person;OER_KB009-085-02;OER_LA873_1-237-02;"Francisca Elisabeth Kieckum gnt Hölscher, gest. 1840-05-08; errechneter Geburtstag 1839-01-18 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-085-03;OER_LA873_1-099-06;"Wilhelm Wember, gest. 1840-05-13; errechneter Geburtstag 1824-02-28 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-085-05;OER_LA873_1-250-01;"Ein todtgebornes Kind weiblichen Geschlechtes Cruse, gest. 1840-06-07; errechneter Geburtstag 1840-06-07 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-085-06;OER_LA873_1-237-14;"Maria Francisca Schütze, gest. 1840-08-14; errechneter Geburtstag 1839-03-22 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-085-08;OER_LA873_1-250-09;"Wilhelm Teigeler? gnt Backmann, gest. 1840-09-07; errechneter Geburtstag 1840-09-07 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-085-11;OER_LA873_1-238-06;"Anna Maria Lemkühler, gest. 1840-12-09; errechneter Geburtstag 1839-05-02 passt (0 Tage Abstand); Familienname in der Taufe  / Leinkühler?"
+;Tod->Person;OER_KB009-086-02;OER_LA873_1-260-03;"Johann Bernard Schwacke, gest. 1841-01-15; am Taufeintrag ist der Todestag 1841-01-15 vermerkt; errechneter Geburtstag 1841-01-12 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-086-03;OER_LA873_1-260-06;"Maria Hölscher, gest. 1841-01-19; am Taufeintrag ist der Todestag 1841-01-19 vermerkt; errechneter Geburtstag 1841-01-18 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-086-07;OER_LA873_1-251-05;"Maria Sibilla Heine gnt Kleine, gest. 1841-02-07; errechneter Geburtstag 1840-11-02 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-086-08;OER_LA873_1-250-03;"Johann Henrich Heuwer, gest. 1841-02-25; errechneter Geburtstag 1840-08-03 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-087-02;OER_LA873_2-288-04:F:M;"Gertrud Michelt geb. Schäfers, gest. 1841-03-22; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-087-03;OER_LA873_2-221-03:B:M;"Angela Fork geb. Hülsmann, gest. 1841-03-26; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-087-06;OER_LA873_1-229-10;"Maria Elisabeth Dröghoff, gest. 1841-05-10; errechneter Geburtstag 1838-12-30 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-087-08;OER_LA873_2-153-02:B;"Henrich Lehners, gest. 1841-06-23; Ehepartner passt"
+;Tod->Person;OER_KB009-087-09;OER_LA873_1-262-01;"Hermann Albrink, gest. 1841-07-07; am Taufeintrag ist der Todestag 1841-07-07 vermerkt; errechneter Geburtstag 1841-06-02 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-087-10;OER_LA873_1-262-03;"Hermann Joseph Neuhaus, gest. 1841-07-11; am Taufeintrag ist der Todestag 1841-07-11 vermerkt; errechneter Geburtstag 1841-06-22 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-087-11;OER_LA873_1-238-09;"Maria Elisabeth Kühler, gest. 1841-07-16; errechneter Geburtstag 1839-05-12 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-088-01;OER_LA873_2-077-01:F;"Regina Uhlenbrock geb. Berlin, gest. 1841-07-22; Alter weicht um 3.2 Jahre ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-088-02;OER_LA873_1-238-13;"Maria Elisabeth Lemloe, gest. 1841-08-03; errechneter Geburtstag 1839-06-02 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-088-03;OER_LA873_2-298-06:B:M;"Anna Maria Droste geb. Köpper, gest. 1841-08-08; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-088-04;OER_LA873_1-228-12;"Johann Wilhelm Ader, gest. 1841-08-13; errechneter Geburtstag 1838-09-24 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-088-05;OER_LA873_1-239-10;"Maria Angela Rüping gnt Huxel, gest. 1841-08-15; errechneter Geburtstag 1839-08-26 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-088-06;OER_LA873_1-239-07;"Henrich Schämann, gest. 1841-09-01; errechneter Geburtstag 1839-07-23 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-088-07;OER_LA873_1-262-04;"Maria Catharina Todtmann, gest. 1841-09-10; am Taufeintrag ist der Todestag 1841-09-10 vermerkt; errechneter Geburtstag 1841-06-29 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-088-10;OER_LA873_1-261-11;"Maria Catharina Halfmann, gest. 1841-11-27; am Taufeintrag ist der Todestag 1841-11-27 vermerkt; errechneter Geburtstag 1841-05-18 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-088-11;OER_LA873_1-219-09;"Wilhelm Hahns gnt Welmann?, gest. 1841-11-30; errechneter Geburtstag 1837-12-28 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-089-01;OER_KB003_1-054-17;"Johann Theodor Hülsmann, gest. 1841-12-08; am Taufeintrag ist der Todestag 1841-12-08 vermerkt; errechneter Geburtstag 1751-12-20 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-089-02;OER_LA873_1-248-04;"Maria Carolina Kalfhaus, gest. 1841-12-11; errechneter Geburtstag 1840-01-28 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-089-04;OER_LA873_1-264-04;"Ein Kind männlichen Geschlechtes Rüping gnt Huxel, gest. 1841-12-19; errechneter Geburtstag 1841-12-19 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-089-07;OER_LA873_2-221-06:F:V;"Johann Henrich Berens, gest. 1841-12-30; Ehepartner passt"
+;Tod->Person;OER_KB009-090-02;OER_LA873_1-262-02;"Francisca Carolina Schürmann, gest. 1842-01-23; errechneter Geburtstag 1841-06-16 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-090-03;OER_LA873_1-110-08;"Maria Catharina Schwacke, gest. 1842-03-18; errechneter Geburtstag 1825-04-03 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-090-04;OER_LA873_2-120-05:B;"Henrich Strätner gnt Beckmann, gest. 1842-03-20; Alter weicht um 2.7 Jahre ab; Ehepartner passt"
+;Tod->Person;OER_KB009-090-07;OER_LA873_1-261-09;"Maria Sibilla Elfert, gest. 1842-04-20; errechneter Geburtstag 1841-04-19 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-090-09;OER_LA873_1-261-07;"Henrich Theodor Melchers, gest. 1842-05-04; errechneter Geburtstag 1841-03-26 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-090-10;OER_LA873_1-262-10;"Maria Elisabeth Dahlhaus, gest. 1842-05-25; errechneter Geburtstag 1841-08-08 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-091-02;OER_LA873_1-004-01:M;"Anna Sibilla Adolphina Koop geb. Schulte, gest. 1842-07-13; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-091-03;OER_KB003_1-067-01;"Johann Theodor Herbert, gest. 1842-07-22; errechneter Geburtstag 1762-02-23 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB009-091-04;OER_LA873_2-242-06:F;"Angela Schwacke geb. Stübbe, gest. 1842-07-24; errechneter Geburtstag 1810-01-12 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-091-06;OER_LA873_2-454-08:B:V;"Joseph Breienbrücker? gnt Cornmüller, gest. 1842-10-03; Ehepartner passt"
+;Tod->Person;OER_KB009-091-08;OER_LA873_2-104-01:F;"Maria Sibilla Göddeken gnt Osterhoff geb. Imenkamp, gest. 1842-10-10; Alter passt auf 1 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-092-01;OER_LA873_2-254-02:B;"Hermann Otto, gest. 1842-12-23; errechneter Geburtstag 1776-10-12 passt (2 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_KB009-092-02;OER_LA873_2-191-03:F;"Anna Catharina Havermann geb. Maÿ, gest. 1842-12-30; Alter passt auf 20 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-092-03;OER_LA873_1-263-01;"Maria Gertrud Teigeler, gest. 1843-01-07; errechneter Geburtstag 1841-08-19 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-092-05;OER_LA873_1-284-03;"Ein Kind männlichen Geschlechtes Otto, gest. 1843-02-01; errechneter Geburtstag 1843-02-01 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-092-07;OER_LA873_1-260-10;"Johann Adolph Otto, gest. 1843-02-10; errechneter Geburtstag 1841-02-17 passt (2 Tage Abstand)"
+;Tod->Person;OER_KB009-092-08;OER_LA873_1-284-04;"Ein Kind weiblichen Geschlechtes Muss, gest. 1843-02-18; errechneter Geburtstag 1843-02-18 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-093-01;OER_LA873_1-219-05;"Maria Angela Böcker, gest. 1843-03-05; errechneter Geburtstag 1837-11-24 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-093-02;OER_LA873_1-276-06;"Henrich Adolph Havermann, gest. 1843-03-12; errechneter Geburtstag 1842-11-14 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-093-04;OER_LA873_1-060-02;"Anton Joseph Schwacke, gest. 1843-04-11; errechneter Geburtstag 1821-06-18 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-093-05;OER_LA873_1-039-03;"Johann Henrich Franz Ridder, gest. 1843-04-16; errechneter Geburtstag 1819-09-21 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-093-06;OER_KB003_1-069-11;"Johann Theodor Markfeld, gest. 1843-05-15; am Taufeintrag ist der Todestag 1843-05-15 vermerkt; errechneter Geburtstag 1764-03-11 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-093-09;OER_LA873_2-221-06:F;"Angela Elisabeth Melchers geb. Berens, gest. 1843-05-30; errechneter Geburtstag 1812-09-22 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-093-10;OER_LA873_1-087-04;"Henrich Todtmann, gest. 1843-06-08; errechneter Geburtstag 1823-11-19 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-094-02;OER_LA873_1-274-04;"Christopher Joseph Schwacke, gest. 1843-06-26; errechneter Geburtstag 1842-03-16 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-094-03;OER_LA873_1-285-08;"Ein todtgebornes Kind weiblichen Geschlechtes Ader, gest. 1843-06-29; errechneter Geburtstag 1843-06-29 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-094-04;OER_LA873_1-285-03;"Catharina Elisabeth Melchers, gest. 1843-07-21; errechneter Geburtstag 1843-05-13 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-094-06;OER_LA873_1-189-06;"Maria Catharina Hasenkamp, gest. 1843-08-06; errechneter Geburtstag 1834-10-21 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-094-07;OER_LA873_2-298-09:B:V;"Henrich Cornelius gnt Pörtner, gest. 1843-08-18; Ehepartner passt"
+;Tod->Person;OER_KB009-095-01;OER_LA873_1-284-06;"Johann Adolph Schröder, gest. 1843-09-30; errechneter Geburtstag 1843-03-02 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-095-03;OER_LA873_1-285-13;"Maria Catharina Honneken, gest. 1843-10-13; errechneter Geburtstag 1843-09-16 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-095-04;OER_LA873_1-112-05;"Henrich Joseph Wilhelm Rüping, gest. 1843-10-19; errechneter Geburtstag 1825-12-10 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-095-07;OER_LA873_2-242-06:B:M;"Anna Maria Agnes Schwacke geb. Tögemann, gest. 1843-10-29; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-095-08;OER_LA873_1-099-10;"Anna Maria Elisabeth Breumen gnt Johanns, gest. 1843-10-31; errechneter Geburtstag 1824-03-29 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-095-09;OER_LA873_2-397-05:B:V;"Stephan Trottenberg, gest. 1843-11-11; Ehepartner passt"
+;Tod->Person;OER_KB009-095-10;OER_LA873_2-221-09:B:M;"Elisabeth Knierim geb. Lange, gest. 1843-11-19; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-096-01;OER_LA873_1-286-07;"Ein Kind weiblichen Geschlechtes Köper, gest. 1843-11-20; errechneter Geburtstag 1843-11-20 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-096-04;OER_LA873_1-004-02;"Theodor Joseph Hülsmann, gest. 1843-12-13; errechneter Geburtstag 1815-09-23 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-096-05;OER_ZR011-004-02:B;"Joseph Cruse gnt Plessen, gest. 1843-12-27; Alter weicht um 387 Tage ab; Ehepartner passt"
+;Tod->Person;OER_KB009-096-06;OER_LA873_1-285-09;"Angela Wilhemina Hehrenpoth, gest. 1844-01-22; errechneter Geburtstag 1843-07-16 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-096-07;OER_LA873_1-100-02;"Anna Maria Catharina Osterhoff gnt Lemloe, gest. 1844-01-30; errechneter Geburtstag 1824-04-06 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-096-08;OER_LA873_1-294-03;"Johann Hölscher, gest. 1844-02-10; am Taufeintrag ist der Todestag 1844-02-10 vermerkt; errechneter Geburtstag 1844-01-28 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-096-09;OER_LA873_2-023-02:F;"Maria Catharina Koop geb. Beckhoff, gest. 1844-02-25; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-097-03;OER_LA873_1-275-10;"Johann Wilhelm Schemann, gest. 1844-04-04; errechneter Geburtstag 1842-09-06 passt (0 Tage Abstand); Vater passt; Familienname in der Taufe Schämann / Honneken"
+;Tod->Person;OER_KB009-097-04;OER_LA873_1-294-09;"Ein todtgebornes Kind weiblichen Geschlechtes Muss, gest. 1844-04-18; errechneter Geburtstag 1844-04-18 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-097-05;OER_LA873_1-261-06;"Maria Josepha Beckmann, gest. 1844-04-18; Alter passt auf 0 Tage; Mutter passt"
+;Tod->Person;OER_KB009-097-06;OER_LA873_1-274-03;"Maria Elisabeth Brune, gest. 1844-04-24; errechneter Geburtstag 1842-03-04 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-097-08;OER_LA873_1-285-07;"Maria Elisabeth Otto gnt Droste, gest. 1844-09-23; errechneter Geburtstag 1843-06-24 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-097-09;OER_LA873_1-276-05;"Josephina Francisca Schröder, gest. 1844-09-28; errechneter Geburtstag 1842-11-13 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-097-10;OER_KB003_1-070-08;"Franz Koop geb. Ridder, gest. 1844-10-20; am Taufeintrag ist der Todestag 1844-10-20 vermerkt; errechneter Geburtstag 1764-11-05 passt (8 Tage Abstand)"
+;Tod->Person;OER_KB009-098-01;OER_KB003_1-066-18;"Johann Henrich Ridder, gest. 1844-10-28; am Taufeintrag ist der Todestag 1844-10-28 vermerkt; errechneter Geburtstag 1761-12-27 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-098-02;OER_LA873_1-199-09;"Johann Theodor Herbert, gest. 1844-11-08; errechneter Geburtstag 1835-12-21 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-098-07;OER_LA873_1-085-03;"Anna Maria Catharina Berens, gest. 1845-01-20; errechneter Geburtstag 1823-03-04 passt (0 Tage Abstand); Familienname in der Taufe Berns / Lantermann"
+;Tod->Person;OER_KB009-099-01;OER_LA873_2-254-08:F:V;"Johann Henrich Wember, gest. 1845-01-31; Ehepartner passt"
+;Tod->Person;OER_KB009-099-02;OER_LA873_1-304-05;"Ein Kind männlichen Geschlechtes Rüping gnt Huxel, gest. 1845-01-31; errechneter Geburtstag 1845-01-31 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-099-04;OER_LA873_1-304-09;"Ein Kind männlichen Geschlechtes Plessmann, gest. 1845-03-02; errechneter Geburtstag 1845-03-02 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-099-06;OER_LA873_1-274-08;"Elisabeth Oberhag, gest. 1845-04-26; errechneter Geburtstag 1842-05-22 passt (0 Tage Abstand); Vater passt; Familienname in der Taufe Overhag / Hacke"
+;Tod->Person;OER_KB009-099-07;OER_LA873_1-218-09;"Catharina Heuwer, gest. 1845-05-05; Alter passt auf 365 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-099-08;OER_LA873_1-296-04;"Maria Elisabeth Honneken, gest. 1845-05-18; errechneter Geburtstag 1844-12-22 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-100-01;OER_LA873_1-294-06;"Gertrud Elisabeth Tappe, gest. 1845-05-20; errechneter Geburtstag 1844-02-24 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-100-02;OER_LA873_1-295-02;"Henrich Joseph Brüninghoff gnt Bönte, gest. 1845-06-06; errechneter Geburtstag 1844-06-16 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-100-07;OER_LA873_1-276-03;"Maria Francisca Leichhauer gnt Luig, gest. 1845-08-12; errechneter Geburtstag 1842-11-05 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-100-10;OER_LA873_1-305-04;"Catharina Gertrud Schollau, gest. 1845-10-15; am Taufeintrag ist der Todestag 1845-10-15 vermerkt; errechneter Geburtstag 1845-05-02 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-101-02;OER_LA873_1-239-04;"Maria Francisca Schwacke, gest. 1845-10-26; errechneter Geburtstag 1839-07-08 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-101-03;OER_LA873_2-051-02:F;"Gertrud Osterhoff gnt Lemloe geb. Höwer, gest. 1845-11-01; Alter weicht um 2.6 Jahre ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-101-05;OER_KB003_1-076-02;"Anna Maria Uhlenbrock geb. Beckmann, gest. 1845-12-25; am Taufeintrag ist der Todestag 1845-12-25 vermerkt; errechneter Geburtstag 1769-01-15 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-101-08;OER_LA873_1-314-04;"Ein Kind männlichen Geschlechtes Röttger, gest. 1846-02-09; errechneter Geburtstag 1846-02-09 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-102-02;OER_LA873_1-248-09;"Elisabeth Gertrud Ridder, gest. 1846-03-05; errechneter Geburtstag 1840-02-21 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-102-03;OER_LA873_1-197-10;"Johann Wenzeslaus Schröder, gest. 1846-03-18; errechneter Geburtstag 1835-02-17 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-102-04;OER_KB003_1-096-07;"Peter Melchior Rüping, gest. 1846-03-23; errechneter Geburtstag 1779-12-12 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-102-06;OER_LA873_2-254-01:F;"Margaretha Dahlhaus geb. Grundmann, gest. 1846-04-08; errechneter Geburtstag 1774-01-13 passt (0 Tage Abstand); Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-102-07;OER_LA873_1-275-01;"Wilhelm Henrich Hilbrink gnt Cordts, gest. 1846-05-08; Alter passt auf 0 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-102-08;OER_LA873_1-315-01;"Johann Franz Heine, gest. 1846-05-15; errechneter Geburtstag 1846-04-09 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-102-09;OER_LA873_1-315-04;"Reinold Bocken gnt Joist, gest. 1846-05-17; errechneter Geburtstag 1846-05-17 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-102-10;OER_LA873_1-110-03;"Gertrud Brauckmann, gest. 1846-06-04; errechneter Geburtstag 1825-03-11 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-103-02;OER_LA873_2-041-06:F;"Gertrud Lantermann geb. Beckmann, gest. 1846-07-06; Alter weicht um 780 Tage ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-103-03;OER_LA873_1-304-03;"Friderica Francisca Stübbe, gest. 1846-08-12; errechneter Geburtstag 1845-01-23 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-103-04;OER_LA873_1-209-09;"Maria Elisabeth Lehners, gest. 1846-08-17; errechneter Geburtstag 1836-12-15 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-103-06;OER_LA873_1-304-01;"Maria Elisabeth Knierim, gest. 1846-08-30; errechneter Geburtstag 1845-01-03 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-103-07;OER_LA873_2-231-02:F;"Wilhelmina Ossenkamp geb. Wember, gest. 1846-09-15; errechneter Geburtstag 1812-06-07 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-103-08;OER_LA873_1-229-03;"Johann Henrich Melchers, gest. 1846-09-26; Alter passt auf 31 Tage; Vater passt"
+;Tod->Person;OER_KB009-103-09;OER_LA873_1-160-03;"Hermann Hillbrink, gest. 1846-10-06; errechneter Geburtstag 1831-04-23 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-103-10;OER_LA873_1-295-04;"Johann Joseph Hoffmann gnt Bauer-Bönte, gest. 1846-10-14; errechneter Geburtstag 1844-08-21 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-103-11;OER_LA873_1-295-03;"Joseph Henrich Cruse, gest. 1846-10-19; errechneter Geburtstag 1844-08-04 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-104-01;OER_LA873_1-149-08:M;"Gertrud Pieper geb. Reddemann, gest. 1846-11-23; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-104-02;OER_LA873_1-262-05;"Johannes Cruse, gest. 1846-11-23; errechneter Geburtstag 1841-06-29 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-104-03;OER_LA873_1-305-05;"Maria Catharina Knierim, gest. 1846-12-05; errechneter Geburtstag 1845-05-21 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-104-04;OER_LA873_1-304-11;"Joh. Henr. Wilhelm Böcker, gest. 1846-12-19; errechneter Geburtstag 1845-03-15 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-104-05;OER_LA873_1-295-11;"Johann Henrich Frentrop gnt Biermann, gest. 1846-12-30; errechneter Geburtstag 1844-11-23 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-104-06;OER_LA873_2-288-01:F:M;"Anna Catharina Grundmann geb. Teutenmacher, gest. 1847-01-12; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-104-07;OER_KB003_1-090-08;"Johann Wilhelm Pill geb. Schröder, gest. 1847-01-27; am Taufeintrag ist der Todestag 1847-01-27 vermerkt; errechneter Geburtstag 1776-06-24 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-104-08;OER_LA873_1-316-05;"Elisabetha Josephina Schröder, gest. 1847-02-04; errechneter Geburtstag 1846-10-21 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-104-09;OER_LA873_1-324-02;"Maria Gertrud Röttger, gest. 1847-02-06; errechneter Geburtstag 1847-02-03 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-105-01;OER_LA873_2-191-01:F;"Elisabeth Tappe geb. Honneke, gest. 1847-02-15; Alter passt ungefähr, geboren 1800-02-11, genannt 47 J.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-105-02;OER_LA873_1-315-03;"Henrich Wilhelm Feiertag, gest. 1847-02-19; errechneter Geburtstag 1846-05-14 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-105-03;OER_LA873_1-087-02;"Johann Joseph Ossenkamp, gest. 1847-02-21; errechneter Geburtstag 1823-10-09 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-105-05;OER_LA873_1-304-02;"Maria Gertrud Lammert, gest. 1847-03-02; errechneter Geburtstag 1845-01-04 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-105-07;OER_LA873_2-266-02:F:M;"Gertrud Muss geb. Büscher, gest. 1847-03-16; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-105-08;OER_LA873_1-260-01;"Maria Josephina Hehrenpoth, gest. 1847-03-21; errechneter Geburtstag 1841-01-05 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-105-10;OER_LA873_1-217-02;"Maria Elisabeth Hasenkamp, gest. 1847-04-03; errechneter Geburtstag 1837-02-02 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-106-02;OER_LA873_2-120-04:F;"Gertrud Bocken geb. Wilms gnt Joist, gest. 1847-05-13; Alter passt auf 35 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-106-03;OER_LA873_1-314-10;"Elisabeth Melchers, gest. 1847-05-22; errechneter Geburtstag 1846-03-14 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-106-04;OER_LA873_1-285-12;"Angela Hesterkamp, gest. 1847-06-16; errechneter Geburtstag 1843-09-12 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-106-06;OER_LA873_1-285-11;"Johann Henrich Koop gnt Baackmerhoff, gest. 1847-06-29; Alter passt auf 8 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-106-07;OER_KB003_1-089-07;"Anna Maria Angela Böcker gnt Schnieders, gest. 1847-07-30; am Taufeintrag ist der Todestag 1847-07-30 vermerkt; errechneter Geburtstag 1775-08-15 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-106-10;OER_LA873_1-250-10;"Johann Henrich Leichhauer gnt Luig, gest. 1847-12-17; errechneter Geburtstag 1840-09-06 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-106-11;OER_LA873_1-304-08;"Anna Maria Elisabeth Leichhauer gnt Luig, gest. 1847-12-24; errechneter Geburtstag 1845-02-13 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-107-01;OER_LA873_1-324-05;"Elisabeth Josepha Heine, gest. 1847-12-23; errechneter Geburtstag 1847-03-31 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-107-04;OER_LA873_1-326-03;"Henrich Leopold Schäfers, gest. 1848-01-28; errechneter Geburtstag 1847-12-16 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-107-06;OER_LA873_1-314-11;"Johann Hermann Föcker, gest. 1848-02-11; errechneter Geburtstag 1846-03-16 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-107-09;OER_LA873_1-260-07;"Johann Henrich Koop gnt Backmerhoff, gest. 1848-03-20; errechneter Geburtstag 1841-01-17 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-107-10;OER_LA873_1-334-10;"Maria Elisabeth Hülsmann, gest. 1848-04-16; errechneter Geburtstag 1848-03-14 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-108-02;OER_LA873_1-315-10;"Maria Helena Hummeltenberg, gest. 1848-05-08; errechneter Geburtstag 1846-06-13 passt (0 Tage Abstand); Vater passt; Mutter hier A. M. Catharina Tappe, dort Anna Maria Catharina Lappe"
+;Tod->Person;OER_KB009-108-03;OER_LA873_1-314-14;"Johann Henrich Plessmann, gest. 1848-06-01; errechneter Geburtstag 1846-03-27 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-108-05;OER_LA873_1-197-11;"Maria Magdalena Hedding gnt Berttelt, gest. 1848-08-09; errechneter Geburtstag 1835-03-13 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-108-06;OER_ZR007-008-01:F;"Angela Halfmann geb. Melchers, gest. 1848-08-10; Alter weicht um 3.4 Jahre ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-108-07;OER_LA873_2-254-09:F;"Anna Catharina Stübbe geb. Schwacke, gest. 1848-08-19; Alter passt ungefähr, geboren 1808-11-24, genannt 39 J. 8 M. 25 T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-108-10;OER_LA873_1-314-13;"Angela Lemloe, gest. 1848-11-27; Alter passt ungefähr, geboren 1846-03-25, genannt 2 J. 8 M. 2? T.; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-109-02;OER_LA873_2-308-05:B:V;"Joseph Weimann, gest. 1849-01-17; Ehepartner passt"
+;Tod->Person;OER_KB009-109-04;OER_LA873_2-221-08:B;"Henrich Wilhelm Koop gnt Backmerhoff, gest. 1849-02-08; errechneter Geburtstag 1810-12-25 passt (1 Tage Abstand); Ehepartner passt (Name weicht ab)"
+;Tod->Person;OER_KB009-109-06;OER_LA873_2-221-04:B;"Johann Henrich Hülsmann, gest. 1849-03-20; errechneter Geburtstag 1806-12-17 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_KB009-109-08;OER_LA873_1-002-08:M;"Maria Catharina Rüping gnt Phlips, gest. 1849-03-25; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-110-02;OER_LA873_1-336-01;"Johann Henrich Hummeltenberg, gest. 1849-04-12; errechneter Geburtstag 1848-09-26 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-110-03;OER_LA873_2-114-01:B;"Johann Christopher Schütze, gest. 1849-04-14; Alter passt auf 2 Tage; Ehepartner passt"
+;Tod->Person;OER_KB009-110-06;OER_LA873_2-191-07:F;"Anna Maria Böcker geb. Vogelsang, gest. 1849-05-15; errechneter Geburtstag 1808-08-20 passt (1 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-111-03;OER_LA873_1-248-07;"Maria Elisabeth Böcker, gest. 1849-12-16; errechneter Geburtstag 1840-02-06 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-111-04;OER_LA873_2-201-06:F:M;"Maria Agnes Tögemann geborne Hillbrand, gest. 1849-12-18; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-111-06;OER_LA873_2-163-03:B;"Johann Hermann Hedding gnt Bertelt, gest. 1850-01-09; Alter passt ungefähr, geboren 1793-04-11, genannt 57 J. 6 M. 28 T.; Ehepartner passt"
+;Tod->Person;OER_KB009-111-10;OER_LA873_1-346-04;"Hermann Joseph Michelt, gest. 1850-01-25; errechneter Geburtstag 1849-10-19 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-112-02;OER_LA873_1-136-03;"Johann Henrich Hasenkamp, gest. 1850-02-15; errechneter Geburtstag 1828-07-24 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-112-05;OER_LA873_1-354-07;"Johann Hermann Dröghoff, gest. 1850-03-17; errechneter Geburtstag 1850-02-20 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-112-06;OER_LA873_1-354-06;"Maria Carolina Hölscher, gest. 1850-04-28; am Taufeintrag ist der Todestag 1850-04-28 vermerkt; errechneter Geburtstag 1850-02-18 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-112-07;OER_LA873_1-179-03;"Theodor Schäfers, gest. 1850-05-10; errechneter Geburtstag 1833-06-03 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-112-09;OER_LA873_1-344-11;"Maria Elisabeth Lemloe, gest. 1850-06-07; errechneter Geburtstag 1849-04-21 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-112-10;OER_LA873_2-254-05:F;"Agnes Allbrink geb. Cuhr, gest. 1850-06-22; errechneter Geburtstag 1817-11-29 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-113-01;OER_LA873_2-182-10:B;"Johann Teigeler, gest. 1850-07-04; errechneter Geburtstag 1794-10-19 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_KB009-113-02;OER_LA873_1-355-10;"Ein Kind weiblichen Geschlechtes Burrichter gnt Otto, gest. 1850-07-25; errechneter Geburtstag 1850-07-25 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-113-03;OER_LA873_1-346-01;"Johann Wilhelm Ridder, gest. 1850-08-08; errechneter Geburtstag 1849-08-24 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-113-04;OER_LA873_1-217-05;"Angela Elisabeth Hummeltenberg, gest. 1850-08-11; errechneter Geburtstag 1837-03-14 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-113-05;OER_LA873_1-346-07;"Maria Elisabeth Heine, gest. 1850-08-17; errechneter Geburtstag 1849-12-21 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-113-06;OER_LA873_1-284-01;"Maria Agnes Herbert, gest. 1850-09-21; errechneter Geburtstag 1843-01-13 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-113-07;OER_LA873_2-278-05:B;"Johann Henrich Uhlenbrock, gest. 1850-10-27; errechneter Geburtstag 1804-03-03 passt (3 Tage Abstand); Ehepartner passt (Name weicht ab)"
+;Tod->Person;OER_KB009-113-08;OER_KB003_1-085-03;"Joseph Huxel, gest. 1850-10-29; am Taufeintrag ist der Todestag 1850-10-29 vermerkt; errechneter Geburtstag 1773-07-14 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-113-09;OER_KB003_1-091-17;"Henrich Wilms, gest. 1850-11-05; am Taufeintrag ist der Todestag 1850-11-05 vermerkt; errechneter Geburtstag 1777-06-02 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-114-06;OER_KB003_1-088-14;"Johann Wilhelm Koop gnt Backmerhoff, gest. 1851-01-30; errechneter Geburtstag 1775-07-11 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-114-09;OER_LA873_2-090-03:F;"Maria Catharina Steven geborne Berens, gest. 1851-03-18; Alter passt ungefähr, geboren 1799-09-26, genannt 51? J. 4 M. 22 T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-114-10;OER_LA873_1-362-06;"Maria Gertrud Knierim, gest. 1851-03-26; am Taufeintrag ist der Todestag 1851-03-26 vermerkt; errechneter Geburtstag 1851-02-14 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-115-01;OER_LA873_1-111-10;"Johann Joseph Ridder, gest. 1851-04-06; errechneter Geburtstag 1825-11-01 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-115-04;OER_LA873_2-241-02:F;"Gertrud Stratmann gnt Hilbrink geb. Kösters, gest. 1851-04-28; errechneter Geburtstag 1809-04-02 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-115-06;OER_LA873_2-120-02:B;"Johann Franz (gnt Henr:) Wilms, gest. 1851-06-15; Alter passt auf 7 Tage; Ehepartner passt"
+;Tod->Person;OER_KB009-115-07;OER_LA873_2-201-03:F;"Anna Maria Möller geborne Todtmann, gest. 1851-06-22; Alter weicht um 3.0 Jahre ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-115-08;OER_LA873_1-355-06;"Gertrud Bernardina Stratmann gnt Hillbrink, gest. 1851-06-30; errechneter Geburtstag 1850-06-26 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_KB009-115-10;OER_LA873_1-086-04:M;"Anna Maria Elisabeth Klodt sive Böckers, gest. 1851-08-21; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-116-01;OER_LA873_1-355-11;"Henrich Wilhelm Böcker, gest. 1851-09-10; errechneter Geburtstag 1850-08-12 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-116-03;OER_LA873_1-363-10;"Ein todtgebornes Kind weiblichen Geschlechtes Dröghoff, gest. 1851-09-17; errechneter Geburtstag 1851-09-17 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-116-06;OER_LA873_1-362-13;"Anna Maria Ridder, gest. 1851-10-30; am Taufeintrag ist der Todestag 1851-10-30 vermerkt; errechneter Geburtstag 1851-06-01 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-116-07;OER_LA873_2-348-02:F;"Anna Maria Angela Elisabeth Böcker geborne Lantermann, gest. 1851-11-02; errechneter Geburtstag 1818-07-13 passt (1 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-116-09;OER_LA873_1-362-14;"Henrich Lantermann, gest. 1851-11-25; am Taufeintrag ist der Todestag 1851-11-25 vermerkt; errechneter Geburtstag 1851-06-02 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-117-01;OER_ZR013-002-01:B;"Johann Henrich Joseph Reiners gnt Wessels, gest. 1851-12-07; errechneter Geburtstag 1787-07-04 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_KB009-117-02;OER_LA873_2-298-07:F;"A. M. Francisca Lammert geb. Schröder gnt Pill, gest. 1851-12-16; errechneter Geburtstag 1818-10-29 passt (1 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-117-04;OER_LA873_1-363-07;"Johann Henrich Melchers, gest. 1851-12-29; errechneter Geburtstag 1851-08-20 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-117-07;OER_LA873_2-338-03:B;"Henrich Lantermann, gest. 1852-03-13; errechneter Geburtstag 1820-03-24 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_KB009-118-01;OER_LA873_1-316-03;"Theodor Adolph Havermann, gest. 1852-05-26; errechneter Geburtstag 1846-10-05 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-118-04;OER_LA873_1-227-03;"Elisabeth Gertrud Breucker gnt Fleitmann, gest. 1852-08-04; Alter passt auf 0 Tage; Vater passt"
+;Tod->Person;OER_KB009-118-07;OER_KB003_1-082-11;"Anna Maria Catharina Berlin geb. Ader, gest. 1852-09-18; am Taufeintrag ist der Todestag 1852-09-18 vermerkt; errechneter Geburtstag 1772-05-17 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-118-08;OER_LA873_1-248-05;"Henrich Kalfhaus, gest. 1852-09-19; errechneter Geburtstag 1840-02-02 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-118-09;OER_LA873_2-328-10:B;"Wilhelm Pill, gest. 1852-09-25; errechneter Geburtstag 1812-08-22 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_KB009-119-02;OER_LA873_2-172-03:F;"Elisabeth Sibilla Schürmann geb. Degener, gest. 1852-10-11; errechneter Geburtstag 1805-12-06 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-119-03;OER_LA873_1-374-01;"Maria Bernardina Roters, gest. 1852-10-22; am Taufeintrag ist der Todestag 1852-10-22 vermerkt; errechneter Geburtstag 1852-09-14 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-119-04;OER_LA873_2-366-08:B:M;"Anna Catharina Elisabeth Hacke geb. Prior, gest. 1852-10-28; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-119-06;OER_LA873_1-373-08;"Maria Elisabeth Schäfers, gest. 1852-12-30; am Taufeintrag ist der Todestag 1852-12-30 vermerkt; errechneter Geburtstag 1852-08-19 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-120-01;OER_LA873_1-374-02;"Maria Theresia Hillbrink gnt Cordts, gest. 1853-01-09; errechneter Geburtstag 1852-09-15 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-120-02;OER_LA873_2-032-01:B;"Peter Joseph Cremer gnt Schwacke, gest. 1853-02-03; Ehepartner passt"
+;Tod->Person;OER_KB009-120-03;OER_LA873_1-374-05;"Maria Elisabeth Wienkötter, gest. 1853-02-17; errechneter Geburtstag 1852-10-07 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-120-05;OER_LA873_1-316-01;"Maria Elisabeth Uhlenbrock, gest. 1853-04-09; errechneter Geburtstag 1846-09-21 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-120-06;OER_LA873_1-385-01;"Ein uneheliches Kind männlichen Geschlechtes Lackenberg, gest. 1853-04-10; errechneter Geburtstag 1853-04-10 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-120-07;OER_LA873_1-355-03;"Anna Maria Hummeltenberg, gest. 1853-04-28; Alter passt auf 0 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-120-09;OER_LA873_1-037-05;"Henrich Lammert, gest. 1853-07-22; errechneter Geburtstag 1819-03-08 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-120-10;OER_LA873_1-373-09;"Maria Gertrud Todtmann, gest. 1853-07-27; Alter passt auf 0 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-121-01;OER_LA873_1-385-05;"Maria Elisabeth Halfmann, gest. 1853-08-28; am Taufeintrag ist der Todestag 1853-08-28 vermerkt; errechneter Geburtstag 1853-06-04 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-121-03;OER_KB003_1-097-07;"Maria Catharina Göddeken geborne Schäfers, gest. 1853-10-20; errechneter Geburtstag 1780-03-18 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-121-04;OER_KB003_1-096-02;"Johann Bernard Grundmann, gest. 1853-11-21; errechneter Geburtstag 1779-09-18 passt (0 Tage Abstand)"
+;Tod->Person;OER_KB009-121-05;OER_LA873_1-385-11;"Henrich Fork, gest. 1853-11-23; am Taufeintrag ist der Todestag 1853-11-23 vermerkt; errechneter Geburtstag 1853-09-15 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-121-07;OER_LA873_2-348-04:F;"Maria Catharina Todtmann geb. Monse gnt Schmülling, gest. 1853-12-13; Alter passt ungefähr, geboren 1820-07-29, genannt 33 J. 4 M. 15? T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-121-08;OER_LA873_1-373-07;"Johann Wilhelm Ridder, gest. 1853-12-16; errechneter Geburtstag 1852-07-23 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_KB009-121-09;OER_LA873_1-385-08;"Johann Joseph Hartung, gest. 1854-01-02; errechneter Geburtstag 1853-08-18 passt (1 Tage Abstand)"
+;Tod->Person;OER_KB009-121-10;OER_LA873_2-348-01:F;"Maria Elisabeth Ridder geb. Vockmann, gest. 1854-01-13; errechneter Geburtstag 1829-06-11 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_KB009-122-01;OER_LA873_1-335-02;"Elisabeth Gertrud Böcker, gest. 1854-01-17; errechneter Geburtstag 1848-05-13 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_LA873_3-399-04;OER_LA873_1-346-08;"Wilhelm Joseph Droste, gest. 1854-01-23; Alter passt auf 0 Tage; Vater passt; Mutter passt"
+;Tod->Person;OER_LA873_3-399-05;OER_LA873_1-374-06;"Maria Gertrud Ridder, gest. 1854-02-07; errechneter Geburtstag 1852-11-08 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_LA873_3-399-07;OER_LA873_1-394-01;"Ein Kind männlichen Geschlechtes Beckmann, gest. 1854-05-07; errechneter Geburtstag 1854-05-07 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_LA873_3-399-10;OER_LA873_1-362-09;"Maria Gertrud Reddemann, gest. 1854-08-16; errechneter Geburtstag 1851-03-05 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_LA873_3-400-01;OER_LA873_1-179-08;"Ferdinand Lantermann, gest. 1854-09-05; errechneter Geburtstag 1833-09-29 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-400-02;OER_LA873_1-149-06;"Anna Maria Angela Cruse, gest. 1854-09-10; errechneter Geburtstag 1830-01-21 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-400-04;OER_LA873_1-394-06;"Theodor Joseph Ader, gest. 1854-10-05; errechneter Geburtstag 1854-08-17 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_LA873_3-400-06;OER_LA873_2-241-03:B;"Henrich Feiertag, gest. 1854-12-16; errechneter Geburtstag 1811-11-02 passt (0 Tage Abstand); Ehepartner passt (Name weicht ab)"
+;Tod->Person;OER_LA873_3-408-04;OER_KB003_1-094-03;"Anna Cath. Elisabeth Backmann geb. Fork, gest. 1855-03-01; am Taufeintrag ist der Todestag 1855-03-01 vermerkt; errechneter Geburtstag 1778-07-28 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-408-06;OER_LA873_1-364-03;"Franz Henrich Ridder, gest. 1855-05-11; errechneter Geburtstag 1851-10-08 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-408-07;OER_LA873_1-402-06;"Johann Werner Droste, gest. 1855-05-14; errechneter Geburtstag 1855-02-13 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-408-08;OER_LA873_1-385-07;"Wilhelm Osterhoff, gest. 1855-05-17; errechneter Geburtstag 1853-08-10 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-409-01;OER_KB003_1-091-11;"Wilhelm Tögemann, gest. 1855-06-26; am Taufeintrag ist der Todestag 1855-06-26 vermerkt; Alter passt auf 29 Tage"
+;Tod->Person;OER_LA873_3-409-02;OER_LA873_2-242-06:F:V;"Christopher Stübbe, gest. 1855-07-15; Ehepartner passt"
+;Tod->Person;OER_LA873_3-409-03;OER_KB003_1-093-05;"Angela Hummeltenberg geb. Ossenkamp, gest. 1855-07-17; am Taufeintrag ist der Todestag 1855-07-17 vermerkt; errechneter Geburtstag 1778-02-01 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-409-04;OER_LA873_1-403-05;"Joseph Runte, gest. 1855-08-12; am Taufeintrag ist der Todestag 1855-08-12 vermerkt; errechneter Geburtstag 1855-04-27 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-409-05;OER_LA873_2-221-06:B;"Joseph Melchers, gest. 1855-08-20; errechneter Geburtstag 1810-08-09 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-409-06;OER_LA873_1-264-01;"Maria Elisabeth Hölscher, gest. 1855-08-21; errechneter Geburtstag 1841-12-03 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-409-08;OER_LA873_1-229-01;"Maria Catharina Hummeltenberg, gest. 1855-10-29; errechneter Geburtstag 1838-10-07 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-417-01;OER_LA873_1-386-03;"Henrich Joseph Leichhauer gnt Luig, gest. 1856-01-08; errechneter Geburtstag 1853-10-19 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_LA873_3-417-03;OER_LA873_1-403-02;"Bernardina Johanna Hasenkamp, gest. 1856-02-08; errechneter Geburtstag 1855-04-15 passt (0 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_LA873_3-417-04;OER_LA873_1-411-09;"Ein todtgebornes Kind männlichen Geschlechtes Ader, gest. 1856-03-02; errechneter Geburtstag 1856-03-02 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-417-07;OER_LA873_1-159-08;"Stephan Welmann, gest. 1856-06-10; errechneter Geburtstag 1831-03-22 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-417-08;OER_LA873_1-345-03;"Peter Hopmann, gest. 1856-09-02; errechneter Geburtstag 1849-05-06 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-417-10;OER_LA873_1-386-09;"Caspar Eduard Denninghaus, gest. 1856-10-08; errechneter Geburtstag 1853-11-30 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-417-11;OER_LA873_1-402-08;"Maria Francisca Halfmann, gest. 1856-11-02; Alter passt auf 1 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-417-12;OER_LA873_1-413-06;"Ein todtgebornes Kind männlichen Geschlechtes Kalfhaus, gest. 1856-11-09; errechneter Geburtstag 1856-11-09 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-417-13;OER_LA873_1-363-08:M;"Francisca Elisabeth Hasenkamp geb. Elfert, gest. 1856-11-09; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-417-14;OER_LA873_1-384-06;"Angela Elisabeth Hasenkamp, gest. 1856-11-13; errechneter Geburtstag 1853-01-24 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-425-01;OER_LA873_1-413-02;"Johann Theodor Assbeck, gest. 1857-01-04; errechneter Geburtstag 1856-10-21 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-425-02;OER_KB003_1-098-12;"Peter Joseph Koop, gest. 1857-01-27; errechneter Geburtstag 1780-10-04 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-425-03;OER_LA873_1-411-12;"Johann Franz Lechtenböhmer, gest. 1857-01-31; errechneter Geburtstag 1856-03-06 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-425-04;OER_LA873_1-413-04;"Johann Wilhelm Osterhoff, gest. 1857-02-01; errechneter Geburtstag 1856-10-29 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-425-05;OER_LA873_1-419-01;"Henrich Melchior Runte, gest. 1857-02-12; errechneter Geburtstag 1857-01-02 passt (3 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-425-06;OER_KB003_1-091-16;"Wilhelm Schulte, gest. 1857-02-21; am Taufeintrag ist der Todestag 1857-02-21 vermerkt; errechneter Geburtstag 1777-05-31 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-425-08;OER_LA873_2-139-01:F;"Anna Maria Herbert geb. Balster, gest. 1857-03-18; Alter passt ungefähr, geboren 1797-01-13, genannt 60 J. 2 M.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-425-09;OER_LA873_1-413-01;"Maria Elisabeth Weimann, gest. 1857-03-23; errechneter Geburtstag 1856-10-15 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-426-01;OER_LA873_1-394-09;"Anna Elisabeth Lehmkühler gnt Burstede, gest. 1857-04-04; errechneter Geburtstag 1854-09-07 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-426-04;OER_LA873_1-404-04;"Johann Wilhelm Reiners, gest. 1857-05-16; errechneter Geburtstag 1855-09-19 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-426-06;OER_LA873_2-211-07:F;"Elisabeth Wember geb. Uhlenbrock, gest. 1857-07-15; Alter weicht um 468 Tage ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-426-07;OER_KB003_1-088-06;"Catharina Herbert geb. Hülsmann, gest. 1857-08-03; am Taufeintrag ist der Todestag 1857-08-03 vermerkt; errechneter Geburtstag 1775-05-10 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-426-08;OER_LA873_1-420-04;"Maria Gertrud Ridder, gest. 1857-08-21; errechneter Geburtstag 1857-08-06 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-427-01;OER_LA873_1-274-05;"Johann Henrich Rüping, gest. 1857-11-01; errechneter Geburtstag 1842-03-18 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-427-02;OER_LA873_1-421-08;"Ein Kind weiblichen Geschlechtes Kühler, gest. 1857-12-21; errechneter Geburtstag 1857-12-21 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-435-02;OER_LA873_1-285-04;"Maria Josephina Böcker, gest. 1858-01-06; Alter passt auf 365 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-435-05;OER_LA873_1-421-06;"Johann Franz Hölken, gest. 1858-02-08; errechneter Geburtstag 1857-12-01 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-435-06;OER_LA873_1-429-08;"Ein Kind weiblichen Geschlechtes Schlüter, gest. 1858-02-08; errechneter Geburtstag 1858-02-08 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-435-07;OER_LA873_2-231-09:B;"Theodor Wilhelm Kalfhaus, gest. 1858-02-12; Alter passt auf 30 Tage; Ehepartner passt"
+;Tod->Person;OER_LA873_3-435-09;OER_LA873_2-443-06:F:V;"Wilhelm Köper, gest. 1858-02-14; Ehepartner passt"
+;Tod->Person;OER_LA873_3-435-13;OER_LA873_2-231-03:F;"Anna Maria Catharina Plessmann geb. Kranefeld, gest. 1858-02-27; errechneter Geburtstag 1801-12-17 passt (0 Tage Abstand); Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-436-01;OER_LA873_2-308-02:B;"Wilhelm Honneken gnt Kornmüller, gest. 1858-03-01; errechneter Geburtstag 1807-01-26 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-436-03;OER_LA873_2-163-02:F;"Elisabeth Hoffmann gnt Bauer Bönte, gest. 1858-03-29; errechneter Geburtstag 1811-08-28 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-436-05;OER_LA873_1-420-05;"Anna Maria Lammert, gest. 1858-04-06; errechneter Geburtstag 1857-08-09 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-436-06;OER_LA873_2-241-05:B;"Johann Föcker gnt Schmatter, gest. 1858-04-07; Alter passt auf 366 Tage; Ehepartner passt"
+;Tod->Person;OER_LA873_3-436-07;OER_LA873_2-242-05:F;"Maria Catharina Francisca Halfmann geb. Rüping, gest. 1858-04-20; errechneter Geburtstag 1817-09-23 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-436-09;OER_LA873_2-201-10:F;"Angela Elisabeth Beckhoff geb. Hörster, gest. 1858-05-01; Alter passt auf 12 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-436-10;OER_LA873_2-051-05:F;"Elisabeth Röttger geb. Hölscher, gest. 1858-05-12; Alter passt ungefähr, geboren 1796-11-21, genannt 61 J. 8 M. 27 T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-436-12;OER_LA873_1-412-05;"Anna Maria Theresia Sonnenschein, gest. 1858-06-10; Alter passt auf 30 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-437-02;OER_LA873_2-266-07:F;"Elisabeth Alfs geb. Dircks, gest. 1858-09-10; Alter passt auf 30 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-437-03;OER_LA873_1-429-13;"Maria Elisabeth Bernardina Wember gnt Backmerhoff, gest. 1858-09-19; errechneter Geburtstag 1858-03-04 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-437-05;OER_LA873_1-420-10;"Johann Henrich Schulte Bockum gnt Ludbrock, gest. 1858-09-29; errechneter Geburtstag 1857-11-06 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-437-06;OER_LA873_1-274-07;"Maria Sibilla Cruse gnt Plessen, gest. 1858-10-08; errechneter Geburtstag 1842-05-22 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-437-07;OER_LA873_1-431-06;"Henrich Theodor Hermann Hillbrink gnt Cordts, gest. 1858-10-08; errechneter Geburtstag 1858-10-07 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_LA873_3-437-08;OER_LA873_1-431-08;"Theodor Henrich Ridder, gest. 1858-11-06; errechneter Geburtstag 1858-10-18 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-445-04;OER_LA873_2-464-06:F:V;"Anton Fimbler, gest. 1859-01-29; Ehepartner passt"
+;Tod->Person;OER_LA873_3-445-07;OER_LA873_1-251-07;"Johann Henrich Schämann, gest. 1859-03-26; errechneter Geburtstag 1840-11-04 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-445-08;OER_LA873_1-372-12;"Johann Henrich Hölken, gest. 1859-03-29; errechneter Geburtstag 1852-05-02 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-445-09;OER_LA873_1-326-01;"Maria Sibilla Hölscher, gest. 1859-04-02; errechneter Geburtstag 1847-12-13 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-445-10;OER_LA873_1-304-12;"Anna Maria Elisabeth Neilmann, gest. 1859-04-15; errechneter Geburtstag 1845-03-23 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-445-11;OER_LA873_1-430-08;"Anna Maria Elisabeth Runte, gest. 1859-04-20; errechneter Geburtstag 1858-05-24 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-446-01;OER_LA873_1-403-01:M;"An Maria Angela Sengelhoff geb. Ridder, gest. 1859-05-16; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-446-02;OER_LA873_1-306-06;"Franz Henrich Uhlenbrock, gest. 1859-05-17; errechneter Geburtstag 1845-11-15 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-446-04;OER_LA873_2-366-03:F;"Elisabeth Runte geb. Cuhr, gest. 1859-06-16; errechneter Geburtstag 1827-03-05 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-446-05;OER_KB003_1-090-05;"Gertrud Allbrink geb. Burstedde, gest. 1859-06-22; am Taufeintrag ist der Todestag 1859-06-22 vermerkt; Alter passt auf 33 Tage"
+;Tod->Person;OER_LA873_3-446-06;OER_LA873_2-377-04:F;"Maria Josepha Assbeck geb. Hülsmann, gest. 1859-07-09; Alter passt auf 6 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-446-09;OER_LA873_2-163-08:B;"Joh. Joseph Schröder, gest. 1859-08-17; errechneter Geburtstag 1800-03-16 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-446-11;OER_LA873_1-440-12;"Henrich Theodor Sonnenschein, gest. 1859-09-25; errechneter Geburtstag 1859-09-04 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-447-01;OER_LA873_2-406-03:B;"Johann Joseph Reiners, gest. 1859-11-15; errechneter Geburtstag 1824-06-22 passt (0 Tage Abstand); Ehepartner passt (Name weicht ab)"
+;Tod->Person;OER_LA873_3-447-03;OER_LA873_1-403-08:V;"Philipp Franz Joseph Hillbrink, gest. 1859-12-08; Ehepartner passt"
+;Tod->Person;OER_LA873_3-447-04;OER_LA873_2-182-06:F;"Anna Maria Alfs geb. Elfert, gest. 1859-12-09; Alter passt auf 30 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-447-08;OER_LA873_2-211-03:B;"Joh. Henrich Cruse, gest. 1859-12-25; errechneter Geburtstag 1807-01-04 passt (3 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-456-01;OER_LA873_1-450-03;"Ein Kind männlichen Geschlechtes Ridder, gest. 1860-01-20; errechneter Geburtstag 1860-01-20 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-456-03;OER_LA873_1-252-02;"Maria Sibilla Hülsmann, gest. 1860-02-15; errechneter Geburtstag 1840-12-07 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-456-06;OER_LA873_1-372-03;"Catharina Elisabeth Burrichter gnt Otto, gest. 1860-03-28; errechneter Geburtstag 1852-01-14 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-456-07;OER_LA873_1-384-11;"Maria Elisabeth Oberhach, gest. 1860-04-07; errechneter Geburtstag 1853-03-26 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-456-08;OER_LA873_1-374-07;"Gertrud Elisabeth Neilmann, gest. 1860-04-26; errechneter Geburtstag 1852-11-16 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-456-09;OER_LA873_1-238-07;"Theodor Feiertag, gest. 1860-05-02; Alter passt ungefähr, geboren 1839-05-02, genannt 21 J.; Mutter passt"
+;Tod->Person;OER_LA873_3-457-01;OER_LA873_1-430-01;"Anna Maria Gertrud Baumeister, gest. 1860-05-03; errechneter Geburtstag 1858-03-18 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-457-02;OER_LA873_1-402-02;"Anna Gertrud Erlhoff, gest. 1860-05-03; errechneter Geburtstag 1855-01-11 passt (4 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-457-04;OER_LA873_1-403-09;"Angela Elisabeth Cornelius, gest. 1860-05-25; errechneter Geburtstag 1855-06-06 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-457-05;OER_LA873_1-324-08:M;"Gertrud Pflips gnt Lammerkamp, gest. 1860-05-30; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-457-06;OER_LA873_1-440-04;"Theodor Henrich Bernard Schäfers, gest. 1860-06-19; errechneter Geburtstag 1859-05-18 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-457-08;OER_LA873_1-440-06;"Sibilla Catharina Maria Heine, gest. 1860-07-01; errechneter Geburtstag 1859-07-30 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-457-09;OER_LA873_1-451-06;"Henrich Leonard Sonnenschein, gest. 1860-08-01; am Taufeintrag ist der Todestag 1860-08-01 vermerkt; errechneter Geburtstag 1860-07-19 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-457-10;OER_LA873_1-395-04;"Johann Henrich Witthoff, gest. 1860-08-08; errechneter Geburtstag 1854-11-05 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-458-01;OER_LA873_1-451-01;"Johann Henrich Pflips, gest. 1860-08-15; am Taufeintrag ist der Todestag 1860-08-15 vermerkt; errechneter Geburtstag 1860-05-08 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-458-02;OER_LA873_1-451-04;"Henricus Schwacke, gest. 1860-09-02; am Taufeintrag ist der Todestag 1860-09-02 vermerkt; errechneter Geburtstag 1860-06-27 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-458-04;OER_KB003_1-099-04;"Anna Maria Catharina Vortmann geb. Timpert, gest. 1860-12-24; am Taufeintrag ist der Todestag 1860-12-24 vermerkt; errechneter Geburtstag 1781-03-17 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-466-01;OER_LA873_2-377-04:B:V;"Henrich Assbeck, gest. 1861-01-11; Ehepartner passt"
+;Tod->Person;OER_LA873_3-466-02;OER_LA873_2-201-03:B;"Hermann Möller, gest. 1861-01-20; errechneter Geburtstag 1809-04-16 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-466-06;OER_LA873_2-163-07:F;"Gertrud Reddemann geb. Backhaus, gest. 1861-03-04; Alter passt ungefähr, geboren 1806-11-06, genannt 54 J. 9 M. 1 T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-466-07;OER_LA873_1-460-13;"Ein Kind männliches Geschlechtes Runte, gest. 1861-04-06; errechneter Geburtstag 1861-04-06 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-466-08;OER_LA873_1-441-05;"Alexander Franz Fleitmann, gest. 1861-04-15; errechneter Geburtstag 1859-10-24 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-467-02;OER_LA873_1-275-02;"Henrich Theodor Möller, gest. 1861-06-10; errechneter Geburtstag 1842-06-11 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-467-03;OER_LA873_1-127-03;"Georg Feiertag gnt Gertz, gest. 1861-07-13; errechneter Geburtstag 1827-03-04 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-467-04;OER_LA873_1-451-07;"Theodor Wilhelm Reiners, gest. 1861-08-13; errechneter Geburtstag 1860-07-20 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-467-05;OER_LA873_1-460-11;"Joseph Hillbrand, gest. 1861-09-01; errechneter Geburtstag 1861-04-02 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-467-06;OER_LA873_1-461-08;"Henrich Anton Böcker gnt Herbert, gest. 1861-09-15; errechneter Geburtstag 1861-09-08 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-467-09;OER_LA873_1-451-09;"Josephina Gertrud Koch gnt Rüsslinghoff, gest. 1861-10-08; Alter passt auf 30 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-467-10;OER_LA873_1-429-07;"Maria Catharina Sengelhoff, gest. 1861-10-29; errechneter Geburtstag 1858-02-04 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-468-01;OER_LA873_1-462-02;"Ein Kind männlichen Geschlechtes Allbrink, gest. 1861-10-31; errechneter Geburtstag 1861-10-31 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-468-02;OER_LA873_2-242-03:F;"Maria Elisabeth Rüping geb. Fork, gest. 1861-11-06; errechneter Geburtstag 1812-02-13 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-468-03;OER_KB003_1-095-07;"Johann Henrich Rüping, gest. 1861-11-12; errechneter Geburtstag 1779-02-13 passt (2 Tage Abstand)"
+;Tod->Person;OER_LA873_3-476-01;OER_LA873_1-470-04;"Ein todtgebornes Kind männlichen Geschlechtes Cornelius, gest. 1862-01-20; errechneter Geburtstag 1862-01-20 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-476-02;OER_LA873_2-211-06:B;"Henrich Schulte-Pöplinghausen gnt Wilms, gest. 1862-01-22; errechneter Geburtstag 1809-09-17 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-476-03;OER_LA873_1-461-14;"Maria Josephina Nähle, gest. 1862-02-06; errechneter Geburtstag 1861-09-20 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-476-04;OER_LA873_2-514-01:F:V;"Henrich Oberhag, gest. 1862-02-07; Ehepartner passt"
+;Tod->Person;OER_LA873_3-476-05;OER_LA873_2-242-02:F;"Maria Catharina Hölscher geb. Otto, gest. 1862-02-12; Alter weicht um 92 Tage ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-476-06;OER_LA873_2-338-01:B;"Johann Joseph Cornelius, gest. 1862-03-30; Alter passt auf 10 Tage; Ehepartner passt"
+;Tod->Person;OER_LA873_3-476-07;OER_LA873_1-429-14;"Maria Bernardina Elisabeth Hilbrink, gest. 1862-04-02; errechneter Geburtstag 1858-03-10 passt (1 Tage Abstand); Vater passt; Mutter passt"
+;Tod->Person;OER_LA873_3-476-08;OER_KB003_1-083-12;"Hermann Joseph Cordts gnt Merten, gest. 1862-04-03; am Taufeintrag ist der Todestag 1862-04-03 vermerkt; Alter passt auf 29 Tage"
+;Tod->Person;OER_LA873_3-476-11;OER_LA873_1-218-13;"Johann Theodor Reddemann, gest. 1862-05-11; errechneter Geburtstag 1837-10-13 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-477-01;OER_LA873_2-090-03:B;"Joh. Jos. Henrich Steven, gest. 1862-06-03; errechneter Geburtstag 1798-01-24 passt (0 Tage Abstand); Ehepartner passt (Name weicht ab)"
+;Tod->Person;OER_LA873_3-477-02;OER_LA873_2-366-08:B;"Franz Hacke, gest. 1862-06-05; errechneter Geburtstag 1823-09-19 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-477-03;OER_LA873_1-471-03;"Carolina Elisabeth Röttger, gest. 1862-06-23; errechneter Geburtstag 1862-06-05 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-477-04;OER_LA873_1-439-11;"Johann Wilhelm Trottenberg, gest. 1862-07-20; errechneter Geburtstag 1859-02-19 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-477-05;OER_LA873_1-471-01;"Anna Angela Hölken, gest. 1862-08-06; Alter passt auf 2 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-477-06;OER_LA873_1-460-05;"Hermann Theodor Lechtenberg, gest. 1862-08-23; Alter passt auf 0 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-477-07;OER_LA873_1-471-13;"Ein Kind weiblichen Geschlechtes Runte, gest. 1862-09-21; errechneter Geburtstag 1862-09-21 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-477-08;OER_LA873_2-443-11:F;"Angela Elisabeth Runte geb. Otto, gest. 1862-09-22; errechneter Geburtstag 1832-10-28 passt (1 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-477-10;OER_LA873_1-472-06;"Ein Kind weiblichen Geschlechtes Bönte, gest. 1862-10-14; errechneter Geburtstag 1862-10-14 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-477-11;OER_LA873_1-472-05;"Nicolaus Henrich Bönte, gest. 1862-10-30; errechneter Geburtstag 1862-10-14 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-478-04;OER_LA873_2-211-03:F;"A. Maria Josepha Cruse geb. Riethmann, gest. 1862-11-30; Alter passt auf 7 Tage; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-478-05;OER_LA873_2-114-01:F;"A. Maria Catharina Schütze geb. Leichhauer, gest. 1862-12-03; Alter passt ungefähr, geboren 1802-01-16, genannt 61 J. 1 M. 16 T.; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-486-01;OER_LA873_1-386-04:V;"Henrich Godde, gest. 1863-01-11; Ehepartner passt"
+;Tod->Person;OER_LA873_3-486-02;OER_LA873_2-443-07:F:V;"Johann Christoph Rensing gnt Timpert, gest. 1863-03-04; Ehepartner passt"
+;Tod->Person;OER_LA873_3-486-03;OER_LA873_1-362-01:M;"Anna Maria Kock gnt Rüsslinghoff geb. Brüggemann, gest. 1863-03-05; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-486-05;OER_LA873_1-472-09;"Maria Francisca Hölscher, gest. 1863-03-20; Alter passt auf 30 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-486-06;OER_LA873_2-221-02:B;"Johann Theodor Todtmann, gest. 1863-05-13; errechneter Geburtstag 1814-02-03 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-486-07;OER_LA873_1-354-13;"Theod. Henrich Schäfers, gest. 1863-05-14; errechneter Geburtstag 1850-04-18 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-486-10;OER_LA873_1-480-05;"Joseph Kock gnt Rüsslinghoff, gest. 1863-06-11; am Taufeintrag ist der Todestag 1863-06-11 vermerkt; errechneter Geburtstag 1863-02-20 passt (2 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-487-02;OER_LA873_1-450-07;"Franz Henrich Feiertag, gest. 1863-07-12; errechneter Geburtstag 1860-02-05 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-487-03;OER_LA873_1-227-01;"Theodor Schröder, gest. 1863-07-21; errechneter Geburtstag 1838-01-29 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-487-04;OER_LA873_2-474-02:B;"Johann Henrich Wember, gest. 1863-08-14; errechneter Geburtstag 1838-04-29 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-487-06;OER_LA873_1-481-10;"Henrich Lehnert, gest. 1863-09-11; am Taufeintrag ist der Todestag 1863-09-11 vermerkt; errechneter Geburtstag 1863-06-29 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-487-07;OER_LA873_1-021-03;"Ang. Elisabeth Wessels gnt Honneken, gest. 1863-09-11; errechneter Geburtstag 1817-05-22 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-487-10;OER_LA873_1-481-07;"Johann Theodor Lechtenberg, gest. 1863-12-21; am Taufeintrag ist der Todestag 1863-12-21 vermerkt; errechneter Geburtstag 1863-06-15 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-488-01;OER_LA873_1-481-16;"Gertrudis Henrica Cornelius, gest. 1863-12-27; am Taufeintrag ist der Todestag 1863-12-27 vermerkt; errechneter Geburtstag 1863-07-23 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-488-02;OER_LA873_1-480-06;"Maria Carolina Kock gnt Rüsslinghoff, gest. 1863-12-28; am Taufeintrag ist der Todestag 1863-12-27 vermerkt; errechneter Geburtstag 1863-02-23 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-496-02;OER_LA873_1-439-01;"Carl Hermann Sandmann gnt Balster, gest. 1864-02-04; errechneter Geburtstag 1859-01-03 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-496-03;OER_LA873_1-490-09;"Maria Catharina Elisabeth Lechtenböhmer, gest. 1864-03-03; errechneter Geburtstag 1864-02-22 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-496-04;OER_LA873_1-482-07;"Henrich Friederich Fleitmann, gest. 1864-03-17; errechneter Geburtstag 1863-11-07 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-496-05;OER_LA873_1-490-11;"Ein Kind weiblichen Geschlechtes Ridder, gest. 1864-03-18; errechneter Geburtstag 1864-03-18 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-496-06;OER_LA873_1-491-01;"Ein todtgebornes Kind weiblichen Geschlechtes Kessenbaum?, gest. 1864-03-29; errechneter Geburtstag 1864-03-29 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-496-08;OER_LA873_1-229-09:V;"Joh. Henr. Wilhelm Röttger, gest. 1864-04-14; Ehepartner passt"
+;Tod->Person;OER_LA873_3-496-09;OER_LA873_2-191-08:B;"Johann Joseph Leichhauer, gest. 1864-05-07; errechneter Geburtstag 1796-11-19 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-497-01;OER_LA873_1-490-05;"Elisabeth Sibilla Allbrink, gest. 1864-05-08; errechneter Geburtstag 1864-02-04 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-497-02;OER_LA873_2-032-05:B;"Johann Peter Breuker gnt Fleitmann, gest. 1864-05-17; Ehepartner passt"
+;Tod->Person;OER_LA873_3-497-03;OER_LA873_1-481-14;"Catharina Elisabeth Kotte, gest. 1864-06-03; errechneter Geburtstag 1863-07-17 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-497-05;OER_LA873_1-480-10;"Adolph Johann Erlhoff, gest. 1864-06-23; errechneter Geburtstag 1863-04-02 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-497-06;OER_LA873_1-460-03;"Hermann Peter Schröder, gest. 1864-07-18; errechneter Geburtstag 1861-02-06 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-497-07;OER_LA873_2-415-08:F;"Anna Maria Schütze geb. Geismann, gest. 1864-07-19; Alter passt auf 1 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-497-08;OER_LA873_2-328-01:F;"Anna Maria Catharina Schäfers geb. Vortmann, gest. 1864-08-30; Alter passt auf 1 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-498-01;OER_LA873_1-491-06;"Theodor Henrich Schütze, gest. 1864-09-23; errechneter Geburtstag 1864-06-02 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-498-02;OER_LA873_2-211-01:F;"Maria Catharina Lemloe geb. Schemann, gest. 1864-10-09; Alter weicht um 98 Tage ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-498-05;OER_LA873_1-492-10;"Ein todtgebornes Kind weiblichen Geschlechtes Feiertag, gest. 1864-11-23; errechneter Geburtstag 1864-11-23 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-498-08;OER_LA873_1-481-08;"Anna Maria Rüping, gest. 1864-12-28; errechneter Geburtstag 1863-06-17 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-498-09;OER_LA873_1-472-07;"Ludowica Elisabeth Köper, gest. 1864-12-29; Alter passt ungefähr, geboren 1862-11-18, genannt 2 J. 2 M. 7? T.; Vater passt"
+;Tod->Person;OER_LA873_3-498-10;OER_LA873_1-492-13;"Henrich Theodor Wember gnt Fork, gest. 1864-12-30; errechneter Geburtstag 1864-12-27 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-506-01;OER_LA873_2-288-06:B;"Franz Joseph Uhlenbrock, gest. 1865-01-14; errechneter Geburtstag 1812-04-12 passt (0 Tage Abstand); Ehepartner passt (Name weicht ab)"
+;Tod->Person;OER_LA873_3-506-02;OER_LA873_1-461-15;"Joannes Fleitmann, gest. 1865-02-04; errechneter Geburtstag 1861-09-23 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-506-03;OER_LA873_2-254-10:F;"Maria Agnes Heine geb. Fork, gest. 1865-02-12; Alter passt auf 366 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-506-04;OER_LA873_2-504-08:B:M;"Anna Catharina Elisabeth Baals geb. Beckhoff, gest. 1865-02-15; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-506-05;OER_LA873_1-500-04;"Maria Elisabeth Apollonia Bönte, gest. 1865-02-19; Alter passt auf 7 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-506-06;OER_LA873_1-500-05;"Maria Catharina Gertrud Lechtenbömer, gest. 1865-02-20; errechneter Geburtstag 1865-02-08 passt (0 Tage Abstand); Vater passt; Familienname in der Taufe Lechtenböhm… / Luog"
+;Tod->Person;OER_LA873_3-506-07;OER_LA873_2-182-07:B;"Johann Bern. Wilh. Böcker gnt Schäpers, gest. 1865-02-27; errechneter Geburtstag 1789-10-31 passt (3 Tage Abstand); Ehepartner passt (Name weicht ab)"
+;Tod->Person;OER_LA873_3-506-08;OER_LA873_2-163-05:B;"Johann Joseph Lensmann, gest. 1865-03-06; am Taufeintrag ist der Todestag 1865-03-06 vermerkt; errechneter Geburtstag 1777-07-16 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-507-01;OER_LA873_2-221-05:B;"Peter Wilhelm Rüping, gest. 1865-04-18; Alter weicht um 335 Tage ab; Ehepartner passt"
+;Tod->Person;OER_LA873_3-507-02;OER_LA873_1-501-03;"Ein Kind weiblichen Geschlechtes Böcker gnt Herbert, gest. 1865-04-22; errechneter Geburtstag 1865-04-22 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-507-04;OER_LA873_1-501-09;"Ein Kind männlichen Geschlechtes Kessenbaum, gest. 1865-05-20; errechneter Geburtstag 1865-05-20 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-507-06;OER_LA873_1-501-02;"Elisabeth Henriette Otto, gest. 1865-07-08; Alter passt auf 30 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-507-08;OER_LA873_1-500-07;"Johann Theodor Ridder, gest. 1865-07-09; errechneter Geburtstag 1865-02-25 passt (2 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-507-09;OER_LA873_2-298-04:F;"Anna Maria Neilmann geb. Grundmann?, gest. 1865-07-28; errechneter Geburtstag 1824-02-11 passt (0 Tage Abstand); Ehepartner passt (Name weicht ab); Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-508-02;OER_LA873_1-501-01;"Theodor Wilhelm Fleitmann, gest. 1865-08-27; errechneter Geburtstag 1865-04-09 passt (0 Tage Abstand); Vater passt; Familienname in der Taufe Fleitman… / Hasenkamp"
+;Tod->Person;OER_LA873_3-508-03;OER_LA873_1-372-01;"Maria Elisabeth Hoffmann gnt Bauer Bönte, gest. 1865-08-28; errechneter Geburtstag 1852-01-11 passt (2 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-508-04;OER_LA873_1-490-07;"Elisabeth Catharina Cornelius, gest. 1865-10-02; errechneter Geburtstag 1864-02-19 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-508-05;OER_LA873_1-482-02;"Theodor Neilmann, gest. 1865-10-10; errechneter Geburtstag 1863-08-28 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-508-06;OER_LA873_1-492-04;"Bernard Hölscher, gest. 1865-10-09; errechneter Geburtstag 1864-10-15 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-516-01;OER_LA873_2-172-01:B;"Henrich Theodor Schäfer, gest. 1866-01-07; errechneter Geburtstag 1807-11-08 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-516-02;OER_KB003_1-094-10;"Johann Henrich Ridder, gest. 1866-01-14; am Taufeintrag ist der Todestag 1866-01-14 vermerkt; errechneter Geburtstag 1778-10-19 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-516-03;OER_LA873_1-402-02:M;"Francisca Erlhoff geb. Beckmann, gest. 1866-02-09; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-516-04;OER_LA873_2-397-08:B;"Johann Henrich Reiners, gest. 1866-02-10; Alter passt auf 31 Tage; Ehepartner passt"
+;Tod->Person;OER_LA873_3-516-05;OER_LA873_1-502-10;"Henrich Wilhelm Trottenberg, gest. 1866-03-11; errechneter Geburtstag 1865-12-19 passt (2 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-516-06;OER_LA873_1-501-06;"Ludgerus Henricus Otto gnt Schmatter, gest. 1866-03-16; Alter passt auf 31 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-516-08;OER_LA873_1-510-14;"Henrich Friderich Schmülling, gest. 1866-04-06; errechneter Geburtstag 1866-04-02 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-516-09;OER_LA873_2-103-02:F;"Anna Maria Schwacke geb. Allbrink, gest. 1866-05-18; Alter passt auf 9 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-516-10;OER_LA873_1-314-12;"Angela Sibilla Stratmann gnt Hillbrink, gest. 1866-05-19; Alter passt auf 8 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-517-02;OER_LA873_1-500-03;"Franz Joseph Schwacke, gest. 1866-06-10; errechneter Geburtstag 1865-02-01 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-517-04;OER_LA873_1-510-15;"Henrich Hölken, gest. 1866-07-08; errechneter Geburtstag 1866-04-10 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-517-06;OER_LA873_1-511-10;"Hermann Föcker, gest. 1866-07-12; errechneter Geburtstag 1866-06-08 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-517-07;OER_LA873_2-090-01:F;"Catharina Elisabeth Feiertag geb. Elfert, gest. 1866-09-03; Alter passt ungefähr, geboren 1794-06-05, genannt 72 J. 10 M. 19 T.; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-517-09;OER_LA873_1-512-01;"Maria Bernardina Knepper, gest. 1866-09-17; errechneter Geburtstag 1866-07-15 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-518-02;OER_LA873_1-461-11;"Peter Alfs, gest. 1866-12-11; errechneter Geburtstag 1861-09-12 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-526-01;OER_LA873_2-328-09:F;"M. Catharina Francisca Schmülling geb. Todtmann, gest. 1867-01-13; Alter weicht um 426 Tage ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-526-04;OER_LA873_1-512-07;"Elisabeth Gertrud Nöle, gest. 1867-03-04; errechneter Geburtstag 1866-08-31 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-526-05;OER_LA873_2-211-04:F;"M. Catharina Ader geb. Dircks, gest. 1867-03-21; errechneter Geburtstag 1802-07-19 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-526-07;OER_LA873_2-433-06:B:M;"Angela Elisabeth Vortmann geb. Gremm, gest. 1867-04-13; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-526-08;OER_LA873_2-443-08:F;"M. Catharina Hölscher geb. Dröghoff, gest. 1867-04-19; Alter passt auf 365 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-526-09;OER_LA873_1-520-07;"Bernardina Elisabeth Hestermann, gest. 1867-05-02; errechneter Geburtstag 1867-04-25 passt (0 Tage Abstand); Vater passt; Familienname in der Taufe Hesterma… / Küher"
+;Tod->Person;OER_LA873_3-526-10;OER_LA873_2-464-03:F;"A. M. Elisabeth Pennekamp geb. Bönte, gest. 1867-05-27; errechneter Geburtstag 1832-04-07 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-527-02;OER_LA873_1-520-05;"Johann Theodor Peter Godde, gest. 1867-06-28; Alter passt auf 0 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-527-03;OER_LA873_1-521-04;"Ein Kind weiblichen Geschlechtes Grafe gnt Reiners, gest. 1867-07-16; errechneter Geburtstag 1867-07-16 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-527-05;OER_LA873_1-520-10;"Sophia Elisabeth Pennekamp, gest. 1867-09-04; errechneter Geburtstag 1867-05-24 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-527-06;OER_LA873_1-346-03;"Johann Hermann Kühler, gest. 1867-09-30; errechneter Geburtstag 1849-08-29 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-527-08;OER_LA873_2-366-05:F:M;"Angela Heuwer geb. Hummeltenberg, gest. 1867-10-21; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-527-09;OER_LA873_1-511-05;"Sibilla Elisabeth Hehrenpoth, gest. 1867-11-15; errechneter Geburtstag 1866-05-13 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-535-01;OER_LA873_1-161-03;"Johann Henrich Brinkmann, gest. 1868-01-03; errechneter Geburtstag 1831-10-26 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-535-02;OER_LA873_1-502-09;"Reinold Melchior Ader, gest. 1868-01-10; errechneter Geburtstag 1865-12-15 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-535-06;OER_LA873_1-480-09;"Henrich Franz Godde, gest. 1868-03-14; errechneter Geburtstag 1863-03-30 passt (1 Tage Abstand); Mutter passt"
+;Tod->Person;OER_LA873_3-535-07;OER_LA873_1-060-06;"Maria Sophia Hillbrink, gest. 1868-04-24; errechneter Geburtstag 1821-08-08 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-535-08;OER_LA873_1-500-08;"Friderica Catharina Beckmann, gest. 1868-05-02; errechneter Geburtstag 1865-03-23 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-535-09;OER_LA873_1-462-07;"Henrich Teckmeier, gest. 1868-05-06; errechneter Geburtstag 1861-12-14 passt (1 Tage Abstand); Vater passt; Familienname in der Taufe Techtmeier? / Grundmann"
+;Tod->Person;OER_LA873_3-535-10;OER_LA873_2-241-01:F;"Maria Catharina Havermann geb. Schnieders, gest. 1868-05-21; Alter passt auf 0 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-536-01;OER_LA873_1-529-06;"Maria Catharin Elisabeth Natrop gnt Hillbrink, gest. 1868-06-11; errechneter Geburtstag 1868-02-05 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-536-03;OER_LA873_2-433-07:B;"Franz Allbrink, gest. 1868-07-01; errechneter Geburtstag 1825-12-14 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-536-05;OER_LA873_1-386-10;"Johann Henrich Assbeck, gest. 1868-08-08; errechneter Geburtstag 1853-12-02 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-536-06;OER_LA873_1-529-03;"Wilhelm Allbrink, gest. 1868-08-22; errechneter Geburtstag 1868-01-17 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-536-08;OER_LA873_1-480-14;"Wilhelm August Beckmann, gest. 1868-09-03; errechneter Geburtstag 1863-04-12 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-536-09;OER_LA873_1-530-10;"Friderich Wilhelm Ridder, gest. 1868-09-13; errechneter Geburtstag 1868-08-03 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-536-11;OER_LA873_1-510-12;"Bernardina Röttger, gest. 1868-09-28; errechneter Geburtstag 1866-03-12 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-537-01;OER_LA873_1-511-04;"Maria Elisabeth Droste, gest. 1868-10-01; errechneter Geburtstag 1866-05-13 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-537-03;OER_LA873_1-501-07;"Anna Maria Bernardina Ader, gest. 1868-10-08; errechneter Geburtstag 1865-05-13 passt (4 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-537-04;OER_LA873_2-504-03:B;"Theodor Wilhelm Stöve, gest. 1868-10-20; errechneter Geburtstag 1840-11-18 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-537-06;OER_LA873_2-051-01:F;"Francisca Hölscher geb. Ostrop, gest. 1868-10-29; Alter passt auf 0 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-537-09;OER_LA873_2-308-04:B;"Joseph Ohm gnt Geldmann, gest. 1868-11-29; Alter passt auf 367 Tage; Ehepartner passt"
+;Tod->Person;OER_LA873_3-537-10;OER_LA873_1-512-12;"Johann Joseph Theodor Bocken, gest. 1868-12-23; errechneter Geburtstag 1866-10-29 passt (4 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-545-01;OER_LA873_2-077-02:F;"A. M. Theresia Sonnenschein geb. Pieper, gest. 1869-01-30; Alter passt auf 6 Tage; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-545-03;OER_LA873_1-510-07;"Maria Elisabeth Hülsmann, gest. 1869-02-13; errechneter Geburtstag 1866-02-21 passt (2 Tage Abstand); Vater passt; Familienname in der Taufe Hülsman… / Wilms"
+;Tod->Person;OER_LA873_3-545-04;OER_LA873_1-529-11;"A. M. Elisabeth Runte, gest. 1869-03-22; errechneter Geburtstag 1868-03-25 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-545-05;OER_ZR001-021-01;"Johan Theodor Hülsmann, gest. 1869-03-22; errechneter Geburtstag 1809-11-07 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-545-06;OER_LA873_1-530-04;"Friderich Wilhelm Kühler, gest. 1869-04-07; errechneter Geburtstag 1868-05-14 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-545-07;OER_LA873_1-539-08;"Franz Bönte, gest. 1869-04-18; errechneter Geburtstag 1869-03-29 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-545-09;OER_LA873_1-539-04;"Maria Bernardina Allbrink, gest. 1869-05-28; errechneter Geburtstag 1869-03-02 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-545-10;OER_LA873_1-275-08;"Henrich Joseph Stratmann gnt Hillbrink, gest. 1869-07-08; errechneter Geburtstag 1842-09-01 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-546-02;OER_LA873_1-522-03;"Henrich Joseph Beckmann, gest. 1869-07-24; errechneter Geburtstag 1867-11-19 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-546-03;OER_LA873_1-530-06;"Johann Henrich Hestermann, gest. 1869-08-11; errechneter Geburtstag 1868-06-18 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-546-04;OER_LA873_1-531-10;"Johann Joseph Teigeler, gest. 1869-08-28; errechneter Geburtstag 1868-12-26 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-546-05;OER_LA873_1-251-02;"Henrich Tappe, gest. 1869-09-21; errechneter Geburtstag 1840-09-30 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-546-07;OER_LA873_1-429-02;"Antonetta Catharina Elisabeth Oberhag, gest. 1869-10-17; errechneter Geburtstag 1858-01-11 passt (5 Tage Abstand); Mutter passt"
+;Tod->Person;OER_LA873_3-546-09;OER_LA873_1-531-06;"Maria Francisca Röttger, gest. 1869-11-07; Alter passt auf 6 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-546-10;OER_LA873_2-318-04:F;"A. M. Elisabeth Osterhoff geb. Hülsmann, gest. 1869-11-10; Alter passt auf 0 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-547-02;OER_LA873_1-531-03;"Henrich Allbrink, gest. 1869-11-17; errechneter Geburtstag 1868-11-01 passt (0 Tage Abstand); Mutter passt"
+;Tod->Person;OER_LA873_3-547-04;OER_LA873_2-533-05:F;"Maria Gertrud Pill, Ehefrau Rölver gnt Rüping, gest. 1869-12-14; errechneter Geburtstag 1848-09-05 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-555-01;OER_LA873_2-338-04:F;"Maria Elisabeth Sprenger, gest. 1870-01-02; Alter weicht um 730 Tage ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-555-02;OER_LA873_1-048-05;"Angela Elisabeth Lantermann, gest. 1870-01-26; errechneter Geburtstag 1820-03-28 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-555-03;OER_LA873_1-440-10;"Adolph Wilhelm Schröder gnt Merten, gest. 1870-01-28; errechneter Geburtstag 1859-08-17 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-555-04;OER_LA873_1-541-07;"Henrich Rölver gnt Rüping, gest. 1870-01-31; errechneter Geburtstag 1869-11-22 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-555-06;OER_LA873_1-431-01;"Maria Francisca Tigges, gest. 1870-03-05; errechneter Geburtstag 1858-09-01 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-555-07;OER_LA873_2-103-04:F;"Maria Francisca Hillbrink, gest. 1870-03-13; errechneter Geburtstag 1803-09-09 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-555-08;OER_LA873_2-433-01:F;"Maria Sibilla Fork, gest. 1870-03-16; errechneter Geburtstag 1839-01-22 passt (1 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-556-02;OER_LA873_2-288-06:F:M;"Angela Schmatter, gest. 1870-05-18; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-556-03;OER_LA873_1-539-01;"Anna Maria Catharina Köper, gest. 1870-05-20; errechneter Geburtstag 1869-01-18 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-556-05;OER_LA873_2-494-06:B;"Franz Joseph Elfert, gest. 1870-05-27; Alter passt auf 23 Tage; Ehepartner passt"
+;Tod->Person;OER_LA873_3-556-06;OER_LA873_2-377-02:F;"Wilhelmina Elisabeth Holländer, gest. 1870-05-30; errechneter Geburtstag 1828-05-03 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-556-07;OER_LA873_1-540-06;"Bertha Sonnenschein, gest. 1870-06-27; errechneter Geburtstag 1869-07-18 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-556-08;OER_LA873_1-218-12;"Johann Beckmann, gest. 1870-06-29; errechneter Geburtstag 1837-10-02 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-556-10;OER_LA873_1-551-01;"Joseph Cruse gnt Plessen, gest. 1870-07-05; errechneter Geburtstag 1870-07-01 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-557-01;OER_LA873_2-139-06:F;"Anna Maria Elisabeth Schwacke, gest. 1870-07-18; errechneter Geburtstag 1807-02-23 passt (3 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-557-03;OER_LA873_1-345-06;"Johann Henrich (gnt Joseph) Hoffmann gnt Bauer-Bönte, gest. 1870-10-04; errechneter Geburtstag 1849-06-26 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-557-04;OER_LA873_2-242-04:F;"Elisabeth Tappe, gest. 1870-11-27; Alter passt auf 365 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-557-05;OER_LA873_2-153-03:F;"Maria Catharina Röttger, gest. 1870-12-01; Alter passt auf 28 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-557-06;OER_LA873_1-541-04;"Wilhelm Henrich Hoffmann gnt Bauer-Bönte, gest. 1870-12-25; errechneter Geburtstag 1869-11-16 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-557-07;OER_LA873_2-298-04:B;"Joseph Neilmann, gest. 1870-12-27; errechneter Geburtstag 1814-04-23 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-566-01;OER_LA873_1-550-01;"Maria Bernardina Otto gnt Bresser, gest. 1871-01-05; errechneter Geburtstag 1870-03-12 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-566-02;OER_LA873_1-521-03;"Bernardina Wilde gnt Schwill, gest. 1871-01-11; errechneter Geburtstag 1867-07-08 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-566-03;OER_LA873_1-373-02;"Anton Joseph Altrogen gnt Nöhlen, gest. 1871-01-23; errechneter Geburtstag 1852-05-19 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-566-04;OER_LA873_1-189-06:M;"Maria Angela Otto, gest. 1871-01-24; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-566-06;OER_LA873_1-549-13;"Franz Joseph Pennekamp, gest. 1871-02-01; errechneter Geburtstag 1870-03-11 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-566-09;OER_LA873_1-551-05;"Maria Gertrud Pieper, gest. 1871-02-14; errechneter Geburtstag 1870-10-13 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-566-10;OER_LA873_1-502-07;"Joseph Henrich Joseph Feiertag, gest. 1871-02-18; Alter passt auf 31 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-567-01;OER_LA873_1-551-08;"Theodor Joseph Rensmann, gest. 1871-03-04; errechneter Geburtstag 1870-12-18 passt (3 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-567-02;OER_LA873_1-520-01;"Elisabeth Bernardina Weimann, gest. 1871-03-09; errechneter Geburtstag 1867-01-15 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-567-03;OER_LA873_1-262-07;"Maria Josephina Schütze, gest. 1871-03-19; errechneter Geburtstag 1841-07-22 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-567-04;OER_LA873_1-500-10;"Wilhelm Theodor Wellmann, gest. 1871-03-28; Alter passt ungefähr, geboren 1865-03-28, genannt 6 J.; Vater passt"
+;Tod->Person;OER_LA873_3-567-05;OER_LA873_1-372-09;"Maria Elisabeth Stübbe, gest. 1871-04-05; errechneter Geburtstag 1852-04-01 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-567-06;OER_LA873_1-529-07;"Bernard Kottmann, gest. 1871-04-10; errechneter Geburtstag 1868-02-21 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-567-07;OER_LA873_1-227-12;"Joseph Hermann Hillbrink gnt Cordts, gest. 1871-04-14; errechneter Geburtstag 1838-04-07 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-567-08;OER_LA873_1-531-04;"Johann Joseph Plumpe, gest. 1871-04-27; errechneter Geburtstag 1868-10-31 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-567-09;OER_LA873_1-541-08;"Henrich Wilhelm Hestermann, gest. 1871-06-07; errechneter Geburtstag 1869-11-24 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-567-11;OER_LA873_2-494-08:B;"Johann Hermann Benthaus gnt Luig?, gest. 1871-07-31; errechneter Geburtstag 1824-07-12 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-568-02;OER_LA873_1-020-06;"Anton Wilhelm Rüping, gest. 1871-09-14; errechneter Geburtstag 1817-02-26 passt (3 Tage Abstand)"
+;Tod->Person;OER_LA873_3-568-03;OER_LA873_2-484-02:F;"Josephina Böcker, gest. 1871-12-07; Alter passt auf 366 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-568-04;OER_LA873_1-561-01;"Wilhelm Hermann Cruse gnt Plessen, gest. 1871-11-02; errechneter Geburtstag 1871-10-29 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-568-05;OER_LA873_2-553-01:F;"Francisca Ridder, gest. 1871-12-27; Alter weicht um 59 Tage ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-568-07;OER_LA873_1-560-12;"Ludowica Elisabeth Lemloe, gest. 1871-12-31; errechneter Geburtstag 1871-09-17 passt (5 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-576-01;OER_LA873_1-540-04;"Wilhelmina Antonetta Beckmann, gest. 1872-01-07; errechneter Geburtstag 1869-06-28 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-576-02;OER_LA873_1-559-04;"Elisabeth Gertrud Kalfhaus, gest. 1872-01-11; errechneter Geburtstag 1871-01-23 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-576-04;OER_LA873_1-491-11;"Joanna Catharina Allbrink, gest. 1872-01-19; errechneter Geburtstag 1864-09-27 passt (2 Tage Abstand)"
+;Tod->Person;OER_LA873_3-576-05;OER_LA873_1-560-06;"August Joseph Paulus Reddemann, gest. 1872-02-11; errechneter Geburtstag 1871-06-29 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-576-06;OER_LA873_1-560-07;"Elisabeth Francisca Allbrink, gest. 1872-02-17; errechneter Geburtstag 1871-07-05 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-576-08;OER_LA873_1-540-03;"Ludowica Helena Vortmann, gest. 1872-02-28; errechneter Geburtstag 1869-06-26 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-576-09;OER_LA873_1-482-12;"Johann Henrich Baumeister, gest. 1872-03-09; errechneter Geburtstag 1863-12-22 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-577-02;OER_LA873_2-254-04:B;"Hermann Ifland, gest. 1872-03-29; Alter weicht um 100 Tage ab; Ehepartner passt"
+;Tod->Person;OER_LA873_3-577-03;OER_LA873_1-385-10;"Caspar Melchior Runte, gest. 1872-04-20; errechneter Geburtstag 1853-09-10 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-577-04;OER_LA873_1-570-09;"Anna Maria Böcker gnt Herbert, gest. 1872-04-27; errechneter Geburtstag 1872-04-17 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-577-05;OER_LA873_1-521-02;"Maria Carolina Lechtenberg, gest. 1872-04-30; errechneter Geburtstag 1867-06-29 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-577-06;OER_LA873_2-415-01:F;"Maria Elisabeth Herbert, gest. 1872-05-02; errechneter Geburtstag 1828-03-27 passt (1 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-577-08;OER_LA873_2-454-05:F;"Maria Josephina Ehling, gest. 1872-05-14; errechneter Geburtstag 1831-02-08 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-577-09;OER_LA873_1-431-10;"Henrich Theodor Reiners, gest. 1872-06-04; errechneter Geburtstag 1858-11-11 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-578-02;OER_LA873_2-464-03:B;"Hermann Pennekamp, gest. 1872-07-12; Alter weicht um 5.0 Jahre ab; Ehepartner passt"
+;Tod->Person;OER_LA873_3-578-03;OER_LA873_1-550-03;"Elisabeth Magdalena Sonnenschein, gest. 1872-08-04; errechneter Geburtstag 1870-04-10 passt (2 Tage Abstand)"
+;Tod->Person;OER_LA873_3-578-06;OER_LA873_2-231-04:F;"Anna Maria Johanns, gest. 1872-09-14; errechneter Geburtstag 1813-03-04 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-578-07;OER_LA873_2-201-05:B;"Johann Theodor Ader, gest. 1872-09-14; errechneter Geburtstag 1797-11-09 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-578-08;OER_LA873_1-480-13;"Maria Angela Friedhoff, gest. 1872-09-15; errechneter Geburtstag 1863-04-10 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-579-01;OER_LA873_1-471-02;"Henrich Pieper, gest. 1872-09-15; errechneter Geburtstag 1862-05-19 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-579-04;OER_LA873_2-201-04:F;"Maria Elisabeth Rülling, gest. 1872-09-20; errechneter Geburtstag 1810-12-22 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-579-05;OER_LA873_1-430-11;"Franz Joseph Theodor Weimann, gest. 1872-09-22; errechneter Geburtstag 1858-08-01 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-579-07;OER_LA873_1-252-05;"Bernardina Olfens gnt Hummeltenberg, gest. 1872-09; errechneter Geburtstag 1840-12-30 passt (5 Tage Abstand)"
+;Tod->Person;OER_LA873_3-579-08;OER_LA873_1-520-06;"Elisabeth Sophia Baumeister, gest. 1872-09-29; errechneter Geburtstag 1867-04-13 passt (0 Tage Abstand); Familienname in der Taufe Baumeist… / Nienhaus"
+;Tod->Person;OER_LA873_3-580-01;OER_LA873_1-500-02;"Joseph Henrich Theodor Friedhoff, gest. 1872-10-01; errechneter Geburtstag 1865-01-30 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-580-02;OER_LA873_1-217-05:V;"Johann Olfens gnt Hummeltenber, gest. 1872-10-05; Ehepartner passt"
+;Tod->Person;OER_LA873_3-580-03;OER_LA873_1-571-13;"Henrich August Schütze, gest. 1872-10-06; errechneter Geburtstag 1872-09-11 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-580-04;OER_LA873_2-388-05:B;"Joseph Henrich Ader, gest. 1872-10-06; errechneter Geburtstag 1833-04-09 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-580-06;OER_LA873_1-480-15;"August Pennekamp, gest. 1872-10-06; errechneter Geburtstag 1863-04-17 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-580-08;OER_LA873_1-570-04;"Anna Antonia Rensmann, gest. 1872-10-12; errechneter Geburtstag 1872-01-20 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-580-09;OER_LA873_2-423-06:B;"Johann Christopher Baumeister, gest. 1872-10-12; Alter passt auf 366 Tage; Ehepartner passt"
+;Tod->Person;OER_LA873_3-581-03;OER_LA873_1-480-08;"Melchior Bocken gnt Joist, gest. 1872-11-03; errechneter Geburtstag 1863-03-27 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-581-04;OER_LA873_2-553-08:B:M;"Anna Maria Elisabeth Merten, gest. 1872-11-05; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-581-05;OER_LA873_1-364-09;"Wilhelm Ossenkamp, gest. 1872-11-06; errechneter Geburtstag 1851-12-21 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-581-06;OER_LA873_2-318-02:B;"Wilhelm Theodor Bäcker, gest. 1872-11-07; errechneter Geburtstag 1809-03-26 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-581-07;OER_LA873_2-443-09:F;"Gertrud Sobbe, gest. 1872-11-19; Alter weicht um 335 Tage ab; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-581-08;OER_LA873_1-020-08;"Werner Joseph Huxel, gest. 1872-12-05; errechneter Geburtstag 1817-03-02 passt (11 Tage Abstand)"
+;Tod->Person;OER_LA873_3-582-01;OER_LA873_1-452-06:V;"Franz Jasper, gest. 1872-12-10; Ehepartner passt"
+;Tod->Person;OER_LA873_3-582-02;OER_LA873_1-549-03;"Franz Joseph Strathaus gnt Wember, gest. 1872-12-13; errechneter Geburtstag 1870-01-22 passt (4 Tage Abstand)"
+;Tod->Person;OER_LA873_3-590-04;OER_LA873_1-404-05;"Catharina Josephina Hoppmann, gest. 1873-06-09; errechneter Geburtstag 1855-10-03 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-590-05;OER_LA873_2-454-11:B;"Carl Wilhelm Huber Köper, gest. 1873-07-04; errechneter Geburtstag 1822-08-10 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-590-06;OER_LA873_1-559-07;"Theodor Henrich Ketteler, gest. 1873-08-14; errechneter Geburtstag 1871-02-17 passt (2 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-590-08;OER_LA873_1-510-13;"Elisabeth Bernardina Röttger, gest. 1873-08-21; errechneter Geburtstag 1866-03-27 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-590-09;OER_LA873_1-572-03;"Hermann Peter Godde, gest. 1873-08-29; errechneter Geburtstag 1872-10-24 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-590-10;OER_LA873_1-561-05;"Maria Elisabeth Wilhelmina Hülsmann, gest. 1873-09-07; errechneter Geburtstag 1871-11-27 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-590-12;OER_LA873_1-128-07:V;"Ferdinand Theodor Hahns gnt Welmann, gest. 1873-09-10; Ehepartner passt"
+;Tod->Person;OER_LA873_3-591-01;OER_LA873_1-585-02;"Johann Henrich Adolph Fromm gnt Gertz, gest. 1873-09-12; errechneter Geburtstag 1873-03-25 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-591-02;OER_LA873_1-570-13;"Angela Maria Welmann, gest. 1873-09-13; errechneter Geburtstag 1872-06-08 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-591-03;OER_LA873_2-201-09:B;"Johann Joseph Wilms gnt Beckhoff, gest. 1873-09-15; errechneter Geburtstag 1806-05-23 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-591-06;OER_LA873_1-263-03;"Johann Henrich Bernard Lemloe, gest. 1873-10-26; errechneter Geburtstag 1841-08-22 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-591-07;OER_LA873_2-163-04:B;"Johann Brun, gest. 1873-10-27; errechneter Geburtstag 1800-06-19 passt (0 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-591-08;OER_LA873_2-221-03:B;"Henrich Fork, gest. 1873-10-27; errechneter Geburtstag 1810-07-22 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-591-11;OER_LA873_1-572-10;"Gottfried Franz Tögemann, gest. 1873-11-12; errechneter Geburtstag 1872-12-22 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-591-12;OER_LA873_1-560-01;"Johann Melchior Cruse, gest. 1873-11-15; errechneter Geburtstag 1871-04-22 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-602-01;OER_LA873_1-593-05;"Ein Kindlichen Geschlechtes Feiertag, gest. 1874-01-27; errechneter Geburtstag 1874-01-27 passt (2 Tage Abstand); Vater passt; Familienname in der Taufe Feiertag / Brinker"
+;Tod->Person;OER_LA873_3-602-02;OER_LA873_2-231-06:F;"Angela Gröpper, gest. 1874-02-01; Alter passt ungefähr, geboren 1809-07-26, genannt 63 J. 6 M. 5 T.; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-602-03;OER_LA873_1-586-09;"Bernard Joseph Teigeler, gest. 1874-02-25; errechneter Geburtstag 1873-12-23 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-602-05;OER_LA873_1-314-15:V;"Wilhelm Joseph Michelt, gest. 1874-02-28; Ehepartner passt"
+;Tod->Person;OER_LA873_3-602-06;OER_LA873_1-529-05;"Wilhelm Theodor Otto, gest. 1874-03-01; errechneter Geburtstag 1868-01-28 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-602-07;OER_LA873_1-511-08;"Anna Maria Elisabeth Korte, gest. 1874-03-03; errechneter Geburtstag 1866-05-23 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-602-08;OER_LA873_1-169-02:V;"Johann Kühler, gest. 1874-03-17; Ehepartner passt"
+;Tod->Person;OER_LA873_3-602-09;OER_LA873_1-522-01;"Carolina Elisabeth Hillbrand, gest. 1874-03-25; errechneter Geburtstag 1867-10-07 passt (0 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-602-10;OER_LA873_2-153-02:F;"Angela Maÿ, gest. 1874-04-09; Alter passt auf 2 Tage; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-602-11;OER_LA873_2-348-01:B;"Wilhelm Ridder, gest. 1874-04-10; errechneter Geburtstag 1826-12-26 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-602-12;OER_LA873_2-232-01:B;"Adolph Franz Burrichter, gest. 1874-04-10; errechneter Geburtstag 1811-09-23 passt (2 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-603-01;OER_LA873_1-594-05;"Melchior Wilhelm Rüping, gest. 1874-04-14; Alter passt auf 30 Tage; Vater passt"
+;Tod->Person;OER_LA873_3-603-02;OER_LA873_1-228-10;"Johann Nicolaus Brüninghoff gnt Bönte, gest. 1874-04-16; errechneter Geburtstag 1838-09-02 passt (1 Tage Abstand)"
+;Tod->Person;OER_LA873_3-603-03;OER_LA873_2-139-07:B;"Johann Henrich Ossenkamp, gest. 1874-05-02; errechneter Geburtstag 1803-02-07 passt (3 Tage Abstand)"
+;Tod->Person;OER_LA873_3-603-04;OER_LA873_2-308-02:F;"Elisabeth Steven, gest. 1874-05-21; errechneter Geburtstag 1809-07-26 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-603-05;OER_LA873_1-314-05;"Henrich Oberhag, gest. 1874-05-28; errechneter Geburtstag 1846-02-21 passt (0 Tage Abstand); Mutter passt"
+;Tod->Person;OER_LA873_3-603-06;OER_LA873_2-388-07:B;"Johann Henrich Beckmann, gest. 1874-06-28; errechneter Geburtstag 1827-09-05 passt (0 Tage Abstand)"
+;Tod->Person;OER_LA873_3-603-08;OER_LA873_2-514-03:B;"Wilhelm Reddemann, gest. 1874-07-03; errechneter Geburtstag 1841-08-13 passt (1 Tage Abstand); Ehepartner passt"
+;Tod->Person;OER_LA873_3-603-09;OER_LA873_1-512-05;"Antonetta Gertrud Huxel, gest. 1874-07-18; errechneter Geburtstag 1866-08-24 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-603-11;OER_LA873_1-585-03;"Henrich Hermann Korte, gest. 1874-08-10; errechneter Geburtstag 1873-03-28 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-603-12;OER_LA873_2-563-07:F;"Maria Elisabeth Hesterkamp, gest. 1874-08-14; errechneter Geburtstag 1849-04-01 passt (0 Tage Abstand); Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-604-06;OER_LA873_2-494-02:F:M;"Wilhelmina Merten, gest. 1874-09-14; Ehepartner passt; Name des Mannes und Geburtsname passen"
+;Tod->Person;OER_LA873_3-604-07;OER_LA873_1-596-04;"Johann Henrich Fromm gnt Gertz, gest. 1874-09-16; errechneter Geburtstag 1874-07-24 passt (1 Tage Abstand); Vater passt"
+;Tod->Person;OER_LA873_3-604-08;OER_LA873_1-595-04;"Peter Wilhelm Beckmann, gest. 1874-09-21; errechneter Geburtstag 1874-05-12 passt (0 Tage Abstand); Mutter passt"
