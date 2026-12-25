@@ -612,6 +612,14 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Beglaubigung ohne Tag: `Datum_ISO` nur Jahr und Monat.
 - Weicht der Vorname bei Taufe und Tod ab, beide Lesungen stehen lassen, „wohl das Kind aus …“ in die Bemerkung (496-01 Maria Angela, Taufe 482-09 Maria Augusta, beide am Bild bestätigt).
 
+#### Festlegungen 1866–1871 (LA873_3, Bilder 515–568)
+- Ab 1870 steht bei Ehefrauen oft der Geburtsname in der Namensspalte und der Ehename beim Stand („Ehefrau X“): NN = Name der Namensspalte, „Ehefrau X“ in Stand_Beruf_Ort, Vermerk in die Bemerkung. Bis 1869 lautet NN „X geb. Y“. Bei Auswertungen beides beachten.
+- Schräge Linien in der Spalte Hinterbliebene ordnen linke und rechte Seite einander zu, wenn die rechte Seite verrutscht ist (567, Nr. 17–22, am Bild bestätigt). Mit Geburt + Alter = Todestag gegenprüfen und je Eintrag vermerken.
+- „gnt“ vor einem Rufnamen gehört ins Feld VN.
+- Kind einer Witwe: Eltern = Wortlaut zur Mutter, NN = ihr Ehename.
+- Vater nur in der Spalte Hinterbliebene genannt: ins Feld Eltern, Vermerk.
+- Tag in Wort und Ziffer verschieden: der zum Begräbnis passende Wert, Feld in Unsicher, beide in die Bemerkung.
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
