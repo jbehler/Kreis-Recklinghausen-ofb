@@ -1,0 +1,401 @@
+﻿Entscheidung;Typ;Quelle;Ziel;Punkte;Grund
+;Eltern->Heirat;OER_LA873_2-041-04:B;OER_KB003_2-022-08;40;Brautpaar Theodorus Wilhelmus Göddeken ⚭ Elisabetha Denningkus 1778-02-17 (Mutter hier Dennighaus, Braut Denningkus)
+;Eltern->Heirat;OER_LA873_2-042-01:B;OER_KB003_2-022-08;40;Brautpaar Theodorus Wilhelmus Göddeken ⚭ Elisabetha Denningkus 1778-02-17 (Mutter hier Dennighaus, Braut Denningkus)
+;Eltern->Heirat;OER_LA873_2-051-03:B;OER_KB003_2-023-07;40;Brautpaar Melchior Schaefer ⚭ Anna Maria Fischers 1780-05-09 (Mutter hier Maria Fischer, Braut Fischers)
+;Eltern->Heirat;OER_LA873_2-090-04:F;OER_KB003_2-022-02;40;Brautpaar Theodorus Brünninghoff ⚭ Anna Maria Kalffhaus 1777-05-27 (Mutter hier Maria Kalfhaus, Braut Kalffhaus)
+;Eltern->Heirat;OER_LA873_2-182-07:F;OER_KB003_2-023-07;40;Brautpaar Melchior Schaefer ⚭ Anna Maria Fischers 1780-05-09 (Mutter hier Maria Schäfers, Braut Fischers)
+;Eltern->Heirat;OER_LA873_2-231-04:F;OER_ZR007-006-01;40;Brautpaar Joan Henrich Breumen genannt Jans ⚭ anna Maria Rüping 1809-08-03 (Mutter hier Maria Rüping, Braut Rüping)
+;Eltern->Heirat;OER_LA873_2-254-03:F;OER_ZR007-006-01;40;Brautpaar Joan Henrich Breumen genannt Jans ⚭ anna Maria Rüping 1809-08-03 (Mutter hier Maria Rüping, Braut Rüping)
+;Eltern->Heirat;OER_LA873_2-288-06:F;OER_LA873_2-042-03;75;Brautpaar Henrich Hillebrand ⚭ Angela Schmatter 1819-12-05 (vor der Heirat geboren)
+;Eltern->Heirat;OER_LA873_2-338-01:F;OER_LA873_2-023-01;75;Brautpaar Henrich Lener ⚭ Angela Phlips 1817-05-20 (vor der Heirat geboren)
+;Eltern->Heirat;OER_LA873_2-378-01:B;OER_LA873_2-089-04;40;Brautpaar Christopher Rensing gnt Backmann? ⚭ Anna Maria Timpert 1823-06-03 (Mutter hier Maria Timpert, Braut Timpert)
+;Eltern->Heirat;OER_LA873_2-388-05:F;OER_LA873_2-139-01;40;Brautpaar Bernard Theodor Herbert ⚭ Anna Maria Balster 1828-01-13 (Mutter hier Maria Balster, Braut Balster)
+;Eltern->Heirat;OER_LA873_2-388-07:B;OER_LA873_2-120-05;40;Brautpaar Joes Henrich Straetner gnt Beckmann ⚭ Anna Maria Wember 1826-11-28 (Mutter hier Maria Wember, Braut Wember)
+;Eltern->Heirat;OER_LA873_2-415-01:F;OER_LA873_2-139-01;40;Brautpaar Bernard Theodor Herbert ⚭ Anna Maria Balster 1828-01-13 (Mutter hier Maria Balster, Braut Balster)
+;Eltern->Heirat;OER_LA873_2-423-05:B;OER_LA873_2-153-01;40;Brautpaar Wilhelm Schmülling ⚭ Anna Maria Berns gnt Kleine-Puppendahl 1830-02-04 (Mutter hier Maria Berns, Braut Berns gnt Kleine-Puppendahl)
+;Eltern->Heirat;OER_LA873_2-433-01:F;OER_LA873_2-221-03;40;Brautpaar Henrich Fork ⚭ Anna Maria Beckmann 1837-06-13 (Mutter hier Maria Beckmann, Braut Beckmann)
+;Eltern->Heirat;OER_LA873_2-433-03:F;OER_LA873_2-139-07;40;Brautpaar Henrich Ossenkamp ⚭ Anna Maria Uhlenbrock 1828-11-25 (Mutter hier Maria Uhlenbrock, Braut Uhlenbrock)
+;Eltern->Heirat;OER_LA873_2-433-06:B;OER_LA873_2-139-05;40;Brautpaar Henrich Vortmann ⚭ Angela Elisabeth Grimm 1828-07-20 (Mutter hier Gremm, Braut Grimm)
+;Eltern->Heirat;OER_LA873_2-443-04:B;OER_LA873_2-032-04;40;Brautpaar Wilhelm Ulenbrock ⚭ Anna Maria Osterhoff 1818-10-27 (Mutter hier Maria Osterhoff, Braut Osterhoff)
+;Eltern->Heirat;OER_LA873_2-443-05:B;OER_LA873_2-103-02;40;Brautpaar Henrich Schwacke ⚭ Anna Maria Albrinck 1824-05-25 (Mutter hier Maria Allbrink, Braut Albrinck)
+;Eltern->Heirat;OER_LA873_2-454-10:B;OER_LA873_2-032-04;40;Brautpaar Wilhelm Ulenbrock ⚭ Anna Maria Osterhoff 1818-10-27 (Mutter hier Maria Osterhoff, Braut Osterhoff)
+;Eltern->Heirat;OER_LA873_2-474-03:F;OER_LA873_2-191-07;40;Brautpaar Christopher Kloodt gnt Böcker ⚭ Anna Maria Vogelsang 1834-11-25 (Mutter hier Maria Vogelsang, Braut Vogelsang)
+;Eltern->Heirat;OER_LA873_2-494-01:F;OER_LA873_2-139-07;40;Brautpaar Henrich Ossenkamp ⚭ Anna Maria Uhlenbrock 1828-11-25 (Mutter hier Maria Uhlenbrock, Braut Uhlenbrock)
+;Eltern->Heirat;OER_LA873_2-494-02:B;OER_LA873_2-254-07;40;Brautpaar Johann Wilhelm Reiners ⚭ Anna Maria Hagen 1840-11-02 (Mutter hier Maria Hagen, Braut Hagen)
+;Eltern->Heirat;OER_LA873_2-494-05:F;OER_LA873_2-201-02;40;Brautpaar Johann Georg Kalfhaus ⚭ Anna Maria Heeck 1835-05-10 (Mutter hier Maria Heeck, Braut Heeck)
+;Eltern->Heirat;OER_LA873_2-494-07:F;OER_LA873_2-231-09;40;Brautpaar Theodor Kalfhaus ⚭ Anna Maria Cruse gnt Frohnen 1838-10-21 (Mutter hier Maria Cruse, Braut Cruse gnt Frohnen)
+;Eltern->Heirat;OER_LA873_2-553-02:B;OER_LA873_2-139-03;40;Brautpaar Joannes Jodocus Wilhelmus Brinkmann ⚭ Anna Maria Wiedenhöfer 1828-04-27 (Mutter hier Maria Wiedenhöfer, Braut Wiedenhöfer)
+;Eltern->Heirat;OER_LA873_2-553-08:B;OER_LA873_2-211-08;40;Brautpaar Theodor Joseph Cruse gnt Plessen ⚭ Anna Maria Elisabeth Mertmann 1836-11-22 (Mutter hier Merten, Braut Mertmann)
+;Eltern->Heirat;OER_LA873_2-563-04:B;OER_LA873_2-254-03;40;Brautpaar Johann Joseph Plessmann ⚭ Anna Maria Breumen gnt Johanns, Wittwe Henrich Höving 1840-05-05 (Mutter hier Marie Johanns, Braut Breumen gnt Johanns, Wittwe Henrich Höving)
+;Eltern->Heirat;OER_LA873_2-588-03:F;OER_LA873_2-139-01;40;Brautpaar Bernard Theodor Herbert ⚭ Anna Maria Balster 1828-01-13 (Mutter hier Maria Balster, Braut Balster)
+;Geschwister;OER_LA873_1-003-04;OER_LA873_1-059-01;60;Eltern ähnlich, hier Henrich Wenber und Wilhelmina Kloud, dort Henrich Wember und Wilhelmina Klute
+;Geschwister;OER_LA873_1-059-05;OER_ZR003-015-02;60;Eltern ähnlich, hier Henrich Schröder und Gertrudis Ellinghaus, dort Henrich Wilhelm Schroeder und Gertrud Schroeder genannt Elinghus
+;Geschwister;OER_LA873_1-086-03;OER_LA873_1-049-06;60;Eltern ähnlich, hier Werner Otten gnt Schmatter und Gertrud Schmatter, dort Werner Otto gnt Schmatter und Gertrud Schmatter
+;Geschwister;OER_LA873_1-118-01;OER_LA873_1-086-05;60;Eltern ähnlich, hier Henrich Leimkuhler und Elisabeth Backmann?, dort Henrich Leimkühler gnt Burstede und Elisabeth Beckmann
+;Geschwister;OER_LA873_1-136-07;OER_LA873_1-169-06;60;Eltern ähnlich, hier Johann Arnold Sonnenschein und Theresia Klein gnt Pieper, dort Arnold Wilhelm Sonnenschein und Theresia Klein gnt Pieper
+;Geschwister;OER_LA873_1-137-05;OER_LA873_2-366-05:F;60;Eltern ähnlich, hier Wilhelm Heuver und Angela Hummeltenberg, dort Wilhelm Heuwer und Angela Hummeltenberg
+;Geschwister;OER_LA873_1-161-01;OER_LA873_1-129-08;60;Eltern ähnlich, hier Franz Koop und Elisabeth Schnieders sive Böckers, dort Franz Ridder gnt Koop und Elisabeth Böcker
+;Geschwister;OER_LA873_1-179-08;OER_LA873_1-073-03;60;Eltern ähnlich, hier Henrich Lanterman genant Bresser und Maria Cathar: Breßer, dort Henrich Lantermann gnt Bresser und Maria Catharina Bresser
+;Geschwister;OER_LA873_1-384-11;OER_LA873_2-514-01:F;60;Eltern ähnlich, hier Henrich Oberhach und Elisabeth Hacke, dort Henrich Oberhag und Elisabeth Hacke
+;Geschwister;OER_LA873_1-394-03;OER_LA873_1-218-08;60;Eltern ähnlich, hier Joseph Dieckmann seu Frentrop gnt Biermann und Elisabeth Biermann, dort Joseph Frentrop sive Dieckmann gnt Biermann und Elisabeth Biermann
+;Geschwister;OER_LA873_1-550-02;OER_LA873_1-521-03;60;Eltern ähnlich, hier Wilhelm Schwill und Gertrud Knepper, dort Wilhelm Wilde gnt Schwill und Gertrud Knepper
+;Geschwister;OER_LA873_1-561-02;OER_LA873_1-334-06;60;Eltern ähnlich, hier Hermann Schröder und Josephina Roloff, dort Hermann Schröder und Josephina Roloff
+;Geschwister;OER_LA873_2-051-03:B;OER_LA873_2-182-07:F;60;Eltern ähnlich, hier Melchior Schaefers und Anna Maria Fischer, dort Melchior Wilms gnt Schäfers und Anna Maria Schäfers
+;Geschwister;OER_LA873_2-231-09:F;OER_LA873_2-211-03:B;60;Eltern ähnlich, hier Henrich Cruse gnt Frohnen und Angela Piepers, dort Henrich Frohnen gnt Cruse und Angela Kalfhaus gnt Pieper
+;Geschwister;OER_LA873_2-254-06:F;OER_LA873_2-266-07:B;60;Eltern ähnlich, hier Henrich Alfs und Christina Olfens, dort Henrich Alfs und A. M. Christina Schäfers alias Olfens
+;Geschwister;OER_LA873_2-338-04:B;OER_LA873_2-564-05:B;60;Eltern ähnlich, hier Henrich Lemkühler und Elisabeth Beckmann, dort Henrich Burstedde gnt Lehmkuhler und Elisabeth Bekmann
+;Geschwister;OER_LA873_2-397-09:F;OER_LA873_2-338-06:F;60;Eltern ähnlich, hier Theodor Lensmann gnt Ludbrock und Gertrud Störe, dort Theodor Lensmann gnt Ludbrock und Gert. Stöve
+;Heirat->Heirat;OER_KB003_2-011-14:B;OER_KB003_2-011-07:B;60;vergleiche OER_KB003_2-011-07 (wohl frühere Ehe mit Anna Catharina Hummeltenberg)
+;Heirat->Heirat;OER_LA873_2-163-03:F;OER_LA873_2-089-01:F;60;frühere Ehe OER_LA873_2-089-01 (1823 Friederich Bertel, gleiche Eltern der Braut), dort war aber die Mutter als tot genannt
+;Heirat->Heirat;OER_LA873_2-241-06:B;OER_LA873_2-211-02:B;60;vielleicht frühere Ehe OER_LA873_2-211-02 (1836 Joseph Lammert und Elisab. Catharina Goesmann, gleiche Eltern des Bräutigams, Alter weicht um ein Jahr ab)
+;Heirat->Heirat;OER_LA873_2-298-05:B;OER_LA873_2-191-03:B;60;frühere Ehe OER_LA873_2-191-03 (1834 Anna Cath. Maÿ, gleiche Eltern des Bräutigams), der Vater war aber 1839 (241-01) schon als tot genannt
+;Heirat->Heirat;OER_LA873_2-423-04:B;OER_LA873_2-254-07:B;60;frühere Ehe vielleicht OER_LA873_2-254-07 (1840 Anna Maria Hagen, gleicher Bräutigamsname, Mutter „Pantering“ in Hillen, der Vater dort aber „Joh. Reiners“)
+;Heirat->Heirat;OER_LA873_2-443-02:B;OER_LA873_2-242-05:B;60;frühere Ehe vielleicht OER_LA873_2-242-05 (1839 Anna Maria Catharina Francisca Rüping, gleiche Eltern des Bräutigams, nach dem Alter dort wäre er 1859 aber etwa 44)
+;Heirat->Heirat;OER_LA873_2-553-07:F;OER_LA873_2-524-03:F;60;Bräutigam: „Eltern todt, vormundsch. bewilliget“, in der Spalte der früheren Ehe „unverehelicht“, wohl aber Witwer: frühere Ehe vielleicht OER_LA873_2-524-03 (1867 A. M. Elisabeth gnt Carolina Ortthwerth, gleiche Eltern, Stand, Wohnort und Alter)
+;Heirat->Heirat;OER_LA873_2-600-02:B;OER_LA873_2-298-08:B;60;frühere Ehe vielleicht OER_LA873_2-298-08 (1844 Franz Wilhelm Knierim mit A. M. Elisab. Maÿ, gleiche Eltern, Alter passt auf etwa einen Monat)
+;Heirat->Taufe;OER_KB003_2-022-11:F;OER_KB003_1-053-13;50;"Joanna Elisabeth (1751-01-30); Alter bei der Heirat 28.3 Jahre; Vater passt; Mutter heißt in der Taufe Elisabeth stübbe"
+;Heirat->Taufe;OER_KB003_2-023-03:B;OER_KB003_1-037-10;50;"Joes Henricus (1737-03-17); Alter bei der Heirat 42.6 Jahre; Vater passt; Mutter heißt in der Taufe Anna hummeltenberg"
+;Heirat->Taufe;OER_KB003_2-023-04:B;OER_KB003_1-067-19;55;"Joes Henricus Josephus (1762-12-07); Alter bei der Heirat 17.2 Jahre; Vater passt; Mutter passt"
+;Heirat->Taufe;OER_KB003_2-024-03:B;OER_KB003_1-067-13;62;"Joannes Petrus Josephus (1762-09-08); Alter bei der Heirat 18.6 Jahre; Vater passt; Mutter passt"
+;Heirat->Taufe;OER_KB003_2-024-03:B;OER_KB003_1-055-09;50;"Theodorus josephus (1752-05-21); Alter bei der Heirat 28.9 Jahre; Vater passt; Mutter heißt in der Taufe Anna Margaretha Cremer"
+;Heirat->Taufe;OER_LA873_2-023-02:F;OER_KB003_1-092-15;50;"Maria Catharina (1777-12-21); Alter bei der Heirat 39.6 Jahre; Vater passt"
+;Heirat->Taufe;OER_LA873_2-031-04:B;OER_KB003_1-075-17;50;"Joes Henricus (1768-11-05); Alter bei der Heirat 49.5 Jahre; Vater passt; Mutter heißt in der Taufe Gertrudis Cornelis"
+;Heirat->Taufe;OER_LA873_2-032-02:F;OER_KB003_1-093-05;55;"Anna Maria Angela (1778-02-02); Alter bei der Heirat 40.4 Jahre; Vater passt; Mutter passt"
+;Heirat->Taufe;OER_LA873_2-042-01:B;OER_KB003_1-094-12;57;"Henricus Wilhelmus (1778-10-31); Alter bei der Heirat 40.6 Jahre, genannt 41; Vater passt; Mutter heißt in der Taufe Elisabetha Denningkus"
+;Heirat->Taufe;OER_LA873_2-104-02:B;OER_KB003_1-092-07;50;"Josephus (1777-09-10); Alter passt auf 13 Tage; Vater passt; Mutter heißt in der Taufe Gertrudis Cremers"
+;Heirat->Taufe;OER_LA873_2-120-04:F;OER_ZR003-005-01;50;"Gertrud (1810-02-14); Alter passt auf 34 Tage; Vater passt; Mutter heißt in der Taufe Elisabet Wilms genannt Nierman"
+;Heirat->Taufe;OER_LA873_2-201-07:B;OER_ZR001-012-01;65;"Joan Joseph (1809-08-14); errechneter Geburtstag 1809-08-14 passt (0 Tage Abstand); Vater passt; Mutter heißt in der Taufe Elisabet Lemloe genannt Evers"
+;Heirat->Taufe;OER_LA873_2-211-01:B;OER_ZR005-011-02;75;"Henrich (1811-09-28); Alter passt auf 32 Tage; Vater passt; Mutter heißt in der Taufe Gertrud Höver"
+;Heirat->Taufe;OER_LA873_2-221-04:F;OER_ZR003-014-02;57;"Angela Elisabet (1810-10-09); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt"
+;Heirat->Taufe;OER_LA873_2-221-09:B;OER_ZR005-002-01;45;"Franz (1811-01-01); errechneter Geburtstag 1811-01-02 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Joan Henrich Kneirim und Angela Lange"
+;Heirat->Taufe;OER_LA873_2-241-03:F;OER_LA873_1-005-09;62;"Marie Elisabeth (1816-03-16); errechneter Geburtstag 1816-03-17 passt (1 Tage Abstand); Mutter heißt in der Taufe Anna Maria Wölfinghoff sive Ulenbroch"
+;Heirat->Taufe;OER_LA873_2-241-04:B;OER_ZR001-023-01;45;"Joan Wilhelm (1809-11-14); errechneter Geburtstag 1809-11-14 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Franz Heinen und Anna Maria Heinen genannt Kleinen"
+;Heirat->Taufe;OER_LA873_2-241-05:F;OER_LA873_1-005-08;75;"Maria Catharina (1816-03-12); Alter passt auf 19 Tage; Mutter passt"
+;Heirat->Taufe;OER_LA873_2-242-05:F;OER_LA873_1-021-09;57;"Anna Maria Franziska (1817-09-24); errechneter Geburtstag 1817-09-23 passt (1 Tage Abstand); Vater passt; Mutter heißt in der Taufe Maria Wisen"
+;Heirat->Taufe;OER_LA873_2-266-02:F;OER_LA873_1-028-09;65;"Anna Maria Elisabeth (1818-08-16); errechneter Geburtstag 1818-08-17 passt (1 Tage Abstand); Vater passt; Mutter heißt in der Taufe Gert: Böse"
+;Heirat->Taufe;OER_LA873_2-266-03:B;OER_ZR003-003-01;70;"Melchior Caspar (1809-12-31); errechneter Geburtstag 1810-01-01 passt (1 Tage Abstand); Mutter heißt in der Taufe Anna Maria Schafer genannt Stubbe"
+;Heirat->Taufe;OER_LA873_2-298-06:B;OER_LA873_1-004-07;45;"Leonard (1815-11-12); errechneter Geburtstag 1815-11-11 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Köpper und Anna Maria Badling"
+;Heirat->Taufe;OER_LA873_2-298-08:B;OER_LA873_1-049-02;65;"Joannes Franciscus Wilhelmus (1820-06-30); errechneter Geburtstag 1820-06-30 passt (0 Tage Abstand); Vater passt; Mutter heißt in der Taufe Elisabeth Piper"
+;Heirat->Taufe;OER_LA873_2-298-09:F;OER_ZR003-010-02;45;"Anna Maria (1810-07-13); errechneter Geburtstag 1810-07-13 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Theodor Schæper und Marie Catharin Schæpers genannt Gödchen"
+;Heirat->Taufe;OER_LA873_2-308-04:F;OER_LA873_1-073-04;45;"Anna Maria Elisabetha (1822-06-12); errechneter Geburtstag 1822-06-11 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Theodor Adar und Anna Maria Schneiders"
+;Heirat->Taufe;OER_LA873_2-318-04:B;OER_LA873_1-006-04;45;"Joan Henrich (1816-04-12); errechneter Geburtstag 1816-04-08 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Osterhof dictus Gödken und Elisabeth Osterhoff"
+;Heirat->Taufe;OER_LA873_2-318-05:B;OER_ZR005-002-01;45;"Franz (1811-01-01); errechneter Geburtstag 1811-01-02 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Joan Henrich Kneirim und Angela Lange"
+;Heirat->Taufe;OER_LA873_2-328-03:F;OER_LA873_1-085-01;50;"Anna Maria Catharina (1823-02-17); Alter bei der Heirat 24.0 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;OER_LA873_2-366-02:B;OER_LA873_1-149-09;45;"Joseph Georg (1830-03-22); errechneter Geburtstag 1830-03-21 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Cornels und Anna Maria Dobbeling"
+;Heirat->Taufe;OER_LA873_2-376-03:F;OER_LA873_1-111-09;50;"Anna Maria Theresia (1825-10-28); Alter weicht um 390 Tage ab; Mutter passt"
+;Heirat->Taufe;OER_LA873_2-376-04:F;OER_LA873_1-118-02;65;"Anna Maria Elisabeth (1826-07-29); errechneter Geburtstag 1826-07-29 passt (1 Tage Abstand); Vater passt; Mutter heißt in der Taufe Gertrud Heüwer"
+;Heirat->Taufe;OER_LA873_2-376-06:F;OER_LA873_1-127-01;65;"Anna Maria Gertrudis (1827-01-27); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt; Mutter heißt in der Taufe Maria Sÿbilla Immenkamp"
+;Heirat->Taufe;OER_LA873_2-377-01:B;OER_LA873_1-049-06;75;"Joannes (1820-11-08); Alter passt auf 0 Tage; Mutter passt"
+;Heirat->Taufe;OER_LA873_2-377-03:B;OER_LA873_1-007-01;70;"Joan Theodor (1816-08-10); Alter weicht um 91 Tage ab; Vater passt; Mutter passt"
+;Heirat->Taufe;OER_LA873_2-388-06:F;OER_LA873_1-111-06;75;"Maria Francisca (1825-09-13); Alter passt auf 30 Tage; Vater passt"
+;Heirat->Taufe;OER_LA873_2-388-07:F;OER_LA873_1-149-08;50;"Angela Elisabeth (1830-03-05); Alter weicht um 92 Tage ab; Mutter passt"
+;Heirat->Taufe;OER_LA873_2-423-03:B;OER_LA873_1-028-05;50;"Joannes Franciscus (1818-06-30); Alter passt auf 31 Tage; Vater passt; Mutter heißt in der Taufe Maria Catharina Breüers"
+;Heirat->Taufe;OER_LA873_2-443-07:F;OER_LA873_1-218-03;50;"Maria Catharina (1837-07-21); Alter passt auf 12 Tage; Vater heißt in der Taufe Christoper; Mutter passt"
+;Heirat->Taufe;OER_LA873_2-443-11:B;OER_LA873_1-073-05;45;"Henrich Joseph (1822-07-20); errechneter Geburtstag 1822-07-19 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Joseph Ronte und Christina "
+;Heirat->Taufe;OER_LA873_2-454-02:B;OER_LA873_1-005-07;45;"Joan Wilhelm (1816-02-29); errechneter Geburtstag 1816-02-27 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Mauss und Gertrud Loppen?"
+;Heirat->Taufe;OER_LA873_2-454-05:F;OER_LA873_1-159-04;45;"Anna Maria (1831-02-07); errechneter Geburtstag 1831-02-08 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Steven und Maria Cath: Berens"
+;Heirat->Taufe;OER_LA873_2-464-01:B;OER_LA873_1-198-03;45;"Johann Henrich (1835-03-24); errechneter Geburtstag 1835-03-22 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Johann Teigeler und Maria Catharina Welters"
+;Heirat->Taufe;OER_LA873_2-484-02:B;OER_LA873_1-073-05;45;"Henrich Joseph (1822-07-20); errechneter Geburtstag 1822-07-19 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Joseph Ronte und Christina "
+;Heirat->Taufe;OER_LA873_2-484-03:B;OER_LA873_1-117-02;45;"Joannes Hermannus (1826-01-13); errechneter Geburtstag 1826-01-14 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Göddeken gnt Denninghaus und Gertrud Volmer"
+;Heirat->Taufe;OER_LA873_2-484-03:F;OER_LA873_1-137-01;65;"Anna Maria Gertrudis (1828-10-08); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt"
+;Heirat->Taufe;OER_LA873_2-494-01:F;OER_LA873_1-178-06;60;"Anna Maria Elisabetha (1833-03-11); Alter passt auf 28 Tage; Vater passt; Mutter heißt in der Taufe Anna Maria Uhlenbrock"
+;Heirat->Taufe;OER_LA873_2-504-04:B;OER_ZR005-011-02;75;"Henrich (1811-09-28); Alter passt auf 32 Tage; Vater passt; Mutter heißt in der Taufe Gertrud Höver"
+;Heirat->Taufe;OER_LA873_2-524-03:B;OER_LA873_1-238-02;110;"Henricus (1839-04-08); errechneter Geburtstag 1839-04-07 passt (0 Tage Abstand); Vater passt; Mutter passt; Taufe passt auch zu einer anderen Heirat ohne Hinweis auf Witwenstand"
+;Heirat->Taufe;OER_LA873_2-533-07:F;OER_LA873_1-250-06;45;"Maria Wilhelmina (1840-08-16); errechneter Geburtstag 1840-08-17 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Johann Brune gnt Stübbe und Anna Maria Ossenkamp"
+;Heirat->Taufe;OER_LA873_2-543-01:B;OER_LA873_1-228-02;45;"Henrich Theodor (1838-06-03); errechneter Geburtstag 1838-06-05 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Alfs und Anna Maria Elfert"
+;Heirat->Taufe;OER_LA873_2-543-08:F;OER_LA873_1-294-12;75;"Anna Maria (1844-05-26); Alter passt auf 11 Tage; Vater passt"
+;Heirat->Taufe;OER_LA873_2-564-01:F;OER_LA873_1-356-01;70;"Anna Maria (1850-09-20); errechneter Geburtstag 1850-09-19 passt (0 Tage Abstand); Mutter heißt in der Taufe … Elisabeth …onneken"
+;Heirat->Taufe;OER_LA873_2-588-01:B;OER_LA873_1-073-05;45;"Henrich Joseph (1822-07-20); errechneter Geburtstag 1822-07-20 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Joseph Ronte und Christina "
+;Heirat->Taufe;OER_LA873_2-588-03:F;OER_LA873_1-160-05;75;"Anna Maria Catharina (1831-05-03); Alter passt auf 10 Tage; Vater passt; Mutter heißt in der Taufe Anna Maria Balster"
+;Heirat->Taufe;OER_LA873_2-588-05:B;OER_LA873_1-315-03;45;"Henrich Wilhelm (1846-05-15); errechneter Geburtstag 1846-05-17 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Feiertag und Elisabeth Wolfinghoff"
+;Heirat->Taufe;OER_LA873_2-588-05:B;OER_LA873_1-315-05;45;"Johann Henrich (1846-05-21); errechneter Geburtstag 1846-05-17 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Ossenkamp und Elisabeth Otto gnt Schmatter"
+;Heirat->Taufe;OER_LA873_2-599-06:F;OER_LA873_1-393-03;62;"Anna Maria (1854-02-22); Alter weicht um 357 Tage ab; Vater passt; Mutter passt"
+;Heirat->Taufe;OER_LA873_2-600-02:B;OER_LA873_1-049-02;50;"Joannes Franciscus Wilhelmus (1820-06-30); Alter passt auf 27 Tage; Vater passt; Mutter heißt in der Taufe Elisabeth Piper"
+;Heirat->Taufe;OER_ZR007-003-01:B;OER_KB003_1-091-15;75;"Joes Henricus (1777-05-29); Alter passt auf 23 Tage; Vater passt"
+;Heirat->Taufe;OER_ZR011-004-02:B;OER_KB003_1-088-08;50;"Josephus (1775-06-08); Alter weicht um 387 Tage ab; Vater passt"
+;Taufe->Heirat;OER_KB003_1-040-11;OER_KB003_2-003-19;40;Brautpaar Bernard. Alberts ⚭ Anna Spröhners 1738-05-18 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-040-25;OER_KB003_2-003-12;40;Brautpaar Christoph. boecker ⚭ Gertrud. hasenkamps 1737-10-22 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-041-09;OER_KB003_2-003-26;40;Brautpaar Jodocus becker ⚭ Maria Angela Wilmes 1739-05-21 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-041-21;OER_KB003_2-003-16;40;Brautpaar Petrus henricus Schwack ⚭ Maria Sibilla Ortmans 1738-02-11 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-041-31;OER_KB003_2-003-12;40;Brautpaar Christoph. boecker ⚭ Gertrud. hasenkamps 1737-10-22 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-041-34;OER_KB003_2-004-06;40;Brautpaar Joes Melchior Stübbe ⚭ Elisabeth Ulenbrochs 1740-09-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-042-17;OER_KB003_2-003-21;40;Brautpaar henricus huxel ⚭ Maria Freecks 1738-08-17 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-042-26;OER_KB003_2-004-06;40;Brautpaar Joes Melchior Stübbe ⚭ Elisabeth Ulenbrochs 1740-09-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-043-07;OER_KB003_2-003-16;40;Brautpaar Petrus henricus Schwack ⚭ Maria Sibilla Ortmans 1738-02-11 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-043-10;OER_KB003_2-003-26;40;Brautpaar Jodocus becker ⚭ Maria Angela Wilmes 1739-05-21 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-043-29;OER_KB003_2-003-12;40;Brautpaar Christoph. boecker ⚭ Gertrud. hasenkamps 1737-10-22 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-044-02;OER_KB003_2-004-26;40;Brautpaar Melchior Brewer ⚭ Maria Otten 1743-04-30 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-044-06;OER_KB003_2-003-22;40;Brautpaar Bernardus Rünte ⚭ Gertrud. beckhofs 1738-11-26 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-044-07;OER_KB003_2-004-02;40;Brautpaar Wilhelmus Weihman ⚭ Anna Kettelers 1739-10-08 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-044-08;OER_KB003_2-004-18;40;Brautpaar Joes henricus Osterhof ⚭ Angela Ströteners 1742-04-08 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-044-10;OER_KB003_2-004-24;40;Brautpaar Joes Ludbroch ⚭ An. Cathar. Ohms 1742-12-01 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-044-13;OER_KB003_2-003-16;40;Brautpaar Petrus henricus Schwack ⚭ Maria Sibilla Ortmans 1738-02-11 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-044-14;OER_KB003_2-003-16;40;Brautpaar Petrus henricus Schwack ⚭ Maria Sibilla Ortmans 1738-02-11 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-044-20;OER_KB003_2-004-19;40;Brautpaar Henricus Schaefer ⚭ Maria hüskes 1742-06-12 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-044-24;OER_KB003_2-004-22;40;Brautpaar Josephus Breucker ⚭ Gertrud. Graeve 1742-09-08 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-045-01;OER_KB003_2-005-02;40;Brautpaar Joes Collard ⚭ Anna Gertrud timpermans 1744-08-24 (Mutter hier Kempermans, Braut timpermans)
+;Taufe->Heirat;OER_KB003_1-045-08;OER_KB003_2-003-26;40;Brautpaar Jodocus becker ⚭ Maria Angela Wilmes 1739-05-21 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-045-14;OER_KB003_2-003-21;40;Brautpaar henricus huxel ⚭ Maria Freecks 1738-08-17 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-045-17;OER_KB003_2-004-26;40;Brautpaar Melchior Brewer ⚭ Maria Otten 1743-04-30 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-047-08;OER_KB003_2-004-07;40;Brautpaar Joes Wilhelmus hasenkamp ⚭ Catharina Otten 1740-10-16 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-047-09;OER_KB003_2-005-08;40;Brautpaar Henricus Beckhof ⚭ Anna Cathar. Vinnemans 1745-11-04 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-047-18;OER_KB003_2-004-15;40;Brautpaar Joes henricus bresser ⚭ Margareta Brewers 1741-11-19 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-047-20;OER_KB003_2-005-02;40;Brautpaar Joes Collard ⚭ Anna Gertrud timpermans 1744-08-24 (Mutter hier Kempermans, Braut timpermans)
+;Taufe->Heirat;OER_KB003_1-048-02;OER_KB003_2-004-26;40;Brautpaar Melchior Brewer ⚭ Maria Otten 1743-04-30 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-048-11;OER_KB003_2-004-25;40;Brautpaar Joes henr. Bönte ⚭ Maria Cathar. Willmans 1742-12-01 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-048-19;OER_KB003_2-006-03;40;Brautpaar Hermannus Hilbring ⚭ Isabella schweins 1747-04-08 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-049-06;OER_KB003_2-005-12;40;Brautpaar Henricus bertelt ⚭ Anna Catharina ridbrochs 1746-06-01 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-049-11;OER_KB003_2-004-06;40;Brautpaar Joes Melchior Stübbe ⚭ Elisabeth Ulenbrochs 1740-09-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-049-16;OER_KB003_2-005-08;40;Brautpaar Henricus Beckhof ⚭ Anna Cathar. Vinnemans 1745-11-04 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-050-01;OER_KB003_2-004-25;40;Brautpaar Joes henr. Bönte ⚭ Maria Cathar. Willmans 1742-12-01 (Mutter in der Taufe ohne Geburtsnamen, 2 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-050-01;OER_KB003_2-007-09;25;Brautpaar Henricus böente ⚭ Catharina Hovegoergens 1751-01-20 (Mutter in der Taufe ohne Geburtsnamen, vor der Heirat geboren, 2 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-050-05;OER_KB003_2-004-16;40;Brautpaar Joes henricus Lackman alias Timpert ⚭ Anna Maria Cornelius 1742-02-06 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-050-06;OER_KB003_2-006-05;40;Brautpaar Joann: Henricus osterhoff ⚭ Anna Catharina welmans 1748-07-07 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-050-13;OER_KB003_2-004-05;40;Brautpaar Gerardus Stuck ⚭ Anna Kurich 1740-02-07 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-051-05;OER_KB003_2-004-07;40;Brautpaar Joes Wilhelmus hasenkamp ⚭ Catharina Otten 1740-10-16 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-052-08;OER_KB003_2-005-04;40;Brautpaar Henricus Toegeman alias Cubbert ⚭ Catharina Osterholt 1744-10-17 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-053-04;OER_KB003_2-005-08;40;Brautpaar Henricus Beckhof ⚭ Anna Cathar. Vinnemans 1745-11-04 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-053-13;OER_KB003_2-004-06;40;Brautpaar Joes Melchior Stübbe ⚭ Elisabeth Ulenbrochs 1740-09-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-054-14;OER_KB003_2-007-12;40;Brautpaar Joann Henrich Koop ⚭ Margaretha otten 1751-02-16 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-054-16;OER_KB003_2-005-12;40;Brautpaar Henricus bertelt ⚭ Anna Catharina ridbrochs 1746-06-01 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-055-01;OER_KB003_2-004-07;40;Brautpaar Joes Wilhelmus hasenkamp ⚭ Catharina Otten 1740-10-16 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-055-10;OER_KB003_2-006-03;40;Brautpaar Hermannus Hilbring ⚭ Isabella schweins 1747-04-08 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-055-13;OER_KB003_2-008-01;40;Brautpaar Adolph böente ⚭ Anna maria sandmans 1751-09-01 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-055-16;OER_KB003_2-006-05;40;Brautpaar Joann: Henricus osterhoff ⚭ Anna Catharina welmans 1748-07-07 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-056-13;OER_KB003_2-004-06;40;Brautpaar Joes Melchior Stübbe ⚭ Elisabeth Ulenbrochs 1740-09-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-057-02;OER_KB003_2-008-10;40;Brautpaar Henricus ulenbroch ⚭ Anna Maria Kleins 1753-02-17 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-057-06;OER_KB003_2-008-01;40;Brautpaar Adolph böente ⚭ Anna maria sandmans 1751-09-01 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-057-07;OER_KB003_2-007-14;40;Brautpaar Joann Henrich Hölscher ⚭ Catharina cornelis, alias spormacher 1751-07-18 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-057-08;OER_KB003_2-007-13;40;Brautpaar Henricus marckfeld ⚭ Anna margaretha geismans 1751-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-057-11;OER_KB003_2-008-12;40;Brautpaar Joann Henrich feijrtag ⚭ Anna maria bernds 1753-05-05 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-057-16;OER_KB003_2-008-08;40;Brautpaar Henricus backman ⚭ Elisabeth Halffmans 1753-02-06 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-058-04;OER_KB003_2-006-05;40;Brautpaar Joann: Henricus osterhoff ⚭ Anna Catharina welmans 1748-07-07 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-058-06;OER_KB003_2-007-12;40;Brautpaar Joann Henrich Koop ⚭ Margaretha otten 1751-02-16 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-058-12;OER_KB003_2-004-07;40;Brautpaar Joes Wilhelmus hasenkamp ⚭ Catharina Otten 1740-10-16 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-058-19;OER_KB003_2-008-07;40;Brautpaar Conradus ridder ⚭ Anna catharina arenß 1752-10-28 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-058-20;OER_KB003_2-008-11;40;Brautpaar Melchior Kalffhaus ⚭ Maria scoeffers 1753-02-10 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-059-02;OER_KB003_2-004-25;40;Brautpaar Joes henr. Bönte ⚭ Maria Cathar. Willmans 1742-12-01 (Mutter in der Taufe ohne Geburtsnamen, 2 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-059-02;OER_KB003_2-007-09;40;Brautpaar Henricus böente ⚭ Catharina Hovegoergens 1751-01-20 (Mutter in der Taufe ohne Geburtsnamen, 2 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-059-04;OER_KB003_2-009-06;40;Brautpaar Henricus denninghaus ⚭ Elisabeth buthmans 1754-02-20 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-060-02;OER_KB003_2-009-07;40;Brautpaar Joann Henrich droste ⚭ Anna Maria ratingers 1754-11-23 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-060-04;OER_KB003_2-006-03;40;Brautpaar Hermannus Hilbring ⚭ Isabella schweins 1747-04-08 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-060-16;OER_KB003_2-008-06;40;Brautpaar Henricus rüslinghoff ⚭ Maria boeckers? 1752-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-060-17;OER_KB003_2-007-13;40;Brautpaar Henricus marckfeld ⚭ Anna margaretha geismans 1751-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-060-18;OER_KB003_2-007-14;40;Brautpaar Joann Henrich Hölscher ⚭ Catharina cornelis, alias spormacher 1751-07-18 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-060-19;OER_KB003_2-004-06;40;Brautpaar Joes Melchior Stübbe ⚭ Elisabeth Ulenbrochs 1740-09-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-060-21;OER_KB003_2-009-15;40;Brautpaar Bernardus Paßman ⚭ Anna Margaretha Herenpoth 1755-10-21 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-061-18;OER_KB003_2-008-11;40;Brautpaar Melchior Kalffhaus ⚭ Maria scoeffers 1753-02-10 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-061-27;OER_KB003_2-003-26;40;Brautpaar Jodocus becker ⚭ Maria Angela Wilmes 1739-05-21 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-062-06;OER_KB003_2-005-08;40;Brautpaar Henricus Beckhof ⚭ Anna Cathar. Vinnemans 1745-11-04 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-062-07;OER_KB003_2-008-01;40;Brautpaar Adolph böente ⚭ Anna maria sandmans 1751-09-01 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-062-18;OER_KB003_2-010-20;25;Brautpaar Joes Henricus Welm ⚭ Angela Schröder 1759-02-20 (Mutter in der Taufe ohne Geburtsnamen, vor der Heirat geboren)
+;Taufe->Heirat;OER_KB003_1-062-22;OER_KB003_2-004-25;40;Brautpaar Joes henr. Bönte ⚭ Maria Cathar. Willmans 1742-12-01 (Mutter in der Taufe ohne Geburtsnamen, 3 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-062-22;OER_KB003_2-007-09;40;Brautpaar Henricus böente ⚭ Catharina Hovegoergens 1751-01-20 (Mutter in der Taufe ohne Geburtsnamen, 3 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-062-22;OER_KB003_2-010-08;40;Brautpaar Henricus Bönte ⚭ Catharina Dallmans 1757-08-14 (Mutter in der Taufe ohne Geburtsnamen, 3 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-062-24;OER_KB003_2-006-03;40;Brautpaar Hermannus Hilbring ⚭ Isabella schweins 1747-04-08 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-063-05;OER_KB003_2-010-14;40;Brautpaar Wilhelmus Tröschen ⚭ Angela Schnieders 1758-07-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-063-06;OER_KB003_2-010-09;40;Brautpaar Joes Henricus Olphens ⚭ Anna Catharina Püttmans 1757-09-13 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-063-11;OER_KB003_2-004-06;40;Brautpaar Joes Melchior Stübbe ⚭ Elisabeth Ulenbrochs 1740-09-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-063-13;OER_KB003_2-008-07;40;Brautpaar Conradus ridder ⚭ Anna catharina arenß 1752-10-28 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-063-19;OER_KB003_2-003-12;40;Brautpaar Christoph. boecker ⚭ Gertrud. hasenkamps 1737-10-22 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-063-20;OER_KB003_2-008-06;40;Brautpaar Henricus rüslinghoff ⚭ Maria boeckers? 1752-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-064-02;OER_KB003_2-005-04;40;Brautpaar Henricus Toegeman alias Cubbert ⚭ Catharina Osterholt 1744-10-17 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-064-03;OER_KB003_2-008-11;40;Brautpaar Melchior Kalffhaus ⚭ Maria scoeffers 1753-02-10 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-064-04;OER_KB003_2-010-23;40;Brautpaar Joes Christophorus Cords ⚭ Anna Maria Wessels 1759-09-11 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-064-10;OER_KB003_2-010-21;40;Brautpaar Joes Wilhelmus Schröder ⚭ Anna Catharina Sasse 1759-02-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-064-11;OER_KB003_2-010-14;40;Brautpaar Wilhelmus Tröschen ⚭ Angela Schnieders 1758-07-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-064-12;OER_KB003_2-010-14;40;Brautpaar Wilhelmus Tröschen ⚭ Angela Schnieders 1758-07-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-064-16;OER_KB003_2-007-13;40;Brautpaar Henricus marckfeld ⚭ Anna margaretha geismans 1751-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-064-22;OER_KB003_2-010-17;40;Brautpaar Gerardus Henricus Stock ⚭ Gertrudis Lammers 1758-08-06 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-065-03;OER_KB003_2-011-02;40;Brautpaar Godefridus Schulte ⚭ Joanna Elisabetha Winnegens 1760-06-13 (Mutter hier Wingens s Küipers, Braut Winnegens)
+;Taufe->Heirat;OER_KB003_1-065-04;OER_KB003_2-010-20;40;Brautpaar Joes Henricus Welm ⚭ Angela Schröder 1759-02-20 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-065-12;OER_KB003_2-010-21;40;Brautpaar Joes Wilhelmus Schröder ⚭ Anna Catharina Sasse 1759-02-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-065-13;OER_KB003_2-010-23;40;Brautpaar Joes Christophorus Cords ⚭ Anna Maria Wessels 1759-09-11 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-066-03;OER_KB003_2-008-07;40;Brautpaar Conradus ridder ⚭ Anna catharina arenß 1752-10-28 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-066-08;OER_KB003_2-008-08;40;Brautpaar Henricus backman ⚭ Elisabeth Halffmans 1753-02-06 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-066-14;OER_KB003_2-007-13;40;Brautpaar Henricus marckfeld ⚭ Anna margaretha geismans 1751-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-066-16;OER_KB003_2-011-02;40;Brautpaar Godefridus Schulte ⚭ Joanna Elisabetha Winnegens 1760-06-13 (Mutter hier Wingens s Kuiper, Braut Winnegens)
+;Taufe->Heirat;OER_KB003_1-066-17;OER_KB003_2-010-09;40;Brautpaar Joes Henricus Olphens ⚭ Anna Catharina Püttmans 1757-09-13 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-066-24;OER_KB003_2-006-03;40;Brautpaar Hermannus Hilbring ⚭ Isabella schweins 1747-04-08 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-067-05;OER_KB003_2-004-06;40;Brautpaar Joes Melchior Stübbe ⚭ Elisabeth Ulenbrochs 1740-09-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-067-08;OER_KB003_2-008-06;40;Brautpaar Henricus rüslinghoff ⚭ Maria boeckers? 1752-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-067-09;OER_KB003_2-010-24;40;Brautpaar Melchior Mertman ⚭ Sophia Rüters 1759-10-17 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-067-12;OER_KB003_2-009-07;40;Brautpaar Joann Henrich droste ⚭ Anna Maria ratingers 1754-11-23 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-067-20;OER_KB003_2-010-10;40;Brautpaar Antonius Strätner ⚭ Elisabetha Beckmans 1758-01-10 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-068-01;OER_KB003_2-010-21;40;Brautpaar Joes Wilhelmus Schröder ⚭ Anna Catharina Sasse 1759-02-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-068-02;OER_KB003_2-011-07;40;Brautpaar Joan: Henr: Stevener ⚭ Anna Catharina Hummeltenberg 1761-06-27 (Mutter in der Taufe ohne Geburtsnamen, 2 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-068-02;OER_KB003_2-011-14;40;Brautpaar Joan: Henricus Stevener ⚭ Anna Catharina Berents 1762-05-04 (Mutter in der Taufe ohne Geburtsnamen, 2 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-068-11;OER_KB003_2-011-25;40;Brautpaar Joes Henricus osterhoff ⚭ Mechtildis Loohoffs 1763-05-07 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-068-12;OER_KB003_2-011-26;40;Brautpaar Joes Henricus Hillbrant ⚭ Gertrudis Meermans 1763-05-19 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-068-13;OER_KB003_2-011-21;40;Brautpaar Joes Henricus Backman ⚭ Maria Catharina Müllers 1762-08-17 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-068-14;OER_KB003_2-011-21;40;Brautpaar Joes Henricus Backman ⚭ Maria Catharina Müllers 1762-08-17 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-068-16;OER_KB003_2-003-12;40;Brautpaar Christoph. boecker ⚭ Gertrud. hasenkamps 1737-10-22 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-068-17;OER_KB003_2-004-25;40;Brautpaar Joes henr. Bönte ⚭ Maria Cathar. Willmans 1742-12-01 (Mutter in der Taufe ohne Geburtsnamen, 3 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-068-17;OER_KB003_2-007-09;40;Brautpaar Henricus böente ⚭ Catharina Hovegoergens 1751-01-20 (Mutter in der Taufe ohne Geburtsnamen, 3 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-068-17;OER_KB003_2-010-08;40;Brautpaar Henricus Bönte ⚭ Catharina Dallmans 1757-08-14 (Mutter in der Taufe ohne Geburtsnamen, 3 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-068-18;OER_KB003_2-010-13;40;Brautpaar Wilhelmus Cuer ⚭ Gertrudis Förck 1758-05-06 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-069-07;OER_KB003_2-007-14;40;Brautpaar Joann Henrich Hölscher ⚭ Catharina cornelis, alias spormacher 1751-07-18 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-069-09;OER_KB003_2-011-08;40;Brautpaar Joes Wilhelm: Jodoc: Toegeman ⚭ Maria Agnes Molmans 1761-07-21 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-069-11;OER_KB003_2-007-13;40;Brautpaar Henricus marckfeld ⚭ Anna margaretha geismans 1751-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-069-13;OER_KB003_2-012-06;40;Brautpaar Jodocus Kötter ⚭ Maria Drieshoff 1764-03-03 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-069-15;OER_KB003_2-006-03;40;Brautpaar Hermannus Hilbring ⚭ Isabella schweins 1747-04-08 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-069-16;OER_KB003_2-008-11;40;Brautpaar Melchior Kalffhaus ⚭ Maria scoeffers 1753-02-10 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-070-01;OER_KB003_2-009-07;40;Brautpaar Joann Henrich droste ⚭ Anna Maria ratingers 1754-11-23 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-070-02;OER_KB003_2-012-05;40;Brautpaar Joes Bernard. Weyman ⚭ Angela Hulsman 1763-11-03 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-070-03;OER_KB003_2-011-25;40;Brautpaar Joes Henricus osterhoff ⚭ Mechtildis Loohoffs 1763-05-07 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-070-04;OER_KB003_2-005-04;40;Brautpaar Henricus Toegeman alias Cubbert ⚭ Catharina Osterholt 1744-10-17 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-070-12;OER_KB003_2-010-17;40;Brautpaar Gerardus Henricus Stock ⚭ Gertrudis Lammers 1758-08-06 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-070-15;OER_KB003_2-009-06;40;Brautpaar Henricus denninghaus ⚭ Elisabeth buthmans 1754-02-20 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-070-16;OER_KB003_2-009-06;40;Brautpaar Henricus denninghaus ⚭ Elisabeth buthmans 1754-02-20 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-071-03;OER_KB003_2-008-07;40;Brautpaar Conradus ridder ⚭ Anna catharina arenß 1752-10-28 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-071-04;OER_KB003_2-010-09;40;Brautpaar Joes Henricus Olphens ⚭ Anna Catharina Püttmans 1757-09-13 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-071-16;OER_KB003_2-004-06;40;Brautpaar Joes Melchior Stübbe ⚭ Elisabeth Ulenbrochs 1740-09-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-071-18;OER_KB003_2-011-21;40;Brautpaar Joes Henricus Backman ⚭ Maria Catharina Müllers 1762-08-17 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-072-01;OER_KB003_2-013-10;40;Brautpaar Hermannus Schaefer vulgo Hauptman ⚭ Maria Catharina Schneiders 1765-10-15 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-072-02;OER_KB003_2-008-06;40;Brautpaar Henricus rüslinghoff ⚭ Maria boeckers? 1752-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-072-04;OER_KB003_2-010-21;40;Brautpaar Joes Wilhelmus Schröder ⚭ Anna Catharina Sasse 1759-02-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-072-07;OER_KB003_2-012-14;40;Brautpaar Franciscus albrinck sive Togins Mühlner? ⚭ Gertrudis Ruping 1765-02-14 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-072-11;OER_KB003_2-007-14;40;Brautpaar Joann Henrich Hölscher ⚭ Catharina cornelis, alias spormacher 1751-07-18 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-072-12;OER_KB003_2-007-13;40;Brautpaar Henricus marckfeld ⚭ Anna margaretha geismans 1751-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-072-13;OER_KB003_2-012-05;40;Brautpaar Joes Bernard. Weyman ⚭ Angela Hulsman 1763-11-03 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-073-09;OER_KB003_2-013-13;40;Brautpaar Hermannus Mauss ⚭ Anna Maria Phlips 1766-01-28 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-073-17;OER_KB003_2-011-08;40;Brautpaar Joes Wilhelm: Jodoc: Toegeman ⚭ Maria Agnes Molmans 1761-07-21 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-074-03;OER_KB003_2-009-07;40;Brautpaar Joann Henrich droste ⚭ Anna Maria ratingers 1754-11-23 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-074-09;OER_KB003_2-007-13;40;Brautpaar Henricus marckfeld ⚭ Anna margaretha geismans 1751-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-074-10;OER_KB003_2-014-02;40;Brautpaar Christophorus Lensman cond. Schulte ⚭ Angela Hermes condicta Kuipers 1766-04-22 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-074-11;OER_KB003_2-013-10;40;Brautpaar Hermannus Schaefer vulgo Hauptman ⚭ Maria Catharina Schneiders 1765-10-15 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-074-16;OER_KB003_2-011-25;40;Brautpaar Joes Henricus osterhoff ⚭ Mechtildis Loohoffs 1763-05-07 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-074-18;OER_KB003_2-013-02;40;Brautpaar Jodocus Beckhoff ⚭ Anna Otte 1765-05-05 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-074-20;OER_KB003_2-010-21;40;Brautpaar Joes Wilhelmus Schröder ⚭ Anna Catharina Sasse 1759-02-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-075-11;OER_KB003_2-012-14;40;Brautpaar Franciscus albrinck sive Togins Mühlner? ⚭ Gertrudis Ruping 1765-02-14 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-075-15;OER_KB003_2-011-08;40;Brautpaar Joes Wilhelm: Jodoc: Toegeman ⚭ Maria Agnes Molmans 1761-07-21 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-076-06;OER_KB003_2-010-11;40;Brautpaar Joes Henricus Niermans ⚭ Gertrudis Winckelschulte 1758-04-18 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-076-07;OER_KB003_2-007-13;40;Brautpaar Henricus marckfeld ⚭ Anna margaretha geismans 1751-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-076-10;OER_KB003_2-014-02;40;Brautpaar Christophorus Lensman cond. Schulte ⚭ Angela Hermes condicta Kuipers 1766-04-22 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-076-12;OER_KB003_2-008-07;40;Brautpaar Conradus ridder ⚭ Anna catharina arenß 1752-10-28 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-076-13;OER_KB003_2-009-07;40;Brautpaar Joann Henrich droste ⚭ Anna Maria ratingers 1754-11-23 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-077-02;OER_KB003_2-013-13;40;Brautpaar Hermannus Mauss ⚭ Anna Maria Phlips 1766-01-28 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-077-04;OER_KB003_2-015-15;40;Brautpaar Henricus Cornelis ⚭ Maria Cathar: Schluiters 1769-04-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-077-07;OER_KB003_2-013-11;40;Brautpaar Theodorus Kalffhaus ⚭ Elisabeth Sinners 1765-11-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-077-08;OER_KB003_2-015-08;40;Brautpaar Adolph Spickerbaum vulgo Wessel modo Hoelscher ⚭ Gertrudis Lettrings 1768-10-30 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-077-10;OER_KB003_2-012-05;40;Brautpaar Joes Bernard. Weyman ⚭ Angela Hulsman 1763-11-03 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-079-07;OER_KB003_2-016-05;40;Brautpaar Wilhelmus Koop vulgo Backmerhoff ⚭ Elisabetha Michelts 1770-02-15 (Mutter hier Michels, Braut Michelts)
+;Taufe->Heirat;OER_KB003_1-079-10;OER_KB003_2-010-11;40;Brautpaar Joes Henricus Niermans ⚭ Gertrudis Winckelschulte 1758-04-18 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-080-03;OER_KB003_2-012-14;40;Brautpaar Franciscus albrinck sive Togins Mühlner? ⚭ Gertrudis Ruping 1765-02-14 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-080-05;OER_KB003_2-016-08;40;Brautpaar Henricus Lammert ⚭ Anna Maria gertrud Hüskes? 1770-08-12 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-080-06;OER_KB003_2-011-25;40;Brautpaar Joes Henricus osterhoff ⚭ Mechtildis Loohoffs 1763-05-07 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-080-08;OER_KB003_2-010-21;40;Brautpaar Joes Wilhelmus Schröder ⚭ Anna Catharina Sasse 1759-02-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-080-09;OER_KB003_2-010-21;40;Brautpaar Joes Wilhelmus Schröder ⚭ Anna Catharina Sasse 1759-02-25 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-080-10;OER_KB003_2-015-08;40;Brautpaar Adolph Spickerbaum vulgo Wessel modo Hoelscher ⚭ Gertrudis Lettrings 1768-10-30 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-080-12;OER_KB003_2-011-08;40;Brautpaar Joes Wilhelm: Jodoc: Toegeman ⚭ Maria Agnes Molmans 1761-07-21 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-081-02;OER_KB003_2-016-11;40;Brautpaar Joes Wernerus Halffman ⚭ Elisabetha Mertens 1770-10-09 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-081-03;OER_KB003_2-014-17;40;Brautpaar Christopher Otte ⚭ Angela Schaefers 1768-02-04 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-081-05;OER_KB003_2-012-05;40;Brautpaar Joes Bernard. Weyman ⚭ Angela Hulsman 1763-11-03 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-081-07;OER_KB003_2-017-02;40;Brautpaar Theodorus Kalffhaus ⚭ Catharina albers 1771-01-08 (Mutter hier Albers Vidua Schneiders, Braut albers)
+;Taufe->Heirat;OER_KB003_1-081-08;OER_KB003_2-017-01;60;Brautpaar Henricus Schroeder ⚭ Anna Maria Ridtbroichs 1770-11-20 (Vornamen weichen ab, hier Henricus / An: Maria)
+;Taufe->Heirat;OER_KB003_1-081-12;OER_KB003_2-013-02;40;Brautpaar Jodocus Beckhoff ⚭ Anna Otte 1765-05-05 (Mutter hier Otten, Braut Otte)
+;Taufe->Heirat;OER_KB003_1-082-02;OER_KB003_2-010-23;60;Brautpaar Joes Christophorus Cords ⚭ Anna Maria Wessels 1759-09-11 (Vornamen weichen ab, hier Christophorus / An: Maria)
+;Taufe->Heirat;OER_KB003_1-082-04;OER_KB003_2-017-07;60;Brautpaar Christophorus Boecker ⚭ An: Maria Elisab. Winbers 1771-05-23 (Vornamen weichen ab, hier Christophorus / Anna Maria)
+;Taufe->Heirat;OER_KB003_1-082-07;OER_KB003_2-016-04;40;Brautpaar Joannes Luidtbroich ⚭ Maria Catharina Luthe 1770-01-23 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-082-08;OER_KB003_2-007-13;40;Brautpaar Henricus marckfeld ⚭ Anna margaretha geismans 1751-05-02 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-082-13;OER_KB003_2-015-03;40;Brautpaar Herman Cruse vulgo Plessen? ⚭ Elisabetha Hulsman 1768-06-18 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-084-07;OER_KB003_2-011-26;40;Brautpaar Joes Henricus Hillbrant ⚭ Gertrudis Meermans 1763-05-19 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-085-13;OER_KB003_2-009-07;40;Brautpaar Joann Henrich droste ⚭ Anna Maria ratingers 1754-11-23 (Mutter hier Raddings, Braut ratingers)
+;Taufe->Heirat;OER_KB003_1-085-15;OER_KB003_2-012-03;60;Brautpaar Melchior Bertelt ⚭ Anna Maria Vortmans 1763-08-11 (Vornamen weichen ab, hier Melchior / An: Mar:)
+;Taufe->Heirat;OER_KB003_1-086-06;OER_KB003_2-017-11;60;Brautpaar Everhardus Bierman ⚭ Anna Maria Mauss 1771-11-26 (Vornamen weichen ab, hier Everhardus / An: Mar:)
+;Taufe->Heirat;OER_KB003_1-086-07;OER_KB003_2-017-07;60;Brautpaar Christophorus Boecker ⚭ An: Maria Elisab. Winbers 1771-05-23 (Vornamen weichen ab, hier Christophorus / Anna Maria)
+;Taufe->Heirat;OER_KB003_1-086-14;OER_KB003_2-018-08;40;Brautpaar Franciscus Droste ⚭ Anna Maria Phlips 1772-10-13 (Mutter hier Phlips Vidua Mauss, Braut Phlips)
+;Taufe->Heirat;OER_KB003_1-088-04;OER_KB003_2-019-14;40;Brautpaar Joes Wenceslaus Turck ⚭ Margaretha Geisman 1774-02-15 (Mutter hier Geismans Vidua Marckfelds, Braut Geisman)
+;Taufe->Heirat;OER_KB003_1-088-10;OER_KB003_2-017-12;60;Brautpaar Georgius Bosskemper ⚭ Anna Maria Lulffs 1771-11-26 (Vornamen weichen ab, hier Georgius / An: Mar:)
+;Taufe->Heirat;OER_KB003_1-088-13;OER_KB003_2-010-23;60;Brautpaar Joes Christophorus Cords ⚭ Anna Maria Wessels 1759-09-11 (Vornamen weichen ab, hier Christophorus / Anna Catharina)
+;Taufe->Heirat;OER_KB003_1-089-07;OER_KB003_2-017-07;60;Brautpaar Christophorus Boecker ⚭ An: Maria Elisab. Winbers 1771-05-23 (Vornamen weichen ab, hier Christophorus / Anna Maria)
+;Taufe->Heirat;OER_KB003_1-090-05;OER_KB003_2-014-07;90;Brautpaar Henricus Muller ⚭ Elisab: Fleuttmans? 1768-04-26 (2 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-090-05;OER_KB003_2-020-06;90;Brautpaar Henricus Burstede ⚭ Elisabetha Fleutmans 1774-06-26 (2 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-090-07;OER_KB003_2-018-03;40;Brautpaar Joes Henricus Forck ⚭ Maria Catharina Sandthoffs 1772-05-19 (Mutter hier Sandhoffs, Braut Sandthoffs)
+;Taufe->Heirat;OER_KB003_1-091-04;OER_KB003_2-020-09;40;Brautpaar Henricus Prior ⚭ Elisabetha Schaepers 1774-08-09 (Mutter hier Schaepers ex Esel, Braut Schaepers)
+;Taufe->Heirat;OER_KB003_1-091-08;OER_KB003_2-021-07;60;Brautpaar Joes Fridericus Broichman ⚭ An: Maria Beckers 1776-05-07 (Vornamen weichen ab, hier Fridericus / Anna Maria)
+;Taufe->Heirat;OER_KB003_1-092-04;OER_KB003_2-012-03;60;Brautpaar Melchior Bertelt ⚭ Anna Maria Vortmans 1763-08-11 (Vornamen weichen ab, hier Melchior / An: Maria)
+;Taufe->Heirat;OER_KB003_1-092-14;OER_KB003_2-017-07;60;Brautpaar Christophorus Boecker ⚭ An: Maria Elisab. Winbers 1771-05-23 (Vornamen weichen ab, hier Christophorus / Anna Maria)
+;Taufe->Heirat;OER_KB003_1-093-04;OER_KB003_2-021-15;40;Brautpaar Henricus Droste ⚭ Anna Maria Halffmans 1777-01-21 (Mutter hier Halffmans Vidua Öllig Mühlners, Braut Halffmans)
+;Taufe->Heirat;OER_KB003_1-093-12;OER_KB003_2-014-07;40;Brautpaar Henricus Muller ⚭ Elisab: Fleuttmans? 1768-04-26 (Mutter hier Fleutman Vidua Mullers, Braut Fleuttmans?, 2 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-093-12;OER_KB003_2-020-06;40;Brautpaar Henricus Burstede ⚭ Elisabetha Fleutmans 1774-06-26 (Mutter hier Fleutman Vidua Mullers, Braut Fleutmans, 2 mögliche Heiraten)
+;Taufe->Heirat;OER_KB003_1-097-03;OER_KB003_2-017-07;60;Brautpaar Christophorus Boecker ⚭ An: Maria Elisab. Winbers 1771-05-23 (Vornamen weichen ab, hier Christophorus / Anna Maria)
+;Taufe->Heirat;OER_KB003_1-097-15;OER_KB003_2-021-07;60;Brautpaar Joes Fridericus Broichman ⚭ An: Maria Beckers 1776-05-07 (Vornamen weichen ab, hier Fridericus / Anna Maria)
+;Taufe->Heirat;OER_KB003_1-097-17;OER_KB003_2-018-03;40;Brautpaar Joes Henricus Forck ⚭ Maria Catharina Sandthoffs 1772-05-19 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_KB003_1-098-09;OER_KB003_2-015-10;40;Brautpaar Wilhelmus Kloever ⚭ Elisabeth Niermans sive Joist 1768-11-15 (Mutter hier Joist s Niermans, Braut Niermans sive Joist)
+;Taufe->Heirat;OER_KB003_1-098-18;OER_KB003_2-022-05;40;Brautpaar Joes Henricus Ridder ⚭ Angela Wilms 1777-11-04 (Mutter hier Wilms s Hutsch, Braut Wilms)
+;Taufe->Heirat;OER_LA873_1-027-03;OER_ZR007-007-01;40;Brautpaar Wilhelm albers ⚭ anna Maria Gertrud Backus 1809-08-24 (Mutter hier Backhaus, Braut Backus)
+;Taufe->Heirat;OER_LA873_1-039-01;OER_LA873_2-042-03;75;Brautpaar Henrich Hillebrand ⚭ Angela Schmatter 1819-12-05 (vor der Heirat geboren)
+;Taufe->Heirat;OER_LA873_1-060-01;OER_LA873_2-052-02;40;Brautpaar Johann Otto ⚭ Elisabeth Droste 1820-11-21 (Mutter hier Drost, Braut Droste)
+;Taufe->Heirat;OER_LA873_1-061-04;OER_LA873_2-065-01;40;Brautpaar Wilhelm Niehuss ⚭ Elisabeth Bri…mann geborne Leichhav… 1821-05-08 (Mutter hier Leuchaver?, Braut Bri…mann geborne Leichhav…)
+;Taufe->Heirat;OER_LA873_1-072-03;OER_LA873_2-031-02;40;Brautpaar Frans Koop ⚭ Elisabeth Büker 1818-04-07 (Mutter hier Böcker, Braut Büker)
+;Taufe->Heirat;OER_LA873_1-149-03;OER_LA873_2-114-01;55;Brautpaar Johann Christopher Ludwig Schütze ⚭ Maria Catharina Leichauer 1825-01-16 (Vornamen weichen ab, hier Christopher / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-170-02;OER_LA873_2-139-05;40;Brautpaar Henrich Vortmann ⚭ Angela Elisabeth Grimm 1828-07-20 (Mutter hier Gremm, Braut Grimm)
+;Taufe->Heirat;OER_LA873_1-217-05;OER_LA873_2-211-09;40;Brautpaar Johann Olfens gnt Hummeltenberg ⚭ Anna Maria Catharina Tappe 1836-11-26 (Mutter hier Lappe, Braut Tappe)
+;Taufe->Heirat;OER_LA873_1-219-02;OER_LA873_2-211-08;40;Brautpaar Theodor Joseph Cruse gnt Plessen ⚭ Anna Maria Elisabeth Mertmann 1836-11-22 (Mutter hier Merten, Braut Mertmann)
+;Taufe->Heirat;OER_LA873_1-228-05;OER_LA873_2-221-07;60;Brautpaar Johann Th. Herm. Stöve ⚭ Anna Maria Bernardina Sieger gnt Erdelbusch, Wittwe Rensmann 1837-10-14
+;Taufe->Heirat;OER_LA873_1-229-01;OER_LA873_2-211-09;40;Brautpaar Johann Olfens gnt Hummeltenberg ⚭ Anna Maria Catharina Tappe 1836-11-26 (Mutter hier Lappe, Braut Tappe)
+;Taufe->Heirat;OER_LA873_1-237-07;OER_LA873_2-232-01;40;Brautpaar Adolph Franz Burrichter ⚭ Maria Catharina Vortmann 1838-11-20 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_LA873_1-238-10;OER_LA873_2-242-03;45;Brautpaar Johann Henrich Rüping ⚭ Maria Elisabeth Fork 1839-10-15 (Vornamen weichen ab, hier Henrich / Anna Maria, vor der Heirat geboren)
+;Taufe->Heirat;OER_LA873_1-250-01;OER_LA873_2-211-08;40;Brautpaar Theodor Joseph Cruse gnt Plessen ⚭ Anna Maria Elisabeth Mertmann 1836-11-22 (Mutter hier Merten, Braut Mertmann)
+;Taufe->Heirat;OER_LA873_1-250-07;OER_LA873_2-254-07;75;Brautpaar Johann Wilhelm Reiners ⚭ Anna Maria Hagen 1840-11-02 (vor der Heirat geboren)
+;Taufe->Heirat;OER_LA873_1-251-10;OER_LA873_2-221-07;60;Brautpaar Johann Th. Herm. Stöve ⚭ Anna Maria Bernardina Sieger gnt Erdelbusch, Wittwe Rensmann 1837-10-14
+;Taufe->Heirat;OER_LA873_1-252-05;OER_LA873_2-211-09;40;Brautpaar Johann Olfens gnt Hummeltenberg ⚭ Anna Maria Catharina Tappe 1836-11-26 (Mutter hier Lappe, Braut Tappe)
+;Taufe->Heirat;OER_LA873_1-262-05;OER_LA873_2-211-08;40;Brautpaar Theodor Joseph Cruse gnt Plessen ⚭ Anna Maria Elisabeth Mertmann 1836-11-22 (Mutter hier Merten, Braut Mertmann)
+;Taufe->Heirat;OER_LA873_1-274-05;OER_LA873_2-242-03;60;Brautpaar Johann Henrich Rüping ⚭ Maria Elisabeth Fork 1839-10-15 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-284-02;OER_LA873_2-254-09;40;Brautpaar Christopher Stübbe ⚭ Anna Catharina Schwacke 1840-11-24 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_LA873_1-284-08;OER_LA873_2-221-07;60;Brautpaar Johann Th. Herm. Stöve ⚭ Anna Maria Bernardina Sieger gnt Erdelbusch, Wittwe Rensmann 1837-10-14
+;Taufe->Heirat;OER_LA873_1-286-01;OER_LA873_2-211-09;40;Brautpaar Johann Olfens gnt Hummeltenberg ⚭ Anna Maria Catharina Tappe 1836-11-26 (Mutter hier Lappe, Braut Tappe)
+;Taufe->Heirat;OER_LA873_1-286-05;OER_LA873_2-242-03;60;Brautpaar Johann Henrich Rüping ⚭ Maria Elisabeth Fork 1839-10-15 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-295-03;OER_LA873_2-211-08;40;Brautpaar Theodor Joseph Cruse gnt Plessen ⚭ Anna Maria Elisabeth Mertmann 1836-11-22 (Mutter hier Merten, Braut Mertmann)
+;Taufe->Heirat;OER_LA873_1-306-02;OER_LA873_2-298-06;40;Brautpaar Leonard Droste ⚭ Maria Sibilla Tappe 1844-10-22 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_LA873_1-315-10;OER_LA873_2-211-09;40;Brautpaar Johann Olfens gnt Hummeltenberg ⚭ Anna Maria Catharina Tappe 1836-11-26 (Mutter hier Lappe, Braut Tappe)
+;Taufe->Heirat;OER_LA873_1-315-15;OER_LA873_2-242-04;40;Brautpaar Georg Goertz gnt Feiertag ⚭ Elisabeth Tappe 1839-10-29 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_LA873_1-324-07;OER_LA873_2-221-07;60;Brautpaar Johann Th. Herm. Stöve ⚭ Anna Maria Bernardina Sieger gnt Erdelbusch, Wittwe Rensmann 1837-10-14
+;Taufe->Heirat;OER_LA873_1-325-02;OER_LA873_2-242-03;60;Brautpaar Johann Henrich Rüping ⚭ Maria Elisabeth Fork 1839-10-15 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-325-07;OER_LA873_2-211-08;40;Brautpaar Theodor Joseph Cruse gnt Plessen ⚭ Anna Maria Elisabeth Mertmann 1836-11-22 (Mutter hier Merten, Braut Mertmann)
+;Taufe->Heirat;OER_LA873_1-336-01;OER_LA873_2-211-09;40;Brautpaar Johann Olfens gnt Hummeltenberg ⚭ Anna Maria Catharina Tappe 1836-11-26 (Mutter hier Lappe, Braut Tappe)
+;Taufe->Heirat;OER_LA873_1-355-03;OER_LA873_2-211-09;40;Brautpaar Johann Olfens gnt Hummeltenberg ⚭ Anna Maria Catharina Tappe 1836-11-26 (Mutter hier Lappe, Braut Tappe)
+;Taufe->Heirat;OER_LA873_1-355-05;OER_LA873_2-348-03;40;Brautpaar Hermann Röttger ⚭ Maria Carolina Schniedersmann 1849-08-21 (Mutter hier Schnieders, Braut Schniedersmann)
+;Taufe->Heirat;OER_LA873_1-356-11;OER_LA873_2-241-05;60;Brautpaar Johann Föcker ⚭ Maria Catharina Otto gnt Schmatter 1839-06-20 (Vornamen weichen ab, hier Johann / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-362-02;OER_LA873_2-366-01;70;Brautpaar Theodor Kottmann ⚭ Christine Charlotte Wilhelmine Hartung 1851-03-04 (vor der Heirat geboren)
+;Taufe->Heirat;OER_LA873_1-363-05;OER_LA873_2-366-05;70;Brautpaar Johann Ludwig Silvers ⚭ Francisca Elisabeth Heuwer 1851-07-22 (vor der Heirat geboren)
+;Taufe->Heirat;OER_LA873_1-363-09;OER_LA873_2-242-03;60;Brautpaar Johann Henrich Rüping ⚭ Maria Elisabeth Fork 1839-10-15 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-372-11;OER_LA873_2-366-04;85;Brautpaar Joh. Henrich Wilh. Stimberg ⚭ Anna Maria Göddeken, Wittwe des Höfners Henr. Uhlenbrock 1851-07-15 (2 mögliche Heiraten)
+;Taufe->Heirat;OER_LA873_1-372-11;OER_LA873_2-278-05;75;Brautpaar Henrich Uhlenbrock ⚭ Anna Maria Francisca Göddeken 1842-10-09 (2 mögliche Heiraten)
+;Taufe->Heirat;OER_LA873_1-374-08;OER_LA873_2-211-09;40;Brautpaar Johann Olfens gnt Hummeltenberg ⚭ Anna Maria Catharina Tappe 1836-11-26 (Mutter hier Lappe, Braut Tappe)
+;Taufe->Heirat;OER_LA873_1-393-05;OER_LA873_2-348-03;40;Brautpaar Hermann Röttger ⚭ Maria Carolina Schniedersmann 1849-08-21 (Mutter hier Schneiders, Braut Schniedersmann)
+;Taufe->Heirat;OER_LA873_1-395-01;OER_LA873_2-388-04;60;Brautpaar Johann Henrich Ader ⚭ Maria Catharina Lemkühler gnt Lantermann 1853-10-11 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-402-09;OER_LA873_2-366-04;85;Brautpaar Joh. Henrich Wilh. Stimberg ⚭ Anna Maria Göddeken, Wittwe des Höfners Henr. Uhlenbrock 1851-07-15 (2 mögliche Heiraten)
+;Taufe->Heirat;OER_LA873_1-402-09;OER_LA873_2-278-05;75;Brautpaar Henrich Uhlenbrock ⚭ Anna Maria Francisca Göddeken 1842-10-09 (2 mögliche Heiraten)
+;Taufe->Heirat;OER_LA873_1-403-05;OER_LA873_2-388-03;55;Brautpaar Caspar Melchior Runte ⚭ A. Maria Vennemann 1853-08-25 (Vornamen weichen ab, hier Melchior / Maria Catharina)
+;Taufe->Heirat;OER_LA873_1-404-01;OER_LA873_2-397-07;55;Brautpaar Joh. Bern. Henrich Schwarzenbrock ⚭ Maria Cath: Cornelius 1854-10-17 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-411-04;OER_LA873_2-348-03;40;Brautpaar Hermann Röttger ⚭ Maria Carolina Schniedersmann 1849-08-21 (Mutter hier Schneiders, Braut Schniedersmann)
+;Taufe->Heirat;OER_LA873_1-412-08;OER_LA873_2-406-03;60;Brautpaar Johann Joseph Reiners ⚭ Anna Maria Elisabeth Hütter 1855-10-09
+;Taufe->Heirat;OER_LA873_1-412-09;OER_LA873_2-388-04;60;Brautpaar Johann Henrich Ader ⚭ Maria Catharina Lemkühler gnt Lantermann 1853-10-11 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-412-15;OER_LA873_2-211-09;40;Brautpaar Johann Olfens gnt Hummeltenberg ⚭ Anna Maria Catharina Tappe 1836-11-26 (Mutter hier Lappe, Braut Tappe)
+;Taufe->Heirat;OER_LA873_1-419-01;OER_LA873_2-388-03;55;Brautpaar Caspar Melchior Runte ⚭ A. Maria Vennemann 1853-08-25 (Vornamen weichen ab, hier Melchior / Maria Catharina)
+;Taufe->Heirat;OER_LA873_1-419-03;OER_LA873_2-242-03;60;Brautpaar Johann Henrich Rüping ⚭ Maria Elisabeth Fork 1839-10-15 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-419-09;OER_LA873_2-366-04;85;Brautpaar Joh. Henrich Wilh. Stimberg ⚭ Anna Maria Göddeken, Wittwe des Höfners Henr. Uhlenbrock 1851-07-15 (2 mögliche Heiraten)
+;Taufe->Heirat;OER_LA873_1-419-09;OER_LA873_2-278-05;75;Brautpaar Henrich Uhlenbrock ⚭ Anna Maria Francisca Göddeken 1842-10-09 (2 mögliche Heiraten)
+;Taufe->Heirat;OER_LA873_1-421-05;OER_LA873_2-348-03;40;Brautpaar Hermann Röttger ⚭ Maria Carolina Schniedersmann 1849-08-21 (Mutter hier Schneiders, Braut Schniedersmann)
+;Taufe->Heirat;OER_LA873_1-430-13;OER_LA873_2-388-04;60;Brautpaar Johann Henrich Ader ⚭ Maria Catharina Lemkühler gnt Lantermann 1853-10-11 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-431-05;OER_LA873_2-406-03;60;Brautpaar Johann Joseph Reiners ⚭ Anna Maria Elisabeth Hütter 1855-10-09
+;Taufe->Heirat;OER_LA873_1-431-09;OER_LA873_2-388-03;55;Brautpaar Caspar Melchior Runte ⚭ A. Maria Vennemann 1853-08-25 (Vornamen weichen ab, hier Melchior / Maria Catharina)
+;Taufe->Heirat;OER_LA873_1-441-06;OER_LA873_2-366-04;85;Brautpaar Joh. Henrich Wilh. Stimberg ⚭ Anna Maria Göddeken, Wittwe des Höfners Henr. Uhlenbrock 1851-07-15 (2 mögliche Heiraten)
+;Taufe->Heirat;OER_LA873_1-441-06;OER_LA873_2-278-05;75;Brautpaar Henrich Uhlenbrock ⚭ Anna Maria Francisca Göddeken 1842-10-09 (2 mögliche Heiraten)
+;Taufe->Heirat;OER_LA873_1-441-09;OER_LA873_2-388-04;60;Brautpaar Johann Henrich Ader ⚭ Maria Catharina Lemkühler gnt Lantermann 1853-10-11 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-461-18;OER_LA873_2-406-04;40;Brautpaar Henrich Röttger ⚭ A. M. Bernardina Hülsmann 1855-10-23 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;OER_LA873_1-462-06;OER_LA873_2-388-03;55;Brautpaar Caspar Melchior Runte ⚭ A. Maria Vennemann 1853-08-25 (Vornamen weichen ab, hier Melchior / M. Catharina)
+;Taufe->Heirat;OER_LA873_1-470-13;OER_LA873_2-388-04;60;Brautpaar Johann Henrich Ader ⚭ Maria Catharina Lemkühler gnt Lantermann 1853-10-11 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-482-11;OER_LA873_2-388-04;60;Brautpaar Johann Henrich Ader ⚭ Maria Catharina Lemkühler gnt Lantermann 1853-10-11 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-482-13;OER_LA873_2-443-08;60;Brautpaar Johann Anton Hölscher ⚭ M. Catharina Dröghoff 1859-10-11 (Vornamen weichen ab, hier Anton / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-492-07;OER_LA873_2-454-12;55;Brautpaar Henrich Wilhelm Heuwer ⚭ Maria Catharina Drees 1860-11-27 (Vornamen weichen ab, hier Wilhelm / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-500-11;OER_LA873_2-504-03;75;Brautpaar Theodor Wilhelm Stöve ⚭ Maria Elisabeth Stallmann 1865-05-02 (vor der Heirat geboren)
+;Taufe->Heirat;OER_LA873_1-502-09;OER_LA873_2-388-04;60;Brautpaar Johann Henrich Ader ⚭ Maria Catharina Lemkühler gnt Lantermann 1853-10-11 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-510-06;OER_LA873_2-443-08;60;Brautpaar Johann Anton Hölscher ⚭ M. Catharina Dröghoff 1859-10-11 (Vornamen weichen ab, hier Anton / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-540-05;OER_LA873_2-388-04;60;Brautpaar Johann Henrich Ader ⚭ Maria Catharina Lemkühler gnt Lantermann 1853-10-11 (Vornamen weichen ab, hier Henrich / A. Maria)
+;Taufe->Heirat;OER_LA873_1-551-03;OER_LA873_2-423-06;40;Brautpaar Johann Christopher Baumeister ⚭ A. M. Sophia Nienhaus 1857-11-03 (Mutter hier Neuhaus, Braut Nienhaus)
+;Taufe->Heirat;OER_LA873_1-559-08;OER_LA873_2-388-04;60;Brautpaar Johann Henrich Ader ⚭ Maria Catharina Lemkühler gnt Lantermann 1853-10-11 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;OER_LA873_1-559-11;OER_LA873_2-543-03;40;Brautpaar Hermann Pennekamp ⚭ Elisabeth Liemann 1869-04-17 (Mutter hier Sinmann?, Braut Liemann)
+;Taufe->Heirat;OER_LA873_1-559-12;OER_LA873_2-543-03;40;Brautpaar Hermann Pennekamp ⚭ Elisabeth Liemann 1869-04-17 (Mutter hier Sinmann?, Braut Liemann)

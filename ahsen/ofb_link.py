@@ -26,6 +26,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 AHS = Path(__file__).resolve().parent
+ORT = "Ahsen"   # Namensgruppen dieses Orts, oer/ofb_link.py setzt hier Oer
 WURZEL = AHS.parent
 sys.path.insert(0, str(WURZEL / "horneburg"))
 sys.path.insert(0, str(WURZEL / "website"))
@@ -152,13 +153,13 @@ def nn_schluessel(namen_obj, nn, ist_braut=False):
     teile = [x.strip(" ,;") for x in GEN_SPLIT.split(t) if x.strip(" ,;")]
     ergebnis = set()
     for teil in teile:
-        k = namen_obj.schluessel("Ahsen", teil)
+        k = namen_obj.schluessel(ORT, teil)
         if k and k != "=":
             ergebnis.add(k)
         # Auch bei zusammengesetzten Hofnamen wie 'Schulte Eversum' / 'Schulte zu Ahsen'
         # den ganzen Ausdruck beibehalten (bereits in k), nicht einzelne Allerweltsworte wie 'Schulte'
     if len(teile) > 1:
-        k_ganz = namen_obj.schluessel("Ahsen", t)
+        k_ganz = namen_obj.schluessel(ORT, t)
         if k_ganz:
             ergebnis.add(k_ganz)
     return ergebnis
@@ -258,9 +259,9 @@ def eltern_in_text_pruefen(namen_obj, elterntext, v_vn, v_nn, m_vn, m_nn):
         m_woerter = re.findall(r"[A-Za-zÄÖÜäöüß]+", ORT_SUFFIX.sub("", m_txt))
         m_txt_keys = set()
         for i in range(len(m_woerter)):
-            m_txt_keys.add(namen_obj.schluessel("Ahsen", m_woerter[i]))
+            m_txt_keys.add(namen_obj.schluessel(ORT, m_woerter[i]))
             if i + 1 < len(m_woerter):
-                m_txt_keys.add(namen_obj.schluessel("Ahsen", m_woerter[i] + " " + m_woerter[i + 1]))
+                m_txt_keys.add(namen_obj.schluessel(ORT, m_woerter[i] + " " + m_woerter[i + 1]))
         m_nn_match = bool(m_nn_keys and (m_nn_keys & m_txt_keys))
         m_vn_match = bool(rufnamen(m_vn) and (rufnamen(m_vn) & rufnamen(m_txt)))
         if m_nn_match:
