@@ -570,6 +570,8 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Unmögliche Altersangabe (18 Monate) unverändert übernehmen, Feld in Unsicher.
 - Alter und Einwilligung in vertauschten Spalten: richtig zuordnen und vermerken.
 - Wohnort oder Stand nicht genannt: nur das Alter eintragen, nichts ergänzen.
+- Nur „die Mutter X“ genannt: so ins Elternfeld. „wohl unehelich, nur die Mutter genannt“ in die Bemerkung, „unehelich“ ohne „wohl“ nur, wenn es im Buch steht.
+- 1843 ist eine Abschrift vom 1. März 1853. 1846 steht Nr. 6 im Buch vor Nr. 5.
 
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
