@@ -603,6 +603,15 @@ Für viele Jahre 1809–1811 gibt es zwei oder mehr Zivilstandsregister. Nach de
 - Zweite Lesung am Bild auch für Umschläge und Schreiben.
 - Familie Christopher Rensing gnt Timpert, Rademacher in Sinsen (Frauen Anna Maria Timpert und Francisca Vortmann, Kinder und Enkel): Jörg hat „Rensing“ festgelegt (12/2026). Bei dieser Familie „Rensing“ eintragen, eine andere Lesung in die Bemerkung. Für andere Personen gilt weiter das Bild.
 
+#### Festlegungen 1860–1865 (LA873_3, Bilder 455–508)
+- Offensichtlich falscher Begräbnismonat: gemeintes Datum in `Datum_Begraebnis`, Feld in Unsicher, Wortlaut in `Datum_Quelle` und Bemerkung.
+- Begräbnis im Folgejahr: im ISO-Feld das Jahr des Begräbnisses.
+- Vater ausdrücklich Witwer: „(Wittwer)“ hinter dem Beruf im Feld Eltern.
+- „jetzige Ehefrau des …“ bei der Mutter: Wortlaut in Eltern, NN von der Mutter.
+- Schreibfehler des Buchs stehen lassen und vermerken. Stehen Nummern vertauscht, Nummern des Buchs behalten und mit `--luecke` belegen.
+- Beglaubigung ohne Tag: `Datum_ISO` nur Jahr und Monat.
+- Weicht der Vorname bei Taufe und Tod ab, beide Lesungen stehen lassen, „wohl das Kind aus …“ in die Bemerkung (496-01 Maria Angela, Taufe 482-09 Maria Augusta, beide am Bild bestätigt).
+
 ## Zweitschriften der Zivilstandsregister (ZR002, ZR004, ZR006, ZR008, ZR012, ZR017, ZR019)
 - Voll erfassen nach denselben Festlegungen wie die erste Ausfertigung (ZR001, ZR003, ZR005, ZR007, ZR013, ZR016, ZR018).
 - Unabhängig lesen: Rohdateien und CSV-Zeilen der ersten Ausfertigung beim Lesen nicht öffnen. Der Abgleich folgt in einem eigenen Schritt.
