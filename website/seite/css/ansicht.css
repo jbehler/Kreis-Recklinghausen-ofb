@@ -201,6 +201,10 @@
   max-height: calc(100% - 85px); overflow: auto; overscroll-behavior: contain;
   box-shadow: 0 5px 25px #12382f38; z-index: 4;
 }
+.kreiswahl:not([hidden]) { display:flex; flex-wrap:wrap; align-items:center; gap:10px 24px; padding:0 0 16px; }
+.kreiswahl label { display:grid; gap:5px; font-size:14px; font-weight:600; min-width:0; max-width:100%; }
+.kreiswahl select { width:min(100%, 30rem); min-width:0; font-weight:400; }
+.kreiswahl span { flex:1 1 270px; font-size:14px; line-height:1.5; }
 body[data-bereich=netz] #netz .diagrammkopf, body[data-bereich=netz] #zeitraum { display: none; }
 body[data-bereich=netz] #netz .netz-zahlen { margin: 0; }
 body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { height: clamp(420px, 64dvh, 830px); }

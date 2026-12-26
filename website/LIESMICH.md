@@ -64,6 +64,14 @@ Links verstehen auch die Taufe (`AHS_KB009-031-03`) und die Heirat mit Rolle (`A
 Braut), die Zuordnung steht in `daten/ahsen_eintraege.json`.
 Welche Orte ein Netz haben, steht in `window.ofbNetze` in `index.html`. Beim Ortswechsel wird das Netz neu aufgebaut.
 
+**Kreisnetz** – Im Menü „Kreisnetz“ oder über `#Kreis/netz/<PID>` sind die vier Ortsnetze
+gemeinsam zugänglich. Die Auswahl „In mehreren Orten belegt“ führt zu den verbundenen Personen.
+`kreisnetz.py` erzeugt nach den Ortsnetzen `daten/familiennetz_kreis.json` und
+`daten/kreis_personen.json` für ergänzte Personenkarten. Unveränderte Karten kommen aus
+den Ortspaketen. Der Parameter `netz=kreis` hält die Personenseite und die Links zu Angehörigen
+in der Kreisansicht. Die Ortsstammbäume als PDF bleiben ortsbezogen.
+Zuordnungen und Prüfregeln stehen im [Verzeichnis Kreis](../kreis/README.md).
+
 **Personenseite** – Die Personenkarten in Familiennetz, Stammbäumen und Beziehungsdiagrammen
 verlinken auf `person.html?id=…`. Die Seite nutzt dieselben Personenpakete wie die Quellenkarte.
 Sie zeigt belegte Lebensdaten, eine Zeitleiste mit Originalverweisen, verknüpfte Familienmitglieder
