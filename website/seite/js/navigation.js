@@ -25,30 +25,13 @@
     details.append(titel, ...hinweise);
     abschnitt.append(details);
   }
-  const adresse = (seite, gebiet = ort.value) => '#' + gebiet + (seite === 'uebersicht' ? '' : '/' + seite);
-  const kreiswahl = document.querySelector('#kreiswahl');
-  for (const a of document.querySelectorAll('#bereiche [data-seite]')) {
-    const seite = a.dataset.seite;
-    const ziel = adresse(seite, 'Kreis');
-    if (seiten[seite]) {
-      const gruppe = document.createElement('optgroup');
-      gruppe.label = a.textContent;
-      for (const [id, label] of seiten[seite]) gruppe.append(new Option(label, ziel + '/' + id));
-      kreiswahl.append(gruppe);
-    } else kreiswahl.add(new Option(a.textContent, ziel));
-  }
-  kreiswahl.addEventListener('change', () => {
-    location.hash = kreiswahl.value;
-    kreiswahl.value = '';
-  });
+  const adresse = seite => '#' + ort.value + (seite === 'uebersicht' ? '' : '/' + seite);
   const brauchtNetz = seite => ['netz', 'ortsstammbaeume'].includes(seite);
   function anzeigen() {
     const [ortsteil, pfad, thema] = location.hash.slice(1).split('/');
     const bereich = pfad === 'netz' && history.state?.seite === 'uebersicht' ? 'uebersicht' : pfad;
     ort.value = window.ofbOrte.includes(ortsteil) ? ortsteil : 'Horneburg';
     const kreis = ort.value === 'Kreis';
-    kreiswahl.classList.toggle('aktiv', kreis);
-    ort.classList.toggle('aktiv', !kreis);
     window.ofbZeige();
     const mitNetz = window.ofbNetze.includes(ort.value);
     const seite = [...links].some(a => a.dataset.seite === bereich) && (!brauchtNetz(bereich) || mitNetz)
@@ -62,7 +45,7 @@
       else a.removeAttribute('aria-current');
     }
     const titel = document.querySelector('#bereiche [aria-current]').textContent;
-    const gebiet = kreis ? 'Kreis Recklinghausen' : ort.value;
+    const gebiet = ort.selectedOptions[0].textContent;
     document.querySelector('h1').textContent = seite === 'uebersicht' ? gebiet : titel + ' · ' + gebiet;
     document.title = titel + ' · ' + (kreis ? '' : 'Ortsfamilienbuch ') + gebiet;
     const auswahl = (seiten[seite] || []).filter(([id]) => {

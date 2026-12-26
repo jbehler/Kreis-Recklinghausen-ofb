@@ -86,15 +86,10 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
         </svg>
         <div>Ortsfamilienbücher<small>Kreis Recklinghausen</small></div>
       </div>
-      <div class="gebietswahl">
-        <select class="dash-select" id="ofb" aria-label="Ortsfamilienbuch wählen">
-          <option>Horneburg</option><option>Datteln</option><option>Waltrop</option><option>Ahsen</option><option>Oer</option>
-          <option value="Kreis" disabled hidden>Ort wählen</option>
-        </select>
-        <select class="dash-select" id="kreiswahl" aria-label="Kreis Recklinghausen – Bereich wählen">
-          <option value="" disabled selected hidden>Kreis Recklinghausen</option>
-        </select>
-      </div>
+      <select class="dash-select" id="ofb" aria-label="Ort oder Kreis wählen">
+        <option>Horneburg</option><option>Datteln</option><option>Waltrop</option><option>Ahsen</option><option>Oer</option>
+        <option value="Kreis">Kreis Recklinghausen</option>
+      </select>
     </div>
     <nav id="bereiche" aria-label="Hauptnavigation">
       <a data-seite="uebersicht">Übersicht</a>
@@ -111,7 +106,7 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
   </div>
   <nav id="themen" aria-label="Themen" hidden></nav>
 <script>
-window.ofbOrte = ['Horneburg', 'Datteln', 'Waltrop', 'Ahsen', 'Oer', 'Kreis'];
+window.ofbOrte = Array.from(document.querySelector('#ofb').options, option => option.value);
 window.ofbNetze = ['Horneburg', 'Datteln', 'Ahsen', 'Oer', 'Kreis'];   // Orte mit Familiennetz und gemeinsame Ansicht
 window.ofbNetzOrt = ort => ort === 'Horneburg' && new URLSearchParams(location.search).get('netz') !== 'ort' ? 'HorneburgPlus' : ort;
 window.ofbTafel = (ort, id) => {
