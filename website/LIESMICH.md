@@ -139,6 +139,10 @@ Bei widersprüchlichen Sterbejahren entfällt der Tod als Grenze. Begräbnisse u
 Elternteil zählen nicht als eigener Lebensbeleg. Auswärtige Taufen werden über die eigene Taufe
 im GEDCOM-Export erkannt. Die Vorfahren- und Nachfahrenansicht nutzt dieselbe Personenkarte wie
 das Netz. Ein Wechsel der Ausgangsperson im Baum verändert die Auswahl im Netz nicht.
+Heiraten zwei Nachfahren der Ausgangsperson untereinander (z. B. Cousin und Cousine), steht das Paar
+mit seinen Kindern im Nachfahrenbaum nur einmal (Wunsch Jörg 12/2026). Beide Partner sind mit ihren Eltern
+verbunden, ihre Zweige rücken dafür nebeneinander. Stehen die Partner in verschiedenen Generationen oder
+haben beide weitere Ehen, bleibt es bei der doppelten Darstellung mit Hinweis im Kopf.
 Oben rechts zeigt jede Stammbaumkarte die Gesamtzahl der Quellen und darunter in Klammern
 die darin enthaltenen „Weiteren Familienbelege“ aus der Personenkarte.
 Beide Werte stehen in `quellenanzahl[PID] = [gesamt, familienbelege]`.
