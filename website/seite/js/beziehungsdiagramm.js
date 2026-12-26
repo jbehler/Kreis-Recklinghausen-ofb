@@ -129,7 +129,7 @@
   }
 
   function zeichneBaum(daten, layout, enden, mitWikiTree = false) {
-    const {karten, pfeile = [], familien = [], grade = [], aeste = []} = layout;
+    const {karten, pfeile = [], familien = [], grade = [], aeste = [], geschwister = []} = layout;
     const palette = farben();
     const {akzent, grau, schrift, panel, hell, grund} = palette;
     for (const k of karten) {
@@ -202,6 +202,12 @@
           linie([[ast.x, ast.start], [ast.x, knick], [ziel, knick], [ziel, zielY]], ast.farbe ?? akzent, ast.farbe ? 3 : 2);
         }
       }
+    }
+    // Die Geschwisterlinie zweigt unterhalb der Elternlinie ab.
+    for (const [nr, [kind, erstes]] of geschwister.entries()) {
+      const y = kind.y * reihe;
+      const ast = y - reihe / 2 + 16 + 9 * (nr % 3);
+      linie([[kind.x, y], [kind.x, ast], [erstes.x, ast]], akzent, 2);
     }
     for (const {start, rechts, eltern, wende} of familien) {
       const oben = (start.y - 1) * reihe;
@@ -326,22 +332,28 @@
     return dialog;
   };
 
+  // Abstand jeder erreichbaren Person zur Ausgangsperson. Wer über verschieden
+  // lange Linien verbunden ist (und alle dahinter), hat keine eindeutige Zeile.
+  function generationen(start, weiter) {
+    const tiefe = new Map([[start, 0]]);
+    const mehrdeutig = new Set();
+    for (const [id, t] of tiefe) {
+      for (const ziel of weiter(id)) {
+        if (!tiefe.has(ziel)) tiefe.set(ziel, t + 1);
+        else if (tiefe.get(ziel) !== t + 1) mehrdeutig.add(ziel);
+      }
+    }
+    for (const id of mehrdeutig) for (const ziel of weiter(id)) mehrdeutig.add(ziel);
+    return {tiefe, mehrdeutig};
+  }
+
   // Heiraten zwei Nachfahren derselben Generation, steht das Paar nur einmal im Baum:
   // Der Gast wird neben dem Gastgeber gezeichnet und zusätzlich mit seinen eigenen Eltern verbunden.
   // Ergebnis: Gast -> Gastgeber.
   function paareImBaum(start, beziehungen) {
     const kinderVon = id => beziehungen.kinderJeElternteil.get(id)?.keys() ?? [];
     const partnerVon = id => new Set((beziehungen.paare.get(id) ?? []).map(p => p.partner));
-    const tiefe = new Map([[start, 0]]);
-    // Wer über verschieden lange Linien abstammt, hat keine eindeutige Zeile.
-    const mehrdeutig = new Set();
-    for (const [id, t] of tiefe) {
-      for (const kind of kinderVon(id)) {
-        if (!tiefe.has(kind)) tiefe.set(kind, t + 1);
-        else if (tiefe.get(kind) !== t + 1) mehrdeutig.add(kind);
-      }
-    }
-    for (const id of mehrdeutig) for (const kind of kinderVon(id)) mehrdeutig.add(kind);
+    const {tiefe, mehrdeutig} = generationen(start, kinderVon);
     const gastgeber = new Map();
     for (const [id, t] of tiefe) {
       if (mehrdeutig.has(id) || gastgeber.has(id)) continue;
@@ -354,13 +366,11 @@
     return gastgeber;
   }
 
-  // Die Zweige von Gastgeber und Gast nebeneinander stellen, damit die zusätzliche Linie kurz bleibt.
-  function zweigeZusammenruecken(wurzel, gaeste) {
-    for (const {id, eltern} of gaeste) {
-      const gastgeber = wurzel.descendants().find(k => k.data.gruppen.some(g => g.partner === id && g.gast));
-      if (!gastgeber) continue;
-      const ahn = gastgeber.path(eltern).reduce((a, b) => a.depth < b.depth ? a : b);
-      const rechts = gastgeber.data.gruppen.find(g => g.partner === id).versatz > 0;
+  // Zwei zusätzlich verbundene Zweige nebeneinander stellen, damit die Linie kurz bleibt.
+  // rechts: Der Zweig „bis“ steht rechts vom Zweig „von“.
+  function zweigeZusammenruecken(verbindungen) {
+    for (const {von, bis, rechts} of verbindungen) {
+      const ahn = von.path(bis).reduce((a, b) => a.depth < b.depth ? a : b);
       const anRand = (kind, ende) => {
         const reihe = kind.parent.children;
         // Kinder verschiedener Ehen bleiben unter ihrem Elternpaar.
@@ -370,7 +380,7 @@
         const hinten = andere.filter(k => k.data.platz > kind.data.platz);
         kind.parent.children = [...vorn, ...(ende ? [...gleich, kind] : [kind, ...gleich]), ...hinten];
       };
-      let a = gastgeber, b = eltern;
+      let a = von, b = bis;
       for (; a.parent !== ahn; a = a.parent) anRand(a, rechts);
       if (b === ahn) {
         anRand(a, rechts);
@@ -387,7 +397,11 @@
   window.stammbaum = (ansicht, daten, start, beziehungen, aufwaerts, auswahl) => {
     // Ehepartner sind Orientierungskarten. Nur die direkte Linie wird weiterverfolgt.
     const gastgeber = aufwaerts ? new Map() : paareImBaum(start, beziehungen);
+    // Gemeinsame Vorfahren beider Elternteile stehen einmal, mit Linien zu jedem ihrer Kinder.
+    const ahnen = aufwaerts ? generationen(start, id => beziehungen.elternVon[id].keys()) : null;
+    const gezeichnet = new Set();
     function zweig(id, pfad, familie) {
+      if (ahnen && !ahnen.mehrdeutig.has(id)) gezeichnet.add(id);
       pfad.add(id);
       const children = [], gaeste = [];
       const direkte = aufwaerts ? beziehungen.elternVon[id] : beziehungen.kinderJeElternteil.get(id);
@@ -401,7 +415,7 @@
         versatz: partnergruppen.length === 1 ? 1 : nr === 0 ? -1 : nr
       }));
       for (const [ziel, f] of direkte ?? []) {
-        if (gastgeber.has(ziel)) gaeste.push({id: ziel, familie: f});
+        if (gastgeber.has(ziel) || gezeichnet.has(ziel)) gaeste.push({id: ziel, familie: f});
         else if (!pfad.has(ziel)) children.push(zweig(ziel, pfad, f));
       }
       const platz = kind => gruppen.find(p => p.familien.includes(kind.familie))?.versatz ?? 0;
@@ -412,7 +426,21 @@
     }
     const wurzel = d3.hierarchy(zweig(start, new Set()));
     const gaeste = wurzel.descendants().flatMap(eltern => eltern.data.gaeste.map(g => ({...g, eltern})));
-    zweigeZusammenruecken(wurzel, gaeste);
+    const verbindungen = gaeste.map(({id, eltern}) => {
+      if (aufwaerts) return {von: wurzel.find(k => k.data.id === id).parent, bis: eltern, rechts: true};
+      const von = wurzel.find(k => k.data.gruppen.some(g => g.partner === id && g.gast));
+      return {von, bis: eltern, rechts: von.data.gruppen.find(g => g.partner === id).versatz > 0};
+    });
+    zweigeZusammenruecken(verbindungen);
+    // Haben zwei Vorfahren dieselben Eltern, genügt eine gemeinsame Geschwisterlinie.
+    // Halbgeschwister werden einzeln mit dem gemeinsamen Elternteil verbunden.
+    const geschwister = new Map();
+    if (aufwaerts) {
+      for (const [bis, liste] of d3.group(verbindungen, v => v.bis)) {
+        const {von} = liste[0];
+        if (!bis.children && liste.every(v => v.von === von) && von.children.length === liste.length) geschwister.set(bis, von);
+      }
+    }
     const ausdehnung = k => breite + k.data.gruppen.length * paarAbstand;
     d3.tree().nodeSize([1, aufwaerts ? -1 : 1])
       .separation((a, b) => (ausdehnung(a) + ausdehnung(b)) / 2 + (a.parent === b.parent ? 22 : 70))(wurzel);
@@ -445,10 +473,10 @@
       (wurzel.height === 1 ? ' Generation' : ' Generationen') +
       (mehrfach ? ' · Einzelne Personen erscheinen in mehreren Zweigen.' : '')
       : 'Keine ' + titel + ' im Ortsfamilienbuch belegt.';
-    const layout = {karten, aeste: [...wurzel.links(), ...gaeste.map(({id, familie, eltern}) => {
-      const {x, y} = gastkarten.get(id);
+    const layout = {karten, aeste: [...wurzel.links(), ...gaeste.filter(g => !geschwister.has(g.eltern)).map(({id, familie, eltern}) => {
+      const {x, y} = gastkarten.get(id) ?? direkteLinie.find(k => k.id === id);
       return {source: eltern, target: {x, y, data: {familie}}};
-    })]};
+    })], geschwister: [...geschwister]};
     if (!aufwaerts) {
       paarfarben(paare);
       layout.paare = paare;

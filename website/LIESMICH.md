@@ -143,6 +143,8 @@ Heiraten zwei Nachfahren der Ausgangsperson untereinander (z. B. Cousin und Cous
 mit seinen Kindern im Nachfahrenbaum nur einmal (Wunsch Jörg 12/2026). Beide Partner sind mit ihren Eltern
 verbunden, ihre Zweige rücken dafür nebeneinander. Stehen die Partner in verschiedenen Generationen oder
 haben beide weitere Ehen, bleibt es bei der doppelten Darstellung mit Hinweis im Kopf.
+Im Vorfahrenbaum stehen gemeinsame Vorfahren beider Elternteile ebenso nur einmal, ihre Kinder hängen an
+einer Geschwisterlinie. Auch hier bleibt bei verschieden langen Abstammungslinien die doppelte Darstellung.
 Oben rechts zeigt jede Stammbaumkarte die Gesamtzahl der Quellen und darunter in Klammern
 die darin enthaltenen „Weiteren Familienbelege“ aus der Personenkarte.
 Beide Werte stehen in `quellenanzahl[PID] = [gesamt, familienbelege]`.
