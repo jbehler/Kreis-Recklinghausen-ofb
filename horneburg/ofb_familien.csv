@@ -647,7 +647,7 @@ F00647;I01568;Wilhelmus Planckerman;;;;I01567;1;
 F00648;I01572;Joes Ploß;I01573;Anna Christina Kotteners;;I01571, I01574;2;
 F00649;I01576;Joes Theodorus Schluter;;;;I01575;1;
 F00650;I01569;Joannes Huxel;I01570;Agnes Fleitman;1705-10-12 (HOR_KB001_2-015-12);;0;
-F00651;I01580;Wenceslaus Bencke;I01581;Elisabetha Hamphoff;;I01579, I01731;2;
+F00651;I01580;Wenceslaus Bencke;I01581;Elisabetha Hamphoff;;I01579, I01731, I01809, I01836, I02094;5;
 F00652;I01586;Nicolaus Ellinghaus;;;;I01585;1;
 F00653;I01588;Rodgerus auff der Becke;;;;I01587;1;
 F00654;I01593;Wilhelmus Brot;;;;I01592;1;
@@ -728,7 +728,6 @@ F00728;I01786;Joannes Wernerus Hemmerde;I01787;Angela Margaretha Hamphoff;1713-0
 F00729;I01797;Georgius Mues;I00758;Anna Margaretha Schencke;1713-11-22 (HOR_KB002_2-002-05);I01823;1;
 F00730;I01772;Joes Theodorus Schluter;I01773;Catharina Elisabetha Wulff;1713-01-14 (HOR_KB002_2-002-03);;0;
 F00731;I01806;Hermannus Borneman;I01807;Mechtildis Koß;;I01805, I01873;2;
-F00732;I01810;Wesselus Bencke;I01811;Elisabetha Hamphoff;;I01809, I01836;2;
 F00733;I01815;Jodocus Schulte;;;;I01814;1;
 F00734;I01821;Adolphus Henricus Plankerman;I01822;Sibylla Elisabetha Kehm;1715-06-23 (HOR_KB002_2-002-06);;0;
 F00735;I01829;Joannes Wilhelmus Schencke;I01830;Anna Catharina Gerligh;;I01828;1;
@@ -910,7 +909,7 @@ F00910;I02669;Johann Wilhelm Heinrich Kiepe;I02670;Maria Christina Witte;1753-06
 F00911;I02680;Theodor Wilhelm Padenberg;I02681;Anna Catharina Kersinges;1753-11 (HOR_KB002_2-016-07);;0;
 F00912;I02687;Johann Wilhelm Beisinghoff;I02688;Isabella Catharina Dincklage;1754-08-17 (HOR_KB002_2-017-01);I02701;1;
 F00913;I02690;Bernhard Heinrich Bürstede;I02691;Anna Costede alias Sprenger;1754-09 (HOR_KB002_2-017-02);;0;
-F00914;I02693;Wenceslaus Coorts alias Zweijböhmer;I02694;Wilhelmina Ida Bencke;1754-11 (HOR_KB002_2-017-03);;0;
+F00914;I02693;Wenceslaus Coorts alias Zweijböhmer;I01780;Ida Wilhelmina Bencke;1754-11 (HOR_KB002_2-017-03);;0;
 F00915;I02696;Hermann Hemeijer;I02697;Anna Ferdinandina Werne;1754-11-30 (HOR_KB002_2-017-04);;0;
 F00916;I02711;Theodorus Renniman;I02712;Anna Bomas;;I02710;1;
 F00917;I02707;Joannes Vincentius Beisinghoff;I02708;Anna Catharina Gröelken;1755-06-08 (HOR_KB002_2-017-06);I02728, I02767, I02868, I02902, I02932, I02987, I03012, I03059, I03085;9;
@@ -952,7 +951,7 @@ F00953;I02862;Gerhardus Wersman;I02863;Anna Maria Lohhoff;;I02861;1;
 F00954;I02856;Joannes Theodorus Reckman;I02857;Maria Catharina Mölkens;1760-11-01 (HOR_KB002_2-021-01);I02953, I03029;2;
 F00955;I02841;Johann Tappe;I02842;Elisabeth Ortweers gen. Giese;1760-02 (HOR_KB002_2-020-07);;0;
 F00956;I02847;Johann Heinrich Büteman;I02848;Anna Margaretha Möllers;1760-05 (HOR_KB002_2-020-08);;0;
-F00957;I02852;Christoph Saurlender;I02853;Maria Christina Bencke;1760-08 (HOR_KB002_2-020-09);;0;
+F00957;I02852;Christoph Saurlender;I02230;Maria Christina Bencke;1760-08 (HOR_KB002_2-020-09);;0;
 F00958;I02870;Joannes Henricus Herman;I02871;Anna Maria Wefering;;I02869;1;
 F00959;I02874;Joannes Theodorus Burstedde;I02875;Anna Maria Wißman;;I02873;1;
 F00960;I02885;Hermannus Huxel;I02886;Anna Catharina Midelman;;I02884;1;
@@ -1037,7 +1036,7 @@ F01039;I03249;Josephus Schönebeck;I03250;Maria Josepha Sebbel;;I03248;1;
 F01040;I03257;Joannes Wilhelmus Schlüter;I03258;Maria Elisabetha Schulte;;I03256, I03462, I03562, I03852;4;
 F01041;I03260;Franciscus Springmühle;I03261;Maria Elisabetha Sobbe;;I03259;1;
 F01042;I03269;Josephus Backhaus;I03270;Maria Elisabetha Grudtholt;;I03268, I03379;2;
-F01043;I03253;J. Franciscus Elfert;I02775;Catharina Elisabetha Bencke;1779-06-02 (HOR_KB004-007-02);I03274, I03338, I03389, I03484, I03630, I03744;6;
+F01043;I03253;J. Franciscus Elfert;I02775;Catharina Elisabetha Bencke;1779-06-02 (HOR_KB004-007-02);I03274, I03338, I03389, I03484, I03630, I03744, I03887;7;
 F01044;I02631;Joannes Casparus Josephus Mues;I03255;Anna Maria Stennemans;1779-06-29 (HOR_KB004-007-03);I03275, I03312, I03618, I03753;4;
 F01045;I03271;Joannes Bernardus Bröß;I03272;Anna Catharina Aders;1779-11-24 (HOR_KB004-007-04);I03286, I03325, I03385;3;
 F01046;I03246;Caspar Rensing;I03247;Maria Helena Funcke;1779-01-19 (HOR_KB004-007-01);;0;
@@ -1177,7 +1176,6 @@ F01179;I03854;Georg Droste alias Mues;I03855;Josepha Lübbert;1799-04-21 (HOR_KB
 F01180;I03865;Caspar Tappe;I03160;Maria Johanna Spörckel;1799-07-22 (HOR_KB004-013-07);;0;
 F01181;I03872;Joseph Fischer;I03873;N. Knepper;1799-11 (HOR_KB004-013-09);;0;
 F01182;I03874;Hermann Rolef;I03875;Maria Elisabeth Mues;1799-11 (HOR_KB004-013-11);;0;
-F01183;I03888;Franc. Elfert;I03889;Cathar. Elisabetha Bencke;;I03887;1;
 F01184;I03909;Casparus Tappe;I03910;Joanna Spörkel;;I03908;1;
 F01185;I03898;Franciscus Beckman;I03899;Elisabetha Benke;1800-05 (HOR_KB004-014-04);I03915, I03995, I04132, I04209, I04320;5;
 F01186;I03919;Casparus Schulte;I03920;Elisabetha Elfert;;I03918, I04028, I04103;3;
@@ -1213,7 +1211,7 @@ F01215;I04050;Franc. Anton. Brox;I04051;Anna Loisa Grosse;;I04049;1;
 F01216;I04056;Wilhelmus Raulf;I04057;Josepha Hamphof;;I04055;1;
 F01217;I04062;Joes Schültgen;I04063;Maria Xtina Wöster;;I04061;1;
 F01218;I04068;Wilhelmus Brauckman;I04069;Christina Elisabetha Berger;;I04067;1;
-F01219;I03188;Joannes Vincentius Benke;I04059;Elisabetha Benedick;1806-05-06 (HOR_KB004-015-08);I04075, I04167, I04224, I04425;4;
+F01219;I03188;Joannes Vincentius Benke;I04059;Elisabetha Benedick;1806-05-06 (HOR_KB004-015-08);I04075, I04167, I04224, I04302, I04425;5;
 F01220;I04070;Henricus Lötte;I03262;Maria Elisabetha Stratman;1806-09-21 (HOR_KB004-015-09);I04078;1;
 F01221;I03085;Josephus Antonius Maria Beisinghof;I04054;Elisabetha Jäger;1806-02-21 (HOR_KB004-015-07);I04101, I04157;2;
 F01222;I04088;Wilhelmus Theod. Dalhaus;I04089;Anna Cathar. Niehaus;;I04087;1;
@@ -1259,7 +1257,6 @@ F01261;I04264;Theodor Schwarzhoff;I04265;Maria Felicitas Nathaus;1814-10-23 (HOR
 F01262;I03565;Bernardus Wilhelmus Henricus Schulte;I04268;Anna Maria Catharina Spickerbohm;1814-11-22 (HOR_KB004-017-05);I04464, I04513, I04572, I04639, I04689;5;
 F01263;I04274;Fridericus Schwarzhof;I04275;Anna Maria Pago;;I04273;1;
 F01264;I04292;Vincent Schulte;;;;I04291;1;
-F01265;I04303;Vincent Benke;I04304;Elisabeth Brandt;;I04302;1;
 F01266;I03584;Joannes Victor Joseph Halstrick;I04285;Clara Middeldorf;1815-04-18 (HOR_KB004-017-06);I04318, I04412, I04482, I04521, I04601, I04686;6;
 F01267;I03579;Franciscus Adolphus Wilhelmus Bröß;I03607;Maria Mechtildis Josepha Plankermann;1815-11-30 (HOR_KB004-017-09);I04333, I04419, I04465, I04539, I04612, I04723;6;
 F01268;I04294;Hermann Eickhof;I04295;Angela Engelkamp;1815-07-25 (HOR_KB004-017-07);;0;
@@ -1696,8 +1693,7 @@ F01702;I06347;Philipp Saarmann;I06348;Maria Lipperheide;;I06346, I06450, I06482,
 F01703;I06351;Theodor Pieper;I06352;Bernardina Baumeister;;I06341, I06350;2;
 F01704;I06354;Heinrich Heisse;I06355;Bernardina Schultz;;I06353;1;
 F01705;I06339;Gustav Gabriel;I05902;Anna Lina Abenath;1893-08-29 (HOR_KB008_1-013-08), 1893-08-28 (STA_H_1893-019);I06365, I06411;2;
-F01706;I06325;Johann Heinrich Hugendieck;I06326;Helene Neimel;1893-04-14 (HOR_KB008_1-013-07);;0;
-F01707;I06363;Johann Hugendieck;I06364;Helena Steimel;;I06362, I06403;2;
+F01707;I06363;Johann Heinrich Hugendieck;I06364;Helena Steimel;1893-04-14 (HOR_KB008_1-013-07);I06362, I06403;2;
 F01708;I06373;Wilhelm Bergmann;I06374;Anna Maria Sibylla Fischer;1894-06 (HOR_KB008_1-014-03);I06378, I06379, I06677, I06832, I06963;5;
 F01709;I05735;Johann Heinrich Möller;I06366;Maria Sibylla Beckmann;1894-04-10 (HOR_KB008_1-014-01), 1894-04-09 (STA_H_1894-008);I06386, I06475, I06586, I06798, I07054;5;
 F01710;;;I06388;Anna Bomholt;;I06387;1;
@@ -1947,7 +1943,7 @@ F01954;I07337;Franz Klarzynski;I07338;Johanna Makrutzki;1908-12-22 (HOR_KB009_1-
 F01955;I05746;Carl Philip Müschenborn;I07346;Theresia Heisterkamp;1909-02-16 (HOR_KB009_1-012-01);I07836;1;
 F01956;I07347;Anton Maniak;I07348;Cornelia Kalinowska;1909-02-16 (HOR_KB009_1-012-02);;0;
 F01957;I07350;Joseph Filipiak;I07351;Franziska Wielinska;1909-03-02 (HOR_KB009_1-012-03);;0;
-F01958;I05963;Heinrich Gottfried Elfert;I07358;Auguste Michels;1909-04-27 (HOR_KB009_1-012-04), 1909-04-27 (DAT_KB031-086-10);;0;
+F01958;I05963;Heinrich Gottfried Elfert;I07358;Auguste Michels;1909-04-27 (HOR_KB009_1-012-04), 1909-04-27 (DAT_KB031-086-03);;0;
 F01959;I07361;Heinrich Goos;I07362;Maria Bernardine Schröder;1909-05-11 (HOR_KB009_1-012-05);;0;
 F01960;I07366;Heinrich Wilhelm Zigger;I06123;Gertrud Josephine Rombeck;1909-06-16 (HOR_KB009_1-012-06);;0;
 F01961;I07374;Johannes Tönnes;I06114;Elisabeth Bencke;1909-09-09 (HOR_KB009_1-012-07);;0;
@@ -2094,9 +2090,9 @@ FA0007;A00019;Werner Schweden;I05213;Angela Augusta Hasselberg;1869-02-06 (EIK_K
 FA0008;A00021;Everhard Schweden;A00020;Gertrud Lang;;A00019;1;J
 FA0009;A00022;Ernst Rothe;A00009;Bernardina Friederica Waterkotte;1871-11-04 (EIK_KB006-01-H-058-28);A00026, I06510, I07294;3;J
 FA0010;;;A00023;Barbara Rosina Rothe;;A00022;1;J
-FA0011;A00024;Joseph Wilhelm Michels;I05149;Anna Maria Elisabeth Louise Sindern;1872-07-09 (DAT_KB025-047-15);I06464;1;J
+FA0011;A00024;Joseph Wilhelm Michels;I05149;Anna Maria Elisabeth Louise Sindern;1872-07-09 (DAT_KB025-047-09);I06464;1;J
 FA0012;A00025;Bernard Wilhelm Michels;;;;A00024;1;J
-FA0013;A00028;Hermann Michels;A00029;Wilhelmine Elisabeth Schroeder;1877-09-04 (DAT_KB025-074-13);I07358;1;J
+FA0013;A00028;Hermann Michels;A00029;Wilhelmine Elisabeth Schroeder;1877-09-04 (DAT_KB025-074-10);I07358;1;J
 FA0014;A00025;Bernard Wilhelm Michels;;;;A00028;1;J
 FA0015;A00030;Johann Schroeder;;;;A00029;1;J
 FA0016;A00014;Johann Friederich Waterkotte;A00031;Friederica Kohlenberg;1884-02-23 (EIK_KB006-01-H-207-13);I07492, I07804;2;J
@@ -2115,7 +2111,7 @@ FA0028;A00043;Caspar Wilhelm Wesener;A00046;Anna Christina Sophia Küter;1843-11
 FA0029;A00047;Caspar Küter;;;;A00046;1;J
 FA0030;;;I05709;Maria Agnes Behlert;;I06216;1;J
 FA0031;A00048;Theodor Wilhelm Großhonacker;;;;I06284;1;J
-FA0032;A00049;Joseph Hermann Lucas;A00050;Antonetta Oberhag;1856-06-24 (DAT_KB020-125-15);I06080;1;J
+FA0032;A00049;Joseph Hermann Lucas;A00050;Antonetta Oberhag;1856-06-24 (DAT_KB020-125-04);I06080;1;J
 FA0033;A00052;Henrich Oberhag;A00051;Elisabeth Schürmann;;A00050;1;J
 FA0034;A00054;Henrich Schlüter;A00053;Elisabeth Hauwe;;I04948;1;J
 FA0035;A00056;Wilh Meer;A00055;Elisabeth Hofzumberge;;I05111;1;J

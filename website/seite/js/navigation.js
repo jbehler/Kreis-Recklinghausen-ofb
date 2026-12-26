@@ -31,6 +31,7 @@
     const [ortsteil, pfad, thema] = location.hash.slice(1).split('/');
     const bereich = pfad === 'netz' && history.state?.seite === 'uebersicht' ? 'uebersicht' : pfad;
     ort.value = window.ofbOrte.includes(ortsteil) ? ortsteil : 'Horneburg';
+    const kreis = ort.value === 'Kreis';
     window.ofbZeige();
     const mitNetz = window.ofbNetze.includes(ort.value);
     const seite = [...links].some(a => a.dataset.seite === bereich) && (!brauchtNetz(bereich) || mitNetz)
@@ -44,8 +45,9 @@
       else a.removeAttribute('aria-current');
     }
     const titel = document.querySelector('#bereiche [aria-current]').textContent;
-    document.querySelector('h1').textContent = seite === 'uebersicht' ? ort.value : titel + ' · ' + ort.value;
-    document.title = titel + ' · Ortsfamilienbuch ' + ort.value;
+    const gebiet = ort.selectedOptions[0].textContent;
+    document.querySelector('h1').textContent = seite === 'uebersicht' ? gebiet : titel + ' · ' + gebiet;
+    document.title = titel + ' · ' + (kreis ? '' : 'Ortsfamilienbuch ') + gebiet;
     const auswahl = (seiten[seite] || []).filter(([id]) => {
       const grafik = document.querySelector('#' + id + ' [data-draw]');
       return !grafik.hidden;
@@ -75,7 +77,10 @@
   ort.addEventListener('change', () => {
     const seite = document.body.dataset.bereich;
     const ziel = brauchtNetz(seite) && !window.ofbNetze.includes(ort.value) ? 'uebersicht' : seite;
-    history.pushState(null, '', adresse(ziel));
+    const thema = location.hash.split('/')[2];
+    window.ofbZeige();
+    const behalten = seiten[ziel]?.some(([id]) => id === thema && !document.querySelector('#' + id + ' [data-draw]').hidden);
+    history.pushState(null, '', adresse(ziel) + (behalten ? '/' + thema : ''));
     anzeigen();
     window.scrollTo(0, 0);
   });
