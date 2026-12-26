@@ -70511,14 +70511,6 @@
 1 NAME Theresia /Schütte/
 1 SEX F
 1 FAMS @F01698@
-0 @I06325@ INDI
-1 NAME Johann Heinrich /Hugendieck/
-1 SEX M
-1 FAMS @F01706@
-0 @I06326@ INDI
-1 NAME Helene /Neimel/
-1 SEX F
-1 FAMS @F01706@
 0 @I06327@ INDI
 1 NAME Maria Francisca /Dierkes/
 1 SEX F
@@ -71120,7 +71112,7 @@
 1 NOTE Standesamt: geb. zu Horneburg; Eltern: Sohn des Bergmanns Johann Hugendiek und dessen Ehefrau Helene geb. Steinmel, zu Horneburg Nr. 17; Ehe: ledig
 1 FAMC @F01707@
 0 @I06363@ INDI
-1 NAME Johann /Hugendieck/
+1 NAME Johann Heinrich /Hugendieck/
 1 SEX M
 1 FAMS @F01707@
 0 @I06364@ INDI
@@ -105336,20 +105328,17 @@
 3 NOTE https://dfg-viewer.de/show/?tx_dlf[id]=https%3A%2F%2Fwww.landesarchiv-nrw.de%2Fdigitalisate%2FAbt_Ostwestfalen-Lippe%2FP9%2FP9-13%2F~021%2FP9-13_02108%2Fmets.xml&tx_dlf[page]=40 (ID STA_H_1893-019)
 1 CHIL @I06365@
 1 CHIL @I06411@
-0 @F01706@ FAM
-1 HUSB @I06325@
-1 WIFE @I06326@
+0 @F01707@ FAM
+1 HUSB @I06363@
+1 WIFE @I06364@
 1 MARR
 2 DATE 14 APR 1893
 2 PLAC Horneburg, Recklinghausen, Westfalen, Deutschland
 2 NOTE Zeugen: Franz Schwalvenberg, Johannes Möller
-2 NOTE Jahr 1893 Nr. 3; Brautname evtl. Heimel; Pfr.-Kürzel
+2 NOTE Jahr 1893 Nr. 3; Pfr.-Kürzel; Braut und Brautvater am Bild Steimel statt Neimel?, Vorname Helena statt Helene (Jörg 12/2026), ebenso Aufgebot Datteln DAT_KB025-141-07 und Taufen HOR_KB007-058-06, HOR_KB007-060-04
 2 SOUR @S84@
 3 PAGE KB008_1, Bild 13, S. 10: 14. vierzehn April [1893]
 3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/horneburg-st-maria-magdalena/KB008_1/?pg=13 (ID HOR_KB008_1-013-07)
-0 @F01707@ FAM
-1 HUSB @I06363@
-1 WIFE @I06364@
 1 CHIL @I06362@
 1 CHIL @I06403@
 0 @F01708@ FAM
