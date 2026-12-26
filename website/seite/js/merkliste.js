@@ -6,7 +6,7 @@ window.ofbMerkliste = (() => {
   function lesen() {
     try {
       const ids = JSON.parse(localStorage.getItem(schluessel) || '[]');
-      if (Array.isArray(ids)) return new Set(ids.filter(id => typeof id === 'string' && /^(?:(?:I|A|AHS|OER)\d+|AHS_KB[\d_]+-\d+-\d+(?::[BF])?)$/.test(id)));
+      if (Array.isArray(ids)) return new Set(ids.filter(id => typeof id === 'string' && /^(?:(?:I|A|AHS|OER|DAT)\d+|AHS_KB[\d_]+-\d+-\d+(?::[BF])?)$/.test(id)));
     } catch (fehler) {
       if (!(fehler instanceof SyntaxError)) dauerhaft = false;
     }
@@ -20,10 +20,26 @@ window.ofbMerkliste = (() => {
     else feld.setAttribute('aria-checked', String(aktiv));
   }
 
+  // Im Kreisnetz genügt eine gemerkte Orts-ID. Beim Wechsel die gespeicherten
+  // Orts-IDs unangetastet lassen, damit sie im ursprünglichen Netz erhalten bleiben.
+  const gemeinsam = new Map();
+  function ortsIds(gruppen = {}) {
+    gemeinsam.clear();
+    for (const [haupt, orte] of Object.entries(gruppen)) {
+      for (const id of Object.keys(orte)) gemeinsam.set(id, haupt);
+    }
+  }
+  const ziel = pid => gemeinsam.get(pid) || pid;
+  const auswahl = () => new Set(Array.from(personen, ziel));
   function setzen(pid, aktiv, speichern = true) {
-    if (personen.has(pid) === aktiv) return false;
+    const id = ziel(pid);
+    const vorher = auswahl().has(id);
     if (aktiv) personen.add(pid);
-    else personen.delete(pid);
+    else if (!speichern) personen.delete(pid);
+    else for (const p of personen) if (ziel(p) === id) personen.delete(p);
+    aktiv = auswahl().has(id);
+    if (vorher === aktiv) return false;
+    pid = id;
     if (speichern) {
       try {
         if (personen.size) localStorage.setItem(schluessel, JSON.stringify([...personen]));
@@ -61,11 +77,11 @@ window.ofbMerkliste = (() => {
   function verbinden(feld, pid, name) {
     feld.dataset.merkpid = pid;
     feld.setAttribute('aria-label', name + ' · ' + pid + ' merken');
-    anzeigen(feld, personen.has(pid));
+    anzeigen(feld, auswahl().has(pid));
     if (feld instanceof HTMLInputElement) {
       feld.addEventListener('change', () => setzen(pid, feld.checked));
     } else {
-      const umschalten = () => setzen(pid, !personen.has(pid));
+      const umschalten = () => setzen(pid, !auswahl().has(pid));
       feld.addEventListener('click', ev => {
         if (!ev.defaultPrevented) umschalten();
       });
@@ -87,10 +103,10 @@ window.ofbMerkliste = (() => {
   }
 
   function beobachten(aktualisieren) {
-    for (const pid of personen) aktualisieren(pid, true);
+    for (const pid of auswahl()) aktualisieren(pid, true);
     const wechsel = ev => aktualisieren(ev.detail.pid, ev.detail.aktiv);
     ereignisse.addEventListener('wechsel', wechsel);
     return () => ereignisse.removeEventListener('wechsel', wechsel);
   }
-  return {setzen, verbinden, beobachten, umstellen, kaestchen, get dauerhaft() { return dauerhaft; }};
+  return {ortsIds, setzen, verbinden, beobachten, umstellen, kaestchen, get dauerhaft() { return dauerhaft; }};
 })();

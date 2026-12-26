@@ -52,7 +52,9 @@ Vermerken „auch OER_KB003_3-…“) sorgt dafür, dass sie nur einmal zählen,
 Familiennetz (`familiennetz_oer()`) entsteht aus `oer/ofb_personen.csv` und `oer/ofb_familien.csv` (`oer/ofb_link.py`).
 Es enthält auch Familien ohne Heiratseintrag, Personen-ID ist `OER00001` …, Familien-ID `OERF00001` ….
 Sterbefälle kommen aus der Spalte `Tod_ID`.
-`ortsnetz_ausgeben()` ist der gemeinsame Teil für Ahsen und Oer.
+`ortsnetz_ausgeben()` ist der gemeinsame Teil für Datteln, Ahsen und Oer.
+
+**Datteln** – `bauen.py` liest `datteln/taufen_datteln.csv` und `datteln/heiraten_datteln.csv`. Das Familiennetz (`familiennetz_datteln()`) entsteht aus `datteln/ofb_personen.csv` und `datteln/ofb_familien.csv` (`datteln/ofb_link.py`, feste IDs `DAT00001` … / `DATF00001` …). Sterbefälle werden automatisch einbezogen, sobald sie vorliegen.
 
 **Familiennetz Ahsen** – `familiennetz_ahsen()` in `bauen.py` bildet Personen und Familien aus
 `ahsen/ofb_familien.csv` und nutzt für die Lage `netz_berechnen()` aus `horneburg/netzwerk.py`. Enthalten sind alle
@@ -61,6 +63,31 @@ Personen-ID ist die feste PID `AHS00001` … aus `ahsen/pid_register.csv`, Famil
 Links verstehen auch die Taufe (`AHS_KB009-031-03`) und die Heirat mit Rolle (`AHS_KB013-032-05:B` Bräutigam, `:F`
 Braut), die Zuordnung steht in `daten/ahsen_eintraege.json`.
 Welche Orte ein Netz haben, steht in `window.ofbNetze` in `index.html`. Beim Ortswechsel wird das Netz neu aufgebaut.
+
+**Kreis Recklinghausen** – In der Ortsauswahl steht „Kreis Recklinghausen“ direkt unter Oer.
+Für die Übersicht unter `#Kreis`, das Netz, die Stammbäume, Namen, Auswertungen und Quellen
+gilt dieselbe Navigation wie in den Orten. Für Zeitreihen, Jahreslauf, Familiennamen, Wortwolke und
+Vornamen werden die Einträge aller fünf Orte vor der Rangbildung und vor Anwendung der
+Mindestfallzahlen zusammengefasst. Ein in zwei Orten eingetragener Vorgang kann zweimal vorkommen.
+Die Wortwolke zeigt den Herkunftsort jeder Nennung und nutzt die zusammengeführten Personen-IDs.
+Die Quellenzeitleiste trennt gleichnamige Bände nach Ort. Bei Auswertungen aus einem Teil der
+Orte steht die Datengrundlage am Diagramm. Das Heiratsalter beruht auf den Einzelangaben aus
+Horneburg, Datteln und Ahsen, der Abstand zum ersten Kind auf Familien aus Horneburg und Ahsen.
+
+**Kreisnetz** – Unter „Kreis Recklinghausen“ → „Familiennetz“ oder über `#Kreis/netz/<PID>` sind die vier Ortsnetze
+gemeinsam zugänglich. Die Auswahl „In mehreren Orten belegt“ führt zu den verbundenen Personen.
+`kreisnetz.py` erzeugt nach den Ortsnetzen `daten/familiennetz_kreis.json` und
+`daten/kreis_personen.json` für ergänzte Personenkarten. Unveränderte Karten kommen aus
+den Ortspaketen. Der Parameter `netz=kreis` hält die Personenseite und die Links zu Angehörigen
+in der Kreisansicht. Die Kreisansicht hat eigene PDF-Tafeln.
+Zuordnungen und Prüfregeln stehen im [Verzeichnis Kreis](../kreis/README.md).
+
+**Horneburg mit Nachbarorten** – Die Standardansicht zeigt alle zusammenhängenden Gruppen des
+Kreisnetzes mit mindestens einer Person aus dem Horneburger Netz. Die Diagramme und Namen für
+Horneburg bleiben ortsbezogen. Das ursprüngliche Ortsnetz ist über „Nur Horneburg“ unter
+`?netz=ort#Horneburg/netz` erreichbar. Der Bau erzeugt getrennte Netze und PDF-Verzeichnisse
+für Horneburg, Horneburg mit Nachbarorten (`horneburgplus`) und den Kreis. Gruppen- und
+Teilgruppennummern gelten nur innerhalb der jeweiligen Ansicht und des jeweiligen Datenstands.
 
 **Personenseite** – Die Personenkarten in Familiennetz, Stammbäumen und Beziehungsdiagrammen
 verlinken auf `person.html?id=…`. Die Seite nutzt dieselben Personenpakete wie die Quellenkarte.
@@ -137,6 +164,12 @@ Bei widersprüchlichen Sterbejahren entfällt der Tod als Grenze. Begräbnisse u
 Elternteil zählen nicht als eigener Lebensbeleg. Auswärtige Taufen werden über die eigene Taufe
 im GEDCOM-Export erkannt. Die Vorfahren- und Nachfahrenansicht nutzt dieselbe Personenkarte wie
 das Netz. Ein Wechsel der Ausgangsperson im Baum verändert die Auswahl im Netz nicht.
+Heiraten zwei Nachfahren der Ausgangsperson untereinander (z. B. Cousin und Cousine), steht das Paar
+mit seinen Kindern im Nachfahrenbaum nur einmal (Wunsch Jörg 12/2026). Beide Partner sind mit ihren Eltern
+verbunden, ihre Zweige rücken dafür nebeneinander. Stehen die Partner in verschiedenen Generationen oder
+haben beide weitere Ehen, bleibt es bei der doppelten Darstellung mit Hinweis im Kopf.
+Im Vorfahrenbaum stehen gemeinsame Vorfahren beider Elternteile ebenso nur einmal, ihre Kinder hängen an
+einer Geschwisterlinie. Auch hier bleibt bei verschieden langen Abstammungslinien die doppelte Darstellung.
 Oben rechts zeigt jede Stammbaumkarte die Gesamtzahl der Quellen und darunter in Klammern
 die darin enthaltenen „Weiteren Familienbelege“ aus der Personenkarte.
 Beide Werte stehen in `quellenanzahl[PID] = [gesamt, familienbelege]`.

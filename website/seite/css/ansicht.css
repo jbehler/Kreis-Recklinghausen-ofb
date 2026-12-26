@@ -91,7 +91,9 @@
   background-color: var(--color-panel); border-radius: 9px; padding: 9px 12px; min-height: 40px;
   max-width: 100%; color: var(--color-fg);
 }
-#dash-root #ofb { color: var(--tinte); font-size: 16px; font-weight: 600; min-width: 162px; }
+.netzvergleich:not([hidden]) { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: space-between; font-size: 15px; }
+.kreisumfang { color: var(--akzent); font-size: 14px; font-weight: 600; }
+#dash-root #ofb { color: var(--akzent); border-color: var(--akzent); background-color: var(--hell); font-size: 16px; font-weight: 600; }
 #dash-root :focus-visible { outline: 3px solid var(--akzent); outline-offset: 2px; }
 #netz .n-btn:hover { border-color: var(--akzent); }
 #netz .n-btn[type=submit], #netz [data-n=diagramm] { color: var(--color-panel); background: var(--akzent); border-color: var(--akzent); }
@@ -201,6 +203,10 @@
   max-height: calc(100% - 85px); overflow: auto; overscroll-behavior: contain;
   box-shadow: 0 5px 25px #12382f38; z-index: 4;
 }
+.kreiswahl:not([hidden]) { display:flex; flex-wrap:wrap; align-items:center; gap:10px 24px; padding:0 0 16px; }
+.kreiswahl label { display:grid; gap:5px; font-size:14px; font-weight:600; min-width:0; max-width:100%; }
+.kreiswahl select { width:min(100%, 30rem); min-width:0; font-weight:400; }
+.kreiswahl span { flex:1 1 270px; font-size:14px; line-height:1.5; }
 body[data-bereich=netz] #netz .diagrammkopf, body[data-bereich=netz] #zeitraum { display: none; }
 body[data-bereich=netz] #netz .netz-zahlen { margin: 0; }
 body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { height: clamp(420px, 64dvh, 830px); }
@@ -216,11 +222,11 @@ body[data-bereich=netz] #netz .n-ansicht:not(.n-vollansicht) .n-netzbild { heigh
 @media (max-width: 740px) {
   #dash-root { padding: 0 12px 24px; }
   #dash-root .ofb { gap: 14px; }
-  .kopfzeile { min-height: 68px; gap: 4px; }
+  .kopfzeile { flex-wrap: wrap; padding: 12px 0; gap: 10px; }
   .marke { gap: 7px; font-size: 17px; }
   .marke svg { width: 28px; height: 32px; }
   .marke small { font-size: 11px; }
-  #dash-root #ofb { min-width: 0; font-size: 14px; padding: 6px; }
+  #dash-root #ofb { flex: 1 0 auto; font-size: 14px; padding: 6px; min-height: 40px; }
   #bereiche { gap: 0; justify-content: space-between; flex-wrap: wrap; }
   #bereiche a { font-size: 13px; min-height: 42px; }
   #themen a { font-size: 13px; padding: 6px 9px; }

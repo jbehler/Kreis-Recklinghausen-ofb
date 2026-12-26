@@ -46,7 +46,7 @@
       el.textContent = datensatz.status === 'loading' ? 'WikiTree-Links werden geladen …' : 'WikiTree-Links konnten nicht geladen werden.';
       return;
     }
-    const daten = window.ofbF(datensatz.data);
+    const daten = window.ofbEinzel(datensatz.data);
     if (!daten.length) {
       el.textContent = 'Keine WikiTree-Links hinterlegt.';
       return;

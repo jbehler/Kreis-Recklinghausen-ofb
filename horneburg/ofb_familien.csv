@@ -1696,8 +1696,7 @@ F01702;I06347;Philipp Saarmann;I06348;Maria Lipperheide;;I06346, I06450, I06482,
 F01703;I06351;Theodor Pieper;I06352;Bernardina Baumeister;;I06341, I06350;2;
 F01704;I06354;Heinrich Heisse;I06355;Bernardina Schultz;;I06353;1;
 F01705;I06339;Gustav Gabriel;I05902;Anna Lina Abenath;1893-08-29 (HOR_KB008_1-013-08), 1893-08-28 (STA_H_1893-019);I06365, I06411;2;
-F01706;I06325;Johann Heinrich Hugendieck;I06326;Helene Neimel;1893-04-14 (HOR_KB008_1-013-07);;0;
-F01707;I06363;Johann Hugendieck;I06364;Helena Steimel;;I06362, I06403;2;
+F01707;I06363;Johann Heinrich Hugendieck;I06364;Helena Steimel;1893-04-14 (HOR_KB008_1-013-07);I06362, I06403;2;
 F01708;I06373;Wilhelm Bergmann;I06374;Anna Maria Sibylla Fischer;1894-06 (HOR_KB008_1-014-03);I06378, I06379, I06677, I06832, I06963;5;
 F01709;I05735;Johann Heinrich Möller;I06366;Maria Sibylla Beckmann;1894-04-10 (HOR_KB008_1-014-01), 1894-04-09 (STA_H_1894-008);I06386, I06475, I06586, I06798, I07054;5;
 F01710;;;I06388;Anna Bomholt;;I06387;1;
@@ -1947,7 +1946,7 @@ F01954;I07337;Franz Klarzynski;I07338;Johanna Makrutzki;1908-12-22 (HOR_KB009_1-
 F01955;I05746;Carl Philip Müschenborn;I07346;Theresia Heisterkamp;1909-02-16 (HOR_KB009_1-012-01);I07836;1;
 F01956;I07347;Anton Maniak;I07348;Cornelia Kalinowska;1909-02-16 (HOR_KB009_1-012-02);;0;
 F01957;I07350;Joseph Filipiak;I07351;Franziska Wielinska;1909-03-02 (HOR_KB009_1-012-03);;0;
-F01958;I05963;Heinrich Gottfried Elfert;I07358;Auguste Michels;1909-04-27 (HOR_KB009_1-012-04), 1909-04-27 (DAT_KB031-086-10);;0;
+F01958;I05963;Heinrich Gottfried Elfert;I07358;Auguste Michels;1909-04-27 (HOR_KB009_1-012-04), 1909-04-27 (DAT_KB031-086-03);;0;
 F01959;I07361;Heinrich Goos;I07362;Maria Bernardine Schröder;1909-05-11 (HOR_KB009_1-012-05);;0;
 F01960;I07366;Heinrich Wilhelm Zigger;I06123;Gertrud Josephine Rombeck;1909-06-16 (HOR_KB009_1-012-06);;0;
 F01961;I07374;Johannes Tönnes;I06114;Elisabeth Bencke;1909-09-09 (HOR_KB009_1-012-07);;0;
@@ -2094,9 +2093,9 @@ FA0007;A00019;Werner Schweden;I05213;Angela Augusta Hasselberg;1869-02-06 (EIK_K
 FA0008;A00021;Everhard Schweden;A00020;Gertrud Lang;;A00019;1;J
 FA0009;A00022;Ernst Rothe;A00009;Bernardina Friederica Waterkotte;1871-11-04 (EIK_KB006-01-H-058-28);A00026, I06510, I07294;3;J
 FA0010;;;A00023;Barbara Rosina Rothe;;A00022;1;J
-FA0011;A00024;Joseph Wilhelm Michels;I05149;Anna Maria Elisabeth Louise Sindern;1872-07-09 (DAT_KB025-047-15);I06464;1;J
+FA0011;A00024;Joseph Wilhelm Michels;I05149;Anna Maria Elisabeth Louise Sindern;1872-07-09 (DAT_KB025-047-09);I06464;1;J
 FA0012;A00025;Bernard Wilhelm Michels;;;;A00024;1;J
-FA0013;A00028;Hermann Michels;A00029;Wilhelmine Elisabeth Schroeder;1877-09-04 (DAT_KB025-074-13);I07358;1;J
+FA0013;A00028;Hermann Michels;A00029;Wilhelmine Elisabeth Schroeder;1877-09-04 (DAT_KB025-074-10);I07358;1;J
 FA0014;A00025;Bernard Wilhelm Michels;;;;A00028;1;J
 FA0015;A00030;Johann Schroeder;;;;A00029;1;J
 FA0016;A00014;Johann Friederich Waterkotte;A00031;Friederica Kohlenberg;1884-02-23 (EIK_KB006-01-H-207-13);I07492, I07804;2;J
@@ -2115,7 +2114,7 @@ FA0028;A00043;Caspar Wilhelm Wesener;A00046;Anna Christina Sophia Küter;1843-11
 FA0029;A00047;Caspar Küter;;;;A00046;1;J
 FA0030;;;I05709;Maria Agnes Behlert;;I06216;1;J
 FA0031;A00048;Theodor Wilhelm Großhonacker;;;;I06284;1;J
-FA0032;A00049;Joseph Hermann Lucas;A00050;Antonetta Oberhag;1856-06-24 (DAT_KB020-125-15);I06080;1;J
+FA0032;A00049;Joseph Hermann Lucas;A00050;Antonetta Oberhag;1856-06-24 (DAT_KB020-125-04);I06080;1;J
 FA0033;A00052;Henrich Oberhag;A00051;Elisabeth Schürmann;;A00050;1;J
 FA0034;A00054;Henrich Schlüter;A00053;Elisabeth Hauwe;;I04948;1;J
 FA0035;A00056;Wilh Meer;A00055;Elisabeth Hofzumberge;;I05111;1;J

@@ -86,8 +86,9 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
         </svg>
         <div>Ortsfamilienbücher<small>Kreis Recklinghausen</small></div>
       </div>
-      <select class="dash-select" id="ofb" aria-label="Ortsfamilienbuch wählen">
+      <select class="dash-select" id="ofb" aria-label="Ort oder Kreis wählen">
         <option>Horneburg</option><option>Datteln</option><option>Waltrop</option><option>Ahsen</option><option>Oer</option>
+        <option value="Kreis">Kreis Recklinghausen</option>
       </select>
     </div>
     <nav id="bereiche" aria-label="Hauptnavigation">
@@ -105,16 +106,21 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
   </div>
   <nav id="themen" aria-label="Themen" hidden></nav>
 <script>
-window.ofbOrte = ['Horneburg', 'Datteln', 'Waltrop', 'Ahsen', 'Oer'];
-window.ofbNetze = ['Horneburg', 'Ahsen', 'Oer'];   // Orte mit Familiennetz
+window.ofbOrte = Array.from(document.querySelector('#ofb').options, option => option.value);
+window.ofbNetze = ['Horneburg', 'Datteln', 'Ahsen', 'Oer', 'Kreis'];   // Orte mit Familiennetz und gemeinsame Ansicht
+window.ofbNetzOrt = ort => ort === 'Horneburg' && new URLSearchParams(location.search).get('netz') !== 'ort' ? 'HorneburgPlus' : ort;
 window.ofbTafel = (ort, id) => {
   const version = document.documentElement.dataset.version;
-  return 'ortsstammbaeume/' + ort.toLowerCase() + '/' + id + '.pdf' + (version ? '?v=' + version : '');
+  return 'ortsstammbaeume/' + window.ofbNetzOrt(ort).toLowerCase() + '/' + id + '.pdf' + (version ? '?v=' + version : '');
 };
 window.ofbOrt = () => document.querySelector('#ofb')?.value || 'Horneburg';
 window.ofbF = (rows) => rows.filter((r) => (r.Ort || 'Horneburg') === window.ofbOrt());
+// Einzelbeobachtungen werden erst im Diagramm gruppiert. Dafür alle verfügbaren Orte zusammen auswerten.
+window.ofbEinzel = rows => window.ofbOrt() === 'Kreis' ? rows : window.ofbF(rows);
 window.ofbZeige = () => {
   const o = window.ofbOrt();
+  document.querySelector('#sortierung option[value="personen"]').textContent =
+    o === 'Horneburg' ? 'nach Zahl der Personen' : 'nach Zahl der Nennungen';
   document.querySelectorAll('[data-ort]').forEach((e) => { e.hidden = !e.dataset.ort.split(' ').includes(o); });
 };
 </script>
@@ -135,6 +141,7 @@ window.ofbZeige = () => {
     <p class="ofb-note" data-ort="Horneburg">Taufen sind bis 1904 erfasst, Heiraten bis 1922, Sterbefälle bis 1938 (ab 1925 nur aus dem Standesamt Waltrop). Standesamtliche Sterbefälle, die einem Kirchenbucheintrag zugeordnet sind, zählen nur einmal. KB014 (Aldekerk) ist nicht enthalten.</p>
     <p class="ofb-note" data-ort="Datteln" hidden>Erfasst sind die Taufbücher KB012 (1775–1784), KB019 (1826–1839), KB022 (1840–1853), KB024 (1854–1877) und KB028 (1878–1898) sowie Teile von KB006, KB011 und KB016. Das Heiratsbuch KB020 (ab 1826) ist in Arbeit. Den genauen Stand zeigt der Bereich „Quellen“.</p>
     <p class="ofb-note" data-ort="Waltrop" hidden>Den Bearbeitungsstand der Tauf- und Sterbebücher zeigt der Bereich „Quellen“.</p>
+    <p class="ofb-note" data-ort="Kreis" hidden>Die Zahlen summieren die Einträge aus Horneburg, Datteln, Waltrop, Ahsen und Oer. Ein Vorgang kann in mehreren Orten verzeichnet sein. Die Bücher decken je nach Ort unterschiedliche Zeiträume ab.</p>
     <p class="ofb-note" data-ort="Ahsen" hidden>Alle 7 Taufbücher (1715–1901, Dubletten der Parallelbücher KB003/KB004/KB005_1 zusammengeführt), die Heiratsbücher KB002_1, KB006, KB007, KB010, KB013 und KB019 (1746–1924) sowie die Sterbebücher KB002_4, KB005_2, KB008, KB011, KB014, KB016 und KB017 (1739–1918, ohne Juli 1828 bis 1832) sind erfasst. Heiraten und Sterbefälle, die in zwei Büchern stehen, zählen nur einmal. Den Stand zeigt der Bereich „Quellen“.</p>
     <p class="ofb-note" data-ort="Oer" hidden>Erfasst sind die Taufen Ende 1725 bis April 1781 (KB003_1), die Heiraten 1736 bis April 1781 (KB003_2) und die Sterbefälle 1737 bis April 1781 (KB003_3). Das Sterbebuch KB009 reicht von 1779 bis Januar 1854. In den Büchern fehlen Sterbefälle von Ende 1746 bis Oktober 1749 und von Mitte Juli 1812 bis Ende 1814. Für Mai 1781 bis 1808 sowie 1812 bis 1814 ist keine Quelle für Taufen und Heiraten bekannt. Die Zivilstandsregister 1809–1811 sind in beiden Ausfertigungen erfasst. Eine Urkunde in beiden Ausfertigungen zählt nur einmal. Geburtsurkunden zählen dort als Taufen. Ab 1815 gibt es das Kirchenbuchduplikat im Landesarchiv (LA873): Daraus sind die Taufen und Heiraten 1815 bis 1874 und die Sterbefälle 1854 bis September 1874 erfasst. Im Band fehlen die Taufen und Heiraten von 1829 und die Heiraten von 1850. Vier Aufgebotsregister von 1809 und 1811 stehen noch aus. Sterbefälle, die in zwei Quellen stehen, zählen nur einmal. Neun Heiraten ohne Jahresangabe fehlen in den Zahlen. Den Stand zeigt der Bereich „Quellen“.</p>
     </details>
@@ -159,6 +166,7 @@ window.ofbZeige = () => {
 
   <section class="ofb-card" id="monate">
     <h2>Im Jahreslauf: Ereignisse je Monat und Jahrzehnt</h2>
+    <p class="kreisumfang" data-ort="Kreis" hidden>Datengrundlage · Horneburg, Datteln, Waltrop, Ahsen und Oer</p>
     <div class="ofb-bar">
       <select class="dash-select" id="art" aria-label="Ereignis">
         <option value="Taufen">Taufen</option>
@@ -176,6 +184,7 @@ window.ofbZeige = () => {
 
   <section class="ofb-card" id="familien">
     <h2>Die häufigsten Familiennamen über die Zeit</h2>
+    <p class="kreisumfang" data-ort="Kreis" hidden>Datengrundlage · Horneburg, Datteln, Waltrop, Ahsen und Oer</p>
     <div class="ofb-bar">
       <select class="dash-select" id="famanzahl" aria-label="Zahl der Namen">
         <option value="25">25 Namen</option>
@@ -190,14 +199,15 @@ window.ofbZeige = () => {
       </select>
     </div>
     <p class="ofb-note" data-ort="Horneburg">Je Jahrzehnt ein Feld; die Farbe zeigt von Rot über Gelb bis Grün die Zahl der Nennungen als Vater, Mutter, Brautleute oder Verstorbene. Neben dem Namen steht die Zahl der Nennungen, rechts die Zahl der Personen im OFB. Fährt man mit der Maus über einen Namen (oder tippt ihn an), erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl. Schreibvarianten sind zusammengefasst (z. B. Behler/Behlers/Belers, Fleitman/Fleitmann, Bergforth/Bergfort gen. Küper); Varianten mit abweichendem Laut wie Westkamp/Woestkamp noch nicht.</p>
-    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen Oer" hidden>Je Jahrzehnt ein Feld. Die Farbe zeigt von Rot über Gelb bis Grün, wie oft der Name bei Eltern in Taufen, Brautleuten oder Verstorbenen vorkommt. Neben dem Namen steht die Gesamtzahl der Nennungen. Fährt man mit der Maus über einen Namen oder tippt ihn an, erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl.</p>
+    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen Oer Kreis" hidden>Je Jahrzehnt ein Feld. Die Farbe zeigt von Rot über Gelb bis Grün, wie oft der Name bei Eltern in Taufen, Brautleuten oder Verstorbenen vorkommt. Neben dem Namen steht die Gesamtzahl der Nennungen. Fährt man mit der Maus über einen Namen oder tippt ihn an, erscheinen die zusammengefassten Schreibweisen mit ihrer Zahl.</p>
     <div class="ofb-chart ofb-h820 dash-skeleton" data-draw="famchart" data-source="familien familien_jahrzehnte"></div>
   </section>
 
   <section class="ofb-card" id="wolke">
     <h2>Wortwolke der Familiennamen</h2>
+    <p class="kreisumfang" data-ort="Kreis" hidden>Datengrundlage · Horneburg, Datteln, Waltrop, Ahsen und Oer</p>
     <p class="ofb-note" data-ort="Horneburg">Je größer der Name, desto mehr Personen dieses Namens kennt das OFB Horneburg. Schreibvarianten sind wie oben zusammengefasst; abgebildet sind die 250 häufigsten Namen. Berse, Besse, Bersse und Berz sind nach Prüfung durch Jörg als eine Familie unter Berse zusammengefasst. Die Abbildung wird bei jeder Aktualisierung der Seite neu erzeugt.</p>
-    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen Oer" hidden>Je größer der Name, desto häufiger kommt er in den erfassten Einträgen vor. Die Wortwolke zeigt bis zu 250 Familiennamen mit den oben beschriebenen Schreibvarianten.</p>
+    <p class="ofb-note" data-ort="Datteln Waltrop Ahsen Oer Kreis" hidden>Je größer der Name, desto häufiger kommt er in den erfassten Einträgen vor. Die Wortwolke zeigt bis zu 250 Familiennamen mit den oben beschriebenen Schreibvarianten.</p>
     <div class="ofb-wolke" data-draw="wolke" data-source="nachnamen"></div>
   </section>
 
@@ -210,13 +220,13 @@ window.ofbZeige = () => {
         <option value="id">Nach WikiTree-ID</option>
       </select>
     </div>
-    <div data-draw="wikitree" data-source="wikitree" data-ort="Horneburg Ahsen"></div>
+    <div data-draw="wikitree" data-source="wikitree" data-ort="Horneburg Ahsen Kreis"></div>
   </section>
 
   <section class="ofb-card" id="ortsstammbaeume" hidden>
     <h2>Stammbäume zum Drucken</h2>
     <p>Jede PDF zeigt die ausgewählte Gruppe oder Teilgruppe auf einem A0-Bogen. Die Generationen folgen von links nach rechts. Über das Namensregister gelangst du direkt zu den Familien.</p>
-    <small>Hier findest du die größten Gruppen und Teilgruppen des Ortes, sortiert nach Personenzahl. Auswärtige zählen bei der Auswahl nicht mit. Die Nummern gelten für den aktuellen Datenstand.</small>
+    <small>Hier findest du die größten Gruppen und Teilgruppen des gewählten Netzes, sortiert nach Personenzahl. Auswärtige zählen bei der Auswahl nicht mit. Die Nummern gelten für den aktuellen Datenstand.</small>
     <div class="baum-filter">
       <label>Familienname oder Gruppennummer
         <input id="baum-suche" type="search" placeholder="Alle Familiennamen durchsuchen">
@@ -230,14 +240,19 @@ window.ofbZeige = () => {
       </label>
     </div>
     <div data-draw="ortsstammbaeume" data-source="ortsstammbaeume"></div>
-    <p class="ofb-note" data-ort="Ahsen Oer">In Ahsen und Oer beruhen viele Zuordnungen auf dem rechnerischen Vergleich von Taufen und Heiraten. Die Begründungen stehen bei der jeweiligen Person im Familiennetz.</p>
+    <p class="ofb-note" data-ort="Datteln Ahsen Oer">In Datteln, Ahsen und Oer beruhen viele Zuordnungen auf dem rechnerischen Vergleich von Taufen und Heiraten. Die Begründungen stehen bei der jeweiligen Person im Familiennetz.</p>
   </section>
   <section class="ofb-card" id="netz">
     <div class="diagrammkopf">
       <h2>Familiennetz</h2>
       <a class="netz-link" data-seite="netz">Netz öffnen ↗</a>
     </div>
-    <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg Ahsen Oer">—</div>
+    <div class="netzvergleich" data-ort="Horneburg">
+      <span id="netzvergleich"></span>
+      <a class="netz-link" id="netzmodus"></a>
+    </div>
+    <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg Datteln Ahsen Oer Kreis">—</div>
+    <p class="ofb-note" data-ort="Datteln" hidden>Das Netz zeigt alle erfassten Heiraten (1826–1859) und Taufen, die einem Elternpaar zugeordnet sind. Eltern ohne erfassten Heiratseintrag stehen im Netz, wenn sie mehrere Kinder mit denselben Eltern haben oder ein Kind später in Datteln heiratete. Brautleute ohne gefundene Taufe hängen an den Eltern, die ihr Heiratseintrag nennt. Sterbefälle sind noch nicht erfasst. Die Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person.</p>
     <p class="ofb-note" data-ort="Ahsen" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Taufen ohne passende Heirat und Sterbefälle fehlen noch. Die meisten Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person. Wer mehrmals heiratete und dessen Taufe nicht gefunden ist, erscheint mehrfach.</p>
     <p class="ofb-note" data-ort="Oer" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Für 1782 bis 1808 fehlen Taufen und Heiraten, deshalb verbinden sich ältere und jüngere Familien selten. Eltern ohne Heiratseintrag stehen im Netz, wenn sie mehrere Kinder mit denselben Eltern haben oder ein Kind später in Oer heiratete. Brautleute ohne gefundene Taufe hängen an den Eltern, die ihr Heiratseintrag nennt. Bis etwa 1770 heißt die Mutter meist nur nach ihrem Mann, solche Taufen fehlen noch im Netz. Sterbefälle stehen bei der Person, wenn Alter, Eltern oder Ehepartner eindeutig passen. Vor 1821 gelingt das selten, weil die Einträge meist nur Name und Tag nennen. Die Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person.</p>
     <details class="hinweise"><summary>So liest du das Familiennetz</summary>
@@ -347,6 +362,12 @@ body.netz-vollbild-offen { overflow: hidden; }
   // Je weiter vergrößert, desto mehr Namen: Gruppen → Teilgruppen → Familien → Personen.
   // Die Adresse merkt sich die Ansicht: #Horneburg/netz/haupt (= g1), …/netz/g12, …/netz/t3, …/netz/I00123, #Ahsen/netz/AHS00123.
   const MARKUP = `
+    <div class="kreiswahl" data-n="kreiswahl" hidden>
+      <label>In mehreren Orten belegt
+        <select class="dash-select" data-n="ortswechsel"></select>
+      </label>
+      <span>Horneburg, Datteln, Ahsen und Oer. Zusammengeführte Personen zählen einmal. Die Personenkarte zeigt die Belege und Orts-IDs.</span>
+    </div>
     <div class="netz-zahlen" data-n="zahlen"></div>
     <div class="n-ansicht" data-n="ansicht">
     <div class="n-werkzeuge" role="group" aria-label="Werkzeuge im Familiennetz">
@@ -533,6 +554,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       const [geburt, taufe, tod] = daten.lebensdaten?.[id] || [];
       const anfang = geburt ? '* ' + datumText(geburt) : taufe ? 'Taufe ' + datumText(taufe) : '* ?';
       return name + ' · ' + anfang + ' · † ' + (tod ? datumText(tod) : '?') + ' · ' + id +
+        (daten.orte?.[id] ? ' · ' + Object.values(daten.orte[id]).join(' / ') : '') +
         (aus(i) ? ' · auswärtig, nur Verbindung' : '');
     });
     const klein = (text) => text.toLocaleLowerCase('de-DE');
@@ -542,7 +564,23 @@ body.netz-vollbild-offen { overflow: hidden; }
     // Ahsen und Oer: Personen auch über Taufe oder Heirat finden, ältere Links nennen diese statt der festen ID.
     const eintraege = daten.eintraege || {};
     for (const [eintrag, pid] of Object.entries(eintraege)) alteSuchtexte[nachId.get(pid)] += ' · ' + klein(eintrag);
-    ofbMerkliste.umstellen(eintraege);
+    ofbMerkliste.ortsIds(daten.orte);
+    if (daten.orte) {
+      const wahl = feld('ortswechsel');
+      const ids = Object.keys(daten.orte).sort((a, b) => knoten[nachId.get(a)][1].localeCompare(knoten[nachId.get(b)][1], 'de'));
+      wahl.add(new Option(format(ids.length) + ' Personen · Auswahl öffnen', ''));
+      for (const id of ids) {
+        const i = nachId.get(id);
+        const orte = Object.values(daten.orte[id]).join(' / ');
+        alteSuchtexte[i] += ' · ' + klein([orte, ...daten.weitereNamen[id]].join(' · '));
+        wahl.add(new Option(knoten[i][1] + ' · ' + orte, id));
+      }
+      wahl.onchange = () => {
+        if (wahl.value) gehe({art: 'person', person: nachId.get(wahl.value)});
+        wahl.value = '';
+      };
+      feld('kreiswahl').hidden = false;
+    } else ofbMerkliste.umstellen(eintraege);
     const alle = knoten.map((_, i) => i);
     const gruppeNachId = new Map(gruppen.map((g) => [g.id, g]));
     const sammeln = (feldNr) => {
@@ -1089,7 +1127,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     function ausText(text) {
       if (text?.startsWith('name/')) {
         const name = text.slice(5);
-        if (Object.hasOwn(daten.netznamen, name)) return {art: 'gesamt', name};
+        if (Object.hasOwn(daten.netznamen || {}, name)) return {art: 'gesamt', name};
       }
       const t = (text || '').split('/')[0];
       if (t === 'gesamt') return {art: 'gesamt'};
@@ -1186,7 +1224,7 @@ body.netz-vollbild-offen { overflow: hidden; }
         zustand.hervor = new Set(daten.netznamen[v.name].map(pid => nachId.get(pid)).filter(i => i !== undefined));
         const titel = v.name + ' · ' + format(zustand.hervor.size) + ' Personen farbig markiert';
         namensfilter.querySelector('strong').textContent = titel;
-        namensfilter.querySelector('a').href = '#Horneburg/namen/wolke/' + encodeURIComponent(v.name);
+        namensfilter.querySelector('a').href = '#' + ort + '/namen/wolke/' + encodeURIComponent(v.name);
         canvas.setAttribute('aria-label', titel);
       } else canvas.setAttribute('aria-label', bildBeschreibung);
       const sichtbar = new Set(zustand.sichtbar);
@@ -2016,6 +2054,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     aktualisiereFarben();
     return () => {
       merkenBeenden();
+      ofbMerkliste.ortsIds();
       zoomStoppen();
       ro.disconnect(); mo.disconnect(); mq.removeEventListener('change', aktualisiereFarben);
       window.removeEventListener('popstate', beiZurueck);
@@ -2037,12 +2076,24 @@ body.netz-vollbild-offen { overflow: hidden; }
         el.classList.add('dash-skeleton');
         el.textContent = '—';
       }
-      const d = dash.data(ort === 'Horneburg' ? 'familiennetz' : 'familiennetz_' + ort.toLowerCase());
+      const netzOrt = window.ofbNetzOrt(ort);
+      const d = dash.data(netzOrt === 'Horneburg' ? 'familiennetz' : 'familiennetz_' + netzOrt.toLowerCase());
       if (d.status === 'loading') return;
       el.classList.remove('dash-skeleton');
       if (d.status !== 'ok' || !d.data || !Array.isArray(d.data.knoten)) {
         if (!made.stop) el.textContent = d.status === 'error' ? 'Die Netzdaten konnten nicht geladen werden.' : '—';
         return;
+      }
+      if (ort === 'Horneburg') {
+        const lokal = d.data.ortsbestand;
+        const zahl = n => n.toLocaleString('de-DE');
+        document.querySelector('#netzvergleich').textContent = lokal
+          ? 'Mit Nachbarorten · Die größte Gruppe wächst von ' + zahl(lokal.haupt) + ' auf ' +
+            zahl(d.data.teile[0][0]) + ' Personen. Das Ortsnetz allein zählt ' + zahl(lokal.personen) + ' Personen.'
+          : 'Nur das Horneburger Ortsnetz';
+        const wechsel = document.querySelector('#netzmodus');
+        wechsel.textContent = lokal ? 'Nur Horneburg' : 'Mit Nachbarorten';
+        wechsel.href = (lokal ? '?netz=ort' : location.pathname) + '#Horneburg/netz';
       }
       if (!made.stop) made.stop = starte(el, d.data, ort);
     },
@@ -2052,36 +2103,39 @@ body.netz-vollbild-offen { overflow: hidden; }
 </script>
   <section class="ofb-card" id="kinder">
     <h2>Kindersterblichkeit nach Jahrzehnt der Taufe</h2>
-    <div class="ofb-legend" data-ort="Horneburg">
+    <p class="kreisumfang" data-ort="Kreis" hidden>Datengrundlage · bisher nur Horneburg</p>
+    <div class="ofb-legend" data-ort="Horneburg Kreis">
       <span><i class="ofb-sw" data-serie="2"></i>vor dem 1. Geburtstag gestorben</span>
       <span><i class="ofb-sw" data-serie="0"></i>vor dem 5. Geburtstag gestorben</span>
     </div>
-    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="kinderchart" data-source="kindersterblichkeit" data-ort="Horneburg"></div>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="kinderchart" data-source="kindersterblichkeit" data-ort="Horneburg Kreis"></div>
     <p class="ofb-err" data-ort="Datteln Waltrop Ahsen Oer" hidden>Diese Auswertung setzt voraus, dass die Sterbeeinträge den Taufen zugeordnet sind.</p>
-    <p class="ofb-note" data-ort="Horneburg">Anteil der Getauften mit vollständigem Taufdatum, deren Sterbeeintrag im OFB zugeordnet ist und die vor dem 1. bzw. 5. Lebensjahr starben. Es sind Mindestwerte: Kinder, deren Tod nicht verzeichnet oder nicht zugeordnet ist, zählen als überlebend. Hohle Punkte: weniger als 50 Getaufte im Jahrzehnt. In den 1650er–1670er und 1780er–1790er Jahren verzeichnen die Sterbebücher auffallend wenige Kinder; die niedrigen Werte dort sagen eher etwas über die Bücher als über die Sterblichkeit.</p>
+    <p class="ofb-note" data-ort="Horneburg Kreis">Anteil der Getauften mit vollständigem Taufdatum, deren Sterbeeintrag im OFB zugeordnet ist und die vor dem 1. bzw. 5. Lebensjahr starben. Es sind Mindestwerte: Kinder, deren Tod nicht verzeichnet oder nicht zugeordnet ist, zählen als überlebend. Hohle Punkte: weniger als 50 Getaufte im Jahrzehnt. In den 1650er–1670er und 1780er–1790er Jahren verzeichnen die Sterbebücher auffallend wenige Kinder; die niedrigen Werte dort sagen eher etwas über die Bücher als über die Sterblichkeit.</p>
   </section>
 
   <section class="ofb-card" id="lebenserwartung">
     <h2>Lebenserwartung nach Geburtsjahrzehnt</h2>
-    <div class="ofb-bar" data-ort="Horneburg">
+    <p class="kreisumfang" data-ort="Kreis" hidden>Datengrundlage · bisher nur Horneburg</p>
+    <div class="ofb-bar" data-ort="Horneburg Kreis">
       <select class="dash-select" id="lebenab" aria-label="Wer wird gezählt">
         <option value="0">ab Geburt (alle Verstorbenen)</option>
         <option value="15">wer 15 Jahre alt wurde</option>
       </select>
     </div>
-    <div class="ofb-legend" data-ort="Horneburg">
+    <div class="ofb-legend" data-ort="Horneburg Kreis">
       <span><i class="ofb-sw" data-serie="0"></i>Männer</span>
       <span><i class="ofb-sw" data-serie="1"></i>Frauen</span>
       <span><i class="ofb-sw" data-serie="5"></i>alle</span>
     </div>
-    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="lebenchart" data-source="lebensalter" data-ort="Horneburg"></div>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="lebenchart" data-source="lebensalter" data-ort="Horneburg Kreis"></div>
     <p class="ofb-err" data-ort="Datteln Waltrop Ahsen Oer" hidden>Die Lebenserwartung nach Geburtsjahrzehnt wird bisher für Horneburg ausgewertet.</p>
-    <p class="ofb-note" data-ort="Horneburg">Durchschnittlich erreichtes Alter der in Horneburg Gestorbenen, nach Jahrzehnt der Geburt; Totgeburten zählen nicht. Das Alter stammt aus Taufe und Tod, wenn beide im OFB derselben Person zugeordnet sind (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Altersangabe im Sterbeeintrag; das Geburtsjahr ist dann zurückgerechnet. Altersangaben ohne Zahl („infans“, „alt“) und unsichere Lesungen zählen nicht. Ein Todesfall, der im Kirchenbuch und beim Standesamt steht, aber im OFB nicht verknüpft ist, wird nur einmal gezählt (gleiches Geschlecht, gleicher erster Vorname, höchstens 3 Tage Abstand). Gezeigt werden nur Jahrzehnte, für die das Ergebnis tragfähig ist: Vor etwa 1810 nennen die Sterbebücher meist kein Alter, und die Sterbefälle sind nur bis 1938 erfasst, wer länger lebte, fehlt. Hohle Punkte: weniger als 20 Verstorbene oder Geburtsjahrzehnt, aus dem noch Lebende 1938 fehlen können. Wer fortzog und anderswo starb, fehlt ebenfalls. <span data-n="lebenstand"></span></p>
+    <p class="ofb-note" data-ort="Horneburg Kreis">Durchschnittlich erreichtes Alter der in Horneburg Gestorbenen, nach Jahrzehnt der Geburt; Totgeburten zählen nicht. Das Alter stammt aus Taufe und Tod, wenn beide im OFB derselben Person zugeordnet sind (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Altersangabe im Sterbeeintrag; das Geburtsjahr ist dann zurückgerechnet. Altersangaben ohne Zahl („infans“, „alt“) und unsichere Lesungen zählen nicht. Ein Todesfall, der im Kirchenbuch und beim Standesamt steht, aber im OFB nicht verknüpft ist, wird nur einmal gezählt (gleiches Geschlecht, gleicher erster Vorname, höchstens 3 Tage Abstand). Gezeigt werden nur Jahrzehnte, für die das Ergebnis tragfähig ist: Vor etwa 1810 nennen die Sterbebücher meist kein Alter, und die Sterbefälle sind nur bis 1938 erfasst, wer länger lebte, fehlt. Hohle Punkte: weniger als 20 Verstorbene oder Geburtsjahrzehnt, aus dem noch Lebende 1938 fehlen können. Wer fortzog und anderswo starb, fehlt ebenfalls. <span data-n="lebenstand"></span></p>
   </section>
 
   <section class="ofb-card" id="todesursachen">
     <h2>Todesursachen nach Jahrzehnt und Alter</h2>
-    <div class="ofb-bar" data-ort="Horneburg">
+    <p class="kreisumfang" data-ort="Kreis" hidden>Datengrundlage · bisher nur Horneburg</p>
+    <div class="ofb-bar" data-ort="Horneburg Kreis">
       <select class="dash-select" id="tualter" aria-label="Altersklasse">
         <option value="alle">alle Altersklassen</option>
         <option>unter 1 Jahr</option>
@@ -2092,14 +2146,15 @@ body.netz-vollbild-offen { overflow: hidden; }
         <option>70 Jahre und älter</option>
       </select>
     </div>
-    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="tuchart" data-source="todesursachen" data-ort="Horneburg"></div>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="tuchart" data-source="todesursachen" data-ort="Horneburg Kreis"></div>
     <p class="ofb-err" data-ort="Datteln Waltrop Ahsen Oer" hidden>Die Todesursachen nach Jahrzehnt und Alter werden bisher für Horneburg ausgewertet.</p>
-    <p class="ofb-note" data-ort="Horneburg">Anteil an den Sterbeeinträgen mit Todesursache im Jahrzehnt (und in der gewählten Altersklasse); rechts die Zahl der Fälle 1810–1909. Grundlage sind die Kirchenbücher der ganzen Pfarrei Horneburg (mit Rapen, Erkenschwick, Stenden usw.), das Standesamt nennt keine Ursache. Die Pfarrer schrieben auf, was Angehörige oder Arzt angaben, keine ärztlich gesicherte Diagnose. Die Begriffe sind deshalb die der Quelle und nicht in heutige Krankheiten übersetzt: „Auszehrung“ und „Schwindsucht“ bleiben getrennt, „Schwäche“ ist nach dem Alter geteilt (unter 1 Jahr Lebensschwäche, ab 50 Altersschwäche). Nennt ein Eintrag mehrere Ursachen, zählt die erste. Die Zuordnung der Schreibweisen steht in website/todesursachen_gruppen.csv (Vorschlag, noch nicht von Jörg geprüft). Totgeburten zählen nicht. Vor 1810 und ab 1910 nennen die Bücher kaum eine Ursache. Die letzte Zeile „Mutter starb um eine Geburt“ kommt zusätzlich hinzu und überschneidet sich mit den Ursachen darüber: Gezählt werden Frauen, die höchstens 42 Tage vor oder nach dem Tod ihres Kindes unter einem Jahr oder höchstens 42 Tage nach einer Geburt starben, und alle mit der Ursache Kindbett. Mutter und Kind müssen im OFB verknüpft sein, oder der Name der Frau steht bei den Eltern im Sterbeeintrag des Kindes, oder Jörg hat den Fall bestätigt (horneburg/mutter_kind_tod_pruefung.csv). Die Zahl ändert sich deshalb mit jeder neuen Verknüpfung. <span data-n="tustand"></span></p>
+    <p class="ofb-note" data-ort="Horneburg Kreis">Anteil an den Sterbeeinträgen mit Todesursache im Jahrzehnt (und in der gewählten Altersklasse); rechts die Zahl der Fälle 1810–1909. Grundlage sind die Kirchenbücher der ganzen Pfarrei Horneburg (mit Rapen, Erkenschwick, Stenden usw.), das Standesamt nennt keine Ursache. Die Pfarrer schrieben auf, was Angehörige oder Arzt angaben, keine ärztlich gesicherte Diagnose. Die Begriffe sind deshalb die der Quelle und nicht in heutige Krankheiten übersetzt: „Auszehrung“ und „Schwindsucht“ bleiben getrennt, „Schwäche“ ist nach dem Alter geteilt (unter 1 Jahr Lebensschwäche, ab 50 Altersschwäche). Nennt ein Eintrag mehrere Ursachen, zählt die erste. Die Zuordnung der Schreibweisen steht in website/todesursachen_gruppen.csv (Vorschlag, noch nicht von Jörg geprüft). Totgeburten zählen nicht. Vor 1810 und ab 1910 nennen die Bücher kaum eine Ursache. Die letzte Zeile „Mutter starb um eine Geburt“ kommt zusätzlich hinzu und überschneidet sich mit den Ursachen darüber: Gezählt werden Frauen, die höchstens 42 Tage vor oder nach dem Tod ihres Kindes unter einem Jahr oder höchstens 42 Tage nach einer Geburt starben, und alle mit der Ursache Kindbett. Mutter und Kind müssen im OFB verknüpft sein, oder der Name der Frau steht bei den Eltern im Sterbeeintrag des Kindes, oder Jörg hat den Fall bestätigt (horneburg/mutter_kind_tod_pruefung.csv). Die Zahl ändert sich deshalb mit jeder neuen Verknüpfung. <span data-n="tustand"></span></p>
   </section>
 
   <section class="ofb-card" id="berufe">
     <h2>Berufe nach Jahrzehnt</h2>
-    <div class="ofb-bar" data-ort="Horneburg">
+    <p class="kreisumfang" data-ort="Kreis" hidden>Datengrundlage · bisher nur Horneburg</p>
+    <div class="ofb-bar" data-ort="Horneburg Kreis">
       <select class="dash-select" id="bgeschl" aria-label="Geschlecht">
         <option value="m">Männer</option>
         <option value="w">Frauen</option>
@@ -2109,44 +2164,47 @@ body.netz-vollbild-offen { overflow: hidden; }
         <option value="beruf">einzelne Berufe</option>
       </select>
     </div>
-    <div class="ofb-chart dash-skeleton" data-draw="berufchart" data-source="berufe" data-ort="Horneburg"></div>
+    <div class="ofb-chart dash-skeleton" data-draw="berufchart" data-source="berufe" data-ort="Horneburg Kreis"></div>
     <p class="ofb-err" data-ort="Datteln Waltrop Ahsen Oer" hidden>Für Datteln, Waltrop, Ahsen und Oer sind die Berufe noch nicht ausgewertet.</p>
-    <p class="ofb-note" data-ort="Horneburg">Anteil an den Personen mit Berufsangabe im Jahrzehnt; die Zahl im Kästchen und rechts ist die Zahl der Personen. Jede Person zählt je Jahrzehnt einmal, mit dem dort am häufigsten genannten Beruf, auch wenn sie bei mehreren Taufen oder Sterbefällen genannt ist. Berufe stehen nur im Freitext: beim Vater in den Taufen (meist 1810–1910), beim Brautpaar und dessen Vätern in den Heiraten, beim Verstorbenen sowie bei Vater oder Ehemann in den Sterbefällen (Kirchenbücher der ganzen Pfarrei und Standesamt Waltrop für Horneburg). Gezählt wird ein Wort nur dort, wo ein Beruf steht, so dass Familiennamen wie Bergmann oder Schneider nicht mitzählen. Berufe verstorbener Eltern oder Ehemänner zählen im Jahrzehnt ihres Todes, wenn es bekannt ist, sonst nicht. Bei Frauen zählen nur eigene Berufe (Magd, Näherin, Haushälterin, Hebamme usw.), nicht „Ehefrau“, „Witwe“ oder „ohne Gewerbe“; Frauenberufe sind deshalb selten verzeichnet. Die Zuordnung der Schreibweisen zu Beruf und Berufsfeld steht in website/berufe_gruppen.csv (Vorschlag, noch nicht von Jörg geprüft). <span data-n="bstand"></span></p>
+    <p class="ofb-note" data-ort="Horneburg Kreis">Anteil an den Personen mit Berufsangabe im Jahrzehnt; die Zahl im Kästchen und rechts ist die Zahl der Personen. Jede Person zählt je Jahrzehnt einmal, mit dem dort am häufigsten genannten Beruf, auch wenn sie bei mehreren Taufen oder Sterbefällen genannt ist. Berufe stehen nur im Freitext: beim Vater in den Taufen (meist 1810–1910), beim Brautpaar und dessen Vätern in den Heiraten, beim Verstorbenen sowie bei Vater oder Ehemann in den Sterbefällen (Kirchenbücher der ganzen Pfarrei und Standesamt Waltrop für Horneburg). Gezählt wird ein Wort nur dort, wo ein Beruf steht, so dass Familiennamen wie Bergmann oder Schneider nicht mitzählen. Berufe verstorbener Eltern oder Ehemänner zählen im Jahrzehnt ihres Todes, wenn es bekannt ist, sonst nicht. Bei Frauen zählen nur eigene Berufe (Magd, Näherin, Haushälterin, Hebamme usw.), nicht „Ehefrau“, „Witwe“ oder „ohne Gewerbe“; Frauenberufe sind deshalb selten verzeichnet. Die Zuordnung der Schreibweisen zu Beruf und Berufsfeld steht in website/berufe_gruppen.csv (Vorschlag, noch nicht von Jörg geprüft). <span data-n="bstand"></span></p>
   </section>
 
   <section class="ofb-card" id="erstes-kind">
     <h2>Von der Hochzeit bis zum ersten Kind</h2>
-    <div class="ofb-bar" data-ort="Horneburg Ahsen">
+    <p class="kreisumfang" data-ort="Kreis" hidden>Datengrundlage · Horneburg und Ahsen</p>
+    <div class="ofb-bar" data-ort="Horneburg Ahsen Kreis">
       <select class="dash-select" id="kindzeitraum" aria-label="Zeitraum der Hochzeit">
         <option value="alle">alle Hochzeiten</option>
       </select>
     </div>
-    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="kindabstand" data-source="erstes_kind" data-ort="Horneburg Ahsen"></div>
-    <h3 class="ofb-h3" data-ort="Horneburg Ahsen">Entwicklung je 50 Jahre (nach Jahr der Hochzeit)</h3>
-    <div class="ofb-chart dash-skeleton" data-draw="kindzeit" data-source="erstes_kind" data-ort="Horneburg Ahsen"></div>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="kindabstand" data-source="erstes_kind" data-ort="Horneburg Ahsen Kreis"></div>
+    <h3 class="ofb-h3" data-ort="Horneburg Ahsen Kreis">Entwicklung je 50 Jahre (nach Jahr der Hochzeit)</h3>
+    <div class="ofb-chart dash-skeleton" data-draw="kindzeit" data-source="erstes_kind" data-ort="Horneburg Ahsen Kreis"></div>
     <p class="ofb-err" data-ort="Datteln Waltrop Oer" hidden>Diese Auswertung braucht Heiraten, die mit den Taufen der Kinder zu Familien verknüpft sind.</p>
-    <p class="ofb-note" data-ort="Horneburg Ahsen">Familien des OFB mit genauem Heiratsdatum und mindestens einem getauften Kind mit genauem Datum. Gezählt wird das früheste bekannte Kind: sein Geburtsdatum, wenn es im Taufeintrag vermerkt ist (meist ab etwa 1800), sonst das Taufdatum (meist 0–3 Tage nach der Geburt). Ein früheres Kind, das anderswo getauft wurde, nicht verzeichnet oder nicht zugeordnet ist, fehlt; lange Abstände sind deshalb mit Vorsicht zu lesen. Kinder vor der Hochzeit stehen in einer eigenen Gruppe und zählen nicht zum Median. Hohle Punkte: weniger als 20 Familien im Zeitraum.</p>
+    <p class="ofb-note" data-ort="Horneburg Ahsen Kreis">Familien des OFB mit genauem Heiratsdatum und mindestens einem getauften Kind mit genauem Datum. Gezählt wird das früheste bekannte Kind: sein Geburtsdatum, wenn es im Taufeintrag vermerkt ist (meist ab etwa 1800), sonst das Taufdatum (meist 0–3 Tage nach der Geburt). Ein früheres Kind, das anderswo getauft wurde, nicht verzeichnet oder nicht zugeordnet ist, fehlt; lange Abstände sind deshalb mit Vorsicht zu lesen. Kinder vor der Hochzeit stehen in einer eigenen Gruppe und zählen nicht zum Median. Hohle Punkte: weniger als 20 Familien im Zeitraum.</p>
   </section>
 
   <section class="ofb-card" id="heiratsalter">
     <h2>Heiratsalter nach Zeitpunkt der Hochzeit</h2>
-    <div class="ofb-bar" data-ort="Horneburg Datteln Ahsen">
+    <p class="kreisumfang" data-ort="Kreis" hidden>Datengrundlage · Horneburg, Datteln und Ahsen</p>
+    <div class="ofb-bar" data-ort="Horneburg Datteln Ahsen Kreis">
       <select class="dash-select" id="ehe" aria-label="Welche Ehen">
         <option value="erste">erste Ehe</option>
         <option value="wieder">Wiederheirat (Witwer, Witwen)</option>
       </select>
     </div>
-    <div class="ofb-legend" data-ort="Horneburg Datteln Ahsen">
+    <div class="ofb-legend" data-ort="Horneburg Datteln Ahsen Kreis">
       <span><i class="ofb-sw" data-serie="0"></i>Männer</span>
       <span><i class="ofb-sw" data-serie="1"></i>Frauen</span>
     </div>
-    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="heiratchart" data-source="heiratsalter" data-ort="Horneburg Datteln Ahsen"></div>
+    <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="heiratchart" data-source="heiratsalter" data-ort="Horneburg Datteln Ahsen Kreis"></div>
     <p class="ofb-err" data-ort="Waltrop Oer" hidden>Das Heiratsalter lässt sich berechnen, sobald Heiraten mit Altersangabe erfasst oder mit den Taufen verknüpft sind.</p>
-    <p class="ofb-note" data-ort="Horneburg Datteln Ahsen">Durchschnittsalter von Bräutigam und Braut bei Hochzeiten (Kirchenbuch, in Horneburg ab 1874 auch Standesamt). Das Alter stammt aus der Taufe, wenn sie der Person im OFB zugeordnet ist (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Alters- oder Geburtsangabe im Heiratseintrag; die meisten Heiratseinträge vor etwa 1810 nennen kein Alter. In Datteln stammt das Alter bisher immer aus dem Heiratseintrag, weil die Heiraten noch nicht mit den Taufen verknüpft sind; unsicher gelesene Angaben zählen nicht. Kirchliche und standesamtliche Trauung desselben Paares zählen einmal. Wiederheirat: Der Eintrag nennt Witwer oder Witwe, oder die Person hat im OFB schon früher geheiratet. Eine frühere Ehe anderswo ist nicht immer erkennbar, einzelne Wiederheiraten können deshalb als erste Ehe zählen. Wiederheiraten sind selten und deshalb je 50 Jahre zusammengefasst. Hohle Punkte: weniger als 20 Personen, Zeiträume mit weniger als 5 fehlen. <span data-n="heiratstand"></span></p>
+    <p class="ofb-note" data-ort="Horneburg Datteln Ahsen Kreis">Durchschnittsalter von Bräutigam und Braut bei Hochzeiten (Kirchenbuch, in Horneburg ab 1874 auch Standesamt). Das Alter stammt aus der Taufe, wenn sie der Person im OFB zugeordnet ist (Geburtstag aus dem Taufeintrag, sonst Taufdatum), sonst aus der Alters- oder Geburtsangabe im Heiratseintrag; die meisten Heiratseinträge vor etwa 1810 nennen kein Alter. In Datteln stammt das Alter bisher immer aus dem Heiratseintrag, weil die Heiraten noch nicht mit den Taufen verknüpft sind; unsicher gelesene Angaben zählen nicht. Kirchliche und standesamtliche Trauung desselben Paares zählen einmal. Wiederheirat: Der Eintrag nennt Witwer oder Witwe, oder die Person hat im OFB schon früher geheiratet. Eine frühere Ehe anderswo ist nicht immer erkennbar, einzelne Wiederheiraten können deshalb als erste Ehe zählen. Wiederheiraten sind selten und deshalb je 50 Jahre zusammengefasst. Hohle Punkte: weniger als 20 Personen, Zeiträume mit weniger als 5 fehlen. <span data-n="heiratstand"></span></p>
   </section>
 
   <section class="ofb-card" id="vornamen">
     <h2>Vornamen-Moden: die 15 häufigsten Namen je Jahrzehnt</h2>
+    <p class="kreisumfang" data-ort="Kreis" hidden>Datengrundlage · Horneburg, Datteln, Waltrop, Ahsen und Oer</p>
     <div class="ofb-bar">
       <select class="dash-select" id="geschlecht" aria-label="Geschlecht">
         <option value="Jungen">Jungen</option>
@@ -2175,23 +2233,24 @@ body.netz-vollbild-offen { overflow: hidden; }
     </div>
     <p class="ofb-note">Alle Bücher der Pfarrei bei Matricula, Stand 7.12.2026, dazu die erfassten Standesamtsregister. Offen sind Tauf-, Heirats- und Sterbebücher, die noch nicht erfasst sind. Ergänzend sind Abschriften, Register, Firmungen und historische Einträge. Zeitraum laut Matricula; bei erfassten Büchern zeigt der Tooltip die Jahre der erfassten Einträge. KB014 Horneburg (Kinder-Sterbefälle, Aldekerk) ist ausgeschlossen.</p>
     <h3 class="ofb-h3">Verknüpfungsvorschläge</h3>
-    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Verknüpfungsvorschläge gibt es bisher für Horneburg, Ahsen und Oer. Für Datteln und Waltrop entstehen sie, sobald Taufen, Heiraten und Sterbefälle erfasst und verglichen sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
-    <div class="ofb-legend" data-ort="Horneburg Ahsen Oer">
+    <p class="ofb-err" data-ort="Waltrop" hidden>Verknüpfungsvorschläge gibt es bisher für Horneburg, Datteln, Ahsen und Oer. Für Waltrop entstehen sie, sobald Taufen, Heiraten und Sterbefälle erfasst und verglichen sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
+    <div class="ofb-legend" data-ort="Horneburg Datteln Ahsen Oer Kreis">
       <span><i class="ofb-sw ofb-sw-dick" data-serie="1"></i>offen</span>
       <span><i class="ofb-sw ofb-sw-dick" data-serie="0"></i>Ja</span>
       <span><i class="ofb-sw ofb-sw-dick" data-serie="2"></i>Nein</span>
     </div>
-    <div class="ofb-chart dash-skeleton" data-draw="entschchart" data-source="entscheidungen" data-ort="Horneburg Ahsen Oer"></div>
-    <p class="ofb-note" data-ort="Horneburg Ahsen Oer">Offen sind Vorschläge aus verknuepfung_vorschlaege.csv ohne Entscheidung und Einträge mit „?“ in verknuepfungen_manuell.csv. Ja/Nein: Entscheidungen von Jörg.</p>
+    <div class="ofb-chart dash-skeleton" data-draw="entschchart" data-source="entscheidungen" data-ort="Horneburg Datteln Ahsen Oer Kreis"></div>
+    <p class="ofb-note" data-ort="Horneburg Datteln Ahsen Oer Kreis">Offen sind Vorschläge aus verknuepfung_vorschlaege.csv ohne Entscheidung und Einträge mit „?“ in verknuepfungen_manuell.csv. Ja/Nein: Entscheidungen von Jörg.</p>
   </section>
 
   <details id="methode">
     <summary>Quellen und Methode</summary>
+    <p data-ort="Kreis" hidden>Die Auswertungen beziehen sich auf die bisher erfassten Ortsfamilienbücher im Kreis Recklinghausen. Für Zeitreihen und Namenshäufigkeiten zählen die Einträge der einzelnen Orte. Das Familiennetz fasst belegte Identitäten ortsübergreifend zusammen. Waltrop ist mit seinen Quellen und Einträgen vertreten, hat aber noch kein Familiennetz.</p>
     <p data-ort="Horneburg">Grundlage sind die katholischen Kirchenbücher von St. Maria Magdalena Horneburg (Matricula, Bistumsarchiv Münster) und für die Sterbefälle 1874–1938 die Register des Standesamts Waltrop (Landesarchiv NRW), wie sie im Projekt transkribiert sind. Gezählt wird nach dem Datum des Eintrags (Taufe, Trauung, Tod bzw. Begräbnis). Lücken und Sprünge in den Kurven können auch an fehlenden oder schwer lesbaren Seiten liegen. Die Familiennamen sind für diese Übersicht nach Schreibvarianten zusammengefasst; in den Daten bleiben sie quellengetreu.</p>
     <p data-ort="Datteln" hidden>Grundlage sind die Tauf- und Heiratsbücher von St. Amandus Datteln (Matricula, Bistumsarchiv Münster), wie sie im Projekt transkribiert sind. Gezählt wird nach dem Tauf- bzw. Heiratsdatum. Die Familiennamen sind für diese Übersicht nach gleich klingenden Schreibweisen zusammengefasst; in den Daten bleiben sie quellengetreu.</p>
     <p data-ort="Waltrop" hidden>Grundlage sind die erfassten Taufen und die Sterbeeinträge (mit Totgeburten und namenlos verstorbenen Kindern) aus den Kirchenbüchern von St. Peter Waltrop (Matricula, Bistumsarchiv Münster). Gezählt wird nach dem Tauf- oder Sterbedatum. Fehlt das Sterbedatum, zählt das Begräbnisdatum.</p>
     <p data-ort="Ahsen" hidden>Grundlage sind die katholischen Kirchenbücher von St. Marien Ahsen (Matricula, Bistumsarchiv Münster): alle 7 Taufbücher (1715–1901, Dubletten zusammengeführt) sowie die erfassten Heirats- und Sterbebücher. Gezählt wird nach dem Datum des Eintrags (Taufe, Trauung, Tod bzw. Begräbnis); Taufen und Heiraten sind bereits automatisch verknüpft (eindeutige Fälle) bzw. als Vorschläge für Jörg aufbereitet.</p>
-    <p data-ort="Oer" hidden>Grundlage sind die katholischen Kirchenbücher von St. Peter und Paul in Oer (Matricula: Oer-Erkenschwick, Bistumsarchiv Münster), soweit sie erfasst sind. Gezählt wird nach dem Datum des Eintrags (Taufe, Trauung, Tod bzw. Begräbnis). Die Einträge sind noch nicht zu Personen und Familien verknüpft, deshalb gibt es für Oer noch kein Familiennetz. Die Familiennamen sind nur für diese Übersicht nach Schreibvarianten zusammengefasst. In den Daten bleiben sie quellengetreu.</p>
+    <p data-ort="Oer" hidden>Grundlage sind die katholischen Kirchenbücher von St. Peter und Paul in Oer (Matricula: Oer-Erkenschwick, Bistumsarchiv Münster), soweit sie erfasst sind. Gezählt wird nach dem Datum des Eintrags (Taufe, Trauung, Tod bzw. Begräbnis). Die Familiennamen sind nur für diese Übersicht nach Schreibvarianten zusammengefasst. In den Daten bleiben sie quellengetreu.</p>
   </details>
 </div>
 
@@ -2516,8 +2575,8 @@ dash.draw('kinderchart', (el) => {
   const d = dash.data('kindersterblichkeit');
   if (!window.ofbStatus(el, d.status)) return;
   el.replaceChildren();
-  if (!window.ofbF(d.data).length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind bisher nur Taufen erfasst. Die Kindersterblichkeit lässt sich erst berechnen, wenn auch die Sterbebücher erfasst und den Taufen zugeordnet sind.'); return; }
-  const rows = window.ofbF(d.data).map((r) => ({dz: +r.Jahrzehnt, n: +r.Getauft, u1: +r.Tod_unter_1, u5: +r.Tod_unter_5}))
+  if (!window.ofbEinzel(d.data).length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind bisher nur Taufen erfasst. Die Kindersterblichkeit lässt sich erst berechnen, wenn auch die Sterbebücher erfasst und den Taufen zugeordnet sind.'); return; }
+  const rows = window.ofbEinzel(d.data).map((r) => ({dz: +r.Jahrzehnt, n: +r.Getauft, u1: +r.Tod_unter_1, u5: +r.Tod_unter_5}))
     .filter((r) => r.n > 0).map((r) => ({...r, p1: r.u1 / r.n, p5: r.u5 / r.n}));
   const W = Math.max(280, el.clientWidth), H = 300, m = {t: 10, r: 14, b: 26, l: 40};
   const x = d3.scaleLinear().domain(d3.extent(rows, (r) => r.dz)).range([m.l, W - m.r]);
@@ -2587,11 +2646,11 @@ dash.draw('lebenchart', (el) => {
   const status = d.status === 'ok' ? a.status : d.status;
   if (!window.ofbStatus(el, status)) return;
   el.replaceChildren();
-  const rows = window.ofbF(d.data).map((r) => ({jahr: +r.Geburt.slice(0, 4), g: r.Geschlecht, alter: +r.Alter, tod: +r.Tod.slice(0, 4)}));
+  const rows = window.ofbEinzel(d.data).map((r) => ({jahr: +r.Geburt.slice(0, 4), g: r.Geschlecht, alter: +r.Alter, tod: +r.Tod.slice(0, 4)}));
   if (!rows.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind bisher keine Sterbefälle erfasst.'); return; }
   // tragfähige Geburtsjahrzehnte: Sterbefälle mit Alter in allen folgenden Jahrzehnten zu mind. 75 %;
   // gefüllt, wenn bis zum Ende der Erfassung alle 85 Jahre alt werden konnten, hohl bei 75 Jahren
-  const abd = new Map(window.ofbF(a.data).map((r) => [+r.Jahrzehnt, +r.Mit_Alter / Math.max(1, +r.Verstorbene)]));
+  const abd = new Map(window.ofbEinzel(a.data).map((r) => [+r.Jahrzehnt, +r.Mit_Alter / Math.max(1, +r.Verstorbene)]));
   const letztes = d3.max(rows, (r) => r.tod);
   const gedeckt = (dz) => d3.range(dz, Math.min(dz + 90, Math.floor(letztes / 10) * 10) + 1, 10).every((j) => (abd.get(j) || 0) >= 0.75);
   const ab = +(document.querySelector('#lebenab') || {value: 0}).value;
@@ -2614,7 +2673,7 @@ dash.draw('heiratchart', (el) => {
   const d = dash.data('heiratsalter');
   if (!window.ofbStatus(el, d.status)) return;
   el.replaceChildren();
-  const alle = window.ofbF(d.data).map((r) => ({jahr: +r.Heirat.slice(0, 4), g: r.Geschlecht, ehe: r.Ehe, alter: +r.Alter}));
+  const alle = window.ofbEinzel(d.data).map((r) => ({jahr: +r.Heirat.slice(0, 4), g: r.Geschlecht, ehe: r.Ehe, alter: +r.Alter}));
   if (!alle.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind bisher keine Heiraten erfasst.'); return; }
   const ehe = (document.querySelector('#ehe') || {value: 'erste'}).value;
   const rows = alle.filter((r) => r.ehe === ehe);
@@ -2638,7 +2697,7 @@ window.ofbKindGruppen = [['vor der Hochzeit', -Infinity, 0], ['0–7', 0, 8], ['
 window.ofbKindDaten = () => {
   const d = dash.data('erstes_kind');
   if (d.status !== 'ok') return {status: d.status, rows: []};
-  return {status: 'ok', rows: window.ofbF(d.data).map((r) => ({fam: r.Familie, jahr: +r.Heirat.slice(0, 4), m: +r.Monate, art: r.Datum_Art}))};
+  return {status: 'ok', rows: window.ofbEinzel(d.data).map((r) => ({fam: r.Familie, jahr: +r.Heirat.slice(0, 4), m: +r.Monate, art: r.Datum_Art}))};
 };
 
 dash.draw('kindabstand', (el) => {
@@ -2764,7 +2823,7 @@ dash.draw('tuchart', (el) => {
   if (!window.ofbStatus(el, d.status)) return;
   el.replaceChildren();
   const kl = document.querySelector('#tualter')?.value || 'alle';
-  const alle = window.ofbF(d.data).map((r) => ({dz: +r.Jahrzehnt, k: r.Altersklasse, g: r.Gruppe, n: +r.Anzahl}));
+  const alle = window.ofbEinzel(d.data).map((r) => ({dz: +r.Jahrzehnt, k: r.Altersklasse, g: r.Gruppe, n: +r.Anzahl}));
   if (!alle.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind die Sterbebücher noch nicht erfasst.'); return; }
   const dek = Array.from(new Set(alle.map((r) => r.dz))).sort((a, b) => a - b);
   const wahl = alle.filter((r) => kl === 'alle' || r.k === kl);
@@ -2775,7 +2834,7 @@ dash.draw('tuchart', (el) => {
   const gruppen = Array.from(summe).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([g]) => g);
   // zusätzliche Zeile: Mütter, die um eine Geburt starben (überschneidet sich mit den Ursachen)
   const MZ = 'Mutter starb um eine Geburt';
-  const mAlle = mk.status === 'ok' ? window.ofbF(mk.data).map((r) => ({dz: +r.Jahrzehnt, k: r.Altersklasse, g: r.Gruppe, n: +r.Anzahl})) : [];
+  const mAlle = mk.status === 'ok' ? window.ofbEinzel(mk.data).map((r) => ({dz: +r.Jahrzehnt, k: r.Altersklasse, g: r.Gruppe, n: +r.Anzahl})) : [];
   const mWahl = mAlle.filter((r) => kl === 'alle' || r.k === kl);
   const mDz = d3.rollup(mWahl.filter((r) => dek.includes(r.dz)), (v) => d3.sum(v, (r) => r.n), (r) => r.dz);
   const mZellen = Array.from(mDz, ([dz, n]) => ({g: MZ, dz, n, t: proDz.get(dz) || 0, a: proDz.get(dz) ? n / proDz.get(dz) : 0, extra: true,
@@ -2828,7 +2887,7 @@ dash.draw('tuchart', (el) => {
     .on('pointerleave', () => tip.weg());
   const st = document.querySelector('[data-n="tustand"]');
   if (st && ab.status === 'ok') {
-    const z = window.ofbF(ab.data).filter((r) => dek.includes(+r.Jahrzehnt));
+    const z = window.ofbEinzel(ab.data).filter((r) => dek.includes(+r.Jahrzehnt));
     const s = d3.sum(z, (r) => +r.Sterbeeintraege), u = d3.sum(z, (r) => +r.Mit_Ursache);
     let text = `${dek[0]}–${dek[dek.length - 1] + 9} nennen ${window.ofbZahl(u)} von ${window.ofbZahl(s)} Sterbeeinträgen eine Ursache (${window.ofbProz(u / s)}).`;
     if (mAlle.length) {
@@ -2846,7 +2905,7 @@ dash.draw('berufchart', (el) => {
   if (!window.ofbStatus(el, d.status)) return;
   el.replaceChildren();
   const gs = document.querySelector('#bgeschl')?.value || 'm', eb = document.querySelector('#bebene')?.value || 'feld';
-  const alle = window.ofbF(d.data).map((r) => ({dz: +r.Jahrzehnt, s: r.Geschlecht, f: r.Berufsfeld, b: r.Beruf, n: +r.Personen}));
+  const alle = window.ofbEinzel(d.data).map((r) => ({dz: +r.Jahrzehnt, s: r.Geschlecht, f: r.Berufsfeld, b: r.Beruf, n: +r.Personen}));
   if (!alle.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' sind die Berufe noch nicht ausgewertet.'); return; }
   // Jahrzehnte mit genug Angaben (mindestens 20 Personen insgesamt), für Männer und Frauen gleich
   const jeDz = d3.rollup(alle, (v) => d3.sum(v, (r) => r.n), (r) => r.dz);
@@ -2920,7 +2979,7 @@ dash.draw('quellzeit', (el) => {
   if (!window.ofbStatus(el, d.status)) return;
   const fokus = document.activeElement?.closest?.('.qz') ? document.activeElement.dataset.key : null;
   el.replaceChildren();
-  const rows = window.ofbF(d.data);
+  const rows = window.ofbEinzel(d.data);
   if (!rows.length) { window.ofbLeer(el, 'Für ' + window.ofbOrt() + ' ist noch keine Quelle erfasst.'); return; }
   const spannen = (s) => (s || '').split(',').filter(Boolean).map((t) => t.split('-').map(Number));
   const vereinen = (liste) => {
@@ -2929,7 +2988,7 @@ dash.draw('quellzeit', (el) => {
     return r;
   };
   const blatt = (r) => ({
-    key: r.Kategorie + '/' + r.Band + '/' + r.Signatur + '/' + r.Art, name: r.Signatur, zusatz: r.Art, link: r.Link, r,
+    key: r.Ort + '/' + r.Kategorie + '/' + r.Band + '/' + r.Signatur + '/' + r.Art, name: r.Signatur, zusatz: r.Art, link: r.Link, r,
     arten: [r.Art], hell: spannen(r.Spannen), kraeftig: r.Von ? [[+r.Von, +r.Bis]] : [], arbeit: r.Stand.startsWith('in Arbeit')
   });
   const gruppe = (key, name, zusatz, kinder) => ({
@@ -2941,20 +3000,24 @@ dash.draw('quellzeit', (el) => {
   const start = (k) => d3.min([...k.hell, ...k.kraeftig], (s) => s[0]) ?? 9999;
   const artFolge = ['Taufen', 'Heiraten', 'Sterbefälle'];
   const katFolge = ['Kirchenbücher', 'Standesamt', 'Zivilstandsregister', 'Register', 'Abschriften', 'Auswärtige Kirchenbücher', 'Entnazifizierungs- und NS-Akten'];
-  const baum = d3.groups(rows, (r) => r.Kategorie).map(([kat, kr]) => {
+  const kategorien = (liste, prefix) => d3.groups(liste, (r) => r.Kategorie).map(([kat, kr]) => {
     const baende = d3.groups(kr, (r) => r.Band).map(([band, br]) => {
       const rang = (k) => artFolge.includes(k.r.Art) ? artFolge.indexOf(k.r.Art) : 9;
       const teile = br.map(blatt).sort((a, b) => rang(a) - rang(b) || start(a) - start(b));
       if (teile.length === 1 && kat !== 'Auswärtige Kirchenbücher') return teile[0];
-      const g = gruppe(kat + '/' + band, band, '', teile);
+      const g = gruppe(prefix + kat + '/' + band, band, '', teile);
       g.zusatz = g.arten.join(', ');
       return g;
     }).sort((a, b) => start(a) - start(b) || d3.ascending(a.name, b.name));
-    const g = gruppe(kat, kat, '', baende);
+    const g = gruppe(prefix + kat, kat, '', baende);
     g.zusatz = g.blaetter.length + (kat === 'Entnazifizierungs- und NS-Akten' ? ' Akten' : g.blaetter.length === 1 ? ' Buch' : ' Bücher');
     return g;
   }).sort((a, b) => (katFolge.indexOf(a.name) + 99) % 99 - (katFolge.indexOf(b.name) + 99) % 99);
 
+  const baum = window.ofbOrt() === 'Kreis'
+    ? d3.groups(rows, r => r.Ort).map(([ort, quellen]) =>
+      gruppe(ort, ort, quellen.length + ' Quellen', kategorien(quellen, ort + '/')))
+    : kategorien(rows, '');
   const alle = baum.flatMap((k) => [...k.hell, ...k.kraeftig]);
   const x0 = d3.min(alle, (s) => s[0]), x1 = d3.max(alle, (s) => s[1]) + 1;
   const pos = (j) => ((j - x0) / (x1 - x0) * 100) + '%';
@@ -3047,14 +3110,14 @@ dash.draw('quellsumme', (el) => {
   const d = dash.data('quellen');
   if (d.status !== 'ok') { el.textContent = '—'; if (d.status !== 'loading') el.classList.remove('dash-skeleton'); return; }
   el.classList.remove('dash-skeleton');
-  const q = window.ofbF(d.data);
+  const q = window.ofbEinzel(d.data);
   const n = (f) => q.filter((r) => f(window.ofbStandArt(r.Stand))).length;
   const haupt = q.filter((r) => ['erfasst', 'arbeit', 'offen'].includes(window.ofbStandArt(r.Stand)));
   const offenQ = q.filter((r) => r.Stand === 'offen');
   const offenBilder = offenQ.every((r) => +r.Bilder > 0) ? d3.sum(offenQ, (r) => +r.Bilder) : 0;
   el.replaceChildren();
   const b = (t) => { const e = document.createElement('b'); e.textContent = t; return e; };
-  el.append(document.createTextNode(window.ofbOrt() + ': '), b(String(n((s) => s === 'erfasst'))), document.createTextNode(' von ' + haupt.length + ' Tauf-, Heirats- und Sterbebüchern bzw. Registern erfasst, '),
+  el.append(document.createTextNode((window.ofbOrt() === 'Kreis' ? 'Kreis Recklinghausen' : window.ofbOrt()) + ' · '), b(String(n((s) => s === 'erfasst'))), document.createTextNode(' von ' + haupt.length + ' Tauf-, Heirats- und Sterbebüchern bzw. Registern erfasst, '),
     b(String(n((s) => s === 'arbeit'))), document.createTextNode(' in Arbeit, '), b(String(n((s) => s === 'offen'))), document.createTextNode(' offen'));
   if (offenBilder) el.append(document.createTextNode(' (zusammen '), b(window.ofbZahl(offenBilder)), document.createTextNode(' Bilder)'));
   el.append(document.createTextNode('. Dazu ' + n((s) => s === 'ergänzend') + ' ergänzende Bücher' + (n((s) => s === 'ausgeschlossen') ? ', ' + n((s) => s === 'ausgeschlossen') + ' ausgeschlossen' : '') + '.'));
@@ -3069,12 +3132,16 @@ dash.draw('quellentab', (tb) => {
   }
   const f = document.querySelector('#qfilter')?.value || 'offen';
   const zeigen = (r) => { const a = window.ofbStandArt(r.Stand); return f === 'alle' || (f === 'offen' ? a === 'offen' : (a === 'erfasst' || a === 'arbeit')); };
-  const rows = window.ofbF(d.data).filter(zeigen);
+  const rows = window.ofbEinzel(d.data).filter(zeigen);
   if (!rows.length) { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 7; td.textContent = 'Keine Bücher in dieser Auswahl.'; return; }
   for (const r of rows) {
     const tr = tb.insertRow(); tr.dataset.key = `${r.Ort},${r.Signatur},${r.Art}`;
     for (const k of ['Signatur', 'Art', 'Zeitraum', 'Bilder', 'Eintraege', 'Stand', 'Bemerkung']) {
       const td = tr.insertCell();
+      if (k === 'Signatur' && window.ofbOrt() === 'Kreis') {
+        td.append(r.Ort + ' · ');
+        if (!r.Link) { td.append(r.Signatur); continue; }
+      }
       if (k === 'Signatur' && r.Link) {
         const a = document.createElement('a'); a.href = r.Link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.Signatur; td.append(a);
       } else if (k === 'Bilder' || k === 'Eintraege') {

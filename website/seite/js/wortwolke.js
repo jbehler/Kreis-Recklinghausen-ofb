@@ -44,7 +44,7 @@
       if (eintraege[0].pid) {
         kopf.prepend(ofbMerkliste.kaestchen(id, titel));
         const aktionen = element('div', '', 'wortaktionen');
-        const ziel = '#Horneburg/netz/' + encodeURIComponent(id);
+        const ziel = '#' + window.ofbOrt() + '/netz/' + encodeURIComponent(id);
         for (const [text, pfad] of [['Nachfahren', '/nachfahren'], ['Vorfahren', '/vorfahren'], ['Familiennetz', '/merken']]) {
           const link = element('a', text);
           if (pfad === '/merken') link.title = 'Im Familiennetz anzeigen und merken';
@@ -112,7 +112,7 @@
     if (zugeordnet + zusaetzlich) {
       const netz = element('button', 'Im Familiennetz anzeigen');
       netz.onclick = () => {
-        location.hash = 'Horneburg/netz/name/' + encodeURIComponent(name);
+        location.hash = ort + '/netz/name/' + encodeURIComponent(name);
         window.scrollTo(0, 0);
       };
       kopf.append(netz);
@@ -121,7 +121,7 @@
     zurueck.href = '#' + ort + '/namen/wolke';
     kopf.append(zurueck);
     el.replaceChildren(kopf);
-    if (ort === 'Horneburg') {
+    if (ort === 'Horneburg' || ort === 'Kreis') {
       const hinweis = zugeordnet + (zugeordnet === 1 ? ' Person mit Nennungen' : ' Personen mit Nennungen') +
         (zusaetzlich ? ' · ' + zusaetzlich + (zusaetzlich === 1 ? ' weitere Person' : ' weitere Personen') + ' im Ortsfamilienbuch' : '');
       el.append(element('p', hinweis + '. Im Netz wird jede Person einmal markiert.'));
@@ -132,7 +132,9 @@
       const datum = b.datum.replace(/^(\d{4})-(\d{2})-(\d{2})$/, '$3.$2.$1');
       const rolle = {Vater: 'Taufe · Vater', Mutter: 'Taufe · Mutter', Braut: 'Heirat · Braut', Bräutigam: 'Heirat · Bräutigam'}[b.rolle] || b.rolle;
       const person = element('span', b.name);
-      if (ort === 'Horneburg') person.append(element('small', b.pid || 'Ohne eindeutige Zuordnung'));
+      if (ort === 'Horneburg' || ort === 'Kreis') {
+        person.append(element('small', [b.ort, b.pid || 'Ohne eindeutige Zuordnung'].filter(Boolean).join(' · ')));
+      }
       const quelle = element('span');
       if (/^https:\/\/(data\.matricula-online\.eu|dfg-viewer\.de|www\.archive\.nrw\.de)\//.test(b.link)) {
         const a = element('a', b.id + ' ↗');
