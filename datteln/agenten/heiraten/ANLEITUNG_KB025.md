@@ -76,3 +76,4 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - Pfarrer „derselbe“: Wortlaut mit Auflösung, „Pfarrer: „derselbe“ (Kpl. Natrop ex deleg. Jansen par.)“.
 - „ja“ und „nein“ bei „schon verehelicht“ übereinander: „Br. Witwer?“ bzw. „Braut Witwe?“, Witwenstand unter Unsicher, Befund in der Bemerkung.
 - Lesehilfe: Das Schluss-n in Jansens „den“ trägt oft einen Punkt, „den 9.“ sieht dann wie „19.“ aus. „lebt“ sieht wie „coxt“ aus. Geistliche dieser Jahre neben Jansen: Kpl. Natrop, Vikar Hockenbeck.
+- Umlautstriche über dem o beachten: Der Name aus Natrop lautet auf Bild 64 und 74 „Jöemann“, nicht „Joemann“. Jede Stelle am Bild prüfen, nicht angleichen.
