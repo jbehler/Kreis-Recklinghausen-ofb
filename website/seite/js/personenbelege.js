@@ -1,8 +1,10 @@
 // Personendaten und Quelldarstellung für Karten und eigenständige Seiten.
 const ofbPersonen = (() => {
   const datumText = d => d.replace(/^(\d{4})-(\d{2})-(\d{2})/, '$3.$2.$1').replace(/^(\d{4})-(\d{2})/, '$2.$1');
-  const kreis = () => location.hash.startsWith('#Kreis/netz') || new URLSearchParams(location.search).get('netz') === 'kreis';
-  const adresse = id => 'person.html?id=' + encodeURIComponent(id) + (kreis() ? '&netz=kreis' : '');
+  const netz = () => window.ofbNetzOrt?.(window.ofbOrt()) ||
+    ({kreis: 'Kreis', horneburgplus: 'HorneburgPlus'}[new URLSearchParams(location.search).get('netz')]);
+  const kreis = () => ['Kreis', 'HorneburgPlus'].includes(netz());
+  const adresse = id => 'person.html?id=' + encodeURIComponent(id) + (kreis() ? '&netz=' + netz().toLowerCase() : '');
   const art = q => q.proklamation ? 'Aufgebot' : q.art;
   // Horneburg: I00123, A00001. Datteln: DAT00123. Ahsen: AHS00123. Oer: OER00123. Statt der ID geht auch die Taufe (AHS_KB009-031-03)
   // oder die Heirat mit Rolle (AHS_KB013-032-05:B).
@@ -87,7 +89,7 @@ const ofbPersonen = (() => {
       const zeile = element('p', 'Ortsnetze · ');
       for (const [pid, ortsname] of Object.entries(orte)) {
         const a = element('a', ortsname + ' (' + pid + ')');
-        a.href = './#' + ortsname + '/netz/' + pid;
+        a.href = './' + (ortsname === 'Horneburg' ? '?netz=ort' : '') + '#' + ortsname + '/netz/' + pid;
         if (zeile.children.length) zeile.append(' · ');
         zeile.append(a);
       }
@@ -150,7 +152,7 @@ const ofbPersonen = (() => {
     if (!eigene.length && !ids.length && !texte.length && !akten.length && !wikitree.length && !zeitungen.length) inhalt.append('Keine Belege hinterlegt.');
   }
 
-  return {kreis, adresse, art, datumText, element, festeId, gueltig, laden, link, ort, zeichnen, zuordnungstexte};
+  return {kreis, netz, adresse, art, datumText, element, festeId, gueltig, laden, link, ort, zeichnen, zuordnungstexte};
 })();
 
 // Die Belege werden erst bei der Personenauswahl geladen.

@@ -167,14 +167,29 @@ def vereinigen(ids, karten, daten, ort_von, gruende):
     return p
 
 
-def bauen(ziel, namen, stamm, lies, netz_gruppen, netz_kurznamen):
-    from netzwerk import netz_berechnen
-    register, verlauf, netze, ort_von, geschlecht = {}, {}, {}, {}, {}
+def zuordnungen(lies):
+    """Die Wortwolke und die Netze verwenden dieselben Personen-IDs."""
+    register, verlauf, ort_von = {}, {}, {}
     for ort in ORTE:
         pfad = WURZEL / ort.lower()
         register[ort] = {z["Erwaehnung"]: z["PID"] for z in lies(pfad / "pid_register.csv")}
+        ort_von.update(dict.fromkeys(register[ort].values(), ort))
         if (pfad / "pid_verlauf.csv").exists():
             verlauf.update({z["PID"]: z["Nachfolger"] for z in lies(pfad / "pid_verlauf.csv")})
+    return identitaeten(lies(WURZEL / "kreis/verknuepfungen.csv"), register, verlauf, ort_von)
+
+
+def verbundene_knoten(knoten, ausgang):
+    """Nur vollständige Komponenten mit mindestens einer Person aus dem Ortsnetz."""
+    gruppen = {k[5] for k in knoten if not k[4] and k[0] in ausgang}
+    return {k[0] for k in knoten if k[5] in gruppen}
+
+
+def bauen(ziel, namen, stamm, alias, aktiv, netznamen, netz_gruppen, netz_kurznamen):
+    from netzwerk import netz_berechnen
+    from ortsstammbaum import erzeugen
+    netze, ort_von, geschlecht = {}, {}, {}
+    for ort in ORTE:
         suffix = "" if ort == "Horneburg" else "_" + ort.lower()
         n = netze[ort] = json.loads((ziel / f"familiennetz{suffix}.json").read_text(encoding="utf-8"))
         n["_aus"] = {k[0]: k[8] for k in n["knoten"]}
@@ -185,9 +200,10 @@ def bauen(ziel, namen, stamm, lies, netz_gruppen, netz_kurznamen):
                     raise ValueError(f"Doppelte Orts-ID {k[0]}")
                 ort_von[k[0]] = ort
 
-    alias, aktiv = identitaeten(lies(WURZEL / "kreis/verknuepfungen.csv"), register, verlauf, ort_von)
     gruppen, gruende = defaultdict(list), defaultdict(list)
     for a, b, status, grund in aktiv:
+        if a not in ort_von or b not in ort_von:
+            raise ValueError(f"Person fehlt im gebauten Netz bei {a} / {b}")
         art = "bestätigt" if status == "J" else "automatisch zugeordnet"
         text = re.sub(r"\[\[([^]]+)\]\]", r"(\1)", grund)
         gruende[alias.get(a, a)].append(f"Kreisnetz · {a} und {b} ({art}). {text}")
@@ -282,10 +298,32 @@ def bauen(ziel, namen, stamm, lies, netz_gruppen, netz_kurznamen):
         daten["quellenanzahl"][pid] = [len(p["quellen"]) + len({a["signatur"] for a in p.get("akten", [])}) + len(p.get("zeitungen", [])), len(p["weitere"])]
     daten["orte"] = {pid: personen[pid]["orte"] for pid in gruppen}
     daten["weitereNamen"] = {pid: personen[pid].get("weitereNamen", []) for pid in gruppen}
-    daten["gruppen"] = netz_gruppen(daten["knoten"], namen, "Kreis",
-                                   (stamm[i] for i, p in personen.items() if not p["auswaertig"]))
-    daten["kurz"] = netz_kurznamen(daten["knoten"], (stamm[i] for i in personen), paare)
-    for datei, inhalt in (("familiennetz_kreis", daten), ("kreis_personen", dict(alias=alias, personen=neu))):
+    daten["netznamen"] = netznamen["Kreis"]
+
+    # Das reine Ortsnetz bleibt verfügbar. Für die erweiterte Ansicht nur die
+    # tatsächlich verbundenen Zweige neu anordnen und eigene PDF-Tafeln bauen.
+    lokal = netze["Horneburg"]
+    ausgang = {alias.get(pid, pid) for pid, ort in ort_von.items() if ort == "Horneburg"}
+    verbunden = verbundene_knoten(daten["knoten"], ausgang)
+    erweitert = netz_berechnen({i: s for i, s in saetze.items() if i in verbunden})[3]
+    for feld in ("heiraten", "lebensdaten", "geschlecht", "wikitree", "lebensjahre", "quellenanzahl",
+                 "orte", "weitereNamen"):
+        erweitert[feld] = {i: v for i, v in daten[feld].items() if i in verbunden}
+    erweitert["eintraege"] = {k: i for k, i in daten["eintraege"].items() if i in verbunden}
+    erweitert["netznamen"] = {name: sorted({alias.get(i, i) for i in ids})
+                              for name, ids in netznamen["Horneburg"].items()}
+    erweitert["ortsbestand"] = dict(personen=sum(t[0] for t in lokal["teile"]), haupt=lokal["teile"][0][0])
+    katalog = {}
+    for ort, netz in (("Kreis", daten), ("HorneburgPlus", erweitert)):
+        bestand = {k[0]: stamm[k[0]] for k in netz["knoten"] if not k[4]}
+        netz["gruppen"] = netz_gruppen(netz["knoten"], namen, "Kreis" if ort == "Kreis" else "Horneburg",
+                                       (p for i, p in bestand.items() if not personen[i]["auswaertig"]))
+        netz["kurz"] = netz_kurznamen(netz["knoten"], bestand.values(), paare)
+        katalog[ort] = erzeugen(ziel.parent, ort, netz, bestand)
+        netz["ortsstammbaeume"] = [g["id"] for g in katalog[ort]]
+    for datei, inhalt in (("familiennetz_kreis", daten), ("familiennetz_horneburgplus", erweitert),
+                          ("kreis_personen", dict(alias=alias, personen=neu))):
         (ziel / (datei + ".json")).write_text(json.dumps(inhalt, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Kreisnetz: {len(personen)} Personen einschließlich Auswärtiger, {len(familien)} Familien, "
           f"{len(gruppen)} Personen in mehreren Ortsnetzen")
+    return katalog

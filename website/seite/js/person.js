@@ -3,10 +3,12 @@
   const feld = id => document.getElementById('person-' + id);
   let id = new URLSearchParams(location.search).get('id');
   const kreis = ofbPersonen.kreis();
-  const netzOrt = kreis ? 'Kreis' : ort(id);
+  const erweitert = ofbPersonen.netz() === 'HorneburgPlus';
+  const netzOrt = erweitert ? 'Horneburg' : kreis ? 'Kreis' : ort(id);
+  const basis = './' + (!kreis && netzOrt === 'Horneburg' ? '?netz=ort' : '') + '#' + netzOrt + '/netz';
   const netz = document.querySelector('.person-pfad a');
-  netz.href = './#' + netzOrt + '/netz';
-  netz.textContent = kreis ? '← Kreisnetz' : '← Familiennetz ' + ort(id);
+  netz.href = basis;
+  netz.textContent = erweitert ? '← Horneburg mit Nachbarorten' : kreis ? '← Kreisnetz' : '← Familiennetz ' + ort(id);
 
   function lebensdaten([geburt, taufe, tod]) {
     return [geburt ? 'Geboren ' + datumText(geburt) : taufe ? 'Getauft ' + datumText(taufe) : '',
@@ -105,13 +107,15 @@
     feld('kennung').hidden = false;
     feld('lebensdaten').textContent = daten;
     feld('lebensdaten').hidden = !daten;
-    const netzadresse = './#' + netzOrt + '/netz/' + id;
+    const netzadresse = basis + '/' + id;
     feld('im-netz').href = netzadresse;
     for (const richtung of ['vorfahren', 'nachfahren']) {
       feld(richtung).href = netzadresse + '/' + richtung;
     }
-    const wechsel = element('a', kreis ? 'Ortsnetz ' + ort(id) : 'Kreisnetz');
-    wechsel.href = './#' + (kreis ? ort(id) : 'Kreis') + '/netz/' + id;
+    const zumOrt = kreis && !erweitert;
+    const wechsel = element('a', zumOrt ? 'Ortsnetz ' + ort(id) : 'Kreisnetz');
+    wechsel.href = './' + (zumOrt && ort(id) === 'Horneburg' ? '?netz=ort' : '') +
+      '#' + (zumOrt ? ort(id) : 'Kreis') + '/netz/' + id;
     feld('netzlinks').append(wechsel);
     feld('netzlinks').hidden = false;
     if (kreis && person.orte) ofbMerkliste.ortsIds({[id]: person.orte});
