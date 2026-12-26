@@ -65,3 +65,9 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - Überschriebene, nicht sicher lesbare Altersangabe: `?` an der Zahl, „Bemerkung“ unter Unsicher.
 - „X geb. Y“ bei einer Witwe im Wortlaut in Braut_NN. Bei „Y, Wwe X“ steht Y in Braut_NN und „Wwe X“ in Braut_Herkunft_Stand.
 - Lesehilfe: Jansens F hat wie das T einen Deckstrich, dazu einen kleinen Querstrich (Fimpler, Flume). x sieht wie „tt“ oder „H“ aus (Brox, Huxel, Höxter). Schneider und Schreiner am d-Bogen unterscheiden.
+
+## Ergänzungen nach Bild 61–72
+- Ab 1875 stehen zeitweise beide Eltern im Buch: „Vater und Mutter, Stand in Ort“ im Wortlaut in Br_/Braut_Eltern.
+- „Aufgeboten und die Braut nach … entlassen“ (ab Bild 71): wie ein Aufgebot erfassen, in der Bemerkung „nur die Braut entlassen“ bzw. „nur der Bräutigam entlassen“.
+- Amtliche Namensberichtigung von späterer Hand: Regel für Nachträge, ursprünglicher Name im Feld, Berichtigung im Wortlaut in der Bemerkung.
+- Lesehilfe: „Max“ sieht wie „Matt“ aus. 5 und 3 sind ähnlich, die 5 trägt oben einen Haken. Alter mit überschriebener Ziffer in der Bemerkung vermerken.
