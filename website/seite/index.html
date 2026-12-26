@@ -106,7 +106,7 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
   <nav id="themen" aria-label="Themen" hidden></nav>
 <script>
 window.ofbOrte = ['Horneburg', 'Datteln', 'Waltrop', 'Ahsen', 'Oer'];
-window.ofbNetze = ['Horneburg', 'Ahsen', 'Oer'];   // Orte mit Familiennetz
+window.ofbNetze = ['Horneburg', 'Datteln', 'Ahsen', 'Oer'];   // Orte mit Familiennetz
 window.ofbTafel = (ort, id) => {
   const version = document.documentElement.dataset.version;
   return 'ortsstammbaeume/' + ort.toLowerCase() + '/' + id + '.pdf' + (version ? '?v=' + version : '');
@@ -230,14 +230,15 @@ window.ofbZeige = () => {
       </label>
     </div>
     <div data-draw="ortsstammbaeume" data-source="ortsstammbaeume"></div>
-    <p class="ofb-note" data-ort="Ahsen Oer">In Ahsen und Oer beruhen viele Zuordnungen auf dem rechnerischen Vergleich von Taufen und Heiraten. Die Begründungen stehen bei der jeweiligen Person im Familiennetz.</p>
+    <p class="ofb-note" data-ort="Datteln Ahsen Oer">In Datteln, Ahsen und Oer beruhen viele Zuordnungen auf dem rechnerischen Vergleich von Taufen und Heiraten. Die Begründungen stehen bei der jeweiligen Person im Familiennetz.</p>
   </section>
   <section class="ofb-card" id="netz">
     <div class="diagrammkopf">
       <h2>Familiennetz</h2>
       <a class="netz-link" data-seite="netz">Netz öffnen ↗</a>
     </div>
-    <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg Ahsen Oer">—</div>
+    <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg Datteln Ahsen Oer">—</div>
+    <p class="ofb-note" data-ort="Datteln" hidden>Das Netz zeigt alle erfassten Heiraten (1826–1859) und Taufen, die einem Elternpaar zugeordnet sind. Eltern ohne erfassten Heiratseintrag stehen im Netz, wenn sie mehrere Kinder mit denselben Eltern haben oder ein Kind später in Datteln heiratete. Brautleute ohne gefundene Taufe hängen an den Eltern, die ihr Heiratseintrag nennt. Sterbefälle sind noch nicht erfasst. Die Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person.</p>
     <p class="ofb-note" data-ort="Ahsen" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Taufen ohne passende Heirat und Sterbefälle fehlen noch. Die meisten Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person. Wer mehrmals heiratete und dessen Taufe nicht gefunden ist, erscheint mehrfach.</p>
     <p class="ofb-note" data-ort="Oer" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Für 1782 bis 1808 fehlen Taufen und Heiraten, deshalb verbinden sich ältere und jüngere Familien selten. Eltern ohne Heiratseintrag stehen im Netz, wenn sie mehrere Kinder mit denselben Eltern haben oder ein Kind später in Oer heiratete. Brautleute ohne gefundene Taufe hängen an den Eltern, die ihr Heiratseintrag nennt. Bis etwa 1770 heißt die Mutter meist nur nach ihrem Mann, solche Taufen fehlen noch im Netz. Sterbefälle stehen bei der Person, wenn Alter, Eltern oder Ehepartner eindeutig passen. Vor 1821 gelingt das selten, weil die Einträge meist nur Name und Tag nennen. Die Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person.</p>
     <details class="hinweise"><summary>So liest du das Familiennetz</summary>
@@ -2175,14 +2176,14 @@ body.netz-vollbild-offen { overflow: hidden; }
     </div>
     <p class="ofb-note">Alle Bücher der Pfarrei bei Matricula, Stand 7.12.2026, dazu die erfassten Standesamtsregister. Offen sind Tauf-, Heirats- und Sterbebücher, die noch nicht erfasst sind. Ergänzend sind Abschriften, Register, Firmungen und historische Einträge. Zeitraum laut Matricula; bei erfassten Büchern zeigt der Tooltip die Jahre der erfassten Einträge. KB014 Horneburg (Kinder-Sterbefälle, Aldekerk) ist ausgeschlossen.</p>
     <h3 class="ofb-h3">Verknüpfungsvorschläge</h3>
-    <p class="ofb-err" data-ort="Datteln Waltrop" hidden>Verknüpfungsvorschläge gibt es bisher für Horneburg, Ahsen und Oer. Für Datteln und Waltrop entstehen sie, sobald Taufen, Heiraten und Sterbefälle erfasst und verglichen sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
-    <div class="ofb-legend" data-ort="Horneburg Ahsen Oer">
+    <p class="ofb-err" data-ort="Waltrop" hidden>Verknüpfungsvorschläge gibt es bisher für Horneburg, Datteln, Ahsen und Oer. Für Waltrop entstehen sie, sobald Taufen, Heiraten und Sterbefälle erfasst und verglichen sind; Verweise zwischen den Pfarreien stehen in querverweise.csv.</p>
+    <div class="ofb-legend" data-ort="Horneburg Datteln Ahsen Oer">
       <span><i class="ofb-sw ofb-sw-dick" data-serie="1"></i>offen</span>
       <span><i class="ofb-sw ofb-sw-dick" data-serie="0"></i>Ja</span>
       <span><i class="ofb-sw ofb-sw-dick" data-serie="2"></i>Nein</span>
     </div>
-    <div class="ofb-chart dash-skeleton" data-draw="entschchart" data-source="entscheidungen" data-ort="Horneburg Ahsen Oer"></div>
-    <p class="ofb-note" data-ort="Horneburg Ahsen Oer">Offen sind Vorschläge aus verknuepfung_vorschlaege.csv ohne Entscheidung und Einträge mit „?“ in verknuepfungen_manuell.csv. Ja/Nein: Entscheidungen von Jörg.</p>
+    <div class="ofb-chart dash-skeleton" data-draw="entschchart" data-source="entscheidungen" data-ort="Horneburg Datteln Ahsen Oer"></div>
+    <p class="ofb-note" data-ort="Horneburg Datteln Ahsen Oer">Offen sind Vorschläge aus verknuepfung_vorschlaege.csv ohne Entscheidung und Einträge mit „?“ in verknuepfungen_manuell.csv. Ja/Nein: Entscheidungen von Jörg.</p>
   </section>
 
   <details id="methode">
