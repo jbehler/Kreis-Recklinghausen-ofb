@@ -64,9 +64,9 @@ Links verstehen auch die Taufe (`AHS_KB009-031-03`) und die Heirat mit Rolle (`A
 Braut), die Zuordnung steht in `daten/ahsen_eintraege.json`.
 Welche Orte ein Netz haben, steht in `window.ofbNetze` in `index.html`. Beim Ortswechsel wird das Netz neu aufgebaut.
 
-**Kreis Recklinghausen** – Das eigene Dropdown öffnet die Übersicht unter `#Kreis`, das Netz,
-die Stammbäume, alle Namensthemen und Auswertungen sowie den Quellenstand. Die Navigation bleibt
-im Kreis, bis ein Ort ausgewählt wird. Für Zeitreihen, Jahreslauf, Familiennamen, Wortwolke und
+**Kreis Recklinghausen** – In der Ortsauswahl steht „Kreis Recklinghausen“ direkt unter Oer.
+Für die Übersicht unter `#Kreis`, das Netz, die Stammbäume, Namen, Auswertungen und Quellen
+gilt dieselbe Navigation wie in den Orten. Für Zeitreihen, Jahreslauf, Familiennamen, Wortwolke und
 Vornamen werden die Einträge aller fünf Orte vor der Rangbildung und vor Anwendung der
 Mindestfallzahlen zusammengefasst. Ein in zwei Orten eingetragener Vorgang kann zweimal vorkommen.
 Die Wortwolke zeigt den Herkunftsort jeder Nennung und nutzt die zusammengeführten Personen-IDs.
@@ -74,7 +74,7 @@ Die Quellenzeitleiste trennt gleichnamige Bände nach Ort. Bei Auswertungen aus 
 Orte steht die Datengrundlage am Diagramm. Das Heiratsalter beruht auf den Einzelangaben aus
 Horneburg, Datteln und Ahsen, der Abstand zum ersten Kind auf Familien aus Horneburg und Ahsen.
 
-**Kreisnetz** – Im Menü „Kreis Recklinghausen“ oder über `#Kreis/netz/<PID>` sind die vier Ortsnetze
+**Kreisnetz** – Unter „Kreis Recklinghausen“ → „Familiennetz“ oder über `#Kreis/netz/<PID>` sind die vier Ortsnetze
 gemeinsam zugänglich. Die Auswahl „In mehreren Orten belegt“ führt zu den verbundenen Personen.
 `kreisnetz.py` erzeugt nach den Ortsnetzen `daten/familiennetz_kreis.json` und
 `daten/kreis_personen.json` für ergänzte Personenkarten. Unveränderte Karten kommen aus
