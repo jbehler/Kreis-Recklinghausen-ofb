@@ -1253,12 +1253,18 @@ def familiennetz_datteln(ziel, namen):
     heiraten = {h["ID"]: h for h in lies(DAT / "heiraten_datteln.csv")} if (DAT / "heiraten_datteln.csv").exists() else {}
     tote = {s["ID"]: s for s in lies(DAT / "sterbefaelle_datteln.csv")} if (DAT / "sterbefaelle_datteln.csv").exists() else {}
     links = {i: z["Link"] for q in (taufen, heiraten, tote) for i, z in q.items()}
+    if (DAT / "taufen_datteln_alle.csv").exists():
+        for z in lies(DAT / "taufen_datteln_alle.csv"):
+            links.setdefault(z["ID"], z["Link"])
     for datei, quelle in (("taufen", taufen), ("heiraten", heiraten), ("sterbefaelle", tote)):
         dub = DAT / f"{datei}_datteln_dubletten.csv"
         if dub.exists():
             for z in lies(dub):
                 haupt = quelle[z["Haupteintrag"]]
-                haupt["Weitere_Quellen"] = ",".join(filter(None, (haupt.get("Weitere_Quellen"), z["ID"])))
+                bisher = [x.strip() for x in (haupt.get("Weitere_Quellen") or "").split(",") if x.strip()]
+                if z["ID"] not in bisher:
+                    bisher.append(z["ID"])
+                    haupt["Weitere_Quellen"] = ",".join(bisher)
     register = {z["Erwaehnung"]: z["PID"] for z in lies(DAT / "pid_register.csv")}
     personen, taufe_von, lebensdaten, tod_von = {}, {}, {}, {}
     for z in lies(pfad):
