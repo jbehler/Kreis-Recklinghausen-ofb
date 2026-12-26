@@ -403,7 +403,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB002_2-016-06:B;HOR_KB002_1-011-01;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-016-07:B;HOR_KB002_1-009-07;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB002_2-017-01:F;HOR_KB002_1-009-03;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
-;Heirat->Taufe;HOR_KB002_2-017-03:F;HOR_KB002_1-002-06;60;"Vorname+Familienname, Alter passt; Rufname gleich (ohne Johann/Maria/Anna)"
 ;Heirat->Taufe;HOR_KB002_2-017-07:F;HOR_KB002_1-012-07;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-018-01:B;HOR_KB002_1-012-06;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-018-03:B;HOR_KB002_1-011-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
@@ -419,7 +418,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB002_2-020-06:B;HOR_KB002_1-008-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich; als einziger alle Vornamen gleich (andere nur Teilname)"
 ;Heirat->Taufe;HOR_KB002_2-020-06:B;HOR_KB002_1-004-09;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-020-06:B;HOR_KB002_1-012-11;40;Vorname+Familienname, Alter passt
-;Heirat->Taufe;HOR_KB002_2-020-09:F;HOR_KB002_1-013-08;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB002_2-021-07:B;HOR_KB002_1-011-06;60;"Vorname+Familienname, Alter passt; alle Vornamen gleich"
 ;Heirat->Taufe;HOR_KB002_2-021-09:B;HOR_KB002_1-013-03;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB002_2-021-09:B;HOR_KB002_1-013-12;40;Vorname+Familienname, Alter passt
@@ -445,7 +443,6 @@ N;Heirat->Taufe;HOR_KB001_2-016-12:F;HOR_KB001_1-028-04;60;"Vorname+Familienname
 ;Heirat->Taufe;HOR_KB004-009-06:B;HOR_KB002_1-033-08;30;"Vorname+Familienname, Alter passt; Mutter-Vorname in Heirat genannt; Heirat nennt andere Eltern"
 ;Heirat->Taufe;HOR_KB004-012-03:F;HOR_KB002_1-047-04;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-012-03:F;HOR_KB002_1-049-07;110;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt; Mutter-Familienname in Heirat genannt"
-;Heirat->Taufe;HOR_KB004-012-03:F;HOR_KB002_1-034-04;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
 ;Heirat->Taufe;HOR_KB004-012-06:F;HOR_KB002_1-048-01;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB004-012-10:F;HOR_KB002_1-043-05;40;Vorname+Familienname, Alter passt
 ;Heirat->Taufe;HOR_KB004-013-02:B;HOR_KB002_1-024-05;90;"Vorname+Familienname, Alter passt; Vater-Vorname in Heirat genannt; Mutter-Vorname in Heirat genannt"
@@ -545,7 +542,6 @@ N;Heirat->Taufe;HOR_KB009_1-016-02:B;HOR_KB006_1-037-06;40;Vorname+Familienname,
 ;Tod->Familie;HOR_KB001_3-010-12;HOR_KB001_2-007-02;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB001_2-007-02 (1663–1663); kein Alter"
 ;Tod->Familie;HOR_KB002_3-004-17;HOR_KB002_2-023-03;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB002_2-023-03 (1767–1767); kein Alter"
 ;Tod->Familie;HOR_KB002_3-005-03;HOR_KB002_2-004-01;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB002_2-004-01 (1720–1720)"
-;Tod->Familie;HOR_KB002_3-008-08;HOR_KB001_1-052-01;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB001_1-052-01 (1706–1711); kein Alter"
 ;Tod->Familie;HOR_KB002_3-009-14;HOR_KB002_2-007-03;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB002_2-007-03 (1729–1747); evtl. = Taufe HOR_KB002_1-011-07"
 ;Tod->Familie;HOR_KB002_3-009-18;HOR_KB002_2-007-03;50;"Vater mit Vor- und Familienname, Mutter mit Vor- und Geburtsname im Sterbeeintrag; Familie HOR_KB002_2-007-03 (1729–1747); evtl. = Taufe HOR_KB002_1-012-10"
 ;Tod->Familie;HOR_KB002_3-010-05;HOR_KB002_2-006-05;50;"Vater mit Vor- und Familienname im Sterbeeintrag; Familie HOR_KB002_2-006-05 (1724–1724)"
