@@ -93,3 +93,10 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 ## Ergänzungen nach Bild 109–120
 - Vater und Kind mit verschiedenen Namensformen (Vater „Siemann gt. Lobeck“, Sohn „Lobeck“): beides im Wortlaut lassen, Abweichung in der Bemerkung nennen.
 - Lesehilfe: Jansens großes P hat einen geschlossenen Bogen nach rechts (Prott, Pflips, Peveling), das T einen freien Deckstrich (Tigges, Tüllmann). Die 4 am Wortende ist klein und offen, fast wie h, mit dem Zahlwort vergleichen.
+
+## Ergänzungen nach Bild 121–132
+- ÿ mit zwei deutlichen Punkten quellengetreu als ÿ schreiben (Haÿnau, Meÿer), wie in den übrigen Dattelner Büchern.
+- Ausgewischte oder gestrichene Registernummer bei einem Aufgebot nur in der Bemerkung im Wortlaut nennen, nicht in der Form „Nr. x/Jahr“.
+- Fehlt der Tag der Entlassung, „Datum ist das der Entlassung“ weglassen und „Tag der Entlassung nicht angegeben“ schreiben.
+- Lesehilfe: Jansens D hat links oben eine geschlossene Schleife (Düllmann), das T einen freien Deckstrich (Tüllmann).
+- S/J/T am Wortanfang („Seibmann“, „Jeibmann“): am Bild mit sicheren Namen derselben Seite vergleichen, bei Zweifel `?`.
