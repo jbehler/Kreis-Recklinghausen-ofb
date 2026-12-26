@@ -49,3 +49,8 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - Aufgebot ohne Tagesdatum: Datum_ISO nur Jahr oder Jahr-Monat, Hinweis in der Bemerkung.
 - Striche im Buch als „—“ in der Bemerkung, leere Felder „nicht angegeben“.
 - Lesehilfe: Jansens „Suderwich“ sieht leicht wie „Ludernrich“ aus, S und L sind bei ihm ähnlich.
+
+## Ergänzungen nach Bild 25–36
+- Nachträge von späterer Hand (Namen, Geburtsdaten): der ursprüngliche Text steht im Feld, der Nachtrag im Wortlaut mit „von späterer Hand“ in der Bemerkung. Geburtsdaten mit dem Alter vergleichen, Abweichungen nennen.
+- Fehlt der Vorname des Vaters, den Rest im Wortlaut eintragen und in der Bemerkung „Vorname des Vaters der Braut nicht angegeben“.
+- Lesehilfe: Jansens J, S und T am Wortanfang sind schwer zu trennen (Joemann, Seibmann?, Jeismann?). Datumsfolge: Aufgebote stehen öfter nicht genau in der Reihe.
