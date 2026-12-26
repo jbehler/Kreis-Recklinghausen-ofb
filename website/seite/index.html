@@ -87,12 +87,13 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
         <div>Ortsfamilienbücher<small>Kreis Recklinghausen</small></div>
       </div>
       <select class="dash-select" id="ofb" aria-label="Ortsfamilienbuch wählen">
-        <option>Horneburg</option><option>Datteln</option><option>Waltrop</option><option>Ahsen</option><option>Oer</option>
+        <option>Horneburg</option><option>Datteln</option><option>Waltrop</option><option>Ahsen</option><option>Oer</option><option value="Kreis">Kreisnetz</option>
       </select>
     </div>
     <nav id="bereiche" aria-label="Hauptnavigation">
       <a data-seite="uebersicht">Übersicht</a>
       <a data-seite="netz">Familiennetz</a>
+      <a id="kreiswahl" href="#Kreis/netz">Kreisnetz</a>
       <a data-seite="ortsstammbaeume">Ortsstammbäume</a>
       <a data-seite="namen">Namen</a>
       <a data-seite="auswertungen">Auswertungen</a>
@@ -106,7 +107,7 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
   <nav id="themen" aria-label="Themen" hidden></nav>
 <script>
 window.ofbOrte = ['Horneburg', 'Datteln', 'Waltrop', 'Ahsen', 'Oer'];
-window.ofbNetze = ['Horneburg', 'Datteln', 'Ahsen', 'Oer'];   // Orte mit Familiennetz
+window.ofbNetze = ['Horneburg', 'Datteln', 'Ahsen', 'Oer', 'Kreis'];   // Orte mit Familiennetz und gemeinsame Ansicht
 window.ofbTafel = (ort, id) => {
   const version = document.documentElement.dataset.version;
   return 'ortsstammbaeume/' + ort.toLowerCase() + '/' + id + '.pdf' + (version ? '?v=' + version : '');
@@ -237,7 +238,7 @@ window.ofbZeige = () => {
       <h2>Familiennetz</h2>
       <a class="netz-link" data-seite="netz">Netz öffnen ↗</a>
     </div>
-    <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg Datteln Ahsen Oer">—</div>
+    <div class="ofb-netz dash-skeleton" data-draw="netz" data-source="familiennetz" data-ort="Horneburg Datteln Ahsen Oer Kreis">—</div>
     <p class="ofb-note" data-ort="Datteln" hidden>Das Netz zeigt alle erfassten Heiraten (1826–1859) und Taufen, die einem Elternpaar zugeordnet sind. Eltern ohne erfassten Heiratseintrag stehen im Netz, wenn sie mehrere Kinder mit denselben Eltern haben oder ein Kind später in Datteln heiratete. Brautleute ohne gefundene Taufe hängen an den Eltern, die ihr Heiratseintrag nennt. Sterbefälle sind noch nicht erfasst. Die Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person.</p>
     <p class="ofb-note" data-ort="Ahsen" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Taufen ohne passende Heirat und Sterbefälle fehlen noch. Die meisten Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person. Wer mehrmals heiratete und dessen Taufe nicht gefunden ist, erscheint mehrfach.</p>
     <p class="ofb-note" data-ort="Oer" hidden>Das Netz zeigt alle erfassten Heiraten mit den Kindern, deren Taufe einem Elternpaar zugeordnet ist. Für 1782 bis 1808 fehlen Taufen und Heiraten, deshalb verbinden sich ältere und jüngere Familien selten. Eltern ohne Heiratseintrag stehen im Netz, wenn sie mehrere Kinder mit denselben Eltern haben oder ein Kind später in Oer heiratete. Brautleute ohne gefundene Taufe hängen an den Eltern, die ihr Heiratseintrag nennt. Bis etwa 1770 heißt die Mutter meist nur nach ihrem Mann, solche Taufen fehlen noch im Netz. Sterbefälle stehen bei der Person, wenn Alter, Eltern oder Ehepartner eindeutig passen. Vor 1821 gelingt das selten, weil die Einträge meist nur Name und Tag nennen. Die Zuordnungen sind rechnerisch nach Namen, Eltern und Alter entstanden. Die Begründung steht bei jeder Person.</p>
@@ -348,6 +349,12 @@ body.netz-vollbild-offen { overflow: hidden; }
   // Je weiter vergrößert, desto mehr Namen: Gruppen → Teilgruppen → Familien → Personen.
   // Die Adresse merkt sich die Ansicht: #Horneburg/netz/haupt (= g1), …/netz/g12, …/netz/t3, …/netz/I00123, #Ahsen/netz/AHS00123.
   const MARKUP = `
+    <div class="kreiswahl" data-n="kreiswahl" hidden>
+      <label>In mehreren Orten belegt
+        <select class="dash-select" data-n="ortswechsel"></select>
+      </label>
+      <span>Horneburg, Datteln, Ahsen und Oer. Zusammengeführte Personen zählen einmal. Die Personenkarte zeigt die Belege und Orts-IDs.</span>
+    </div>
     <div class="netz-zahlen" data-n="zahlen"></div>
     <div class="n-ansicht" data-n="ansicht">
     <div class="n-werkzeuge" role="group" aria-label="Werkzeuge im Familiennetz">
@@ -534,6 +541,7 @@ body.netz-vollbild-offen { overflow: hidden; }
       const [geburt, taufe, tod] = daten.lebensdaten?.[id] || [];
       const anfang = geburt ? '* ' + datumText(geburt) : taufe ? 'Taufe ' + datumText(taufe) : '* ?';
       return name + ' · ' + anfang + ' · † ' + (tod ? datumText(tod) : '?') + ' · ' + id +
+        (daten.orte?.[id] ? ' · ' + Object.values(daten.orte[id]).join(' / ') : '') +
         (aus(i) ? ' · auswärtig, nur Verbindung' : '');
     });
     const klein = (text) => text.toLocaleLowerCase('de-DE');
@@ -543,7 +551,23 @@ body.netz-vollbild-offen { overflow: hidden; }
     // Ahsen und Oer: Personen auch über Taufe oder Heirat finden, ältere Links nennen diese statt der festen ID.
     const eintraege = daten.eintraege || {};
     for (const [eintrag, pid] of Object.entries(eintraege)) alteSuchtexte[nachId.get(pid)] += ' · ' + klein(eintrag);
-    ofbMerkliste.umstellen(eintraege);
+    ofbMerkliste.ortsIds(daten.orte);
+    if (daten.orte) {
+      const wahl = feld('ortswechsel');
+      const ids = Object.keys(daten.orte).sort((a, b) => knoten[nachId.get(a)][1].localeCompare(knoten[nachId.get(b)][1], 'de'));
+      wahl.add(new Option(format(ids.length) + ' Personen · Auswahl öffnen', ''));
+      for (const id of ids) {
+        const i = nachId.get(id);
+        const orte = Object.values(daten.orte[id]).join(' / ');
+        alteSuchtexte[i] += ' · ' + klein([orte, ...daten.weitereNamen[id]].join(' · '));
+        wahl.add(new Option(knoten[i][1] + ' · ' + orte, id));
+      }
+      wahl.onchange = () => {
+        if (wahl.value) gehe({art: 'person', person: nachId.get(wahl.value)});
+        wahl.value = '';
+      };
+      feld('kreiswahl').hidden = false;
+    } else ofbMerkliste.umstellen(eintraege);
     const alle = knoten.map((_, i) => i);
     const gruppeNachId = new Map(gruppen.map((g) => [g.id, g]));
     const sammeln = (feldNr) => {
@@ -1090,7 +1114,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     function ausText(text) {
       if (text?.startsWith('name/')) {
         const name = text.slice(5);
-        if (Object.hasOwn(daten.netznamen, name)) return {art: 'gesamt', name};
+        if (Object.hasOwn(daten.netznamen || {}, name)) return {art: 'gesamt', name};
       }
       const t = (text || '').split('/')[0];
       if (t === 'gesamt') return {art: 'gesamt'};
@@ -2017,6 +2041,7 @@ body.netz-vollbild-offen { overflow: hidden; }
     aktualisiereFarben();
     return () => {
       merkenBeenden();
+      ofbMerkliste.ortsIds();
       zoomStoppen();
       ro.disconnect(); mo.disconnect(); mq.removeEventListener('change', aktualisiereFarben);
       window.removeEventListener('popstate', beiZurueck);

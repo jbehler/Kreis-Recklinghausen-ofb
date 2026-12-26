@@ -2,9 +2,11 @@
   const {adresse, art, datumText, element, festeId, laden, link, ort, zeichnen, zuordnungstexte} = ofbPersonen;
   const feld = id => document.getElementById('person-' + id);
   let id = new URLSearchParams(location.search).get('id');
+  const kreis = ofbPersonen.kreis();
+  const netzOrt = kreis ? 'Kreis' : ort(id);
   const netz = document.querySelector('.person-pfad a');
-  netz.href = './#' + ort(id) + '/netz';
-  netz.textContent = '← Familiennetz ' + ort(id);
+  netz.href = './#' + netzOrt + '/netz';
+  netz.textContent = kreis ? '← Kreisnetz' : '← Familiennetz ' + ort(id);
 
   function lebensdaten([geburt, taufe, tod]) {
     return [geburt ? 'Geboren ' + datumText(geburt) : taufe ? 'Getauft ' + datumText(taufe) : '',
@@ -93,7 +95,7 @@
       .filter(q => q.art === 'Tod' && q.datum).map(q => q.datum))];
     const tod = sterbedaten.length > 1 ? '' : sterbedaten[0] || ofbTod;
     const daten = lebensdaten([geburt, taufe, tod]);
-    document.title = person.name + ' · Ortsfamilienbuch ' + ort(id);
+    document.title = person.name + (kreis ? ' · Kreis Recklinghausen' : ' · Ortsfamilienbuch ' + ort(id));
     feld('name').textContent = person.name;
     if (person.weitereNamen?.length) {
       feld('weitere-namen').textContent = 'Auch bekannt als ' + person.weitereNamen.join(', ');
@@ -103,12 +105,16 @@
     feld('kennung').hidden = false;
     feld('lebensdaten').textContent = daten;
     feld('lebensdaten').hidden = !daten;
-    const netzadresse = './#' + ort(id) + '/netz/' + id;
+    const netzadresse = './#' + netzOrt + '/netz/' + id;
     feld('im-netz').href = netzadresse;
     for (const richtung of ['vorfahren', 'nachfahren']) {
       feld(richtung).href = netzadresse + '/' + richtung;
     }
+    const wechsel = element('a', kreis ? 'Ortsnetz ' + ort(id) : 'Kreisnetz');
+    wechsel.href = './#' + (kreis ? ort(id) : 'Kreis') + '/netz/' + id;
+    feld('netzlinks').append(wechsel);
     feld('netzlinks').hidden = false;
+    if (kreis && person.orte) ofbMerkliste.ortsIds({[id]: person.orte});
     feld('merken').prepend(ofbMerkliste.kaestchen(id, person.name));
     feld('merken').hidden = false;
     zeitstrahl(person, tod);

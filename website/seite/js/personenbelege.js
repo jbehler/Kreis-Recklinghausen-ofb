@@ -1,14 +1,23 @@
 // Personendaten und Quelldarstellung für Karten und eigenständige Seiten.
 const ofbPersonen = (() => {
   const datumText = d => d.replace(/^(\d{4})-(\d{2})-(\d{2})/, '$3.$2.$1').replace(/^(\d{4})-(\d{2})/, '$2.$1');
-  const adresse = id => 'person.html?id=' + encodeURIComponent(id);
+  const kreis = () => location.hash.startsWith('#Kreis/netz') || new URLSearchParams(location.search).get('netz') === 'kreis';
+  const adresse = id => 'person.html?id=' + encodeURIComponent(id) + (kreis() ? '&netz=kreis' : '');
   const art = q => q.proklamation ? 'Aufgebot' : q.art;
   // Horneburg: I00123, A00001. Datteln: DAT00123. Ahsen: AHS00123. Oer: OER00123. Statt der ID geht auch die Taufe (AHS_KB009-031-03)
   // oder die Heirat mit Rolle (AHS_KB013-032-05:B).
   const eintrag = id => /^(?:AHS|OER|DAT)_(?:KB|ZR|LA)[\d_]+-\d+-\d+(?::[BF])?$/.test(id || '');
   const ort = id => /^AHS/.test(id || '') ? 'Ahsen' : /^OER/.test(id || '') ? 'Oer' : /^DAT/.test(id || '') ? 'Datteln' : 'Horneburg';
   const versioniert = pfad => pfad + '?v=' + encodeURIComponent(document.documentElement.dataset.version || '');
+  let kreisdaten;
+  function kreiskarten() {
+    return kreisdaten ??= fetch(versioniert('daten/kreis_personen.json')).then(antwort => {
+      if (!antwort.ok) throw new Error('Kreisdaten fehlen');
+      return antwort.json();
+    }).catch(fehler => { kreisdaten = null; throw fehler; });
+  }
   async function festeId(id) {
+    if (kreis() && gueltig(id)) return (await kreiskarten()).alias[id] || id;
     if (!eintrag(id)) return id;
     const antwort = await fetch(versioniert('daten/' + ort(id).toLowerCase() + '_eintraege.json'));
     if (!antwort.ok) throw new Error('Personenverzeichnis fehlt');
@@ -19,6 +28,11 @@ const ofbPersonen = (() => {
   }
   async function laden(id, signal) {
     if (!gueltig(id)) return null;
+    if (kreis()) {
+      const kreisDaten = await kreiskarten();
+      const p = kreisDaten.personen[kreisDaten.alias[id] || id];
+      if (p) return p;
+    }
     const antwort = await fetch(versioniert('daten/personen/' + id.slice(0, -2) + '.json'), {signal});
     if (antwort.status === 404) return null;
     if (!antwort.ok) throw new Error('Personendaten fehlen');
@@ -53,7 +67,7 @@ const ofbPersonen = (() => {
       return p;
     });
   }
-  function zeichnen(inhalt, {eigene, weitere, texte, quellen, akten = [], wikitree = [], zeitungen = []}, kompakt = false) {
+  function zeichnen(inhalt, {eigene, weitere, texte, quellen, orte, akten = [], wikitree = [], zeitungen = []}, kompakt = false) {
     const ueberschrift = kompakt ? "h4" : "h3";
     const nachDatum = (a, b) => quellen[a].datum.localeCompare(quellen[b].datum);
     function liste(ziel, ids) {
@@ -69,6 +83,16 @@ const ofbPersonen = (() => {
     }
     const sterbedaten = new Set(eigene.map(id => quellen[id]).filter(q => q.art === 'Tod' && q.datum).map(q => datumText(q.datum)));
     if (kompakt && sterbedaten.size) inhalt.firstChild.append(' · † ' + [...sterbedaten].join(' / '));
+    if (orte) {
+      const zeile = element('p', 'Ortsnetze · ');
+      for (const [pid, ortsname] of Object.entries(orte)) {
+        const a = element('a', ortsname + ' (' + pid + ')');
+        a.href = './#' + ortsname + '/netz/' + pid;
+        if (zeile.children.length) zeile.append(' · ');
+        zeile.append(a);
+      }
+      inhalt.append(zeile);
+    }
     for (const id of wikitree) {
       const zeile = element('div', '');
       zeile.append(verweis('WikiTree · ' + id, 'https://www.wikitree.com/wiki/' + encodeURIComponent(id), 'Profil auf WikiTree öffnen'));
@@ -126,7 +150,7 @@ const ofbPersonen = (() => {
     if (!eigene.length && !ids.length && !texte.length && !akten.length && !wikitree.length && !zeitungen.length) inhalt.append('Keine Belege hinterlegt.');
   }
 
-  return {adresse, art, datumText, element, festeId, gueltig, laden, link, ort, zeichnen, zuordnungstexte};
+  return {kreis, adresse, art, datumText, element, festeId, gueltig, laden, link, ort, zeichnen, zuordnungstexte};
 })();
 
 // Die Belege werden erst bei der Personenauswahl geladen.

@@ -1040,7 +1040,9 @@ def ds_wikitree(ziel):
     return nach_pid
 
 
-def netz_speichern(pfad, ort, daten, personen):
+def netz_speichern(pfad, ort, daten, personen, stamm):
+    for pid, person in personen.items():
+        stamm[pid] = dict(PID=pid, **{k: person[k] for k in ("Vorname", "Familienname", "Taufe", "Tod", "Heiraten")})
     from ortsstammbaum import erzeugen
     katalog = erzeugen(pfad.parent.parent, ort, daten, personen)
     daten["ortsstammbaeume"] = [g["id"] for g in katalog]
@@ -1048,7 +1050,7 @@ def netz_speichern(pfad, ort, daten, personen):
     return katalog
 
 
-def familiennetz(ziel, namen, netznamen, wikitree):
+def familiennetz(ziel, namen, netznamen, wikitree, stamm):
     with tempfile.TemporaryDirectory() as tmp:
         r = subprocess.run([sys.executable, str(HOR / "netzwerk.py"), tmp], capture_output=True, text=True)
         if r.returncode:
@@ -1069,10 +1071,10 @@ def familiennetz(ziel, namen, netznamen, wikitree):
     daten["geschlecht"] = {p["PID"]: p["Geschlecht"] for p in lies(HOR / "ofb_personen.csv")
                            if p["Geschlecht"] in ("m", "w")}
     return netz_speichern(ziel / "familiennetz.json", "Horneburg", daten,
-                          {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")})
+                          {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}, stamm)
 
 
-def familiennetz_ahsen(ziel, namen):
+def familiennetz_ahsen(ziel, namen, stamm):
     """Familiennetz für Ahsen aus ahsen/ofb_familien.csv im Aufbau von familiennetz.json.
 
     Enthalten sind alle Heiraten mit den zugeordneten Kindern. Taufen ohne zugeordnete Heirat der Eltern und
@@ -1181,12 +1183,12 @@ def familiennetz_ahsen(ziel, namen):
             lebensdaten[pid] = ["", p["Taufe"], ""]
     register = ahsen_pids()
     feste_id = {pid: register[f"T:{pid}:K" if pid in taufen or pid in ausw_taufen else f"H:{pid}"] for pid in personen}
-    return ortsnetz_ausgeben(ziel, namen, "Ahsen", personen, familien, taufen=taufen, heiraten=heiraten, links=links,
+    return ortsnetz_ausgeben(ziel, namen, stamm, "Ahsen", personen, familien, taufen=taufen, heiraten=heiraten, links=links,
                              taufe_von=taufe_von, lebensdaten=lebensdaten, feste_id=feste_id, register=register,
                              wikitree=wikitree, auswaertige=auswaertige, eigene_taufe=eigene_taufe, ausw_taufen=ausw_taufen)
 
 
-def familiennetz_oer(ziel, namen):
+def familiennetz_oer(ziel, namen, stamm):
     """Familiennetz für Oer aus oer/ofb_personen.csv und oer/ofb_familien.csv (oer/ofb_link.py).
 
     Anders als in Ahsen gibt es auch Familien ohne Heiratseintrag (Geschwistertaufen mit gleichen Eltern) und Kinder,
@@ -1240,11 +1242,11 @@ def familiennetz_oer(ziel, namen):
         if pid in personen:
             personen[pid]["texte"].append(text[z["Typ"]].format(q=q.split(":")[0], z=ziel_id.split(":")[0]) + ": "
                                           + re.sub(r"\[\[([^\]]+)\]\]", r"\1", grund))
-    return ortsnetz_ausgeben(ziel, namen, "Oer", personen, familien, taufen=taufen, heiraten=heiraten, links=links,
+    return ortsnetz_ausgeben(ziel, namen, stamm, "Oer", personen, familien, taufen=taufen, heiraten=heiraten, links=links,
                              taufe_von=taufe_von, lebensdaten=lebensdaten, feste_id={p: p for p in personen}, register=register, tod_von=tod_von)
 
 
-def familiennetz_datteln(ziel, namen):
+def familiennetz_datteln(ziel, namen, stamm):
     """Familiennetz für Datteln aus datteln/ofb_personen.csv und datteln/ofb_familien.csv (datteln/ofb_link.py)."""
     pfad = DAT / "ofb_personen.csv"
     if not pfad.exists():
@@ -1303,11 +1305,11 @@ def familiennetz_datteln(ziel, namen):
         if pid in personen:
             personen[pid]["texte"].append(text[z["Typ"]].format(q=q.split(":")[0], z=ziel_id.split(":")[0]) + ": "
                                           + re.sub(r"\[\[([^\]]+)\]\]", r"\1", grund))
-    return ortsnetz_ausgeben(ziel, namen, "Datteln", personen, familien, taufen=taufen, heiraten=heiraten, links=links,
+    return ortsnetz_ausgeben(ziel, namen, stamm, "Datteln", personen, familien, taufen=taufen, heiraten=heiraten, links=links,
                              taufe_von=taufe_von, lebensdaten=lebensdaten, feste_id={p: p for p in personen}, register=register, tod_von=tod_von)
 
 
-def ortsnetz_ausgeben(ziel, namen, ort, personen, familien, *, taufen, heiraten, links, taufe_von, lebensdaten, feste_id,
+def ortsnetz_ausgeben(ziel, namen, stamm, ort, personen, familien, *, taufen, heiraten, links, taufe_von, lebensdaten, feste_id,
                       register, wikitree=None, auswaertige=(), eigene_taufe=None, ausw_taufen=None, tod_von=None):
     """Gemeinsamer Teil der Netze von Ahsen und Oer: Lage der Knoten, Personenkarten mit Quellen, Druckvorlagen.
 
@@ -1415,7 +1417,7 @@ def ortsnetz_ausgeben(ziel, namen, ort, personen, familien, *, taufen, heiraten,
               for pid, ids in wikitree.items() if ids]
     pfad.write_text(json.dumps(liste, ensure_ascii=False), encoding="utf-8")
     return netz_speichern(ziel / f"familiennetz_{ort.lower()}.json", ort, daten,
-                          {feste_id[pid]: p for pid, p in personen.items()})
+                          {feste_id[pid]: p for pid, p in personen.items()}, stamm)
 
 
 def belegte_jahre(geburt, eintraege):
@@ -1790,10 +1792,13 @@ def main():
     wikitree = ds_wikitree(daten)
     katalog = {}
     if not a.ohne_netz:
-        katalog["Horneburg"] = familiennetz(daten, namen, netznamen, wikitree)
-        katalog["Datteln"] = familiennetz_datteln(daten, namen)
-        katalog["Ahsen"] = familiennetz_ahsen(daten, namen)
-        katalog["Oer"] = familiennetz_oer(daten, namen)
+        import kreisnetz
+        stamm = {}
+        katalog["Horneburg"] = familiennetz(daten, namen, netznamen, wikitree, stamm)
+        katalog["Datteln"] = familiennetz_datteln(daten, namen, stamm)
+        katalog["Ahsen"] = familiennetz_ahsen(daten, namen, stamm)
+        katalog["Oer"] = familiennetz_oer(daten, namen, stamm)
+        kreisnetz.bauen(daten, namen, stamm, lies, netz_gruppen, netz_kurznamen)
     (daten / "ortsstammbaeume.json").write_text(
         json.dumps(katalog, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     wortwolken(wolke, bilder, daten)
