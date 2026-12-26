@@ -59,3 +59,9 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - Läuft eine Angabe vom Namen in die Vaterspalte hinüber („Wittwer in Oer“, „aus Milte“), gehört sie zur Person selbst: Br_/Braut_Herkunft_Stand, Hinweis in der Bemerkung.
 - Konfessionsangaben („evangelisch“, „Convertitin“) im Wortlaut in die Bemerkung.
 - Lesehilfe: „cons.“ sieht bei Jansen wie „corf.“ oder „irof.“ aus. Bochum und Bockum sind kaum zu trennen, bei Zweifel `?`.
+
+## Ergänzungen nach Bild 49–60
+- „Aufgeboten und Testimonialien ausgestellt“ ohne Ort: „Aufgebot ohne Nr., Testimonialien ausgestellt, Ort der Entlassung nicht genannt; nicht in Datteln getraut, Datum ist das der Ausstellung; …“.
+- Überschriebene, nicht sicher lesbare Altersangabe: `?` an der Zahl, „Bemerkung“ unter Unsicher.
+- „X geb. Y“ bei einer Witwe im Wortlaut in Braut_NN. Bei „Y, Wwe X“ steht Y in Braut_NN und „Wwe X“ in Braut_Herkunft_Stand.
+- Lesehilfe: Jansens F hat wie das T einen Deckstrich, dazu einen kleinen Querstrich (Fimpler, Flume). x sieht wie „tt“ oder „H“ aus (Brox, Huxel, Höxter). Schneider und Schreiner am d-Bogen unterscheiden.
