@@ -1,0 +1,35 @@
+# Anleitung: Heiratsbuch Datteln St. Amandus KB025 (1860–1893)
+
+Quelle: Matricula, 144 Bilder. Ablauf und Kurzformat stehen in `erfassung/README.md`. Diese Datei regelt nur die Besonderheiten des Buchs.
+
+## Aufbau
+- Bild 1 und 2 Vorsatz, Bild 3 = pag. 1/2 (Beginn 1860), Bild 143 = S. 281/282, Bild 144 = S. 283/284 mit handschriftlichem Kopf und Schluss 29.11.1893. Je Doppelseite eine Tabelle über beide Seiten, 8 bis 14 Zeilen. KB_Seite = linke Seitenzahl.
+- Links: Nr., Bräutigam, Vater des Bräutigams (Name, Stand, Wohnort), Alter (Jahr, Monat, Tag), Einwilligung, schon verehelicht, Braut.
+- Rechts: Vater der Braut, Alter, Einwilligung, schon verehelicht, Tag der Trauung mit Pfarrer, Zeugen.
+- Das Jahr steht rechts im Kopf und kann mitten auf einer Seite wechseln. Der Pfarrer steht oft nur beim ersten Eintrag der Seite.
+- Ab etwa 1870 steht der Familienname vorn („Sindern, Franz“). In Br_VN/Br_NN und Braut_VN/Braut_NN trennen.
+- Die rechte Zeile kann gegenüber der linken verschoben sein. Über die Reihenfolge und die Vaternamen zuordnen.
+
+## Zwei Arten von Einträgen, beide als Heirat erfassen
+1. **Trauung in Datteln:** mit Registernummer. Bemerkung beginnt mit „Nr. 9/1872; …“.
+2. **Aufgebot ohne Registernummer** („Aufgeboten und nach Henrichenburg entlassen den 10. Juli“): ebenfalls eine Datenzeile mit eigener Position, Zeugen leer. Datum_Quelle = Wortlaut des Vermerks, Datum_ISO = Tag der Entlassung. Bemerkung beginnt mit „Aufgebot ohne Nr., nach Henrichenburg entlassen; nicht in Datteln getraut, Datum ist das der Entlassung; …“. Dort kein „Nr. x/Jahr“ schreiben, sonst stört es die Nummernprüfung.
+
+Die ID zählt alle Zeilen der Doppelseite von oben nach unten, also nicht die Registernummer.
+
+Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv` mit der Registernummer statt der Position benannt: `DAT_KB025-047-15` (Michels × Sinder, Nr. 15/1872) und `DAT_KB025-074-13` (Michels × Schroeder, Nr. 13/1877). Beim Erfassen die Position verwenden, die Horneburger Dateien nicht ändern, die neue ID in der Fertigmeldung nennen. `DAT_KB025-108-09` (Lukas × Großhonacker) entspricht der Position.
+
+## Felder
+- Br_Eltern, Braut_Eltern: Vater (selten Mutter) mit Stand und Wohnort im Wortlaut, z. B. Name, Stand in Ort. Bei Wiederholungszeichen nur auflösen, wenn der Bezug eindeutig ist.
+- Br_Herkunft_Stand, Braut_Herkunft_Stand: nur was beim Bräutigam bzw. bei der Braut selbst steht (eigener Stand, Wohnort, „Wwe Heinrich Alfs in Oer“). Angaben des Vaters nicht übertragen.
+- „gt“/„gnt“ mit Beinamen gehört zum Nachnamen, im Wortlaut.
+- Witwenstand aus der Spalte „schon verehelicht“: leer, „Br. Witwer“, „Braut Witwe“ oder „Br. Witwer, Braut Witwe“. Bei „ja“ zusätzlich in der Bemerkung „Br. schon verehelicht: ja“.
+- Bemerkung, Reihenfolge: Nr. oder Aufgebot; Alter Br. … J. … M. … T., Braut … J. … M. … T.; Einwilligung Br.: …, Braut: …; Pfarrer …; weitere Vermerke. „cons.“ (consentiunt), „todt“, „mündlich“, „schriftlich“ im Wortlaut. Vertretung („ex deleg. Jansen parochi“) mit angeben.
+- Streichungen, Überschreibungen, Nachträge und Randvermerke in die Bemerkung. Rote Striche beim Namen sind spätere Bearbeitungszeichen und werden nicht erfasst, rote oder andersfarbige Texte schon.
+- Jahresabschluss, Visitationsvermerk, Zettel und leere Bilder unter `!`.
+- Häufige Stände: Ackersmann, Höfner, Kötter, Taglöhner, Schneider, Schuster, Weber, Wollspinner, Zimmermann, Bergmann. Weber/Maler und Höfner/Kötter sehen ähnlich aus. Was nicht klar lesbar ist, mit `?` markieren und das Feld unter Unsicher nennen.
+
+## Prüfung
+- Registernummern je Jahr lückenlos. Bei einem Sprung erst am Bild suchen, ob eine Zeile fehlt.
+- Das Trauungsdatum steht in Buchstaben und Ziffern. Beides vergleichen, Widersprüche in die Bemerkung.
+- Bei jeder Zeile prüfen, ob Alter, Einwilligung und Zeugen aus derselben Zeile stammen.
+- Keine Verknüpfungen, Querverweise oder Horneburger Dateien ändern. Auffällige Bezüge zu Horneburg nur melden.
