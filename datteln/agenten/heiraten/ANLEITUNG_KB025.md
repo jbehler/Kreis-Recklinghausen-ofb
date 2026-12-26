@@ -83,3 +83,9 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - Fehlt der Tag der Entlassung: Datum_ISO nur das Jahr, in der Bemerkung „Tag der Entlassung nicht angegeben“.
 - Lesehilfe: Das k in Bockum hat meist die Form wie in „Speckbrock“, Bochum ein einfaches h (Vergleich in 091-07). Jansens großes H am Zeilenanfang sieht wie N aus, mit „Heinrich“ in derselben Zeile vergleichen.
 - Weitere Geistliche: Vikar Laackhove (auch „Laackove“), Professor Dr. Schwane (1882).
+
+## Ergänzungen nach Bild 97–108
+- Ab Bild 100 steht der Pfarrer meist nur am Seitenkopf: „Pfarrer lt. Seitenkopf Jansen“, auch bei Aufgeboten.
+- „Eltern leben“, „Mutter lebt“ usw. in der Einwilligungsspalte im Wortlaut übernehmen.
+- Lesehilfe: Jansens 5 sieht wie eine 3 mit langem Haken nach rechts oben aus, die 3 hat keinen Haken. Beim lt beginnt der Querstrich erst am zweiten Buchstaben (Hölter), beim tt geht er durch beide (Kötter). R und B sind ähnlich.
+- Die Standardausschnitte sind verkleinert. Namen und Altersangaben bei Zweifel mit `--detail` in voller Auflösung lesen.
