@@ -1,0 +1,41 @@
+DAT_KB016-142-01|142||3 Janr|1824-01-03|Pet. Ant.|m|Jos.|Olfers|Klostern|Frca|Daomer?|Ant. Gützloe|Cath. Hathaus s. Schulte||Mutter_NN|Kopf 1824; Randname „Olfers“; ehelich (Leg.)|0.00 0.02 0.52 0.075
+DAT_KB016-142-02|142||6 Janr|1824-01-06|Maria An.|w|Franc. Theod.|Witte|Datteln|Agn.|Penweijer?|Wilh. Gützloe|Mar. An. Witte||Mutter_NN|Randname „Witte gemellae“; Zwilling (1. Kind, gemellae); ehelich (Leg.)|0.00 0.07 0.52 0.135
+DAT_KB016-142-03|142||6 Janr|1824-01-06|An. Maria|w|Franc. Theod.|Witte|Datteln|Agn.|Penweijer?|Wilh. Stromberg|An. Mar. Frerich||Mutter_NN|Randname „Witte gemellae“; Zwilling (2. Kind, gemellae); ehelich (Leg.)|0.00 0.07 0.52 0.135
+DAT_KB016-142-04|142||15 Janr|1824-01-15|Joes Wilh.|m|Henr.|Funcke|Datteln|Mar. Theres.|Brinckman|Bernd Wilh. Hünewinkel|Mar. Angl. Specht gt. Funcke|||Randname „Funcke“; ehelich (Leg.)|0.00 0.13 0.52 0.18
+DAT_KB016-142-05|142||19 Janr|1824-01-19|Mar. Berndna|w|Theod.|Siman|Marckfeld|An. Mar.|Laubeck|Franc. Frerich|An. Mar. Siman|||Randname „Siman“; ehelich (Leg.)|0.00 0.175 0.52 0.22
+DAT_KB016-142-06|142||20 Janr|1824-01-20|Mar. Sibil.|w|Wilh.|Möcklinghoff|Datteln|Mar. Cath.|Grove|Henr. Bockholt|Mar. Sibil. Meerman gt. Möcklinghoff|||Randname „Möcklinghoff“; ehelich (Leg.)|0.00 0.215 0.52 0.26
+DAT_KB016-142-07|142||eod 20 Janr|1824-01-20|Carolina Jos.|w|Pet.|Kersen|Meckinghoven|Angla|Karg?|Bernd Bröß?|Gert. Schmid||Mutter_NN, Pate1|Randname „Kersen“; ehelich (Leg.)|0.00 0.255 0.52 0.30
+DAT_KB016-142-08|142||21 Janr|1824-01-21|Ferdin.|m|Wilh.|Schulte Meckinghoven||Gert.|Uhlenbrock|Ferdin. Schulte|Elsb. Uhlenbrock|||Randname „Schulte Mekinghoven“; ehelich (Leg.)|0.00 0.295 0.52 0.34
+DAT_KB016-142-09|142||23 Janr|1824-01-23|Joes Wilh.|m|Wilh.|Niehaus|Hagem|Elsb.|Leukhaus|Theod. Niehaus|Angla Leukhaus|||Randname „Niehaus“; ehelich (Leg.)|0.00 0.335 0.52 0.385
+DAT_KB016-142-10|142||28 Janr|1824-01-28|Carl|m|Ernst|Luthe|Datteln|Mar. Cath.|Frerich|Bernd Cornelsen|An. Mar. Frerich|||Randname „Luthe“; ehelich (Leg.)|0.00 0.38 0.52 0.425
+DAT_KB016-142-11|142||30 Janr|1824-01-30|Angla|w|Theod.|Geisman|Klostern|Mar. Cath.|Klauke|Wilh. Geisman|Angla Klauke|||Randname „Geisman“; ehelich (Leg.)|0.00 0.42 0.52 0.465
+DAT_KB016-142-12|142||2 Febr|1824-02-02|Bernard|m|Henr.|Oberhack|bei Datteln|Elsb.|Schürman|Wilh. Nierman|Cath. Höbeler gt. Fischer|||Randname „Oberhack gemelli“; Zwilling (1. Kind, gemelli); ehelich (Leg.)|0.00 0.46 0.52 0.53
+DAT_KB016-142-13|142||2 Febr|1824-02-02|Angla|w|Henr.|Oberhack|bei Datteln|Elsb.|Schürman|Wilh. Forik?|Angla Krimpe||Pate1|Randname „Oberhack gemelli“; Zwilling (2. Kind, gemelli); ehelich (Leg.)|0.00 0.46 0.52 0.53
+DAT_KB016-142-14|142||eod 2 Febr|1824-02-02|Bernard|m|||Natrop|Gert.|Oberhack|Bernd Timpte|Gertrud Phlips gt. Oberhack|||illeg.; ohne Randnamen; kein Vater genannt|0.00 0.525 0.52 0.585
+DAT_KB016-142-15|142||4 Febr|1824-02-04|Wilh.|m|Wilh.|Schürman|Datteln|Mar. Cath.|Wegener|Theod. Wilh. Schürman|Elsb. Sandhove gt. Wegener|||Randname „Schürman“; ehelich (Leg.)|0.00 0.58 0.52 0.625
+DAT_KB016-142-16|142||5 Febr|1824-02-05|Joes Franc.|m|Pet.|Bathe|Datteln|Gert.|Kinderman|Franc. Kinderman|Angla Klauke gt. Buncke?||Pate2|Randname „Bathe“; ehelich (Leg.)|0.00 0.62 0.52 0.665
+DAT_KB016-142-17|142||10 Febr|1824-02-10|Maria Sibil.|w|Wilh.|Oberhack|Natrop|Gert.|Phlips|Theod. Brune|Elisb. Schulte Rüping|||Randname „Oberhack“; ehelich (Leg.)|0.00 0.66 0.52 0.71
+DAT_KB016-142-18|142||eod 10 Febr|1824-02-10|Wilh. Joseph|m|Henr.|Koch|Meckinghoven|Mar.|Koolman|Wilh. Forik?|Jos. Koch gt. Stradman||Pate1|Randname „Koch“; ehelich (Leg.)|0.00 0.705 0.52 0.755
+DAT_KB016-142-19|142||12 Febr|1824-02-12|Bernd Henr.|m|Henr.|Abbenhard|Pelkum|An. Cath.|Eifman?|Bernd Henr. Eifman?|An. Cath. Abbenhard||Mutter_NN, Pate1|Randname „Abbenhard“; ehelich (Leg.)|0.00 0.75 0.52 0.80
+DAT_KB016-142-20|142||13 Febr|1824-02-13|Josephina|w|||bei Datteln|Elisb.|Degeman|Jos. Fischer|Angla Degeman|||illeg.; ohne Randnamen; kein Vater genannt|0.00 0.795 0.52 0.845
+DAT_KB016-142-21|142||14 Febr|1824-02-14|Joes Henr.|m|Philip|Beveling gt. Hötting|Natrop|Angla|Nethövel|Henr. Nethövel|Mar. Cath. Holthoff gt. Hötting|||Randname „Beveling gt. Hötting“; ehelich (Leg.)|0.00 0.84 0.52 0.89
+DAT_KB016-142-22|142||21 Febr|1824-02-21|Mar. Gert.|w|Lucas|Rüping|Redde|An. Mar.|Hüser|Joe Theod. Hüser|Gert. Rüping|||Randname „Rüping“; ehelich (Leg.)|0.00 0.885 0.52 0.935
+DAT_KB016-142-23|142||22 Febr|1824-02-22|Regina|w|Jos.|Lühtenberg|Datteln|Cath. Elsb.|Schlüter|Casp. Schöneberg|Xtna Brune gt. Reinards|||Randname „Lühtenberg“; ehelich (Leg.)|0.00 0.93 0.52 0.98
+DAT_KB016-142-24|142|138|23 Febr|1824-02-23|Maria Franca|w|Jos.|Otte|Datteln|Mar.|Brune|Franc. Burman|Franca Luthe gt. Kohlschröder|||Kopf 1824; Randname „Otte“; ehelich (Leg.)|0.48 0.02 1.00 0.075
+DAT_KB016-142-25|142|138|eod 23 Febr|1824-02-23|Pet. Jos.|m|Henr.|Breuckman|Datteln|Berndna|Winzeler?|Pet. Jos. Wickinghoff|Mar. Cath. Breuckman||Mutter_NN|Randname „Breuckman“; ehelich (Leg.)|0.48 0.07 1.00 0.12
+DAT_KB016-142-26|142|138|27 Febr|1824-02-27|Joes Nicolaus|m|Nicolai|Klören|Rapen|An. Mar. Cath.|Strung|Nicolas Weber|Gert. Strung|||Randname „Klören gemelli“; Zwilling (1. Kind, gemelli); ehelich (Leg.)|0.48 0.115 1.00 0.19
+DAT_KB016-142-27|142|138|27 Febr|1824-02-27|Angela|w|Nicolai|Klören|Rapen|An. Mar. Cath.|Strung|Herm. Eickhoff|Elisb. Speckbrock|||Randname „Klören gemelli“; Zwilling (2. Kind, gemelli); ehelich (Leg.)|0.48 0.115 1.00 0.19
+DAT_KB016-142-28|142|138|29 Febr|1824-02-29|Mar. Antta|w|Wilh.|Burman|Datteln|Franca|Kinderman|Henr. Kinderman|Angla Fischer|||Randname „Burman“; ehelich (Leg.)|0.48 0.185 1.00 0.235
+DAT_KB016-142-29|142|138|3 Martij|1824-03-03|Lisette|w|Theod.|Raesfeld|Datteln|Gert.|Kinderman|Henr. Leineweber|Elsb. Diekman gt. Keller|||Randname „Raesfeld“; ehelich (Leg.)|0.48 0.23 1.00 0.285
+DAT_KB016-142-30|142|138|10 Martij|1824-03-10|Gertrud|w|Joannis|Siman gt. Rensman|Klostern|Mar.|Kleinhonacker|Theod. Laubeck|Gert. Pehing? gt. Kleinhonacker||Pate2|Randname „Siman gt. Rensman“; Randvermerk „per subseq. matrimonium legitimata.“; illeg., Patris Joannis Siman gt. Rensman juxta propriam mihi Pastori 14 hujus factam manifestationem|0.48 0.28 1.00 0.38
+DAT_KB016-142-31|142|138|15 Martij|1824-03-15|Frider.|m|Georg|Reif|Datteln|Elisb.|Brommel|Ant. Witte|Mar. Elsb. Burman gt. Storck|||Randname „Reif“; ehelich (Leg.)|0.48 0.375 1.00 0.43
+DAT_KB016-142-32|142|138|20 Martij|1824-03-20|Joes Theod.|m|Herm.|Goes|Hachhausen|An. Mar.|Berns|Joe Theod. Goes|Mar. Cath. Berns|||Randname „Goes“; ehelich (Leg.)|0.48 0.425 1.00 0.475
+DAT_KB016-142-33|142|138|22 Martij|1824-03-22|Mar. Franca|w|Everhardi|Bültems|Klostern|Elsb.|Wigenester|Joe Theod. Wigenester|An. Mar. Schreij gt. Bültems|||Randname „Bültems“; ehelich (Leg.)|0.48 0.47 1.00 0.525
+DAT_KB016-142-34|142|138|25 Martij|1824-03-25|Joes|m|Henr.|Wehlman|Klostern|Elsb.|Wilms|Theod. Breuckman|Berndna Gödken gt. Wehlman|||Randname „Wehlman“; ehelich (Leg.)|0.48 0.52 1.00 0.57
+DAT_KB016-142-35|142|138|eod 25 Martij|1824-03-25|Berndna|w|Henr.|Wilms|Hagem|An. Mar.|Rademaker|Vinc. Burem?|Mar. Berndna Wilms||Pate1|Randname „Wilms“; ehelich (Leg.)|0.48 0.565 1.00 0.615
+DAT_KB016-142-36|142|138|28 Martij|1824-03-28|Bernd|m|Melch.|Hülsman|Rapen|Mar. Cath.|Beckman|Jos. Benke?|Elisb. Wiesman||Pate1|Randname „Hülsman“; ehelich (Leg.)|0.48 0.61 1.00 0.665
+DAT_KB016-142-37|142|138|29 Martij|1824-03-29|Theod.|m|Theod.|Bockum|Hagem|Elisb.|Meer|Theod. Linneman|Elisb. Meers|||Randname „Bockum“; ehelich (Leg.)|0.48 0.665 1.00 0.725
+DAT_KB016-142-38|142|138|1 Apl|1824-04-01|An. Mar.|w|||Rapen|Angla|Becker|Wilh. Becker|Clara Breijman gt. Staleman?||Pate2|illeg.; ohne Randnamen; kein Vater genannt|0.48 0.72 1.00 0.785
+DAT_KB016-142-39|142|138|4 Apl|1824-04-04|An. Mar.|w|Jois Theod.|Schminghoff|Datteln|Mar. Xtna|Krüseman|Henr. Georg Krüseman|An. Mar. Bodde gt. Schminghoff|||Randname „Schminghoff“; ehelich (Leg.)|0.48 0.78 1.00 0.835
+DAT_KB016-142-40|142|138|7 Apl|1824-04-07|Mar. Cath.|w|Jois Theod.|Elfert|Datteln|Mar. Sibil.|Stromberg|Franc. Ant. Elfert|Mar. Cath. Stromberg|||Randname „Elfert“; ehelich (Leg.)|0.48 0.83 1.00 0.88
+DAT_KB016-142-41|142|138|8 Apl|1824-04-08|Mar. An.|w|Theod. Henr.|Funcke|Datteln|Mar. Xtna|Witte|Adolph Diekerhoff? gt. Reinke?|Mar. An. Witte||Pate1|Randname „Funcke“; ehelich (Leg.)|0.48 0.875 1.00 0.94

@@ -1,0 +1,1056 @@
+﻿Entscheidung;Typ;Quelle;Ziel;Punkte;Grund
+;Eltern->Heirat;DAT_KB020-128-09:F;DAT_KB020-013-08;40;Brautpaar Henrich Klauke, gt. Schulte ⚭ Gertrud Krommann 1829-08-11 (Mutter hier Kemmann, Braut Krommann)
+;Eltern->Heirat;DAT_KB025-013-04:B;DAT_KB020-009-02;40;Brautpaar Christopher Schnetger ⚭ Elisabeth Kremer 1827-09-18 (Mutter hier Kraemer, Braut Kremer)
+;Eltern->Heirat;DAT_KB025-063-08:F;DAT_KB020-062-02;70;Brautpaar Johann Henrich Schürmann ⚭ Angela Elisabeth Eickhoff gen. Dickerhoff 1841-06-24 (2 mögliche Heiraten)
+;Eltern->Heirat;DAT_KB025-063-08:F;DAT_KB020-080-07;70;Brautpaar Johann Hermann Pohlmann genannt Schürmann ⚭ Angela Elisab. Dickerhoff 1845-07-22 (2 mögliche Heiraten)
+;Geschwister;DAT_KB006-050-08;DAT_KB006-019-07;60;Eltern ähnlich, hier Joes Bernardus Dunckewinckel? und Catharina Westhues?, dort Joes Bernardus Hunnewinkell und Anna Catharina Westhues
+;Geschwister;DAT_KB012-039-01;DAT_KB012-003-06;60;Eltern ähnlich, hier Lucas Klauken und Maria Catharina Winmer, dort Joannes Lucas Klaucke und Maria Catharina Winmer?
+;Geschwister;DAT_KB012-049-01;DAT_KB012-011-03;60;Eltern ähnlich, hier Lucas Breükman und Anna Maria Strunk, dort Lucas Bräukman und Anna Maria Strunk
+;Geschwister;DAT_KB012-062-05;DAT_KB013-003-15;60;Eltern ähnlich, hier Joannes Henricus Kopman und Anna Maria Sybilla Rensman, dort Joannes Henricus Schopman und Maria Sybilla Rensman
+;Geschwister;DAT_KB012-064-06;DAT_KB012-018-06;60;Eltern ähnlich, hier Joannes Henricus Breuckman und Anna Gertrudis Wülfinghoff, dort Joes Henricus Bräukman und Anna Gertrudis Ruhof condicta Wulfinghof
+;Geschwister;DAT_KB012-065-01;DAT_KB013-006-12;60;Eltern ähnlich, hier Conradus Goolman dictus Schuirman und Anna Maria Ruping, dort Conradus Pohlman condictus Schürman und Anna Maria Rüping
+;Geschwister;DAT_KB012-070-04;DAT_KB012-006-05;60;Eltern ähnlich, hier Joes Henr. Brinkman und Elisab. Perdekemper, dort Henricus Brinckman und Anna Elisabetha Rotman condicta Pedekämper
+;Geschwister;DAT_KB012-073-15;DAT_KB013-021-05;60;Eltern ähnlich, hier Henricus Nathaus und Maria Margaretha Ritter, dort Joannes Henricus Nathaus? und Anna Margaretha Zitter
+;Geschwister;DAT_KB012-077-03;DAT_KB020-005-05:B;60;Eltern ähnlich, hier Joes Theod. Preisikhof und Angela Berkenkamp, dort Theodor Dreischhoff und Angela Berkenkamp
+;Geschwister;DAT_KB012-077-08;DAT_KB012-057-03;60;Eltern ähnlich, hier Joes Henricus Sandhoven und Maria Cath. Overkamp, dort Joannes Henricus Sandhoven und Maria Catharina Auverkamp
+;Geschwister;DAT_KB012-077-12;DAT_KB013-018-05;60;Eltern ähnlich, hier Joannes Hüning und Margaretha Scheper, dort Joannes Brinckman condictus Hüning und Anna Margaretha Speckebroeck condicta Scheper
+;Geschwister;DAT_KB013-003-12;DAT_KB013-039-06;60;Eltern ähnlich, hier Joes Theodorus Spiekerbaum? und Sibilla Hüser, dort Joannes Theodorus Spickerbohm und Maria Sibilla Hüser
+;Geschwister;DAT_KB013-005-05;DAT_KB012-034-02;60;Eltern ähnlich, hier Joannes Henricus Dickerhoff und Anna Gertrudis Haggem, dort Joes Henricus Dickerhoff und Gertrud Hageman
+;Geschwister;DAT_KB013-006-10;DAT_KB012-041-07;60;Eltern ähnlich, hier Joannes Henricus Fischer und Angela Lechtenfeld, dort Joes Henr. Fischer und Angela Anna Lechtenfeldt
+;Geschwister;DAT_KB013-008-05;DAT_KB013-021-05;60;Eltern ähnlich, hier Joannes Henricus Nathuß und Anna Margaretha Zitter?, dort Joannes Henricus Nathaus? und Anna Margaretha Zitter
+;Geschwister;DAT_KB013-010-01;DAT_KB012-015-06;60;Eltern ähnlich, hier Jois Wilhelmus Rothman und Anna Elisabetha Kellner, dort Joan Wilhelm Rottman und Anna Elisabeth Keller
+;Geschwister;DAT_KB013-010-06;DAT_KB012-019-01;60;Eltern ähnlich, hier Jois Henricus Scheffers und Angela Lettman, dort Joes Henricus Scheper und Angela Lettman
+;Geschwister;DAT_KB013-012-03;DAT_KB013-082-06;60;Eltern ähnlich, hier Wilhelmus Hembreucker? und Anna Maria Catharina Stöcker, dort Wilh. Heimbröcker und An. Mar. Cath. Stöcker
+;Geschwister;DAT_KB013-017-01;DAT_KB012-036-11;60;Eltern ähnlich, hier Vincentius Gützloe und Maria Mechtildis Otterpohl, dort Vincentius Josephus Gützloe und Anna Maria Mechtildis Otterpol
+;Geschwister;DAT_KB013-024-04;DAT_KB013-069-05;60;Eltern ähnlich, hier Adolphus Breÿman und Angela Ohm, dort Adolphus Henricus Breiman und Angela Elisabetha Ohm
+;Geschwister;DAT_KB013-031-05;DAT_KB012-038-11;60;Eltern ähnlich, hier Joannes Hermannus Fischer und Anna Elisabetha Timpeler, dort Hermanus Fischer und Anna Maria Elis. Fimpeler
+;Geschwister;DAT_KB013-032-05;DAT_KB012-040-02;60;Eltern ähnlich, hier Adolphus Vosthoff und Anna Gertrudis Auverkamp, dort Adolphus Henricus Westhof und Anna Gertrudis Auverkamp
+;Geschwister;DAT_KB013-034-11;DAT_KB012-063-08;60;Eltern ähnlich, hier Henricus Börgers? und Gert.? Strunck?, dort Henricus Bürger und Gertrudis Strunck
+;Geschwister;DAT_KB013-039-08;DAT_KB012-042-04;60;Eltern ähnlich, hier Joannes Theodorus Mueshoff und Maria Catharina Drüinck, dort Joes Theodorus Mushof und Maria Catharina Trüing dicta Freitag
+;Geschwister;DAT_KB013-043-04;DAT_KB013-082-06;60;Eltern ähnlich, hier Wilhelmus Hembrock und Maria Catharina Stöcker, dort Wilh. Heimbröcker und An. Mar. Cath. Stöcker
+;Geschwister;DAT_KB013-049-01;DAT_KB012-004-02;60;Eltern ähnlich, hier Joannes Henricus Melchers condictus Berger und Catharina Elisabetha Schulte, dort Joannes Henricus Lippelman condictus Berger und Catharina Elisabetha Schulte zu Meckinghofen condicta Berger
+;Geschwister;DAT_KB013-055-02;DAT_KB012-053-08;60;Eltern ähnlich, hier Joannes Bernardus Benterbusch und Anna Clara Stucke, dort Joes Bern. Benterbusch und Maria Clara Stucke
+;Geschwister;DAT_KB013-070-02;DAT_KB013-050-08;60;Eltern ähnlich, hier Bernard. Wilh. Hünewinkel und Mar. Xtina Luthe, dort Bernar. Wilh. Hünnewinckel und Xtina Elisab. Luthe
+;Geschwister;DAT_KB013-074-01;DAT_KB012-011-04;60;Eltern ähnlich, hier Jois Theod. Plumpe und Cath. Elisb. Schulte Hubert, dort Joes Theod. Plumpe und Cath. Elis. Schulte Hubbert
+;Geschwister;DAT_KB013-075-05;DAT_KB012-063-11;60;Eltern ähnlich, hier Joannes Hermannus Schulte Hubbert condictus Nierhove und Elisabetha Nierhove, dort Hermannus Schulte Hubert gnt Nierhoven und Elisabetha Nierhoven
+;Geschwister;DAT_KB013-077-04;DAT_KB012-029-07;60;Eltern ähnlich, hier Adolphus Peveling und Anna Elisabetha Wehlman, dort Adolphus Pebling und Anna Elisabetha Welman condicta Hötting
+;Geschwister;DAT_KB013-082-11;DAT_KB013-047-06;60;Eltern ähnlich, hier D. Franc. Funke und Mar. Agnes Klimbts?, dort D. Franciscus Funke und Maria Agnes Klembt
+;Geschwister;DAT_KB013-088-03;DAT_KB013-033-01;60;Eltern ähnlich, hier Jois Herm. Ensberg und Angela Schulte Hubring, dort Joannes Hermannus Ensberg und Angela Margaretha Schulte Hubbert
+;Geschwister;DAT_KB013-088-06;DAT_KB013-048-04;60;Eltern ähnlich, hier Joannes Theodorus Kessen und Anna Maria Siebel, dort Jois Theodor. Kersen und Anna Mar. Hubert condicta Sibel
+;Geschwister;DAT_KB013-091-05;DAT_KB012-039-08;60;Eltern ähnlich, hier Gerardus Henr. Mölman und Angela Stoltenbur, dort Joannes Gerardus Henricus Mülman und Anna Angela Stoltenbur dicta Hetter
+;Geschwister;DAT_KB013-092-01;DAT_KB013-034-07;60;Eltern ähnlich, hier Nicolaus Hake und Anna Mar. Schuls, dort Nicolaus Hake? und Anna Maria Schultz?
+;Geschwister;DAT_KB013-100-13;DAT_KB013-078-06;60;Eltern ähnlich, hier Jois Speck und Bernardina Burman, dort Joannes Specht und Maria Bernardina Buerman
+;Geschwister;DAT_KB013-107-05;DAT_KB012-047-09;60;Eltern ähnlich, hier Gerardus Mellman und Cath. Els. Brösterhaus, dort Joes Gerardus Melman und Catharina Elisabetha Brosterhus
+;Geschwister;DAT_KB013-111-04;DAT_KB013-075-01;60;Eltern ähnlich, hier Joseph. Schulte Hubert cdtus Stoltenbur und Gert. Stoltenbur, dort Josephus Schulte Hubbert condictus Stoltenbuer und Maria Gertrudis Stoltenbuer
+;Geschwister;DAT_KB016-109-24;DAT_KB016-142-17;60;Eltern ähnlich, hier Wilh. Oberhack und Gert. Philips, dort Wilh. Oberhack und Gert. Phlips
+;Geschwister;DAT_KB016-110-24;DAT_KB020-011-06:F;60;Eltern ähnlich, hier Wilh. Poolman und Gert. Uphoff, dort Wilhelm Pohlmann gen. Dorfschulte und Gertrud Uphoff
+;Geschwister;DAT_KB016-111-08;DAT_KB016-117-27;60;Eltern ähnlich, hier Wilh. Küper und Angl. Els. Brinckman, dort Henr. Wilh. Küper und An. Elisb. Brinckman
+;Geschwister;DAT_KB016-115-33;DAT_KB016-118-43;60;Eltern ähnlich, hier Henr. Hülsman und An. Els. Büser, dort Theod. Henr. Hülsman und An. Elis. Büsers
+;Geschwister;DAT_KB016-117-35;DAT_KB016-145-27;60;Eltern ähnlich, hier Joes Wilh. Keller und Xtna Elisb. Mehlman, dort Wilh. Keller und Christina Elisb. Mellmann
+;Geschwister;DAT_KB016-118-31;DAT_KB016-126-15;60;Eltern ähnlich, hier Henr. Rüping und Cath. Stiegman, dort Henr Rüping und An Cath. Stichman
+;Geschwister;DAT_KB016-119-19;DAT_KB016-113-22;60;Eltern ähnlich, hier Wilh. Borck und An. Mar. Sonntag, dort Wilh. Borck und An. Cath. Sonntag
+;Geschwister;DAT_KB016-120-27;DAT_KB016-117-34;60;Eltern ähnlich, hier Henr. Benke und Xtna Els. Otte, dort Henr. Benke und Xtna Elis. Otte
+;Geschwister;DAT_KB016-120-32;DAT_KB016-114-20;60;Eltern ähnlich, hier Adolph Wiesman und Cath. Els. Grüting, dort Adolphi Wiesman und Cath. Elisb. Grüting?
+;Geschwister;DAT_KB016-120-34;DAT_KB016-126-14;60;Eltern ähnlich, hier Henr. Lettman und Clara Gantenfort, dort Henr. Lettman und Clara Gantefort
+;Geschwister;DAT_KB016-122-29;DAT_KB016-113-19;60;Eltern ähnlich, hier Jois Bernd Winterberg und Xtna Els. Quinkenstein, dort Joes Bernd Winterberg und Xtna Elsb. Quinkenstein
+;Geschwister;DAT_KB016-123-20;DAT_KB016-120-15;60;Eltern ähnlich, hier Pet. Peveling und Mar Cath. Evers, dort Pet. Beveling und Mar. Cath. Evers
+;Geschwister;DAT_KB016-123-38;DAT_KB016-115-41;60;Eltern ähnlich, hier Anton Diekhöver und Elsb. Luthe, dort Anton Dickhöver und Cath. Elis. Luthe
+;Geschwister;DAT_KB016-124-36;DAT_KB016-120-05;60;Eltern ähnlich, hier Henr. Musshoff und Angla Elisb. Möcklinghof, dort Henr. Musshoff und Angla Els. Möcklinghoff
+;Geschwister;DAT_KB016-125-29;DAT_KB020-077-03:B;60;Eltern ähnlich, hier Theod Wilh Lammerkamp und Cath Brinckman, dort Wilh Lammerkamp und A. Cathar. Brinkmann sive Reddemann
+;Geschwister;DAT_KB016-125-39;DAT_KB016-134-24;60;Eltern ähnlich, hier Jos. Pathe und Xtna Elsb. Sindern, dort Jos Pathe und Xtna Els. Sindern
+;Geschwister;DAT_KB016-126-07;DAT_KB016-141-09;60;Eltern ähnlich, hier Henr. Reimer und An Mar Passman, dort Henr. Reiners gt. Baßman und Mar. An. Baßman
+;Geschwister;DAT_KB016-127-40;DAT_KB016-138-37;60;Eltern ähnlich, hier Henr Honacker und An Mar Münch, dort Henr Honacker und An Mar. Mönch
+;Geschwister;DAT_KB016-129-03;DAT_KB016-112-25;60;Eltern ähnlich, hier Bernd Hasenkamp und Gert Döddelman, dort Bernd Freyhoff und Gert. Döddelman
+;Geschwister;DAT_KB016-129-04;DAT_KB020-058-01:B;60;Eltern ähnlich, hier Wilh. Serger und Gert. Bebendorf, dort Wilhelm Serger und Gert. Bellendorf
+;Geschwister;DAT_KB016-131-14;DAT_KB020-024-01:B;60;Eltern ähnlich, hier Theod Henr König und Gert. Wenner, dort Henrich König und Gertrud Wenner
+;Geschwister;DAT_KB016-131-23;DAT_KB016-122-14;60;Eltern ähnlich, hier Philip Neuhaus und Mar Leinken, dort Philip Neuhaus und An Mar. Leinken
+;Geschwister;DAT_KB016-132-35;DAT_KB016-118-27;60;Eltern ähnlich, hier Henr Kordman und An Mar Niehaus, dort Henr. Kortman und An. Mar. Niehaus
+;Geschwister;DAT_KB016-133-04;DAT_KB016-138-41;60;Eltern ähnlich, hier Henr Voss und An Mar. Lammert, dort Henr. Voss und Mar. Lammert
+;Geschwister;DAT_KB016-133-10;DAT_KB016-143-35;60;Eltern ähnlich, hier Henr. Schrage und Elsb Quinkenstein, dort Henr. Wilh. Schrage und Angl. Elsb. Quinkenstein
+;Geschwister;DAT_KB016-133-13;DAT_KB016-118-37;60;Eltern ähnlich, hier Henr. Bleiming und Josepha Stradman, dort Henr. Bleiming und Josepha Stratman
+;Geschwister;DAT_KB016-135-25;DAT_KB016-117-27;60;Eltern ähnlich, hier Henr Wilh. Küper und An Elsb Brinckman, dort Henr. Wilh. Küper und An. Elisb. Brinckman
+;Geschwister;DAT_KB016-135-28;DAT_KB019-014-07;60;Eltern ähnlich, hier Theod Weßelbaum und An Cath Abbenhard, dort Theodor Henrich Weßelbaum und Anna Catharina Abbenhardt
+;Geschwister;DAT_KB016-135-37;DAT_KB016-126-02;60;Eltern ähnlich, hier Bernd Wilh Michels und Angla Elsb. Lettman, dort Bernd Wilh. Michels und Angla Els. Lettman
+;Geschwister;DAT_KB016-136-05;DAT_KB016-142-41;60;Eltern ähnlich, hier Henr Funcke und Mar Xtna Witte, dort Theod. Henr. Funcke und Mar. Xtna Witte
+;Geschwister;DAT_KB016-136-35;DAT_KB016-142-17;60;Eltern ähnlich, hier Wilh. Overhack und Gert. Phlips, dort Wilh. Oberhack und Gert. Phlips
+;Geschwister;DAT_KB016-137-16;DAT_KB016-121-24;60;Eltern ähnlich, hier Henr. Schumacher und Mar Pilger, dort Henr. Schumacher und An Mar. Pilger
+;Geschwister;DAT_KB016-141-23;DAT_KB016-129-23;60;Eltern ähnlich, hier Melch. Stemmer und Elsb. Schordel, dort Melch Stemmer und Angla Elsb. Schordel
+;Geschwister;DAT_KB016-141-39;DAT_KB016-120-19;60;Eltern ähnlich, hier Jois Stromberg und Els. Schönster, dort Jois Stromberg und Cath. Els. Schonster
+;Geschwister;DAT_KB016-147-09;DAT_KB016-143-20;60;Eltern ähnlich, hier Philip Kohlschröder und Elisab. Luthe, dort Philip Kohlschröder und Xtna Elis. Luthe
+;Geschwister;DAT_KB016-147-21;DAT_KB016-142-23;60;Eltern ähnlich, hier Josephi Lechtenberg und Elisab. Schlüter, dort Jos. Lühtenberg und Cath. Elsb. Schlüter
+;Geschwister;DAT_KB019-006-07;DAT_KB020-089-01:F;60;Eltern ähnlich, hier Wilhelm Lichtenfeld genannt Grave und Gertrud Grave, dort Wilh. Lechtenfeld und Gertrud Grave
+;Geschwister;DAT_KB019-007-04;DAT_KB016-136-41;60;Eltern ähnlich, hier Henrich Erfmann genannt Koch und Anna Maria Pohlmann, dort Jois Henr Koch und Mar Coolman
+;Geschwister;DAT_KB019-011-04;DAT_KB019-027-04;60;Eltern ähnlich, hier Wilhelm Lutke und Anna Maria Melmann, dort Wilhelm Luthe und Maria Melmann
+;Geschwister;DAT_KB019-012-05;DAT_KB016-115-40;60;Eltern ähnlich, hier Theodor Nathaus und Christina Elisabeth Schaemann, dort Theod. Nathaus und Xtna Elis. Schoman
+;Geschwister;DAT_KB019-012-10;DAT_KB019-026-12;60;Eltern ähnlich, hier Wilhelm Glaadi? und Elisabeth Stalherm, dort Wilhelm Glädi genannt Jöhmann und Elisabeth Stalherm
+;Geschwister;DAT_KB019-014-09;DAT_KB019-108-10;60;Eltern ähnlich, hier Wilhelm Strathaus genannt Berger und Sibilla Stillbrink, dort Wilhelm Strathaus genannt Berger und Maria Sibilla Hilbring
+;Geschwister;DAT_KB019-017-08;DAT_KB016-145-26;60;Eltern ähnlich, hier Henrich Paß genannt Lammert und Anna Maria Lammert, dort Henrich Voss gt. Lammert und Anna Maria Lammert
+;Geschwister;DAT_KB019-025-02;DAT_KB020-086-01:B;60;Eltern ähnlich, hier Henrich Kessen genannt Schmitz und Gertrud Schmitz, dort Henrich Kessen und Gertrud Schmidt
+;Geschwister;DAT_KB019-028-12;DAT_KB019-050-10;60;Eltern ähnlich, hier Wilhelm Mengelkamp und Anna Roing?, dort Bernard Wilhelm Mengelkamp und Anna Vöing
+;Geschwister;DAT_KB019-029-01;DAT_KB020-109-03:B;60;Eltern ähnlich, hier Franz Theodor Kromberg und Gertrud Winterberg, dort Franz Stromberg und Gertrud Winterberg
+;Geschwister;DAT_KB019-030-02;DAT_KB019-061-10;60;Eltern ähnlich, hier Wilhelm Möcklinghoff und Maria Cath: Greven, dort Wilhelm Möcklinghoff und Maria Catharina Greve
+;Geschwister;DAT_KB019-030-08;DAT_KB019-006-04;60;Eltern ähnlich, hier Peter Peveling, genannt Schlüter und Maria Catharina Evers, dort Peter Peveling genannt Schlüter und Maria Catharina Evers
+;Geschwister;DAT_KB019-034-11;DAT_KB019-087-02;60;Eltern ähnlich, hier Christopher Möltken und Elisabeth Siemann, dort Christopher Höltken gen. Möltken und Elisabeth Dieckhöver genannt Siemann
+;Geschwister;DAT_KB019-034-13;DAT_KB019-077-09;60;Eltern ähnlich, hier Henrich Wilmes und Anna Maria Rademacher, dort Henrich Wilms und Anna Maria Rademacher
+;Geschwister;DAT_KB019-043-04;DAT_KB019-082-12;60;Eltern ähnlich, hier Johann Theodor Neuhaus genannt Kusch und Bernardina Speckbrauck, dort Johann Theodor Niehaus genannt Kurich? und Bernardina Speckbrauck
+;Geschwister;DAT_KB019-045-06;DAT_KB019-016-10;60;Eltern ähnlich, hier Henrich Oberhag gen: Kivit und Elisabeth Schürmann, dort Henrich Oberhag genannt Kiwit und Elisabeth Schürmann
+;Geschwister;DAT_KB019-045-08;DAT_KB019-092-03;60;Eltern ähnlich, hier Hermann Schötteldreher und Margaretha Wülfinghoff, dort Hermann Schötteldreier genannt Wildoer und Maria Margaretha Wülfinghoff
+;Geschwister;DAT_KB019-047-02;DAT_KB016-146-01;60;Eltern ähnlich, hier Friederich Schwartzhoff und Francisca Grewe, dort Friderick Schwartzhof und Francisca Grove
+;Geschwister;DAT_KB019-051-10;DAT_KB020-113-03:F;60;Eltern ähnlich, hier Franz Fehrmann und Gertrud Braukmann, dort Taglön. Franz Fehrmann und Gertrud Baukmann
+;Geschwister;DAT_KB019-053-07;DAT_KB019-087-02;60;Eltern ähnlich, hier Christopher Höltken gen: Möltken und Elisabeth Diekhover genannt Siemann, dort Christopher Höltken gen. Möltken und Elisabeth Dieckhöver genannt Siemann
+;Geschwister;DAT_KB019-054-08;DAT_KB020-113-07:B;60;Eltern ähnlich, hier Everhard Büllmann und Elisabeth Wigenester, dort Everhard Bültmann genannt Wiegenester und Elisabeth Wiegenester
+;Geschwister;DAT_KB019-055-10;DAT_KB020-109-02:B;60;Eltern ähnlich, hier Henrich Pellmann und Elisabeth Prein, dort Henrich Pillmann gt Möller und Elisabeth Prein
+;Geschwister;DAT_KB019-056-05;DAT_KB016-145-20;60;Eltern ähnlich, hier Wilhelm Bomholt und Maria Theresia Wülfinghoff, dort Wilhelm Baumholt und Theresia Wülfinghoff
+;Geschwister;DAT_KB019-060-01;DAT_KB020-098-04:B;60;Eltern ähnlich, hier Franz Dreihoff und Maria Sibilla Geesmann, dort Franz Frÿhoff und Mar. Sibilla Geesmann
+;Geschwister;DAT_KB019-062-04;DAT_KB019-040-07;60;Eltern ähnlich, hier Bernard Henrich Winterberg und Agnes Luthe, dort Theodor Henrich Winterberg und Agnes Luthe
+;Geschwister;DAT_KB019-062-07;DAT_KB020-109-03:B;60;Eltern ähnlich, hier Franz Theodor Stomberg und Gertrud Winterberg, dort Franz Stromberg und Gertrud Winterberg
+;Geschwister;DAT_KB019-062-10;DAT_KB019-033-11;60;Eltern ähnlich, hier Henrich Hulebert? und Anna Maria Nathaus, dort Henrich Hubbert und Anna Maria Nathaus
+;Geschwister;DAT_KB019-070-04;DAT_KB019-084-10;60;Eltern ähnlich, hier Johann Henrich Peveling gen. Martmann und Elisabeth Dördelmann, dort Henrich Ridder gen. Peveling und Elisabeth Dordelmann
+;Geschwister;DAT_KB019-070-05;DAT_KB016-138-40;60;Eltern ähnlich, hier Theodor Wilhelm Lentken? und Maria Catharina Bleckmann, dort Theod Wilh Leinke und Mar Cath. Bleckman
+;Geschwister;DAT_KB019-073-08;DAT_KB020-107-04:B;60;Eltern ähnlich, hier Henrich Beckmann und Agnes Hensker, dort Henr Bockmann und Agnes Hensken
+;Geschwister;DAT_KB019-074-01;DAT_KB019-041-01;60;Eltern ähnlich, hier Henrich Lindemann und Agnes Lehlenbrock, dort Henrich Lindemann und Agnes Uhlenbrock
+;Geschwister;DAT_KB019-078-08;DAT_KB016-125-06;60;Eltern ähnlich, hier Hermann Straeterhoff und Maria Alefs, dort Herm. Stroterhoff und Mar. Alef
+;Geschwister;DAT_KB019-083-02;DAT_KB019-069-08;60;Eltern ähnlich, hier Henrich Deickerhoff und Sibilla Hetfeld, dort Henrich Dickerhoff und Sibilla Hetfeld
+;Geschwister;DAT_KB019-085-02;DAT_KB016-126-11;60;Eltern ähnlich, hier Aloys Hundstein und Gertrud Grötken, dort Aloys. Hondstein und Gert Grötken
+;Geschwister;DAT_KB019-090-01;DAT_KB019-108-10;60;Eltern ähnlich, hier Wilhelm Schulte Strathausen gen. Berger und Sibilla Hilbrink, dort Wilhelm Strathaus genannt Berger und Maria Sibilla Hilbring
+;Geschwister;DAT_KB019-095-01;DAT_KB016-138-23;60;Eltern ähnlich, hier Bernard Henrich Heckmann und Gertrud Velting, dort Bernd Henr Heckman und Gert. Velling
+;Geschwister;DAT_KB019-095-07;DAT_KB020-098-04:B;60;Eltern ähnlich, hier Franz Frijhoff und Maria Sibilla Geesmann, dort Franz Frÿhoff und Mar. Sibilla Geesmann
+;Geschwister;DAT_KB019-102-01;DAT_KB020-111-01:F;60;Eltern ähnlich, hier Henrich Heppen? gen: Schmidt und Gertrud Schmidt, dort Henrich Kessen gt. Schmidt und Gert. Schmidt
+;Geschwister;DAT_KB019-103-14;DAT_KB019-019-06;60;Eltern ähnlich, hier Theodor Wilhelm Winkelmann und Isabella Thecla Süntrop? gen:?, dort Theodor Wm Winkelmann und Isabella Sündtropp gen: Thacke?
+;Geschwister;DAT_KB019-105-01;DAT_KB016-147-21;60;Eltern ähnlich, hier Joseph Lechtenberg und Elisabeth Schleuter?, dort Josephi Lechtenberg und Elisab. Schlüter
+;Geschwister;DAT_KB019-105-02;DAT_KB019-084-10;60;Eltern ähnlich, hier Henrich Ridder gen: Peveling und Elisabeth Dorlmann, dort Henrich Ridder gen. Peveling und Elisabeth Dordelmann
+;Geschwister;DAT_KB019-105-11;DAT_KB019-018-05;60;Eltern ähnlich, hier Wilhelm Braukmann und Gertrud Wielsinghoff, dort Henrich Wilhelm Brauckmann und Gertrud Wülfinghoff
+;Geschwister;DAT_KB019-109-02;DAT_KB019-048-03;60;Eltern ähnlich, hier Hermann Henrich Kalfhus genannt Beher? und Maria Catharina Bathmann, dort Hermann Henrich Kalfhaus genannt Reher und Maria Cathar. Buthmann
+;Geschwister;DAT_KB019-109-10;DAT_KB019-054-05;60;Eltern ähnlich, hier Henrich Rottmann und Anna Maria Düsterhoff, dort Henrich Rottmann und Anna Maria Dückerhoff
+;Geschwister;DAT_KB019-116-09;DAT_KB019-079-06;60;Eltern ähnlich, hier Henrich Hespen genannt Godemann und Gertrud Boiker, dort Henrich Keßen gen. Gödemann und Gertrud Böcker
+;Geschwister;DAT_KB019-117-04;DAT_KB019-020-02;60;Eltern ähnlich, hier Hermann Bremer und Elisabeth Compak?, dort Hermann Bremer genannt Compall und Elisabeth Compall
+;Geschwister;DAT_KB019-118-04;DAT_KB020-101-02:F;60;Eltern ähnlich, hier Henrich Schulte Habbert gen Stalterber? und Christina Elisabeth Reinhard, dort Henr. Schulte gen. Stoltenkur und Elis. Reinhard
+;Geschwister;DAT_KB019-125-04;DAT_KB016-147-08;60;Eltern ähnlich, hier Henrich Weber und Maria Margaretha Imenkamp, dort Johan Henrich Weber gt. Offer und Mar. Margaretha Immenkamp
+;Geschwister;DAT_KB019-128-01;DAT_KB019-035-13;60;Eltern ähnlich, hier Henrich Tillmann und Gertrud Hetkamp, dort Henrich Tullmann und Gertrud Hetkamp
+;Geschwister;DAT_KB019-130-04;DAT_KB019-084-14;60;Eltern ähnlich, hier Joseph Hölken gen: Engelskamp und Anna Maria Hölscher, dort Joseph Höltken gen. Engelskamp und Anna Maria Hölscher
+;Geschwister;DAT_KB019-131-01;DAT_KB016-138-23;60;Eltern ähnlich, hier Bernard Henrich Heetmann und Gertrud Velling, dort Bernd Henr Heckman und Gert. Velling
+;Geschwister;DAT_KB019-136-04;DAT_KB016-122-36;60;Eltern ähnlich, hier Theodor Henrich Kivit und Gertrud König, dort Bernd Henr. Kivitt und Gert. König
+;Geschwister;DAT_KB019-142-06;DAT_KB022-005-06;60;Eltern ähnlich, hier Theodor Wilhelm Speckbrock und Francisca Welsinghoff?, dort Theodor Wilhelm Speckbrock und Maria Francisca Wulfinghoff?
+;Geschwister;DAT_KB019-145-03;DAT_KB022-042-04;60;Eltern ähnlich, hier Joseph Peveling und Elisabeth Sontag, dort Joseph Peveling gen. Hötting und Elisabeth Sontag
+;Geschwister;DAT_KB019-148-08;DAT_KB019-034-04;60;Eltern ähnlich, hier Joh. Philipp Peveling und Angela Nethövel, dort Philipp Peveling genannt Hötting und Angela Nethövel
+;Geschwister;DAT_KB020-006-03:F;DAT_KB012-040-10;60;Eltern ähnlich, hier Henrich Auferkamp und Margaretha Schotte, dort Henricus Auverkamp und Maria Margaretha Schotte
+;Geschwister;DAT_KB020-008-07:B;DAT_KB013-081-01;60;Eltern ähnlich, hier Bernard Freyhoff und Angela Bonemann, dort Jois Bern. Freyhoff gnt Biesem und Angela Elis. Bodeman
+;Geschwister;DAT_KB020-010-06:B;DAT_KB012-067-09;60;Eltern ähnlich, hier Henrich Küper und Gertrud Welker, dort Joes Henricus Küper und Anna Gertrudis Welcke dicta Honacker
+;Geschwister;DAT_KB020-016-05:B;DAT_KB013-010-04;60;Eltern ähnlich, hier Henrich Witte und Angela Schaefer, dort Henricus Witte und Anna Angela Scheffer
+;Geschwister;DAT_KB020-020-04:F;DAT_KB020-034-01:F;60;Eltern ähnlich, hier Theodor Schlüter vel Telger und Gertrud Heitfeld, dort Theodor Schlüter vulgo Telger und Gertrud Heidfeld
+;Geschwister;DAT_KB020-027-08:F;DAT_KB020-034-01:F;60;Eltern ähnlich, hier Theodor Schlüter genannt Telger und Gertrud Hetfeld, dort Theodor Schlüter vulgo Telger und Gertrud Heidfeld
+;Geschwister;DAT_KB020-031-01:F;DAT_KB020-054-03:B;60;Eltern ähnlich, hier Henrich Höltken und Elisabeth Möltken, dort Henrich Hölken und Elisabeth Möltken
+;Geschwister;DAT_KB020-041-02:F;DAT_KB013-006-07;60;Eltern ähnlich, hier Georg Schürmann und Angela Kampmann, dort Georgius Henricus Schuurman und Angela Kampman cond. Hülsman
+;Geschwister;DAT_KB020-060-01:F;DAT_KB020-039-02:F;60;Eltern ähnlich, hier Ferdinand Wiemann gen: Reddemann und Gertrud Luthe, dort Ferdinand Wiemann genannt Reddemann und Gertrud Huxel genannt Luthe
+;Geschwister;DAT_KB020-065-02:F;DAT_KB020-027-09:F;60;Eltern ähnlich, hier Theodor Hölscher und Elisabeth Scheefers, dort Theodor Hölscher und Elisabeth Scheeper
+;Geschwister;DAT_KB020-072-05:B;DAT_KB020-033-04:F;60;Eltern ähnlich, hier Peter Keßen und Angela Kordt, dort Peter Kessen und Angela Elisabeth Cordt
+;Geschwister;DAT_KB020-082-04:B;DAT_KB020-110-08:B;60;Eltern ähnlich, hier Joh. Bernard Schaemann und Anna Maria Rüter, dort Bernard Wilhelm Schämann und Anna Maria Rüter
+;Geschwister;DAT_KB020-090-01:F;DAT_KB019-003-07;60;Eltern ähnlich, hier Bernard Henrich Schroer und Dorothea Wilmes, dort Bernard Henrich Schroer und Dorothea Wilms
+;Geschwister;DAT_KB022-015-08;DAT_KB019-060-10;60;Eltern ähnlich, hier Heinrich Lindemann und Anna Maria Gödken?, dort Henrich Lindemann und Anna Maria Göttken
+;Geschwister;DAT_KB022-020-08;DAT_KB019-036-09;60;Eltern ähnlich, hier Adolph Winkelmann und Anna Maria Hetter?, dort Adolph Winkelmann und Anna Maria Hütter
+;Geschwister;DAT_KB022-020-09;DAT_KB019-107-03;60;Eltern ähnlich, hier Joseph Dorstelmann? und Theresia Beste, dort Joseph Dördelmann und Maria Theresia Beste
+;Geschwister;DAT_KB022-024-02;DAT_KB019-079-04;60;Eltern ähnlich, hier Franz Lehrmann? und Gertrud Breuckmann, dort Franz Lehrmann und Gertrud Bauckmann
+;Geschwister;DAT_KB022-042-03;DAT_KB019-125-07;60;Eltern ähnlich, hier Wilhelm Speckbrauck und Francisca Walfinghoff, dort Theodor Wilhelm Speckbrauck und Francisca Wulfinghoff
+;Geschwister;DAT_KB022-044-07;DAT_KB019-029-11;60;Eltern ähnlich, hier Wilhelm Pöggeman? und Elisabeth Haeck?, dort Wilhelm Tögemann genannt Schulte Bockum und Elisabeth Hacke
+;Geschwister;DAT_KB022-048-07;DAT_KB019-081-12;60;Eltern ähnlich, hier Philipp Nethövel und Maria Christina Retter, dort Philipp Nethövel und Maria Christina Ritter
+;Geschwister;DAT_KB022-048-10;DAT_KB019-051-05;60;Eltern ähnlich, hier Gerhard Schlatholter und Maria Catharina Drein, dort Gerhard Hetkamp gen. Schlatholter und Maria Catharina Prein
+;Geschwister;DAT_KB022-053-07;DAT_KB019-021-07;60;Eltern ähnlich, hier Wilhelm Rosenbaum gen: Kremer? und Elisabeth Höver, dort Wilhelm Rosenbaum genannt Kremer und Elisabeth Hoover
+;Geschwister;DAT_KB022-056-03;DAT_KB022-024-03;60;Eltern ähnlich, hier Henrich Dickerhoff und Elisabeth Gastmüller, dort Heinrich Dickerhoff und Elisabeth Gastmöller?
+;Geschwister;DAT_KB022-062-05;DAT_KB022-079-06;60;Eltern ähnlich, hier Theodor Breuckmann gen: Abbenhardt und Francisca Schulte., dort Theodor Breuckmann gen. Abenhardt und Francisca Schulte
+;Geschwister;DAT_KB022-075-06;DAT_KB019-008-10;60;Eltern ähnlich, hier Wilhelm Hövener und Gertrud Viechoff, dort Wilhelm Hovener und Gertrud Viehoff
+;Geschwister;DAT_KB022-076-03;DAT_KB022-041-04;60;Eltern ähnlich, hier Hermann Jeitmann gen: Hester? und Elisabeth Lensmann, dort Hermann Feibmann gen. Hetter und Elisabeth Lensmann
+;Geschwister;DAT_KB022-081-05;DAT_KB022-016-09;60;Eltern ähnlich, hier Bernard Diekerhoff gen: Hülsmann und Ludowica Hülsmann, dort Bernard Dickerhof gen. Hülsmann und Ludowica Hülsmann
+;Geschwister;DAT_KB022-090-07;DAT_KB020-103-02:B;60;Eltern ähnlich, hier Joseph Peveling gen: Hötting und Elisabeth Sontag, dort Jos. Boeling gen Hötting und Elisab. Sontag
+;Geschwister;DAT_KB022-093-11;DAT_KB022-016-02;60;Eltern ähnlich, hier Peter Hötting und Antonette Prein, dort Peter Peveling gen. Holling? und Antonette Prein
+;Geschwister;DAT_KB022-095-08;DAT_KB019-133-09;60;Eltern ähnlich, hier Friedrich Wilhelm Brune und Elisabeth Shumann, dort Friederich Brune und Antonette Elisabeth Schumann
+;Geschwister;DAT_KB022-100-09;DAT_KB022-079-02;60;Eltern ähnlich, hier Peter Böcker und Elisabeth Finke, dort Peter Böcker und Catharina Elisabeth Finke
+;Geschwister;DAT_KB022-107-07;DAT_KB022-011-09;60;Eltern ähnlich, hier Heinrich Wilhelm Honecker und Sibilla Pantering, dort Heinrich Wilhelm Honacker und Maria Sibilla Pantering
+;Geschwister;DAT_KB022-123-10;DAT_KB022-049-02;60;Eltern ähnlich, hier Caspar Hartbaum und Francisca Fatum, dort Caspar Hartbaum und Francisca Tatum
+;Geschwister;DAT_KB022-129-10;DAT_KB022-082-01;60;Eltern ähnlich, hier Hermann Letmann und Elisabeth Monse?, dort Hermann Letmann und Elisabeth Moase?
+;Geschwister;DAT_KB022-133-09;DAT_KB022-112-02;60;Eltern ähnlich, hier Johann Sieger und Elisabeth Köpler, dort Johann Sieger und Elisabeth Köppeler
+;Geschwister;DAT_KB022-139-03;DAT_KB022-080-01;60;Eltern ähnlich, hier Theodor Rensmann und M. Cath. Schlüter, dort Theodor Rensmann und Catharina Poeling gen Schlüter
+;Geschwister;DAT_KB022-140-06;DAT_KB022-017-06;60;Eltern ähnlich, hier Henrich Werber? und Maria Cath. Backhaus, dort Heinrich Wember und Maria Catharina Sontag gen. Backhaus
+;Geschwister;DAT_KB024-003-02;DAT_KB022-073-08;60;Eltern ähnlich, hier Franz Schlüter und Louise Schulten Bockum, dort Franz Peveling gen Schlüter und Louise Schulte Bockum
+;Geschwister;DAT_KB024-003-14;DAT_KB022-123-08;60;Eltern ähnlich, hier Wilhelm Honacker? und Friederica Wilkinghoff, dort Wilhelm Honacker und Friederica Wickinghoff
+;Geschwister;DAT_KB024-008-14;DAT_KB022-125-10;60;Eltern ähnlich, hier Friedrich Neudorf und Elisabeth Pöhler, dort Friedrich Neudorf und Elisabeth Otte gen. Pöhler
+;Geschwister;DAT_KB024-010-04;DAT_KB022-134-03;60;Eltern ähnlich, hier Bernard Schlathölter und A. Maria Reinermann, dort Bernard Schlathölter und Anna Maria Reiners
+;Geschwister;DAT_KB024-011-05;DAT_KB024-089-08;60;Eltern ähnlich, hier Bernard Philips und Elisab. Friehoff, dort Bernard Phlips und Elisabeth Friehoff?
+;Geschwister;DAT_KB024-012-07;DAT_KB022-138-01;60;Eltern ähnlich, hier Hermann Schlüter gt. Oberhag und A. Maria Oberhag, dort Hermann Peveling und A. Mar. Wehlmann gt Oberhag
+;Geschwister;DAT_KB024-017-05;DAT_KB022-124-11;60;Eltern ähnlich, hier Hermann Mönnich gt. Schmintkoff und Francisca Schmintkoff, dort Hermann Mönnich gen. Schminkhoff und Francisca Schminkhoff
+;Geschwister;DAT_KB024-019-07;DAT_KB022-094-03;60;Eltern ähnlich, hier Wilhelm Höfer und Francisca Schulte Althoff, dort Wilhelm Höver und Francisca Schulte Althoff
+;Geschwister;DAT_KB024-042-04;DAT_KB022-102-06;60;Eltern ähnlich, hier Joseph Kottmann? und Gert. Brauckmann, dort Joseph Kottmann und Gertrud Breukmann
+;Geschwister;DAT_KB024-052-02;DAT_KB022-054-04;60;Eltern ähnlich, hier Bern. Ueing? und Elis. Bessmann, dort Bernard Ueynk? und Elisabeth Besemann
+;Geschwister;DAT_KB024-056-07;DAT_KB024-016-12;60;Eltern ähnlich, hier Theodor Vennemann und Elis. Nierheuwer?, dort Theodor Vennemann und Elisabeth Nierheuser
+;Geschwister;DAT_KB024-059-10;DAT_KB022-031-09;60;Eltern ähnlich, hier Bernard Greendmann? und Maria Klären, dort Bernard Grundmann und Anna Maria Klären
+;Geschwister;DAT_KB024-067-05;DAT_KB022-107-10;60;Eltern ähnlich, hier Hermann Knaup und Antonetta Dörlemann, dort Hermann Joseph Knaup und Friederica Antonette Dörlemann
+;Geschwister;DAT_KB024-070-06;DAT_KB024-094-05;60;Eltern ähnlich, hier Carl von Rosche und Elisabeth Schwan, dort Carl von Rosche und Elisabeth Schwane
+;Geschwister;DAT_KB024-089-08;DAT_KB022-123-05;60;Eltern ähnlich, hier Bernard Phlips und Elisabeth Friehoff?, dort Bernard Mönnich gen Phlips und Elisabeth Freyhoff
+;Geschwister;DAT_KB024-094-07;DAT_KB022-119-05;60;Eltern ähnlich, hier Hermann Bitter und Maria Cathar. Kühser?, dort Hermann Bitter und Maria Cath Füser
+;Geschwister;DAT_KB024-096-05;DAT_KB022-109-02;60;Eltern ähnlich, hier Johann Breuckmann und Elisabeth Lammers, dort Johann Breuckmann und Elisabeth Lammert
+;Geschwister;DAT_KB024-101-10;DAT_KB024-005-08;60;Eltern ähnlich, hier Wilhelm Philips und Elisabeth Silberberg, dort Wilhelm Phlips und Elisabeth Silberberg
+;Geschwister;DAT_KB024-102-04;DAT_KB022-031-09;60;Eltern ähnlich, hier Bernard Grundmann und Anna Maria Kläsen?, dort Bernard Grundmann und Anna Maria Klären
+;Geschwister;DAT_KB024-107-07;DAT_KB024-015-13;60;Eltern ähnlich, hier Heinrich Peick und Anna Mar. Gerter?, dort Henrich Peick? und Maria Gester
+;Geschwister;DAT_KB024-117-12;DAT_KB024-052-03;60;Eltern ähnlich, hier Heinrich Westhoff und Gertrud Gasthoff?, dort Heinr. Westhoff und Gertr. Gathoff
+;Geschwister;DAT_KB024-119-05;DAT_KB024-096-01;60;Eltern ähnlich, hier Fritz Berkenhoff und Elisabeth Fuisting, dort Fritz Berkenhoff und Elisabeth Füsting
+;Geschwister;DAT_KB024-127-03;DAT_KB024-063-01;60;Eltern ähnlich, hier Wilhelm Winkelmann gt. Burstedde und Bernardine Nauve?, dort Wilhelm Winkelmann und Bernadina Hauwe?
+;Geschwister;DAT_KB024-128-02;DAT_KB024-224-03;60;Eltern ähnlich, hier Hermann Ridder und Dina Mettmann?, dort Hermann Ridder und Dina Mellmann
+;Geschwister;DAT_KB024-141-05;DAT_KB024-123-07;60;Eltern ähnlich, hier Theodor Kindermann und Maria Catharina Wiesmann, dort Theodor Kindermann und Maria Catharina Wesmann
+;Geschwister;DAT_KB024-143-07;DAT_KB024-165-03;60;Eltern ähnlich, hier Heinrich Schürmann und Elisabeth Baßmann, dort Heinrich Schürmann und Elisabeth Bußmann
+;Geschwister;DAT_KB024-153-02;DAT_KB024-106-06;60;Eltern ähnlich, hier Wilhelm Schultz und Anna Spielker, dort Wilhelm Schulz und Anna Spilker
+;Geschwister;DAT_KB024-196-08;DAT_KB024-106-06;60;Eltern ähnlich, hier Wilhelm Schulz und Anna Spilke, dort Wilhelm Schulz und Anna Spilker
+;Geschwister;DAT_KB024-223-02;DAT_KB024-115-08;60;Eltern ähnlich, hier Hermann Hubbert und Elisabeth Höning, dort Hermann Hubert und Elisabeth Hüning
+;Geschwister;DAT_KB024-234-10;DAT_KB024-117-11;60;Eltern ähnlich, hier Johann Nethövel und Lisette Grewer?, dort Johann Nethövel und Lisette Greveler
+;Geschwister;DAT_KB025-013-04:B;DAT_KB019-089-09;60;Eltern ähnlich, hier Christoph Schnetger und Elis. Kraemer, dort Christopher Schnetger und Elisabeth Rosenbaum gen. Kramer
+;Geschwister;DAT_KB028-014-04;DAT_KB028-138-04;60;Eltern ähnlich, hier August Wilhelm Lucas und Mina Kortmann, dort August Lucas und Mina Kottmann?
+;Geschwister;DAT_KB028-021-01;DAT_KB024-222-09;60;Eltern ähnlich, hier Heinrich Bork gt. Fimpler und Elisabeth Schwarzhoff, dort Heinrich Bork gt. Fimpler und Elisabeth Schwarzhoff gt. Fimpler
+;Geschwister;DAT_KB028-033-09;DAT_KB024-204-06;60;Eltern ähnlich, hier Theodor Schemann und Gertrud Plips?, dort Theodor Schemann und Gertrud Pflips
+;Geschwister;DAT_KB028-037-10;DAT_KB024-234-06;60;Eltern ähnlich, hier Wilhelm Sinder? und Josephine Schulte, dort Wilhelm Sinder und Josephine Louise Schulte
+;Geschwister;DAT_KB028-042-04;DAT_KB028-005-05;60;Eltern ähnlich, hier Wilhelm Schultz? und Anna Maria Spitker?, dort Wilhelm Schulz gt. Tappe und Anna Spitker?
+;Geschwister;DAT_KB028-044-06;DAT_KB024-222-08;60;Eltern ähnlich, hier Wilhelm Klauke und Dina Nethövel, dort Wilhelm Klauke und Dina Nethöfel
+;Geschwister;DAT_KB028-106-05;DAT_KB028-168-06;60;Eltern ähnlich, hier Johann Anton Jansen und Anna Kalten?, dort Anton Jansen und Anna Halten?
+;Geschwister;DAT_KB028-123-05;DAT_KB028-030-05;60;Eltern ähnlich, hier Heinrich Nierhenser? und Josephine Lettmann, dort Heinrich Nierheuser? und Josephine Lettmann
+;Geschwister;DAT_KB028-126-08;DAT_KB028-087-07;60;Eltern ähnlich, hier Fritz Bomholt und Francisca Fiehoff?, dort Fritz Bomholt und Francisca Friehoff?
+;Geschwister;DAT_KB028-130-10;DAT_KB028-118-09;60;Eltern ähnlich, hier Wilhelm Schürmann und Maria Leibmann?, dort Wilhelm Schürmann und Maria Seibmann?
+;Geschwister;DAT_KB028-140-07;DAT_KB028-171-08;60;Eltern ähnlich, hier Johann Jerger? und Francisca Teibmann?, dort Johann Jerger? und Francisca Seibmann
+;Geschwister;DAT_KB028-155-04;DAT_KB028-179-03;60;Eltern ähnlich, hier Theodor Bovermann und Maria Malena?, dort Theodor Bovermann und Maria Matena
+;Geschwister;DAT_KB028-159-03;DAT_KB028-204-01;60;Eltern ähnlich, hier Theodor Haake und Josephine Huvesendermann?, dort Theodor Haake? und Josephine Sendermann
+;Geschwister;DAT_KB028-159-07;DAT_KB028-219-07;60;Eltern ähnlich, hier Hermann Serger und Francisca Lammers, dort Hermann Serger? und Francisca Lammert
+;Geschwister;DAT_KB028-162-05;DAT_KB028-102-02;60;Eltern ähnlich, hier Theodor Köster und Dina Runde, dort Theodor Vennemann und Dina Runte
+;Geschwister;DAT_KB028-163-07;DAT_KB028-195-02;60;Eltern ähnlich, hier Heinrich Ludbrock und Maria Siebel, dort Heinrich Ludbrock gt. Siebel und Maria Siebel
+;Geschwister;DAT_KB028-167-06;DAT_KB024-222-08;60;Eltern ähnlich, hier Wilhelm Dickhöfer gt. Klauke und Dina Kethöfel?, dort Wilhelm Klauke und Dina Nethöfel
+;Geschwister;DAT_KB028-167-11;DAT_KB028-184-10;60;Eltern ähnlich, hier Carl Sieger? und Elisabeth Küffer?, dort Carl Sieger und Lisette Küpper?
+;Geschwister;DAT_KB028-170-05;DAT_KB028-214-09;60;Eltern ähnlich, hier Georg Frickhoff? und Maria Sieger, dort Georg Friehoff und Maria Sieger
+;Geschwister;DAT_KB028-176-04;DAT_KB028-129-08;60;Eltern ähnlich, hier Joseph Schmitz und Maria Schämann, dort Joseph Schmitz und Maria Schemann gt. Teuweier?
+;Geschwister;DAT_KB028-180-03;DAT_KB028-030-05;60;Eltern ähnlich, hier Heinrich Nierkeuser? und Josephine Lettmann, dort Heinrich Nierheuser? und Josephine Lettmann
+;Geschwister;DAT_KB028-183-09;DAT_KB028-165-10;60;Eltern ähnlich, hier Wilhelm Stromberg und Antonette Lammers, dort Wilhelm Stromberg und Antonette Lammert
+;Geschwister;DAT_KB028-189-10;DAT_KB028-229-06;60;Eltern ähnlich, hier Wilhelm Degemann und Anna Sobbe?, dort Wilhelm Degemann und Anna Sobbe gt. Hänsken
+;Geschwister;DAT_KB028-191-08;DAT_KB028-146-07;60;Eltern ähnlich, hier Wilhelm Schulte Hubbert gt. Lasberg? und Maria Schulte Weddern, dort Wilhelm Schulte Hubbert gt. Ensberg? und Maria Schulte Weddern?
+;Geschwister;DAT_KB028-196-09;DAT_KB028-126-03;60;Eltern ähnlich, hier Johann Nethöfel und Anna Pahrenhoff?, dort Johann Nethöfel und Anna Barsenhoff?
+;Geschwister;DAT_KB028-205-04;DAT_KB028-054-06;60;Eltern ähnlich, hier Heinrich Vierhauser? und Josephine Lettmann, dort Heinrich? Nierhauser? und Josephine Lettmann
+;Geschwister;DAT_KB028-211-10;DAT_KB028-101-07;60;Eltern ähnlich, hier Wilhelm Schürmann und Maria Leitmann?, dort Wilhelm Schürmann und Maria Seitmann?
+;Geschwister;DAT_KB028-214-10;DAT_KB028-144-07;60;Eltern ähnlich, hier Ferdinand Lenfert und Caroline Strüber, dort Ferdinand Senfert? und Caroline Strüber
+;Geschwister;DAT_KB028-216-06;DAT_KB028-171-03;60;Eltern ähnlich, hier Wilhelm Schemann und Maria Heinkholt, dort Wilhelm Schümann? gt. Feuweier? und Maria Heinkholt
+;Geschwister;DAT_KB028-217-10;DAT_KB028-163-02;60;Eltern ähnlich, hier Adolph Sinder und Gertrud Wehrmann, dort Adolph Sinder und Gertrud Wehlmann
+;Geschwister;DAT_KB028-224-06;DAT_KB028-149-05;60;Eltern ähnlich, hier Franz Schänzer und Catharina Segerhaus?, dort Franz Schänzer und Catharina Steghaus
+;Geschwister;DAT_KB028-229-02;DAT_KB028-195-08;60;Eltern ähnlich, hier August Reesmann? und Elisabeth Degemann, dort August Rensmann und Lisette Degemann
+;Geschwister;DAT_KB028-236-04;DAT_KB028-150-10;60;Eltern ähnlich, hier Heinrich Kuferkamp? und Maria Kuhlmann, dort Heinrich Auferkamp? und Maria Kuhlmann
+;Geschwister;DAT_KB028-236-08;DAT_KB028-168-02;60;Eltern ähnlich, hier August Lobeck und Dina Backhaus, dort August Lobeck gt. Wildöer und Dina Backhaus
+;Geschwister;DAT_KB028-244-02;DAT_KB028-217-02;60;Eltern ähnlich, hier Johann Ellermann und Albertine Rosmann?, dort Johann Ellermann und Albertine Reesmann?
+;Geschwister;DAT_KB028-244-06;DAT_KB028-196-01;60;Eltern ähnlich, hier Heinrich Wiedermann und Francisca Gützloe?, dort Heinrich Kindermann? und Francisca Gützloe
+;Heirat->Taufe;DAT_KB020-006-04:F;DAT_KB013-074-06;50;"Anna Maria Elisabetha (1790-09-25); Alter weicht um 433 Tage ab; Vater passt; Mutter heißt in der Taufe Anna Maria Hubbert"
+;Heirat->Taufe;DAT_KB020-007-05:B;DAT_KB013-076-07;70;"Joannes Henricus (1790-12-04); Alter weicht um 1016 Tage ab; Vater passt; Mutter passt"
+;Heirat->Taufe;DAT_KB020-007-05:F;DAT_KB013-076-03;57;"Anna Mar. Cath. Elisb. (1790-11-09); Alter bei der Heirat 36.3 Jahre, genannt 37; Vater passt"
+;Heirat->Taufe;DAT_KB020-008-05:B;DAT_KB012-035-04;65;"Joannes Theodorus (1779-04-11); Alter bei der Heirat 48.1 Jahre, genannt 47; Vater passt"
+;Heirat->Taufe;DAT_KB020-012-04:B;DAT_KB013-105-01;50;"Joannes Henricus (1793-08-02); Alter weicht um 838 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-013-08:B;DAT_KB013-046-06;65;"Joannes Henricus (1788-07-27); Alter bei der Heirat 41.0 Jahre, genannt 40; Mutter passt"
+;Heirat->Taufe;DAT_KB020-016-01:F;DAT_KB016-111-13;65;"Mar. Gert. (1810-12-06); Alter bei der Heirat 19.1 Jahre, genannt 19; Vater passt; Mutter heißt in der Taufe An. Mar. Speckbrock"
+;Heirat->Taufe;DAT_KB020-017-03:B;DAT_KB016-105-36;65;"Joes Wilh. (1809-01-30); Alter bei der Heirat 21.4 Jahre, genannt 21; Vater passt"
+;Heirat->Taufe;DAT_KB020-018-04:B;DAT_KB013-017-04;57;"Hermannus Josephus Theodorus (1786-08-22); Alter bei der Heirat 44.2 Jahre, genannt 44; Vater passt"
+;Heirat->Taufe;DAT_KB020-021-03:F;DAT_KB016-110-01;50;"Mar. Els. (1810-07-21); Alter bei der Heirat 21.3 Jahre, genannt 21; Vater passt; Mutter heißt in der Taufe Angla Els. Möllman"
+;Heirat->Taufe;DAT_KB020-022-04:B;DAT_KB016-113-15;70;"Herman (1811-09-03); Alter weicht um 564 Tage ab; Vater passt; Mutter passt"
+;Heirat->Taufe;DAT_KB020-025-04:B;DAT_KB012-053-03;45;"Joes Wilhelmus (1781-05-14); Alter bei der Heirat 51.7 Jahre, genannt 51; Mutter heißt in der Taufe Anna Maria Otterpol"
+;Heirat->Taufe;DAT_KB020-026-04:F;DAT_KB016-106-18;65;"Mar. Cath. (1809-03-12); Alter bei der Heirat 24.2 Jahre, genannt 24; Vater passt; Mutter heißt in der Taufe Elisb. Hulderman"
+;Heirat->Taufe;DAT_KB020-026-09:F;DAT_KB016-106-27;57;"An. Cath. (1809-04-03); Alter bei der Heirat 24.4 Jahre, genannt 24; Mutter passt"
+;Heirat->Taufe;DAT_KB020-029-08:B;DAT_KB016-106-12;57;"Joes Philipp Herm. (1809-03-04); Alter bei der Heirat 25.2 Jahre, genannt 25; Vater passt; Mutter heißt in der Taufe Mar. Bernda Siman"
+;Heirat->Taufe;DAT_KB020-030-07:B;DAT_KB013-051-02;62;"Joannes Theodorus Josephus (1789-01-14); Alter weicht um 919 Tage ab; Vater passt; Mutter passt"
+;Heirat->Taufe;DAT_KB020-030-09:B;DAT_KB011-128-05;57;"Georgius Henricus Josephus (1774-11-22); Alter bei der Heirat 59.9 Jahre, genannt 60; Vater passt; Mutter heißt in der Taufe Anna Maria Deurlman?"
+;Heirat->Taufe;DAT_KB020-032-05:B;DAT_KB016-110-26;57;"Joes Herm. Adolph (1810-09-15); Alter bei der Heirat 24.7 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB020-034-03:F;DAT_KB013-067-03;65;"Maria Francisca (1790-02-28); Alter bei der Heirat 45.7 Jahre, genannt 45; Vater passt; Mutter heißt in der Taufe Anna Mar. Schaeman"
+;Heirat->Taufe;DAT_KB020-034-03:F;DAT_KB013-093-01;50;"Maria Francisca (1792-03-25); Alter weicht um 506 Tage ab; Vater passt; Mutter heißt in der Taufe An. Mar. Schoman"
+;Heirat->Taufe;DAT_KB020-034-05:B;DAT_KB016-107-17;65;"Theod. Wilh. (1809-06-05); Alter bei der Heirat 26.5 Jahre, genannt 27; Vater passt; Mutter heißt in der Taufe An. Mar. Mönch"
+;Heirat->Taufe;DAT_KB020-039-02:F;DAT_KB016-107-22;70;"Mar. Cath. Gert. (1809-07-30); Alter weicht um 101 Tage ab; Vater passt; Mutter passt"
+;Heirat->Taufe;DAT_KB020-039-04:B;DAT_KB013-055-01;65;"Joes Adolphus (1789-03-30); Alter bei der Heirat 47.6 Jahre, genannt 47; Vater passt"
+;Heirat->Taufe;DAT_KB020-039-06:B;DAT_KB016-112-14;65;"Joes Wilh. (1811-03-25); Alter bei der Heirat 25.7 Jahre, genannt 26; Vater passt; Mutter heißt in der Taufe Angla Hünewinkel"
+;Heirat->Taufe;DAT_KB020-041-02:F;DAT_KB013-006-07;62;"Angela Margaretha (1785-03-08); Alter weicht um 694 Tage ab; Vater passt; Mutter passt"
+;Heirat->Taufe;DAT_KB020-045-03:F;DAT_KB016-109-28;57;"An. Mar. Cath. (1810-05-10); Alter bei der Heirat 27.7 Jahre, genannt 28; Vater passt; Mutter heißt in der Taufe Elisb. Winterberg"
+;Heirat->Taufe;DAT_KB020-046-02:B;DAT_KB016-115-10;45;"Joes Herm. (1812-04-12); Alter bei der Heirat 26.1 Jahre, genannt 26; Mutter heißt in der Taufe Elisb. Timmers"
+;Heirat->Taufe;DAT_KB020-046-02:F;DAT_KB016-125-28;65;"Francisca (1817-02-07); Alter bei der Heirat 21.3 Jahre, genannt 21; Vater passt; Mutter heißt in der Taufe Elsb. Brinker"
+;Heirat->Taufe;DAT_KB020-046-05:B;DAT_KB016-109-42;57;"Pet. Jos. (1810-07-10); Alter bei der Heirat 27.9 Jahre, genannt 27; Vater passt; Mutter heißt in der Taufe Angla Elsb. Köhlers"
+;Heirat->Taufe;DAT_KB020-046-06:F;DAT_KB016-109-25;50;"An. Mar. (1810-04-26); Alter bei der Heirat 28.1 Jahre, genannt 28; Vater passt"
+;Heirat->Taufe;DAT_KB020-050-01:B;DAT_KB016-112-44;70;"Joes Henr. (1811-07-11); errechneter Geburtstag 1811-07-11 passt (0 Tage Abstand); Mutter heißt in der Taufe Angla Schoman"
+;Heirat->Taufe;DAT_KB020-050-02:B;DAT_KB016-123-08;57;"Pet. Joseph (1816-02-18); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt; Mutter heißt in der Taufe Wilhna Brauns"
+;Heirat->Taufe;DAT_KB020-054-01:B;DAT_KB013-067-02;70;"Bernardus Henricus (1790-02-27); Alter weicht um 120 Tage ab; Vater passt; Mutter passt"
+;Heirat->Taufe;DAT_KB020-062-06:B;DAT_KB016-116-05;57;"Joes Wilh. (1812-11-08); errechneter Geburtstag 1812-11-09 passt (1 Tage Abstand); Vater passt; Mutter heißt in der Taufe An. Mar. Hals"
+;Heirat->Taufe;DAT_KB020-063-04:B;DAT_KB016-126-42;70;"Joes (1817-09-12); errechneter Geburtstag 1817-09-11 passt (1 Tage Abstand); Mutter heißt in der Taufe Theres. Brinckman"
+;Heirat->Taufe;DAT_KB020-064-01:B;DAT_KB016-127-25;70;"Joes (1817-12-28); errechneter Geburtstag 1817-12-29 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB020-066-03:B;DAT_KB016-113-05;45;"Theod. Henr. (1811-08-02); errechneter Geburtstag 1811-08-03 passt (1 Tage Abstand); Vater heißt in der Taufe Gerd; Mutter heißt in der Taufe Elsb. Werts"
+;Heirat->Taufe;DAT_KB020-067-02:B;DAT_KB016-113-26;65;"Joes Henr. (1811-10-03); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt; Mutter heißt in der Taufe An. Mar. Niehaus"
+;Heirat->Taufe;DAT_KB020-071-01:B;DAT_KB016-114-01;50;"Henr. Joseph (1811-12-23); Alter weicht um 122 Tage ab; Vater passt; Mutter heißt in der Taufe Elisb. Haxel"
+;Heirat->Taufe;DAT_KB020-071-02:B;DAT_KB016-114-27;45;"Joes Wilh. (1812-03-02); errechneter Geburtstag 1812-03-02 passt (0 Tage Abstand); Vater heißt in der Taufe Philip; Mutter heißt in der Taufe Marg. Gerdkämper? dta Brinckman"
+;Heirat->Taufe;DAT_KB020-073-01:B;DAT_KB016-106-38;70;"Theod. Wilh. (1809-05-08); errechneter Geburtstag 1809-05-08 passt (0 Tage Abstand); Mutter heißt in der Taufe An. Mar. Hülsdau"
+;Heirat->Taufe;DAT_KB020-073-02:F;DAT_KB016-107-13;62;"An. Mar. Gert. Bernda (1809-05-26); errechneter Geburtstag 1809-05-27 passt (1 Tage Abstand); Mutter heißt in der Taufe An. Elisb. Uphoff"
+;Heirat->Taufe;DAT_KB020-076-05:F;DAT_KB016-123-01;65;"Mar. Cath. (1816-01-23); errechneter Geburtstag 1816-01-24 passt (1 Tage Abstand); Vater heißt in der Taufe Ferd.; Mutter passt"
+;Heirat->Taufe;DAT_KB020-077-01:B;DAT_KB016-124-22;50;"Joes Henr (1816-10-19); Alter weicht um 213 Tage ab; Vater passt; Mutter heißt in der Taufe Elisb. Stratman"
+;Heirat->Taufe;DAT_KB020-077-02:B;DAT_KB016-125-40;65;"Theod Wilh (1817-03-11); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt; Mutter heißt in der Taufe Els. Heidfeld"
+;Heirat->Taufe;DAT_KB020-078-02:B;DAT_KB016-120-11;70;"Theod. Henr. (1814-11-04); errechneter Geburtstag 1814-11-04 passt (0 Tage Abstand); Mutter heißt in der Taufe Angla Elsb. Ophoff"
+;Heirat->Taufe;DAT_KB020-079-06:B;DAT_KB016-136-05;55;"Henr (1821-08-05); Alter passt auf 28 Tage"
+;Heirat->Taufe;DAT_KB020-080-02:B;DAT_KB016-133-28;57;"Franc Theod (1820-05-07); errechneter Geburtstag 1820-05-07 passt (0 Tage Abstand); Vater heißt in der Taufe Franc; Mutter passt"
+;Heirat->Taufe;DAT_KB020-081-06:B;DAT_KB016-105-23;47;"Henr. Wilh. (1809-01-02); Alter passt auf 31 Tage; Mutter heißt in der Taufe Elisb. Brinckman"
+;Heirat->Taufe;DAT_KB020-082-01:B;DAT_KB016-116-11;65;"Joes Henr. (1812-12-08); Alter bei der Heirat 32.8 Jahre, genannt 33; Vater passt; Mutter heißt in der Taufe Elisb. Böhler?"
+;Heirat->Taufe;DAT_KB020-082-02:F;DAT_KB016-135-25;62;"Anna (1821-04-16); errechneter Geburtstag 1821-04-16 passt (0 Tage Abstand); Mutter heißt in der Taufe An Elsb Brinckman"
+;Heirat->Taufe;DAT_KB020-083-05:B;DAT_KB016-126-21;45;"Theod Wilh. (1817-05-08); errechneter Geburtstag 1817-05-08 passt (0 Tage Abstand); Vater heißt in der Taufe Franc"
+;Heirat->Taufe;DAT_KB020-085-02:B;DAT_KB016-118-26;45;"Joes Herm. (1814-01-26); errechneter Geburtstag 1814-01-27 passt (1 Tage Abstand); Vater heißt in der Taufe Franc; Mutter heißt in der Taufe Angla Breuckman"
+;Heirat->Taufe;DAT_KB020-085-04:B;DAT_KB016-140-22;70;"Henr (1823-06-30); errechneter Geburtstag 1823-06-30 passt (0 Tage Abstand); Mutter heißt in der Taufe An Mar Schoman"
+;Heirat->Taufe;DAT_KB020-087-01:B;DAT_KB016-125-15;65;"Henr. (1816-12-30); errechneter Geburtstag 1816-12-31 passt (1 Tage Abstand); Vater passt; Mutter heißt in der Taufe An. Cath. Rehr"
+;Heirat->Taufe;DAT_KB020-087-03:B;DAT_KB016-136-30;62;"Frid. Wilh. (1821-11-06); errechneter Geburtstag 1821-11-06 passt (0 Tage Abstand); Mutter heißt in der Taufe Louise Kreg?"
+;Heirat->Taufe;DAT_KB020-088-01:B;DAT_KB012-071-06;75;"Joes Theodorus Henricus (1783-05-28); Alter passt auf 18 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-091-02:F;DAT_KB016-147-24;65;"Maria Gertrud (1825-11-12); errechneter Geburtstag 1825-11-12 passt (0 Tage Abstand); Vater heißt in der Taufe Wmi; Mutter passt"
+;Heirat->Taufe;DAT_KB020-095-03:B;DAT_KB016-127-21;70;"Bernard (1817-12-14); errechneter Geburtstag 1817-12-14 passt (0 Tage Abstand); Mutter heißt in der Taufe An Mar. Witte"
+;Heirat->Taufe;DAT_KB020-096-02:F;DAT_KB019-006-04;62;"Maria Agnes Antonetta (1826-04-02); errechneter Geburtstag 1826-04-02 passt (2 Tage Abstand)"
+;Heirat->Taufe;DAT_KB020-096-04:F;DAT_KB016-124-17;62;"An Mar. Cath (1816-09-27); errechneter Geburtstag 1816-09-27 passt (0 Tage Abstand); Mutter heißt in der Taufe Els. Schopers"
+;Heirat->Taufe;DAT_KB020-097-02:F;DAT_KB016-123-18;55;"An Mar. Els. (1816-03-08); errechneter Geburtstag 1816-03-08 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB020-097-04:F;DAT_KB019-020-10;75;"Anna Maria (1827-09-26); Alter passt auf 29 Tage; Vater passt; Mutter heißt in der Taufe Anna Maria Scharmann"
+;Heirat->Taufe;DAT_KB020-097-05:B;DAT_KB016-127-34;45;"Wilh. (1818-02-05); errechneter Geburtstag 1818-02-03 passt (2 Tage Abstand); Vater heißt in der Taufe Pet; Mutter heißt in der Taufe An Mar Natrop"
+;Heirat->Taufe;DAT_KB020-097-06:F;DAT_KB019-034-07;45;"Anna Maria Elisabeth Theresia (1829-03-05); errechneter Geburtstag 1829-03-05 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Baumholt und Maria Theresia Wülfinghoff"
+;Heirat->Taufe;DAT_KB020-098-06:F;DAT_KB019-044-07;45;"Maria Josepha (1830-02-22); errechneter Geburtstag 1830-02-22 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Winkelmann und Isabella Süntrop gen: Stracter?"
+;Heirat->Taufe;DAT_KB020-098-07:F;DAT_KB019-014-05;75;"Elisabeth Antonetta (1827-03-04); Alter passt auf 31 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-099-04:B;DAT_KB016-128-30;70;"Augustin (1818-08-12); errechneter Geburtstag 1818-08-12 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB020-100-04:F;DAT_KB016-120-17;65;"Lisetta Carolina (1814-12-02); errechneter Geburtstag 1814-12-02 passt (0 Tage Abstand); Vater heißt in der Taufe Pet.; Mutter passt"
+;Heirat->Taufe;DAT_KB020-101-03:B;DAT_KB016-132-13;45;"Wilh. (1819-12-05); errechneter Geburtstag 1819-12-06 passt (1 Tage Abstand); Vater heißt in der Taufe Gerd; Mutter heißt in der Taufe Gert. Rehr"
+;Heirat->Taufe;DAT_KB020-102-06:F;DAT_KB016-136-07;70;"Wilhelmina (1821-08-16); errechneter Geburtstag 1821-08-10 passt (6 Tage Abstand)"
+;Heirat->Taufe;DAT_KB020-103-03:F;DAT_KB016-142-20;70;"Josephina (1824-02-13); errechneter Geburtstag 1824-02-22 passt (9 Tage Abstand); Mutter heißt in der Taufe Elisb. Degeman"
+;Heirat->Taufe;DAT_KB020-104-01:B;DAT_KB016-120-02;57;"Joes Wilh. (1814-10-11); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt"
+;Heirat->Taufe;DAT_KB020-105-01:B;DAT_KB016-131-40;65;"Theod (1819-10-30); errechneter Geburtstag 1819-10-31 passt (1 Tage Abstand); Vater passt; Mutter heißt in der Taufe An Mar Sümpelman"
+;Heirat->Taufe;DAT_KB020-105-06:F;DAT_KB016-140-28;65;"Lisette (1823-07-10); Alter bei der Heirat 27.4 Jahre, genannt 27; Vater passt; Mutter heißt in der Taufe Els. Heidfeld"
+;Heirat->Taufe;DAT_KB020-106-04:B;DAT_KB016-132-17;50;"Joes Henr (1819-12-15); Alter weicht um 61 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-106-05:F;DAT_KB019-033-01;45;"Elisabeth (1829-01-03); errechneter Geburtstag 1829-01-01 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Georg Wilhelm Stalherm und Gertrud Bürger"
+;Heirat->Taufe;DAT_KB020-107-02:B;DAT_KB016-139-14;70;"Henr (1823-01-02); errechneter Geburtstag 1823-01-01 passt (1 Tage Abstand); Mutter heißt in der Taufe An Mar Bardt"
+;Heirat->Taufe;DAT_KB020-108-02:B;DAT_KB016-115-34;45;"Joes Theod. (1812-09-08); errechneter Geburtstag 1812-09-08 passt (0 Tage Abstand); Vater heißt in der Taufe Godefrid; Mutter heißt in der Taufe An. Mar. Kloren?"
+;Heirat->Taufe;DAT_KB020-108-05:B;DAT_KB016-118-25;50;"Joes Wilh. (1814-01-24); Alter passt auf 1 Tage; Vater passt; Mutter heißt in der Taufe Mar. Marg. Witte"
+;Heirat->Taufe;DAT_KB020-108-05:F;DAT_KB016-132-16;65;"Gert. (1819-12-14); errechneter Geburtstag 1819-12-14 passt (0 Tage Abstand); Vater passt; Mutter heißt in der Taufe Els. Bockum"
+;Heirat->Taufe;DAT_KB020-109-02:B;DAT_KB016-136-21;65;"Wilh. (1821-10-18); Alter bei der Heirat 30.0 Jahre, genannt 30; Vater passt; Mutter heißt in der Taufe Elsb. Prein"
+;Heirat->Taufe;DAT_KB020-109-03:B;DAT_KB016-143-06;50;"Peter (1824-04-22); Alter passt auf 6 Tage; Vater heißt in der Taufe Franc.; Mutter passt"
+;Heirat->Taufe;DAT_KB020-109-09:B;DAT_KB016-136-36;45;"Wilh. (1821-11-19); errechneter Geburtstag 1821-11-19 passt (0 Tage Abstand); Vater heißt in der Taufe Franc; Mutter heißt in der Taufe An Mar Holthoff"
+;Heirat->Taufe;DAT_KB020-110-04:B;DAT_KB016-107-30;57;"Joes Theod. Jos. Wilh. (1809-09-09); errechneter Geburtstag 1809-09-09 passt (0 Tage Abstand); Vater heißt in der Taufe Casp.; Mutter passt"
+;Heirat->Taufe;DAT_KB020-110-04:F;DAT_KB019-064-03;65;"Maria Catharina (1832-01-12); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt; Mutter heißt in der Taufe Anna Maria Lammert"
+;Heirat->Taufe;DAT_KB020-110-06:F;DAT_KB019-079-03;70;"Angela Elisabeth (1833-05-10); errechneter Geburtstag 1833-05-10 passt (2 Tage Abstand); Mutter heißt in der Taufe Elisabeth Wiesmann s. Lotte"
+;Heirat->Taufe;DAT_KB020-110-07:B;DAT_KB016-126-08;45;"Joes Wilh (1817-04-02); errechneter Geburtstag 1817-04-03 passt (1 Tage Abstand); Vater heißt in der Taufe Philip; Mutter heißt in der Taufe An Mar. Leincke"
+;Heirat->Taufe;DAT_KB020-112-02:F;DAT_KB019-018-01;55;"Anna Maria Gertrud (1827-06-17); Alter passt auf 3 Tage"
+;Heirat->Taufe;DAT_KB020-113-07:F;DAT_KB019-072-03;75;"Maria Gertrud (1832-10-05); Alter passt auf 31 Tage; Vater passt; Mutter heißt in der Taufe Anna Maria Klodt"
+;Heirat->Taufe;DAT_KB020-114-04:F;DAT_KB016-144-41;75;"Gertrud (1825-01-16); Alter passt auf 7 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-114-05:B;DAT_KB016-135-06;75;"Joes Henr (1821-01-23); Alter passt auf 0 Tage; Vater passt; Mutter heißt in der Taufe An Mar Bens"
+;Heirat->Taufe;DAT_KB020-115-04:F;DAT_KB016-147-14;65;"Maria Gertrud (1825-10-10); Alter bei der Heirat 27.3 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB020-116-02:F;DAT_KB019-081-01;50;"Antonette (1833-09-29); Alter weicht um 57 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-116-03:F;DAT_KB019-036-07;65;"Elisabeth (1829-06-15); Alter bei der Heirat 24.0 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;DAT_KB020-116-04:B;DAT_KB016-129-09;65;"Joseph (1818-11-07); Alter bei der Heirat 34.6 Jahre, genannt 34; Vater passt"
+;Heirat->Taufe;DAT_KB020-116-05:B;DAT_KB016-137-44;65;"Henr (1822-06-18); Alter bei der Heirat 31.0 Jahre, genannt 31; Vater passt"
+;Heirat->Taufe;DAT_KB020-116-06:B;DAT_KB016-137-22;50;"Wilh (1822-03-18); Alter weicht um 328 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-116-07:B;DAT_KB016-138-33;65;"Henr. (1822-10-20); Alter bei der Heirat 30.8 Jahre, genannt 31; Vater passt"
+;Heirat->Taufe;DAT_KB020-117-01:F;DAT_KB016-125-26;50;"Mar. An. (1817-02-02); Alter bei der Heirat 36.7 Jahre, genannt 36; Vater passt"
+;Heirat->Taufe;DAT_KB020-117-02:B;DAT_KB016-144-01;65;"Joes Henr. (1824-09-18); Alter bei der Heirat 29.1 Jahre, genannt 28; Vater passt"
+;Heirat->Taufe;DAT_KB020-117-02:F;DAT_KB019-018-07;65;"Elisabeth (1827-07-03); Alter bei der Heirat 26.3 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB020-118-01:B;DAT_KB019-016-05;65;"Peter (1827-04-16); Alter bei der Heirat 26.8 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB020-118-01:F;DAT_KB019-033-06;65;"Elisabeth (1829-01-18); Alter bei der Heirat 25.1 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB020-118-03:B;DAT_KB016-130-09;65;"Henr. (1819-02-23); Alter bei der Heirat 35.0 Jahre, genannt 35; Vater passt"
+;Heirat->Taufe;DAT_KB020-118-09:F;DAT_KB019-061-05;75;"Gertrud (1831-11-05); Alter passt auf 12 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-119-02:B;DAT_KB016-129-09;65;"Joseph (1818-11-07); Alter bei der Heirat 35.9 Jahre, genannt 35; Vater passt"
+;Heirat->Taufe;DAT_KB020-119-04:B;DAT_KB016-143-28;65;"Herm. (1824-07-27); Alter bei der Heirat 30.2 Jahre, genannt 30; Vater passt"
+;Heirat->Taufe;DAT_KB020-119-04:F;DAT_KB019-084-12;65;"Anna Maria Gertrud (1834-02-09); Alter bei der Heirat 20.6 Jahre, genannt 20; Vater passt"
+;Heirat->Taufe;DAT_KB020-119-06:B;DAT_KB016-143-12;57;"Bernd Wilh. (1824-05-11); Alter bei der Heirat 30.4 Jahre, genannt 30; Vater passt"
+;Heirat->Taufe;DAT_KB020-119-08:B;DAT_KB016-139-37;50;"Constantin (1823-02-17); Alter weicht um 63 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-119-10:F;DAT_KB019-029-08;65;"Antonette (1828-09-18); Alter bei der Heirat 26.1 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB020-119-11:F;DAT_KB019-017-07;65;"Maria Sibilla (1827-06-03); Alter bei der Heirat 27.4 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB020-120-01:F;DAT_KB016-144-06;75;"Mar. Cath. (1824-10-06); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-120-02:F;DAT_KB016-145-13;75;"Elisabeth. (1825-02-15); Alter passt auf 6 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-120-03:B;DAT_KB016-131-38;65;"Wilh. (1819-10-27); Alter bei der Heirat 35.1 Jahre, genannt 34; Vater passt"
+;Heirat->Taufe;DAT_KB020-120-04:F;DAT_KB019-048-03;50;"Anna Maria Elisabeth (1830-05-06); Alter bei der Heirat 24.5 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;DAT_KB020-120-05:B;DAT_KB016-116-35;65;"Joes (1813-03-21); Alter bei der Heirat 41.7 Jahre, genannt 41; Vater passt"
+;Heirat->Taufe;DAT_KB020-121-01:B;DAT_KB019-010-03;65;"Johannes Bernardus (1826-11-07); Alter bei der Heirat 28.2 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB020-121-02:F;DAT_KB019-057-06;75;"Anna Maria Elisabeth (1831-05-12); Alter passt auf 36 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-121-03:B;DAT_KB019-029-02;50;"Johann Henrich (1828-08-15); Alter weicht um 49 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-121-05:B;DAT_KB016-143-01;75;"Wilh. (1824-04-08); Alter passt auf 7 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-121-10:B;DAT_KB019-064-06;65;"Johann Joseph (1832-01-24); Alter bei der Heirat 23.5 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB020-121-10:F;DAT_KB019-056-08;65;"Maria Sibilla (1831-04-07); Alter bei der Heirat 24.3 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;DAT_KB020-121-11:F;DAT_KB019-042-03;65;"Elisabeth (1829-12-19); Alter bei der Heirat 25.6 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB020-122-01:B;DAT_KB019-084-02;65;"Johann Hermann (1834-01-03); Alter bei der Heirat 21.7 Jahre, genannt 21; Vater passt"
+;Heirat->Taufe;DAT_KB020-122-01:F;DAT_KB019-036-09;65;"Anna Maria (1829-06-21); Alter bei der Heirat 26.3 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB020-122-02:F;DAT_KB019-051-05;65;"Anna Maria (1830-09-11); Alter bei der Heirat 25.1 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB020-122-04:F;DAT_KB019-059-07;65;"Maria Francisca (1831-09-16); Alter bei der Heirat 24.1 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;DAT_KB020-122-06:B;DAT_KB019-012-08;75;"Johannes Theodorus (1827-01-24); Alter passt auf 21 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-122-06:F;DAT_KB019-063-03;75;"Maria Bernardina (1831-12-25); Alter passt auf 11 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-122-07:B;DAT_KB019-035-07;75;"Bernard (1829-04-22); Alter passt auf 7 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-122-07:F;DAT_KB019-085-02;45;"Angela Francisca (1834-03-09); Alter bei der Heirat 21.7 Jahre, genannt 22"
+;Heirat->Taufe;DAT_KB020-124-01:F;DAT_KB016-135-03;65;"Mar Cath. (1821-01-14); Alter bei der Heirat 35.0 Jahre, genannt 35; Vater passt"
+;Heirat->Taufe;DAT_KB020-124-02:F;DAT_KB019-016-10;50;"Antonetta (1827-05-18); Alter weicht um 986 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-124-02:F;DAT_KB019-028-03;50;"Antonetta (1828-07-13); Alter weicht um 564 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-124-03:B;DAT_KB016-147-25;75;"Johan Franz (1825-11-18); Alter passt auf 11 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-124-05:B;DAT_KB019-054-01;75;"Henrich (1831-01-02); Alter passt auf 16 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-124-06:B;DAT_KB016-133-03;65;"Wilh. (1820-02-21); Alter bei der Heirat 36.1 Jahre, genannt 36; Vater passt"
+;Heirat->Taufe;DAT_KB020-124-07:B;DAT_KB019-014-07;65;"Theodor (1827-03-07); Alter bei der Heirat 29.1 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB020-124-07:B;DAT_KB019-019-09;57;"Theodor Henrich (1827-08-25); Alter bei der Heirat 28.6 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB020-124-08:F;DAT_KB019-044-05;75;"Anna (1830-02-19); Alter passt auf 5 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-124-09:F;DAT_KB016-146-14;45;"Anna Maria (1825-06-12); Alter bei der Heirat 30.9 Jahre, genannt 30; Mutter heißt in der Taufe Anna Maria Breukmann"
+;Heirat->Taufe;DAT_KB020-124-10:B;DAT_KB016-148-05;75;"Henrich (1825-12-26); Alter passt auf 6 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-124-10:F;DAT_KB019-061-01;75;"Anna Catharina (1831-10-23); Alter passt auf 32 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-125-02:F;DAT_KB019-049-07;75;"Anna Maria Gertrud (1830-07-06); Alter passt auf 5 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-125-03:B;DAT_KB019-017-05;45;"Johann Theodor (1827-05-27); Alter bei der Heirat 29.1 Jahre, genannt 29"
+;Heirat->Taufe;DAT_KB020-125-03:F;DAT_KB019-064-08;50;"Anna Gertrud (1832-01-25); Alter weicht um 53 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-125-04:B;DAT_KB019-042-06;65;"Joseph Hermann (1829-12-27); Alter bei der Heirat 26.5 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB020-125-04:F;DAT_KB019-016-10;75;"Antonetta (1827-05-18); Alter passt auf 7 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-125-05:B;DAT_KB016-110-14;65;"Georg Henr. (1810-08-22); Alter bei der Heirat 45.9 Jahre, genannt 45; Vater passt"
+;Heirat->Taufe;DAT_KB020-125-06:B;DAT_KB016-129-15;65;"Henr (1818-11-22); Alter bei der Heirat 37.9 Jahre, genannt 38; Vater passt"
+;Heirat->Taufe;DAT_KB020-125-07:B;DAT_KB016-124-39;65;"Joes Henr. (1816-11-27); Alter bei der Heirat 39.9 Jahre, genannt 40; Vater passt"
+;Heirat->Taufe;DAT_KB020-125-07:F;DAT_KB019-107-08;65;"Angela (1836-09-28); Alter bei der Heirat 20.0 Jahre, genannt 20; Vater passt"
+;Heirat->Taufe;DAT_KB020-125-08:B;DAT_KB019-075-04;55;"Johann Henrich Ludwig (1832-12-22); Alter passt auf 0 Tage"
+;Heirat->Taufe;DAT_KB020-126-04:F;DAT_KB019-007-04;75;"Anna Maria Elisabeth (1826-05-01); Alter passt auf 19 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-126-05:F;DAT_KB019-076-09;75;"Maria Augusta (1833-02-03); Alter passt auf 30 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-128-01:F;DAT_KB019-071-06;75;"Anna Maria Elisabeth (1832-09-14); Alter passt auf 7 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-128-01:F;DAT_KB019-070-04;67;"Maria Catharina Elisabeth (1832-08-12); Alter passt auf 40 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-128-03:B;DAT_KB016-128-21;50;"Joes Henr (1818-06-24); Alter weicht um 520 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-128-04:F;DAT_KB019-056-05;67;"Karolina Angeline (1831-03-30); Alter passt auf 3 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-128-05:F;DAT_KB019-059-08;75;"Gertrud (1831-09-19); Alter passt auf 8 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-128-06:F;DAT_KB019-041-04;75;"Angela Bernardina (1829-11-21); Alter passt auf 27 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-129-01:F;DAT_KB016-118-35;65;"Mar. Cath. (1814-03-03); Alter bei der Heirat 43.2 Jahre, genannt 43; Vater passt"
+;Heirat->Taufe;DAT_KB020-129-03:B;DAT_KB019-007-05;65;"Hermann Henrich (1826-05-10); Alter bei der Heirat 31.1 Jahre, genannt 31; Vater passt"
+;Heirat->Taufe;DAT_KB020-129-03:F;DAT_KB019-013-09;75;"Sophia (1827-02-13); Alter passt auf 24 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-129-07:F;DAT_KB019-015-06;67;"Carolina Elisabeth (1827-03-27); Alter passt auf 33 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-130-02:F;DAT_KB019-116-01;57;"Angela Elisabeth (1837-06-06); Alter bei der Heirat 20.2 Jahre, genannt 20; Vater passt"
+;Heirat->Taufe;DAT_KB020-130-04:B;DAT_KB019-030-06;65;"Henrich (1828-10-13); Alter bei der Heirat 29.0 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB020-130-07:F;DAT_KB019-010-01;65;"Anna Maria Josepha (1826-11-01); Alter bei der Heirat 31.0 Jahre, genannt 31; Vater passt"
+;Heirat->Taufe;DAT_KB020-130-08:B;DAT_KB019-033-02;75;"Johann Bernard Henrich (1829-01-05); Alter passt auf 13 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-130-09:F;DAT_KB019-006-05;50;"Gertrud (1826-04-07); Alter weicht um 49 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-132-01:B;DAT_KB019-044-03;45;"Henrich (1830-02-13); Alter bei der Heirat 27.9 Jahre, genannt 27"
+;Heirat->Taufe;DAT_KB020-132-01:B;DAT_KB019-065-06;45;"Henrich (1832-02-26); Alter bei der Heirat 25.9 Jahre, genannt 27"
+;Heirat->Taufe;DAT_KB020-132-02:B;DAT_KB019-077-10;65;"Johannes (1833-03-10); Alter bei der Heirat 24.9 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB020-132-02:F;DAT_KB019-098-13;75;"Maria Antonette (1835-10-16); Alter passt auf 13 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-132-04:B;DAT_KB016-129-13;50;"Henr. (1818-11-19); Alter weicht um 67 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-132-07:B;DAT_KB019-062-03;50;"Henrich (1831-11-22); Alter weicht um 580 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-132-08:B;DAT_KB019-038-03;75;"Johann Theodor (1829-08-29); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-132-09:B;DAT_KB019-079-07;75;"Johann Henrich (1833-06-29); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-132-09:F;DAT_KB019-016-02;65;"Maria Franzisca (1827-04-07); Alter bei der Heirat 31.1 Jahre, genannt 31; Vater passt"
+;Heirat->Taufe;DAT_KB020-133-01:B;DAT_KB019-095-10;57;"Franz Engelbert (1835-04-07); Alter bei der Heirat 23.1 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB020-133-03:B;DAT_KB019-097-07;67;"Maria Henrich Augustus (1835-07-16); Alter passt auf 7 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-133-04:B;DAT_KB016-137-42;65;"Joes Wilh Herm. (1822-05-24); Alter bei der Heirat 36.0 Jahre, genannt 36; Vater passt"
+;Heirat->Taufe;DAT_KB020-133-04:F;DAT_KB019-090-07;75;"Elisabeth (1834-10-20); Alter passt auf 41 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-133-06:B;DAT_KB019-074-09;67;"Wilhelm Franz (1832-12-06); Alter passt auf 40 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-133-07:F;DAT_KB019-067-05;75;"Maria Catharina (1832-04-25); Alter passt auf 13 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-133-09:B;DAT_KB019-109-07;57;"Theodor Mauritz (1836-11-13); Alter bei der Heirat 21.9 Jahre, genannt 22; Vater passt"
+;Heirat->Taufe;DAT_KB020-134-02:F;DAT_KB016-108-21;65;"Mar. Cath. (1810-01-03); Alter bei der Heirat 48.8 Jahre, genannt 48; Vater passt"
+;Heirat->Taufe;DAT_KB020-134-04:F;DAT_KB019-025-13;75;"Anna Maria (1828-03-08); Alter passt auf 44 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB020-136-01:B;DAT_KB019-061-07;65;"Johann Hermann (1831-11-17); Alter bei der Heirat 27.2 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB020-136-01:F;DAT_KB019-102-05;65;"Maria Caecilia (1836-02-29); Alter bei der Heirat 22.9 Jahre, genannt 22; Vater passt"
+;Heirat->Taufe;DAT_KB020-136-02:B;DAT_KB016-141-27;65;"Joes Henr. (1823-11-20); Alter bei der Heirat 35.2 Jahre, genannt 35; Vater passt"
+;Heirat->Taufe;DAT_KB020-136-03:B;DAT_KB019-088-10;65;"Wilhelm (1834-08-15); Alter bei der Heirat 24.5 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB020-136-04:B;DAT_KB019-077-03;65;"Joseph (1833-02-17); Alter bei der Heirat 26.0 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB020-136-04:F;DAT_KB019-127-06;65;"Antonette (1838-04-14); Alter bei der Heirat 20.9 Jahre, genannt 21; Vater passt"
+;Heirat->Taufe;DAT_KB020-136-05:F;DAT_KB019-070-09;65;"Elisabeth (1832-08-26); Alter bei der Heirat 26.5 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB020-136-07:B;DAT_KB019-065-06;45;"Henrich (1832-02-26); Alter bei der Heirat 27.2 Jahre, genannt 27"
+;Heirat->Taufe;DAT_KB020-137-02:B;DAT_KB019-106-11;57;"Henrich Jacob (1836-08-30); Alter bei der Heirat 22.8 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB020-137-02:F;DAT_KB019-071-05;45;"Maria Sophia (1832-09-11); Alter bei der Heirat 26.8 Jahre, genannt 26"
+;Heirat->Taufe;DAT_KB020-137-04:B;DAT_KB016-144-01;50;"Joes Henr. (1824-09-18); Alter weicht um 697 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-137-06:B;DAT_KB019-050-10;57;"Bernard August (1830-08-18); Alter bei der Heirat 29.2 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB020-137-07:B;DAT_KB016-130-03;65;"Herm (1819-01-31); Alter bei der Heirat 40.7 Jahre, genannt 40; Vater passt"
+;Heirat->Taufe;DAT_KB020-137-07:F;DAT_KB019-085-10;57;"Anna Maria Angela Elisabeth (1834-04-16); Alter bei der Heirat 25.5 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB020-137-08:B;DAT_KB016-130-14;65;"Joes (1819-03-01); Alter bei der Heirat 40.7 Jahre, genannt 40; Vater passt"
+;Heirat->Taufe;DAT_KB020-138-04:B;DAT_KB019-069-05;65;"Henrich Franz (1832-06-28); Alter bei der Heirat 27.3 Jahre, genannt 27; Vater passt; Mutter heißt in der Taufe Maria Sibilla Böner"
+;Heirat->Taufe;DAT_KB020-138-04:F;DAT_KB019-067-04;45;"Anna Catharina (1832-04-16); Alter bei der Heirat 27.6 Jahre, genannt 27"
+;Heirat->Taufe;DAT_KB020-138-05:B;DAT_KB019-074-08;65;"Wilhelm (1832-12-05); Alter bei der Heirat 26.9 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB020-138-05:F;DAT_KB019-131-06;65;"Maria Gertrud (1838-07-31); Alter bei der Heirat 21.3 Jahre, genannt 21; Vater passt"
+;Heirat->Taufe;DAT_KB020-138-06:B;DAT_KB019-052-03;45;"Johannes (1830-10-17); Alter bei der Heirat 29.1 Jahre, genannt 29"
+;Heirat->Taufe;DAT_KB020-138-06:F;DAT_KB019-031-02;65;"Anna Maria (1828-11-08); Alter bei der Heirat 31.0 Jahre, genannt 31; Vater passt"
+;Heirat->Taufe;DAT_KB020-138-06:F;DAT_KB019-026-02;50;"Maria Bernardina (1828-03-17); Alter bei der Heirat 31.6 Jahre, genannt 31; Vater passt"
+;Heirat->Taufe;DAT_KB020-138-07:F;DAT_KB019-115-02;65;"Maria Theresia Antonette (1837-05-08); Alter bei der Heirat 22.5 Jahre, genannt 22; Vater passt"
+;Heirat->Taufe;DAT_KB020-138-08:F;DAT_KB019-047-10;65;"Caecilia (1830-04-30); Alter bei der Heirat 29.5 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB020-139-01:F;DAT_KB019-099-03;65;"Maria Catharina Josepha (1835-11-01); Alter bei der Heirat 24.0 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;DAT_KB020-139-02:B;DAT_KB019-085-05;65;"Philipp (1834-04-02); Alter bei der Heirat 25.6 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB020-139-02:F;DAT_KB019-087-01;50;"Anna Maria Elisabeth (1834-06-15); Alter weicht um 519 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB020-139-03:B;DAT_KB019-105-12;65;"Wilhelm (1836-07-20); Alter bei der Heirat 23.4 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB025-003-02:B;DAT_KB016-133-45;45;"Joes (1820-08-15); Alter bei der Heirat 39.7 Jahre, genannt 39"
+;Heirat->Taufe;DAT_KB025-003-06:B;DAT_KB019-119-09;50;"Heinrich Wilhelm (1837-09-23); Alter weicht um 825 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB025-003-06:F;DAT_KB019-077-11;65;"Elisabeth (Lisette) (1833-03-12); Alter bei der Heirat 27.3 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB025-003-07:B;DAT_KB019-090-09;65;"Johann Theodor (1834-10-30); Alter bei der Heirat 25.7 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB025-004-01:F;DAT_KB019-084-08;65;"Francisca (1834-01-21); Alter bei der Heirat 26.6 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB025-004-02:F;DAT_KB019-096-04;65;"Anna Maria (1835-05-02); Alter bei der Heirat 25.4 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB025-004-03:B;DAT_KB019-099-06;65;"Bernard (1835-11-19); Alter bei der Heirat 24.9 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;DAT_KB025-004-03:F;DAT_KB019-117-01;65;"Maria Catharina Bernardina (1837-07-24); Alter bei der Heirat 23.2 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB025-004-04:B;DAT_KB019-080-12;65;"Johann Theodor (1833-09-21); Alter bei der Heirat 27.1 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB025-004-04:F;DAT_KB019-088-09;65;"Anna Maria Elisabeth (1834-08-14); Alter bei der Heirat 26.2 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB025-004-08:B;DAT_KB019-063-06;65;"Franz (1831-12-29); Alter bei der Heirat 28.8 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB025-004-08:F;DAT_KB019-112-10;65;"Maria Anna (1837-02-06); Alter bei der Heirat 23.7 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB025-005-01:F;DAT_KB019-073-01;65;"Angela Elisabeth (1832-10-21); Alter bei der Heirat 28.0 Jahre, genannt 28; Vater passt"
+;Heirat->Taufe;DAT_KB025-005-03:F;DAT_KB019-109-03;65;"Anna Maria Elisabeth (1836-11-08); Alter bei der Heirat 24.0 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;DAT_KB025-005-04:F;DAT_KB019-103-14;65;"Wilhelmina (1836-04-26); Alter bei der Heirat 24.5 Jahre, genannt 24; Vater passt; Mutter heißt in der Taufe Isabella Thecla Süntrop? gen:?"
+;Heirat->Taufe;DAT_KB025-005-09:B;DAT_KB019-030-05;65;"Friederich Henrich (1828-10-11); Alter bei der Heirat 32.1 Jahre, genannt 32; Vater passt"
+;Heirat->Taufe;DAT_KB025-006-02:F;DAT_KB016-144-41;65;"Gertrud (1825-01-16); Alter bei der Heirat 35.8 Jahre, genannt 36; Vater passt"
+;Heirat->Taufe;DAT_KB025-006-03:B;DAT_KB019-101-04;65;"Theodor Wilhelm (1836-01-05); Alter bei der Heirat 24.9 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;DAT_KB025-007-01:F;DAT_KB019-074-05;57;"Christina Elisabeth (1832-12-01); Alter bei der Heirat 28.1 Jahre, genannt 28; Vater passt"
+;Heirat->Taufe;DAT_KB025-007-03:F;DAT_KB019-073-06;65;"Anna Maria Bernardina (1832-11-06); Alter bei der Heirat 28.3 Jahre, genannt 28; Vater passt"
+;Heirat->Taufe;DAT_KB025-007-04:B;DAT_KB019-054-10;65;"Bernard Henrich (1831-02-02); Alter bei der Heirat 30.0 Jahre, genannt 30; Vater passt"
+;Heirat->Taufe;DAT_KB025-007-05:B;DAT_KB019-034-06;65;"Joseph (1829-03-02); Alter bei der Heirat 32.1 Jahre, genannt 32; Vater passt"
+;Heirat->Taufe;DAT_KB025-007-06:B;DAT_KB019-041-01;65;"Henrich (1829-11-06); Alter bei der Heirat 31.4 Jahre, genannt 31; Vater passt"
+;Heirat->Taufe;DAT_KB025-007-06:F;DAT_KB019-125-03;57;"Christina Elisabeth (1838-02-01); Alter bei der Heirat 23.2 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB025-007-07:B;DAT_KB016-143-01;65;"Wilh. (1824-04-08); Alter bei der Heirat 37.0 Jahre, genannt 38; Vater passt"
+;Heirat->Taufe;DAT_KB025-007-11:B;DAT_KB016-115-38;57;"Henr. Theod. (1812-10-08); Alter bei der Heirat 48.8 Jahre, genannt 49; Vater passt"
+;Heirat->Taufe;DAT_KB025-007-11:F;DAT_KB019-127-01;45;"Maria Anna (1838-04-03); Alter bei der Heirat 23.3 Jahre, genannt 24"
+;Heirat->Taufe;DAT_KB025-008-01:F;DAT_KB019-074-03;50;"Maria Anna Francisca Joanna (1832-11-21); Alter bei der Heirat 28.7 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB025-008-03:F;DAT_KB019-133-05;65;"Maria Elisabeth (1838-09-24); Alter bei der Heirat 23.0 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB025-008-04:F;DAT_KB019-068-08;65;"Anna Catharina (1832-06-16); Alter bei der Heirat 29.3 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB025-008-05:B;DAT_KB019-080-04;65;"Johann Henrich (1833-08-18); Alter bei der Heirat 28.2 Jahre, genannt 28; Vater passt"
+;Heirat->Taufe;DAT_KB025-008-06:F;DAT_KB019-067-08;65;"Francisca (1832-05-05); Alter bei der Heirat 29.5 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB025-008-07:B;DAT_KB019-012-05;65;"Peter (1827-01-20); Alter bei der Heirat 34.8 Jahre, genannt 34; Vater passt"
+;Heirat->Taufe;DAT_KB025-009-01:B;DAT_KB019-084-07;45;"Johann Theodor (1834-01-21); Alter bei der Heirat 28.0 Jahre, genannt 28"
+;Heirat->Taufe;DAT_KB025-009-02:B;DAT_KB019-017-04;57;"Franz Philipp (1827-05-25); Alter bei der Heirat 34.7 Jahre, genannt 34; Vater passt"
+;Heirat->Taufe;DAT_KB025-009-04:B;DAT_KB016-129-09;50;"Joseph (1818-11-07); Alter weicht um 557 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB025-009-05:F;DAT_KB022-020-06;65;"Anna Maria Catharina (1841-06-26); Alter bei der Heirat 20.9 Jahre, genannt 21; Vater passt"
+;Heirat->Taufe;DAT_KB025-009-07:B;DAT_KB019-076-07;65;"Henrich (1833-01-29); Alter bei der Heirat 29.3 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB025-009-11:B;DAT_KB016-131-26;65;"Henr. (1819-09-28); Alter bei der Heirat 43.0 Jahre, genannt 42; Vater passt"
+;Heirat->Taufe;DAT_KB025-010-01:F;DAT_KB019-131-08;50;"Maria Antonette (1838-08-24); Alter weicht um 671 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB025-010-02:F;DAT_KB019-070-01;65;"Maria Anna (1832-08-04); Alter bei der Heirat 30.2 Jahre, genannt 30; Vater passt"
+;Heirat->Taufe;DAT_KB025-010-02:F;DAT_KB019-072-04;50;"Maria Sibilla (1832-10-06); Alter bei der Heirat 30.0 Jahre, genannt 30; Vater passt"
+;Heirat->Taufe;DAT_KB025-010-02:F;DAT_KB019-072-07;50;"Anna Maria Catharina (1832-10-08); Alter bei der Heirat 30.0 Jahre, genannt 30; Vater passt"
+;Heirat->Taufe;DAT_KB025-010-04:B;DAT_KB019-051-07;65;"Joseph (1830-09-12); Alter bei der Heirat 32.2 Jahre, genannt 32; Vater passt"
+;Heirat->Taufe;DAT_KB025-010-06:F;DAT_KB022-036-05;65;"Maria Elisabeth (1842-09-27); Alter bei der Heirat 20.1 Jahre, genannt 20; Vater passt"
+;Heirat->Taufe;DAT_KB025-010-07:B;DAT_KB019-150-08;65;"Franz (1839-12-15); Alter bei der Heirat 22.9 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB025-011-03:B;DAT_KB019-083-08;65;"Johann Stephan (1834-01-02); Alter bei der Heirat 29.1 Jahre, genannt 28; Vater passt"
+;Heirat->Taufe;DAT_KB025-011-03:F;DAT_KB019-151-02;65;"Maria Louise (1839-12-22); Alter bei der Heirat 23.2 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB025-011-05:B;DAT_KB019-148-06;65;"Henrich Ludwig (1839-10-03); Alter bei der Heirat 23.6 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB025-011-05:F;DAT_KB019-104-08;65;"Maria Antonette (1836-05-10); Alter bei der Heirat 27.0 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB025-011-06:B;DAT_KB019-118-05;65;"Heinrich (1837-08-22); Alter bei der Heirat 25.7 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB025-011-06:F;DAT_KB019-097-05;65;"Christina Elisabeth (1835-07-09); Alter bei der Heirat 27.8 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB025-011-09:B;DAT_KB016-131-10;45;"Joes Henr (1819-08-06); Alter bei der Heirat 43.8 Jahre, genannt 43"
+;Heirat->Taufe;DAT_KB025-011-10:B;DAT_KB019-088-05;65;"Johann Wilhelm (1834-08-08); Alter bei der Heirat 28.9 Jahre, genannt 28; Vater passt"
+;Heirat->Taufe;DAT_KB025-011-10:F;DAT_KB022-011-10;50;"Maria Catharina Antonette (1840-11-30); Alter bei der Heirat 22.6 Jahre, genannt 22; Vater passt"
+;Heirat->Taufe;DAT_KB025-012-05:B;DAT_KB016-120-34;50;"Henricus (1815-01-22); Alter weicht um 578 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB025-012-06:B;DAT_KB019-043-06;70;"Henrich Wilhelm (1830-01-28); Alter weicht um 582 Tage ab; Vater passt; Mutter passt"
+;Heirat->Taufe;DAT_KB025-012-08:B;DAT_KB019-111-04;45;"Henrich (1837-01-11); Alter bei der Heirat 26.8 Jahre, genannt 26"
+;Heirat->Taufe;DAT_KB025-012-11:F;DAT_KB019-090-11;45;"Maria Catharina Sibilla (1834-11-08); Alter bei der Heirat 29.0 Jahre, genannt 28"
+;Heirat->Taufe;DAT_KB025-013-01:F;DAT_KB019-140-04;65;"Maria Elisabeth Wilhelmine (1839-02-20); Alter bei der Heirat 24.7 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;DAT_KB025-013-08:B;DAT_KB016-130-20;50;"Joes Herm (1819-03-29); Alter bei der Heirat 44.7 Jahre, genannt 44; Vater passt"
+;Heirat->Taufe;DAT_KB025-014-04:B;DAT_KB019-075-06;50;"Johann Henrich (1832-12-26); Alter bei der Heirat 31.3 Jahre, genannt 31; Vater passt"
+;Heirat->Taufe;DAT_KB025-014-06:B;DAT_KB019-108-02;65;"Theodor (1836-10-17); Alter bei der Heirat 27.6 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB025-014-07:B;DAT_KB019-126-04;65;"Henrich Wilhelm (1838-03-10); Alter bei der Heirat 26.3 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB025-014-07:F;DAT_KB019-061-09;65;"Anna Maria Gertrud (1831-11-17); Alter bei der Heirat 32.6 Jahre, genannt 33; Vater passt"
+;Heirat->Taufe;DAT_KB025-014-09:F;DAT_KB019-007-04;65;"Anna Maria Elisabeth (1826-05-01); Alter bei der Heirat 38.2 Jahre, genannt 38; Vater passt"
+;Heirat->Taufe;DAT_KB025-014-10:F;DAT_KB019-096-07;65;"Anna Maria Elisabeth (1835-05-31); Alter bei der Heirat 29.2 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB025-014-10:F;DAT_KB019-122-10;50;"Elisabeth (1837-12-18); Alter weicht um 847 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB025-015-01:B;DAT_KB019-099-13;45;"Theodor (1835-12-21); Alter bei der Heirat 28.7 Jahre, genannt 29"
+;Heirat->Taufe;DAT_KB025-015-05:F;DAT_KB019-141-08;65;"Elisabeth (1839-03-17); Alter bei der Heirat 25.6 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB025-015-06:B;DAT_KB019-013-10;65;"Johannes Henrich (1827-02-15); Alter bei der Heirat 37.7 Jahre, genannt 37; Vater passt"
+;Heirat->Taufe;DAT_KB025-015-07:B;DAT_KB019-143-04;57;"Johann Henrich (1839-04-23); Alter bei der Heirat 25.5 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB025-015-09:F;DAT_KB022-040-02;65;"Maria Anna (1843-01-14); Alter bei der Heirat 21.9 Jahre, genannt 21; Vater passt"
+;Heirat->Taufe;DAT_KB025-015-10:B;DAT_KB019-079-08;65;"Johann Bernard (1833-06-30); Alter bei der Heirat 31.4 Jahre, genannt 31; Vater passt"
+;Heirat->Taufe;DAT_KB025-015-10:F;DAT_KB019-136-06;65;"Maria Josepha (1838-12-19); Alter bei der Heirat 25.9 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB025-016-02:B;DAT_KB022-022-06;65;"Joseph Ludwig (1841-09-09); Alter bei der Heirat 23.5 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB025-016-04:B;DAT_KB019-012-07;65;"Petrus Adolphus (1827-01-23); Alter bei der Heirat 38.1 Jahre, genannt 38; Vater passt"
+;Heirat->Taufe;DAT_KB025-016-07:F;DAT_KB022-018-08;57;"Francisca Antonette (1841-05-18); Alter bei der Heirat 24.0 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;DAT_KB025-016-08:B;DAT_KB019-120-01;65;"Heinrich (1837-10-03); Alter bei der Heirat 27.6 Jahre, genannt 28; Vater passt"
+;Heirat->Taufe;DAT_KB025-016-08:F;DAT_KB019-105-01;65;"Maria Carolina (1836-06-16); Alter bei der Heirat 28.9 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB025-016-09:B;DAT_KB019-133-07;65;"Johann Henrich (1838-09-30); Alter bei der Heirat 26.6 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB025-016-09:B;DAT_KB019-121-03;57;"Henrich Wilhelm (1837-11-16); Alter bei der Heirat 27.5 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB025-016-10:B;DAT_KB019-098-05;57;"Henrich Carl (1835-09-08); Alter bei der Heirat 29.7 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB025-016-11:B;DAT_KB019-114-01;65;"Wilhelm (1837-04-13); Alter bei der Heirat 28.1 Jahre, genannt 28; Vater passt"
+;Heirat->Taufe;DAT_KB025-017-03:B;DAT_KB019-050-03;75;"Theodor Hermann (1830-07-12); Alter passt auf 3 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-017-05:B;DAT_KB019-132-01;57;"Hermann Joseph (1838-08-30); Alter bei der Heirat 27.0 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB025-017-05:F;DAT_KB022-061-10;65;"Maria Bernardina (1844-11-26); Alter bei der Heirat 20.8 Jahre, genannt 20; Vater passt"
+;Heirat->Taufe;DAT_KB025-017-06:F;DAT_KB022-046-04;65;"Maria Catharina (1843-09-17); Alter bei der Heirat 22.0 Jahre, genannt 22; Vater passt"
+;Heirat->Taufe;DAT_KB025-017-07:B;DAT_KB016-137-19;70;"Wilh. (1822-03-12); errechneter Geburtstag 1822-03-10 passt (2 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-018-01:B;DAT_KB019-150-03;45;"Franz (1839-12-05); Alter bei der Heirat 25.8 Jahre, genannt 25"
+;Heirat->Taufe;DAT_KB025-019-04:F;DAT_KB019-105-08;45;"Francisca (1836-07-07); errechneter Geburtstag 1836-07-06 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Tatum und Wilhelmina Boiker"
+;Heirat->Taufe;DAT_KB025-020-01:F;DAT_KB019-133-02;45;"Maria Anna Francisca (1838-09-17); errechneter Geburtstag 1838-09-14 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Franz Poeling und Francisca Kemper"
+;Heirat->Taufe;DAT_KB025-020-06:F;DAT_KB022-052-10;70;"Maria Elisabeth (1844-03-01); errechneter Geburtstag 1844-02-26 passt (4 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-020-09:B;DAT_KB016-131-25;65;"Joes Wilh. (1819-09-25); Alter bei der Heirat 46.6 Jahre, genannt 47; Vater passt"
+;Heirat->Taufe;DAT_KB025-020-09:F;DAT_KB016-144-25;67;"An. Mar. Gert. (1824-12-05); Alter passt auf 11 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-020-10:B;DAT_KB019-074-09;57;"Wilhelm Franz (1832-12-06); Alter bei der Heirat 33.4 Jahre, genannt 33; Vater passt"
+;Heirat->Taufe;DAT_KB025-021-01:F;DAT_KB022-052-07;65;"Maria Theresia (1844-02-23); Alter bei der Heirat 22.2 Jahre, genannt 22; Vater passt"
+;Heirat->Taufe;DAT_KB025-021-02:B;DAT_KB019-129-05;50;"Theodor (1838-06-08); Alter weicht um 249 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB025-021-03:F;DAT_KB019-143-06;75;"Elisabeth (1839-04-27); Alter passt auf 12 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-021-07:F;DAT_KB016-139-05;65;"Mar Cath (1822-12-11); Alter bei der Heirat 43.5 Jahre, genannt 43; Vater passt"
+;Heirat->Taufe;DAT_KB025-021-08:B;DAT_KB019-146-07;45;"Franz Hubert Anton Everhard (1839-08-10); errechneter Geburtstag 1839-08-07 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Carl Georg Strack und Christina Lampmann"
+;Heirat->Taufe;DAT_KB025-021-10:F;DAT_KB019-150-02;45;"Angela Elisabeth (1839-11-19); errechneter Geburtstag 1839-11-18 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Johann Ridder gen: Martmann und Elisabeth Berkenkamp"
+;Heirat->Taufe;DAT_KB025-022-02:F;DAT_KB019-015-06;57;"Carolina Elisabeth (1827-03-27); Alter bei der Heirat 39.3 Jahre, genannt 39; Vater passt"
+;Heirat->Taufe;DAT_KB025-022-07:F;DAT_KB019-149-07;75;"Maria (1839-11-02); Alter passt auf 2 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-023-01:F;DAT_KB022-057-07;75;"Maria Louise Johanna (1844-06-22); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-023-06:B;DAT_KB019-143-05;67;"Franz Henrich (1839-04-24); Alter passt auf 24 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-023-08:B;DAT_KB019-070-10;45;"Johann Henrich (1832-08-26); errechneter Geburtstag 1832-08-25 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Grimm und Gertrud Leve"
+;Heirat->Taufe;DAT_KB025-024-02:B;DAT_KB019-090-05;70;"Prosper Maria (1834-10-14); errechneter Geburtstag 1834-10-13 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-024-03:B;DAT_KB019-030-08;57;"Georg, Friderich, Wilhelm (1828-10-24); Alter bei der Heirat 38.3 Jahre, genannt 38; Vater passt"
+;Heirat->Taufe;DAT_KB025-024-04:B;DAT_KB022-004-01;75;"Hermann Peter (1840-01-23); Alter passt auf 27 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-024-07:B;DAT_KB019-126-05;45;"Wilhelm (1838-03-11); errechneter Geburtstag 1838-03-10 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Roje? und Maria Christina Welphoff"
+;Heirat->Taufe;DAT_KB025-025-05:B;DAT_KB019-089-05;67;"Theodor Henrich (1834-08-30); Alter passt auf 30 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-025-07:B;DAT_KB019-135-01;45;"Henrich (1838-11-10); errechneter Geburtstag 1838-11-08 passt (0 Tage Abstand); Vater heißt in der Taufe Philip"
+;Heirat->Taufe;DAT_KB025-025-11:F;DAT_KB022-009-10;65;"Elisabeth (1840-10-03); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt"
+;Heirat->Taufe;DAT_KB025-027-03:B;DAT_KB022-010-07;75;"Wilhelm August (1840-10-11); Alter passt auf 9 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-027-04:B;DAT_KB019-132-06;70;"Johann Everhard (1838-09-06); errechneter Geburtstag 1838-09-05 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-027-04:F;DAT_KB019-143-01;45;"Anna Maria Francisca (1839-04-14); errechneter Geburtstag 1839-04-12 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Theodor Henrich Lammert und Anna Maria Honacker"
+;Heirat->Taufe;DAT_KB025-027-10:F;DAT_KB019-065-02;45;"Angela Helena (1832-02-13); errechneter Geburtstag 1832-02-12 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Wilhelm Kiersbaum und Gertrud Strunk"
+;Heirat->Taufe;DAT_KB025-028-03:B;DAT_KB019-035-12;45;"Johannes Henricus (1829-05-14); errechneter Geburtstag 1829-05-13 passt (0 Tage Abstand); Vater heißt in der Taufe Andolph"
+;Heirat->Taufe;DAT_KB025-028-03:F;DAT_KB022-078-08;57;"Anna Maria (1846-03-23); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt"
+;Heirat->Taufe;DAT_KB025-029-01:F;DAT_KB019-102-01;45;"Maria Bernardina (1836-01-09); errechneter Geburtstag 1836-01-08 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Heppen? gen: Schmidt und Gertrud Schmidt"
+;Heirat->Taufe;DAT_KB025-029-02:F;DAT_KB022-046-02;60;"Anna Maria Elisabeth (1843-09-03); Alter passt auf 29 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-029-04:F;DAT_KB022-086-09;70;"Francisca Sibilla (1846-12-08); errechneter Geburtstag 1846-12-06 passt (2 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-030-06:B;DAT_KB022-011-07;45;"Johannes (1840-11-24); errechneter Geburtstag 1840-11-23 passt (1 Tage Abstand); Vater heißt in der Taufe Franz"
+;Heirat->Taufe;DAT_KB025-032-08:B;DAT_KB019-148-03;70;"Anton Theodor (1839-09-23); errechneter Geburtstag 1839-09-21 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-032-10:F;DAT_KB022-048-05;65;"Maria Francisca (1843-11-13); Alter bei der Heirat 25.0 Jahre, genannt 25; Vater passt"
+;Heirat->Taufe;DAT_KB025-033-03:B;DAT_KB019-081-12;60;"Johann Philipp (1833-11-03); Alter passt auf 24 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-033-06:B;DAT_KB016-143-06;45;"Peter (1824-04-22); errechneter Geburtstag 1824-04-21 passt (1 Tage Abstand); Vater heißt in der Taufe Franc."
+;Heirat->Taufe;DAT_KB025-033-07:B;DAT_KB019-128-10;75;"Henrich (1838-05-15); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-034-02:B;DAT_KB016-145-23;75;"Friderick. (1825-03-23); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-035-02:B;DAT_KB019-081-11;62;"Carl Anton (1833-10-26); errechneter Geburtstag 1833-10-25 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-035-08:F;DAT_KB019-086-06;70;"Anna Maria (1834-05-17); errechneter Geburtstag 1834-05-17 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-036-01:F;DAT_KB022-072-07;55;"Anna Maria Christina (1845-10-12); errechneter Geburtstag 1845-10-11 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-036-03:B;DAT_KB022-030-09;70;"Wilhelm (1842-03-21); errechneter Geburtstag 1842-03-20 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-036-06:B;DAT_KB019-148-08;45;"Friederich Wilhelm (1839-10-14); errechneter Geburtstag 1839-10-12 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Joh. Philipp Peveling und Angela Nethövel"
+;Heirat->Taufe;DAT_KB025-036-09:F;DAT_KB022-121-04;45;"Maria Francisca (1850-11-03); errechneter Geburtstag 1850-11-01 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Höver und Francisca Schulte Althaus"
+;Heirat->Taufe;DAT_KB025-036-11:B;DAT_KB019-079-13;45;"Johann Wilhelm (1833-07-24); errechneter Geburtstag 1833-07-23 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Stoerbrauk und Elisabeth Gößling"
+;Heirat->Taufe;DAT_KB025-037-01:B;DAT_KB022-022-03;55;"Johann Wenceslaus (1841-08-29); errechneter Geburtstag 1841-08-28 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-037-02:B;DAT_KB022-009-04;62;"Bernard Wilhelm (1840-09-09); errechneter Geburtstag 1840-09-08 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-038-08:B;DAT_KB019-141-04;70;"Johann Wilhelm (1839-03-16); errechneter Geburtstag 1839-03-14 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-039-02:F;DAT_KB022-071-07;75;"Maria Gertrud (1845-09-07); Alter passt auf 4 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-039-09:B;DAT_KB019-126-08;70;"Johann Henrich (1838-03-26); errechneter Geburtstag 1838-03-25 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-039-10:B;DAT_KB022-025-07;50;"Hermann (1841-12-12); Alter weicht um 92 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB025-040-02:F;DAT_KB022-129-03;45;"Maria Agnes Elisabeth (1851-09-23); errechneter Geburtstag 1851-09-22 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Conrad Bußmann gen: Schoel und Maria Anna Deux"
+;Heirat->Taufe;DAT_KB025-040-03:B;DAT_KB022-041-05;75;"Johann Wilhelm (1843-02-18); Alter passt auf 8 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-040-05:B;DAT_KB016-136-36;45;"Wilh. (1821-11-19); errechneter Geburtstag 1821-11-16 passt (3 Tage Abstand); Vater heißt in der Taufe Franc"
+;Heirat->Taufe;DAT_KB025-040-07:F;DAT_KB022-091-10;70;"Francisca (1847-06-21); errechneter Geburtstag 1847-06-20 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-040-11:B;DAT_KB019-041-03;45;"Joseph (1829-11-12); errechneter Geburtstag 1829-11-11 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Tatum und Wilhelmine Böcker"
+;Heirat->Taufe;DAT_KB025-041-02:B;DAT_KB022-045-10;75;"Johann Friedrich (1843-08-31); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-041-06:F;DAT_KB022-081-02;70;"Anna Maria Gertrud (1846-05-25); errechneter Geburtstag 1846-05-25 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-042-09:B;DAT_KB019-114-03;45;"Johann Henrich (1837-04-19); errechneter Geburtstag 1837-04-18 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Johann Ridder gen: Mertmann und Elisabeth Bertenkamp"
+;Heirat->Taufe;DAT_KB025-042-10:F;DAT_KB019-112-07;62;"Bernardine Caroline (1837-02-02); errechneter Geburtstag 1837-02-01 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-043-02:B;DAT_KB019-040-08;45;"Henrich (1829-11-04); errechneter Geburtstag 1829-11-05 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Schürmann und Maria Cath: Wegener"
+;Heirat->Taufe;DAT_KB025-043-03:B;DAT_KB022-058-04;70;"Johann Theodor (1844-07-25); errechneter Geburtstag 1844-07-25 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-043-03:F;DAT_KB022-119-04;45;"Maria Bernardina Elisabeth (1850-07-30); errechneter Geburtstag 1850-07-29 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Ferdinand Hauwe und Bernardina Schulte Hubbert"
+;Heirat->Taufe;DAT_KB025-043-07:B;DAT_KB019-144-06;45;"Theodor (1839-06-02); errechneter Geburtstag 1839-06-01 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Maßhoff und Angela Ensberg gen: Hueser"
+;Heirat->Taufe;DAT_KB025-047-08:F;DAT_KB022-109-13;75;"Antonette (1849-08-08); Alter passt auf 2 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-047-09:B;DAT_KB019-124-09;75;"Joseph Wilhelm (1838-01-21); Alter passt auf 13 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-048-08:B;DAT_KB019-115-06;60;"Johann Henrich (1837-05-13); Alter passt auf 0 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-048-10:B;DAT_KB019-127-05;45;"Henrich (1838-04-11); errechneter Geburtstag 1838-04-08 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Mushoff und Angela Ensberg genannt Hüser"
+;Heirat->Taufe;DAT_KB025-049-09:F;DAT_KB022-136-08;45;"Maria Gertrudis (1852-11-15); errechneter Geburtstag 1852-11-12 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Schermann und Maria Sibilla Winterberg"
+;Heirat->Taufe;DAT_KB025-050-02:B;DAT_KB019-121-04;45;"Friederich Wilhelm (1837-11-16); errechneter Geburtstag 1837-11-15 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Joseph Elfers und Maria Francisca Dremer"
+;Heirat->Taufe;DAT_KB025-050-05:B;DAT_KB022-009-04;62;"Bernard Wilhelm (1840-09-09); errechneter Geburtstag 1840-09-08 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-051-07:F;DAT_KB019-142-07;65;"Anna Maria (1839-04-04); Alter bei der Heirat 33.9 Jahre, genannt 34; Vater passt"
+;Heirat->Taufe;DAT_KB025-051-08:B;DAT_KB022-066-09;57;"Friederich Wilhelm (1845-02-27); Alter bei der Heirat 28.0 Jahre, genannt 28; Vater passt"
+;Heirat->Taufe;DAT_KB025-051-08:F;DAT_KB022-124-14;45;"Anna Maria (1851-03-13); errechneter Geburtstag 1851-03-11 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Kottmann und Wilhelmine Honacker"
+;Heirat->Taufe;DAT_KB025-051-08:F;DAT_KB022-125-01;45;"Anna Juliana (1851-03-15); errechneter Geburtstag 1851-03-11 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Heinrich Kuhlmann und Elisabeth Dieckerhoff geb. Gostmöller"
+;Heirat->Taufe;DAT_KB025-052-01:B;DAT_KB022-106-07;45;"Theodor (1849-03-30); errechneter Geburtstag 1849-03-29 passt (1 Tage Abstand); Vater heißt in der Taufe Theod. Wilhelm"
+;Heirat->Taufe;DAT_KB025-052-04:B;DAT_KB022-057-08;67;"Henrich Wilhelm (1844-07-01); Alter passt auf 2 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-053-01:F;DAT_KB019-132-07;75;"Maria Francisca (1838-09-09); Alter passt auf 31 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-053-05:B;DAT_KB022-008-07;65;"Wilhelm (1840-08-20); Alter bei der Heirat 32.8 Jahre, genannt 33; Vater passt"
+;Heirat->Taufe;DAT_KB025-053-08:F;DAT_KB022-097-12;67;"Angela Carolina (1848-03-11); Alter passt auf 31 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-053-10:F;DAT_KB022-083-07;75;"Maria Antonia (1846-08-17); Alter passt auf 2 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-054-04:F;DAT_KB019-142-05;45;"Maria Gertrud (1839-04-02); errechneter Geburtstag 1839-04-03 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Bockmann und Agnes Kerstken?"
+;Heirat->Taufe;DAT_KB025-054-05:B;DAT_KB022-073-08;57;"Henrich Franz (1845-11-25); Alter bei der Heirat 27.8 Jahre, genannt 29; Vater passt"
+;Heirat->Taufe;DAT_KB025-054-07:B;DAT_KB019-072-10;62;"Friederich Wilhelm (1832-10-16); errechneter Geburtstag 1832-10-16 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-055-04:B;DAT_KB019-049-04;45;"Florenz Wilhelm (1830-06-19); errechneter Geburtstag 1830-06-15 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Tatum und Elisabeth Böcker"
+;Heirat->Taufe;DAT_KB025-055-05:F;DAT_KB022-120-06;55;"Elisabeth (1850-09-21); Alter passt auf 31 Tage"
+;Heirat->Taufe;DAT_KB025-055-06:B;DAT_KB022-089-10;67;"Henrich Joseph (1847-03-26); Alter passt auf 28 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-055-06:F;DAT_KB022-123-04;75;"A. Maria Elisabeth (1851-01-14); Alter passt auf 30 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-057-01:B;DAT_KB022-116-10;45;"Franciscus (1850-04-08); errechneter Geburtstag 1850-04-08 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Hermann Diericks und Elisabeth Hölscher"
+;Heirat->Taufe;DAT_KB025-057-02:B;DAT_KB022-097-02;65;"Theodor (1848-01-25); Alter bei der Heirat 26.0 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB025-057-02:B;DAT_KB022-070-05;50;"Theodor (1845-08-01); Alter weicht um 906 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB025-057-05:B;DAT_KB022-007-08;75;"Theodor (1840-07-16); Alter passt auf 7 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-057-06:B;DAT_KB019-034-06;45;"Joseph (1829-03-02); errechneter Geburtstag 1829-03-01 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Bernard Speckbrock genannt Brockhoff und Elisabeth Goos?"
+;Heirat->Taufe;DAT_KB025-057-07:F;DAT_KB022-116-11;45;"Bernardina (1850-04-09); errechneter Geburtstag 1850-04-09 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Anton Gützlae? und Josepha Brinkmann"
+;Heirat->Taufe;DAT_KB025-057-08:F;DAT_KB016-146-14;62;"Anna Maria (1825-06-12); errechneter Geburtstag 1825-06-11 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-057-09:B;DAT_KB019-083-04;45;"Hermann Joseph (1833-12-29); errechneter Geburtstag 1833-12-28 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Hermann Feibmann? und Anna Maria Scharmann? genannt Hetter"
+;Heirat->Taufe;DAT_KB025-057-10:B;DAT_KB019-065-03;45;"Peter Carl (1832-02-18); errechneter Geburtstag 1832-02-16 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Christopher Schnetker und Elisabeth Rosenbaum"
+;Heirat->Taufe;DAT_KB025-058-08:B;DAT_KB019-150-03;70;"Franz (1839-12-05); errechneter Geburtstag 1839-12-04 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-059-02:F;DAT_KB024-005-05;45;"Angela Elisabeth (1854-03-18); errechneter Geburtstag 1854-03-16 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Schwartzhoff gt. Limpler und Elisabeth Benterbusch"
+;Heirat->Taufe;DAT_KB025-059-03:B;DAT_KB019-121-05;45;"Johann Henrich Joseph (1837-11-17); errechneter Geburtstag 1837-11-13 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Schlatholter und Anna Maria Keienberg"
+;Heirat->Taufe;DAT_KB025-059-03:B;DAT_KB019-121-09;45;"Everhard Henrich (1837-11-18); errechneter Geburtstag 1837-11-13 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Grölken und Elisabeth Seer"
+;Heirat->Taufe;DAT_KB025-059-06:B;DAT_KB022-027-08;62;"Carl Joseph (1842-01-23); errechneter Geburtstag 1842-01-22 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-060-09:F;DAT_KB022-114-05;45;"Elisabeth (1850-01-13); errechneter Geburtstag 1850-01-11 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Johann Theodor Weber und Maria Cathar Volmer"
+;Heirat->Taufe;DAT_KB025-061-03:F;DAT_KB022-126-08;45;"Maria Francisca (1851-05-25); errechneter Geburtstag 1851-05-24 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Stephan Spiekerbom und Anna Maria Schminkhoff"
+;Heirat->Taufe;DAT_KB025-061-04:F;DAT_KB019-048-08;67;"Catharina Bernardina (1830-05-21); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-061-08:F;DAT_KB022-128-02;45;"Anna Maria Bernardina (1851-08-10); errechneter Geburtstag 1851-08-09 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Franz Pfland? und Berardina Auwerkamp"
+;Heirat->Taufe;DAT_KB025-061-09:B;DAT_KB022-117-13;45;"Bernard (1850-05-12); errechneter Geburtstag 1850-05-11 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Franz Wilhelm Kottmann und Elisbeth Koch"
+;Heirat->Taufe;DAT_KB025-062-01:F;DAT_KB022-120-10;45;"Maria Elisabeth (1850-09-25); errechneter Geburtstag 1850-09-22 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Heinrich Steinkholt und Elisabeth Geismann"
+;Heirat->Taufe;DAT_KB025-062-05:F;DAT_KB019-113-04;70;"Maria Mechtildis (1837-03-09); errechneter Geburtstag 1837-03-08 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-063-02:B;DAT_KB019-087-05;62;"Bernard Wilhelm (1834-06-28); errechneter Geburtstag 1834-06-27 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-063-02:F;DAT_KB022-129-09;62;"Maria Francisca Josephine (1851-10-07); errechneter Geburtstag 1851-10-05 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-063-05:B;DAT_KB022-085-10;75;"Franz (1846-11-14); Alter passt auf 3 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-063-06:F;DAT_KB022-129-06;45;"Elisabeth (1851-09-30); errechneter Geburtstag 1851-09-28 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Frijhoff und Elisabeth Benterbusch"
+;Heirat->Taufe;DAT_KB025-063-09:B;DAT_KB022-015-02;70;"Valentin (1841-02-14); errechneter Geburtstag 1841-02-12 passt (2 Tage Abstand); Mutter heißt in der Taufe Anna Maria Luthe"
+;Heirat->Taufe;DAT_KB025-064-01:B;DAT_KB019-150-06;70;"Caspar (1839-12-10); errechneter Geburtstag 1839-12-09 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-064-06:B;DAT_KB022-031-05;62;"Bernard Theodor (1842-03-31); errechneter Geburtstag 1842-04-01 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-064-08:B;DAT_KB019-092-03;45;"Hermann (1834-12-24); errechneter Geburtstag 1834-12-24 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Hermann Schötteldreier genannt Wildoer und Maria Margaretha Wülfinghoff"
+;Heirat->Taufe;DAT_KB025-065-07:F;DAT_KB022-079-06;75;"Francisca (1846-04-17); Alter passt auf 2 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-065-10:F;DAT_KB022-115-04;45;"Maria Bernardina (1850-02-14); errechneter Geburtstag 1850-02-10 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Johann Liemann gen: Lobeck und Maria Theresia Wildoer"
+;Heirat->Taufe;DAT_KB025-066-03:B;DAT_KB022-058-04;70;"Johann Theodor (1844-07-25); errechneter Geburtstag 1844-07-25 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-067-05:B;DAT_KB019-086-03;45;"Johann Bernard (1834-05-08); errechneter Geburtstag 1834-05-08 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Wilhelm Speckbrauck und Anna Maria Steinberg"
+;Heirat->Taufe;DAT_KB025-067-08:F;DAT_KB022-126-09;75;"Elisabeth (1851-06-06); Alter passt auf 8 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-067-09:F;DAT_KB022-009-07;45;"Christina Elisabeth (1840-09-17); errechneter Geburtstag 1840-09-15 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Theodor Sindern und Catharina Westhoff gen. Geismann"
+;Heirat->Taufe;DAT_KB025-068-01:B;DAT_KB022-069-02;60;"Johann Peter Henrich (1845-06-17); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-068-01:F;DAT_KB022-137-10;50;"Josephina (1852-12-28); Alter weicht um 92 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB025-068-02:F;DAT_KB022-141-08;67;"Wilhelmina Josepha (1853-08-18); Alter passt auf 0 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-068-03:B;DAT_KB022-135-02;50;"Johannes (1852-09-12); Alter weicht um 61 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB025-069-02:F;DAT_KB022-125-06;75;"Maria Gertrud (1851-04-06); Alter passt auf 9 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-069-03:F;DAT_KB024-003-04;62;"Anna Maria (1854-01-07); errechneter Geburtstag 1854-01-05 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-069-05:B;DAT_KB022-105-08;57;"Henrich Wilhelm (1849-02-24); Alter bei der Heirat 27.0 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB025-069-05:F;DAT_KB024-049-02;45;"Anna Maria Christine (1859-01-30); errechneter Geburtstag 1859-01-30 passt (1 Tage Abstand); Vater heißt in der Taufe Hein."
+;Heirat->Taufe;DAT_KB025-070-03:B;DAT_KB022-126-13;75;"Heinrich (1851-06-18); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-070-03:F;DAT_KB022-140-03;65;"Angela (1853-05-15); Alter bei der Heirat 23.0 Jahre, genannt 23; Vater passt"
+;Heirat->Taufe;DAT_KB025-070-04:F;DAT_KB022-118-09;57;"Josepha Elisabeth (1850-07-04); Alter bei der Heirat 25.9 Jahre, genannt 26; Vater passt"
+;Heirat->Taufe;DAT_KB025-070-06:B;DAT_KB019-139-08;45;"Theodor (1839-02-12); errechneter Geburtstag 1839-02-10 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Theodor Jeibmann und Elisabeth Schonebeck"
+;Heirat->Taufe;DAT_KB025-070-09:B;DAT_KB022-103-10;75;"Franz (1849-01-02); Alter passt auf 3 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-071-03:B;DAT_KB022-021-01;57;"Peter Wilhelm (1841-07-01); Alter bei der Heirat 35.0 Jahre, genannt 35; Vater passt"
+;Heirat->Taufe;DAT_KB025-073-04:B;DAT_KB019-145-04;65;"Henrich (1839-06-23); Alter bei der Heirat 37.6 Jahre, genannt 38; Vater passt"
+;Heirat->Taufe;DAT_KB025-073-09:B;DAT_KB019-056-07;45;"Philipp (1831-04-06); errechneter Geburtstag 1831-04-05 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Carl Jeitmann? und Angela Hasenkamp"
+;Heirat->Taufe;DAT_KB025-074-01:F;DAT_KB022-020-01;55;"Maria Anna Francisca (1841-06-14); errechneter Geburtstag 1841-06-16 passt (2 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-074-02:B;DAT_KB022-041-06;65;"Heinrich (1843-02-22); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt"
+;Heirat->Taufe;DAT_KB025-074-05:B;DAT_KB022-125-13;75;"Heinrich (1851-04-21); Alter passt auf 0 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-074-06:F;DAT_KB024-011-05;45;"Maria Francisca Elisabeth (1855-02-05); errechneter Geburtstag 1855-02-03 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Bernard Philips und Elisab. Friehoff"
+;Heirat->Taufe;DAT_KB025-074-10:B;DAT_KB022-123-14;45;"Hermann (1851-02-17); errechneter Geburtstag 1851-02-12 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Meibels und Gertrud Hölscher"
+;Heirat->Taufe;DAT_KB025-074-11:B;DAT_KB022-051-10;62;"Johann Heinrich Gerhard (1844-02-15); errechneter Geburtstag 1844-02-13 passt (2 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-074-11:F;DAT_KB022-135-07;75;"Anna Maria Francisca (1852-09-26); Alter passt auf 12 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-075-01:F;DAT_KB022-118-01;45;"Maria Bernardina (1850-05-26); errechneter Geburtstag 1850-05-25 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Peter Hans genannt Steinkholt und Elisabeth Joseph? Winkelmann"
+;Heirat->Taufe;DAT_KB025-075-03:F;DAT_KB022-127-13;45;"Maria Bernardina (1851-08-05); errechneter Geburtstag 1851-08-04 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Heinrich Hemmann und Maria Cathar. Weßelbaum"
+;Heirat->Taufe;DAT_KB025-075-04:F;DAT_KB022-117-09;45;"Maria Catharina (1850-05-06); errechneter Geburtstag 1850-05-05 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Theodor Schaemann und Elisabeth Weimann"
+;Heirat->Taufe;DAT_KB025-075-06:F;DAT_KB024-006-11;70;"Anna Maria Elisabeth (1854-05-02); errechneter Geburtstag 1854-04-29 passt (2 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-075-07:B;DAT_KB022-111-07;67;"Bernard Hermann (1849-09-29); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-076-01:B;DAT_KB022-121-12;45;"Henrich Wilhelm (1850-11-30); errechneter Geburtstag 1850-11-28 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Gützlae und Anna Maria Küper"
+;Heirat->Taufe;DAT_KB025-076-02:B;DAT_KB022-123-09;45;"Hermann Henrich (1851-02-09); errechneter Geburtstag 1851-02-08 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Hermann Peveling gen: Schlüter und Anna Maria Oberhag"
+;Heirat->Taufe;DAT_KB025-076-02:F;DAT_KB022-111-06;55;"Johanna Maria Anna Henriette (1849-09-25); errechneter Geburtstag 1849-09-23 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-076-03:F;DAT_KB022-038-02;65;"Bernardine (1842-12-04); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt"
+;Heirat->Taufe;DAT_KB025-076-07:B;DAT_KB022-115-06;45;"Caspar Wilhelm (1850-02-16); errechneter Geburtstag 1850-02-12 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Kamphoff und Elisabeth Hembrock"
+;Heirat->Taufe;DAT_KB025-077-04:F;DAT_KB024-023-08;45;"Maria Gertrud (1856-09-23); errechneter Geburtstag 1856-09-22 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Heinrich Lehrmann? und Maria Anna Schlathölter"
+;Heirat->Taufe;DAT_KB025-077-07:F;DAT_KB024-019-12;45;"Anna Maria (1856-03-10); errechneter Geburtstag 1856-03-08 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Joseph Höverer? und Anna Catharina Heitkemper"
+;Heirat->Taufe;DAT_KB025-077-09:F;DAT_KB024-009-13;50;"Maria Sibilla (1854-11-20); Alter bei der Heirat 24.0 Jahre, genannt 24; Vater passt"
+;Heirat->Taufe;DAT_KB025-078-03:B;DAT_KB024-013-13;45;"Franz Heinrich (1855-06-08); errechneter Geburtstag 1855-06-08 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Franz Schäntzer und Antonia Schaemann"
+;Heirat->Taufe;DAT_KB025-079-08:F;DAT_KB022-123-03;45;"Anna Maria Antonette (1851-01-14); errechneter Geburtstag 1851-01-13 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Auwerkamp und Elisabeth Pohlmann gen Dorfschulte"
+;Heirat->Taufe;DAT_KB025-079-08:F;DAT_KB022-123-04;45;"A. Maria Elisabeth (1851-01-14); errechneter Geburtstag 1851-01-13 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Cornelius und Elisabeth Koch"
+;Heirat->Taufe;DAT_KB025-079-10:B;DAT_KB019-065-06;45;"Henrich (1832-02-26); errechneter Geburtstag 1832-02-24 passt (1 Tage Abstand); Vater heißt in der Taufe Henrich"
+;Heirat->Taufe;DAT_KB025-080-03:F;DAT_KB024-004-05;45;"Maria Francisca Elisabeth (1854-02-15); errechneter Geburtstag 1854-02-13 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Sandhave und M. Francisca Bersinghoff?"
+;Heirat->Taufe;DAT_KB025-080-04:B;DAT_KB019-141-04;70;"Johann Wilhelm (1839-03-16); errechneter Geburtstag 1839-03-14 passt (0 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-080-04:F;DAT_KB022-122-07;45;"Maria Angela (1851-01-01); errechneter Geburtstag 1850-12-30 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Heinrich Vennemann gen: Kenzler? und Angela Peters"
+;Heirat->Taufe;DAT_KB025-080-08:B;DAT_KB022-126-06;45;"Peter Gregor (1851-05-09); errechneter Geburtstag 1851-05-07 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Johann Dieckhöver gen: Siemann und Elisabeth Hülsmann"
+;Heirat->Taufe;DAT_KB025-080-09:F;DAT_KB024-044-01;45;"Maria Josephine (1858-09-12); errechneter Geburtstag 1858-09-11 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Philipp Hölting und Mar. Cath. Pieper?"
+;Heirat->Taufe;DAT_KB025-080-11:B;DAT_KB022-066-03;50;"Theodor (1845-02-26); Alter weicht um 58 Tage ab; Vater passt"
+;Heirat->Taufe;DAT_KB025-082-01:F;DAT_KB024-008-15;45;"Anna Maria (1854-09-15); errechneter Geburtstag 1854-09-14 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Hermann Möller und A. Maria Geismann"
+;Heirat->Taufe;DAT_KB025-082-03:F;DAT_KB022-117-03;45;"Maria Gertrud (1850-04-19); errechneter Geburtstag 1850-04-17 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Lathe und Elisabeth Sobbe"
+;Heirat->Taufe;DAT_KB025-083-08:F;DAT_KB024-029-09;75;"Maria Agnes (1857-05-07); Alter passt auf 0 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-084-04:B;DAT_KB022-142-09;65;"Heinrich (1853-10-19); Alter bei der Heirat 26.5 Jahre, genannt 27; Vater passt"
+;Heirat->Taufe;DAT_KB025-084-09:B;DAT_KB022-051-10;62;"Johann Heinrich Gerhard (1844-02-15); errechneter Geburtstag 1844-02-13 passt (2 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-084-09:F;DAT_KB024-008-05;70;"Francisca (1854-08-05); errechneter Geburtstag 1854-08-02 passt (1 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-086-02:F;DAT_KB024-063-06;75;"Anna (1860-04-14); Alter passt auf 1 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-086-04:F;DAT_KB024-034-04;45;"A. Maria Elisabeth (1857-10-26); errechneter Geburtstag 1857-10-24 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Lammertkamp? und Maria Geismann"
+;Heirat->Taufe;DAT_KB025-087-01:B;DAT_KB022-007-02;45;"Theodor (1840-06-15); errechneter Geburtstag 1840-06-13 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilhelm Hubbert? und Josepha Pieper"
+;Heirat->Taufe;DAT_KB025-087-04:F;DAT_KB022-121-02;55;"Maria Magdalena (1850-10-15); errechneter Geburtstag 1850-10-17 passt (4 Tage Abstand)"
+;Heirat->Taufe;DAT_KB025-087-06:B;DAT_KB022-139-01;45;"Theodor (1853-04-05); errechneter Geburtstag 1853-04-03 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Franz Holtröker und Elis. Tenweier?"
+;Heirat->Taufe;DAT_KB025-088-01:B;DAT_KB022-124-01;45;"Theodor Heinrich (1851-02-20); errechneter Geburtstag 1851-02-21 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Heinrich Geermann und Maria Catharina Leenken"
+;Heirat->Taufe;DAT_KB025-089-01:F;DAT_KB024-039-11;45;"Bernardina Maria (1858-03-25); errechneter Geburtstag 1858-03-25 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Franz Driehoff? und A. Maria Wiegenester?"
+;Heirat->Taufe;DAT_KB025-089-03:F;DAT_KB024-016-10;75;"Francisca (1855-10-31); Alter passt auf 8 Tage; Vater passt"
+;Heirat->Taufe;DAT_KB025-089-04:B;DAT_KB024-055-06;45;"Franz Theodor (1859-09-19); errechneter Geburtstag 1859-09-14 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Jos. Kocklöckter und Wilh. Küper"
+;Heirat->Taufe;DAT_KB025-089-07:B;DAT_KB022-116-03;45;"Bernard (1850-03-23); errechneter Geburtstag 1850-03-21 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Bernard Schulte und Maria Tappe"
+;Heirat->Taufe;DAT_KB025-090-02:F;DAT_KB024-040-11;45;"Maria Francisca (1858-04-22); errechneter Geburtstag 1858-04-19 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilh. Küper und Franc. Küter?"
+;Heirat->Taufe;DAT_KB025-090-06:F;DAT_KB024-048-04;45;"Anna Mar. Catharina (1859-01-08); errechneter Geburtstag 1859-01-05 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Wilh. Phlips und Elis. Silberberg"
+;Heirat->Taufe;DAT_KB025-090-08:F;DAT_KB022-063-01;50;"Maria Bernardina (1844-12-19); Alter bei der Heirat um genau ein Jahr verzählt; Vater passt"
+;Taufe->Heirat;DAT_KB019-003-04;DAT_KB020-003-04;75;Brautpaar Johann Heinrich Hülsmann ⚭ Anna Catharina Schaepers 1826-02-07 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB019-005-08;DAT_KB020-003-05;75;Brautpaar Wilhelm Stenbrock ⚭ Angela Elisabeth Sindern 1826-04-15 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB019-022-01;DAT_KB020-010-01;75;Brautpaar Hermann Geismann ⚭ Gertrud Reddemann 1827-12-01 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB019-027-12;DAT_KB020-009-02;40;Brautpaar Christopher Schnetger ⚭ Elisabeth Kremer 1827-09-18 (Mutter hier Rosenbaum gen: Kremer, Braut Kremer)
+;Taufe->Heirat;DAT_KB019-035-11;DAT_KB020-009-10;40;Brautpaar Henrich Schulte ⚭ Gertrud Fennemann 1827-11-27 (Mutter hier Geesmann, Braut Fennemann)
+;Taufe->Heirat;DAT_KB019-035-13;DAT_KB020-004-02;40;Brautpaar Johann Henrich Tüllmann ⚭ Gertrud Heitkamp 1826-05-11 (Mutter hier Hetkamp, Braut Heitkamp)
+;Taufe->Heirat;DAT_KB019-037-01;DAT_KB020-012-01;55;Brautpaar Johann Bernard Henrich Mußhoff ⚭ Anna Maria Geesmann 1828-10-30 (Vornamen weichen ab, hier Henrich / Anna Catharina)
+;Taufe->Heirat;DAT_KB019-044-08;DAT_KB020-004-05;40;Brautpaar Theodor Börger ⚭ Angela Reers 1826-06-20 (Mutter hier Reher, Braut Reers)
+;Taufe->Heirat;DAT_KB019-045-08;DAT_KB020-014-05;40;Brautpaar Hermann Schötteldreher ⚭ Margaretha Wildoer geboren Wülfinghoff 1829-11-10 (Mutter hier Wülfinghoff, Braut Wildoer geboren Wülfinghoff)
+;Taufe->Heirat;DAT_KB019-048-03;DAT_KB020-009-07;40;Brautpaar Hermann Henrich Kalfhaus genannt Rehers ⚭ Maria Cathar. Bushmann 1827-11-20 (Mutter hier Buthmann, Braut Bushmann)
+;Taufe->Heirat;DAT_KB019-048-09;DAT_KB020-018-02;75;Brautpaar Henrich Wilhelm Biermann ⚭ Anna Maria Frerich 1830-09-09 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB019-049-02;DAT_KB020-009-09;40;Brautpaar Johann Wm Tägemann ⚭ Elisabeth Schulte Bockum geboren Hacke 1827-11-27 (Mutter hier Haake, Braut Schulte Bockum geboren Hacke)
+;Taufe->Heirat;DAT_KB019-056-11;DAT_KB020-013-08;40;Brautpaar Henrich Klauke, gt. Schulte ⚭ Gertrud Krommann 1829-08-11 (Mutter hier Kemmann, Braut Krommann)
+;Taufe->Heirat;DAT_KB019-059-09;DAT_KB020-004-02;40;Brautpaar Johann Henrich Tüllmann ⚭ Gertrud Heitkamp 1826-05-11 (Mutter hier Hetkamp, Braut Heitkamp)
+;Taufe->Heirat;DAT_KB019-063-06;DAT_KB020-014-01;40;Brautpaar Wilhelm Spiekerhoff ⚭ Angela Poeling 1829-09-17 (Mutter hier Peveling, Braut Poeling)
+;Taufe->Heirat;DAT_KB019-066-05;DAT_KB020-020-04;40;Brautpaar Henrich Wilhelm Breukmann ⚭ Maria Bernardina Schlüter vel Telger 1831-02-08 (Mutter hier Telger, Braut Schlüter vel Telger)
+;Taufe->Heirat;DAT_KB019-067-06;DAT_KB020-022-05;40;Brautpaar Henrich Wilhelm Lipperheide ⚭ Anna Maria Leher 1832-02-23 (Mutter hier Seher, Braut Leher)
+;Taufe->Heirat;DAT_KB019-067-10;DAT_KB020-004-04;40;Brautpaar Wilhelm Stromberg ⚭ Sibilla Breuink 1826-06-08 (Mutter hier Breünk, Braut Breuink)
+;Taufe->Heirat;DAT_KB019-074-06;DAT_KB020-022-02;40;Brautpaar Theodor Wilhelm Pferdesteller ⚭ Angela Schrey genannt Peik geb: Denneborger 1832-02-14 (Mutter hier Pennebörger, Braut Schrey genannt Peik geb: Denneborger)
+;Taufe->Heirat;DAT_KB019-076-04;DAT_KB020-004-05;40;Brautpaar Theodor Börger ⚭ Angela Reers 1826-06-20 (Mutter hier Reher, Braut Reers)
+;Taufe->Heirat;DAT_KB019-077-08;DAT_KB020-016-01;40;Brautpaar Johann Wilhelm Röttger ⚭ Gertrud Koch 1830-01-12 (Mutter hier Kock, Braut Koch)
+;Taufe->Heirat;DAT_KB019-079-03;DAT_KB020-013-02;40;Brautpaar Hermann Joseph Tönnis ⚭ Elisabeth Bockmann gen. Lotte 1829-05-26 (Mutter hier Wiesmann s. Lotte, Braut Bockmann gen. Lotte)
+;Taufe->Heirat;DAT_KB019-080-06;DAT_KB020-020-04;40;Brautpaar Henrich Wilhelm Breukmann ⚭ Maria Bernardina Schlüter vel Telger 1831-02-08 (Mutter hier Schlüter genannt Telger, Braut Schlüter vel Telger)
+;Taufe->Heirat;DAT_KB019-086-09;DAT_KB020-022-05;40;Brautpaar Henrich Wilhelm Lipperheide ⚭ Anna Maria Leher 1832-02-23 (Mutter hier Seher, Braut Leher)
+;Taufe->Heirat;DAT_KB019-087-01;DAT_KB020-009-07;40;Brautpaar Hermann Henrich Kalfhaus genannt Rehers ⚭ Maria Cathar. Bushmann 1827-11-20 (Mutter hier Ruthmann, Braut Bushmann)
+;Taufe->Heirat;DAT_KB019-087-09;DAT_KB020-016-01;40;Brautpaar Johann Wilhelm Röttger ⚭ Gertrud Koch 1830-01-12 (Mutter hier Kock, Braut Koch)
+;Taufe->Heirat;DAT_KB019-088-01;DAT_KB020-012-01;55;Brautpaar Johann Bernard Henrich Mußhoff ⚭ Anna Maria Geesmann 1828-10-30 (Vornamen weichen ab, hier Henrich / Anna Catharina)
+;Taufe->Heirat;DAT_KB019-089-05;DAT_KB020-014-01;40;Brautpaar Wilhelm Spiekerhoff ⚭ Angela Poeling 1829-09-17 (Mutter hier Peveling, Braut Poeling)
+;Taufe->Heirat;DAT_KB019-089-08;DAT_KB020-026-05;40;Brautpaar Johann Theodor Brüse genannt Breukmann ⚭ Anna Maria Frerich geboren Rensmann 1833-05-14 (Mutter hier Rensmann, Braut Frerich geboren Rensmann)
+;Taufe->Heirat;DAT_KB019-089-09;DAT_KB020-009-02;40;Brautpaar Christopher Schnetger ⚭ Elisabeth Kremer 1827-09-18 (Mutter hier Rosenbaum gen. Kramer, Braut Kremer)
+;Taufe->Heirat;DAT_KB019-089-10;DAT_KB020-027-06;40;Brautpaar Joseph Schumacher ⚭ Elisabeth Schumacher 1833-10-29 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB019-099-03;DAT_KB020-004-05;40;Brautpaar Theodor Börger ⚭ Angela Reers 1826-06-20 (Mutter hier Reher, Braut Reers)
+;Taufe->Heirat;DAT_KB019-104-01;DAT_KB020-009-09;40;Brautpaar Johann Wm Tägemann ⚭ Elisabeth Schulte Bockum geboren Hacke 1827-11-27 (Mutter hier Haake, Braut Schulte Bockum geboren Hacke)
+;Taufe->Heirat;DAT_KB019-106-09;DAT_KB020-016-01;40;Brautpaar Johann Wilhelm Röttger ⚭ Gertrud Koch 1830-01-12 (Mutter hier Kock, Braut Koch)
+;Taufe->Heirat;DAT_KB019-107-02;DAT_KB020-027-06;40;Brautpaar Joseph Schumacher ⚭ Elisabeth Schumacher 1833-10-29 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB019-109-02;DAT_KB020-009-07;40;Brautpaar Hermann Henrich Kalfhaus genannt Rehers ⚭ Maria Cathar. Bushmann 1827-11-20 (Mutter hier Bathmann, Braut Bushmann)
+;Taufe->Heirat;DAT_KB019-109-07;DAT_KB020-012-01;60;Brautpaar Johann Bernard Henrich Mußhoff ⚭ Anna Maria Geesmann 1828-10-30 (Vornamen weichen ab, hier Bernard Henrich / Anna Catharina)
+;Taufe->Heirat;DAT_KB019-110-06;DAT_KB020-036-06;40;Brautpaar Franz Anton Victor Osthoff ⚭ Theresia Reiß 1836-04-26 (Mutter hier Reif, Braut Reiß)
+;Taufe->Heirat;DAT_KB019-111-07;DAT_KB020-026-05;40;Brautpaar Johann Theodor Brüse genannt Breukmann ⚭ Anna Maria Frerich geboren Rensmann 1833-05-14 (Mutter hier Rensmann, Braut Frerich geboren Rensmann)
+;Taufe->Heirat;DAT_KB019-116-06;DAT_KB020-026-04;40;Brautpaar Theodor Westhoff ⚭ Maria Catharina Kemper 1833-05-07 (Mutter hier Kemper genant Huldermann, Braut Kemper)
+;Taufe->Heirat;DAT_KB019-117-08;DAT_KB020-039-03;40;Brautpaar Johann Hermann Vollmann ⚭ Maria Francisca Dinklage geb: Timpt 1836-11-08 (Mutter hier Timpte, Braut Dinklage geb: Timpt)
+;Taufe->Heirat;DAT_KB019-121-03;DAT_KB020-043-07;40;Brautpaar Bernard Theodor Hölscher ⚭ Gertrud Josepha Neuhaus gen: Strunk 1837-10-22 (Mutter hier Strunk, Braut Neuhaus gen: Strunk)
+;Taufe->Heirat;DAT_KB019-121-05;DAT_KB020-042-02;40;Brautpaar Johann Henrich Schlathölter ⚭ Anna Maria Keijenborg 1837-05-23 (Mutter hier Keienberg, Braut Keijenborg)
+;Taufe->Heirat;DAT_KB019-125-07;DAT_KB020-041-04;40;Brautpaar Theodor Wilhelm Speckbrauck ⚭ Maria Catharina Francisca Welfinghoff? gen: Schulte Röping 1837-04-25 (Mutter hier Wulfinghoff, Braut Welfinghoff? gen: Schulte Röping)
+;Taufe->Heirat;DAT_KB019-128-08;DAT_KB020-032-09;40;Brautpaar Wilhelm Sprenger ⚭ Anna Maria Sibilla Ohm gen Große Heitfeld 1835-05-26 (Mutter hier Hetfeld, Braut Ohm gen Große Heitfeld)
+;Taufe->Heirat;DAT_KB019-130-05;DAT_KB020-036-06;40;Brautpaar Franz Anton Victor Osthoff ⚭ Theresia Reiß 1836-04-26 (Mutter hier Reif, Braut Reiß)
+;Taufe->Heirat;DAT_KB019-133-08;DAT_KB020-027-06;40;Brautpaar Joseph Schumacher ⚭ Elisabeth Schumacher 1833-10-29 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB019-134-07;DAT_KB020-039-03;40;Brautpaar Johann Hermann Vollmann ⚭ Maria Francisca Dinklage geb: Timpt 1836-11-08 (Mutter hier Timpte?, Braut Dinklage geb: Timpt)
+;Taufe->Heirat;DAT_KB019-138-08;DAT_KB020-023-08;40;Brautpaar Wilhelm Hetkamp ⚭ Elisabeth Peveling genannt Hötting 1832-10-16 (Mutter hier Poeling, Braut Peveling genannt Hötting)
+;Taufe->Heirat;DAT_KB019-139-01;DAT_KB020-043-04;40;Brautpaar Henrich Wilhelm Gladi genannt Joemann ⚭ Anna Cath Angela Timper gen: Straeter 1837-08-22 (Mutter hier Straeter, Braut Timper gen: Straeter)
+;Taufe->Heirat;DAT_KB019-141-05;DAT_KB020-009-02;40;Brautpaar Christopher Schnetger ⚭ Elisabeth Kremer 1827-09-18 (Mutter hier Rosenbaum geb: Kremer, Braut Kremer)
+;Taufe->Heirat;DAT_KB019-144-03;DAT_KB020-045-05;40;Brautpaar Johann Franz Bilke genannt Kuhlmann ⚭ Anna Maria Reher 1838-02-24 (Mutter hier Reker?, Braut Reher)
+;Taufe->Heirat;DAT_KB019-145-07;DAT_KB020-047-04;40;Brautpaar Bernard Wilhelm Hoffmann ⚭ Anna Margar: Bernardina Winkelmann gen: Quinkenstein 1838-08-16 (Mutter hier Winkelmann, Braut Winkelmann gen: Quinkenstein)
+;Taufe->Heirat;DAT_KB019-147-02;DAT_KB020-043-07;40;Brautpaar Bernard Theodor Hölscher ⚭ Gertrud Josepha Neuhaus gen: Strunk 1837-10-22 (Mutter hier Strunk, Braut Neuhaus gen: Strunk)
+;Taufe->Heirat;DAT_KB019-148-05;DAT_KB020-005-06;40;Brautpaar Johann Hermann Hövener ⚭ Anna Maria Grölken 1826-10-24 (Mutter hier Gölker, Braut Grölken)
+;Taufe->Heirat;DAT_KB019-148-06;DAT_KB020-047-06;40;Brautpaar Henrich Dahlhaus ⚭ Anna Maria Gert: Ensberg gen: Hueser 1838-10-30 (Mutter hier Rasper? g. Hueser, Braut Ensberg gen: Hueser)
+;Taufe->Heirat;DAT_KB019-148-09;DAT_KB020-026-05;40;Brautpaar Johann Theodor Brüse genannt Breukmann ⚭ Anna Maria Frerich geboren Rensmann 1833-05-14 (Mutter hier Rensmann, Braut Frerich geboren Rensmann)
+;Taufe->Heirat;DAT_KB019-149-01;DAT_KB020-044-03;40;Brautpaar Gerhard Köster ⚭ Anna Maria Holthoff 1837-11-25 (Mutter hier Kalthoff, Braut Holthoff)
+;Taufe->Heirat;DAT_KB022-006-08;DAT_KB020-055-04;55;Brautpaar Johann Theodor Wilhelm Beckmann ⚭ Maria Catharina Wilmes 1840-01-21 (Vornamen weichen ab, hier Wilhelm / Anna Maria)
+;Taufe->Heirat;DAT_KB022-007-05;DAT_KB020-049-03;40;Brautpaar Johann Henrich Peters genannt Bauckholt ⚭ Maria Elisabeth Borchove 1838-11-29 (Mutter hier Borghave?, Braut Borchove)
+;Taufe->Heirat;DAT_KB022-008-01;DAT_KB020-046-01;60;Brautpaar Johann Stephan Spickerbaum ⚭ Maria Elisabeth Gademann genannt Schminkhof 1838-05-10 (Vornamen weichen ab, hier Stephan / Anna Maria)
+;Taufe->Heirat;DAT_KB022-009-10;DAT_KB020-020-04;40;Brautpaar Henrich Wilhelm Breukmann ⚭ Maria Bernardina Schlüter vel Telger 1831-02-08 (Mutter hier Schlüter gen. Telger, Braut Schlüter vel Telger)
+;Taufe->Heirat;DAT_KB022-012-06;DAT_KB020-020-01;40;Brautpaar Hermann Möcklinghoff ⚭ Maria Sibilla Rensmann 1831-01-11 (Mutter hier Kersmann?, Braut Rensmann)
+;Taufe->Heirat;DAT_KB022-013-04;DAT_KB020-032-09;40;Brautpaar Wilhelm Sprenger ⚭ Anna Maria Sibilla Ohm gen Große Heitfeld 1835-05-26 (Mutter hier Helfeld?, Braut Ohm gen Große Heitfeld)
+;Taufe->Heirat;DAT_KB022-014-08;DAT_KB020-027-06;40;Brautpaar Joseph Schumacher ⚭ Elisabeth Schumacher 1833-10-29 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB022-015-03;DAT_KB020-036-06;40;Brautpaar Franz Anton Victor Osthoff ⚭ Theresia Reiß 1836-04-26 (Mutter hier Reif?, Braut Reiß)
+;Taufe->Heirat;DAT_KB022-017-06;DAT_KB020-038-02;40;Brautpaar Johann Henrich Wember ⚭ Maria Catharina Sontag gen: Backhaus 1836-07-19 (Mutter hier Sontag gen. Backhaus, Braut Sontag gen: Backhaus)
+;Taufe->Heirat;DAT_KB022-018-06;DAT_KB020-004-02;40;Brautpaar Johann Henrich Tüllmann ⚭ Gertrud Heitkamp 1826-05-11 (Mutter hier Hetkamp, Braut Heitkamp)
+;Taufe->Heirat;DAT_KB022-019-07;DAT_KB020-060-03;40;Brautpaar Henrich Fischer ⚭ Anna Maria Elisabeth Vortmann gen: Dörlöchter 1841-02-09 (Mutter hier Dorlächter, Braut Vortmann gen: Dörlöchter)
+;Taufe->Heirat;DAT_KB022-020-05;DAT_KB020-044-03;40;Brautpaar Gerhard Köster ⚭ Anna Maria Holthoff 1837-11-25 (Mutter hier Kalthoff, Braut Holthoff)
+;Taufe->Heirat;DAT_KB022-021-01;DAT_KB020-056-05;40;Brautpaar Johann Bernard Wilhelm Kemmann ⚭ Maria Francisca Brüse gen: Breukmann 1840-05-26 (Mutter hier Brose? genannt Breuckmann, Braut Brüse gen: Breukmann)
+;Taufe->Heirat;DAT_KB022-021-03;DAT_KB020-047-04;40;Brautpaar Bernard Wilhelm Hoffmann ⚭ Anna Margar: Bernardina Winkelmann gen: Quinkenstein 1838-08-16 (Mutter hier Winkelmann, Braut Winkelmann gen: Quinkenstein)
+;Taufe->Heirat;DAT_KB022-021-07;DAT_KB020-058-01;40;Brautpaar Johann Wilhelm Serger ⚭ Maria Francisca Schroeder 1840-09-29 (Mutter hier Schneider, Braut Schroeder)
+;Taufe->Heirat;DAT_KB022-022-06;DAT_KB020-050-03;40;Brautpaar Theodor Wilhelm Michels ⚭ Elisabeth Mechtildis Goeius? 1839-04-23 (Mutter hier Genius?, Braut Goeius?)
+;Taufe->Heirat;DAT_KB022-022-10;DAT_KB020-047-02;40;Brautpaar Ernest Melchior Joemann ⚭ Maria Sibilla Dieckhover gen: Klauke 1838-07-26 (Mutter hier Dieckhöver gen. Klaucke, Braut Dieckhover gen: Klauke)
+;Taufe->Heirat;DAT_KB022-028-06;DAT_KB020-067-03;75;Brautpaar Anton Christopher Schönlau ⚭ Anna Maria Kottmann 1842-07-07 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB022-028-09;DAT_KB020-013-02;40;Brautpaar Hermann Joseph Tönnis ⚭ Elisabeth Bockmann gen. Lotte 1829-05-26 (Mutter hier Littke?, Braut Bockmann gen. Lotte)
+;Taufe->Heirat;DAT_KB022-030-05;DAT_KB020-055-04;55;Brautpaar Johann Theodor Wilhelm Beckmann ⚭ Maria Catharina Wilmes 1840-01-21 (Vornamen weichen ab, hier Wilhelm / Anna Maria)
+;Taufe->Heirat;DAT_KB022-032-06;DAT_KB020-009-07;40;Brautpaar Hermann Henrich Kalfhaus genannt Rehers ⚭ Maria Cathar. Bushmann 1827-11-20 (Mutter hier Buthmann, Braut Bushmann)
+;Taufe->Heirat;DAT_KB022-032-10;DAT_KB020-036-06;40;Brautpaar Franz Anton Victor Osthoff ⚭ Theresia Reiß 1836-04-26 (Mutter hier Reif, Braut Reiß)
+;Taufe->Heirat;DAT_KB022-034-03;DAT_KB020-026-05;40;Brautpaar Johann Theodor Brüse genannt Breukmann ⚭ Anna Maria Frerich geboren Rensmann 1833-05-14 (Mutter hier Rensmann, Braut Frerich geboren Rensmann)
+;Taufe->Heirat;DAT_KB022-034-07;DAT_KB020-061-02;40;Brautpaar Henrich Joseph Sindern ⚭ Christina Elisabeth Dieckhöver gen: Luthe 1841-05-25 (Mutter hier Luthe, Braut Dieckhöver gen: Luthe)
+;Taufe->Heirat;DAT_KB022-036-05;DAT_KB020-043-04;40;Brautpaar Henrich Wilhelm Gladi genannt Joemann ⚭ Anna Cath Angela Timper gen: Straeter 1837-08-22 (Mutter hier Straeter, Braut Timper gen: Straeter)
+;Taufe->Heirat;DAT_KB022-037-01;DAT_KB020-045-05;40;Brautpaar Johann Franz Bilke genannt Kuhlmann ⚭ Anna Maria Reher 1838-02-24 (Mutter hier Beher?, Braut Reher)
+;Taufe->Heirat;DAT_KB022-037-07;DAT_KB020-043-07;40;Brautpaar Bernard Theodor Hölscher ⚭ Gertrud Josepha Neuhaus gen: Strunk 1837-10-22 (Mutter hier Strunk?, Braut Neuhaus gen: Strunk)
+;Taufe->Heirat;DAT_KB022-038-02;DAT_KB020-056-05;40;Brautpaar Johann Bernard Wilhelm Kemmann ⚭ Maria Francisca Brüse gen: Breukmann 1840-05-26 (Mutter hier Breuckmann, Braut Brüse gen: Breukmann)
+;Taufe->Heirat;DAT_KB022-038-06;DAT_KB020-029-04;40;Brautpaar Johann Theodor Stephan Henning ⚭ Maria Anna Gützloe 1834-01-28 (Mutter hier Gätzlae?, Braut Gützloe)
+;Taufe->Heirat;DAT_KB022-041-02;DAT_KB020-020-04;40;Brautpaar Henrich Wilhelm Breukmann ⚭ Maria Bernardina Schlüter vel Telger 1831-02-08 (Mutter hier Schlüter gen. Telger, Braut Schlüter vel Telger)
+;Taufe->Heirat;DAT_KB022-041-05;DAT_KB020-038-02;40;Brautpaar Johann Henrich Wember ⚭ Maria Catharina Sontag gen: Backhaus 1836-07-19 (Mutter hier Sontag genannt Backhaus, Braut Sontag gen: Backhaus)
+;Taufe->Heirat;DAT_KB022-042-03;DAT_KB020-041-04;40;Brautpaar Theodor Wilhelm Speckbrauck ⚭ Maria Catharina Francisca Welfinghoff? gen: Schulte Röping 1837-04-25 (Mutter hier Walfinghoff, Braut Welfinghoff? gen: Schulte Röping)
+;Taufe->Heirat;DAT_KB022-042-05;DAT_KB020-060-03;40;Brautpaar Henrich Fischer ⚭ Anna Maria Elisabeth Vortmann gen: Dörlöchter 1841-02-09 (Mutter hier Dörlochter?, Braut Vortmann gen: Dörlöchter)
+;Taufe->Heirat;DAT_KB022-044-05;DAT_KB020-027-06;40;Brautpaar Joseph Schumacher ⚭ Elisabeth Schumacher 1833-10-29 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB022-046-09;DAT_KB020-058-01;40;Brautpaar Johann Wilhelm Serger ⚭ Maria Francisca Schroeder 1840-09-29 (Mutter hier Schneider, Braut Schroeder)
+;Taufe->Heirat;DAT_KB022-046-10;DAT_KB020-004-02;40;Brautpaar Johann Henrich Tüllmann ⚭ Gertrud Heitkamp 1826-05-11 (Mutter hier Hetkamp, Braut Heitkamp)
+;Taufe->Heirat;DAT_KB022-051-10;DAT_KB020-047-02;40;Brautpaar Ernest Melchior Joemann ⚭ Maria Sibilla Dieckhover gen: Klauke 1838-07-26 (Mutter hier Dieckhover gen. Klaucke, Braut Dieckhover gen: Klauke)
+;Taufe->Heirat;DAT_KB022-053-05;DAT_KB020-068-06;40;Brautpaar Johann Henrich Wilhelm Besemann ⚭ Angela Elisabeth Kels 1842-11-19 (Mutter hier Fels, Braut Kels)
+;Taufe->Heirat;DAT_KB022-053-08;DAT_KB020-056-05;40;Brautpaar Johann Bernard Wilhelm Kemmann ⚭ Maria Francisca Brüse gen: Breukmann 1840-05-26 (Mutter hier Breuckmann, Braut Brüse gen: Breukmann)
+;Taufe->Heirat;DAT_KB022-055-05;DAT_KB020-055-04;55;Brautpaar Johann Theodor Wilhelm Beckmann ⚭ Maria Catharina Wilmes 1840-01-21 (Vornamen weichen ab, hier Wilhelm / Anna Maria)
+;Taufe->Heirat;DAT_KB022-055-10;DAT_KB020-060-03;40;Brautpaar Henrich Fischer ⚭ Anna Maria Elisabeth Vortmann gen: Dörlöchter 1841-02-09 (Mutter hier Dortöchter, Braut Vortmann gen: Dörlöchter)
+;Taufe->Heirat;DAT_KB022-060-05;DAT_KB020-046-01;60;Brautpaar Johann Stephan Spickerbaum ⚭ Maria Elisabeth Gademann genannt Schminkhof 1838-05-10 (Vornamen weichen ab, hier Stephan / Anna Maria)
+;Taufe->Heirat;DAT_KB022-060-09;DAT_KB020-047-04;40;Brautpaar Bernard Wilhelm Hoffmann ⚭ Anna Margar: Bernardina Winkelmann gen: Quinkenstein 1838-08-16 (Mutter hier Winkelmann, Braut Winkelmann gen: Quinkenstein)
+;Taufe->Heirat;DAT_KB022-061-02;DAT_KB020-058-01;40;Brautpaar Johann Wilhelm Serger ⚭ Maria Francisca Schroeder 1840-09-29 (Mutter hier Schneider, Braut Schroeder)
+;Taufe->Heirat;DAT_KB022-064-10;DAT_KB020-063-03;40;Brautpaar Philipp Benthaus ⚭ Christina Francisca Elisabeth Keller 1841-10-23 (Mutter hier Kellermann, Braut Keller)
+;Taufe->Heirat;DAT_KB022-067-09;DAT_KB020-056-05;40;Brautpaar Johann Bernard Wilhelm Kemmann ⚭ Maria Francisca Brüse gen: Breukmann 1840-05-26 (Mutter hier Breukmann, Braut Brüse gen: Breukmann)
+;Taufe->Heirat;DAT_KB022-071-10;DAT_KB020-024-05;40;Brautpaar Johann Henrich Kindermann ⚭ Bernardina Beißing 1832-11-20 (Mutter hier Reißing gen: Brune, Braut Beißing)
+;Taufe->Heirat;DAT_KB022-078-05;DAT_KB020-027-06;40;Brautpaar Joseph Schumacher ⚭ Elisabeth Schumacher 1833-10-29 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB022-079-09;DAT_KB020-078-02;40;Brautpaar Theodor Henrich Schrage ⚭ Maria Gertrud Hans 1844-11-26 (Mutter hier Haus, Braut Hans)
+;Taufe->Heirat;DAT_KB022-080-01;DAT_KB020-042-05;40;Brautpaar Johann Theodor Rensmann ⚭ Maria Catharina Elisabeth Peveling 1837-06-27 (Mutter hier Poeling gen Schlüter, Braut Peveling)
+;Taufe->Heirat;DAT_KB022-080-02;DAT_KB020-082-01;60;Brautpaar Johann Henrich Otte ⚭ Maria Elisab. Lammert 1845-10-14 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;DAT_KB022-081-08;DAT_KB020-086-01;40;Brautpaar Johann Henrich Kessen gen: Schmidt ⚭ Friederica Josepha Strathaus gen: Berger 1846-05-12 (Mutter hier Strathaus gen Berger, Braut Strathaus gen: Berger)
+;Taufe->Heirat;DAT_KB022-082-10;DAT_KB020-062-02;70;Brautpaar Johann Henrich Schürmann ⚭ Angela Elisabeth Eickhoff gen. Dickerhoff 1841-06-24 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB022-082-10;DAT_KB020-080-07;70;Brautpaar Johann Hermann Pohlmann genannt Schürmann ⚭ Angela Elisab. Dickerhoff 1845-07-22 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB022-083-01;DAT_KB020-039-03;40;Brautpaar Johann Hermann Vollmann ⚭ Maria Francisca Dinklage geb: Timpt 1836-11-08 (Mutter hier Timpte, Braut Dinklage geb: Timpt)
+;Taufe->Heirat;DAT_KB022-084-01;DAT_KB020-081-01;40;Brautpaar Johann Wilhelm Bork ⚭ Anna Maria Dreischhoff geb: Weber 1845-07-22 (Mutter hier Weber, Braut Dreischhoff geb: Weber)
+;Taufe->Heirat;DAT_KB022-085-03;DAT_KB020-090-01;75;Brautpaar Johann Sontag ⚭ Maria Anna Schroer 1847-07-27 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB022-086-01;DAT_KB020-046-01;60;Brautpaar Johann Stephan Spickerbaum ⚭ Maria Elisabeth Gademann genannt Schminkhof 1838-05-10 (Vornamen weichen ab, hier Stephan / Anna Maria)
+;Taufe->Heirat;DAT_KB022-086-09;DAT_KB020-047-02;40;Brautpaar Ernest Melchior Joemann ⚭ Maria Sibilla Dieckhover gen: Klauke 1838-07-26 (Mutter hier Dieckhöver gen Klauke, Braut Dieckhover gen: Klauke)
+;Taufe->Heirat;DAT_KB022-087-06;DAT_KB020-087-03;40;Brautpaar Friederich Wilhelm Brox ⚭ Elisabeth Hemmer 1846-09-08 (Mutter hier Stemmer, Braut Hemmer)
+;Taufe->Heirat;DAT_KB022-088-04;DAT_KB020-055-04;55;Brautpaar Johann Theodor Wilhelm Beckmann ⚭ Maria Catharina Wilmes 1840-01-21 (Vornamen weichen ab, hier Wilhelm / Anna Maria)
+;Taufe->Heirat;DAT_KB022-089-03;DAT_KB020-060-03;40;Brautpaar Henrich Fischer ⚭ Anna Maria Elisabeth Vortmann gen: Dörlöchter 1841-02-09 (Mutter hier Dorlöchter, Braut Vortmann gen: Dörlöchter)
+;Taufe->Heirat;DAT_KB022-090-08;DAT_KB020-088-01;40;Brautpaar Theodor Henrich Hülsmann ⚭ Anna Maria Beiske, geb. Nethövel 1846-10-15 (Mutter hier Nethoevel, Braut Beiske, geb. Nethövel)
+;Taufe->Heirat;DAT_KB022-091-02;DAT_KB020-026-04;40;Brautpaar Theodor Westhoff ⚭ Maria Catharina Kemper 1833-05-07 (Mutter hier Kemper gen: Hollermann, Braut Kemper)
+;Taufe->Heirat;DAT_KB022-092-02;DAT_KB020-058-01;40;Brautpaar Johann Wilhelm Serger ⚭ Maria Francisca Schroeder 1840-09-29 (Mutter hier Schneider, Braut Schroeder)
+;Taufe->Heirat;DAT_KB022-092-06;DAT_KB020-024-05;40;Brautpaar Johann Henrich Kindermann ⚭ Bernardina Beißing 1832-11-20 (Mutter hier Reißing gen: Brüne, Braut Beißing)
+;Taufe->Heirat;DAT_KB022-094-08;DAT_KB020-063-03;40;Brautpaar Philipp Benthaus ⚭ Christina Francisca Elisabeth Keller 1841-10-23 (Mutter hier Kellermann, Braut Keller)
+;Taufe->Heirat;DAT_KB022-094-11;DAT_KB020-056-05;40;Brautpaar Johann Bernard Wilhelm Kemmann ⚭ Maria Francisca Brüse gen: Breukmann 1840-05-26 (Mutter hier Breuckmann, Braut Brüse gen: Breukmann)
+;Taufe->Heirat;DAT_KB022-099-05;DAT_KB020-042-05;40;Brautpaar Johann Theodor Rensmann ⚭ Maria Catharina Elisabeth Peveling 1837-06-27 (Mutter hier Peveling gen: Schlüter, Braut Peveling)
+;Taufe->Heirat;DAT_KB022-100-14;DAT_KB020-091-01;40;Brautpaar Henrich Jacob Schaemann ⚭ Anna Maria Gertrud Otselbeck? 1847-10-05 (Mutter hier Dattelbeck, Braut Otselbeck?)
+;Taufe->Heirat;DAT_KB022-101-10;DAT_KB020-043-07;40;Brautpaar Bernard Theodor Hölscher ⚭ Gertrud Josepha Neuhaus gen: Strunk 1837-10-22 (Mutter hier Strunk, Braut Neuhaus gen: Strunk)
+;Taufe->Heirat;DAT_KB022-106-07;DAT_KB020-087-03;40;Brautpaar Friederich Wilhelm Brox ⚭ Elisabeth Hemmer 1846-09-08 (Mutter hier Stemmer, Braut Hemmer)
+;Taufe->Heirat;DAT_KB022-106-10;DAT_KB020-043-04;40;Brautpaar Henrich Wilhelm Gladi genannt Joemann ⚭ Anna Cath Angela Timper gen: Straeter 1837-08-22 (Mutter hier Straeter, Braut Timper gen: Straeter)
+;Taufe->Heirat;DAT_KB022-106-12;DAT_KB020-091-03;40;Brautpaar Friederich Neudorf ⚭ Angela Elisab. Otte gen: Pohler 1847-10-12 (Mutter hier Otte, Braut Otte gen: Pohler)
+;Taufe->Heirat;DAT_KB022-107-05;DAT_KB020-047-04;40;Brautpaar Bernard Wilhelm Hoffmann ⚭ Anna Margar: Bernardina Winkelmann gen: Quinkenstein 1838-08-16 (Mutter hier Winkelmann gen Quinkenstein, Braut Winkelmann gen: Quinkenstein)
+;Taufe->Heirat;DAT_KB022-109-05;DAT_KB020-060-03;40;Brautpaar Henrich Fischer ⚭ Anna Maria Elisabeth Vortmann gen: Dörlöchter 1841-02-09 (Mutter hier Dörlöchter, Braut Vortmann gen: Dörlöchter)
+;Taufe->Heirat;DAT_KB022-109-06;DAT_KB020-055-04;55;Brautpaar Johann Theodor Wilhelm Beckmann ⚭ Maria Catharina Wilmes 1840-01-21 (Vornamen weichen ab, hier Wilhelm / Anna Maria)
+;Taufe->Heirat;DAT_KB022-109-07;DAT_KB020-081-01;40;Brautpaar Johann Wilhelm Bork ⚭ Anna Maria Dreischhoff geb: Weber 1845-07-22 (Mutter hier Weber, Braut Dreischhoff geb: Weber)
+;Taufe->Heirat;DAT_KB022-109-08;DAT_KB020-098-01;60;Brautpaar Joh. Peter Weßelbaum ⚭ Maria Agnes Linnemann 1849-06-03 (Vornamen weichen ab, hier Johann Peter / Anna Maria)
+;Taufe->Heirat;DAT_KB022-109-11;DAT_KB020-047-02;40;Brautpaar Ernest Melchior Joemann ⚭ Maria Sibilla Dieckhover gen: Klauke 1838-07-26 (Mutter hier Dieckhover genannt Klauke, Braut Dieckhover gen: Klauke)
+;Taufe->Heirat;DAT_KB022-111-08;DAT_KB020-079-05;40;Brautpaar Caspar Franz Sobbe ⚭ Francisca Henken geb: Luthe 1845-04-22 (Mutter hier Lathe, Braut Henken geb: Luthe)
+;Taufe->Heirat;DAT_KB022-112-08;DAT_KB020-068-01;40;Brautpaar Bernard Möllenberg ⚭ Anna Maria Gertrud Meichels 1842-10-04 (Mutter hier Meibels, Braut Meichels)
+;Taufe->Heirat;DAT_KB022-113-01;DAT_KB020-058-01;40;Brautpaar Johann Wilhelm Serger ⚭ Maria Francisca Schroeder 1840-09-29 (Mutter hier Schneider, Braut Schroeder)
+;Taufe->Heirat;DAT_KB022-113-02;DAT_KB020-024-05;40;Brautpaar Johann Henrich Kindermann ⚭ Bernardina Beißing 1832-11-20 (Mutter hier Beissing? gen: Strunk, Braut Beißing)
+;Taufe->Heirat;DAT_KB022-114-09;DAT_KB020-038-02;40;Brautpaar Johann Henrich Wember ⚭ Maria Catharina Sontag gen: Backhaus 1836-07-19 (Mutter hier Sontag genannt Böckhaus?, Braut Sontag gen: Backhaus)
+;Taufe->Heirat;DAT_KB022-118-12;DAT_KB020-088-04;40;Brautpaar Joh. Wilhelm Fischer ⚭ Anna Maria Elis. Isabelle Peveling gen: Spiekermann 1847-01-24 (Mutter hier Poeling, Braut Peveling gen: Spiekermann)
+;Taufe->Heirat;DAT_KB022-119-07;DAT_KB020-063-03;40;Brautpaar Philipp Benthaus ⚭ Christina Francisca Elisabeth Keller 1841-10-23 (Mutter hier Kellermann, Braut Keller)
+;Taufe->Heirat;DAT_KB022-119-08;DAT_KB020-097-01;40;Brautpaar Joh. Wilh: Henrich Sonnenschein ⚭ Angela Elisab Moer 1849-02-13 (Mutter hier Meer, Braut Moer)
+;Taufe->Heirat;DAT_KB022-119-10;DAT_KB020-042-05;40;Brautpaar Johann Theodor Rensmann ⚭ Maria Catharina Elisabeth Peveling 1837-06-27 (Mutter hier Peveling gen: Schlüter, Braut Peveling)
+;Taufe->Heirat;DAT_KB022-120-01;DAT_KB020-062-02;70;Brautpaar Johann Henrich Schürmann ⚭ Angela Elisabeth Eickhoff gen. Dickerhoff 1841-06-24 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB022-120-01;DAT_KB020-080-07;70;Brautpaar Johann Hermann Pohlmann genannt Schürmann ⚭ Angela Elisab. Dickerhoff 1845-07-22 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB022-120-04;DAT_KB020-082-01;60;Brautpaar Johann Henrich Otte ⚭ Maria Elisab. Lammert 1845-10-14 (Vornamen weichen ab, hier Henrich / Anna Maria)
+;Taufe->Heirat;DAT_KB022-121-06;DAT_KB020-055-04;55;Brautpaar Johann Theodor Wilhelm Beckmann ⚭ Maria Catharina Wilmes 1840-01-21 (Vornamen weichen ab, hier Wilhelm / Anna Maria)
+;Taufe->Heirat;DAT_KB022-124-07;DAT_KB020-043-07;40;Brautpaar Bernard Theodor Hölscher ⚭ Gertrud Josepha Neuhaus gen: Strunk 1837-10-22 (Mutter hier Strunk, Braut Neuhaus gen: Strunk)
+;Taufe->Heirat;DAT_KB022-125-10;DAT_KB020-091-03;40;Brautpaar Friederich Neudorf ⚭ Angela Elisab. Otte gen: Pohler 1847-10-12 (Mutter hier Otte gen. Pöhler, Braut Otte gen: Pohler)
+;Taufe->Heirat;DAT_KB022-127-11;DAT_KB020-096-02;40;Brautpaar Peter Eickhoff ⚭ Maria Antonette Peveling gen: Schlüter 1848-11-07 (Mutter hier Paeling? gen Schlüter, Braut Peveling gen: Schlüter)
+;Taufe->Heirat;DAT_KB022-127-12;DAT_KB020-060-03;40;Brautpaar Henrich Fischer ⚭ Anna Maria Elisabeth Vortmann gen: Dörlöchter 1841-02-09 (Mutter hier Dörlöchter, Braut Vortmann gen: Dörlöchter)
+;Taufe->Heirat;DAT_KB022-128-05;DAT_KB020-052-06;60;Brautpaar Johann Henrich Bark ⚭ Maria Gertrud Bünder 1839-09-24 (Vornamen weichen ab, hier Heinrich / Anna Maria)
+;Taufe->Heirat;DAT_KB022-130-02;DAT_KB020-098-02;40;Brautpaar Johann Wilhelm Luthe ⚭ Elisabeth Sobbe 1849-06-05 (Mutter hier Lobbe, Braut Sobbe)
+;Taufe->Heirat;DAT_KB022-130-04;DAT_KB020-032-09;40;Brautpaar Wilhelm Sprenger ⚭ Anna Maria Sibilla Ohm gen Große Heitfeld 1835-05-26 (Mutter hier Heiffels?, Braut Ohm gen Große Heitfeld)
+;Taufe->Heirat;DAT_KB022-133-16;DAT_KB020-087-03;40;Brautpaar Friederich Wilhelm Brox ⚭ Elisabeth Hemmer 1846-09-08 (Mutter hier Stemmer, Braut Hemmer)
+;Taufe->Heirat;DAT_KB022-133-19;DAT_KB020-062-02;70;Brautpaar Johann Henrich Schürmann ⚭ Angela Elisabeth Eickhoff gen. Dickerhoff 1841-06-24 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB022-133-19;DAT_KB020-080-07;70;Brautpaar Johann Hermann Pohlmann genannt Schürmann ⚭ Angela Elisab. Dickerhoff 1845-07-22 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB022-133-20;DAT_KB020-110-02;40;Brautpaar Wilhelm Phlips ⚭ Elisabeth Silvers 1851-11-11 (Mutter hier Silverberg, Braut Silvers)
+;Taufe->Heirat;DAT_KB022-133-22;DAT_KB020-107-02;40;Brautpaar Henrich von der Wiede ⚭ Angela Elis. Reißing g. Brune 1851-05-20 (Mutter hier Reising gt Brune, Braut Reißing g. Brune)
+;Taufe->Heirat;DAT_KB022-134-11;DAT_KB020-109-07;40;Brautpaar Johann Herman Hülsdau ⚭ Maria Anna Siepe 1851-11-04 (Mutter hier Siep, Braut Siepe)
+;Taufe->Heirat;DAT_KB022-136-15;DAT_KB020-097-01;40;Brautpaar Joh. Wilh: Henrich Sonnenschein ⚭ Angela Elisab Moer 1849-02-13 (Mutter hier Mehr, Braut Moer)
+;Taufe->Heirat;DAT_KB022-138-14;DAT_KB020-096-02;40;Brautpaar Peter Eickhoff ⚭ Maria Antonette Peveling gen: Schlüter 1848-11-07 (Mutter hier Schlüter, Braut Peveling gen: Schlüter)
+;Taufe->Heirat;DAT_KB022-138-15;DAT_KB020-058-01;40;Brautpaar Johann Wilhelm Serger ⚭ Maria Francisca Schroeder 1840-09-29 (Mutter hier Schneider, Braut Schroeder)
+;Taufe->Heirat;DAT_KB022-139-06;DAT_KB020-098-02;40;Brautpaar Johann Wilhelm Luthe ⚭ Elisabeth Sobbe 1849-06-05 (Mutter hier Lobbe, Braut Sobbe)
+;Taufe->Heirat;DAT_KB022-142-01;DAT_KB020-060-03;40;Brautpaar Henrich Fischer ⚭ Anna Maria Elisabeth Vortmann gen: Dörlöchter 1841-02-09 (Mutter hier Dorlöchter, Braut Vortmann gen: Dörlöchter)
+;Taufe->Heirat;DAT_KB022-143-06;DAT_KB020-088-01;40;Brautpaar Theodor Henrich Hülsmann ⚭ Anna Maria Beiske, geb. Nethövel 1846-10-15 (Mutter hier Nethövel, Braut Beiske, geb. Nethövel)
+;Taufe->Heirat;DAT_KB022-143-07;DAT_KB020-115-04;40;Brautpaar Joseph Peveling gt Redemann ⚭ M. Gertrud Huxel gt Schulte Rüping 1853-02-01 (Mutter hier Rüping, Braut Huxel gt Schulte Rüping)
+;Taufe->Heirat;DAT_KB024-003-05;DAT_KB020-056-05;40;Brautpaar Johann Bernard Wilhelm Kemmann ⚭ Maria Francisca Brüse gen: Breukmann 1840-05-26 (Mutter hier Breukmann, Braut Brüse gen: Breukmann)
+;Taufe->Heirat;DAT_KB024-003-06;DAT_KB020-056-05;40;Brautpaar Johann Bernard Wilhelm Kemmann ⚭ Maria Francisca Brüse gen: Breukmann 1840-05-26 (Mutter hier Breukmann, Braut Brüse gen: Breukmann)
+;Taufe->Heirat;DAT_KB024-003-12;DAT_KB020-082-01;60;Brautpaar Johann Henrich Otte ⚭ Maria Elisab. Lammert 1845-10-14 (Vornamen weichen ab, hier Henrich / A. Maria)
+;Taufe->Heirat;DAT_KB024-005-04;DAT_KB020-047-06;40;Brautpaar Henrich Dahlhaus ⚭ Anna Maria Gert: Ensberg gen: Hueser 1838-10-30 (Mutter hier Hüser, Braut Ensberg gen: Hueser)
+;Taufe->Heirat;DAT_KB024-005-05;DAT_KB020-119-01;25;Brautpaar Henrich Schwartzhoff gt Fimpler ⚭ Elisabeth Schwartzhoff gt Fimpler gb. Benterbusch 1854-08-22 (Mutter hier Benterbusch, Braut Schwartzhoff gt Fimpler gb. Benterbusch, vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB024-005-11;DAT_KB020-104-01;40;Brautpaar Johann August Wilhelm Rensmann ⚭ Maria Theresia von Rasche 1850-09-17 (Mutter hier v. Rosche, Braut von Rasche)
+;Taufe->Heirat;DAT_KB024-005-14;DAT_KB020-046-01;60;Brautpaar Johann Stephan Spickerbaum ⚭ Maria Elisabeth Gademann genannt Schminkhof 1838-05-10 (Vornamen weichen ab, hier Stephan / A. Mar.)
+;Taufe->Heirat;DAT_KB024-008-02;DAT_KB020-096-02;40;Brautpaar Peter Eickhoff ⚭ Maria Antonette Peveling gen: Schlüter 1848-11-07 (Mutter hier Schlüter, Braut Peveling gen: Schlüter)
+;Taufe->Heirat;DAT_KB024-008-11;DAT_KB020-085-01;40;Brautpaar Peter Sieger ⚭ Maria Josepha Timpte 1846-02-17 (Mutter hier Fimpt?, Braut Timpte)
+;Taufe->Heirat;DAT_KB024-008-14;DAT_KB020-091-03;40;Brautpaar Friederich Neudorf ⚭ Angela Elisab. Otte gen: Pohler 1847-10-12 (Mutter hier Pöhler, Braut Otte gen: Pohler)
+;Taufe->Heirat;DAT_KB024-009-04;DAT_KB020-088-03;40;Brautpaar Franz Schröder ⚭ Angela Otte gen: Pöhler 1847-01-19 (Mutter hier Otte gen. Pöhler, Braut Otte gen: Pöhler)
+;Taufe->Heirat;DAT_KB024-011-10;DAT_KB020-097-01;40;Brautpaar Joh. Wilh: Henrich Sonnenschein ⚭ Angela Elisab Moer 1849-02-13 (Mutter hier Mehr, Braut Moer)
+;Taufe->Heirat;DAT_KB024-014-04;DAT_KB020-025-03;40;Brautpaar Theodor Gößling ⚭ Bernardina Grimm 1833-01-22 (Mutter hier Gremm?, Braut Grimm)
+;Taufe->Heirat;DAT_KB024-017-01;DAT_KB020-058-01;40;Brautpaar Johann Wilhelm Serger ⚭ Maria Francisca Schroeder 1840-09-29 (Mutter hier Schneider, Braut Schroeder)
+;Taufe->Heirat;DAT_KB024-017-13;DAT_KB020-107-02;40;Brautpaar Henrich von der Wiede ⚭ Angela Elis. Reißing g. Brune 1851-05-20 (Mutter hier Brune, Braut Reißing g. Brune)
+;Taufe->Heirat;DAT_KB024-017-14;DAT_KB020-119-01;40;Brautpaar Henrich Schwartzhoff gt Fimpler ⚭ Elisabeth Schwartzhoff gt Fimpler gb. Benterbusch 1854-08-22 (Mutter hier Benterbusch, Braut Schwartzhoff gt Fimpler gb. Benterbusch)
+;Taufe->Heirat;DAT_KB024-019-01;DAT_KB020-124-07;75;Brautpaar Theodor Wesselbaum ⚭ Elisabeth Dieckhöfer 1856-04-15 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB024-019-03;DAT_KB020-121-01;40;Brautpaar Johann Bernard Sieger ⚭ Lucia Hülsmann gb. Sasse 1855-01-16 (Mutter hier Sasse, Braut Hülsmann gb. Sasse)
+;Taufe->Heirat;DAT_KB024-019-06;DAT_KB020-104-01;40;Brautpaar Johann August Wilhelm Rensmann ⚭ Maria Theresia von Rasche 1850-09-17 (Mutter hier v. Rosche, Braut von Rasche)
+;Taufe->Heirat;DAT_KB024-019-08;DAT_KB020-087-03;40;Brautpaar Friederich Wilhelm Brox ⚭ Elisabeth Hemmer 1846-09-08 (Mutter hier Stemmer, Braut Hemmer)
+;Taufe->Heirat;DAT_KB024-020-01;DAT_KB020-060-03;40;Brautpaar Henrich Fischer ⚭ Anna Maria Elisabeth Vortmann gen: Dörlöchter 1841-02-09 (Mutter hier Dörlöchter, Braut Vortmann gen: Dörlöchter)
+;Taufe->Heirat;DAT_KB024-020-06;DAT_KB020-120-03;60;Brautpaar Wilhelm Lettmann ⚭ Anna Gertrud Wessling 1854-11-21 (Vornamen weichen ab, hier Wilhelm / Maria Anna)
+;Taufe->Heirat;DAT_KB024-021-05;DAT_KB020-088-03;40;Brautpaar Franz Schröder ⚭ Angela Otte gen: Pöhler 1847-01-19 (Mutter hier Otte gt. Pöller, Braut Otte gen: Pöhler)
+;Taufe->Heirat;DAT_KB024-021-07;DAT_KB020-063-03;40;Brautpaar Philipp Benthaus ⚭ Christina Francisca Elisabeth Keller 1841-10-23 (Mutter hier Kellermann, Braut Keller)
+;Taufe->Heirat;DAT_KB024-023-05;DAT_KB020-096-02;40;Brautpaar Peter Eickhoff ⚭ Maria Antonette Peveling gen: Schlüter 1848-11-07 (Mutter hier Schlüter, Braut Peveling gen: Schlüter)
+;Taufe->Heirat;DAT_KB024-023-09;DAT_KB020-120-04;40;Brautpaar Henrich Geismann ⚭ Anna Maria Reher 1854-11-21 (Mutter hier Reker, Braut Reher)
+;Taufe->Heirat;DAT_KB024-023-11;DAT_KB020-119-08;40;Brautpaar Constantin Nethövel ⚭ Elisabeth Raesfeld 1854-10-21 (Mutter hier von Raesfeld, Braut Raesfeld)
+;Taufe->Heirat;DAT_KB024-024-03;DAT_KB020-062-02;70;Brautpaar Johann Henrich Schürmann ⚭ Angela Elisabeth Eickhoff gen. Dickerhoff 1841-06-24 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-024-03;DAT_KB020-080-07;70;Brautpaar Johann Hermann Pohlmann genannt Schürmann ⚭ Angela Elisab. Dickerhoff 1845-07-22 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-026-04;DAT_KB020-020-04;40;Brautpaar Henrich Wilhelm Breukmann ⚭ Maria Bernardina Schlüter vel Telger 1831-02-08 (Mutter hier Felger, Braut Schlüter vel Telger)
+;Taufe->Heirat;DAT_KB024-026-08;DAT_KB020-091-03;40;Brautpaar Friederich Neudorf ⚭ Angela Elisab. Otte gen: Pohler 1847-10-12 (Mutter hier Pöhler, Braut Otte gen: Pohler)
+;Taufe->Heirat;DAT_KB024-031-07;DAT_KB020-125-06;40;Brautpaar Henrich Quinkenstein ⚭ Antonetta Jeibmann 1856-10-11 (Mutter hier Feitmann, Braut Jeibmann)
+;Taufe->Heirat;DAT_KB024-038-01;DAT_KB020-097-01;40;Brautpaar Joh. Wilh: Henrich Sonnenschein ⚭ Angela Elisab Moer 1849-02-13 (Mutter hier Meer, Braut Moer)
+;Taufe->Heirat;DAT_KB024-038-03;DAT_KB020-132-02;75;Brautpaar Johann Berkenhoff ⚭ Maria Antonia Schöneberg 1858-01-28 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB024-039-07;DAT_KB020-058-01;40;Brautpaar Johann Wilhelm Serger ⚭ Maria Francisca Schroeder 1840-09-29 (Mutter hier Schneider, Braut Schroeder)
+;Taufe->Heirat;DAT_KB024-041-06;DAT_KB020-119-01;40;Brautpaar Henrich Schwartzhoff gt Fimpler ⚭ Elisabeth Schwartzhoff gt Fimpler gb. Benterbusch 1854-08-22 (Mutter hier Benterbusch, Braut Schwartzhoff gt Fimpler gb. Benterbusch)
+;Taufe->Heirat;DAT_KB024-042-01;DAT_KB020-137-02;75;Brautpaar Heinrich Ifland ⚭ Sophia Weber 1859-06-29 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB024-043-02;DAT_KB020-136-05;70;Brautpaar Adolph Henrich Pathe ⚭ Elisabeth Löckmann 1859-03-08 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB024-044-09;DAT_KB020-060-03;40;Brautpaar Henrich Fischer ⚭ Anna Maria Elisabeth Vortmann gen: Dörlöchter 1841-02-09 (Mutter hier Doelöchter?, Braut Vortmann gen: Dörlöchter)
+;Taufe->Heirat;DAT_KB024-045-06;DAT_KB020-107-02;40;Brautpaar Henrich von der Wiede ⚭ Angela Elis. Reißing g. Brune 1851-05-20 (Mutter hier Brune, Braut Reißing g. Brune)
+;Taufe->Heirat;DAT_KB024-046-04;DAT_KB020-097-01;40;Brautpaar Joh. Wilh: Henrich Sonnenschein ⚭ Angela Elisab Moer 1849-02-13 (Mutter hier Meer, Braut Moer)
+;Taufe->Heirat;DAT_KB024-046-05;DAT_KB020-042-03;60;Brautpaar Theodor Henrich Lammert ⚭ Anna Maria Honacker 1837-05-23 (Vornamen weichen ab, hier Theod. Henr. / A. Marie)
+;Taufe->Heirat;DAT_KB024-049-03;DAT_KB020-096-02;40;Brautpaar Peter Eickhoff ⚭ Maria Antonette Peveling gen: Schlüter 1848-11-07 (Mutter hier Söveling?, Braut Peveling gen: Schlüter)
+;Taufe->Heirat;DAT_KB024-049-09;DAT_KB020-132-08;40;Brautpaar Theodor Grolken gt Seher ⚭ Angela Elisabeth Kortz 1858-04-27 (Mutter hier Kordt, Braut Kortz)
+;Taufe->Heirat;DAT_KB024-052-12;DAT_KB020-124-06;40;Brautpaar Wilhelm Mellmann ⚭ Elisabeth Bork 1856-04-15 (Mutter hier Boek?, Braut Bork)
+;Taufe->Heirat;DAT_KB024-053-03;DAT_KB020-109-07;40;Brautpaar Johann Herman Hülsdau ⚭ Maria Anna Siepe 1851-11-04 (Mutter hier Siebe, Braut Siepe)
+;Taufe->Heirat;DAT_KB024-057-04;DAT_KB020-113-01;40;Brautpaar Caspar Pennekamp ⚭ Elisabeth Frohne geborne Auferkamp 1852-07-20 (Mutter hier Stuverkamp?, Braut Frohne geborne Auferkamp)
+;Taufe->Heirat;DAT_KB024-057-09;DAT_KB020-088-03;40;Brautpaar Franz Schröder ⚭ Angela Otte gen: Pöhler 1847-01-19 (Mutter hier Otte gen. Pöller, Braut Otte gen: Pöhler)
+;Taufe->Heirat;DAT_KB024-061-07;DAT_KB025-003-06;70;Brautpaar Heinr. Wilhelm Winkelmann ⚭ Elisab. Stallherm 1860-06-19 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB024-068-04;DAT_KB020-120-03;60;Brautpaar Wilhelm Lettmann ⚭ Anna Gertrud Wessling 1854-11-21 (Vornamen weichen ab, hier Wilhelm / Maria Anna)
+;Taufe->Heirat;DAT_KB024-071-05;DAT_KB025-007-08;75;Brautpaar Johann Philipp Sarmann ⚭ Elisabeth Hövener 1861-04-20 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB024-072-07;DAT_KB020-114-05;40;Brautpaar Henrich Goos ⚭ Elisab. Kurich 1852-11-23 (Mutter hier Kuratsch?, Braut Kurich)
+;Taufe->Heirat;DAT_KB024-073-01;DAT_KB025-004-08;40;Brautpaar Franz Spiekerhoff ⚭ Maria Anna Kock 1860-10-23 (Mutter hier Koch, Braut Kock)
+;Taufe->Heirat;DAT_KB024-073-09;DAT_KB020-100-02;40;Brautpaar Heinrich Fork ⚭ Maria Bernardina Wiemann gen: Reddemann 1849-11-13 (Mutter hier Reddemann, Braut Wiemann gen: Reddemann)
+;Taufe->Heirat;DAT_KB024-080-05;DAT_KB020-096-02;40;Brautpaar Peter Eickhoff ⚭ Maria Antonette Peveling gen: Schlüter 1848-11-07 (Mutter hier Peveling gen. Schlüter, Braut Peveling gen: Schlüter)
+;Taufe->Heirat;DAT_KB024-085-02;DAT_KB020-091-03;40;Brautpaar Friederich Neudorf ⚭ Angela Elisab. Otte gen: Pohler 1847-10-12 (Mutter hier Otte gt. Pöhler, Braut Otte gen: Pohler)
+;Taufe->Heirat;DAT_KB024-087-05;DAT_KB020-100-03;40;Brautpaar Henrich Baukmann ⚭ Anna Elisabeth Schulte 1849-11-20 (Mutter hier Schulte Ahsen, Braut Schulte)
+;Taufe->Heirat;DAT_KB024-088-01;DAT_KB020-033-04;75;Brautpaar Johann Henrich Diekhöfer genannt Luthe ⚭ Elisabeth Kessen 1835-06-16 (Mutter wäre 50 Jahre alt)
+;Taufe->Heirat;DAT_KB024-094-01;DAT_KB025-006-03;40;Brautpaar Theod. Wilhelm Fehrmann ⚭ Bernadina Gremm gnt Leue 1860-11-27 (Mutter hier Lewe, Braut Gremm gnt Leue)
+;Taufe->Heirat;DAT_KB024-096-03;DAT_KB025-012-08;75;Brautpaar Henrich Geesmann ⚭ Maria Bernadina Kersen gnt. Brune 1863-10-20 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB024-096-06;DAT_KB025-004-08;40;Brautpaar Franz Spiekerhoff ⚭ Maria Anna Kock 1860-10-23 (Mutter hier Koch, Braut Kock)
+;Taufe->Heirat;DAT_KB024-097-11;DAT_KB020-125-06;40;Brautpaar Henrich Quinkenstein ⚭ Antonetta Jeibmann 1856-10-11 (Mutter hier Feitmann?, Braut Jeibmann)
+;Taufe->Heirat;DAT_KB024-098-03;DAT_KB020-096-02;40;Brautpaar Peter Eickhoff ⚭ Maria Antonette Peveling gen: Schlüter 1848-11-07 (Mutter hier Schlüter, Braut Peveling gen: Schlüter)
+;Taufe->Heirat;DAT_KB024-100-02;DAT_KB020-107-02;40;Brautpaar Henrich von der Wiede ⚭ Angela Elis. Reißing g. Brune 1851-05-20 (Mutter hier Brune, Braut Reißing g. Brune)
+;Taufe->Heirat;DAT_KB024-101-03;DAT_KB020-137-03;40;Brautpaar Johann Wilhelm Remmelmann ⚭ Bernadina Wilms 1859-07-12 (Mutter hier Wilmsen, Braut Wilms)
+;Taufe->Heirat;DAT_KB024-103-02;DAT_KB020-088-03;40;Brautpaar Franz Schröder ⚭ Angela Otte gen: Pöhler 1847-01-19 (Mutter hier Otte gt. Pöhler, Braut Otte gen: Pöhler)
+;Taufe->Heirat;DAT_KB024-104-05;DAT_KB025-015-09;75;Brautpaar Bernard Dördelmann ⚭ Maria Anna Lipperheide 1864-11-26 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB024-105-06;DAT_KB020-120-03;60;Brautpaar Wilhelm Lettmann ⚭ Anna Gertrud Wessling 1854-11-21 (Vornamen weichen ab, hier Wilhelm / Maria Anna)
+;Taufe->Heirat;DAT_KB024-111-09;DAT_KB020-037-01;75;Brautpaar Wilhelm Schomann ⚭ Elisabeth Höneken 1836-05-01 (Mutter wäre 54 Jahre alt)
+;Taufe->Heirat;DAT_KB024-117-07;DAT_KB025-015-08;40;Brautpaar Wilhelm Heidkamp ⚭ Elisabeth Drucks 1864-11-22 (Mutter hier Dreks, Braut Drucks)
+;Taufe->Heirat;DAT_KB024-121-06;DAT_KB020-096-02;40;Brautpaar Peter Eickhoff ⚭ Maria Antonette Peveling gen: Schlüter 1848-11-07 (Mutter hier Schlüter, Braut Peveling gen: Schlüter)
+;Taufe->Heirat;DAT_KB024-121-07;DAT_KB025-016-11;40;Brautpaar Wilhelm Hagemann ⚭ Maria Cathar Frentrop 1865-05-16 (Mutter hier Frintrup, Braut Frentrop)
+;Taufe->Heirat;DAT_KB024-121-09;DAT_KB025-016-10;40;Brautpaar Carl Tüllmann ⚭ Josephina Jeitmann 1865-05-06 (Mutter hier Teibmann?, Braut Jeitmann)
+;Taufe->Heirat;DAT_KB024-122-07;DAT_KB020-139-02;40;Brautpaar Philipp Westhoff ⚭ Elisabeth Reher 1859-11-15 (Mutter hier Reper?, Braut Reher)
+;Taufe->Heirat;DAT_KB024-128-05;DAT_KB020-136-06;40;Brautpaar Johann Wilhelm Jörgens ⚭ Elisabeth Lensmann genannt Lutbrock 1859-05-07 (Mutter hier Ludbrauck?, Braut Lensmann genannt Lutbrock)
+;Taufe->Heirat;DAT_KB024-130-04;DAT_KB020-119-07;40;Brautpaar Philipp Heimann ⚭ Maria Gertrud Sobbe 1854-10-17 (Mutter hier Lobbe, Braut Sobbe)
+;Taufe->Heirat;DAT_KB024-134-09;DAT_KB025-016-10;40;Brautpaar Carl Tüllmann ⚭ Josephina Jeitmann 1865-05-06 (Mutter hier Teibmann?, Braut Jeitmann)
+;Taufe->Heirat;DAT_KB024-136-11;DAT_KB025-004-08;40;Brautpaar Franz Spiekerhoff ⚭ Maria Anna Kock 1860-10-23 (Mutter hier Koch, Braut Kock)
+;Taufe->Heirat;DAT_KB024-140-04;DAT_KB025-022-11;40;Brautpaar Johann Otte ⚭ Gertrud Elisabeth Otte gt Cruse 1866-10-16 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB024-142-04;DAT_KB025-021-07;40;Brautpaar Hermann Albert ⚭ Maria Catharina Pieper 1866-06-09 (Mutter hier Reper?, Braut Pieper)
+;Taufe->Heirat;DAT_KB024-143-11;DAT_KB020-137-03;40;Brautpaar Johann Wilhelm Remmelmann ⚭ Bernadina Wilms 1859-07-12 (Mutter hier Wilmsen?, Braut Wilms)
+;Taufe->Heirat;DAT_KB024-151-02;DAT_KB020-139-03;40;Brautpaar Wilhelm Schämann genannt Feuweier ⚭ Elisabeth Denninghaus gnn. Honneke 1859-11-26 (Mutter hier Honecke, Braut Denninghaus gnn. Honneke)
+;Taufe->Heirat;DAT_KB024-152-01;DAT_KB025-006-03;40;Brautpaar Theod. Wilhelm Fehrmann ⚭ Bernadina Gremm gnt Leue 1860-11-27 (Mutter hier Leve, Braut Gremm gnt Leue)
+;Taufe->Heirat;DAT_KB024-152-12;DAT_KB025-004-05;60;Brautpaar Joseph Peuler ⚭ Mar. Cath. Kleineblei 1860-10-11 (Vornamen weichen ab, hier Joseph / Anna Maria)
+;Taufe->Heirat;DAT_KB024-154-02;DAT_KB020-096-02;40;Brautpaar Peter Eickhoff ⚭ Maria Antonette Peveling gen: Schlüter 1848-11-07 (Mutter hier Schlüter, Braut Peveling gen: Schlüter)
+;Taufe->Heirat;DAT_KB024-156-01;DAT_KB025-012-02;40;Brautpaar Wilhelm Witte ⚭ Maria Wilhelmina Francis. Pathe 1863-07-21 (Mutter hier Pothe?, Braut Pathe)
+;Taufe->Heirat;DAT_KB024-161-07;DAT_KB025-022-11;40;Brautpaar Johann Otte ⚭ Gertrud Elisabeth Otte gt Cruse 1866-10-16 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB024-169-09;DAT_KB020-139-03;40;Brautpaar Wilhelm Schämann genannt Feuweier ⚭ Elisabeth Denninghaus gnn. Honneke 1859-11-26 (Mutter hier Honecke, Braut Denninghaus gnn. Honneke)
+;Taufe->Heirat;DAT_KB024-173-08;DAT_KB025-016-11;40;Brautpaar Wilhelm Hagemann ⚭ Maria Cathar Frentrop 1865-05-16 (Mutter hier Frintrup, Braut Frentrop)
+;Taufe->Heirat;DAT_KB024-181-01;DAT_KB020-100-03;40;Brautpaar Henrich Baukmann ⚭ Anna Elisabeth Schulte 1849-11-20 (Mutter hier Schulte Ahsen, Braut Schulte)
+;Taufe->Heirat;DAT_KB024-181-03;DAT_KB025-031-10;40;Brautpaar Theodor Sinder ⚭ Louise Knüfner 1868-08-04 (Mutter hier Krüßner?, Braut Knüfner)
+;Taufe->Heirat;DAT_KB024-181-08;DAT_KB025-004-08;40;Brautpaar Franz Spiekerhoff ⚭ Maria Anna Kock 1860-10-23 (Mutter hier Koch, Braut Kock)
+;Taufe->Heirat;DAT_KB024-181-10;DAT_KB025-022-11;40;Brautpaar Johann Otte ⚭ Gertrud Elisabeth Otte gt Cruse 1866-10-16 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB024-189-08;DAT_KB020-139-03;40;Brautpaar Wilhelm Schämann genannt Feuweier ⚭ Elisabeth Denninghaus gnn. Honneke 1859-11-26 (Mutter hier Honecke, Braut Denninghaus gnn. Honneke)
+;Taufe->Heirat;DAT_KB024-191-11;DAT_KB025-051-08;90;Brautpaar Friederich Lucas ⚭ Anna Kortmann 1873-02-25 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-191-11;DAT_KB025-030-10;80;Brautpaar Friederich Wilhelm Lucas ⚭ Anna Maria Kottmann 1868-05-23 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-198-03;DAT_KB025-015-08;40;Brautpaar Wilhelm Heidkamp ⚭ Elisabeth Drucks 1864-11-22 (Mutter hier Dreck?, Braut Drucks)
+;Taufe->Heirat;DAT_KB024-207-01;DAT_KB025-056-01;40;Brautpaar Franz Funcke ⚭ Maria Schulte Strathaus 1873-11-25 (Mutter hier Strathaus, Braut Schulte Strathaus)
+;Taufe->Heirat;DAT_KB024-207-04;DAT_KB025-022-11;40;Brautpaar Johann Otte ⚭ Gertrud Elisabeth Otte gt Cruse 1866-10-16 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB024-208-01;DAT_KB020-139-03;40;Brautpaar Wilhelm Schämann genannt Feuweier ⚭ Elisabeth Denninghaus gnn. Honneke 1859-11-26 (Mutter hier Honecke, Braut Denninghaus gnn. Honneke)
+;Taufe->Heirat;DAT_KB024-209-11;DAT_KB025-059-02;90;Brautpaar Heinrich Bork ⚭ Elisabeth Schwarzhoff gt Fimpler 1874-06-30 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-209-11;DAT_KB020-119-01;25;Brautpaar Henrich Schwartzhoff gt Fimpler ⚭ Elisabeth Schwartzhoff gt Fimpler gb. Benterbusch 1854-08-22 (Mutter hier Fimpler, Braut Schwartzhoff gt Fimpler gb. Benterbusch, Mutter wäre 57 Jahre alt, 2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-211-05;DAT_KB025-051-08;90;Brautpaar Friederich Lucas ⚭ Anna Kortmann 1873-02-25 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-211-05;DAT_KB025-030-10;80;Brautpaar Friederich Wilhelm Lucas ⚭ Anna Maria Kottmann 1868-05-23 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-211-07;DAT_KB025-069-03;70;Brautpaar Heinrich Schemann ⚭ Maria Prein 1876-02-15 (vor der Heirat geboren)
+;Taufe->Heirat;DAT_KB024-219-08;DAT_KB025-057-10;40;Brautpaar Carl Schnetger ⚭ Anna Friedag 1874-04-21 (Mutter hier Freitag, Braut Friedag)
+;Taufe->Heirat;DAT_KB024-221-01;DAT_KB025-048-06;40;Brautpaar Anton Kuhlmann ⚭ Francisca Klems 1872-09-24 (Mutter hier Vilems?, Braut Klems)
+;Taufe->Heirat;DAT_KB024-221-10;DAT_KB025-063-05;40;Brautpaar Franz Hülsdau ⚭ Mathilde Ecke 1875-04-11 (Mutter hier Eike, Braut Ecke)
+;Taufe->Heirat;DAT_KB024-222-09;DAT_KB025-059-02;90;Brautpaar Heinrich Bork ⚭ Elisabeth Schwarzhoff gt Fimpler 1874-06-30 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-222-09;DAT_KB020-119-01;75;Brautpaar Henrich Schwartzhoff gt Fimpler ⚭ Elisabeth Schwartzhoff gt Fimpler gb. Benterbusch 1854-08-22 (Mutter wäre 58 Jahre alt, 2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-226-03;DAT_KB025-015-08;40;Brautpaar Wilhelm Heidkamp ⚭ Elisabeth Drucks 1864-11-22 (Mutter hier Drecks?, Braut Drucks)
+;Taufe->Heirat;DAT_KB024-226-07;DAT_KB025-027-03;40;Brautpaar Wilhelm August Lucas ⚭ Catharina? Wilhelmine Kottmann 1867-10-24 (Mutter hier Hortmann?, Braut Kottmann)
+;Taufe->Heirat;DAT_KB024-227-11;DAT_KB025-059-06;40;Brautpaar Joseph Brauckmann ⚭ Elisabeth Breuckmann 1874-07-14 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB024-229-08;DAT_KB020-139-02;40;Brautpaar Philipp Westhoff ⚭ Elisabeth Reher 1859-11-15 (Mutter hier Reker?, Braut Reher)
+;Taufe->Heirat;DAT_KB024-232-05;DAT_KB025-063-05;40;Brautpaar Franz Hülsdau ⚭ Mathilde Ecke 1875-04-11 (Mutter hier Eike, Braut Ecke)
+;Taufe->Heirat;DAT_KB024-233-07;DAT_KB025-022-11;40;Brautpaar Johann Otte ⚭ Gertrud Elisabeth Otte gt Cruse 1866-10-16 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB024-235-05;DAT_KB025-034-08;60;Brautpaar Adolph Prein ⚭ Anna Maria Kramer 1869-06-12 (Vornamen weichen ab, hier Adolph / Maria Catharina)
+;Taufe->Heirat;DAT_KB024-238-07;DAT_KB025-057-10;40;Brautpaar Carl Schnetger ⚭ Anna Friedag 1874-04-21 (Mutter hier Freitag, Braut Friedag)
+;Taufe->Heirat;DAT_KB024-239-03;DAT_KB025-059-02;90;Brautpaar Heinrich Bork ⚭ Elisabeth Schwarzhoff gt Fimpler 1874-06-30 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-239-03;DAT_KB020-119-01;75;Brautpaar Henrich Schwartzhoff gt Fimpler ⚭ Elisabeth Schwartzhoff gt Fimpler gb. Benterbusch 1854-08-22 (Mutter wäre 59 Jahre alt, 2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB024-239-11;DAT_KB025-071-03;40;Brautpaar Wilhelm Kemmann ⚭ Maria Elisabeth Sandmann gt Balster 1876-06-27 (Mutter hier Sondermann?, Braut Sandmann gt Balster)
+;Taufe->Heirat;DAT_KB028-005-04;DAT_KB025-070-08;40;Brautpaar Wilhelm Lettmann gnt. Monse ⚭ Louise Schulte 1876-05-30 (Mutter hier Schulte Meckinghoven, Braut Schulte)
+;Taufe->Heirat;DAT_KB028-005-09;DAT_KB020-139-02;40;Brautpaar Philipp Westhoff ⚭ Elisabeth Reher 1859-11-15 (Mutter hier Reker?, Braut Reher)
+;Taufe->Heirat;DAT_KB028-007-08;DAT_KB025-063-02;40;Brautpaar Wilhelm Metzinghaus ⚭ Francisca Stender 1875-01-19 (Mutter hier Hender?, Braut Stender)
+;Taufe->Heirat;DAT_KB028-016-07;DAT_KB025-057-06;40;Brautpaar Joseph Brauckhoff ⚭ Anna Maria Ebbinghaus 1874-02-10 (Mutter hier Espinkhaus?, Braut Ebbinghaus)
+;Taufe->Heirat;DAT_KB028-016-10;DAT_KB025-033-01;40;Brautpaar Franz Niermann ⚭ Anna Nethövel 1869-01-16 (Mutter hier Nolthöfel?, Braut Nethövel)
+;Taufe->Heirat;DAT_KB028-021-01;DAT_KB025-059-02;90;Brautpaar Heinrich Bork ⚭ Elisabeth Schwarzhoff gt Fimpler 1874-06-30 (2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB028-021-01;DAT_KB020-119-01;75;Brautpaar Henrich Schwartzhoff gt Fimpler ⚭ Elisabeth Schwartzhoff gt Fimpler gb. Benterbusch 1854-08-22 (Mutter wäre 61 Jahre alt, 2 mögliche Heiraten)
+;Taufe->Heirat;DAT_KB028-022-11;DAT_KB025-057-01;40;Brautpaar Franz Dirks ⚭ Maria Pennekamp 1874-01-20 (Mutter hier Sonnekamp?, Braut Pennekamp)
+;Taufe->Heirat;DAT_KB028-043-06;DAT_KB025-086-08;40;Brautpaar Peter Eickhoff ⚭ Lisette Hamphoff 1880-10-19 (Mutter hier Hampshoff?, Braut Hamphoff)
+;Taufe->Heirat;DAT_KB028-056-08;DAT_KB025-061-06;40;Brautpaar Wilhelm Schürmann ⚭ Josephine Henscher 1874-10-29 (Mutter hier Horscher?, Braut Henscher)
+;Taufe->Heirat;DAT_KB028-062-03;DAT_KB025-063-02;40;Brautpaar Wilhelm Metzinghaus ⚭ Francisca Stender 1875-01-19 (Mutter hier Hender?, Braut Stender)
+;Taufe->Heirat;DAT_KB028-075-04;DAT_KB025-067-07;40;Brautpaar Joseph Fischer ⚭ Elisabeth Goos 1875-11-04 (Mutter hier Groos?, Braut Goos)
+;Taufe->Heirat;DAT_KB028-078-08;DAT_KB025-034-08;60;Brautpaar Adolph Prein ⚭ Anna Maria Kramer 1869-06-12 (Vornamen weichen ab, hier Adolph / Maria Catharina)
+;Taufe->Heirat;DAT_KB028-078-09;DAT_KB025-084-09;40;Brautpaar Heinrich Jömann ⚭ Francisca Brox 1880-05-25 (Mutter hier Broß?, Braut Brox)
+;Taufe->Heirat;DAT_KB028-085-02;DAT_KB025-009-06;40;Brautpaar Ignatz Vogtland ⚭ Anna Mar. Cath Elis. Lemloe 1862-05-22 (Mutter hier Lemke?, Braut Lemloe)
+;Taufe->Heirat;DAT_KB028-086-02;DAT_KB025-011-11;40;Brautpaar Joseph Goes ⚭ Louise Brox 1863-06-23 (Mutter hier Broß?, Braut Brox)
+;Taufe->Heirat;DAT_KB028-090-06;DAT_KB025-053-09;40;Brautpaar Theodor Schumacher ⚭ Antonette Huxel 1873-06-10 (Mutter hier Hunsel?, Braut Huxel)
+;Taufe->Heirat;DAT_KB028-095-10;DAT_KB025-073-05;40;Brautpaar Wilhelm Dahm ⚭ Therese Voßkühler 1877-04-10 (Mutter hier Vorkühler?, Braut Voßkühler)
+;Taufe->Heirat;DAT_KB028-098-04;DAT_KB025-044-01;40;Brautpaar Peter Rosenbaum ⚭ Elisabeth Heitkamp 1871-10-21 (Mutter hier Hetkamp?, Braut Heitkamp)
+;Taufe->Heirat;DAT_KB028-098-07;DAT_KB025-043-07;40;Brautpaar Theodor Mußhoff ⚭ Anna Schnetger 1871-08-29 (Mutter hier Schröttger?, Braut Schnetger)
+;Taufe->Heirat;DAT_KB028-099-08;DAT_KB025-023-08;40;Brautpaar Johann Heinrich Gremm gt. Leve ⚭ Josephine Tilmann gt. Schaphoff 1866-11-27 (Mutter hier Scharpkoff?, Braut Tilmann gt. Schaphoff)
+;Taufe->Heirat;DAT_KB028-114-10;DAT_KB025-070-08;40;Brautpaar Wilhelm Lettmann gnt. Monse ⚭ Louise Schulte 1876-05-30 (Mutter hier Schulte Meckinghoven, Braut Schulte)
+;Taufe->Heirat;DAT_KB028-131-04;DAT_KB025-059-06;40;Brautpaar Joseph Brauckmann ⚭ Elisabeth Breuckmann 1874-07-14 (Mutter in der Taufe ohne Geburtsnamen)
+;Taufe->Heirat;DAT_KB028-143-08;DAT_KB025-072-09;40;Brautpaar Wilhelm Gößling ⚭ Antonette Eickelkamp 1876-11-26 (Mutter hier Eickelmann, Braut Eickelkamp)
+;Taufe->Heirat;DAT_KB028-151-10;DAT_KB025-070-08;40;Brautpaar Wilhelm Lettmann gnt. Monse ⚭ Louise Schulte 1876-05-30 (Mutter hier Schulte Meckinghoven, Braut Schulte)
+;Taufe->Heirat;DAT_KB028-157-01;DAT_KB025-089-03;40;Brautpaar Anton Heitfeld ⚭ Francisca Wienken 1881-02-22 (Mutter hier Wenker, Braut Wienken)
+;Taufe->Heirat;DAT_KB028-238-01;DAT_KB025-089-03;40;Brautpaar Anton Heitfeld ⚭ Francisca Wienken 1881-02-22 (Mutter hier Wenker, Braut Wienken)

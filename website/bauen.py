@@ -337,6 +337,15 @@ def familienrollen_oer():
     return {(t[1], rolle[t[2]]): pid for t, pid in teile if len(t) == 3 and t[2] in rolle}
 
 
+def familienrollen_datteln():
+    """Eltern, Brautleute und Verstorbene aus Datteln, die im Familiennetz stehen."""
+    if not (DAT / "pid_register.csv").exists():
+        return {}
+    rolle = {"V": "Vater", "M": "Mutter", "B": "Bräutigam", "F": "Braut", "T": "Tod"}
+    teile = ((z["Erwaehnung"].split(":"), z["PID"]) for z in lies(DAT / "pid_register.csv"))
+    return {(t[1], rolle[t[2]]): pid for t, pid in teile if len(t) == 3 and t[2] in rolle}
+
+
 ROLLEN = {
     "Taufen": [("Vater", "Vater_Vorname", "Vater_Nachname"), ("Mutter", "Mutter_Vorname", "Mutter_Nachname")],
     "Heiraten": [("Bräutigam", "Br_VN", "Br_NN"), ("Braut", "Braut_VN", "Braut_NN")],
@@ -349,7 +358,7 @@ def ds_familien(erg, ziel, namen):
     fam, jz, wolke = [], [], []
     zuordnung = rollen_ids(personen)
     ofb_namen = {p["PID"]: (p["Vorname"] + " " + p["Familienname"]).strip() for p in personen}
-    netzrollen = {"Ahsen": familienrollen_ahsen(), "Oer": familienrollen_oer()}
+    netzrollen = {"Datteln": familienrollen_datteln(), "Ahsen": familienrollen_ahsen(), "Oer": familienrollen_oer()}
     netznamen = {}
     ordner = ziel / "nennungen"
     ordner.mkdir()
@@ -890,7 +899,7 @@ def ds_berufe(ziel):
 
 def ds_entscheidungen(ziel):
     zeilen = []
-    for ort, ordner in (("Horneburg", HOR), ("Ahsen", AHS), ("Oer", OER)):
+    for ort, ordner in (("Horneburg", HOR), ("Datteln", DAT), ("Ahsen", AHS), ("Oer", OER)):
         n = defaultdict(Counter)
         for datei in ("verknuepfung_vorschlaege.csv", "verknuepfungen_manuell.csv"):
             pfad = ordner / datei
@@ -1232,6 +1241,69 @@ def familiennetz_oer(ziel, namen):
             personen[pid]["texte"].append(text[z["Typ"]].format(q=q.split(":")[0], z=ziel_id.split(":")[0]) + ": "
                                           + re.sub(r"\[\[([^\]]+)\]\]", r"\1", grund))
     return ortsnetz_ausgeben(ziel, namen, "Oer", personen, familien, taufen=taufen, heiraten=heiraten, links=links,
+                             taufe_von=taufe_von, lebensdaten=lebensdaten, feste_id={p: p for p in personen}, register=register, tod_von=tod_von)
+
+
+def familiennetz_datteln(ziel, namen):
+    """Familiennetz für Datteln aus datteln/ofb_personen.csv und datteln/ofb_familien.csv (datteln/ofb_link.py)."""
+    pfad = DAT / "ofb_personen.csv"
+    if not pfad.exists():
+        return []
+    taufen = {t["ID"]: t for t in lies(DAT / "taufen_datteln.csv")}
+    heiraten = {h["ID"]: h for h in lies(DAT / "heiraten_datteln.csv")} if (DAT / "heiraten_datteln.csv").exists() else {}
+    tote = {s["ID"]: s for s in lies(DAT / "sterbefaelle_datteln.csv")} if (DAT / "sterbefaelle_datteln.csv").exists() else {}
+    links = {i: z["Link"] for q in (taufen, heiraten, tote) for i, z in q.items()}
+    if (DAT / "taufen_datteln_alle.csv").exists():
+        for z in lies(DAT / "taufen_datteln_alle.csv"):
+            links.setdefault(z["ID"], z["Link"])
+    for datei, quelle in (("taufen", taufen), ("heiraten", heiraten), ("sterbefaelle", tote)):
+        dub = DAT / f"{datei}_datteln_dubletten.csv"
+        if dub.exists():
+            for z in lies(dub):
+                haupt = quelle[z["Haupteintrag"]]
+                bisher = [x.strip() for x in (haupt.get("Weitere_Quellen") or "").split(",") if x.strip()]
+                if z["ID"] not in bisher:
+                    bisher.append(z["ID"])
+                    haupt["Weitere_Quellen"] = ",".join(bisher)
+    register = {z["Erwaehnung"]: z["PID"] for z in lies(DAT / "pid_register.csv")}
+    personen, taufe_von, lebensdaten, tod_von = {}, {}, {}, {}
+    for z in lies(pfad):
+        pid = z["PID"]
+        personen[pid] = dict(PID=pid, Taufe=z["Taufe"], Tod=z["Tod"], Heiraten="", Vorname=z["Vorname"], Familienname=z["Familienname"],
+                             Geschlecht=z["Geschlecht"], namen=[n for n in z["Weitere_Namen"].split(" | ") if n],
+                             eltern=None, ehen=[], texte=[])
+        if z["Taufe_ID"]:
+            taufe_von[pid] = z["Taufe_ID"]
+            tag = z["Taufe"] if datum(z["Taufe"]) else ""
+            lebensdaten[pid] = [z["Geburt"], tag, ""]
+        if z["Tod_ID"] and z["Tod_ID"] in tote:
+            tod_von[pid] = tote[z["Tod_ID"]]
+            lebensdaten[pid] = lebensdaten.get(pid, ["", "", ""])[:2] + [tod_von[pid]["Datum_Tod"] if datum(tod_von[pid]["Datum_Tod"]) else ""]
+    familien = []
+    for z in lies(DAT / "ofb_familien.csv"):
+        kinder = [k for k in z["Kinder_PIDs"].split(",") if k]
+        familie = dict(FID=z["FID"], Heirat_ID=z["Heirat_ID"], Heirat=z["Heirat"], Mann=z["Mann_PID"], Frau=z["Frau_PID"], kinder=kinder)
+        familien.append(familie)
+        for pid in (z["Mann_PID"], z["Frau_PID"]):
+            p = personen[pid]
+            p["ehen"].append(familie)
+            p["Heiraten"] = ", ".join(filter(None, (p["Heiraten"], z["Heirat"])))
+        for k in kinder:
+            personen[k]["eltern"] = familie
+    text = {"Heirat->Taufe": "Heirat ({q}) und Taufe ({z}) einander zugeordnet", "Taufe->Heirat": "Taufe ({q}) dem Elternpaar der Heirat ({z}) zugeordnet",
+            "Eltern->Heirat": "Die im Heiratseintrag ({q}) genannten Eltern sind das Brautpaar der Heirat ({z})",
+            "Geschwister": "Geschwister nach den Einträgen {q} und {z}", "Heirat->Heirat": "Mehrere Ehen derselben Person ({z} und {q})",
+            "Tod->Person": "Sterbefall ({q}) dieser Person zugeordnet"}
+    zuordnungen = [(z, z["Grund"]) for z in lies(DAT / "verknuepfungen_auto.csv")]
+    if (DAT / "verknuepfungen_manuell.csv").exists():
+        zuordnungen += [(z, z["Begruendung"] or "von Hand bestätigt") for z in lies(DAT / "verknuepfungen_manuell.csv") if z["Entscheidung"] == "J"]
+    for z, grund in zuordnungen:
+        q, ziel_id = z["Quelle"], z["Ziel"]
+        pid = register.get(f"H:{q}" if re.search(r":[BF]$", q) else f"S:{q}:T" if z["Typ"] == "Tod->Person" else f"T:{q}:K")
+        if pid in personen:
+            personen[pid]["texte"].append(text[z["Typ"]].format(q=q.split(":")[0], z=ziel_id.split(":")[0]) + ": "
+                                          + re.sub(r"\[\[([^\]]+)\]\]", r"\1", grund))
+    return ortsnetz_ausgeben(ziel, namen, "Datteln", personen, familien, taufen=taufen, heiraten=heiraten, links=links,
                              taufe_von=taufe_von, lebensdaten=lebensdaten, feste_id={p: p for p in personen}, register=register, tod_von=tod_von)
 
 
@@ -1719,6 +1791,7 @@ def main():
     katalog = {}
     if not a.ohne_netz:
         katalog["Horneburg"] = familiennetz(daten, namen, netznamen, wikitree)
+        katalog["Datteln"] = familiennetz_datteln(daten, namen)
         katalog["Ahsen"] = familiennetz_ahsen(daten, namen)
         katalog["Oer"] = familiennetz_oer(daten, namen)
     (daten / "ortsstammbaeume.json").write_text(
