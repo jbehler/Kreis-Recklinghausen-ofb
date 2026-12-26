@@ -5,6 +5,7 @@
 - Horneburg: Kirchenbücher und Standesamt erfasst und verknüpft; ca. 8.220 Personen, 2.105 Familien, Prüfung 0 Unstimmigkeiten.
 
 - Datteln Taufen: KB028 (1878–1897) fertig, 2.411 Taufen, Nummern lückenlos. KB024 (1854–1877) fertig (Bilder 1–241), 2.583 Taufen, Nummern je Jahrgang lückenlos, Jahresabschlüsse in `*_sonstiges`. KB022 (1840–1853, 144 Bilder, 10 Einträge je Doppelseite): Bilder 1–10 fertig (1840 Nr. 1–79), weiter ab Bild 11. Danach KB019, KB016 …
+- Datteln Heiraten KB025 (1860–29.11.1893, 144 Bilder, fertig 26.12.2026): 833 nummerierte Trauungen, Nummern je Jahr lückenlos, dazu 410 Aufgebote. Aufgebote (Entlassung zur Trauung in eine andere Pfarrei) stehen auf Jörgs Entscheidung als eigene Heiratszeilen in `datteln/heiraten_datteln.csv`, Bemerkung „Aufgebot ohne Nr., nach … entlassen“, das Datum ist das der Entlassung. Regeln und Lesehilfen in `datteln/agenten/heiraten/ANLEITUNG_KB025.md`. Der Familienname Jeibmann/Seibmann/Teibmann ist in KB025 nach Schriftvergleich als „Jeibmann?“ gelesen, wenn der Anfangsbuchstabe nicht eindeutig ist.
 
 - Arbeitsweise ab KB022 (mit Jörg abgestimmt): Pakete zu 5 Bildern; je Doppelseite nur 4 Ausschnitte (y 0.12–0.58 und 0.54–1.0, jeweils links x 0–0.52 und rechts x 0.48–1.0, Zielbreite 900) mit `horneburg/tile.py`. Nummerierte Nottaufen/Totgeburten ohne Namen stehen in `*_sonstiges` mit „Nr. x/Jahr“ (für die Lückenprüfung mitzählen). Taufender 1840: Hackfurth Pfr., vertretungsweise Lephoff? (Horneburg).
 

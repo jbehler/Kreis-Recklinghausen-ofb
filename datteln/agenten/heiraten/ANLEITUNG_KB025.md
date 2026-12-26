@@ -16,7 +16,7 @@ Quelle: Matricula, 144 Bilder. Ablauf und Kurzformat stehen in `erfassung/README
 
 Die ID zählt alle Zeilen der Doppelseite von oben nach unten, also nicht die Registernummer.
 
-Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv` mit der Registernummer statt der Position benannt: `DAT_KB025-047-15` (Michels × Sinder, Nr. 15/1872) und `DAT_KB025-074-13` (Michels × Schroeder, Nr. 13/1877). Beim Erfassen die Position verwenden, die Horneburger Dateien nicht ändern, die neue ID in der Fertigmeldung nennen. `DAT_KB025-108-09` (Lukas × Großhonacker) entspricht der Position.
+Zwei Einträge in `horneburg/auswaertige_eintraege.csv` waren bis 26.12.2026 mit der Registernummer statt der Position benannt. Sie heißen jetzt `DAT_KB025-047-09` (Michels × Sinder, Nr. 15/1872) und `DAT_KB025-074-10` (Michels × Schroeder, Nr. 13/1877). `DAT_KB025-108-09` (Lukas × Großhonacker) entsprach schon der Position.
 
 ## Felder
 - Br_Eltern, Braut_Eltern: Vater (selten Mutter) mit Stand und Wohnort im Wortlaut, z. B. Name, Stand in Ort. Bei Wiederholungszeichen nur auflösen, wenn der Bezug eindeutig ist.
@@ -77,3 +77,27 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - „ja“ und „nein“ bei „schon verehelicht“ übereinander: „Br. Witwer?“ bzw. „Braut Witwe?“, Witwenstand unter Unsicher, Befund in der Bemerkung.
 - Lesehilfe: Das Schluss-n in Jansens „den“ trägt oft einen Punkt, „den 9.“ sieht dann wie „19.“ aus. „lebt“ sieht wie „coxt“ aus. Geistliche dieser Jahre neben Jansen: Kpl. Natrop, Vikar Hockenbeck.
 - Umlautstriche über dem o beachten: Der Name aus Natrop lautet auf Bild 64 und 74 „Jöemann“, nicht „Joemann“. Jede Stelle am Bild prüfen, nicht angleichen.
+
+## Ergänzungen nach Bild 85–96
+- „Aufgeboten und (die) Braut nach X entlassen“, fester Wortlaut: „Aufgebot ohne Nr., nur die Braut nach X entlassen; nicht in Datteln getraut, Datum ist das der Entlassung; …“, beim Bräutigam entsprechend.
+- Fehlt der Tag der Entlassung: Datum_ISO nur das Jahr, in der Bemerkung „Tag der Entlassung nicht angegeben“.
+- Lesehilfe: Das k in Bockum hat meist die Form wie in „Speckbrock“, Bochum ein einfaches h (Vergleich in 091-07). Jansens großes H am Zeilenanfang sieht wie N aus, mit „Heinrich“ in derselben Zeile vergleichen.
+- Weitere Geistliche: Vikar Laackhove (auch „Laackove“), Professor Dr. Schwane (1882).
+
+## Ergänzungen nach Bild 97–108
+- Ab Bild 100 steht der Pfarrer meist nur am Seitenkopf: „Pfarrer lt. Seitenkopf Jansen“, auch bei Aufgeboten.
+- „Eltern leben“, „Mutter lebt“ usw. in der Einwilligungsspalte im Wortlaut übernehmen.
+- Lesehilfe: Jansens 5 sieht wie eine 3 mit langem Haken nach rechts oben aus, die 3 hat keinen Haken. Beim lt beginnt der Querstrich erst am zweiten Buchstaben (Hölter), beim tt geht er durch beide (Kötter). R und B sind ähnlich.
+- Die Standardausschnitte sind verkleinert. Namen und Altersangaben bei Zweifel mit `--detail` in voller Auflösung lesen.
+
+## Ergänzungen nach Bild 109–120
+- Vater und Kind mit verschiedenen Namensformen (Vater „Siemann gt. Lobeck“, Sohn „Lobeck“): beides im Wortlaut lassen, Abweichung in der Bemerkung nennen.
+- Lesehilfe: Jansens großes P hat einen geschlossenen Bogen nach rechts (Prott, Pflips, Peveling), das T einen freien Deckstrich (Tigges, Tüllmann). Die 4 am Wortende ist klein und offen, fast wie h, mit dem Zahlwort vergleichen.
+
+## Ergänzungen nach Bild 121–132
+- ÿ mit zwei deutlichen Punkten quellengetreu als ÿ schreiben (Haÿnau, Meÿer), wie in den übrigen Dattelner Büchern.
+- Ausgewischte oder gestrichene Registernummer bei einem Aufgebot nur in der Bemerkung im Wortlaut nennen, nicht in der Form „Nr. x/Jahr“.
+- Fehlt der Tag der Entlassung, „Datum ist das der Entlassung“ weglassen und „Tag der Entlassung nicht angegeben“ schreiben.
+- Lesehilfe: Jansens D hat links oben eine geschlossene Schleife (Düllmann), das T einen freien Deckstrich (Tüllmann).
+- S/J/T am Wortanfang („Seibmann“, „Jeibmann“): am Bild mit sicheren Namen derselben Seite vergleichen, bei Zweifel `?`.
+- Steht der Monat nur als Überschrift in der Trauspalte (Bilder 134, 142, 144), in Datum_Quelle in Klammern ergänzen und in der Bemerkung nennen.
