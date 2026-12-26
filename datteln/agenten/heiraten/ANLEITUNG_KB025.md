@@ -77,3 +77,9 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - „ja“ und „nein“ bei „schon verehelicht“ übereinander: „Br. Witwer?“ bzw. „Braut Witwe?“, Witwenstand unter Unsicher, Befund in der Bemerkung.
 - Lesehilfe: Das Schluss-n in Jansens „den“ trägt oft einen Punkt, „den 9.“ sieht dann wie „19.“ aus. „lebt“ sieht wie „coxt“ aus. Geistliche dieser Jahre neben Jansen: Kpl. Natrop, Vikar Hockenbeck.
 - Umlautstriche über dem o beachten: Der Name aus Natrop lautet auf Bild 64 und 74 „Jöemann“, nicht „Joemann“. Jede Stelle am Bild prüfen, nicht angleichen.
+
+## Ergänzungen nach Bild 85–96
+- „Aufgeboten und (die) Braut nach X entlassen“, fester Wortlaut: „Aufgebot ohne Nr., nur die Braut nach X entlassen; nicht in Datteln getraut, Datum ist das der Entlassung; …“, beim Bräutigam entsprechend.
+- Fehlt der Tag der Entlassung: Datum_ISO nur das Jahr, in der Bemerkung „Tag der Entlassung nicht angegeben“.
+- Lesehilfe: Das k in Bockum hat meist die Form wie in „Speckbrock“, Bochum ein einfaches h (Vergleich in 091-07). Jansens großes H am Zeilenanfang sieht wie N aus, mit „Heinrich“ in derselben Zeile vergleichen.
+- Weitere Geistliche: Vikar Laackhove (auch „Laackove“), Professor Dr. Schwane (1882).
