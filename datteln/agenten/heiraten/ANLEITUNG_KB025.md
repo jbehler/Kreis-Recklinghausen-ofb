@@ -33,3 +33,11 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - Das Trauungsdatum steht in Buchstaben und Ziffern. Beides vergleichen, Widersprüche in die Bemerkung.
 - Bei jeder Zeile prüfen, ob Alter, Einwilligung und Zeugen aus derselben Zeile stammen.
 - Keine Verknüpfungen, Querverweise oder Horneburger Dateien ändern. Auffällige Bezüge zu Horneburg nur melden.
+
+## Ergänzungen nach Bild 1–12
+- 1860 stehen die Aufgebote gesammelt am Jahresende als Liste mit Buchstaben (Bild 6). Jedes Paar ist eine eigene Datenzeile, der Buchstabe steht in der Bemerkung, die Überschrift der Liste unter `!`.
+- Gekürzte Vaternamen: „Wortlaut (Auflösung)“, z. B. „Theod. Sch. Ladbeck (Schulte-Ladbeck)“, nur wenn der Name in derselben Zeile ausgeschrieben ist.
+- Standeskürzel so schreiben, wie sie dastehen (Ackersm., Ack., Taglöhn.), nicht auflösen. Ist nur das Wortende unklar, kein `?`.
+- Monat aus einem Wiederholungszeichen oder der Zeile darüber in Datum_Quelle in Klammern ergänzen: „elften /11/ „ (Novemb.)“.
+- Steht beim Eintrag kein Pfarrer, „Pfarrer nicht genannt“ schreiben. Steht er nur am Kopf der Seite oder beim ersten Eintrag, „Pfarrer lt. Seitenkopf Jansen“.
+- Steht die Mutter in der Vaterspalte, im Wortlaut übernehmen und in der Bemerkung vermerken.
