@@ -32,6 +32,7 @@ WAL = WURZEL / "waltrop"
 AHS = WURZEL / "ahsen"
 OER = WURZEL / "oer"
 ORTE = ["Horneburg", "Datteln", "Waltrop", "Ahsen", "Oer"]
+ANSICHTEN = [*ORTE, "Kreis"]
 MIN_JAHRZEHNT = 5   # Jahrzehnte mit weniger Einträgen fehlen in den Jahrzehnt-Grafiken (verzerren sonst die Anteile)
 
 
@@ -245,13 +246,18 @@ def taufen_je_ort():
 
 
 # ---------------------------------------------------------------- Datensätze
+def mit_kreis(daten):
+    """Die Kreisreihen entstehen vor Ranglisten und Mindestfallzahlen aus den Ortsdaten."""
+    return {**daten, "Kreis": [eintrag for ort in ORTE for eintrag in daten[ort]]}
+
+
 # Ganze Jahre ohne überlieferte Quelle: in der Zeitreihe leer (Lücke) statt 0.
 OHNE_QUELLE = {("Oer", "Heiraten"): {*range(1782, 1809), 1812, 1813, 1814, 1829, 1850}, ("Oer", "Sterbefälle"): {1747, 1748, 1813, 1814}}
 
 
 def ds_jahre(erg, ziel):
     zeilen = []
-    for ort in ORTE:
+    for ort in ANSICHTEN:
         n = defaultdict(Counter)
         for art, d, z in erg[ort]:
             j = jahr(d)
@@ -272,7 +278,7 @@ def ds_jahre(erg, ziel):
 
 def ds_monate(erg, ziel):
     n = Counter()
-    for ort in ORTE:
+    for ort in ANSICHTEN:
         for art, d, _ in erg[ort]:
             j, m = jahr(d), monat(d)
             if j and m:
@@ -353,16 +359,17 @@ ROLLEN = {
 }
 
 
-def ds_familien(erg, ziel, namen):
+def ds_familien(erg, ziel, namen, alias):
     personen = hor_ofb("ofb_personen.csv")
     fam, jz, wolke = [], [], []
     zuordnung = rollen_ids(personen)
     ofb_namen = {p["PID"]: (p["Vorname"] + " " + p["Familienname"]).strip() for p in personen}
     netzrollen = {"Datteln": familienrollen_datteln(), "Ahsen": familienrollen_ahsen(), "Oer": familienrollen_oer()}
-    netznamen = {}
+    netznamen = {"Horneburg": {}, "Kreis": {}}
+    herkunft = {z["ID"]: ort for ort in ORTE for _, _, z in erg[ort]}
     ordner = ziel / "nennungen"
     ordner.mkdir()
-    for ort in ORTE:
+    for ort in ANSICHTEN:
         schreibw = defaultdict(Counter)    # schluessel -> Schreibweise -> Anzahl
         geschrieben = defaultdict(Counter)  # schluessel -> Schreibweise -> Nennungen (für den Tooltip)
         nennung = Counter()
@@ -371,7 +378,8 @@ def ds_familien(erg, ziel, namen):
         belege = defaultdict(list)
         traeger = defaultdict(dict)
         for art, d, z in erg[ort]:
-            if ort == "Horneburg" and z.get("Signatur", "").startswith("KB014"):
+            quelle = herkunft[z["ID"]] if ort == "Kreis" else ort
+            if quelle == "Horneburg" and z.get("Signatur", "").startswith("KB014"):
                 continue  # Aldekerk gehört nicht zum OFB Horneburg.
             j = jahr(d)
             for rolle, vn, nn in ROLLEN[art]:
@@ -379,12 +387,19 @@ def ds_familien(erg, ziel, namen):
                 if not n:
                     continue
                 k = namen.schluessel(ort, n)
-                pid = zuordnung.get((z["ID"], rolle), "") if ort == "Horneburg" else ""
+                bezug = netzrollen.get(quelle, {}).get((z["ID"], rolle), "")
+                pid = zuordnung.get((z["ID"], rolle), "") if quelle == "Horneburg" else ""
+                if ort == "Kreis":
+                    pid = alias.get(pid or bezug, pid or bezug)
                 typ = "Begräbnis" if rolle == "Tod" and not z.get("Datum_Tod") and z.get("Datum_Begraebnis") else rolle
                 beleg = dict(datum=d, rolle=typ, name=(z[vn] + " " + z[nn]).strip(), id=z["ID"],
                              pid=pid, link=(z.get(None) or [z["Link"]])[-1], band=z.get("Band", ""))
-                if (z["ID"], rolle) in netzrollen.get(ort, ()):
-                    beleg["bezug"] = netzrollen[ort][z["ID"], rolle]
+                if ort == "Kreis":
+                    beleg["ort"] = quelle
+                    if pid:
+                        ofb_namen.setdefault(pid, beleg["name"])
+                elif bezug:
+                    beleg["bezug"] = bezug
                 belege[k].append(beleg)
                 nennung[k] += 1
                 geschrieben[k][n] += 1
@@ -418,8 +433,8 @@ def ds_familien(erg, ziel, namen):
             zeilen = sorted(belege[k], key=lambda b: (b["datum"] or "9999", b["id"]))
             genannt = {b["pid"] for b in zeilen if b["pid"]}
             weitere = {pid: name for pid, name in traeger[k].items() if pid not in genannt}
-            if ort == "Horneburg":
-                netznamen[anzeige[k]] = sorted(genannt.union(weitere))
+            if ort in netznamen:
+                netznamen[ort][anzeige[k]] = sorted(genannt.union(weitere))
             inhalt = dict(ort=ort, familienname=anzeige[k], belege=zeilen, weitere=weitere,
                           personen={pid: ofb_namen[pid] for pid in sorted(genannt)})
             daten = json.dumps(inhalt, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -437,7 +452,7 @@ def ds_familien(erg, ziel, namen):
 def ds_vornamen(taufen, ziel):
     formen = vornamen_formen()
     zeilen = []
-    for ort in ORTE:
+    for ort in ANSICHTEN:
         for g, gname in (("m", "Jungen"), ("w", "Mädchen")):
             getauft = Counter()
             je = defaultdict(Counter)
@@ -899,6 +914,7 @@ def ds_berufe(ziel):
 
 def ds_entscheidungen(ziel):
     zeilen = []
+    kreis = defaultdict(Counter)
     for ort, ordner in (("Horneburg", HOR), ("Datteln", DAT), ("Ahsen", AHS), ("Oer", OER)):
         n = defaultdict(Counter)
         for datei in ("verknuepfung_vorschlaege.csv", "verknuepfungen_manuell.csv"):
@@ -909,7 +925,10 @@ def ds_entscheidungen(ziel):
                 e = z["Entscheidung"].strip()
                 n[z["Typ"]]["Ja" if e == "J" else "Nein" if e in ("N", "VERBOTEN") else "Offen"] += 1
         for t, c in sorted(n.items()):
+            kreis[t].update(c)
             zeilen.append([ort, t, c["Offen"], c["Ja"], c["Nein"]])
+    for t, c in sorted(kreis.items()):
+        zeilen.append(["Kreis", t, c["Offen"], c["Ja"], c["Nein"]])
     schreib(ziel / "entscheidungen.csv", ["Ort", "Typ", "Offen", "Ja", "Nein"], zeilen)
 
 
@@ -1727,7 +1746,7 @@ def wortwolken(wolke, ziel, daten):
         print("Hinweis: Paket 'wordcloud' fehlt – Wortwolken werden nicht erzeugt (pip install wordcloud).")
         return
     farben = ["#005da8", "#a54812", "#187258", "#a33673", "#6348a5", "#4a5560"]
-    for ort in ORTE:
+    for ort in ANSICHTEN:
         haeuf = {z[1]: int(z[2]) for z in wolke if z[0] == ort}
         if not haeuf:
             continue
@@ -1775,11 +1794,13 @@ def main():
     (ziel / "bilder").mkdir()
     daten, bilder = ziel / "daten", ziel / "bilder"
     namen = Namen()
-    erg = ereignisse()
+    import kreisnetz
+    alias, aktiv = kreisnetz.zuordnungen(lies)
+    erg = mit_kreis(ereignisse())
     ds_jahre(erg, daten)
     ds_monate(erg, daten)
-    wolke, netznamen = ds_familien(erg, daten, namen)
-    ds_vornamen(taufen_je_ort(), daten)
+    wolke, netznamen = ds_familien(erg, daten, namen, alias)
+    ds_vornamen(mit_kreis(taufen_je_ort()), daten)
     ds_kindersterblichkeit(daten)
     ds_erstes_kind(daten)
     ds_lebensalter(daten)
@@ -1792,13 +1813,12 @@ def main():
     wikitree = ds_wikitree(daten)
     katalog = {}
     if not a.ohne_netz:
-        import kreisnetz
         stamm = {}
-        katalog["Horneburg"] = familiennetz(daten, namen, netznamen, wikitree, stamm)
+        katalog["Horneburg"] = familiennetz(daten, namen, netznamen["Horneburg"], wikitree, stamm)
         katalog["Datteln"] = familiennetz_datteln(daten, namen, stamm)
         katalog["Ahsen"] = familiennetz_ahsen(daten, namen, stamm)
         katalog["Oer"] = familiennetz_oer(daten, namen, stamm)
-        kreisnetz.bauen(daten, namen, stamm, lies, netz_gruppen, netz_kurznamen)
+        katalog.update(kreisnetz.bauen(daten, namen, stamm, alias, aktiv, netznamen, netz_gruppen, netz_kurznamen))
     (daten / "ortsstammbaeume.json").write_text(
         json.dumps(katalog, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     wortwolken(wolke, bilder, daten)

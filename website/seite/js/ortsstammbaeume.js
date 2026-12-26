@@ -53,7 +53,7 @@
       return;
     }
     const begriff = norm(suche.value);
-    const katalog = daten.data[ort] || [];
+    const katalog = daten.data[window.ofbNetzOrt(ort)] || [];
     const treffer = katalog.filter(g => {
       if (['g', 't'].includes(art.value) && !g.id.startsWith(art.value)) return false;
       return !begriff || g.id === begriff || g.id.slice(1) === begriff ||

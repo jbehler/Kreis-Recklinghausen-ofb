@@ -454,7 +454,8 @@ class Tafel:
 
     def kopf(self, ort, gruppe):
         w, h = self.w, self.h
-        titel = f"Ortsstammbaum {ort}"
+        titel = {"Kreis": "Stammbaum Kreis Recklinghausen",
+                 "HorneburgPlus": "Horneburg mit Nachbarorten"}.get(ort, f"Ortsstammbaum {ort}")
         art = "Teilgruppe" if gruppe["art"] == "t" else "Gruppe"
         namen = " / ".join(gruppe["namen"]) or "ohne Familiennamen"
         bezeichnung = f"{art} {gruppe['nr']}   ·   {namen}"
@@ -477,11 +478,14 @@ class Tafel:
         self.linie(15, 56, w-15, 56)
         self.linie(15, h-34, w-15, h-34)
         info = "Nur Personen und Beziehungen innerhalb der Teilgruppe." if art == "Teilgruppe" else "Alle Personen der ausgewählten Gruppe."
-        if ort in ("Ahsen", "Oer"):
+        if ort in ("Ahsen", "Oer", "Kreis", "HorneburgPlus"):
             info += " Viele Zuordnungen beruhen auf einem rechnerischen Vergleich von Taufen und Heiraten."
         self.text(16, h-24, info, 4.1, w*.63, SERIF, TINTE, True)
-        self.text(16, h-16, "Quelle   ·   Ortsfamilienbuch " + ort + "   ·   Kirchenbücher" +
-                  (" und Standesamt Waltrop" if ort == "Horneburg" else ""), 3.6, w*.6, SANS, TANNE, True)
+        quelle = ("Ortsfamilienbücher im Kreis Recklinghausen" if ort in ("Kreis", "HorneburgPlus")
+                  else "Ortsfamilienbuch " + ort)
+        self.text(16, h-16, "Quelle   ·   " + quelle + "   ·   Kirchenbücher" +
+                  (" und Standesamt Waltrop" if ort in ("Horneburg", "Kreis", "HorneburgPlus") else ""),
+                  3.6, w*.6, SANS, TANNE, True)
         self.text(w*.83, h-20, f"Jörg Behler   ·   Stand {date.today():%d.%m.%Y}   ·   CC0 1.0", 4, w*.28, SANS, TANNE)
 
     def register(self):

@@ -64,13 +64,30 @@ Links verstehen auch die Taufe (`AHS_KB009-031-03`) und die Heirat mit Rolle (`A
 Braut), die Zuordnung steht in `daten/ahsen_eintraege.json`.
 Welche Orte ein Netz haben, steht in `window.ofbNetze` in `index.html`. Beim Ortswechsel wird das Netz neu aufgebaut.
 
-**Kreisnetz** – Im Menü „Kreisnetz“ oder über `#Kreis/netz/<PID>` sind die vier Ortsnetze
+**Kreis Recklinghausen** – Das eigene Dropdown öffnet die Übersicht unter `#Kreis`, das Netz,
+die Stammbäume, alle Namensthemen und Auswertungen sowie den Quellenstand. Die Navigation bleibt
+im Kreis, bis ein Ort ausgewählt wird. Für Zeitreihen, Jahreslauf, Familiennamen, Wortwolke und
+Vornamen werden die Einträge aller fünf Orte vor der Rangbildung und vor Anwendung der
+Mindestfallzahlen zusammengefasst. Ein in zwei Orten eingetragener Vorgang kann zweimal vorkommen.
+Die Wortwolke zeigt den Herkunftsort jeder Nennung und nutzt die zusammengeführten Personen-IDs.
+Die Quellenzeitleiste trennt gleichnamige Bände nach Ort. Bei Auswertungen aus einem Teil der
+Orte steht die Datengrundlage am Diagramm. Das Heiratsalter beruht auf den Einzelangaben aus
+Horneburg, Datteln und Ahsen, der Abstand zum ersten Kind auf Familien aus Horneburg und Ahsen.
+
+**Kreisnetz** – Im Menü „Kreis Recklinghausen“ oder über `#Kreis/netz/<PID>` sind die vier Ortsnetze
 gemeinsam zugänglich. Die Auswahl „In mehreren Orten belegt“ führt zu den verbundenen Personen.
 `kreisnetz.py` erzeugt nach den Ortsnetzen `daten/familiennetz_kreis.json` und
 `daten/kreis_personen.json` für ergänzte Personenkarten. Unveränderte Karten kommen aus
 den Ortspaketen. Der Parameter `netz=kreis` hält die Personenseite und die Links zu Angehörigen
-in der Kreisansicht. Die Ortsstammbäume als PDF bleiben ortsbezogen.
+in der Kreisansicht. Die Kreisansicht hat eigene PDF-Tafeln.
 Zuordnungen und Prüfregeln stehen im [Verzeichnis Kreis](../kreis/README.md).
+
+**Horneburg mit Nachbarorten** – Die Standardansicht zeigt alle zusammenhängenden Gruppen des
+Kreisnetzes mit mindestens einer Person aus dem Horneburger Netz. Die Diagramme und Namen für
+Horneburg bleiben ortsbezogen. Das ursprüngliche Ortsnetz ist über „Nur Horneburg“ unter
+`?netz=ort#Horneburg/netz` erreichbar. Der Bau erzeugt getrennte Netze und PDF-Verzeichnisse
+für Horneburg, Horneburg mit Nachbarorten (`horneburgplus`) und den Kreis. Gruppen- und
+Teilgruppennummern gelten nur innerhalb der jeweiligen Ansicht und des jeweiligen Datenstands.
 
 **Personenseite** – Die Personenkarten in Familiennetz, Stammbäumen und Beziehungsdiagrammen
 verlinken auf `person.html?id=…`. Die Seite nutzt dieselben Personenpakete wie die Quellenkarte.
