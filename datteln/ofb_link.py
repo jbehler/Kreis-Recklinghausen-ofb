@@ -42,7 +42,7 @@ BERUFE = (
     r"Schuster|Schuhmacher|Zimmermann|Colon|Kolon|Müller|Schmied|Schmid|Schreiner|Bäcker|Schenkwirth?|Wirth?|Bergmann|"
     r"Tischler|Schneider|Stellmacher|Radmacher|Maurer|Schäfer|Brinksitzer|Zeller|Kaufmann|Krämer|Bürger|"
     r"Sattler|Böttcher|Färber|Gerber|Bauer|Knecht|Wollspinner|Papiermacher|Strumpfweber|Holzschuhmacher|"
-    r"Bierbrauer|Brenner|Gärtner|Schiffer|Fuhrmann|Küster|Lehrer|Händler|Bote|Wächter|Polizeidiener"
+    r"Bierbrauer|Brenner|Drechsler|Gärtner|Schiffer|Fuhrmann|Küster|Lehrer|Händler|Bote|Wächter|Polizeidiener"
 )
 FUELLWORT = re.compile(
     rf"^(?:dasige|hiesige|ehema?ls|ehmal|verlebte|noch|lebende|beide|die|der|den|des|verstorbene|sel\.|selige|"
@@ -50,6 +50,15 @@ FUELLWORT = re.compile(
     re.I,
 )
 BERUF_ENDE = re.compile(rf"\s+(?:{BERUFE})\b.*$", re.I)
+# Abkürzungen in KB025: 'Wilhelm Höv. (Hövener), Maurer u. Gertrud Viehoff', 'Henrich Sieb. (Siebel), Ack. u. Elisabeth …'
+ABGEKUERZT = [
+    (r"\b\w+\.\s*\(([A-ZÄÖÜ][^\W\d_]+)\)", r"\1"), (r"\bu\.(?:\s+der)?(?=\s)", "und"), (r"\bAck(?:ers?m?|ersl)?\.", "Ackersmann"),
+    (r"\bTagl(?:öhn?)?\.", "Taglöhner"), (r"\bLeinew(?:eb)?\.|\bLeinweb\.|\bLeinw\.", "Leinweber"), (r"\bWeb\.", "Weber"),
+    (r"\bSchust\.", "Schuster"), (r"\bZimm(?:er?m?)?\.", "Zimmermann"), (r"\bKaufm\.", "Kaufmann"), (r"\bMaur\.", "Maurer"),
+    (r"\bSchrein\.", "Schreiner"), (r"\b(?:Drechsl|Faßb|Gußarb)\.\??", "Drechsler"),
+]
+HAEUFIGE_VORNAMEN = set()   # in den Dattelner Taufen mindestens dreimal belegt, gefüllt in main()
+FRAUENNAMEN = set()         # Vornamen, die bei Müttern häufiger stehen als bei Vätern, gefüllt in main()
 SCHLUSS = re.compile(r",|\s(?:in|im|aus|bei|auf|von|vom|zu|zum|jetzt|war|wohnhaft|ex)\s.*$|\s(?:in|aus)$")
 
 
@@ -99,6 +108,10 @@ def nur_andere_schreibung(a, b):
                for x in a for y in b if min(len(x), len(y)) >= 4)
 
 
+def ist_vorname(wort):
+    return ofb.ist_vorname(vn_lang(wort)) or wort.strip(".,;:?").lower() in HAEUFIGE_VORNAMEN
+
+
 def bezugsperson(text):
     """('Theodor', 'Denninghaus') aus 'Ackersmann Theodor Denninghaus in Meckinghoven'. None, wenn nicht sicher."""
     t = " ".join(re.sub(r"\(.*?\)", " ", text or "").split())
@@ -106,10 +119,11 @@ def bezugsperson(text):
     while (n := FUELLWORT.sub("", t)) != t:
         t = n
     t = SCHLUSS.split(t)[0].strip()
-    t = BERUF_ENDE.sub("", t).strip()
+    if len((ohne := BERUF_ENDE.sub("", t).strip()).split()) > 1:   # 'Henrich Kötter': hier ist Kötter der Familienname
+        t = ohne
     worte = t.split()
     i = 0
-    while i < len(worte) - 1 and (ofb.ist_vorname(vn_lang(worte[i])) or re.search(r"[.:]$", worte[i])):
+    while i < len(worte) - 1 and (ist_vorname(worte[i]) or re.search(r"[.:]$", worte[i])):
         i += 1
     if not i or not worte[i][:1].isupper():
         return None
@@ -119,7 +133,10 @@ def bezugsperson(text):
 
 def eltern_lesen(text):
     """(Vater, Mutter) aus Br_Eltern/Braut_Eltern, je (VN, NN) oder None."""
-    t = re.sub(r"^((?:\S+\s+){0,3}Eheleute)\s+und\s", r"\1 ", (text or "").strip())
+    t = (text or "").strip()
+    for muster, lang in ABGEKUERZT:
+        t = re.sub(muster, lang, t)
+    t = re.sub(r"^((?:\S+\s+){0,3}Eheleute)\s+und\s", r"\1 ", t)
     if re.match(r"(?:die\s+)?(?:unverehelichte\s+)?Mutter\b", t, re.I):
         return None, bezugsperson(t)
     t_clean = re.sub(r"\(.*?\)", " ", t)
@@ -130,7 +147,10 @@ def eltern_lesen(text):
         kandidat = t_clean.split(",", 1)
         if bezugsperson(kandidat[1]):
             teile = kandidat
-    return bezugsperson(teile[0]), bezugsperson(teile[1]) if len(teile) > 1 else None
+    v, m = bezugsperson(teile[0]), bezugsperson(teile[1]) if len(teile) > 1 else None
+    if v and not m and all(w.strip(".,;:?").lower() in FRAUENNAMEN for w in v[0].split()):
+        return None, v   # nur die Mutter genannt, z. B. 'Anna Maria Honacker, Magd in Bockum'
+    return v, m
 
 
 def _alter_zu_geburt(heirat, text):
@@ -255,6 +275,12 @@ def main():
         t["_kk"] = (t["_vk"] or t["_mk"]) | (schluessel(kind[1]) if kind else set())
         for k in t["_kk"]:
             index[k].append(t)
+    belegt = Counter(w.strip(".,;:?").lower() for t in taufen for f in ("Kind_Vorname", "Vater_Vorname", "Mutter_Vorname")
+                     for w in t[f].split())
+    nachnamen = Counter(w.strip(".,;:?").lower() for t in taufen for f in ("Vater_Nachname", "Mutter_Nachname") for w in t[f].split())
+    HAEUFIGE_VORNAMEN.update(w for w, n in belegt.items() if n >= 3 and len(w) > 2 and n > nachnamen[w])
+    muetter, vaeter = (Counter(w.strip(".,;:?").lower() for t in taufen for w in t[f].split()) for f in ("Mutter_Vorname", "Vater_Vorname"))
+    FRAUENNAMEN.update(w for w, n in muetter.items() if n >= 3 and n > vaeter[w])
     partner = {}
     for h in heiraten:
         h["_d"] = parse_iso(h["Datum_ISO"])

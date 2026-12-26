@@ -16,7 +16,7 @@ Quelle: Matricula, 144 Bilder. Ablauf und Kurzformat stehen in `erfassung/README
 
 Die ID zählt alle Zeilen der Doppelseite von oben nach unten, also nicht die Registernummer.
 
-Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv` mit der Registernummer statt der Position benannt: `DAT_KB025-047-15` (Michels × Sinder, Nr. 15/1872) und `DAT_KB025-074-13` (Michels × Schroeder, Nr. 13/1877). Beim Erfassen die Position verwenden, die Horneburger Dateien nicht ändern, die neue ID in der Fertigmeldung nennen. `DAT_KB025-108-09` (Lukas × Großhonacker) entspricht der Position.
+Zwei Einträge in `horneburg/auswaertige_eintraege.csv` waren bis 26.12.2026 mit der Registernummer statt der Position benannt. Sie heißen jetzt `DAT_KB025-047-09` (Michels × Sinder, Nr. 15/1872) und `DAT_KB025-074-10` (Michels × Schroeder, Nr. 13/1877). `DAT_KB025-108-09` (Lukas × Großhonacker) entsprach schon der Position.
 
 ## Felder
 - Br_Eltern, Braut_Eltern: Vater (selten Mutter) mit Stand und Wohnort im Wortlaut, z. B. Name, Stand in Ort. Bei Wiederholungszeichen nur auflösen, wenn der Bezug eindeutig ist.
@@ -100,3 +100,4 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - Fehlt der Tag der Entlassung, „Datum ist das der Entlassung“ weglassen und „Tag der Entlassung nicht angegeben“ schreiben.
 - Lesehilfe: Jansens D hat links oben eine geschlossene Schleife (Düllmann), das T einen freien Deckstrich (Tüllmann).
 - S/J/T am Wortanfang („Seibmann“, „Jeibmann“): am Bild mit sicheren Namen derselben Seite vergleichen, bei Zweifel `?`.
+- Steht der Monat nur als Überschrift in der Trauspalte (Bilder 134, 142, 144), in Datum_Quelle in Klammern ergänzen und in der Bemerkung nennen.
