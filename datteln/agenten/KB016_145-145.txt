@@ -1,0 +1,31 @@
+DAT_KB016-145-01|145||17 Janr|1825-01-17|Joes Henr.|m|Jois|Möcklinghoff|Datteln|Angla|Bockman|Henr. Bockman|Cath. Grove|||Kopf 1825; Randname „Möcklinghoff“; ehelich (Leg.)|0.00 0.02 0.52 0.07
+DAT_KB016-145-02|145||19 Janr|1825-01-19|Philip|m|Jos.|Beveling gt. Hötting|Natrop|Els.|Sonntag|Philip Beveling gt. Hötting|Cath. Sonntag|||Randname „Beveling gt. Hötting“; ehelich (Leg.)|0.00 0.065 0.52 0.115
+DAT_KB016-145-03|145||eod 19 Janr|1825-01-19|Joes Herm.|m|Gerard|Schladhölter|Datteln|Gert.|Jöman|Herm. Küper|Angla Els. Podman?||Pate2|Randname „Schladhölter“; ehelich (Leg.)|0.00 0.11 0.52 0.16
+DAT_KB016-145-04|145||eod 19 Janr|1825-01-19|Wilh.|m|Wilh.|Hauve|Meckinghoven|Elsb.|Schulte|Henr. Kranförder|Frca Schulte|||Randname „Hauve“; ehelich (Leg.)|0.00 0.155 0.52 0.205
+DAT_KB016-145-05|145||20 Janr|1825-01-20|Peter|m|Henr.|Hülsman|Marckfeld|Elsb.|Hüser|Pet. Heiberman?|Angla Elsb. Borghave||Pate1|Randname „Hülsman“; ehelich (Leg.)|0.00 0.20 0.52 0.25
+DAT_KB016-145-06|145||eod 20 Janr|1825-01-20|An. Mar.|w|Jois Theod.|Niehaus|Rapen|Gert.|Hubbert|Henr. Hubbert|An. Mar. Niehaus gt. Kordman|||Randname „Niehaus“; ehelich (Leg.)|0.00 0.245 0.52 0.295
+DAT_KB016-145-07|145||29 Janr|1825-01-29|Theod. Henr.|m|Henr.|Wesselbaum|Pelkum|An. Cath.|Abbenhard|Theod. H. Hageneuer|Angl. Abbenhard gt. Sandhovens|||Randname „Wesselbaum“; ehelich (Leg.)|0.00 0.29 0.52 0.335
+DAT_KB016-145-08|145||30? Janr|1825-01-30|Wilh.|m|Wilh.|Fatum|Klostern|Elsb.|Böcker|Wilh. Benterbusch|Mar. An. Baumholt||Datum_Quelle, Datum_ISO|Randname „Fatum“; Tageszahl korrigiert/überschrieben; ehelich (Leg.)|0.00 0.33 0.52 0.38
+DAT_KB016-145-09|145||3 Febr|1825-02-03|Gertrud|w|Henr.|Schneider|Meckinghoven|Angl.|Westhoff|Henr. Schlüter|Gert. Wulfinghof gt. Broockmann|||Randname „Schneider“; ehelich (Leg.)|0.00 0.375 0.52 0.425
+DAT_KB016-145-10|145||6 Febr|1825-02-06|Henr.|m|Theod. Henr.|Kordweber|Hagem|Berndna|Fenneman|Henr. Riedbrock|An. Mar. Bard gt. von der Wiede|||Randname „Kordweber“; ehelich (Leg.)|0.00 0.42 0.52 0.47
+DAT_KB016-145-11|145||8 Febr|1825-02-08|Franc. Herm.|m|Herm.|Hölken gt. Koets|Meckinghoven|Angl.|Holthof|Jos. Holthoff Vicar. Curat. in Herten|Elsb. Bröß?||Pate2|Randname „Hölken gt. Koets“; ehelich (Leg.)|0.00 0.465 0.52 0.515
+DAT_KB016-145-12|145||13 Febr|1825-02-13|Joes Herm.|m|Georg Wilh.|Hacke|Meckinghoven|An. Mar.|Lammert|Herm. Lucas|Berndna Lammerts|||Randname „Hacke“; ehelich (Leg.)|0.00 0.51 0.52 0.565
+DAT_KB016-145-13|145||15. Febr.|1825-02-15|Elisabeth.|w|Johan Theodor|Edelmann gt. Schönebeck|Bockum|Elisbeth|Schönebeck|Franz Edelmann|Bernardina Schönebeck|||Schreiberwechsel; Randname „Edelmann gt. Schönebeck“; ehelich (Leg.)|0.00 0.56 0.52 0.645
+DAT_KB016-145-14|145||17. Feb.|1825-02-17|Angela Elisbeth.|w|Peter|Daum|Hagem|Elisab.|Lettmann|Joh. Theod. Fukenberg|Angla Bork|||Randname „Daum“; ehelich (Leg.)|0.00 0.64 0.52 0.725
+DAT_KB016-145-15|145||20. Febr.|1825-02-20|Maria Cathar.|w|Bernard Wilh.|Schœmann|Klostern|Anna Maria|Theuter?|Joseph Witte|Maria Cath. Butmann||Mutter_NN|Randname „Schœmann“; ehelich (Leg.)|0.00 0.72 0.52 0.805
+DAT_KB016-145-16|145||25 Febr.|1825-02-25|Johan Hermann.|m|Franz|Berenbrock|Natrop|Bernardina|Cremer|Herman Lucas|Elisabet Cremer|||Randname „Berenbrock“; ehelich (Leg.)|0.00 0.80 0.52 0.885
+DAT_KB016-145-17|145||28. Feb.|1825-02-28|Henrich.|m|Herman|Rump|Driebern|Cath.|Schœmann|Henrich Schlüter|Anna Maria Schladhölter|||Randname „Rump“; ehelich (Leg.)|0.00 0.88 0.52 0.97
+DAT_KB016-145-18|145|141|2. März|1825-03-02|Josephina.|w|Franz|Specht|Datteln|Francisca|Hathaus|Joseph Middeldorf|Gertrud Witte|||Kopf 1825; Randname „Specht“; ehelich (Leg.)|0.48 0.02 1.00 0.095
+DAT_KB016-145-19|145|141|6. März.|1825-03-06|Adolph Henrich.|m|Joseph|Gathe|Meckinghoven|Christina Elisb.|Sinder|Adolph Sinder|Angela Fischer gt. Schüermann|||Randname „Gathe“; ehelich (Leg.)|0.48 0.09 1.00 0.165
+DAT_KB016-145-20|145|141|15. März.|1825-03-15|Bernard.|m|Wilhelm|Baumholt|Klostern|Theresia|Wülfinghoff|Bernard Reddemann|Theresia Wülfinghoff gt. Kamphaus|||Randname „Baumholt“; ehelich (Leg.)|0.48 0.16 1.00 0.24
+DAT_KB016-145-21|145|141|16. März.|1825-03-16|Elisabeth.|w|Theodor Henrich|Hageneuer|Pelkum|Bernardina|Wesselbaum|Henrich Wesselbaum|Elisb. Hageneuer|||Randname „Hageneuer“; ehelich (Leg.)|0.48 0.235 1.00 0.315
+DAT_KB016-145-22|145|141|eod 16 März.|1825-03-16|Antonetta.|w|Henrich|Hülsmann|Bockum|Elisab.|Ohm|Adolph Ohm|An. Mar. Laubeck|||Randname „Hülsmann“; ehelich (Leg.)|0.48 0.31 1.00 0.38
+DAT_KB016-145-23|145|141|23ten März.|1825-03-23|Friderick.|m|Henrich|Berkenhoff|Datteln|Dorothea|Schulte|Bernard Kohlschröder|Angela Elisab. Hetter|||Randname „Berkenhoff“; ehelich (Leg.)|0.48 0.375 1.00 0.45
+DAT_KB016-145-24|145|141|24. März.|1825-03-24|Henrich.|m|Wilhelm|Prein|Natrop|Angela|Wigenester|Herich Schœmann|Elisb. Höver gt. Wigenester|||Randname „Prein“; ehelich (Leg.)|0.48 0.445 1.00 0.51
+DAT_KB016-145-25|145|141|eod 24. März.|1825-03-24|Maria Theresia|w|Franz|Rosche|Datteln|Elisabeth|Riethmann|Henrich Hüser|Anna Maria Witte gt. Kohlschröder|||Randname „Rosche“; ehelich (Leg.)|0.48 0.505 1.00 0.575
+DAT_KB016-145-26|145|141|26. März.|1825-03-26|Herman|m|Henrich|Voss gt. Lammert|Rapen|Anna Maria|Lammert|Herman Böhmer|Elisb. Lammert gt. Braukmann|||Randname „Voss gt. Lammert“; Randvermerk „+ 3. 10. 1915 in Waltrop“; ehelich (Leg.)|0.48 0.57 1.00 0.645
+DAT_KB016-145-27|145|141|eod 26. März|1825-03-26|Elisab.|w|Wilh.|Keller|Markfeld|Christina Elisb.|Mellmann|Bernard Kohlschröder|Elisb. Rensman|||Randname „Keller“; ehelich (Leg.)|0.48 0.64 1.00 0.705
+DAT_KB016-145-28|145|141|26. März.|1825-03-26|Anna Elisabetha|w|Wm|Serger|Datteln|Gertrud|Bellendorf|Aloysius Hundstein|Elisab. Schulte Rüping|||Randname „Serger“; vor „Gertrud“ ein Wort gestrichen; ehelich (Leg.)|0.48 0.70 1.00 0.775
+DAT_KB016-145-29|145|141|28. März.|1825-03-28|Henrich|m|Henrich|Benke|Datteln|Xtina|Jochem|Henrich Leineweber|Wilhina Beste|||Randname „Benke“; ehelich (Leg.)|0.48 0.77 1.00 0.835
+DAT_KB016-145-30|145|141|3. April.|1825-04-03|Henrich|m|Johan|Funcke|Datteln|Angela|Klauke|Henrich Funcke|Christina Klauke|||Randname „Funcke“; ehelich (Leg.)|0.48 0.83 1.00 0.895
+DAT_KB016-145-31|145|141|eod 3. Apr.|1825-04-03|Maria Agnes|w|Wilhelm|Schulte Meckinghoven||Gert.|Uhlenbrock|Joseph Koets|Agnes Schulte|||Randname „Schulte Meckinghoven“; ehelich (Leg.)|0.48 0.89 1.00 0.965
