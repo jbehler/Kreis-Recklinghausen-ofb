@@ -7,7 +7,7 @@ Quelle: Matricula, 144 Bilder. Ablauf und Kurzformat stehen in `erfassung/README
 - Links: Nr., Bräutigam, Vater des Bräutigams (Name, Stand, Wohnort), Alter (Jahr, Monat, Tag), Einwilligung, schon verehelicht, Braut.
 - Rechts: Vater der Braut, Alter, Einwilligung, schon verehelicht, Tag der Trauung mit Pfarrer, Zeugen.
 - Das Jahr steht rechts im Kopf und kann mitten auf einer Seite wechseln. Der Pfarrer steht oft nur beim ersten Eintrag der Seite.
-- Ab etwa 1870 steht der Familienname vorn („Sindern, Franz“). In Br_VN/Br_NN und Braut_VN/Braut_NN trennen.
+- Ab 1866 (Bild 20) steht der Familienname bei den Trauungen vorn („Sindern, Franz“). In Br_VN/Br_NN und Braut_VN/Braut_NN trennen.
 - Die rechte Zeile kann gegenüber der linken verschoben sein. Über die Reihenfolge und die Vaternamen zuordnen.
 
 ## Zwei Arten von Einträgen, beide als Heirat erfassen
@@ -41,3 +41,11 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - Monat aus einem Wiederholungszeichen oder der Zeile darüber in Datum_Quelle in Klammern ergänzen: „elften /11/ „ (Novemb.)“.
 - Steht beim Eintrag kein Pfarrer, „Pfarrer nicht genannt“ schreiben. Steht er nur am Kopf der Seite oder beim ersten Eintrag, „Pfarrer lt. Seitenkopf Jansen“.
 - Steht die Mutter in der Vaterspalte, im Wortlaut übernehmen und in der Bemerkung vermerken.
+
+## Ergänzungen nach Bild 13–24
+- Ab August 1865 (Bild 17) stehen die Aufgebote einzeln zwischen den Trauungen.
+- Steht in der Vaterspalte nur ein Ort („aus Milte“): Ort in Br_/Braut_Herkunft_Stand, Eltern leer, Hinweis in der Bemerkung.
+- „verehelicht“ oder „durch den Tod getrennt“ statt „ja“: als Witwer/Witwe eintragen, Wortlaut in die Bemerkung.
+- Aufgebot ohne Tagesdatum: Datum_ISO nur Jahr oder Jahr-Monat, Hinweis in der Bemerkung.
+- Striche im Buch als „—“ in der Bemerkung, leere Felder „nicht angegeben“.
+- Lesehilfe: Jansens „Suderwich“ sieht leicht wie „Ludernrich“ aus, S und L sind bei ihm ähnlich.
