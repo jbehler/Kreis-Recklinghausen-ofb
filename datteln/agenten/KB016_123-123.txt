@@ -1,0 +1,44 @@
+DAT_KB016-123-01|123|118a|23 Janr|1816-01-23|Mar. Cath.|w|Ferd.|Gützloe|in Datteln|Gert.|Jochem|Henr. Brinckman|Cath. Kenzler|||Randname „Gützloe“; ehelich (Leg.)|0.00 0.015 0.52 0.068
+DAT_KB016-123-02|123|118a|24 Janr|1816-01-24|Franc Wilh.|m||||Els|Peveling|D. Chirurg Wilh Gützloe|An Mar. Luthe|||unehelich (illeg.); Mutter in Dattelen|0.00 0.065 0.52 0.112
+DAT_KB016-123-03|123|118a|26 Janr|1816-01-26|An Mar. Els Lisett|w|Wilh|Hauve|in Meckinghoven|Elsb|Schulte|Herm Schulte|An Mar Hauve dta Schlüter|||Randname „Hauve“; ehelich (Leg.)|0.00 0.11 0.52 0.155
+DAT_KB016-123-04|123|118a|29 Janr|1816-01-29|An Mar. Berndna|w|Wilh|Schulte|dti Perdekämper|An. Cath|Nathaus|Pet Schulte|An Mar. Nathaus|||Randname „Schulte dta Perdekämper“; ehelich (Leg.)|0.00 0.152 0.52 0.20
+DAT_KB016-123-05|123|118a|2 febr|1816-02-02|Mar. Josepha|w|Georg Wilh|Haike|in Meckinghoven|An Mar.|Lammerts|Henr Hacke|Elsb Lammerts|||Randname „Haike“; ehelich (Leg.)|0.00 0.198 0.52 0.245
+DAT_KB016-123-06|123|118a|11 febr|1816-02-11|An Mar. Berndna Jos|w|Theod|Reising|dti Brune in Natrop|Angla|Eikhoff|Jos. Reising|An Mar Natrop dta Eikhoff|||Randname „Reising dta Brune“; ehelich (Leg.)|0.00 0.242 0.52 0.288
+DAT_KB016-123-07|123|118a|eod 11 febr|1816-02-11|Joseph|m|Wilh.|Kinderman|in Hagem|An Mar|Döddelman|Josepho Döddelman|Elisb. Hauve|||Randname „Kinderman“; ehelich (Leg.)|0.00 0.285 0.52 0.328
+DAT_KB016-123-08|123|118a|18 feb|1816-02-18|Pet. Joseph|m|Josephi|Otte|in Datteln|Wilhna|Brauns|Pet. Reinards|An Mar. Otte|||Randname „Otte“; ehelich (Leg.)|0.00 0.325 0.52 0.37
+DAT_KB016-123-09|123|118a|20 febr|1816-02-20|Bernd Jos.|m|Bernd|Cornelsen|in Datteln|Antta|Luthe|D. Bernd Vinc Gützloe Adv. Leg.|An Mar Brinckman vidua Luthe|||Randname „Cornelsen“; ehelich (Leg.)|0.00 0.368 0.52 0.43
+DAT_KB016-123-10|123|118a|24 febr|1816-02-24|An Mar Gert|w|Jos.|Kämper|in Redde|Els.|Hulderman|Bernd Henr. Heckman|Gert. Börger|||Randname „Kämper“; ehelich (Leg.)|0.00 0.428 0.52 0.475
+DAT_KB016-123-11|123|118a|25 febr|1816-02-25|Angela Josepha|w||||Gert|Freyhof dta Besem|Bernd Freyhof|Angla Borck|||unehelich (illeg.); Mutter in Hackhausen|0.00 0.472 0.52 0.525
+DAT_KB016-123-12|123|118a|27 febr|1816-02-27|Carl|m|Bernd|Freyhoff|in Hagem|Gert|Döddelman|Carl Peisman?|Sibilla Döddelman||Pate1|Randname „Freyhoff“; ehelich (Leg.)|0.00 0.522 0.52 0.565
+DAT_KB016-123-13|123|118a|eod 27 febr|1816-02-27|Angla Elsb.|w|Henr.|Becker|dti Küper in Pelkum|Els.|Frerich|Pet. Schanster?|Els Herman dta Borghove||Pate1|Randname „Becker dta Küper“; ehelich (Leg.)|0.00 0.562 0.52 0.608
+DAT_KB016-123-14|123|118a|eod 27 febr|1816-02-27|Elisb.|w|Georg|Silvers|in Hackhausen|An Mar.|Biermans|Theod Biermans|Elsb. Dreischhof|||Randname „Silvers“; ehelich (Leg.)|0.00 0.605 0.52 0.65
+DAT_KB016-123-15|123|118a|28 febr|1816-02-28|Angla Josepha|w|Wilh.|Nierman|in Datteln|Angla|Schoman|Jos. Middeldorff|Frca Peveling dta Wiesman|||Randname „Nierman“; darunter Randvermerk „Ohrmann vide infra“; ehelich (Leg.)|0.00 0.648 0.52 0.692
+DAT_KB016-123-16|123|118a|3 Mart|1816-03-03|Mar Cath Frca|w|Xtoph|Holtfort|in Datteln|Mar Xtna|Schröder|Theod Spikerbaum|Mar. Cath. Frerich|||Randname „Holtfort“; ehelich (Leg.)|0.00 0.69 0.52 0.738
+DAT_KB016-123-17|123|118a|4 Mart|1816-03-04|Joes Theod|m|Jos.|Gravenkamp|in Marchfeld|Angla Els.|Reinoldi|Joe Theod Rehr|Mar. Cath Diekhöver dta Siman|||Randname „Gravenkamp“; ehelich (Leg.)|0.00 0.735 0.52 0.795
+DAT_KB016-123-18|123|118a|8 Mart|1816-03-08|An Mar. Els.|w||||Els|Wigenester|Joe Bernd Reuter|An. Mar. Wigenester dta Pramp?||Pate2|unehelich (illeg.); Mutter in Klostern|0.00 0.792 0.52 0.842
+DAT_KB016-123-19|123|118a|10 Mart|1816-03-10|Mar. Frca|w|Theod Henr.|Heidkamp|in Datteln|Xtna|Direks|Franc Kinderman|An. Mar. Winterberg|||Randname „Heidkamp“; ehelich (Leg.)|0.00 0.84 0.52 0.885
+DAT_KB016-123-20|123|118a|11 Mart|1816-03-11|Franc Adolph|m|Pet.|Peveling|dti Schlüter|Mar Cath.|Evers|Adolph Peveling|Frca Evers|||Randname „Peveling dta Schlüter“; ehelich (Leg.)|0.00 0.882 0.52 0.925
+DAT_KB016-123-21|123|118a|12 Mart|1816-03-12|Mar. Gert.|w|Wilh.|Baumholt|in Klostern|Elsb.|Resman|Jodoco Henr. Lödeman|Mar. Gert Resman dta Bommeyer|||Randname „Baumholt“; ehelich (Leg.)|0.00 0.922 0.52 0.975
+DAT_KB016-123-22|123|118a|29 februar|1816-02-29|Carl Theodor|m|Henr.|Ohrmann||Ann. Mar.|Peveling|Franc Witte|Frca Brebine?||Pate2|Randname „Ohrmann“; Nachtrag am Fuß „Aus dem Conceptbuch ist nachgetragen“; ehelich (Leg.)|0.00 0.968 0.52 1.00
+DAT_KB016-123-23|123|119|15 Mart|1816-03-15|Herman|m|Bernd Henr.|Bültem|in Klostern|An. Cath|Dütland|Herm Böcker|Mar Agn. Heckman dta Kleinhonacker|||Randname „Bültem gemelli“; Zwilling 1 von 2 (gemelli Leg.)|0.48 0.015 1.00 0.11
+DAT_KB016-123-24|123|119|15 Mart|1816-03-15|Franc|m|Bernd Henr.|Bültem|in Klostern|An. Cath|Dütland|Franc Breuckman|Mar Cath. Rötger|||Randname „Bültem gemelli“; Zwilling 2 von 2 (gemelli Leg.)|0.48 0.015 1.00 0.11
+DAT_KB016-123-25|123|119|26 Mart|1816-03-26|An Elisb Frca|w|Jois Jacob|Holthoff|in Dattelen|An Mar. Elisb.|Knipping|D. Vic. Franc Ant Holthof|An Mar Els Knipping dta Kersen|||Randname „Holthoff“; ehelich (Leg.)|0.48 0.108 1.00 0.16
+DAT_KB016-123-26|123|119|28 Mart|1816-03-28|Joes Philip|m|Henr|Kothman|in Hagem|An Mar|Niehaus|Joe Philip Leushauer|Cath Niehaus|||Randname „Kothman“; ehelich (Leg.)|0.48 0.158 1.00 0.208
+DAT_KB016-123-27|123|119|1 Apl|1816-04-01|Bernd Franc|m|Franc|van Rosche|in Dattelen|Elis|Riethman|Bernd Cornelisen|Lisette Brummel dta Reif|||Randname „Rosche“; ehelich (Leg.)|0.48 0.205 1.00 0.255
+DAT_KB016-123-28|123|119|2 Apl|1816-04-02|Joes Henr|m|Herm|Lettman|in Hagem|An Cath.|Niehaus|Henr Nierhöver|Clara Elis. Lettman dta Gantefort|||Randname „Lettman“; ehelich (Leg.)|0.48 0.252 1.00 0.302
+DAT_KB016-123-29|123|119|6 Apl|1816-04-06|An Mar Gert|w||||Gert|Kemman|Wilh Kemman|Gert Phlips dta Schordel|||unehelich (illeg.); Mutter in Klostern|0.48 0.30 1.00 0.345
+DAT_KB016-123-30|123|119|8 Apl|1816-04-08|An Mar|w|Herm.|Sass|in Dattelen|Gert.|Storck|Henr Funke|An Mar. Schröder dta Kovalski|||Randname „Sass“; ehelich (Leg.)|0.48 0.342 1.00 0.39
+DAT_KB016-123-31|123|119|20 Apl|1816-04-20|Elisb. Wilhna|w|Pet.|Geldman|in Klostern|Wilhna|Peveling|Pet Geldman|Mar. Elisb Hötting dta Peveling|||Randname „Geldman“; ehelich (Leg.)|0.48 0.388 1.00 0.438
+DAT_KB016-123-32|123|119|28 Apl|1816-04-28|Carl Philip|m|Ernst|Pohlschröder|in Dattelen|An Mar.|Witte|Philip Pohlschröder|Mar Josepha Witte dta Sandhovens|||Randname „Pohlschröder gemelli“; Zwilling 1 von 2 (gemelli Leg.)|0.48 0.435 1.00 0.535
+DAT_KB016-123-33|123|119|28 Apl|1816-04-28|Lisetta|w|Ernst|Pohlschröder|in Dattelen|An Mar.|Witte|Florentino Pohlschröder|An Mar Sibil Hünewinkel dta Witte|||Randname „Pohlschröder gemelli“; Zwilling 2 von 2 (gemelli Leg.)|0.48 0.435 1.00 0.535
+DAT_KB016-123-34|123|119|1 Maj|1816-05-01|An Mar Elsb.|w||||Elisb.|Niehaus|Bernd Niehaus|Elisb. Breymans|||unehelich (illeg.)|0.48 0.532 1.00 0.58
+DAT_KB016-123-35|123|119|3 Maj|1816-05-03|Joes Theod|m|Henr.|Breuckman|in Klostern|Mar Cath|Brinckman|Joe Theod Brüse dto Breuckman|Mar Cath. Böcker|||Randname „Breuckman“; ehelich (Leg.)|0.48 0.578 1.00 0.632
+DAT_KB016-123-36|123|119|8 Maj|1816-05-08|Joes Henr|m|Wilh.|Lipperheide|in Hagem|Els|Schlüter|Henr. Stoltenbur|An. Mar. Brune|||Randname „Lipperheide“; ehelich (Leg.)|0.48 0.63 1.00 0.675
+DAT_KB016-123-37|123|119|11 Maj|1816-05-11|An. Mar.|w|Theod|Linneman|in Marchfeld|An. Cath.|Direks|Joe Henr. Geisman|Cath. Auverkamp|||Randname „Linneman“; ehelich (Leg.)|0.48 0.672 1.00 0.715
+DAT_KB016-123-38|123|119|12 Maj|1816-05-12|Christina Elisb.|w|Anton|Diekhöver|dti Luthe in Meckinghoven|Elsb.|Luthe|Theod Luthe|Xtna Diekhöver|||Randname „Diekhöver dta Luthe“; ehelich (Leg.)|0.48 0.712 1.00 0.758
+DAT_KB016-123-39|123|119|16 Maj|1816-05-16|An Mar Frca|w|Pet.|Kalthoff|in Dattelen|Elisb.|Stromberg|Franc Stromberg|An. Mar. Pohlman|||Randname „Kalthoff“; ehelich (Leg.)|0.48 0.755 1.00 0.802
+DAT_KB016-123-40|123|119|22 Maj|1816-05-22|An Mar Elsb Berndna|w|Jos.|Koets|dti Lanterman in Meckinghoven|Josepha|Stenbrock|Casp. Rensing|Berndna Stenbrock|||Randname „Koets dta Lanterman“; ehelich (Leg.)|0.48 0.80 1.00 0.848
+DAT_KB016-123-41|123|119|25 Maj|1816-05-25|Angla Elisb|w|Henr|Schneider|in Meckinghoven|Angla|Westhoff|Herm. Westhoff|Elsb. Schülken|||Randname „Schneider“; ehelich (Leg.)|0.48 0.845 1.00 0.892
+DAT_KB016-123-42|123|119|28 Maj|1816-05-28|Joes Henr|m|Wilh|Jöman|in Meckinghoven|Elsb.|Stalherm|Henr Stalherm|Mar Sibil Stenbrock dta Jöman|||Randname „Jöman“; ehelich (Leg.)|0.48 0.89 1.00 0.935
+DAT_KB016-123-43|123|119|3 Jun|1816-06-03|Henr. Wilh.|m|Wilh|Sonntag|in Datteln|Mar Cath|Schürman|Steph. Sonntag|Elsb. Berkenkamp dta Schürman|||Randname „Sonntag“; ehelich (Leg.)|0.48 0.932 1.00 0.97
+DAT_KB016-123-44|123|119|4 Jun|1816-06-04|Joes Henr.|m|Herm.|Wildöer|in Klostern|Mar. Marg.|Wulfinghof|Joe Henr. Wulfinghoff|Cath Wildöer dta Musshoff|||Randname „Wildöer“; ehelich (Leg.)|0.48 0.968 1.00 1.00

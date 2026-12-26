@@ -1,0 +1,44 @@
+DAT_KB016-128-01|128|123a|12 Mart|1818-03-12|Theod.|m||||Frca|Balster|Pet Bockum|An Mar Balster|||unehelich (illeg.); Mutter „vom Speckhorn in Hagem“|0.00 0.015 0.52 0.065
+DAT_KB016-128-02|128|123a|eod 12 Mart|1818-03-12|Carl Rudolph|m|Rudolphi|Beste||Friderica|Beste|Antonio Witte|Lisette Brummel dta Reif|||Randname „Beste“; unehelich, akatholisch (illeg. Patris Rudolphi Beste acatholici ex propria mihi Pastori facta manifestatione), darüber „per Matrimonium 28 8br 1820 legitimatus“|0.00 0.062 0.52 0.152
+DAT_KB016-128-03|128|123a|eod 12 Mart|1818-03-12|Wilh.|m|Theod Henr|Hülsman|in Marchfeld|Elsb|Büser|Joe Wilh Hülsman|An Beckman dta Büser|||Randname „Hülsman“; ehelich (Leg.)|0.00 0.15 0.52 0.20
+DAT_KB016-128-04|128|123a|17 Mart|1818-03-17|Angla Elsb|w|Bernd Wilh|Stalherm|in Meckinghoven|Josepha|Kopler|Wilh Wetterkamp|Angl Peick dta Denbörger|||Randname „Stalherm“; ehelich (Leg.)|0.00 0.198 0.52 0.242
+DAT_KB016-128-05|128|123a|21 Mart|1818-03-21|Cath.|w||||An Cath.|Geisman|Wilh. Torck|Cath. Wever|||unehelich (illeg.); Mutter in Dattelen|0.00 0.24 0.52 0.288
+DAT_KB016-128-06|128|123a|25 Mart|1818-03-25|Mar Berndna|w||||Mar Cath.|Hülsman|Joe Theod Hülsman|An Mar Fimpler dta Rüping|||unehelich (illeg.); Mutter in Marchfeld|0.00 0.285 0.52 0.332
+DAT_KB016-128-07|128|123a|26 Mart|1818-03-26|Joes|m|Wilh|Borck|in Hackhausen|An Cath.|Sonntag|Casp. Kersen|Berndna Speckbrock|||Randname „Borck“; ehelich (Leg.)|0.00 0.33 0.52 0.375
+DAT_KB016-128-08|128|123a|29 Mart|1818-03-29|Franc Frid|m|Franc|Witte|in Dattelen|An Maria|Hünewinkel|Frid Piper|Antta Luthe dta Cornelsen|||Randname „Witte“; ehelich (Leg.)|0.00 0.372 0.52 0.418
+DAT_KB016-128-09|128|123a|31 Mart|1818-03-31|An Gert|w|Jois Theod|Brüsen|dti Breuckman in Klostern|Clara|Musshof|Theod Musshof|Gert Honacker|||Randname „Brüsen dta Breuckman“; ehelich (Leg.)|0.00 0.415 0.52 0.462
+DAT_KB016-128-10|128|123a|15 Apl|1818-04-15|Joes Philip|m|Henr|Wehlman|in Klostern|An Mar|Musshoff|Philip Wehlman|Cath Wildöer dta Musshoff|||Randname „Wehlman“; ehelich (Leg.)|0.00 0.46 0.52 0.505
+DAT_KB016-128-11|128|123a|22 Apl|1818-04-22|An Mar|w|Theod|Nathaus|in Dattelen|Xtna Elsb.|Schoman|Wilh. Nierman|An Mar. Nathaus|||Randname „Nathaus“; ehelich (Leg.)|0.00 0.502 0.52 0.548
+DAT_KB016-128-12|128|123a|25 Apl|1818-04-25|Bernd|m|Henr|Talam|in Klostern|Mar Cath.|Krüman|Bernd Krüman|Cath. Talam|||Randname „Talam“; ehelich (Leg.)|0.00 0.545 0.52 0.59
+DAT_KB016-128-13|128|123a|16 Maj|1818-05-16|Angla Elsb.|w|Josephi|Otte|in Bockum|Elisb.|Pöhler|Gerard Fimpler|Angla Otte|||Randname „Otte“; ehelich (Leg.)|0.00 0.588 0.52 0.632
+DAT_KB016-128-14|128|123a|18 Maj|1818-05-18|Henr.|m|Casp.|Hamphof|in Meckinghoven|Wilhna|Luthe|Henr. Hamphoff|Xtna Peibman|||Randname „Hamphof“; ehelich (Leg.)|0.00 0.63 0.52 0.675
+DAT_KB016-128-15|128|123a|20 Maj|1818-05-20|Herman|m|Henr.|Funcke|in Dattelen|Elsb.|Quast|Herm Funcke|An Mar. Knipping dta Holthoff|||Randname „Funcke“; ehelich (Leg.)|0.00 0.672 0.52 0.718
+DAT_KB016-128-16|128|123a|24 Maj|1818-05-24|Lisetta|w|Henr.|Schlüter|in Meckinghoven|Elsb.|Hauve|Wilh Richter|Elsb. Schulte dta Hauve|||Randname „Schlüter“; ehelich (Leg.)|0.00 0.715 0.52 0.76
+DAT_KB016-128-17|128|123a|29 Maj|1818-05-29|Wilh.|m|Herm.|Breuckman|in Dattelen|Angla|Schneider|Henr. Schneider|An Mar Hünewinkel dta Witte|||Randname „Breuckman“; ehelich (Leg.)|0.00 0.758 0.52 0.815
+DAT_KB016-128-18|128|123a|31 Maj|1818-05-31|Francisca|w|Bernd|Kuhlman|in Driebern|Elsb.|Mönch|Henr Kuhlman|An Mar Breuckman dta Phlips|||Randname „Kuhlman“; ehelich (Leg.)|0.00 0.812 0.52 0.86
+DAT_KB016-128-19|128|123a|18 Jun|1818-06-18|Elisabeth|w|Jois|Prein|in Dattelen|An Mar|Bekelman|Ernst Brinckman|Lisett Brummel dta Reif|||Randname „Prein“; ehelich (Leg.)|0.00 0.858 0.52 0.905
+DAT_KB016-128-20|128|123a|21 Jun|1818-06-21|Mar. Frca|w|Wilh|Schneider|in Dattelen|Elsb|Rehr|Wilh Koch|Gertrude Berns|||Randname „Schneider“; ehelich (Leg.)|0.00 0.902 0.52 0.945
+DAT_KB016-128-21|128|123a|24 Jun|1818-06-24|Joes Henr|m|Henr|Koch|in Driebern|Marg|Winterberg|Joe Henr. Thier dto Godeman|Xtna Elisb Nieder dta Strung|||Randname „Koch“; ehelich (Leg.)|0.00 0.942 0.52 0.995
+DAT_KB016-128-22|128|124|26 Jun|1818-06-26|Joseph|m|Pet.|Schulte|in Dattelen|Mar Cath.|Kenzler|Wilh. Huxel|Angla Pathe dta Klauke|||Randname „Schulte“; ehelich (Leg.)|0.48 0.015 1.00 0.062
+DAT_KB016-128-23|128|124|eod 26 Jun|1818-06-26|Angla Elsb.|w|Wilh.|Burman|in Dattelen|Mar Frca|Kinderman|Pet. Kinderman|Angla Burman|||Randname „Burman“; ehelich (Leg.)|0.48 0.06 1.00 0.105
+DAT_KB016-128-24|128|124|27 Jun|1818-06-27|Theod|m|Henr.|Pillman|s. Möller in Natrop|Elsb.|Prein|Theod Timte|Angla Elsb. Pohlman dta Höver|||Randname „Pillman dtus Möller“; ehelich (Leg.)|0.48 0.102 1.00 0.15
+DAT_KB016-128-25|128|124|3 Jul|1818-07-03|Elisbeth|w|Wilh.|Raulf|in Meckinghoven|Mar. Jos.|Hamphof|Herm Raulf|Cath. Hamphoff dta Quinkenstein|||Randname „Raulf“; ehelich (Leg.)|0.48 0.148 1.00 0.195
+DAT_KB016-128-26|128|124|eod 3 Jul|1818-07-03|Christoph|m|Wilh.|Paul|in Mahlenburg|An Mar|Potums|D. Xtoph Landschütz|Mar An. Knaup dta Weidig|||Randname „Paul“; ehelich (Leg.)|0.48 0.192 1.00 0.24
+DAT_KB016-128-27|128|124|16 Jul|1818-07-16|Angla Elisb.|w|Theod|Schoman|in Dattelen|Angla Elisb.|Leineweber|Henr. Leineweber|Angla Nierman dta Schoman|||Randname „Schoman“; ehelich (Leg.)|0.48 0.238 1.00 0.282
+DAT_KB016-128-28|128|124|20 Jul|1818-07-20|An Mar.|w|Theod|Spikerbaum|in Dattelen|Mar. Sibil.|Funcke|D. Chirurg Wilh. Gützloe|An Mar Hünewinkel dta Witte|||Randname „Spikerbaum“; ehelich (Leg.)|0.48 0.28 1.00 0.325
+DAT_KB016-128-29|128|124|22 Jul|1818-07-22|Henr.|m|Herm.|Linneman|in Natrop|Cath. Elsb.|Tillman|Wilh. Olfers|An Mar. Schoman|||Randname „Linneman s. Kenzler“; ehelich (Leg.)|0.48 0.322 1.00 0.368
+DAT_KB016-128-30|128|124|12 Aug|1818-08-12|Augustin|m|Ernst|Luthe|in Dattelen|Mar Cath.|Frerich|Lucia Frerich|An Mar. Brinckman dta Luthe|||Randname „Luthe“; ehelich (Leg.)|0.48 0.365 1.00 0.41
+DAT_KB016-128-31|128|124|18 Aug|1818-08-18|Herm.|m|Aloys|Hondstein|in Dattelen|Gert.|Grötken|Herm. Nierhöver|Angla Grötken dta Bilcks|||Randname „Hondstein“; ehelich (Leg.)|0.48 0.408 1.00 0.455
+DAT_KB016-128-32|128|124|23 Aug|1818-08-23|Mar. Cath.|w|Henr.|Foss|in Rapen|An Mar.|Lammert|Theod Foss|Mar. Cath. Phlips dta Lammert|||Randname „Foss“; ehelich (Leg.)|0.48 0.452 1.00 0.50
+DAT_KB016-128-33|128|124|28 Aug|1818-08-28|Angla Elsb.|w|Henr.|Hülsman|dti Benterbusch in Bockum|Elisb.|Arns|Joe Philip Laubeck dto Hülsman|Elisb Bömer dta Immekamp|||Randname „Hülsman dta Benterbusch“; ehelich (Leg.)|0.48 0.498 1.00 0.552
+DAT_KB016-128-34|128|124|eod 28 Aug|1818-08-28|Joes Theod|m|Henr|Lammert|in Bockum|An Mar.|Rehr|Joe Theod Benterbusch|Elisb. Speckbrock|||Randname „Lammert“; ehelich (Leg.)|0.48 0.55 1.00 0.598
+DAT_KB016-128-35|128|124|31 Aug|1818-08-31|Henr.|m|Anton|Brox|in Hagem|Aloys.|Grob|Henr. Lettman|Sophia Piper dta Schmitz|||Randname „Brox“; ehelich (Leg.)|0.48 0.595 1.00 0.64
+DAT_KB016-128-36|128|124|eod 31 Aug|1818-08-31|Frca|w|Wilh.|Talam|in Klostern|Elisb.|Böcker|Wilh. Böcker|Mar. Cath. Talam|||Randname „Talam“; ehelich (Leg.)|0.48 0.638 1.00 0.682
+DAT_KB016-128-37|128|124|11 7br|1818-09-11|Henr Wilh|m|Henr|Dickerhof|in Redde|Elisb.|Hilbrand|Wilh. Luthe|Angla Fischer dta Stimberg|||Randname „Dickerhof“; ehelich (Leg.)|0.48 0.68 1.00 0.725
+DAT_KB016-128-38|128|124|12 7br|1818-09-12|Henr. Wilh.|m|Wilh.|Lechtenfeld|in Hagem|Gertrud|Grove|Henr Peveling|Elisb. Lechtenfeld dta Schürman|||Randname „Lechtenfeld dtus Grove“; ehelich (Leg.)|0.48 0.722 1.00 0.77
+DAT_KB016-128-39|128|124|20 7br|1818-09-20|Franc Philip|m|Adolph|Hötting|in Natrop|Gert.|Perkinghof|Philip Hötting|Mar Perkinghoff|||Randname „Hötting“; ehelich (Leg.)|0.48 0.768 1.00 0.812
+DAT_KB016-128-40|128|124|21 7br|1818-09-21|Mar Berndna|w|Henr.|Nierhöver|in Hagem|Angla|Nieder|Jos. Nierhöver|Gert. Strung|||Randname „Nierhöver“; ehelich (Leg.)|0.48 0.81 1.00 0.855
+DAT_KB016-128-41|128|124|22 7br|1818-09-22|Bernd|m|Jois|Dromer|in Dattelen|Mar Frca|Bekelman|Bernd Cornelsen|Mar. Frca Beste|||Randname „Dromer“; Vater akatholisch (acathol.); ehelich (Leg.)|0.48 0.852 1.00 0.898
+DAT_KB016-128-42|128|124|23 7br|1818-09-23|Herm.|m|Wilh.|Witte|in Dattelen|Mar Frca|Gützloe|Herm Funcke|Cath Weber dta Gützloe|||Randname „Witte“; ehelich (Leg.)|0.48 0.895 1.00 0.935
+DAT_KB016-128-43|128|124|eod 23 7br|1818-09-23|Gertrud|w|Theod|Burstede|in Rapen|An Mar|Sümpelman|Wilh. Sümpelman|Elisb. Burstede|||Randname „Burstede“; ehelich (Leg.)|0.48 0.932 1.00 0.968
+DAT_KB016-128-44|128|124|26 7br|1818-09-26|Henr.|m|Pet.|Geldman|in Klostern|Wilhna|Peveling|Henr. Geldman|Elsb. Peveling dta Böcker|||Randname „Geldman“; ehelich (Leg.)|0.48 0.965 1.00 1.00

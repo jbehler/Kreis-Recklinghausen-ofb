@@ -72,7 +72,7 @@ HOR_KB005-008-42;Verstorbene(r);I03670;m;1792;pastor;Pfarrer, Kaplan;Kirche, Sch
 HOR_KB005-009-36;Verstorbene(r);I03793;m;1797;Presbyter;Pfarrer, Kaplan;Kirche, Schule;R. D. Presbyter gallus deportatus
 HOR_KB003-022-10;Vater (Taufe);I03859;m;1799;miles;Soldat;Militär;"Vater ""miles sub cohorte Electoris Colon."""
 HOR_KB004-014-06;Bräutigam;I03906;m;1800;famulus;Knecht;Tagelöhner, Arbeiter, Gesinde;famulus in arce (Knecht auf der Burg [Horneburg])
-HOR_KB005-010-25;Verstorbene(r);I03917;m;1800;Chyrurgus;Arzt, Chirurg;Verwaltung, Recht, Heilberufe;D. Chyrurgus (Chirurg)
+HOR_KB005-010-25;Verstorbene(r);I02913;m;1800;Chyrurgus;Arzt, Chirurg;Verwaltung, Recht, Heilberufe;D. Chyrurgus (Chirurg)
 HOR_KB005-015-05;Verstorbene(r);I04220;m;1812;famulus;Knecht;Tagelöhner, Arbeiter, Gesinde;famulus Dni judicis Brockhof (Knecht des Richters Brockhof)
 HOR_KB003-035-14;Vater (Taufe);I03280;m;1815;agricola;Ackerer, Landwirt;Landwirtschaft;Vater agricola
 HOR_KB003-035-17;Vater (Taufe);I04168;m;1815;operarius;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Vater operarius
@@ -80,6 +80,7 @@ HOR_KB003-036-02;Vater (Taufe);I02980;m;1815;faber;Schmied;Metall, Maschinen;Vat
 HOR_KB003-036-03;Vater (Taufe);I03789;m;1815;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Vater Tagelöhner
 HOR_KB003-036-05;Vater (Taufe);I04264;m;1815;Schmied;Schmied;Metall, Maschinen;Vater Schmied
 HOR_KB003-036-06;Vater (Taufe);I04264;m;1815;Schmied;Schmied;Metall, Maschinen;Vater Schmied
+HOR_KB003-036-07;Vater (Taufe);I03987;m;1815;Postmeister;Eisenbahn, Post;Handel, Gastwirtschaft, Verkehr;Vater Postmeister, vor Bernhard ist Werner gestrichen
 HOR_KB003-036-08;Vater (Taufe);I03032;m;1815;Faßbinder;Faßbinder, Böttcher;Holzhandwerk;Vater Faßbinder
 HOR_KB003-036-09;Vater (Taufe);I04292;m;1815;Musikant;Musikant;Musik;Vater Musikant
 HOR_KB003-036-10;Vater (Taufe);I04171;m;1815;Zimmermeister;Zimmermann;Holzhandwerk;Vater Zimmermeister
@@ -116,7 +117,7 @@ HOR_KB004-018-01;Vater (Braut);M:HOR_KB004-018-01:Vater (Braut);m;1816;Dachdecke
 HOR_KB004-018-01;Vater (Bräutigam);I02729;m;1816;Schuster;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Johann Hermann Lugge, Schuster zu Horneburg (Eltern und Großeltern tot)
 HOR_KB004-018-02;Bräutigam;I04326;m;1816;Schuster;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Schuster aus der Mühle bei Ahsen?
 HOR_KB004-018-02;Vater (Bräutigam);M:HOR_KB004-018-02:Vater (Bräutigam);m;1816;Ackersmann;Ackerer, Landwirt;Landwirtschaft;r Vater Johann Markfeld, Ackersmann zu Lohstrop?, Pflegevater Heinrich Schmitz & leib
-HOR_KB004-018-03;Bräutigam;I03185;m;1816;Schuster;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Schuster zu Horneburg
+HOR_KB004-018-03;Bräutigam;I04130;m;1816;Schuster;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Schuster zu Horneburg
 HOR_KB004-018-03;Vater (Braut);M:HOR_KB004-018-03:Vater (Braut);m;1816;Wollspinner;Spinner;Textil (Weben, Spinnen, Färben);l. Heinrich Winckelmann, Wollspinner? zu Recklinghausen, Mutter lebt
 HOR_KB004-018-03;Vater (Bräutigam);I02211;m;1816;Drechsler;Drechsler;Holzhandwerk;. Johann Adolph Schulte, Drechsler? zu Horneburg, Mutter lebt
 HOR_KB004-018-04;Bräutigam;I03678;m;1816;Ackersmann;Ackerer, Landwirt;Landwirtschaft;Ackersmann zu Becklem
@@ -124,7 +125,7 @@ HOR_KB004-018-04;Vater (Bräutigam);I03679;m;1816;Ackersmann;Ackerer, Landwirt;L
 HOR_KB005-016-09;Verstorbene(r);I04309;m;1816;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tagelöhner
 HOR_KB005-016-10;Ehepartner (Sterbefall);N:anto:scheman;m;1816;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Ehefrau des Tagelöhners Anton Schemann
 HOR_KB005-016-10;Verstorbene(r);I04310;w;1816;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Ehefrau eines Tagelöhners
-HOR_KB005-016-11;Ehepartner (Sterbefall);N:adol:schulte;m;1816;Schusters;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Ehefrau des Schusters Adolph Schulte
+HOR_KB005-016-11;Ehepartner (Sterbefall);I04130;m;1816;Schusters;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Ehefrau des Schusters Adolph Schulte
 HOR_KB005-016-12;Verstorbene(r);I04312;m;1816;Maurermeister;Maurer;Bauhandwerk;Maurermeister
 HOR_KB005-016-13;Vater (Sterbefall);I04171;m;1816;Zimmermann;Zimmermann;Holzhandwerk;Zimmermann Theodor Wiland
 HOR_KB005-016-14;Vater (Sterbefall);I04130;m;1816;Schuster;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Schuster Adolph Schulte (ehelicher Sohn), Mutter wohl Maria 
@@ -171,7 +172,7 @@ HOR_KB005-021-07;Verstorbene(r);I04359;m;1817;Schuster;Schuster, Schuhmacher;Bek
 HOR_KB003-040-04;Vater (Taufe);I04038;m;1818;Schmied;Schmied;Metall, Maschinen;Vater Schmied
 HOR_KB003-040-05;Vater (Taufe);I03024;m;1818;Wirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Vater Wirth
 HOR_KB003-040-06;Vater (Taufe);I04369;m;1818;Schuster;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Vater Schuster
-HOR_KB003-040-07;Vater (Taufe);I03185;m;1818;Schuster;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Vater Schuster
+HOR_KB003-040-07;Vater (Taufe);I04130;m;1818;Schuster;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Vater Schuster
 HOR_KB003-041-01;Vater (Taufe);I03943;m;1818;Schneider;Schneider;Bekleidung, Schuhe, Leder;Vater Schneider
 HOR_KB003-041-02;Vater (Taufe);I04168;m;1818;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Vater Tagelöhner
 HOR_KB003-041-03;Vater (Taufe);I04376;m;1818;Wollspinner;Spinner;Textil (Weben, Spinnen, Färben);Vater Wollspinner
@@ -248,7 +249,7 @@ HOR_KB003-044-04;Vater (Taufe);I04264;m;1821;Schmied;Schmied;Metall, Maschinen;V
 HOR_KB003-044-05;Vater (Taufe);I04435;m;1821;Färber;Färber;Textil (Weben, Spinnen, Färben);Vater Färber?
 HOR_KB003-044-06;Vater (Taufe);I03280;m;1821;Ackersmann;Ackerer, Landwirt;Landwirtschaft;Vater Ackersmann
 HOR_KB003-044-07;Vater (Taufe);I03678;m;1821;Ackersmann;Ackerer, Landwirt;Landwirtschaft;Vater Ackersmann
-HOR_KB003-044-08;Vater (Taufe);I03185;m;1821;Schuhmacher;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Vater Schuhmacher
+HOR_KB003-044-08;Vater (Taufe);I04130;m;1821;Schuhmacher;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Vater Schuhmacher
 HOR_KB003-044-09;Vater (Taufe);I04386;m;1821;Wollspinner;Spinner;Textil (Weben, Spinnen, Färben);Vater Wollspinner
 HOR_KB003-045-03;Vater (Taufe);I04454;m;1821;Lumpensammler;Lumpensammler, Althändler;Handel, Gastwirtschaft, Verkehr;Vater Lumpensammler
 HOR_KB003-045-04;Vater (Taufe);I03708;m;1821;Leinweber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Vater Leinweber
@@ -358,7 +359,7 @@ HOR_KB003-052-05;Vater (Taufe);I03571;m;1827;Maurermeister;Maurer;Bauhandwerk;Va
 HOR_KB003-052-06;Vater (Taufe);I03684;m;1827;Musicant;Musikant;Musik;Vater Musicant
 HOR_KB004-024-01;Bräutigam;I04574;m;1827;Strumpfweber;Strumpfweber;Textil (Weben, Spinnen, Färben);Strumpfweber
 HOR_KB004-024-02;Bräutigam;I04577;m;1827;Blaufärber;Färber;Textil (Weben, Spinnen, Färben);Blaufärber
-HOR_KB004-024-03;Bräutigam;I04582;m;1827;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Holzschuhmacher
+HOR_KB004-024-03;Bräutigam;I04649;m;1827;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Holzschuhmacher
 HOR_KB004-024-04;Bräutigam;I03733;m;1827;Leineweber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Leineweber
 HOR_KB004-024-05;Bräutigam;I03876;m;1827;Schneider;Schneider;Bekleidung, Schuhe, Leder;Schneider
 HOR_KB005-030-01;Vater (Sterbefall);I03188;m;1827;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tagelöhner Vincenz Benke (Sohn)
@@ -370,7 +371,7 @@ HOR_KB003-053-01;Vater (Taufe);I03092;m;1828;Musicant;Musikant;Musik;Vater Music
 HOR_KB003-053-02;Vater (Taufe);I04168;m;1828;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Vater Tagelöhner
 HOR_KB003-053-03;Vater (Taufe);I04592;m;1828;Knecht;Knecht;Tagelöhner, Arbeiter, Gesinde;Vater Knecht bey Wittwe Schmitz
 HOR_KB003-053-05;Vater (Taufe);I04574;m;1828;Strumpfweber;Strumpfweber;Textil (Weben, Spinnen, Färben);Vater Strumpfweber
-HOR_KB003-053-06;Vater (Taufe);I04598;m;1828;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Vater Holzschuhmacher
+HOR_KB003-053-06;Vater (Taufe);I04649;m;1828;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Vater Holzschuhmacher
 HOR_KB003-053-09;Vater (Taufe);I04603;m;1828;Musicant;Musikant;Musik;Vater Musicant
 HOR_KB003-054-01;Vater (Taufe);I04493;m;1828;Leinweber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Vater Leinweber
 HOR_KB003-054-02;Vater (Taufe);I03733;m;1828;Leineweber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Vater Leineweber
@@ -391,9 +392,9 @@ HOR_KB003-056-01;Vater (Taufe);I04641;m;1829;Ackersmann;Ackerer, Landwirt;Landwi
 HOR_KB004-024-06;Bräutigam;I04619;m;1829;Ackersmann;Ackerer, Landwirt;Landwirtschaft;Ackersmann
 HOR_KB004-024-07;Vater (Bräutigam);M:HOR_KB004-024-07:Vater (Bräutigam);m;1829;Polizeidiener;Polizei, Förster;Verwaltung, Recht, Heilberufe;Joseph Neveling, Polizeidiener (Eltern gaben Einwilligung)
 HOR_KB005-030-11;Verstorbene(r);I04616;m;1829;Schuster;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Schuster
-HOR_KB005-031-01;Vater (Sterbefall);N:fran:berfort;m;1829;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Holzschuhmacher Franz Berfort (Sohn)
+HOR_KB005-031-01;Vater (Sterbefall);I04649;m;1829;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Holzschuhmacher Franz Berfort (Sohn)
 HOR_KB005-031-02;Verstorbene(r);I04621;m;1829;Priester;Pfarrer, Kaplan;Kirche, Schule;Priester
-HOR_KB005-031-03;Vater (Sterbefall);N:fran:berfort;m;1829;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Holzschuhmacher Franz Berforth (Sohn)
+HOR_KB005-031-03;Vater (Sterbefall);I04649;m;1829;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Holzschuhmacher Franz Berforth (Sohn)
 HOR_KB003-056-02;Vater (Taufe);I04574;m;1830;Strumpfweber;Strumpfweber;Textil (Weben, Spinnen, Färben);Vater Strumpfweber
 HOR_KB003-056-03;Vater (Taufe);I04371;m;1830;Wollspinner;Spinner;Textil (Weben, Spinnen, Färben);Vater Wollspinner
 HOR_KB003-056-04;Vater (Taufe);I03708;m;1830;Leinweber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Vater Leinweber
@@ -508,14 +509,14 @@ HOR_KB006_2-003-05;Bräutigam;I04769;m;1835;Drechsler;Drechsler;Holzhandwerk;Dre
 HOR_KB006_2-003-05;Vater (Braut);M:HOR_KB006_2-003-05:Vater (Braut);m;1835;Sattler;Sattler;Bekleidung, Schuhe, Leder;Vater Henrich Bornemann, Sattler
 HOR_KB006_2-003-05;Vater (Bräutigam);M:HOR_KB006_2-003-05:Vater (Bräutigam);m;1835;Förster;Polizei, Förster;Verwaltung, Recht, Heilberufe;Vater Henrich Hülsmann, Förster in Waltrop
 HOR_KB006_2-003-06;Vater (Braut);M:HOR_KB006_2-003-06:Vater (Braut);m;1835;Ackersmann;Ackerer, Landwirt;Landwirtschaft;Vater Wilhelm Meer, Ackersmann in Beckum? (Leidum?)
-HOR_KB006_2-003-06;Vater (Bräutigam);M:HOR_KB006_2-003-06:Vater (Bräutigam);m;1835;Ackersmann;Ackerer, Landwirt;Landwirtschaft; Johann Wilhelm Sindern, Ackersmann in Meckinghoven
+HOR_KB006_2-003-06;Vater (Bräutigam);I03644;m;1835;Ackersmann;Ackerer, Landwirt;Landwirtschaft; Johann Wilhelm Sindern, Ackersmann in Meckinghoven
 HOR_KB006_2-003-07;Bräutigam;I04806;m;1835;Sattler;Sattler;Bekleidung, Schuhe, Leder;Sattler
 HOR_KB006_2-003-07;Vater (Braut);M:HOR_KB006_2-003-07:Vater (Braut);m;1835;Schuster;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Vater Adolph Schulte, Schuster
 HOR_KB006_3-005-01;Vater (Sterbefall);I04560;m;1835;Schreiner;Schreiner, Tischler;Holzhandwerk;Melchior Tillmann, Schreiner, und Agnes Plankermann
 HOR_KB006_3-005-02;Vater (Sterbefall);I04574;m;1835;Strumpfweber;Strumpfweber;Textil (Weben, Spinnen, Färben);Franz Plankermann, Strumpfweber
 HOR_KB006_3-005-03;Vater (Sterbefall);I04386;m;1835;Wollspinner;Spinner;Textil (Weben, Spinnen, Färben);Joseph Buse, Wollspinner, und Catharina Benterbusch
 HOR_KB006_3-005-04;Vater (Sterbefall);I04504;m;1835;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Joseph Koppelkamp, Tagelöhner, und Agnes Dortland
-HOR_KB006_3-005-05;Verstorbene(r);I04783;m;1835;Schenkwirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Schenkwirt
+HOR_KB006_3-005-05;Verstorbene(r);I03038;m;1835;Schenkwirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Schenkwirt
 HOR_KB006_3-005-07;Vater (Sterbefall);I03678;m;1835;Ackermann;Ackerer, Landwirt;Landwirtschaft;Henr. Wilhelm Stöve, Ackermann, und Gertrud Jost zu Becklem?
 HOR_KB006_3-005-08;Ehepartner (Sterbefall);I03243;m;1835;Fassbinder;Faßbinder, Böttcher;Holzhandwerk;Wilhelm Behler, Fassbinder (hinterlässt Gatten und zwei großjährige Söhne)
 HOR_KB006_3-005-09;Vater (Sterbefall);I03678;m;1835;Ackermann;Ackerer, Landwirt;Landwirtschaft;Wilhelm Stöve, Ackermann, und Gertrud Jost
@@ -650,7 +651,7 @@ HOR_KB006_3-011-02;Verstorbene(r);I04933;m;1839;Strumpfweber;Strumpfweber;Textil
 HOR_KB006_3-011-03;Vater (Sterbefall);I04493;m;1839;Leinweber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Georg Rombeck, Leinweber, und Sibilla Schürmann
 HOR_KB006_3-011-04;Verstorbene(r);I03723;w;1839;Haushälterin;Haushälterin;Tagelöhner, Arbeiter, Gesinde;Haushälterin beim Pfarrer
 HOR_KB006_3-011-05;Vater (Sterbefall);I03876;m;1839;Kleidermacher;Schneider;Bekleidung, Schuhe, Leder;Joseph Neveling, Kleidermacher?, und Elisabeth Kleinmann
-HOR_KB006_3-011-06;Ehepartner (Sterbefall);M:HOR_KB006_3-011-06:Ehepartner (Sterbefall);m;1839;Wollspinner;Spinner;Textil (Weben, Spinnen, Färben);nannt, wohl Joseph Buse, Wollspinner, vgl. HOR_KB006_3-005-03), hinterlässt Gatten un
+HOR_KB006_3-011-06;Ehepartner (Sterbefall);I04386;m;1839;Wollspinner;Spinner;Textil (Weben, Spinnen, Färben);nannt, wohl Joseph Buse, Wollspinner, vgl. HOR_KB006_3-005-03), hinterlässt Gatten un
 HOR_KB006_3-011-08;Verstorbene(r);I04941;m;1839;Drechsler;Drechsler;Holzhandwerk;Drechsler
 HOR_KB003-065-03;Vater (Taufe);I04943;m;1840;Ackermann;Ackerer, Landwirt;Landwirtschaft;Vater Ackermann
 HOR_KB003-065-04;Vater (Taufe);I04947;m;1840;Ackermann;Ackerer, Landwirt;Landwirtschaft;Vater Ackermann
@@ -678,7 +679,8 @@ HOR_KB006_3-012-02;Vater (Sterbefall);I04504;m;1840;Tagelöhner;Tagelöhner;Tage
 HOR_KB006_3-012-03;Vater (Sterbefall);I04641;m;1840;Ackerbauer;Ackerer, Landwirt;Landwirtschaft;Adolph Peveling, Ackerbauer?, und Elisabeth Böcker
 HOR_KB006_3-012-04;Vater (Sterbefall);I03733;m;1840;Leinweber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Theodor Meier, Leinweber, und Anna Maria Hillebrand
 HOR_KB006_3-012-05;Verstorbene(r);I04801;m;1840;Schneider;Schneider;Bekleidung, Schuhe, Leder;Schneider
-HOR_KB006_3-012-06;Verstorbene(r);I04965;m;1840;Schmied;Schmied;Metall, Maschinen;Schmied
+HOR_KB006_3-012-06;Verstorbene(r);I04038;m;1840;Schmied;Schmied;Metall, Maschinen;Schmied
+STA_S_1893-111;Vater (Sterbefall);I04038;m;1840;Schmied;Schmied;Metall, Maschinen;Sohn der † Eheleute Schmied Heinrich Elfert und Angela geb. Stermann?
 HOR_KB003-065-10;Vater (Taufe);I04760;m;1841;Ackermann;Ackerer, Landwirt;Landwirtschaft;Vater Ackermann
 HOR_KB003-065-11;Vater (Taufe);I04988;m;1841;Musikant;Musikant;Musik;Vater Musikant
 HOR_KB003-065-12;Vater (Taufe);I04702;m;1841;Ackermann;Ackerer, Landwirt;Landwirtschaft;Vater Ackermann
@@ -781,7 +783,7 @@ HOR_KB006_2-007-06;Bräutigam;I05076;m;1843;Musikant;Musikant;Musik;Musikant
 HOR_KB006_2-007-07;Bräutigam;I05084;m;1843;Kaufmann;Kaufmann, Händler;Handel, Gastwirtschaft, Verkehr;Kaufmann
 HOR_KB006_2-007-07;Vater (Braut);I03987;m;1843;Postmeister;Eisenbahn, Post;Handel, Gastwirtschaft, Verkehr;Postmeister Bernard Wesener zu Horneburg
 HOR_KB006_2-007-07;Vater (Bräutigam);M:HOR_KB006_2-007-07:Vater (Bräutigam);m;1843;Gärtner;Gärtner;Landwirtschaft;Bernard Buerbaum, Gärtner? zu Dorsten & Francisca Schmitz
-HOR_KB006_2-007-08;Bräutigam;I05088;m;1843;Wollspinner;Spinner;Textil (Weben, Spinnen, Färben);Wollspinner
+HOR_KB006_2-007-08;Bräutigam;I04386;m;1843;Wollspinner;Spinner;Textil (Weben, Spinnen, Färben);Wollspinner
 HOR_KB006_2-007-09;Bräutigam;I05092;m;1843;Drechsler;Drechsler;Holzhandwerk;Drechsler
 HOR_KB006_3-015-04;Vater (Sterbefall);I03212;m;1843;Schenkwirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Nicolaus Stratmann, Schenkwirt, und Josepha Koch (verst., vgl. HOR_KB006_3-007-0
 HOR_KB006_3-015-06;Verstorbene(r);I03623;m;1843;Schuster;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Schuster
@@ -1038,7 +1040,8 @@ HOR_KB006_3-025-01;Vater (Sterbefall);I04189;m;1852;Schreiners;Schreiner, Tischl
 HOR_KB006_3-025-02;Vater (Sterbefall);I04894;m;1852;Gerbers;Gerber;Bekleidung, Schuhe, Leder;Kind des Gerbers Carl Ferdinand Muschenb...? (Müschenborn, vgl. 026-0
 HOR_KB006_3-025-05;Ehepartner (Sterbefall);N:teod:sporkel;m;1852;Leinewebers;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Ehefrau des Leinewebers Theodor Spörkel
 HOR_KB006_3-025-06;Vater (Sterbefall);I04074;m;1852;Gastwirthen;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Tochter des Gastwirthen Joseph Benke und der Agnes Möller
-HOR_KB006_3-025-08;Verstorbene(r);I05323;m;1852;Postmeister;Eisenbahn, Post;Handel, Gastwirtschaft, Verkehr;Herr Postmeister
+HOR_KB006_3-025-08;Verstorbene(r);I03987;m;1852;Postmeister;Eisenbahn, Post;Handel, Gastwirtschaft, Verkehr;Herr Postmeister
+HOR_KB006_3-033-02;Ehepartner (Sterbefall);I03987;m;1852;Postmeisters;Eisenbahn, Post;Handel, Gastwirtschaft, Verkehr;Ehefrau (Wwe.) des Postmeisters Bernard Wesener
 HOR_KB008_2-008-05;Ehepartner (Sterbefall);I03571;m;1852;Maurermeister;Maurer;Bauhandwerk;Adolph Franz Kiep, Maurermeister
 HOR_KB006_1-029-07;Vater (Taufe);I05207;m;1853;Gastwirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Vater Gastwirth
 HOR_KB006_1-029-08;Vater (Taufe);I04127;m;1853;Ackersmann;Ackerer, Landwirt;Landwirtschaft;Vater Ackersmann
@@ -1072,8 +1075,9 @@ HOR_KB006_3-026-06;Ehepartner (Sterbefall);N:wilh:kock;m;1853;Leinewebers;Leinwe
 HOR_KB006_3-026-07;Ehepartner (Sterbefall);I04649;m;1853;Holzschuhmachers;Holzschuhmacher;Bekleidung, Schuhe, Leder;Ehefrau des Holzschuhmachers Franz Bergforth
 HOR_KB006_3-026-08;Verstorbene(r);I04504;m;1853;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tagelöhner
 HOR_KB006_3-026-09;Verstorbene(r);I05347;m;1853;Ackerknecht;Knecht;Tagelöhner, Arbeiter, Gesinde;Ackerknecht
-HOR_KB006_3-026-10;Verstorbene(r);I05348;m;1853;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Holzschuhmacher
+HOR_KB006_3-026-10;Verstorbene(r);I04649;m;1853;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Holzschuhmacher
 HOR_KB008_2-018-02;Ehepartner (Sterbefall);I04504;m;1853;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Joseph Koppelkamp, Tagelöhner
+STA_S_1878-069;Vater (Sterbefall);I04649;m;1853;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Sohn der † Eheleute Holzschuhmacher Franz Küper und Francisca geb. Fleitmann
 HOR_KB006_1-031-03;Vater (Taufe);I05356;m;1854;Ackersmann;Ackerer, Landwirt;Landwirtschaft;Vater Ackersmann
 HOR_KB006_1-031-04;Vater (Taufe);I05359;m;1854;Leinenweber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Vater Leinenweber
 HOR_KB006_1-031-05;Vater (Taufe);I05362;m;1854;Handelsmann;Kaufmann, Händler;Handel, Gastwirtschaft, Verkehr;Vater Handelsmann?
@@ -1114,7 +1118,7 @@ HOR_KB006_2-012-05;Bräutigam;I04662;m;1855;Holzschuhmacher;Holzschuhmacher;Bekl
 HOR_KB006_2-012-05;Vater (Braut);N:teod:rapen;m;1855;Ackersmann;Ackerer, Landwirt;Landwirtschaft;Ackersmann Theodor Burstedde in Rapen
 HOR_KB006_2-012-06;Bräutigam;I04573;m;1855;Kleidermacher;Schneider;Bekleidung, Schuhe, Leder;Kleidermacher
 HOR_KB006_2-012-07;Bräutigam;I05385;m;1855;Holzschuhmacher;Holzschuhmacher;Bekleidung, Schuhe, Leder;Holzschuhmacher
-HOR_KB006_2-012-07;Vater (Bräutigam);M:HOR_KB006_2-012-07:Vater (Bräutigam);m;1855;Müller;Müller;Nahrung, Brauen, Brennen;n Lukas in Meckinghoven, Müller?
+HOR_KB006_2-012-07;Vater (Bräutigam);I05160;m;1855;Müller;Müller;Nahrung, Brauen, Brennen;n Lukas in Meckinghoven, Müller?
 HOR_KB006_2-013-01;Bräutigam;I04412;m;1855;Blaufärber;Färber;Textil (Weben, Spinnen, Färben);Blaufärber
 HOR_KB006_2-013-01;Vater (Braut);M:HOR_KB006_2-013-01:Vater (Braut);m;1855;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Henrich Schulte, Tagelöhner in Horneburg
 HOR_KB006_2-013-01;Vater (Bräutigam);I03584;m;1855;Blaufärber;Färber;Textil (Weben, Spinnen, Färben);Joseph Halstrick, Blaufärber in Horneburg
@@ -1252,8 +1256,8 @@ HOR_KB006_3-036-01;Vater (Sterbefall);I04662;m;1859;Holzschuhmachers;Holzschuhma
 HOR_KB006_3-036-02;Vater (Sterbefall);I05207;m;1859;Gastwirths;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Sohn des Gastwirths Wilhelm Stoltenbauer und der Catharina Sümpelmann
 HOR_KB006_3-036-03;Vater (Sterbefall);I04589;m;1859;Musikus;Musikant;Musik;Sohn des Musikus Theodor Schulte und der Billa Predek
 HOR_KB006_3-036-05;Vater (Sterbefall);I04412;m;1859;Blaufärbers;Färber;Textil (Weben, Spinnen, Färben);Tochter des Blaufärbers Joseph Halstrik und der Maria Schulte
-HOR_KB006_3-036-06;Vater (Sterbefall);I04457;m;1859;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Sohn des Tagelöhners Joseph Vokmann? und der Elisabeth Buse
-HOR_KB006_3-036-07;Vater (Sterbefall);N:jose:vokman;m;1859;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Kind des Tagelöhners Joseph Vokmann? und der Elisabeth Buse
+HOR_KB006_3-036-06;Vater (Sterbefall);I05495;m;1859;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Sohn des Tagelöhners Joseph Vokmann und der Elisabeth Buse
+HOR_KB006_3-036-07;Vater (Sterbefall);I05495;m;1859;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Kind des Tagelöhners Joseph Vokmann und der Elisabeth Buse
 HOR_KB006_3-036-08;Verstorbene(r);I05535;m;1859;Schreiner;Schreiner, Tischler;Holzhandwerk;Schreiner
 HOR_KB006_1-044-01;Vater (Taufe);I04573;m;1860;Kleidermacher;Schneider;Bekleidung, Schuhe, Leder;Vater Kleidermacher
 HOR_KB006_1-044-03;Vater (Taufe);I04407;m;1860;Ackersmann;Ackerer, Landwirt;Landwirtschaft;Vater Ackersmann
@@ -1275,7 +1279,7 @@ HOR_KB006_3-037-04;Ehepartner (Sterbefall);N:edua:becker;m;1860;Tagelöhners;Tag
 HOR_KB006_3-037-05;Vater (Sterbefall);I05424;m;1860;Ackersmanns;Ackerer, Landwirt;Landwirtschaft;Sohn des Ackersmanns Georg Stimberg und (der) Francisca Hulbert
 HOR_KB006_3-037-06;Vater (Sterbefall);I04424;m;1860;Ackersmanns;Ackerer, Landwirt;Landwirtschaft;Tochter des Ackersmanns? Fritz Fleitmann und der Dina Becker
 HOR_KB006_3-038-01;Vater (Sterbefall);I05434;m;1860;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Sohn des Tagelöhners Joseph Philips und der Catharina Ketteler
-HOR_KB006_3-038-02;Vater (Sterbefall);N:jose:vockman;m;1860;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Kind des Tagelöhners Joseph Vockmann und (der) Elisabeth Buse
+HOR_KB006_3-038-02;Vater (Sterbefall);I05495;m;1860;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Kind des Tagelöhners Joseph Vockmann und (der) Elisabeth Buse
 HOR_KB008_2-014-04;Ehepartner (Sterbefall);I04362;m;1860;Küster;Küster;Kirche, Schule;Wilh. Schulte, Küster und Leineweber
 HOR_KB006_1-046-01;Vater (Taufe);I04412;m;1861;Taglöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Vater Taglöhner
 HOR_KB006_1-046-02;Vater (Taufe);I05207;m;1861;Gastwirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Vater Gastwirth (Name nach Bild 48 Nr. 3 gelesen)
@@ -1358,7 +1362,7 @@ HOR_KB006_3-042-08;Vater (Sterbefall);I04183;m;1862;Holzschuhmachers;Holzschuhma
 HOR_KB006_3-043-01;Vater (Sterbefall);I04256;m;1862;Musikus;Musikant;Musik;Sohn des Musikus Theodor Spörkel und (der) Francisca Halstrick
 HOR_KB006_3-043-03;Verstorbene(r);I05366;m;1862;Leineweber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);Leineweber
 HOR_KB006_3-043-04;Vater (Sterbefall);I05575;m;1862;Ackerers;Ackerer, Landwirt;Landwirtschaft;Kind des Ackerers Bernard Abenhard und der Anna Maria Ortwerth
-HOR_KB006_3-043-05;Ehepartner (Sterbefall);N:jose:buse;m;1862;Wollspinners;Spinner;Textil (Weben, Spinnen, Färben);Ehefrau des Wollspinners Joseph Buse
+HOR_KB006_3-043-05;Ehepartner (Sterbefall);I04386;m;1862;Wollspinners;Spinner;Textil (Weben, Spinnen, Färben);Ehefrau des Wollspinners Joseph Buse
 HOR_KB006_3-043-06;Vater (Sterbefall);N:wilh:peick;m;1862;Holzschuhmachers;Holzschuhmacher;Bekleidung, Schuhe, Leder;Sohn des Holzschuhmachers Wilhelm Peick? und der Gertrud Schültken
 HOR_KB006_3-043-07;Vater (Sterbefall);I05491;m;1862;Ackerers;Ackerer, Landwirt;Landwirtschaft;Tochter des Ackerers Jacob Mertens und (der) Maria Elis. Bernardine Plan
 HOR_KB006_3-043-08;Vater (Sterbefall);I04788;m;1862;Maurers;Maurer;Bauhandwerk;Tochter des Maurers Adolph Beste? und (der) Theresia Isenberg
@@ -1494,7 +1498,7 @@ HOR_KB008_2-005-04;Vater (Sterbefall);M:HOR_KB008_2-005-04:Vater (Sterbefall);m;
 HOR_KB008_2-005-05;Verstorbene(r);I05693;m;1867;Schenkwirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Schenkwirth
 HOR_KB008_2-006-01;Vater (Sterbefall);M:HOR_KB008_2-006-01:Vater (Sterbefall);m;1867;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Hermann Pfliss?, Tagelöhner u. Lisette Pfliss?
 HOR_KB008_2-006-02;Vater (Sterbefall);I05234;m;1867;Dachdecker;Dachdecker;Bauhandwerk;Friederich Buse, Dachdecker? u. Anna Cath. Rottmann
-HOR_KB008_2-006-03;Verstorbene(r);I05697;m;1867;Wollspinner;Spinner;Textil (Weben, Spinnen, Färben);Wollspinner?
+HOR_KB008_2-006-03;Verstorbene(r);I04386;m;1867;Wollspinner;Spinner;Textil (Weben, Spinnen, Färben);Wollspinner?
 HOR_KB008_2-006-04;Verstorbene(r);I04586;m;1867;Ackerer;Ackerer, Landwirt;Landwirtschaft;Ackerer
 HOR_KB008_2-006-05;Vater (Sterbefall);I04412;m;1867;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Joseph Halstrick, Tagelöhner u. Maria Schulte
 HOR_KB006_2-022-01;Bräutigam;I04962;m;1868;Schreiner;Schreiner, Tischler;Holzhandwerk;Schreiner
@@ -1639,7 +1643,7 @@ HOR_KB008_2-016-06;Ehepartner (Sterbefall);M:HOR_KB008_2-016-06:Ehepartner (Ster
 HOR_KB008_2-017-01;Vater (Sterbefall);I04573;m;1872;Schneider;Schneider;Bekleidung, Schuhe, Leder;Hermann Sträterhoff, Schneider u. Elisabeth Bergmann
 HOR_KB008_2-017-02;Vater (Sterbefall);I04788;m;1872;Maurer;Maurer;Bauhandwerk;Adolph Beste, Maurer u. Theresia Isenberg
 HOR_KB008_2-017-03;Ehepartner (Sterbefall);I04426;m;1872;Besenbinder;Korb- und Bürstenmacher;Holzhandwerk;Franz Beste, Besenbinder?
-HOR_KB008_2-017-04;Vater (Sterbefall);M:HOR_KB008_2-017-04:Vater (Sterbefall);m;1872;Bäcker;Bäcker;Nahrung, Brauen, Brennen;Hermann Sindern, Bäcker u. Bernardine Bönte
+HOR_KB008_2-017-04;Vater (Sterbefall);I04868;m;1872;Bäcker;Bäcker;Nahrung, Brauen, Brennen;Hermann Sindern, Bäcker u. Bernardine Bönte
 HOR_KB008_2-017-05;Vater (Sterbefall);M:HOR_KB008_2-017-05:Vater (Sterbefall);m;1872;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;August Wiesinger, Tagelöhner u. Anna Maria Huster
 HOR_KB008_2-018-01;Vater (Sterbefall);M:HOR_KB008_2-018-01:Vater (Sterbefall);m;1872;Maurermeister;Maurer;Bauhandwerk;Martin Tronberend?, Maurermeister u. Gertrud Schwer?
 HOR_KB008_2-018-01;Verstorbene(r);I05797;m;1872;Lehrer;Lehrer;Kirche, Schule;Lehrer
@@ -1775,7 +1779,7 @@ STA_H_1876-013;Vater (Braut);I04251;m;1876;Schmiedemeister;Schmied;Metall, Masch
 STA_H_1876-013;Vater (Bräutigam);I05092;m;1876;Drechsler;Drechsler;Holzhandwerk;Drechsler? Johann Peter Hoppmann & † Gertrud geb. Winkelmann
 STA_H_1876-017;Braut;I05882;w;1876;Haushälterin;Haushälterin;Tagelöhner, Arbeiter, Gesinde;Haushälterin
 STA_H_1876-017;Bräutigam;I04868;m;1876;Sattler;Sattler;Bekleidung, Schuhe, Leder;Sattler?
-STA_H_1876-017;Vater (Braut);N:wilh:sindern;m;1876;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tagelöhner Wilhelm Sindern & Carolina Schlüter, wohnh. Mecki
+STA_H_1876-017;Vater (Braut);I04947;m;1876;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tagelöhner Wilhelm Sindern & Carolina Schlüter, wohnh. Mecki
 STA_S_1876-020;Vater (Sterbefall);I05831;m;1876;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Sohn des Tagelöhners Johann Ferdinand Lucas und dessen Ehefrau geb. A
 STA_S_1876-037;Vater (Sterbefall);I05825;m;1876;Tagelöhners;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tochter des Tagelöhners Johann Heuster und seiner Ehefrau geborene Josep
 STA_S_1876-039;Vater (Sterbefall);I05801;m;1876;Müllers;Müller;Nahrung, Brauen, Brennen;Tochter des Müllers Bernard Abenath (augenblicklich Soldat in Hannover) 
@@ -1850,7 +1854,7 @@ HOR_KB007-031-01;Vater (Taufe);I05901;m;1878;Schneider;Schneider;Bekleidung, Sch
 HOR_KB007-031-02;Vater (Taufe);I05801;m;1878;Bergmann;Bergmann;Bergbau;Vater Bergmann
 HOR_KB008_1-005-01;Bräutigam;I05918;m;1878;Dachdecker;Dachdecker;Bauhandwerk;Dachdecker
 HOR_KB008_1-005-01;Vater (Braut);M:HOR_KB008_1-005-01:Vater (Braut);m;1878;Weber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);er Christoph Breukmann?, Weber in Ahsen
-HOR_KB008_1-005-01;Vater (Bräutigam);M:HOR_KB008_1-005-01:Vater (Bräutigam);m;1878;Dachdecker;Dachdecker;Bauhandwerk;Vater Friedrich Bese?, Dachdecker in Horneburg
+HOR_KB008_1-005-01;Vater (Bräutigam);I05234;m;1878;Dachdecker;Dachdecker;Bauhandwerk;Vater Friedrich Buse, Dachdecker in Horneburg
 HOR_KB008_1-005-02;Bräutigam;I05920;m;1878;Ackerer;Ackerer, Landwirt;Landwirtschaft;Ackerer
 HOR_KB008_1-005-02;Vater (Braut);I04256;m;1878;Musikant;Musikant;Musik;Vater Theodor Spörkel, Musikant
 HOR_KB008_1-005-02;Vater (Bräutigam);M:HOR_KB008_1-005-02:Vater (Bräutigam);m;1878;Ackerer;Ackerer, Landwirt;Landwirtschaft;Vater Adolph Neveling, Ackerer in Horneburg
@@ -2060,7 +2064,7 @@ STA_S_1883-063;Vater (Sterbefall);I04223;m;1883;Ackerer;Ackerer, Landwirt;Landwi
 STA_S_1883-063;Verstorbene(r);I05642;m;1883;Bäckergeselle;Bäcker;Nahrung, Brauen, Brennen;Bäckergeselle
 STA_S_1883-064;Verstorbene(r);I03876;m;1883;Schneider;Schneider;Bekleidung, Schuhe, Leder;Schneider
 STA_S_1883-068;Verstorbene(r);I06030;m;1883;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirt?
-STA_S_1883-085;Vater (Sterbefall);N:herm:kuper;m;1883;Holzschuhmachers;Holzschuhmacher;Bekleidung, Schuhe, Leder;Sohn des Holzschuhmachers Hermann Küper und der Catharina geb. Olde?,
+STA_S_1883-085;Vater (Sterbefall);I04929;m;1883;Holzschuhmachers;Holzschuhmacher;Bekleidung, Schuhe, Leder;Sohn des Holzschuhmachers Hermann Küper und der Catharina geb. Olde?,
 STA_S_1883-101;Vater (Sterbefall);I05724;m;1883;Wirts;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Tochter des Wirts Wilhelm Kurig? und der Gertrud geb. Stoltenbauer?, zu 
 STA_S_1883-103;Verstorbene(r);I06042;m;1883;Händler;Kaufmann, Händler;Handel, Gastwirtschaft, Verkehr;Händler
 STA_S_1912-104;Vater (Sterbefall);I05637;m;1883;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Sohn der † Eheleute Tagelöhner Johann Philipp Saarmann und Lisette? geb. Hövener
@@ -2257,7 +2261,7 @@ HOR_KB008_1-010-01;Vater (Bräutigam);M:HOR_KB008_1-010-01:Vater (Bräutigam);m;
 HOR_KB008_2-040-01;Verstorbene(r);I05092;m;1887;Müller;Müller;Nahrung, Brauen, Brennen;Müller?
 HOR_KB008_2-040-03;Vater (Sterbefall);I05224;m;1887;Schuhmacher;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Joseph Behler, Schuhmacher? u. Elis. Wessener?
 HOR_KB008_2-040-04;Vater (Sterbefall);I05812;m;1887;Schneider;Schneider;Bekleidung, Schuhe, Leder;Heinrich Teigeler, Schneider u. Agnes Ketteler
-HOR_KB008_2-040-05;Verstorbene(r);I06125;m;1887;Ackerer;Ackerer, Landwirt;Landwirtschaft;Ackerer
+HOR_KB008_2-040-05;Verstorbene(r);I04806;m;1887;Ackerer;Ackerer, Landwirt;Landwirtschaft;Ackerer
 HOR_KB008_2-040-09;Vater (Sterbefall);I05863;m;1887;Maurer;Maurer;Bauhandwerk;Johann Wieland, Maurer?
 HOR_KB008_2-041-01;Vater (Sterbefall);I05158;m;1887;Aufseher;Aufseher;Sonstige;Fritz Spörkel, Aufseher
 HOR_KB008_2-041-03;Vater (Sterbefall);I05224;m;1887;Schuhmacher;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Joseph Behler, Schuhmacher? (Schenkwirth?)
@@ -2269,18 +2273,19 @@ STA_S_1887-028;Vater (Sterbefall);N:melc:hopman;m;1887;Musikus;Musikant;Musik;So
 STA_S_1887-028;Verstorbene(r);I05092;m;1887;Musikus;Musikant;Musik;Musikus
 STA_S_1887-041;Vater (Sterbefall);I05224;m;1887;Hülfsbahnwärters;Eisenbahn, Post;Handel, Gastwirtschaft, Verkehr;Tochter des Hülfsbahnwärters Joseph Behler und der Lisette geb. Wesener,
 STA_S_1887-043;Vater (Sterbefall);I05812;m;1887;Schneiders;Schneider;Bekleidung, Schuhe, Leder;Tochter des Schneiders Heinrich Theigeler und der Agnes Kettler
-STA_S_1887-047;Verstorbene(r);I06125;m;1887;Ackerer;Ackerer, Landwirt;Landwirtschaft;Ackerer
+STA_S_1887-047;Verstorbene(r);I04806;m;1887;Ackerer;Ackerer, Landwirt;Landwirtschaft;Ackerer
 STA_S_1887-054;Vater (Sterbefall);I04662;m;1887;Ackerers;Ackerer, Landwirt;Landwirtschaft;Tochter des Ackerers Franz Küper und der Maria geb. Burstedde?, zu Horne
 STA_S_1887-061;Vater (Sterbefall);I05901;m;1887;Schneiders;Schneider;Bekleidung, Schuhe, Leder;Tochter des Schneiders Heinrich Sindern und der Josephine geb. Ketteler,
 STA_S_1887-072;Vater (Sterbefall);I05863;m;1887;Maurers;Maurer;Bauhandwerk;Sohn des Maurers Johann Wieland und der Sibilla geb. Hofzumberge, zu 
 STA_S_1887-087;Vater (Sterbefall);I05158;m;1887;Anstreichers;Anstreicher, Maler;Bauhandwerk;Sohn des Anstreichers Friedrich Spörkel und der Lena geb. Tappe, zu H
 STA_S_1887-109;Verstorbene(r);I05102;m;1887;Wirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirth
 STA_S_1887-110;Vater (Sterbefall);I05224;m;1887;Bahnarbeiters;Eisenbahn, Post;Handel, Gastwirtschaft, Verkehr;Sohn des Bahnarbeiters Joseph Adolph Behler und der Lisette geb. Wese
+STA_S_1907-068;Vater (Sterbefall);I04806;m;1887;Sattler;Sattler;Bekleidung, Schuhe, Leder;rg verstorbenen Eheleute Sattler Adolf Schwalvenberg und Elisabeth geb. Bleiming
 HOR_KB007-047-04;Vater (Taufe);I06083;m;1888;Bergmann;Bergmann;Bergbau;Vater Bergmann
 HOR_KB007-047-05;Vater (Taufe);I06099;m;1888;Taglöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Vater Taglöhner
 HOR_KB007-047-06;Vater (Taufe);I05653;m;1888;Dachdecker;Dachdecker;Bauhandwerk;Vater Dachdecker
 HOR_KB007-047-07;Vater (Taufe);I05790;m;1888;Schneider;Schneider;Bekleidung, Schuhe, Leder;Vater Schneider
-HOR_KB007-047-08;Vater (Taufe);I06162;m;1888;Schuhmacher;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Vater Schuhmacher
+HOR_KB007-047-08;Vater (Taufe);I05716;m;1888;Schuhmacher;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Vater Schuhmacher
 HOR_KB007-047-09;Vater (Taufe);I05281;m;1888;Gastwirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Vater Gastwirth
 HOR_KB007-048-01;Vater (Taufe);I06079;m;1888;Lehrer;Lehrer;Kirche, Schule;Vater Lehrer
 HOR_KB007-048-02;Vater (Taufe);I06132;m;1888;Schneider;Schneider;Bekleidung, Schuhe, Leder;Vater Schneider
@@ -2292,7 +2297,7 @@ HOR_KB008_1-010-03;Vater (Braut);I04586;m;1888;Ackerer;Ackerer, Landwirt;Landwir
 HOR_KB008_1-010-03;Vater (Bräutigam);I04413;m;1888;Bäcker;Bäcker;Nahrung, Brauen, Brennen;ater Heinrich Stratmann, Bäcker in Horneburg
 HOR_KB008_1-010-04;Bräutigam;I05716;m;1888;Schuhmacher;Schuster, Schuhmacher;Bekleidung, Schuhe, Leder;Schuhmacher
 HOR_KB008_1-010-04;Vater (Braut);M:HOR_KB008_1-010-04:Vater (Braut);m;1888;Kötter;Kötter;Landwirtschaft;Vater Bernard Krimpmann, Kötter in Meckinghoven
-HOR_KB008_1-010-04;Vater (Bräutigam);I05234;m;1888;Dachdecker;Dachdecker;Bauhandwerk;Vater Friedrich Bese?, Dachdecker in Horneburg
+HOR_KB008_1-010-04;Vater (Bräutigam);I05234;m;1888;Dachdecker;Dachdecker;Bauhandwerk;Vater Friedrich Buse, Dachdecker in Horneburg
 HOR_KB008_2-041-04;Verstorbene(r);I06146;m;1888;Holzschneider;Holzarbeiter;Holzhandwerk;Holzschneider?
 HOR_KB008_2-041-06;Verstorbene(r);I06147;m;1888;Landwirth;Ackerer, Landwirt;Landwirtschaft;Landwirth
 HOR_KB008_2-041-07;Ehepartner (Sterbefall);I05286;m;1888;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Wilh. Ketteler, Tagelöhner
@@ -2311,7 +2316,7 @@ STA_H_1888-034;Vater (Bräutigam);N:joha:anton;m;1888;Ackerer;Ackerer, Landwirt;
 STA_S_1888-007;Verstorbene(r);I06146;m;1888;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tagelöhner
 STA_S_1888-012;Vater (Sterbefall);I05057;m;1888;Händlers;Kaufmann, Händler;Handel, Gastwirtschaft, Verkehr;Tochter des Händlers Joseph Ketteler und der Franziska Schwarzhoff
 STA_S_1888-015;Verstorbene(r);I06147;m;1888;Landwirt;Ackerer, Landwirt;Landwirtschaft;Landwirt
-STA_S_1888-049;Vater (Sterbefall);N:hein:sindern;m;1888;Schneiders;Schneider;Bekleidung, Schuhe, Leder;Sohn des Schneiders Heinrich Sindern und der Josephine geb. Ketteler,
+STA_S_1888-049;Vater (Sterbefall);I05901;m;1888;Schneiders;Schneider;Bekleidung, Schuhe, Leder;Sohn des Schneiders Heinrich Sindern und der Josephine geb. Ketteler,
 STA_S_1888-061;Vater (Sterbefall);I05790;m;1888;Schneiders;Schneider;Bekleidung, Schuhe, Leder;Tochter des Schneiders Joseph Tüllmann und der Maria geb. Schlips?, zu H
 STA_S_1888-081;Vater (Sterbefall);N:jose:klaus;m;1888;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Joseph Klaus und der Carolina geb. Brenkmann?, zu 
 STA_S_1888-091;Vater (Sterbefall);I03584;m;1888;Ackerers;Ackerer, Landwirt;Landwirtschaft;Sohn des Ackerers Joseph Halstrick und der Clara geb. Holtermann
@@ -2377,8 +2382,8 @@ HOR_KB008_2-043-08;Verstorbene(r);I04251;m;1890;Schmied;Schmied;Metall, Maschine
 HOR_KB008_2-043-10;Ehepartner (Sterbefall);M:HOR_KB008_2-043-10:Ehepartner (Sterbefall);m;1890;Bergmann;Bergmann;Bergbau;Hermann Rennekamp?, Bergmann
 HOR_KB008_2-044-01;Verstorbene(r);I06220;m;1890;Bergmann;Bergmann;Bergbau;Bergmann
 HOR_KB008_2-047-10;Ehepartner (Sterbefall);I04251;m;1890;Schmied;Schmied;Metall, Maschinen;(Theod.) Wilhelm Elfert, Schmied
-STA_H_1890-027;Braut;I06213;w;1890;Dienstmagd;Magd;Tagelöhner, Arbeiter, Gesinde;Dienstmagd
-STA_H_1890-027;Bräutigam;I06212;m;1890;Schmied;Schmied;Metall, Maschinen;Schmied
+STA_H_1890-027;Braut;I06216;w;1890;Dienstmagd;Magd;Tagelöhner, Arbeiter, Gesinde;Dienstmagd
+STA_H_1890-027;Bräutigam;I06215;m;1890;Schmied;Schmied;Metall, Maschinen;Schmied
 STA_H_1890-027;Vater (Bräutigam);N:hein:busman;m;1890;Ziegelbrenner;Ziegler;Bauhandwerk;Ziegelbrenner Heinrich Bußmann & Elisabeth geb. Mollia?, woh
 STA_H_1890-031;Braut;I06218;w;1890;Dienstmagd;Magd;Tagelöhner, Arbeiter, Gesinde;Dienstmagd
 STA_H_1890-031;Bräutigam;I06217;m;1890;Bergmann;Bergmann;Bergbau;Bergmann
@@ -2637,7 +2642,7 @@ STA_H_1894-017;Bräutigam;I06369;m;1894;Küster;Küster;Kirche, Schule;Küster?
 STA_H_1894-044;Bräutigam;I06393;m;1894;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tagelöhner
 STA_S_1894-022;Vater (Sterbefall);I04662;m;1894;Holzschuhmachers;Holzschuhmacher;Bekleidung, Schuhe, Leder;Sohn des Holzschuhmachers Franz? Bergforth (genannt Küper) und der An
 STA_S_1894-022;Verstorbene(r);I05736;m;1894;Sattler;Sattler;Bekleidung, Schuhe, Leder;Sattler
-STA_S_1894-025;Vater (Sterbefall);N:joha:lucas;m;1894;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Sohn der Eheleute Tagelöhner Johann Lucas und Anna Maria geb. Albert zu Henric
+STA_S_1894-025;Vater (Sterbefall);I05831;m;1894;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Sohn der Eheleute Tagelöhner Johann Lucas und Anna Maria geb. Albert zu Henric
 STA_S_1894-025;Verstorbene(r);I06358;m;1894;Bergmann;Bergmann;Bergbau;Bergmann
 STA_S_1894-039;Vater (Sterbefall);I06037;m;1894;Bergmanns;Bergmann;Bergbau;Tochter des Bergmanns Hermann Brauckmann? und der Anzeigenden Gertrud ge
 HOR_KB007-060-01;Vater (Taufe);I06397;m;1895;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Vater Arbeiter
@@ -2907,6 +2912,7 @@ HOR_KB008_2-053-06;Ehepartner (Sterbefall);M:HOR_KB008_2-053-06:Ehepartner (Ster
 HOR_KB008_2-053-07;Verstorbene(r);I06550;m;1899;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tagelöhner
 HOR_KB008_2-053-08;Vater (Sterbefall);I06283;m;1899;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Wilh. Lucas, Arbeiter u. Auguste Großponnatke?, Horneburg
 HOR_KB008_2-053-09;Verstorbene(r);I05063;m;1899;Wirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirth
+HOR_KB008_2-053-11;Ehepartner (Sterbefall);I05063;m;1899;Wirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wilh. Sinder, Wirth
 HOR_KB008_2-054-01;Vater (Sterbefall);M:HOR_KB008_2-054-01:Vater (Sterbefall);m;1899;Höfner;Colon, Höfner;Landwirtschaft;… Honneke, Höfner?, Erkenschwick
 HOR_KB008_2-054-03;Vater (Sterbefall);M:HOR_KB008_2-054-03:Vater (Sterbefall);m;1899;Höfner;Colon, Höfner;Landwirtschaft;… Honneke, Höfner?, Erkenschwick
 HOR_KB008_2-054-04;Vater (Sterbefall);I05735;m;1899;Küster;Küster;Kirche, Schule;Joh. Möller, Küster, Horneburg
@@ -2921,6 +2927,7 @@ STA_S_1899-045;Verstorbene(r);I06550;m;1899;Tagelöhner;Tagelöhner;Tagelöhner,
 STA_S_1899-051;Verstorbene(r);I05063;m;1899;Wirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirth
 STA_S_1899-105;Vater (Sterbefall);I05735;m;1899;Küster;Küster;Kirche, Schule;neburg lebenden Eheleute Küster Johannes Möller und Maria geb. Beckmann?
 STA_S_1899-134;Vater (Sterbefall);N:hube:stratman;m;1899;Bäckers;Bäcker;Nahrung, Brauen, Brennen;Tochter des Bäckers Hubert Stratmann, wohnhaft zu Horneburg, und dessen 
+STA_S_1901-087;Vater (Sterbefall);I05063;m;1899;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;rg verstorbenen Eheleute Wirt Wilhelm Linder? und Antonetta geb. Bönte?
 STA_S_1911-058;Vater (Sterbefall);I04424;m;1899;Ackerer;Ackerer, Landwirt;Landwirtschaft;Sohn der † Eheleute Ackerer Friedrich Fleitmann und Bernardina geb. Bäcker, zule
 STA_S_1916-109;Vater (Sterbefall);I04424;m;1899;Postagenten;Eisenbahn, Post;Handel, Gastwirtschaft, Verkehr;Tochter des verstorbenen Postagenten? Gottfried Fleitmann und seiner verstorbenen Ehe
 HOR_KB007-069-03;Vater (Taufe);I06347;m;1900;Bergmann;Bergmann;Bergbau;Vater Bergmann
@@ -3071,8 +3078,8 @@ HOR_KB008_2-056-08;Vater (Sterbefall);I05346;m;1901;Bäcker;Bäcker;Nahrung, Bra
 HOR_KB008_2-056-10;Verstorbene(r);I06712;m;1901;Pfarrer;Pfarrer, Kaplan;Kirche, Schule;Pfarrer in Horneburg
 HOR_KB008_2-056-11;Verstorbene(r);I05768;m;1901;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirt in Horneburg
 HOR_KB008_2-056-12;Vater (Sterbefall);I06686;m;1901;Ackerer;Ackerer, Landwirt;Landwirtschaft;Joh. Stratkemper, Ackerer u. Bergmann, Rapen
-HOR_KB008_2-056-13;Vater (Sterbefall);M:HOR_KB008_2-056-13:Vater (Sterbefall);m;1901;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Wilh. Lucas, Arbeiter, Horneburg
-HOR_KB008_2-057-01;Vater (Sterbefall);M:HOR_KB008_2-057-01:Vater (Sterbefall);m;1901;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wilhelm Sinder, Wirt und Bauunternehmer?, Horneburg
+HOR_KB008_2-056-13;Vater (Sterbefall);I06283;m;1901;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Wilh. Lucas, Arbeiter, Horneburg
+HOR_KB008_2-057-01;Vater (Sterbefall);I05784;m;1901;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wilhelm Sinder, Wirt und Bauunternehmer?, Horneburg
 HOR_KB008_2-057-02;Vater (Sterbefall);I05586;m;1901;Dachdecker;Dachdecker;Bauhandwerk;Heinrich Stimberg, Dachdecker u. Maria geb. Brinkert
 STA_S_1901-012;Verstorbene(r);I06676;m;1901;Korbmacher;Korb- und Bürstenmacher;Holzhandwerk;Korbmacher?
 STA_S_1901-018;Verstorbene(r);I06393;m;1901;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tagelöhner
@@ -3080,10 +3087,10 @@ STA_S_1901-025;Vater (Sterbefall);I06076;m;1901;Bergmanns;Bergmann;Bergbau;Tocht
 STA_S_1901-034;Vater (Sterbefall);I06645;m;1901;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Wilhelm Röling und Theresia geb. Lücke, zu Hornebu
 STA_S_1901-067;Vater (Sterbefall);I05346;m;1901;Bäckermeisters;Bäcker;Nahrung, Brauen, Brennen;Sohn des Bäckermeisters Hubert Stratmann, Horneburg Nr. 4, und dessen
 STA_S_1901-084;Verstorbene(r);I06712;m;1901;Pfarrer;Pfarrer, Kaplan;Kirche, Schule;Pfarrer
-STA_S_1901-087;Verstorbene(r);I06715;m;1901;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirt
+STA_S_1901-087;Verstorbene(r);I05768;m;1901;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirt
 STA_S_1901-098;Vater (Sterbefall);N:jose:mer;m;1901;Ackerers;Ackerer, Landwirt;Landwirtschaft;Tochter des Ackerers Josef Meer und Elisabeth geb. Schülken, zu Hornebur
-STA_S_1901-104;Vater (Sterbefall);N:wilh:lucas;m;1901;Holzarbeiters;Holzarbeiter;Holzhandwerk;Sohn des Holzarbeiters Wilhelm Lucas und Auguste geb. Großhonnacker?,
-STA_S_1901-109;Vater (Sterbefall);N:wilh:linder;m;1901;Bautechnikers;Bauunternehmer, Baumeister;Bauhandwerk;Sohn des Bautechnikers Wilhelm Linder? und Clementine geb. Müller, zu
+STA_S_1901-104;Vater (Sterbefall);I06283;m;1901;Holzarbeiters;Holzarbeiter;Holzhandwerk;Sohn des Holzarbeiters Wilhelm Lucas und Auguste geb. Großhonnacker?,
+STA_S_1901-109;Vater (Sterbefall);I05784;m;1901;Bautechnikers;Bauunternehmer, Baumeister;Bauhandwerk;Sohn des Bautechnikers Wilhelm Linder? und Clementine geb. Müller, zu
 STA_S_1901-110;Vater (Sterbefall);I05586;m;1901;Dachdeckers;Dachdecker;Bauhandwerk;Sohn des Dachdeckers? Heinrich Stimberg und Maria geb. Brinkert, zu H
 HOR_KB007-074-01;Vater (Taufe);I06369;m;1902;Küster;Küster;Kirche, Schule;Vater Küster?
 HOR_KB007-074-02;Vater (Taufe);I06435;m;1902;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Vater Tagelöhner
@@ -3188,7 +3195,7 @@ HOR_KB007-078-04;Vater (Taufe);I05866;m;1903;Bergmann;Bergmann;Bergbau;Vater Ber
 HOR_KB007-078-05;Vater (Taufe);I06868;m;1903;Bergmann;Bergmann;Bergbau;Vater Bergmann
 HOR_KB007-078-06;Vater (Taufe);I06588;m;1903;Landwirth;Ackerer, Landwirt;Landwirtschaft;Vater Landwirth
 HOR_KB007-078-07;Vater (Taufe);I06369;m;1903;Küster;Küster;Kirche, Schule;Vater Küster?
-HOR_KB007-078-08;Vater (Taufe);I06212;m;1903;Maschinist;Maschinist;Metall, Maschinen;Vater Maschinist
+HOR_KB007-078-08;Vater (Taufe);I06215;m;1903;Maschinist;Maschinist;Metall, Maschinen;Vater Maschinist
 HOR_KB007-079-01;Vater (Taufe);I06875;m;1903;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Vater Arbeiter
 HOR_KB007-079-02;Vater (Taufe);I05703;m;1903;Schneider;Schneider;Bekleidung, Schuhe, Leder;Vater Schneider
 HOR_KB007-079-03;Vater (Taufe);I06704;m;1903;Gastwirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Vater Gastwirth
@@ -3241,7 +3248,7 @@ HOR_KB008_2-060-01;Vater (Sterbefall);I05866;m;1903;Bergmann;Bergmann;Bergbau;Jo
 HOR_KB008_2-060-02;Vater (Sterbefall);I05647;m;1903;Bergmann;Bergmann;Bergbau;Hermann Schulte, Bergmann
 HOR_KB008_2-060-03;Vater (Sterbefall);M:HOR_KB008_2-060-03:Vater (Sterbefall);m;1903;Bergmann;Bergmann;Bergbau;… Bergmann, Ackerer, Rapen
 HOR_KB008_2-060-04;Vater (Sterbefall);M:HOR_KB008_2-060-04:Vater (Sterbefall);m;1903;Bergmann;Bergmann;Bergbau;Jos. Dolny?, Bergmann, Erkenschwick
-HOR_KB008_2-060-05;Vater (Sterbefall);I06212;m;1903;Schmied;Schmied;Metall, Maschinen;Jos. Bussmann, Schmied, Horneburg
+HOR_KB008_2-060-05;Vater (Sterbefall);I06215;m;1903;Schmied;Schmied;Metall, Maschinen;Jos. Bussmann, Schmied, Horneburg
 HOR_KB008_2-060-06;Vater (Sterbefall);M:HOR_KB008_2-060-06:Vater (Sterbefall);m;1903;Zimmermann;Zimmermann;Holzhandwerk;… Tillmann, Zimmermann, Erkenschwick
 HOR_KB008_2-060-07;Vater (Sterbefall);I05879;m;1903;Vorarbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Idelmann gt. Schonebeck, Vorarbeiter, Horneburg
 HOR_KB008_2-060-08;Vater (Sterbefall);I05906;m;1903;Bergmann;Bergmann;Bergbau;… Fimpler, Bergmann, Horneburg
@@ -3251,7 +3258,7 @@ HOR_KB008_2-061-02;Vater (Sterbefall);M:HOR_KB008_2-061-02:Vater (Sterbefall);m;
 HOR_KB008_2-061-03;Ehepartner (Sterbefall);I06516;m;1903;Bergmann;Bergmann;Bergbau;Heinrich Havermann, Bergmann
 HOR_KB008_2-061-04;Vater (Sterbefall);I06891;m;1903;Bergmann;Bergmann;Bergbau;Wilh. Runge, Bergmann, Horneburg
 HOR_KB008_2-061-05;Ehepartner (Sterbefall);M:HOR_KB008_2-061-05:Ehepartner (Sterbefall);m;1903;Höfner;Colon, Höfner;Landwirtschaft;eckbauer? gnt. Stimberg, Höfner
-HOR_KB008_2-061-06;Vater (Sterbefall);M:HOR_KB008_2-061-06:Vater (Sterbefall);m;1903;Wirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wilh. Sinder, Wirth, Horneburg
+HOR_KB008_2-061-06;Vater (Sterbefall);I05784;m;1903;Wirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wilh. Sinder, Wirth, Horneburg
 HOR_KB008_2-061-07;Verstorbene(r);I05724;m;1903;Wirth;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirth in Horneburg
 HOR_KB008_2-061-09;Vater (Sterbefall);M:HOR_KB008_2-061-09:Vater (Sterbefall);m;1903;Hauer;Bergmann;Bergbau;… Styzza (Styza), Hauer?, Rapen
 STA_S_1903-018;Verstorbene(r);I06116;w;1903;Näherin;Näherin, Schneiderin;Bekleidung, Schuhe, Leder;Näherin
@@ -3392,11 +3399,11 @@ HOR_KB009_2-006-08;Vater (Sterbefall);M:HOR_KB009_2-006-08:Vater (Sterbefall);m;
 HOR_KB009_2-006-09;Vater (Sterbefall);M:HOR_KB009_2-006-09:Vater (Sterbefall);m;1905;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Wolff
 HOR_KB009_2-007-01;Vater (Sterbefall);I06817;m;1905;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Hölter
 HOR_KB009_2-007-02;Vater (Sterbefall);I05703;m;1905;Schneiders;Schneider;Bekleidung, Schuhe, Leder;Kind des Schneiders Sträterhoff
-HOR_KB009_2-007-03;Vater (Sterbefall);N:fran:kuper;m;1905;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Franz Küper
+HOR_KB009_2-007-03;Vater (Sterbefall);I05982;m;1905;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Franz Küper
 HOR_KB009_2-007-04;Verstorbene(r);I05586;m;1905;Dachdecker;Dachdecker;Bauhandwerk;Dachdecker
 HOR_KB009_2-007-06;Vater (Sterbefall);N:wilh:stratman;m;1905;Arbeiters;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Kind des Arbeiters Wilh. Stratmann
 HOR_KB009_2-007-07;Vater (Sterbefall);M:HOR_KB009_2-007-07:Vater (Sterbefall);m;1905;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Dalpars?
-STA_S_1905-011;Ehepartner (Sterbefall);N:herm:koch;m;1905;Weber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);tet mit dem Anzeigenden, Weber Hermann Koch
+STA_S_1905-011;Ehepartner (Sterbefall);I05413;m;1905;Weber;Leinweber, Weber;Textil (Weben, Spinnen, Färben);tet mit dem Anzeigenden, Weber Hermann Koch
 STA_S_1905-011;Vater (Sterbefall);N:adol:sindern;m;1905;Kötter;Kötter;Landwirtschaft;Tochter der Eheleute Kötter Adolf Sindern und Elisabeth geb. Lehnke?, wohnhaft zu
 STA_S_1905-062;Verstorbene(r);I06083;m;1905;Bergmann;Bergmann;Bergbau;Bergmann
 STA_S_1905-143;Verstorbene(r);I05586;m;1905;Dachdecker;Dachdecker;Bauhandwerk;Dachdecker
@@ -3501,7 +3508,7 @@ HOR_KB009_2-013-06;Vater (Sterbefall);M:HOR_KB009_2-013-06:Vater (Sterbefall);m;
 HOR_KB009_2-013-07;Vater (Sterbefall);I06347;m;1907;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Wil. Saarmann
 HOR_KB009_2-013-08;Vater (Sterbefall);N:joh:arndt;m;1907;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Joh. Arndt
 HOR_KB009_2-013-09;Verstorbene(r);I07249;m;1907;Berginvalide;Berginvalide;Bergbau;Berginvalide
-HOR_KB009_2-013-10;Vater (Sterbefall);N:wilh:sinder;m;1907;Arbeiters;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Kind des Arbeiters? Wilhelm Sinder?
+HOR_KB009_2-013-10;Vater (Sterbefall);I05962;m;1907;Arbeiters;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Kind des Arbeiters? Wilhelm Sinder?
 STA_S_1907-018;Verstorbene(r);I04923;m;1907;Schneidermeister;Schneider;Bekleidung, Schuhe, Leder;Schneidermeister
 STA_S_1907-068;Verstorbene(r);I05380;w;1907;Haushälterin;Haushälterin;Tagelöhner, Arbeiter, Gesinde;Haushälterin
 STA_S_1907-105;Vater (Sterbefall);N:stef:kaczmarek;m;1907;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Stephan Kaczmarek und seiner Ehefrau Louise geb. A
@@ -3509,7 +3516,7 @@ STA_S_1907-107;Vater (Sterbefall);M:STA_S_1907-107:Vater (Sterbefall);m;1907;Ber
 STA_S_1907-115;Vater (Sterbefall);N:teod:kalkowsky;m;1907;Bergmanns;Bergmann;Bergbau;Tochter des Bergmanns Theodor Kalkowsky und seiner Ehefrau Berta? geb. I
 STA_S_1907-145;Vater (Sterbefall);I06891;m;1907;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Wilhelm Runge und seiner Ehefrau Theresia geb. Sch
 STA_S_1907-158;Vater (Sterbefall);I06347;m;1907;Zimmerhauers;Bergmann;Bergbau;Tochter des Zimmerhauers Philipp Saarmann und dessen Ehefrau Maria geb. 
-STA_S_1907-169;Vater (Sterbefall);N:wilh:sinder;m;1907;Bäckers;Bäcker;Nahrung, Brauen, Brennen;Sohn des Bäckers Wilhelm Sinder? und dessen Ehefrau Antonie Martha ge
+STA_S_1907-169;Vater (Sterbefall);I05962;m;1907;Bäckers;Bäcker;Nahrung, Brauen, Brennen;Sohn des Bäckers Wilhelm Sinder? und dessen Ehefrau Antonie Martha ge
 HOR_KB009_1-010-03;Vater (Bräutigam);N:frit:bomholt;m;1908;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tagelöhner Fritz Bomholt & Franziska Frickhoff? in Klostern 
 HOR_KB009_1-010-06;Vater (Braut);N:teod:frentrup;m;1908;Tagelöhner;Tagelöhner;Tagelöhner, Arbeiter, Gesinde;Tagelöhner Theodor Frentrup & Elisabeth Wember in Rapen
 HOR_KB009_1-010-06;Vater (Bräutigam);N:wilh:pieper;m;1908;Zimmerer;Zimmermann;Holzhandwerk;Zimmerer Wilh. Pieper & Anna Thies in Olfen
@@ -3548,7 +3555,7 @@ HOR_KB009_2-016-04;Vater (Sterbefall);M:HOR_KB009_2-016-04:Vater (Sterbefall);m;
 HOR_KB009_2-016-05;Vater (Sterbefall);M:HOR_KB009_2-016-05:Vater (Sterbefall);m;1908;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Schröder
 HOR_KB009_2-016-06;Verstorbene(r);I07302;m;1908;Bergmann;Bergmann;Bergbau;Bergmann
 HOR_KB009_2-016-07;Vater (Sterbefall);M:HOR_KB009_2-016-07:Vater (Sterbefall);m;1908;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Block
-HOR_KB009_2-016-09;Vater (Sterbefall);M:HOR_KB009_2-016-09:Vater (Sterbefall);m;1908;Arbeiters;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Kind des Arbeiters Lukas
+HOR_KB009_2-016-09;Vater (Sterbefall);I06283;m;1908;Arbeiters;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Kind des Arbeiters Lukas
 HOR_KB009_2-016-10;Vater (Sterbefall);M:HOR_KB009_2-016-10:Vater (Sterbefall);m;1908;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Karbar?
 HOR_KB009_2-017-01;Vater (Sterbefall);M:HOR_KB009_2-017-01:Vater (Sterbefall);m;1908;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Karbar?
 HOR_KB009_2-017-02;Vater (Sterbefall);M:HOR_KB009_2-017-02:Vater (Sterbefall);m;1908;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Karbar?
@@ -3576,7 +3583,7 @@ STA_S_1908-061;Vater (Sterbefall);I07234;m;1908;Bergmanns;Bergmann;Bergbau;Tocht
 STA_S_1908-073;Vater (Sterbefall);N:herm:penekamp;m;1908;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Hermann Pennekamp und seiner Ehefrau Pauline geb. 
 STA_S_1908-076;Vater (Sterbefall);N:wilh:elfert;m;1908;Maschinenbauers;Maschinist;Metall, Maschinen;Tochter des Maschinenbauers Wilhelm Elfert und seiner Ehefrau Anna Augus
 STA_S_1908-079;Vater (Sterbefall);N:herm:penekamp;m;1908;Bergmanns;Bergmann;Bergbau;Tochter des Bergmanns Hermann Pennekamp und seiner Ehefrau Pauline geb. 
-STA_S_1908-111;Vater (Sterbefall);N:wilh:lucas;m;1908;Invaliden;Invalide, Rentner;Rentner, Invalide;Sohn des Invaliden Wilhelm Lucas und seiner Ehefrau Auguste geb. Groß
+STA_S_1908-111;Vater (Sterbefall);I06283;m;1908;Invaliden;Invalide, Rentner;Rentner, Invalide;Sohn des Invaliden Wilhelm Lucas und seiner Ehefrau Auguste geb. Groß
 STA_S_1908-137;Verstorbene(r);I07324;m;1908;Invalide;Invalide, Rentner;Rentner, Invalide;Invalide
 STA_S_1908-144;Vater (Sterbefall);I06347;m;1908;Bergmann;Bergmann;Bergbau;Sohn der Eheleute Bergmann Philipp Saarmann und Maria geb. Lipperheide, wohnha
 STA_S_1908-144;Verstorbene(r);I07325;m;1908;Schreinerlehrling;Schreiner, Tischler;Holzhandwerk;Schreinerlehrling
@@ -3683,7 +3690,7 @@ STA_S_1910-097;Vater (Sterbefall);I04589;m;1910;Musikus;Musikant;Musik;Sohn der 
 STA_S_1910-097;Verstorbene(r);I05374;m;1910;Kaufmann;Kaufmann, Händler;Handel, Gastwirtschaft, Verkehr;Kaufmann
 STA_S_1910-102;Vater (Sterbefall);N:stan:kuleczka;m;1910;Bergmanns;Bergmann;Bergbau;Tochter des Bergmanns Stanislaus Kuleczka und seiner Ehefrau Anastasia g
 HOR_KB009_1-015-03;Vater (Braut);N:hein:liebing;m;1911;Bergmann;Bergmann;Bergbau;Bergmann Heinr. Liebing & Anna Weber in Habinghorst
-HOR_KB009_1-015-03;Vater (Bräutigam);N:wilh:lukas;m;1911;Holzarbeiter;Holzarbeiter;Holzhandwerk;Holzarbeiter Wilh. Lukas & Auguste Großhonacker? in Hornebur
+HOR_KB009_1-015-03;Vater (Bräutigam);I06283;m;1911;Holzarbeiter;Holzarbeiter;Holzhandwerk;Holzarbeiter Wilh. Lukas & Auguste Großhonacker in Horneburg
 HOR_KB009_1-015-05;Bräutigam;I07498;m;1911;Landwirt;Ackerer, Landwirt;Landwirtschaft;Landwirt in Rapen
 HOR_KB009_2-027-01;Vater (Sterbefall);M:HOR_KB009_2-027-01:Vater (Sterbefall);m;1911;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Pennekamp
 HOR_KB009_2-027-02;Vater (Sterbefall);M:HOR_KB009_2-027-02:Vater (Sterbefall);m;1911;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Dreischhoff
@@ -3714,7 +3721,7 @@ HOR_KB009_2-030-01;Vater (Sterbefall);M:HOR_KB009_2-030-01:Vater (Sterbefall);m;
 HOR_KB009_2-030-02;Vater (Sterbefall);M:HOR_KB009_2-030-02:Vater (Sterbefall);m;1911;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Szymanski
 HOR_KB009_2-030-03;Vater (Sterbefall);M:HOR_KB009_2-030-03:Vater (Sterbefall);m;1911;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Kloss
 HOR_KB009_2-030-04;Vater (Sterbefall);M:HOR_KB009_2-030-04:Vater (Sterbefall);m;1911;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Nowicki
-HOR_KB009_2-031-02;Vater (Sterbefall);N:wilh:sindern;m;1911;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Wilh. Sindern
+HOR_KB009_2-031-02;Vater (Sterbefall);I06043;m;1911;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Wilh. Sindern
 HOR_KB009_2-031-03;Vater (Sterbefall);N:jos:kedziora;m;1911;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Jos. Kedziora
 HOR_KB009_2-031-04;Vater (Sterbefall);N:rene:lote;m;1911;Landwirts;Ackerer, Landwirt;Landwirtschaft;Kind des Landwirts Rennefeld gen. Lötte
 HOR_KB009_2-031-05;Vater (Sterbefall);N:carl:hulsem;m;1911;Bergmanns;Bergmann;Bergbau;Kind des Bergmanns Carl Hülsem(ann)
@@ -3733,7 +3740,7 @@ STA_S_1911-119;Vater (Sterbefall);N:karl:klos;m;1911;Bergmanns;Bergmann;Bergbau;
 STA_S_1911-123;Vater (Sterbefall);N:geor:gotlich;m;1911;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Georg Göttlich und der Anna Katharina Elisabeth ge
 STA_S_1911-126;Vater (Sterbefall);N:herm:kalkowski;m;1911;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Hermann Kalkowski und der Amalie geb. Wetzel
 STA_S_1911-126;Verstorbene(r);I07520;m;1911;Bergmann;Bergmann;Bergbau;Bergmann
-STA_S_1911-156;Vater (Sterbefall);N:wilh:sindern;m;1911;Bergmanns;Bergmann;Bergbau;Tochter des Bergmanns Wilhelm Sindern und der Auguste Friederike geb. Ro
+STA_S_1911-156;Vater (Sterbefall);I06043;m;1911;Bergmanns;Bergmann;Bergbau;Tochter des Bergmanns Wilhelm Sindern und der Auguste Friederike geb. Ro
 HOR_KB009_1-016-01;Vater (Braut);I05203;m;1912;Böttcher;Faßbinder, Böttcher;Holzhandwerk;Böttcher Gottfried Behler & Dina Fleitmann in Horneburg
 HOR_KB009_1-016-01;Vater (Bräutigam);N:adol:trifterer;m;1912;Bäcker;Bäcker;Nahrung, Brauen, Brennen;Bäcker Adolf Triffterer & Josephine Ostermann in Bottrop
 HOR_KB009_1-016-03;Vater (Braut);I06079;m;1912;Lehrer;Lehrer;Kirche, Schule;Lehrer? Bernard Gellenbeck & Antonette Lucas in Horneburg
@@ -3829,7 +3836,7 @@ STA_S_1913-114;Verstorbene(r);I07646;w;1913;Tagelöhnerin;Tagelöhner;Tagelöhne
 STA_S_1913-115;Vater (Sterbefall);N:teod:groshohnacker;m;1913;Bergmann;Bergmann;Bergbau;Tochter der Eheleute Bergmann Theodor Großhohnacker und geb. Pennekamp (Vorname u
 HOR_KB009_1-018-02;Vater (Braut);M:HOR_KB009_1-018-02:Vater (Braut);m;1914;bauer;Ackerer, Landwirt;Landwirtschaft;ster (Stand unleserlich, …bauer?) & Franziska Schänzer?
 HOR_KB009_1-018-02;Vater (Bräutigam);I04442;m;1914;Invalide;Invalide, Rentner;Rentner, Invalide;Invalide Wilh. Schulte & Maria Schonlau
-HOR_KB009_1-018-03;Vater (Braut);I06215;m;1914;Wachtmeister;Soldat;Militär;Wachtmeister? Jos. Bussmann & Maria Katharina Behler in Horn
+HOR_KB009_1-018-03;Vater (Braut);I06215;m;1914;Maschinist;Maschinist;Metall, Maschinen;Maschinist Jos. Bussmann & Maria Katharina Behlert in Horneb
 HOR_KB009_1-018-03;Vater (Bräutigam);N:mati:kaczmarek;m;1914;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Arbeiter Mathias Kaczmarek & Elisab. Lawniczak in Elsenheim?
 HOR_KB009_1-018-04;Vater (Bräutigam);I06013;m;1914;Ackerer;Ackerer, Landwirt;Landwirtschaft;Wilh. Peveling, Ackerer? & Dina Spörkel
 HOR_KB009_1-018-08;Vater (Braut);I05863;m;1914;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirt Joh. Wieland & Sibilla Hoffzumberge in Horneburg
@@ -3881,7 +3888,7 @@ HOR_KB009_2-048-07;Verstorbene(r);I07736;m;1915;Tagelöhner;Tagelöhner;Tagelöh
 HOR_KB009_2-048-09;Verstorbene(r);I07738;m;1915;Invalide;Invalide, Rentner;Rentner, Invalide;Invalide
 HOR_KB009_2-048-10;Verstorbene(r);I04868;m;1915;Rentner;Invalide, Rentner;Rentner, Invalide;Rentner
 HOR_KB009_2-049-05;Verstorbene(r);I07743;m;1915;Invalide;Invalide, Rentner;Rentner, Invalide;Invalide in Rapen
-HOR_KB009_2-050-03;Vater (Sterbefall);M:HOR_KB009_2-050-03:Vater (Sterbefall);m;1915;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirt Sinder
+HOR_KB009_2-050-03;Vater (Sterbefall);I05784;m;1915;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirt Sinder
 STA_S_1915-013;Verstorbene(r);I06055;m;1915;Ackerer;Ackerer, Landwirt;Landwirtschaft;Ackerer
 STA_S_1915-061;Verstorbene(r);I05185;m;1915;Gemeindevorsteher;Bürgermeister, Gemeindevorsteher;Verwaltung, Recht, Heilberufe;Gemeindevorsteher
 STA_S_1915-074;Vater (Sterbefall);N:bern:liebing;m;1915;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Bernhard Wenzeslaus Liebing und der Josepha geb. S
@@ -3895,11 +3902,12 @@ STA_S_1915-204;Verstorbene(r);I04868;m;1915;Rentner;Invalide, Rentner;Rentner, I
 STA_S_1915-215;Vater (Sterbefall);N:pete:bielawny;m;1915;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Peter Bielawny und seiner Ehefrau Maria geb. Koczo
 STA_S_1915-249;Vater (Sterbefall);N:fran:schluter;m;1915;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Franz Heinrich Schlüter und seiner Ehefrau Bernhar
 STA_S_1915-250;Vater (Sterbefall);N:ludw:przybyla;m;1915;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Ludwig Przybyla und seiner Ehefrau Bibianna? geb. 
+STA_S_1915-254;Vater (Sterbefall);I06043;m;1915;Bergmanns;Bergmann;Bergbau;Sohn des † Bergmanns Wilhelm Sindern, zuletzt wohnhaft in Horneburg, un
 STA_S_1915-277;Vater (Sterbefall);I05809;m;1915;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Heinrich Schlüter und seiner Ehefrau Bernhardina E
-STA_S_1915-286;Vater (Sterbefall);N:wilh:sinder;m;1915;Wirts;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Sohn des Wirts Wilhelm Sinder und seiner Ehefrau Klementina geb. Müll
+STA_S_1915-286;Vater (Sterbefall);I05784;m;1915;Wirts;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Sohn des Wirts Wilhelm Sinder und seiner Ehefrau Klementina geb. Müll
 STA_S_1917-072;Verstorbene(r);I07734;m;1915;Reservist;Soldat;Militär;Reservist der 13. Kompagnie Inf.-Rgt. 98
 STA_S_1919-179;Vater (Sterbefall);I06055;m;1915;Ackerers;Ackerer, Landwirt;Landwirtschaft;Sohn des verstorbenen Ackerers Wilhelm Joseph Meer, zuletzt wohnhaft in Horneburg,
-HOR_KB009_1-019-03;Vater (Braut);N:wilh:lukas;m;1916;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Arbeiter Wilhelm Lukas & Auguste Großhonacker?
+HOR_KB009_1-019-03;Vater (Braut);I06283;m;1916;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Arbeiter Wilhelm Lukas & Auguste Grosshonacker
 HOR_KB009_1-019-03;Vater (Bräutigam);N:hein:krause;m;1916;Bergmann;Bergmann;Bergbau;Bergmann Heinrich Krause & Anna Brückner in Gottesberg, Krei
 HOR_KB009_1-019-04;Vater (Braut);N:andr:stutzki;m;1916;Bergmann;Bergmann;Bergbau;Bergmann Andreas Stutzki & Ludowica Paraiska? in Horneburg
 HOR_KB009_1-019-04;Vater (Bräutigam);N:lore:kot;m;1916;Bergmann;Bergmann;Bergbau;Bergmann Lorenz Kott & Maria Slowska? in Rapen
@@ -3933,7 +3941,7 @@ STA_S_1917-047;Verstorbene(r);I06445;m;1916;Musketier;Soldat;Militär;Musketier 
 STA_S_1919-133;Vater (Sterbefall);N:karl:hutner;m;1916;Bergmann;Bergmann;Bergbau;Sohn der Eheleute Bergmann Karl Hüttner und Maria geb. van Neuen?, wohnhaft in
 STA_S_1919-133;Verstorbene(r);I07782;m;1916;Musketier;Soldat;Militär;Musketier der 3. Kompagnie des Infanterie-Regiments 57 (Steiger?)
 HOR_KB009_1-019-06;Vater (Bräutigam);I06217;m;1917;Bergmann;Bergmann;Bergbau;Bergmann Otto Wach & Maria Meer in Horneburg
-HOR_KB009_1-019-07;Vater (Bräutigam);N:wilh:lukas;m;1917;Holzarbeiter;Holzarbeiter;Holzhandwerk;Holzarbeiter Wilh. Lukas & Auguste Gr. Honacker in Horneburg
+HOR_KB009_1-019-07;Vater (Bräutigam);I06283;m;1917;Holzarbeiter;Holzarbeiter;Holzhandwerk;Holzarbeiter Wilh. Lukas & Auguste Gr. Honacker in Horneburg
 HOR_KB009_1-020-01;Vater (Braut);N:geor:aufderheide;m;1917;Bergmann;Bergmann;Bergbau;Bergmann Georg Aufderheide & Anna Kaiser in Rapen
 HOR_KB009_1-020-01;Vater (Bräutigam);I05463;m;1917;Invalide;Invalide, Rentner;Rentner, Invalide;Invalide Herm. Koppelkamp & Maria Hölken in Horneburg
 HOR_KB009_1-020-02;Vater (Braut);N:jose:janas;m;1917;Ackerer;Ackerer, Landwirt;Landwirtschaft;Ackerer Joseph Janas & Josepha Majchrzak in Bukownica?
@@ -4086,7 +4094,7 @@ STA_S_1925-038;Verstorbene(r);I05659;m;1925;Landwirt;Ackerer, Landwirt;Landwirts
 STA_S_1925-121;Vater (Sterbefall);N:joha:kalb;m;1925;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Johann Kalb, Horneburg, Hauptstraße 13
 STA_S_1926-004;Ehepartner (Sterbefall);N:herm:kuper;m;1926;Berginvaliden;Berginvalide;Bergbau;Ehefrau des Berginvaliden Hermann Bergforth genannt Küper?
 STA_S_1926-033;Ehepartner (Sterbefall);I05444;m;1926;Berginvaliden;Berginvalide;Bergbau;Ehefrau des Berginvaliden Theodor Rombeck?, wohnhaft in Horneburg, Grenz
-STA_S_1926-078;Verstorbene(r);I06212;m;1926;Invalide;Invalide, Rentner;Rentner, Invalide;Invalide
+STA_S_1926-078;Verstorbene(r);I06215;m;1926;Invalide;Invalide, Rentner;Rentner, Invalide;Invalide
 STA_S_1926-079;Verstorbene(r);I08016;m;1926;Arbeiter;Arbeiter;Tagelöhner, Arbeiter, Gesinde;Arbeiter
 STA_S_1926-088;Vater (Sterbefall);I05733;m;1926;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Hermann Bergforth genannt Küper?, Horneburg, Kreuz
 STA_S_1926-088;Verstorbene(r);I06663;m;1926;Schlosser;Schlosser;Metall, Maschinen;Schlosser
@@ -4123,7 +4131,7 @@ STA_S_1932-110;Verstorbene(r);I08053;m;1932;Schlosser;Schlosser;Metall, Maschine
 STA_S_1933-002;Verstorbene(r);I05906;m;1933;Invalide;Invalide, Rentner;Rentner, Invalide;Invalide
 STA_S_1933-062;Vater (Sterbefall);N:jose:kolochter;m;1933;Bergmanns;Bergmann;Bergbau;Sohn des Bergmanns Josef Kollöchter, zu Horneburg, Kreuzstraße 17
 STA_S_1933-063;Verstorbene(r);I05784;m;1933;Wirt;Gastwirt, Schenkwirt;Handel, Gastwirtschaft, Verkehr;Wirt
-STA_S_1933-064;Vater (Sterbefall);N:jose:linder;m;1933;Landwirts;Ackerer, Landwirt;Landwirtschaft;Sohn des Landwirts Josef Linder, zu Horneburg, Im Ort 5
+STA_S_1933-064;Vater (Sterbefall);N:jose:sinder;m;1933;Landwirts;Ackerer, Landwirt;Landwirtschaft;Sohn des Landwirts Josef Sinder, zu Horneburg, Im Ort 5
 STA_S_1933-089;Verstorbene(r);I08060;m;1933;Landwirt;Ackerer, Landwirt;Landwirtschaft;Landwirt
 STA_S_1934-060;Verstorbene(r);I06168;m;1934;Bergmann;Bergmann;Bergbau;Bergmann
 STA_S_1934-066;Ehepartner (Sterbefall);N:fran:schanzer;m;1934;Milchhändlers;Kaufmann, Händler;Handel, Gastwirtschaft, Verkehr;Ehefrau des Milchhändlers Franz Heinrich Schänzer
