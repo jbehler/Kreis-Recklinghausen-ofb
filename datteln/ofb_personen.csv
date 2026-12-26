@@ -1629,8 +1629,8 @@ DAT01632;Anna Elisabetha;Breuckman;w;;;;;;;;Elisabeth Breukmann
 DAT01633;Angela Elisabetha;Köster;w;DAT_KB013-093-04;1792-04-05;;;;;DATF00294;
 DAT01634;Joes Bernardus;Westhoff;m;DAT_KB013-093-05;1792-04-07;;;;;DATF00344;
 DAT01635;Maria Christina Elis.;Sinderen;w;DAT_KB013-094-01;1792-04-11;;;;;DATF00367;
-DAT01636;Hermann;Sindern;m;;;;;;;;Jois Herm. Sinderen | Hermann Sinderen
-DAT01637;Elisabeth;Huxel;w;;;;;;;;Mar. Elis. Huxels | Elis. Huxel
+DAT01636;Wilhelm;Sindern;m;;;;;;;;Jois Herm. Sinderen | Herm. Sindern | Wilh. Sindern | Hermann Sinderen | Hermann Sindern
+DAT01637;Elisabeth;Huxel;w;;;;;;;;Mar. Elis. Huxels | Elisb. Haxel | Elisb Huxels | Elis. Huxel
 DAT01638;Maria Elisabetha;Auverkamp;w;DAT_KB013-094-04;1792-04-22;;;;;DATF00308;
 DAT01639;Maria Catharina Margaretha Angela;Ritter condctus Peveling;w;DAT_KB013-094-05;1792-04-24;;;;;DATF00368;
 DAT01640;Hermannus;Ritter condctus Peveling;m;;;;;;;;
@@ -2489,9 +2489,7 @@ DAT02497;Joes Theod;Elfert;m;DAT_KB016-121-13;1815-03-27;;;;;DATF00534;
 DAT02498;An Mar. Gert.;Michels;w;DAT_KB016-121-14;1815-04-02;;;;;DATF00657;
 DAT02499;Bernd Wilh.;Michels;m;;;;;;;;
 DAT02500;Angl. Els.;Lettman;w;;;;;;;;Angla Els. Lettman
-DAT02501;Carl Frid.;Sindern;m;DAT_KB016-121-15;1815-04-07;;DAT_KB020-053-02;;;DATF00380;Johann Carl Friederich Sindern | Carl Sindern
-DAT02502;Wilhelm;Sindern;m;;;;;;;;Wilh. Sindern
-DAT02503;Elisabeth;Huxel;w;;;;;;;;Elisb Huxels
+DAT02501;Carl Frid.;Sindern;m;DAT_KB016-121-15;1815-04-07;;DAT_KB020-053-02;;;DATF00367;Johann Carl Friederich Sindern | Carl Sindern
 DAT02504;An. Mar.;Gützloe;w;DAT_KB016-121-18;1815-04-16;;;;;DATF00520;
 DAT02505;An. Sophia;Schwarzhoff;w;DAT_KB016-121-20;1815-04-20;;;;;DATF00658;
 DAT02506;Theod;Schwarzhoff;m;;;;;;;;
@@ -3354,9 +3352,9 @@ DAT03370;Johann Theodor;Kivit;m;DAT_KB019-005-05;1826-03-10;1826-03-09;;;;DATF00
 DAT03371;Bernard Henrich;Bültmann;m;DAT_KB019-005-07;1826-03-17;1826-03-16;DAT_KB020-113-07;;;DATF00839;Bernard Henrich Bültmann genannt Wiegenester | Henrich Bültmann | Heinrich Bültmann
 DAT03372;Maria Elisabeth;Stenbrock;w;DAT_KB019-005-08;1826-03-17;1826-03-16;DAT_KB020-099-01;;;DATF00840;Maria Elisabeth Hembrock | Elisabeth Hembrock
 DAT03373;Everhard;Bültmann;m;;;;;;;;Everhard Bultmann | Everhard Bültmann genannt Wiegenester
-DAT03374;Wm;Stenbrock;m;;;;;;;;Wilhelm Hembrock
+DAT03374;Wilhelm;Stenbrock;m;;;;DAT_KB020-003-05;;;;Wm Stenbrock | Wilhelm Hembrock
 DAT03375;Elisabeth;Wigenester?;w;;;;;;;;Elisabeth Nigenester | Elisabeth Wiegenester
-DAT03376;Angela Elisabeth;Sindern;w;;;;;;;;Angela Elisab Sindern
+DAT03376;Angela Elisabeth;Sindern;w;;;;DAT_KB020-003-05;;;DATF00367;Angela Elisab Sindern
 DAT03377;Wilhelm;Witte;m;DAT_KB019-005-09;1826-03-24;1826-03-23;;;;DATF00841;
 DAT03378;Franz Theodor;Witte;m;;;;;;;;
 DAT03379;Agnes;Leuweier;w;;;;;;;;Agnes Teuweier
@@ -3372,8 +3370,6 @@ DAT03389;Maria Catharina;Evers;w;;;;;;;;Mar. Cath: Ewers
 DAT03390;Henrich;Geesmann;m;DAT_KB019-006-06;1826-04-09;1826-04-07;;;;DATF00844;
 DAT03391;Theodor;Geesmann;m;;;;;;;;Theod. Geisman
 DAT03392;Maria Catharina;Klauke;w;;;;;;;;Mar. Cath. Klauke
-DAT03393;Wilhelm;Stenbrock;m;;;;DAT_KB020-003-05;;;;
-DAT03394;Angela Elisabeth;Sindern;w;;;;DAT_KB020-003-05;;;DATF00380;
 DAT03395;Maria Angela;Klauke;w;DAT_KB019-006-08;1826-04-17;1826-04-15;;;;DATF00823;
 DAT03396;Bernard;Grimm;m;;;;DAT_KB020-003-06;;;DATF00330;
 DAT03397;Maria Cathar.;Steinberg;w;;;;DAT_KB020-003-06;;;;Maria Catharina Steinberg
@@ -5646,7 +5642,7 @@ DAT05749;Johann;Kirch;m;DAT_KB019-151-01;1839-12-22;1839-12-21;;;;DATF01182;
 DAT05751;Wilhelmine Catharina;Kirschbäumer;w;DAT_KB019-150-09;1839-12-26;1839-12-25;;;;DATF01297;
 DAT05753;Joseph;Leushacke;m;;;;DAT_KB020-055-01;;;DATF03424;
 DAT05754;Johann Hermann;Dieckhover genannt Siemann;m;;;;DAT_KB020-055-02;;;;Johann Dieckhöver gen. Siemann | Johann Siemann | Johann Dieckhöver gen Siemann | Johann Dieckhöver gen: Siemann
-DAT05755;Wilhelm;Sindern;m;;;;DAT_KB020-055-03;;;DATF00380;Wilhelm Sinders?
+DAT05755;Wilhelm;Sindern;m;;;;DAT_KB020-055-03;;;DATF00367;Wilhelm Sinders?
 DAT05756;Anna Maria Gert.;Bockum;w;;;;DAT_KB020-055-01;;;;
 DAT05757;Anna Elisab. Theodora;Hülsmann;w;;;;DAT_KB020-055-02;;;DATF00595;Elisabeth Hülsmann
 DAT05758;Antonette;Hölken gen. Corell?;w;DAT_KB022-003-06;1840-01-18;;;;;DATF01202;
@@ -5834,8 +5830,7 @@ DAT05956;Johann Hermann Adolph;Lipparte? gen. Benterbusch;m;DAT_KB022-018-10;184
 DAT05957;Anna Maria;Kuhlmann;w;DAT_KB022-019-01;1841-05-21;;;;;DATF01312;
 DAT05958;Johann Wilhelm;Heckmann;m;;;;DAT_KB020-061-01;;;;
 DAT05959;A. Maria Cath. Elisabeth;Nierhoff;w;;;;DAT_KB020-061-01;;;;
-DAT05960;Henrich Joseph;Sindern;m;;;;DAT_KB020-061-02;;;DATF00367;
-DAT05961;Christina Elisabeth;Dieckhöver gen: Luthe;w;;;;DAT_KB020-061-02;;;DATF00471;
+DAT05961;Christina Elisabeth;Dieckhöver gen: Luthe;w;;;;DAT_KB020-061-02;;;DATF00471;Elisabeth Luthe
 DAT05962;Johann Wilhelm;Sindern;m;DAT_KB022-019-02;1841-05-27;;;;;DATF01376;
 DAT05963;Anna Maria Francisca;Honacker;w;;;;DAT_KB020-061-03;;;DATF00731;Maria Francisca Honacker | Francisca Honacker | Francisca Honecker
 DAT05964;Antonette Wilhelmine;Schmidts;w;DAT_KB022-019-03;1841-05-29;;;;;DATF01348;
@@ -6120,7 +6115,7 @@ DAT06264;Elisabeth Antonia;Möllmann;w;DAT_KB022-042-10;1843-05-04;;;;;DATF01399
 DAT06265;Angela Ludowica;Kreimpmann;w;DAT_KB022-043-01;1843-05-06;;;;;DATF01195;
 DAT06266;Georg Ludwig Hermann;Ramackers;m;DAT_KB022-043-03;1843-05-19;;;;;DATF01466;
 DAT06267;Carl Joseph;Lucas;m;DAT_KB022-043-04;1843-05-22;;;;;DATF01041;
-DAT06268;Heinrich Joseph;Sindern;m;;;;DAT_KB020-071-01;;;DATF00367;Joseph Sindern
+DAT06268;Henr. Joseph;Sindern;m;DAT_KB016-114-01;1811-12-23;;DAT_KB020-061-02,DAT_KB020-071-01,DAT_KB020-115-01;;;DATF00367;Henrich Joseph Sindern | Joseph Sindern | Heinrich Joseph Sindern | Joseph Sinder
 DAT06269;Maria Angela;Meher;w;;;;DAT_KB020-071-01;;;;Angela Meer
 DAT06270;Heinrich;Thoms;m;DAT_KB022-043-05;1843-05-29;;;;;DATF01139;
 DAT06271;Ludwig Theodor;Thoms;m;DAT_KB022-043-06;1843-05-29;;;;;DATF01139;
@@ -7460,7 +7455,6 @@ DAT07697;Josephina;Möller;w;DAT_KB022-137-10;1852-12-28;1852-12-26;;;;DATF01712
 DAT07698;Henrich Wilhelm;Peveling;m;DAT_KB022-138-01;1853-01-15;1853-01-13;;;;DATF01816;
 DAT07699;Hermann;Peveling;m;;;;;;;;Herm. Peveling? gnt. Oberhag | Hermann Peveling gnt. Oberhag
 DAT07700;A. Mar.;Wehlmann gt Oberhag;w;;;;;;;;Anna Mar. Wehlmann gnt. Oberhag | Anna Maria Wehlmann?
-DAT07701;Joseph;Sinder;m;;;;DAT_KB020-115-01;;;;Joseph Sindern
 DAT07702;Elisab.;Stallherm;w;;;;DAT_KB020-115-01;;;;Elisabeth Stallherm | Elis. Stahlherm
 DAT07703;Caspar Henrich;Bleiming;m;DAT_KB022-138-02;1853-01-20;1853-01-18;;;;DATF01487;
 DAT07704;Johann Henrich;Westermann;m;;;;DAT_KB020-115-02;;;;Henrich Westermann
@@ -10515,7 +10509,7 @@ DAT10891;Maria Catharina;Funcke;w;DAT_KB024-229-10;1876-12-27;1876-12-25;;;;DATF
 DAT10892;Julia Antonia Maria;Wiesmann;w;DAT_KB024-229-11;1876-12-29;1876-12-26;;;;DATF02070;
 DAT10893;Gerhard August;Höning;m;DAT_KB024-229-12;1877-01-01;1876-12-29;;;;DATF02379;
 DAT10894;Gerhard;Hüning;m;;;;DAT_KB025-067-09;;;;Gerhard Höning
-DAT10895;Lisette;Sinder;w;;;;DAT_KB025-067-09;;;;Elisabeth Sinder | Lisette Linder? | Elisabeth Sinder?
+DAT10895;Christina Elisabeth;Sindern;w;DAT_KB022-009-07;1840-09-17;1840-09-16;DAT_KB025-067-09;;;DATF03751;Lisette Sinder | Elisabeth Sinder | Lisette Linder? | Elisabeth Sinder?
 DAT10896;Franz Wilhelm;Schlüter;m;DAT_KB024-230-01;1877-01-04;1877-01-01;;;;DATF02124;
 DAT10897;Sophia Gertrud;Weber;w;DAT_KB024-230-03;1877-01-09;1877-01-07;;;;DATF02280;
 DAT10898;Wilhelm;Honacker;m;DAT_KB024-230-04;1877-01-10;1877-01-07;;;;DATF02216;
@@ -15139,3 +15133,6 @@ DAT15832;Heinrich Joseph;Hugendick;m;DAT_KB028-242-06;1897-07-11;1897-07-05;;;;D
 DAT15833;Amanda Henriette;Wiedermann;w;DAT_KB028-244-06;1897-09-15;1897-09-11;;;;DATF02730;
 DAT15834;Maria Wilhelmine;Brauckmann;w;DAT_KB028-244-08;1897-09-16;1897-09-13;;;;DATF02746;
 DAT15835;Antonia Wilhelmine;Köster;w;DAT_KB028-247-01;1897-12-05;1897-11-30;;;;DATF03648;
+DAT15836;Theodor;Sindern;m;;;;;;;;
+DAT15837;Catharina;Westhoff gen. Geismann;w;;;;;;;;
+DAT15838;Elisabeth;Sindern;w;DAT_KB022-034-07;1842-08-09;;;;;DATF01432;

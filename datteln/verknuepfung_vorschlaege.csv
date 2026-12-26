@@ -268,7 +268,6 @@
 ;Heirat->Taufe;DAT_KB020-062-06:B;DAT_KB016-116-05;57;"Joes Wilh. (1812-11-08); errechneter Geburtstag 1812-11-09 passt (1 Tage Abstand); Vater passt; Mutter heißt in der Taufe An. Mar. Hals"
 ;Heirat->Taufe;DAT_KB020-063-04:B;DAT_KB016-126-42;70;"Joes (1817-09-12); errechneter Geburtstag 1817-09-11 passt (1 Tage Abstand); Mutter heißt in der Taufe Theres. Brinckman"
 ;Heirat->Taufe;DAT_KB020-066-03:B;DAT_KB016-113-05;45;"Theod. Henr. (1811-08-02); errechneter Geburtstag 1811-08-03 passt (1 Tage Abstand); Vater heißt in der Taufe Gerd; Mutter heißt in der Taufe Elsb. Werts"
-;Heirat->Taufe;DAT_KB020-071-01:B;DAT_KB016-114-01;50;"Henr. Joseph (1811-12-23); Alter weicht um 122 Tage ab; Vater passt; Mutter heißt in der Taufe Elisb. Haxel"
 ;Heirat->Taufe;DAT_KB020-071-02:B;DAT_KB016-114-27;45;"Joes Wilh. (1812-03-02); errechneter Geburtstag 1812-03-02 passt (0 Tage Abstand); Vater heißt in der Taufe Philip; Mutter heißt in der Taufe Marg. Gerdkämper? dta Brinckman"
 ;Heirat->Taufe;DAT_KB020-073-02:F;DAT_KB016-107-13;62;"An. Mar. Gert. Bernda (1809-05-26); errechneter Geburtstag 1809-05-27 passt (1 Tage Abstand); Mutter heißt in der Taufe An. Elisb. Uphoff"
 ;Heirat->Taufe;DAT_KB020-074-05:F;DAT_KB016-138-37;65;"Mar. Cath. (1822-10-24); errechneter Geburtstag 1822-10-25 passt (1 Tage Abstand); Vater passt; Mutter heißt in der Taufe An Mar. Mönch"
@@ -618,7 +617,6 @@
 ;Heirat->Taufe;DAT_KB025-065-10:F;DAT_KB022-115-04;45;"Maria Bernardina (1850-02-14); errechneter Geburtstag 1850-02-10 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Johann Liemann gen: Lobeck und Maria Theresia Wildoer"
 ;Heirat->Taufe;DAT_KB025-067-05:B;DAT_KB019-086-03;45;"Johann Bernard (1834-05-08); errechneter Geburtstag 1834-05-08 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Henrich Wilhelm Speckbrauck und Anna Maria Steinberg"
 ;Heirat->Taufe;DAT_KB025-067-08:F;DAT_KB022-126-09;75;"Elisabeth (1851-06-06); Alter passt auf 8 Tage; Vater passt"
-;Heirat->Taufe;DAT_KB025-067-09:F;DAT_KB022-009-07;45;"Christina Elisabeth (1840-09-17); errechneter Geburtstag 1840-09-15 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Theodor Sindern und Catharina Westhoff gen. Geismann"
 ;Heirat->Taufe;DAT_KB025-068-01:B;DAT_KB022-069-02;60;"Johann Peter Henrich (1845-06-17); Alter passt auf 1 Tage; Vater passt"
 ;Heirat->Taufe;DAT_KB025-068-01:F;DAT_KB022-137-10;50;"Josephina (1852-12-28); Alter weicht um 92 Tage ab; Vater passt"
 ;Heirat->Taufe;DAT_KB025-068-02:F;DAT_KB022-141-08;67;"Wilhelmina Josepha (1853-08-18); Alter passt auf 0 Tage; Vater passt"
@@ -802,7 +800,6 @@
 ;Heirat->Taufe;DAT_KB025-143-06:F;DAT_KB024-072-08;45;"Maria Gertrud (1861-03-26); errechneter Geburtstag 1861-03-26 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Joseph Teitmann? gnt. Kötter? und Gertrud Böckmann"
 ;Heirat->Taufe;DAT_KB025-144-02:F;DAT_KB024-104-03;45;"Catharina Elisabeth (1864-05-05); errechneter Geburtstag 1864-05-04 passt; Vorname des Vaters passt, Mutter nicht; Familienname weicht ab, in der Taufe Philipp Heumann? und Gertrud Sobbe"
 ;Taufe->Heirat;DAT_KB019-003-04;DAT_KB020-003-04;75;Brautpaar Johann Heinrich Hülsmann ⚭ Anna Catharina Schaepers 1826-02-07 (vor der Heirat geboren)
-;Taufe->Heirat;DAT_KB019-005-08;DAT_KB020-003-05;75;Brautpaar Wilhelm Stenbrock ⚭ Angela Elisabeth Sindern 1826-04-15 (vor der Heirat geboren)
 ;Taufe->Heirat;DAT_KB019-022-01;DAT_KB020-010-01;75;Brautpaar Hermann Geismann ⚭ Gertrud Reddemann 1827-12-01 (vor der Heirat geboren)
 ;Taufe->Heirat;DAT_KB019-027-12;DAT_KB020-009-02;40;Brautpaar Christopher Schnetger ⚭ Elisabeth Kremer 1827-09-18 (Mutter hier Rosenbaum gen: Kremer, Braut Kremer)
 ;Taufe->Heirat;DAT_KB019-035-11;DAT_KB020-009-10;40;Brautpaar Henrich Schulte ⚭ Gertrud Fennemann 1827-11-27 (Mutter hier Geesmann, Braut Fennemann)
@@ -882,7 +879,6 @@
 ;Taufe->Heirat;DAT_KB022-032-06;DAT_KB020-009-07;40;Brautpaar Hermann Henrich Kalfhaus genannt Rehers ⚭ Maria Cathar. Bushmann 1827-11-20 (Mutter hier Buthmann, Braut Bushmann)
 ;Taufe->Heirat;DAT_KB022-032-10;DAT_KB020-036-06;40;Brautpaar Franz Anton Victor Osthoff ⚭ Theresia Reiß 1836-04-26 (Mutter hier Reif, Braut Reiß)
 ;Taufe->Heirat;DAT_KB022-034-03;DAT_KB020-026-05;40;Brautpaar Johann Theodor Brüse genannt Breukmann ⚭ Anna Maria Frerich geboren Rensmann 1833-05-14 (Mutter hier Rensmann, Braut Frerich geboren Rensmann)
-;Taufe->Heirat;DAT_KB022-034-07;DAT_KB020-061-02;40;Brautpaar Henrich Joseph Sindern ⚭ Christina Elisabeth Dieckhöver gen: Luthe 1841-05-25 (Mutter hier Luthe, Braut Dieckhöver gen: Luthe)
 ;Taufe->Heirat;DAT_KB022-036-05;DAT_KB020-043-04;40;Brautpaar Henrich Wilhelm Gladi genannt Joemann ⚭ Anna Cath Angela Timper gen: Straeter 1837-08-22 (Mutter hier Straeter, Braut Timper gen: Straeter)
 ;Taufe->Heirat;DAT_KB022-037-01;DAT_KB020-045-05;40;Brautpaar Johann Franz Bilke genannt Kuhlmann ⚭ Anna Maria Reher 1838-02-24 (Mutter hier Beher?, Braut Reher)
 ;Taufe->Heirat;DAT_KB022-037-07;DAT_KB020-043-07;40;Brautpaar Bernard Theodor Hölscher ⚭ Gertrud Josepha Neuhaus gen: Strunk 1837-10-22 (Mutter hier Strunk?, Braut Neuhaus gen: Strunk)
