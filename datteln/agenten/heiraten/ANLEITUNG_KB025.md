@@ -71,3 +71,8 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - „Aufgeboten und die Braut nach … entlassen“ (ab Bild 71): wie ein Aufgebot erfassen, in der Bemerkung „nur die Braut entlassen“ bzw. „nur der Bräutigam entlassen“.
 - Amtliche Namensberichtigung von späterer Hand: Regel für Nachträge, ursprünglicher Name im Feld, Berichtigung im Wortlaut in der Bemerkung.
 - Lesehilfe: „Max“ sieht wie „Matt“ aus. 5 und 3 sind ähnlich, die 5 trägt oben einen Haken. Alter mit überschriebener Ziffer in der Bemerkung vermerken.
+
+## Ergänzungen nach Bild 73–84
+- Pfarrer „derselbe“: Wortlaut mit Auflösung, „Pfarrer: „derselbe“ (Kpl. Natrop ex deleg. Jansen par.)“.
+- „ja“ und „nein“ bei „schon verehelicht“ übereinander: „Br. Witwer?“ bzw. „Braut Witwe?“, Witwenstand unter Unsicher, Befund in der Bemerkung.
+- Lesehilfe: Das Schluss-n in Jansens „den“ trägt oft einen Punkt, „den 9.“ sieht dann wie „19.“ aus. „lebt“ sieht wie „coxt“ aus. Geistliche dieser Jahre neben Jansen: Kpl. Natrop, Vikar Hockenbeck.
