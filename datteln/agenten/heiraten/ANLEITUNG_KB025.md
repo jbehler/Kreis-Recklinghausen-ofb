@@ -54,3 +54,8 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - Nachträge von späterer Hand (Namen, Geburtsdaten): der ursprüngliche Text steht im Feld, der Nachtrag im Wortlaut mit „von späterer Hand“ in der Bemerkung. Geburtsdaten mit dem Alter vergleichen, Abweichungen nennen.
 - Fehlt der Vorname des Vaters, den Rest im Wortlaut eintragen und in der Bemerkung „Vorname des Vaters der Braut nicht angegeben“.
 - Lesehilfe: Jansens J, S und T am Wortanfang sind schwer zu trennen (Joemann, Seibmann?, Jeismann?). Datumsfolge: Aufgebote stehen öfter nicht genau in der Reihe.
+
+## Ergänzungen nach Bild 37–48
+- Läuft eine Angabe vom Namen in die Vaterspalte hinüber („Wittwer in Oer“, „aus Milte“), gehört sie zur Person selbst: Br_/Braut_Herkunft_Stand, Hinweis in der Bemerkung.
+- Konfessionsangaben („evangelisch“, „Convertitin“) im Wortlaut in die Bemerkung.
+- Lesehilfe: „cons.“ sieht bei Jansen wie „corf.“ oder „irof.“ aus. Bochum und Bockum sind kaum zu trennen, bei Zweifel `?`.
