@@ -89,3 +89,7 @@ Vor der Erfassung wurden zwei Einträge in `horneburg/auswaertige_eintraege.csv`
 - „Eltern leben“, „Mutter lebt“ usw. in der Einwilligungsspalte im Wortlaut übernehmen.
 - Lesehilfe: Jansens 5 sieht wie eine 3 mit langem Haken nach rechts oben aus, die 3 hat keinen Haken. Beim lt beginnt der Querstrich erst am zweiten Buchstaben (Hölter), beim tt geht er durch beide (Kötter). R und B sind ähnlich.
 - Die Standardausschnitte sind verkleinert. Namen und Altersangaben bei Zweifel mit `--detail` in voller Auflösung lesen.
+
+## Ergänzungen nach Bild 109–120
+- Vater und Kind mit verschiedenen Namensformen (Vater „Siemann gt. Lobeck“, Sohn „Lobeck“): beides im Wortlaut lassen, Abweichung in der Bemerkung nennen.
+- Lesehilfe: Jansens großes P hat einen geschlossenen Bogen nach rechts (Prott, Pflips, Peveling), das T einen freien Deckstrich (Tigges, Tüllmann). Die 4 am Wortende ist klein und offen, fast wie h, mit dem Zahlwort vergleichen.
