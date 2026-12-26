@@ -3,10 +3,10 @@ const ofbPersonen = (() => {
   const datumText = d => d.replace(/^(\d{4})-(\d{2})-(\d{2})/, '$3.$2.$1').replace(/^(\d{4})-(\d{2})/, '$2.$1');
   const adresse = id => 'person.html?id=' + encodeURIComponent(id);
   const art = q => q.proklamation ? 'Aufgebot' : q.art;
-  // Horneburg: I00123, A00001. Ahsen: AHS00123. Oer: OER00123. Statt der ID geht auch die Taufe (AHS_KB009-031-03)
+  // Horneburg: I00123, A00001. Datteln: DAT00123. Ahsen: AHS00123. Oer: OER00123. Statt der ID geht auch die Taufe (AHS_KB009-031-03)
   // oder die Heirat mit Rolle (AHS_KB013-032-05:B).
-  const eintrag = id => /^(?:AHS|OER)_(?:KB|ZR|LA)[\d_]+-\d+-\d+(?::[BF])?$/.test(id || '');
-  const ort = id => /^AHS/.test(id || '') ? 'Ahsen' : /^OER/.test(id || '') ? 'Oer' : 'Horneburg';
+  const eintrag = id => /^(?:AHS|OER|DAT)_(?:KB|ZR|LA)[\d_]+-\d+-\d+(?::[BF])?$/.test(id || '');
+  const ort = id => /^AHS/.test(id || '') ? 'Ahsen' : /^OER/.test(id || '') ? 'Oer' : /^DAT/.test(id || '') ? 'Datteln' : 'Horneburg';
   const versioniert = pfad => pfad + '?v=' + encodeURIComponent(document.documentElement.dataset.version || '');
   async function festeId(id) {
     if (!eintrag(id)) return id;
@@ -15,7 +15,7 @@ const ofbPersonen = (() => {
     return (await antwort.json())[id] || id;
   }
   function gueltig(id) {
-    return /^(?:I|A|AHS|OER)\d{5,}$/.test(id || '');
+    return /^(?:I|A|AHS|OER|DAT)\d{5,}$/.test(id || '');
   }
   async function laden(id, signal) {
     if (!gueltig(id)) return null;

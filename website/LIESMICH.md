@@ -52,7 +52,9 @@ Vermerken „auch OER_KB003_3-…“) sorgt dafür, dass sie nur einmal zählen,
 Familiennetz (`familiennetz_oer()`) entsteht aus `oer/ofb_personen.csv` und `oer/ofb_familien.csv` (`oer/ofb_link.py`).
 Es enthält auch Familien ohne Heiratseintrag, Personen-ID ist `OER00001` …, Familien-ID `OERF00001` ….
 Sterbefälle kommen aus der Spalte `Tod_ID`.
-`ortsnetz_ausgeben()` ist der gemeinsame Teil für Ahsen und Oer.
+`ortsnetz_ausgeben()` ist der gemeinsame Teil für Datteln, Ahsen und Oer.
+
+**Datteln** – `bauen.py` liest `datteln/taufen_datteln.csv` und `datteln/heiraten_datteln.csv`. Das Familiennetz (`familiennetz_datteln()`) entsteht aus `datteln/ofb_personen.csv` und `datteln/ofb_familien.csv` (`datteln/ofb_link.py`, feste IDs `DAT00001` … / `DATF00001` …). Sterbefälle werden automatisch einbezogen, sobald sie vorliegen.
 
 **Familiennetz Ahsen** – `familiennetz_ahsen()` in `bauen.py` bildet Personen und Familien aus
 `ahsen/ofb_familien.csv` und nutzt für die Lage `netz_berechnen()` aus `horneburg/netzwerk.py`. Enthalten sind alle

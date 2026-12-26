@@ -20,6 +20,7 @@ window.dash = (() => {
     wortpositionen: 'daten/wortpositionen.json',
     wikitree: 'daten/wikitree.json',
     familiennetz: 'daten/familiennetz.json',
+    familiennetz_datteln: 'daten/familiennetz_datteln.json',
     familiennetz_ahsen: 'daten/familiennetz_ahsen.json',
     familiennetz_oer: 'daten/familiennetz_oer.json',
     ortsstammbaeume: 'daten/ortsstammbaeume.json',
