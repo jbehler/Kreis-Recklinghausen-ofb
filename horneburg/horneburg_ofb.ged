@@ -518,6 +518,8 @@
 1 SEX M
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 NOTE Identifizierung: Johann Ferdinand Lucas, geboren am 21.8.1837, Sohn des Lumpenhändlers Ferdinand Lucas in Meckinghoven und der Anna Maria Balster (DAT_KB019-118-06), wurde 1860 in Datteln mit Anna Mar
+2 CONC ia Albers aufgeboten (DAT_KB025-006-07) und am 24.7.1860 in Suderwich getraut. Dort ist er 23 Jahre alt, Sohn des verstorbenen Webers Ferdinand Lucas (SUD_KB006_1-021-06).
 1 FAMS @FA0038@
 0 @A00060@ INDI
 1 NAME Heinrich /Albers/
@@ -546,6 +548,12 @@
 1 _AUSW J
 1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
 1 FAMS @FA0043@
+0 @A00064@ INDI
+1 NAME Anna Maria /Balster/
+1 SEX F
+1 _AUSW J
+1 NOTE Auswärtige Person (nur aus Kirchenbüchern anderer Pfarreien), zählt in keiner Statistik
+1 FAMS @FA0038@
 0 @I00001@ INDI
 1 NAME Wernerus /Wulf/
 1 SEX M
@@ -62630,9 +62638,17 @@
 0 @I05831@ INDI
 1 NAME Johannes /Luckas/
 1 SEX M
+1 CHR
+2 DATE 22 AUG 1837
+2 PLAC Datteln, Westfalen, Deutschland
+2 SOUR @SA10@
+3 PAGE KB019, Bild 118, Nr. 6: 22ten [August 1837]
+3 NOTE https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB019/?pg=118 (ID DAT_KB019-118-06)
 1 NOTE Identifizierung: Johann Ferdinand Lucas aus Meckinghoven und Anna Maria Albers aus Suderwich wurden 1860 in Datteln aufgeboten und am 22.7.1860 nach Suderwich entlassen (DAT_KB025-006-07). Dort wurden
 2 CONC  sie am 24.7.1860 getraut, er 23 Jahre alt, Sohn des verstorbenen Webers Ferdinand Lucas, sie als Anna Maria Albert 27 Jahre alt, Tochter des Schneiders Heinrich Albers (SUD_KB006_1-021-06). Sie sind 
 2 CONC die Eltern Johannes Luckas und Anna Maria Albert der Horneburger Taufe vom 6.9.1874 (HOR_KB007-024-01).
+1 NOTE Identifizierung: Johann Ferdinand Lucas, geboren am 21.8.1837, Sohn des Lumpenhändlers Ferdinand Lucas in Meckinghoven und der Anna Maria Balster (DAT_KB019-118-06), wurde 1860 in Datteln mit Anna Mar
+2 CONC ia Albers aufgeboten (DAT_KB025-006-07) und am 24.7.1860 in Suderwich getraut. Dort ist er 23 Jahre alt, Sohn des verstorbenen Webers Ferdinand Lucas (SUD_KB006_1-021-06).
 1 FAMC @FA0038@
 1 FAMS @F01593@
 0 @I05832@ INDI
@@ -109543,6 +109559,7 @@
 1 CHIL @I05901@
 0 @FA0038@ FAM
 1 HUSB @A00059@
+1 WIFE @A00064@
 1 _AUSW J
 1 NOTE Familie aus ergänzenden Quellen, zählt in keiner Statistik
 1 CHIL @I05831@

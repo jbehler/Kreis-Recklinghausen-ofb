@@ -57,11 +57,12 @@ A00055;Elisabeth;Hofzumberge;w;;;;;;;FA0035;;;J;DAT_KB020-071-01
 A00056;Wilh;Meer;m;;;;;;;FA0035;;;J;DAT_KB020-071-01
 A00057;Elisabeth;Stallherm;w;;;;;;FA0036;FA0037;;;J;DAT_KB020-115-01, DAT_KB024-024-04
 A00058;Wilhelm;Stallherm;m;;;;;;;FA0036;;;J;DAT_KB020-115-01
-A00059;Ferdinand;Lucas;m;;;;;;;FA0038;;;J;SUD_KB006_1-021-06
+A00059;Ferdinand;Lucas;m;;;;;;;FA0038;;;J;SUD_KB006_1-021-06, DAT_KB019-118-06
 A00060;Heinrich;Albers;m;;;;;;;FA0039;;;J;SUD_KB006_1-021-06
 A00061;Theodor Hermann;Ohlmeyer gt. Kreimer;m;;;;;;FA0041;FA0040;;;J;SUD_KB006_1-025-02
 A00062;Theodor Hermann;Ohlmeyer gt. Kreimer;m;;;;;;;FA0041;;;J;SUD_KB006_1-025-02
 A00063;Bernard;Winkelmann;m;;;;;;;FA0043;;;J;DAT_KB025-063-03
+A00064;Anna Maria;Balster;w;;;;;;;FA0038;;;J;DAT_KB019-118-06
 I00001;Wernerus;Wulf;m;1642-02-15;HOR_KB001_1-003-01;;;;F00001;;;;;
 I00002;Wenceslaus;Wulf;m;;;;;;;F00001;;;;
 I00003;Margaretha Sibilla;Schulten;w;;;;;;;F00001;;;;
@@ -5837,7 +5838,7 @@ I05827;Luise;Voss;w;;;;1874-07-12;HOR_KB008_2-020-02;;;;;;
 I05828;Friederich Wilhelm;Möller;m;1874-07-15;HOR_KB007-023-07;1898-04-18 (STA_H_1898-005);;;F01566;F01745;;;;
 I05829;Ludwig Anton;Kurich;m;1874-07-23;HOR_KB007-023-08;;1875-02-11;HOR_KB008_2-022-02, STA_S_1875-019;F01570;;;;;
 I05830;Wilhelm;Luckas;m;1874-09-06;HOR_KB007-024-01;;1876-03-25;HOR_KB008_2-024-01, STA_S_1876-020;F01593;;;;;
-I05831;Johannes;Luckas;m;;;;;;FA0038;F01593;;;;SUD_KB006_1-021-06
+I05831;Johannes;Luckas;m;;;;;;FA0038;F01593;;;;SUD_KB006_1-021-06, DAT_KB019-118-06
 I05832;Anna Maria;Albert;w;;;;;;FA0039;F01593;;;;SUD_KB006_1-021-06
 I05834;Anna Maria Henrica;Schildkamp;w;;;1874-09-08 (HOR_KB006_2-025-05);;;;F01599;;;;
 I05835;Heinrich Hermann;Havermann;m;1874-09-23;HOR_KB007-024-02;1901-05-30 (HOR_KB008_1-017-09), 1904-02-09 (HOR_KB009_1-003-03);;;F01594;F01784, F01873;;;;

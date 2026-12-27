@@ -5252,7 +5252,6 @@ DAT05341;August Anton;Schulte Habbert gen Stalterber?;m;DAT_KB019-118-04;1837-08
 DAT05342;Henrich;Schulte Habbert gen Stalterber?;m;;;;;;;;Henrich Schulte Hubbert gen: Stoltenbur
 DAT05343;Christina Elisabeth;Reinhard;w;;;;;;;;
 DAT05344;Heinrich;Gößling;m;DAT_KB019-118-05;1837-08-22;1837-08-21;;;;DATF01134;
-DAT05345;Johann Ferdinand;Lucas;m;DAT_KB019-118-06;1837-08-22;1837-08-21;;;;DATF01263;
 DAT05346;Henrich Wilhelm;Gladi genannt Joemann;m;;;;DAT_KB020-043-04;;;;
 DAT05347;Anna Cath Angela;Timper gen: Straeter;w;;;;DAT_KB020-043-04;;;DATF00409;
 DAT05348;Maria Catharina;Bocker;w;DAT_KB019-118-07;1837-08-25;1837-08-25;;;;DATF01045;
@@ -9284,7 +9283,7 @@ DAT09650;Theodor;Stembrock;m;DAT_KB024-143-09;1868-05-11;1868-05-10;;;;DATF02179
 DAT09651;Johann Hermann;Stembrock;m;;;;DAT_KB025-022-09;;;;Hermann Stembrock | Hermann Stembrock?
 DAT09652;Gertrud;Büscher;w;;;;DAT_KB025-022-09;;;;
 DAT09653;Heinrich;Leithenfeld gnt. Grave;m;DAT_KB024-143-10;1868-05-13;1868-05-11;;;;DATF02180;
-DAT09654;Heinrich;Grave;m;;;;DAT_KB025-025-08;;;;Heinrich Leithenfeld gnt. Grave | Heinrich Lechtenfeld gnt. Grave | Heinrich Lechtenfeld gt. Grave
+DAT09654;Joes Henr;Lechtenfeld;m;DAT_KB016-138-07;1822-07-15;;DAT_KB025-025-08;;;DATF00667;Heinrich Grave | Heinrich Leithenfeld gnt. Grave | Heinrich Lechtenfeld gnt. Grave | Heinrich Lechtenfeld gt. Grave
 DAT09655;Gertrud;Vortmann;w;;;;DAT_KB025-025-08;;;;Gertrud Fortmann | Gertrud Vortmann?
 DAT09656;Anna Maria;Remmelmann;w;DAT_KB024-143-11;1868-05-21;1868-05-20;;;;DATF02092;
 DAT09657;Maria Emilie;Schmidt;w;DAT_KB024-143-12;1868-05-26;1868-05-24;;;;DATF02134;
@@ -13634,7 +13633,7 @@ DAT14320;Wilh.;Brendick gnnt Reismann;m;;;;DAT_KB025-003-08;;;;Wilhelm Brendick 
 DAT14321;Elisabeth;Rombeck;w;;;;DAT_KB025-003-08;;;;
 DAT14322;Heinrich;Riggermann;m;;;;DAT_KB025-006-06;;;;
 DAT14323;Anna Maria;Dramin;w;;;;DAT_KB025-006-06;;;;
-DAT14324;Johann Ferdinand;Lucas;m;;;;DAT_KB025-006-07;;;;Johann Lucas | Johann Lukas
+DAT14324;Johann Ferdinand;Lucas;m;DAT_KB019-118-06;1837-08-22;1837-08-21;DAT_KB025-006-07;;;DATF01263;Johann Lucas | Johann Lukas
 DAT14325;Anna Maria;Albers;w;;;;DAT_KB025-006-07;;;;Maria Albers
 DAT14326;Bernard;Wesselbaum;m;;;;DAT_KB025-006-08;;;;
 DAT14327;Carolina;Böske;w;;;;DAT_KB025-006-08;;;;
@@ -13760,7 +13759,7 @@ DAT14449;Maria Catharina;Schürmann;w;;;;DAT_KB025-014-01;;;;Maria Cathar. Schü
 DAT14450;Theodor;Lindemann;m;;;;DAT_KB025-014-03;;;;
 DAT14451;Elisabeth;Sprenger;w;;;;DAT_KB025-014-03;;;;
 DAT14452;Franz Anton;Entrup;m;;;;DAT_KB025-014-02;;;;
-DAT14453;Ludwig;Axen?;m;;;;DAT_KB025-015-11;;;;
+DAT14453;Ludwig;Axen;m;;;;DAT_KB025-015-11;;;;Ludwig Axen?
 DAT14454;Theresia;Fatum;w;;;;DAT_KB025-014-02;;;;
 DAT14455;Bernardina;Schulte;w;;;;DAT_KB025-015-11;;;;Bernardine Schulte
 DAT14456;Joseph;Tutmann;m;;;;DAT_KB025-014-05;;;;
@@ -14026,7 +14025,7 @@ DAT14719;Peter;Schemann;m;;;;DAT_KB025-038-05;;;;Peter Schaemann
 DAT14720;Maria Sibilla;Bußmann;w;;;;DAT_KB025-038-05;;;;Sibilla Bußmann
 DAT14721;Christoph;Köster;m;;;;DAT_KB025-038-06;;;;
 DAT14722;Bernard;Bücker;m;;;;DAT_KB025-038-07;;;;
-DAT14723;Theresia;Hilter? gb. Allhoff?;w;;;;DAT_KB025-038-07;;;;
+DAT14723;Theresia;Hölter gb. Allhoff?;w;;;;DAT_KB025-038-07;;;;
 DAT14725;Joseph;Hengst;m;;;;DAT_KB025-038-11;;;;
 DAT14727;Bernard;Grundmann;m;;;;DAT_KB025-038-10;;;;
 DAT14728;Louise;Dirks;w;;;;DAT_KB025-038-10;;;;
@@ -14079,7 +14078,7 @@ DAT14774;Bernard;Schnieder;m;;;;DAT_KB025-042-06;;;;
 DAT14775;Joseph;Holtkamp;m;;;;DAT_KB025-042-07;;;;
 DAT14776;Gertrud;Wernerÿ;w;;;;DAT_KB025-042-08;;;;
 DAT14777;Bernard Heinrich;Michelt;m;;;;DAT_KB025-043-02;;;;
-DAT14778;Gertrud;Bullermann?;w;;;;DAT_KB025-043-02;;;;
+DAT14778;Gertrud;Bullermann;w;;;;DAT_KB025-043-02;;;;
 DAT14780;Johann Heinrich;Laink gnt. Vissing;m;;;;DAT_KB025-043-04;;;;
 DAT14781;Elisabeth;Hauve;w;;;;DAT_KB025-043-03;;;;
 DAT14782;Theodora;Teibmann? gnt. Hätter;w;DAT_KB024-172-07;1871-07-23;1871-07-21;;;;DATF02911;
@@ -14172,7 +14171,7 @@ DAT14868;Mina;Lehmkämper;w;;;;DAT_KB025-053-07;;;;Mina Lehmkemper
 DAT14869;Johann Joseph;Kröger;m;;;;DAT_KB025-053-10;;;;
 DAT14870;Maria Antonia;Tönis gt Lötte;w;;;;DAT_KB025-053-10;;;;
 DAT14871;Joseph;Gronenberg;m;;;;DAT_KB025-054-01;;;;
-DAT14872;Anna;Jeismann?;w;;;;DAT_KB025-054-01;;;;
+DAT14872;Anna;Jeismann;w;;;;DAT_KB025-054-01;;;;
 DAT14873;Bernard;Abenard;m;;;;DAT_KB025-054-02;;;;
 DAT14874;Lina;Stöve;w;;;;DAT_KB025-054-02;;;;
 DAT14875;Bernard;Willing;m;;;;DAT_KB025-054-06;;;;
@@ -14524,7 +14523,6 @@ DAT15227;Theod Wilh.;Sandhove;m;DAT_KB016-124-03;1816-06-25;;;;;DATF00693;
 DAT15228;Mar. Cath.;Schumacher;w;DAT_KB016-137-16;1822-02-21;;;;;DATF03441;
 DAT15229;Henr.;Schumacher;m;;;;;;;;Henrich Schumacher
 DAT15230;Mar;Pilger;w;;;;;;;;Anna Maria Pilger
-DAT15231;Joes Henr;Lechtenfeld;m;DAT_KB016-138-07;1822-07-15;;;;;DATF00667;
 DAT15232;Mar. Cath.;Honacker;w;DAT_KB016-138-37;1822-10-24;;;;;DATF00645;
 DAT15233;Angela Bernardina;Sandhove;w;DAT_KB019-011-05;1826-12-22;1826-12-21;;;;DATF03449;
 DAT15234;Wilhelm;Sandhove;m;;;;;;;;
@@ -14724,7 +14722,7 @@ DAT15427;Anna;Rusche;w;;;;DAT_KB025-094-03;;;;
 DAT15428;Maria;Bohle;w;;;;DAT_KB025-094-02;;;;
 DAT15429;Elisabeth;Friehoff;w;;;;DAT_KB025-094-04;;;;Elisabeth Frickhoff?
 DAT15430;Hermann;Halbe;m;;;;DAT_KB025-094-06;;;;
-DAT15431;Gertrud;Uphues?;w;;;;DAT_KB025-094-06;;;;
+DAT15431;Gertrud;Uphues;w;;;;DAT_KB025-094-06;;;;
 DAT15432;Wilhelm;Jasper;m;;;;DAT_KB025-094-07;;;;
 DAT15433;Anna Maria;Jansen;w;;;;DAT_KB025-094-07;;;;
 DAT15434;Wilhelm;Beckmann;m;;;;DAT_KB025-094-09;;;;
@@ -14758,7 +14756,7 @@ DAT15461;Franz;Löer;m;;;;DAT_KB025-100-03;;;;
 DAT15462;Anton;David;m;;;;DAT_KB025-100-04;;;;
 DAT15463;Lisette;Benthaus;w;;;;DAT_KB025-100-04;;;;
 DAT15464;Maria Elisabeth;Stimberg;w;DAT_KB028-072-02;1884-03-13;1884-03-11;;;;DATF03505;
-DAT15465;Theodor;Köster? gt. Vennemann;m;;;;DAT_KB025-100-06;;;;Theodor Köster gt. Vennemann
+DAT15465;Theodor;Köster gt. Vennemann;m;;;;DAT_KB025-100-06;;;;
 DAT15466;Gertrud;Derendorf;w;;;;DAT_KB025-100-05;;;;
 DAT15467;Bernardine;Runte;w;;;;DAT_KB025-100-06;;;;Bernardine Runde
 DAT15468;Heinrich;Kleinaltstede;m;;;;DAT_KB025-100-10;;;;
