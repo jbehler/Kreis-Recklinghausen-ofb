@@ -420,8 +420,8 @@ DAT00418;Joannes Wilhelmus;Koch;m;;;;;;;;Joes Wilhelmus Koch | Jois Wilh. Koch
 DAT00419;Maria Sybilla;Remmelman;w;;;;;;;;An. Mar. Sibilla Remmelman
 DAT00420;Franciscus Theodorus;Hülsdau;m;DAT_KB012-029-01;1778-07-18;;;;;DATF00048;
 DAT00421;Anna Maria Catharina;Siman;w;DAT_KB012-029-02;1778-07-23;;;;;DATF00123;
-DAT00422;Joes Philippus;Siman;m;;;;;;;;Joes Philippus Sieman | Joes Philippus Simann | Joannes Philippus Siman
-DAT00423;Maria Catharina;Hoddenkamp;w;;;;;;;;Maria Cath. Hoddenkamp | Maria Catharina Hollenkamp?
+DAT00422;Joes Philippus;Siman;m;;;;;;;;Joes Philippus Sieman | Joes Philippus Simann | Joannes Philippus Siman | Philippi Siman
+DAT00423;Maria Catharina;Hoddenkamp;w;;;;;;;;Maria Cath. Hoddenkamp | Maria Catharina Hollenkamp? | Mar. Cath. Hoddenkamp
 DAT00424;Maria Sybylla;Gützloe;w;DAT_KB012-029-04;1778-08-03;;;;;DATF00068;
 DAT00425;Joanna Maria Angela Elisabetha Philippina;Porte;w;DAT_KB012-029-05;1778-08-09;;;;;DATF00104;
 DAT00426;Joanna Catharina Elisabetha;Huxel dictus Luthe;w;DAT_KB012-029-06;1778-08-10;;;;;DATF00124;
@@ -891,16 +891,16 @@ DAT00891;Maria Agnes;Beste;w;DAT_KB012-067-08;1783-01-01;;;;;DATF00224;
 DAT00892;Joes Godefridus Carolus;Beste;m;;;;;;;;Carolus Besten
 DAT00893;Maria Catharina;Schulten;w;;;;;;;;
 DAT00894;Maria Margaretha;Küper;w;DAT_KB012-067-09;1783-01-09;;;;;DATF00225;
-DAT00895;Joes Henricus;Küper;m;;;;;;;;Joannes Henricus Küper | Jois Henr. Küper
-DAT00896;Anna Gertrudis;Welcke dicta Honacker;w;;;;;;;;Gertrudis Honaker | Anna Gert. Honacker
+DAT00895;Jois Henr.;Küper;m;;;;;;;;Joes Henricus Küper | Joannes Henricus Küper
+DAT00896;Anna Gertrudis;Welcke dicta Honacker;w;;;;;;;;Gertrudis Honaker | Anna Gert. Honacker | An. Gert. Honacker
 DAT00897;Gerhardus Henricus;Rüping dictus Offer;m;DAT_KB012-069-01;1783-01-21;;;;;DATF00163;
 DAT00898;Maria Elisabetha;Specbroick;w;DAT_KB012-069-02;1783-01-23;;;;;DATF00082;
 DAT00899;Henricus Wilhelmus;Specbroick dictus Schepers;m;DAT_KB012-068-01;1783-01-28;;;;;DATF00226;
 DAT00900;Joannes Henricus;Specbroick dictus Schepers;m;;;;;;;;Joannes Henricus Specbroick gnt Schepers
 DAT00901;Elisabetha;Philips unter den Linden zu Rapen;w;;;;;;;;
 DAT00902;Anna Maria Gertrudis;Reer condictus Lohrekämper;w;DAT_KB012-068-05;1783-02-06;;;;;DATF00227;
-DAT00903;Joannes Wilhelmus;Reer condictus Lohrekämper;m;;;;;;;;Joannes Wilhelmus Rehr
-DAT00904;Maria Catharina;Schlüter;w;;;;;;;;
+DAT00903;Joannes Wilhelmus;Reer condictus Lohrekämper;m;;;;;;;;Joannes Wilhelmus Rehr | Wilh. Rehr
+DAT00904;Maria Catharina;Schlüter;w;;;;;;;;Mar. Cath. Schlüter
 DAT00905;Theodorus Wilhelmus;Beckelman;m;DAT_KB012-068-06;1783-02-11;;;;;DATF00127;
 DAT00906;Joannes Henricus;Overhag;m;DAT_KB012-068-12;1783-03-03;;;;;DATF00132;
 DAT00907;Anna Maria Elisabetha;Brinckman;w;DAT_KB012-069-04;1783-03-12;;;;;DATF00169;
@@ -923,8 +923,8 @@ DAT00923;Theodorus Wilhelmus;Köster;m;DAT_KB012-071-08;1783-06-08;;;;;DATF00088
 DAT00924;Joes Casparus Josephus;Tuttman;m;DAT_KB012-071-09;1783-06-08;;;;;DATF00074;
 DAT00925;Joannes Henricus;Ophoff;m;DAT_KB012-072-02;1783-07-10;;;;;DATF00025;
 DAT00926;Anna Maria Cath.;Heimbröcker;w;DAT_KB012-072-04;1783-07-13;;;;;DATF00231;
-DAT00927;Joes Wilh.;Heimbröcker;m;;;;;;;;Wilh. Heimbröcker
-DAT00928;Maria;Stöcker;w;;;;;;;;An. Mar. Cath. Stöcker
+DAT00927;Joes Wilh.;Heimbröcker;m;;;;;;;;Wilh. Heimbröcker | Wilh. Heimbröker
+DAT00928;Maria;Stöcker;w;;;;;;;;An. Mar. Cath. Stöcker | Mar. Cath. Stöcker
 DAT00929;Anna Maria Catharina;Hof zum berge condictus Fimpeler;w;DAT_KB012-072-08;1783-08-03;;;;;DATF00038;
 DAT00930;Anna Catharina;Degeman;w;DAT_KB012-072-09;1783-08-07;;;;;DATF00194;
 DAT00931;Anna Maria Elisabetha;Engelskamp;w;DAT_KB012-072-11;1783-08-23;;;;;DATF00175;
@@ -1018,8 +1018,8 @@ DAT01018;Franciscus Laurentius Josephus Servatius;Wissinck;m;DAT_KB012-078-03;17
 DAT01019;Fridericus;Pohlschröder;m;;;;;;;;Fridericus Pollschröder
 DAT01020;Maria Christina;Steinhof;w;;;;;;;;Maria Christina Steinhoff | Mar. Christina Steinhof
 DAT01021;Joannes Wilhelmus;Gölcken?;m;DAT_KB013-002-02;1784-05-19;;;;;DATF00252;
-DAT01022;Joannes Henricus;Gölcken?;m;;;;;;;;Henricus Grölcken | Joannes Henricus Grölcken | Jois Henr. Grölken
-DAT01023;Anna Gertrudis;Steven;w;;;;;;;;Mar. Gert. Steven
+DAT01022;Jois Henr.;Grölken;m;;;;;;;;Joannes Henricus Gölcken? | Henricus Grölcken | Joannes Henricus Grölcken
+DAT01023;Anna Gertrudis;Steven;w;;;;;;;;Mar. Gert. Steven | An. Gert. Steven
 DAT01024;Franciscus Josephus;Witte;m;DAT_KB013-002-04;1784-06-15;;;;;DATF00111;
 DAT01025;Joanna Maria Sibilla;Hünewinckel;w;DAT_KB013-002-05;1784-06-18;;;;;DATF00201;
 DAT01026;Jois Henricus;Luthe;m;DAT_KB013-003-02;1784-06-20;;;;;DATF00192;
@@ -1092,8 +1092,8 @@ DAT01092;Petrus;Kötter condictus Hülshoff;m;DAT_KB013-008-07;1785-05-29;;;;;DA
 DAT01093;Joes Wilh. Josephus;Stierman;m;DAT_KB013-008-09;1785-06-12;;;;;DATF00101;
 DAT01094;Stephanus;Lammert;m;DAT_KB013-009-01;1785-06-19;;;;;DATF00159;
 DAT01095;Anna Maria Catharina Gertrudis;Böker;w;DAT_KB013-009-08;1785-07-03;;;;;DATF00268;
-DAT01096;Wilhelm;Böcker;m;;;;;;;;Wilhelmus Böker | Wilhelmus Boecker | Wilhelmus Böecker | Wilhelmus Böcker | Wilh. Böker?
-DAT01097;Catharina Elisabetha;Jochem;w;;;;;;;;Catharina Elisabetha Jöchem | Catharina Jochem | An. Cath. Jochem | Catharina Elisabeth Jochem
+DAT01096;Wilh.;Böker;m;;;;;;;;Wilhelmus Böker | Wilhelmus Boecker | Wilhelmus Böecker | Wilhelmus Böcker | Wilh. Böker? | Wilhelm Böcker
+DAT01097;Catharina Elisabetha;Jochem;w;;;;;;;;Catharina Elisabetha Jöchem | Catharina Jochem | An. Cath. Jochem | Cath. Jochem | Catharina Elisabeth Jochem
 DAT01098;Johanna Maria Sybilla;overkamp;w;DAT_KB013-009-05;1785-07-20;;;;;DATF00164;
 DAT01099;Anna Angela;Spiekerbohm;w;DAT_KB013-009-11;1785-09-04;;;;;DATF00214;
 DAT01100;Anna Maria Catharina;Hüllman?;w;DAT_KB013-009-12;1785-09-04;;;;;DATF00269;
@@ -1103,8 +1103,8 @@ DAT01103;Anna Catharina Margaretha;Brocker condictus Prenger;w;DAT_KB013-009-13;
 DAT01104;Joannes Henricus;Brocker condictus Prenger;m;;;;;;;;Jois Henr. Prenger
 DAT01105;Anna Margaretha;Schlüter;w;;;;;;;;Margaretha Schlüter
 DAT01106;Joes Theodorus Josephus;Schulte Hubert;m;DAT_KB013-010-02;1785-09-11;;;;;DATF00271;
-DAT01107;Jois Hermannus Josephus;Schulte Hubert;m;;;;;;;;Josephus Schulte Hubbert condictus Stoltenbuer
-DAT01108;Anna Maria Gertrudis;Stoltenburs?;w;;;;;;;;Maria Gertrudis Stoltenbuer
+DAT01107;Jois Hermannus Josephus;Schulte Hubert;m;;;;;;;;Josephus Schulte Hubbert condictus Stoltenbuer | Joseph Schulte Hubbert
+DAT01108;Anna Maria Gertrudis;Stoltenburs?;w;;;;;;;;Maria Gertrudis Stoltenbuer | Gert. Stoltenbur
 DAT01109;Franciscus Josephus;Nierman;m;DAT_KB013-010-03;1785-09-14;;;;;DATF00117;
 DAT01110;Anna Maria Francisca;Witte;w;DAT_KB013-010-04;1785-09-14;;;;;DATF00202;
 DAT01111;Joannes Wilhelmus Nicolaus;Hacke;m;DAT_KB013-010-05;1785-09-18;;;;;DATF00272;
@@ -1137,8 +1137,8 @@ DAT01137;Catharina Elisabetha;Rüping dictus Offer;w;DAT_KB013-013-01;1786-02-13
 DAT01138;Joannes Henricus;Lammert;m;DAT_KB013-014-06;1786-02-26;;;;;DATF00250;
 DAT01139;Gerhardus Henricus;Wilms;m;DAT_KB013-013-05;1786-02-28;;;;;DATF00279;
 DAT01140;Joannes Henricus;Heÿdtkamp;m;DAT_KB013-013-06;1786-02-28;;;;;DATF00135;
-DAT01141;Joannes Henricus;Wilms;m;;;;;;;;Joannes Henricus Sondag condictus Wilms | Jois Henr. Wilms
-DAT01142;Gertrudis;Hülshoff;w;;;;;;;;Gertrudis Kötter dicta Hülshoff | An. Gert. Hülshoff
+DAT01141;Jois Henr.;Wilms;m;;;;;;;;Joannes Henricus Wilms | Joannes Henricus Sondag condictus Wilms
+DAT01142;Gertrudis;Hülshoff;w;;;;;;;;Gertrudis Kötter dicta Hülshoff | An. Gert. Hülshoff | An. Gert. Hülshof
 DAT01143;Joannes Henricus;Engelskamp;m;DAT_KB013-013-07;1786-03-08;;;;;DATF00175;
 DAT01144;Angela Elisabetha;Schröter;w;DAT_KB013-013-08;1786-03-08;;;;;DATF00206;
 DAT01145;Anna Christina Elisabetha;Hölscher;w;DAT_KB013-013-09;1786-03-10;;;;;DATF00040;
@@ -1150,8 +1150,8 @@ DAT01150;Anna Maria Elisabetha;Knippinck;w;DAT_KB013-014-02;1786-03-25;;;;;DATF0
 DAT01151;Franciscus Theodorus;Knippinck;m;;;;;;;;Franz Theodor Knipping
 DAT01152;Anna Elisabetha;Kessen;w;;;;;;;;Anna Elisabeth Kessen
 DAT01153;Joannes Henricus Hermannus;Spiekerbohm;m;DAT_KB013-014-04;1786-03-30;;;;;DATF00280;
-DAT01154;Joannes Henricus;Spiekerbohm;m;;;;;;;;Henricus Spickerbohm | Jois Henr. Spikerbaum | Henrich Spiekerbaum
-DAT01155;Anna Gertrudis;Sindern;w;;;;;;;;Gertrudis Sindern | Anna Gert. Sinderen | Gertrud Sindern
+DAT01154;Jois Henr.;Spikerbaum;m;;;;;;;;Joannes Henricus Spiekerbohm | Henricus Spickerbohm | Henr. Spikerbaum | Henrich Spiekerbaum
+DAT01155;Anna Gertrudis;Sindern;w;;;;;;;;Gertrudis Sindern | Anna Gert. Sinderen | An. gert. Sinderen | An. Gert. Sinderen | Gertrud Sindern
 DAT01156;Joannes Theodorus;Benterbusch;m;DAT_KB013-014-07;1786-04-01;;;;;DATF00193;
 DAT01157;Anna Maria;Witte;w;DAT_KB013-014-05;1786-04-02;;;;;DATF00111;
 DAT01158;Joannes Henricus;Beckman;m;DAT_KB013-014-08;1786-04-03;;;;;DATF00232;
@@ -1183,8 +1183,8 @@ DAT01183;Anna Maria Elisabetha;Glaudi?;w;DAT_KB013-017-03;1786-07-26;;;;;DATF002
 DAT01184;Wilhelmus Henricus;Glaudi?;m;;;;;;;;Joannes Henricus Wilhelmus Gladdi
 DAT01185;Maria Catharina;Jöeman;w;;;;;;;;Maria Catharina Joeman
 DAT01186;Anna Maria Christina Elisabeth;Hünewinkel;w;DAT_KB013-016-05;1786-08-02;;;;;DATF00288;
-DAT01187;Bernardus Wilhelmus;Hünewinkel;m;;;;;;;;Bernar. Wilh. Hünnewinckel
-DAT01188;Anna Maria Christina Elisabeth;Luthe;w;;;;;;;;Xtina Elisab. Luthe
+DAT01187;Bernardus Wilhelmus;Hünewinkel;m;;;;;;;;Bernar. Wilh. Hünnewinckel | Bernardi Wilhelmi Hünewinckel
+DAT01188;Anna Maria Christina Elisabeth;Luthe;w;;;;;;;;Xtina Elisab. Luthe | Christina Elisabetha Luthe
 DAT01189;Franciscus Josephus;Gützloe;m;DAT_KB013-017-01;1786-08-05;;;;;DATF00289;
 DAT01190;Vincentius;Gützloe;m;;;;;;;;Vincentius Josephus Gützloe | Josephus Vincentius Gützloe
 DAT01191;Maria Mechtildis;Otterpohl;w;;;;;;;;
@@ -1216,8 +1216,8 @@ DAT01217;Joannes Henricus Josephus;Schröder;m;DAT_KB013-022-03;1787-01-22;;;;;D
 DAT01218;Joannes Wilhelmus Josephus;Kordts?;m;DAT_KB013-022-04;1787-01-23;;;;;DATF00248;
 DAT01219;Hermannus;Küper;m;DAT_KB013-022-05;1787-01-24;;;;;DATF00225;
 DAT01220;Theodorus Wilhelmus;Köster;m;DAT_KB013-023-01;1787-02-03;;;;;DATF00294;
-DAT01221;Wilhelmus;Köster;m;;;;;;;;Jois Wilhelmus Küster | Wilhelm Köster
-DAT01222;Anna Catharina;Hülshoff;w;;;;;;;;Anna Cath. Hülshof | A. Cath. Hülshoff
+DAT01221;Wilhelmus;Köster;m;;;;;;;;Jois Wilhelmus Küster | Wilhelmi Köster | Wilhelm Köster
+DAT01222;Anna Catharina;Hülshoff;w;;;;;;;;Anna Cath. Hülshof | Annæ Catharinæ Hülshoff | A. Cath. Hülshoff
 DAT01223;Joannes Henricus Philippus;Peveling;m;DAT_KB013-023-02;1787-02-10;;;;;DATF00295;
 DAT01224;Philipp;Peveling;m;;;;;;;;Joannes Philippus Peveling | Joannes Philippus Peveling condictus Hötting | Philippus Peveling condictus Hötting | Johann Philipp Peveling
 DAT01225;Maria Catharina;Hötting;w;;;;;;;;Anna Maria Catharina Hötting | Catharina Hötting | Maria Cath Hötting
@@ -1228,8 +1228,8 @@ DAT01229;Anna Maria Elisabetha;Sieger;w;DAT_KB013-024-05;1787-02-28;;;;;DATF0017
 DAT01230;Joannes Philippus;Dickerhoff;m;DAT_KB013-024-06;1787-03-05;;;;;DATF00138;
 DAT01231;Joannes Hermannus Henricus Josephus;Schuhmacher;m;DAT_KB013-027-02;1787-03-06;;;;;DATF00258;
 DAT01232;Anna Maria Catharina Bernardina;Ridder;w;DAT_KB013-025-02;1787-03-13;;;;;DATF00296;
-DAT01233;Joannes Hermannus;Ridder;m;;;;;;;;Hermann Ridder
-DAT01234;Maria Angela;Peveling;w;;;;;;;;Angela Peveling
+DAT01233;Joannes Hermannus;Ridder;m;;;;;;;;Hermanno Ritter | Hermanni Ritter | Hermann Ridder
+DAT01234;Angela;Peveling;w;;;;;;;;Maria Angela Peveling
 DAT01235;Joannes Henricus;Grölcken;m;DAT_KB013-025-04;1787-03-16;;;;;DATF00252;
 DAT01236;Joes Henricus;Geisman;m;DAT_KB013-025-06;1787-03-26;;;;;DATF00237;
 DAT01237;Maria Catharina Sibilla;Hethman;w;DAT_KB013-026-01;1787-03-28;;;;;DATF00297;
@@ -1258,8 +1258,8 @@ DAT01259;Joanna Maria Francisca;Kinderman;w;DAT_KB013-032-03;1787-07-26;;;;;DATF
 DAT01260;Franciscus;Kinderman;m;;;;;;;;Franz Kindermann
 DAT01261;Maria Elisabetha;Auverkamp;w;;;;;;;;Anna Elisabetha Auverkamp | Elisabeth Auverkamp
 DAT01262;Joannes Wilhelmus;Kemman;m;DAT_KB013-032-04;1787-08-03;;;;;DATF00300;
-DAT01263;Wilhelmus;Kemman;m;;;;;;;;
-DAT01264;Sibilla;Quadbeck;w;;;;;;;;Maria Sibilla Quabeck
+DAT01263;Wilhelmus;Kemman;m;;;;;;;;Jois Wilh. Kemman
+DAT01264;Sibilla;Quadbeck;w;;;;;;;;Maria Sibilla Quabeck | Mar. Sibilla Quabeck
 DAT01265;Joannes Franciscus Bernardus;Rensman;m;DAT_KB013-032-06;1787-08-11;;;;;DATF00249;
 DAT01266;Joannes Henricus? Hermannus;Ensberg;m;DAT_KB013-033-01;1787-08-15;;;;;DATF00301;
 DAT01267;Joannes Hermannus;Ensberg;m;;;;;;;;Hermannus Ensberg | Johann Hermann Ensberg
@@ -1286,7 +1286,7 @@ DAT01289;Henricus Wilhelmus;Ellerman;m;;;;;;;;
 DAT01290;Catharina Elisabetha;Höfener;w;;;;;;;;Elisabetha Höfener
 DAT01291;Catharina Elisabetha;Funcke;w;DAT_KB013-035-07;1787-11-15;;;;;DATF00306;
 DAT01292;Jois Wilh.;Funke;m;;;;;;;;Joannes Wilhelmus Funcke
-DAT01293;Catharina Elisabetha;Uphoff;w;;;;;;;;Catharina Elis. Ophoff? | Cath. Elis. Uphoff
+DAT01293;Catharina Elisabetha;Uphoff;w;;;;;;;;Catharina Elis. Ophoff? | Cath. Elis. Uphoff | Cath. Elisb. Uphof | Cath. Elsb. Uphoff
 DAT01294;Joannes Ernestus Melchior;Frydinck;m;DAT_KB013-035-08;1787-11-17;;;;;DATF00167;
 DAT01295;Anna Maria;Scharman;w;DAT_KB013-035-09;1787-11-18;;;;;DATF00143;
 DAT01296;Maria Joanna Catharina Francisca;Kinderman;w;DAT_KB013-036-02;1787-12-06;;;;;DATF00274;
@@ -1323,8 +1323,8 @@ DAT01326;Anna Margaretha;Grothaus;w;;;;;;;;Mar. Margaretha Grotthaus
 DAT01327;Maria Sibilla;Schmiesing;w;DAT_KB013-040-03;1788-03-15;;;;;DATF00286;
 DAT01328;Joannes Theodorus Wilhelmus;Passman;m;DAT_KB013-040-05;1788-03-21;;;;;DATF00126;
 DAT01329;Anna Mar. Cath. Elisb.;Breiman;w;DAT_KB013-041-01;1788-03-24;;;;;DATF00313;
-DAT01330;Bernardus;Breiman;m;;;;;;;;
-DAT01331;Gert.;Winkelman;w;;;;;;;;An. Mar. Gert. Winkelman
+DAT01330;Bernardus;Breiman;m;;;;;;;;Bernardi Breijman
+DAT01331;Gert.;Winkelman;w;;;;;;;;An. Mar. Gert. Winkelman | Gertrudis Winckelman
 DAT01332;Joannes Henricus;Bilcke;m;DAT_KB013-041-02;1788-03-30;;;;;DATF00314;
 DAT01333;Joannes Wilhelmus;Hülsman;m;DAT_KB013-041-03;1788-03-30;;;;;DATF00269;
 DAT01334;Theodorus;Bilcke;m;;;;;;;;Joannes Theodorus Bilcke
@@ -1350,8 +1350,8 @@ DAT01353;Christina Elisabetha;Scheman;w;DAT_KB013-044-05;1788-05-27;;;;;DATF0023
 DAT01354;Anna Maria Gertrudis;Auverkamp;w;DAT_KB013-045-03;1788-06-13;;;;;DATF00290;
 DAT01355;Anna Christina Elisab.;Mehlman;w;DAT_KB013-045-04;1788-06-20;;;;;DATF00183;
 DAT01356;Joes Theodorus;Auerkamp;m;DAT_KB013-045-05;1788-06-23;;;;;DATF00320;
-DAT01357;Jois Henr.;Auerkamp;m;;;;;;;;Jois Henr. Auverkamp
-DAT01358;Anna Elisb.;Dreischhoff;w;;;;;;;;
+DAT01357;Jois Henr.;Auverkamp;m;;;;;;;;Jois Henr. Auerkamp
+DAT01358;Anna Elisb.;Dreischhoff;w;;;;;;;;Elisb. Dreischhoff
 DAT01359;Anna Mar. Gertrud.;Wildäuer;w;DAT_KB013-046-04;1788-07-17;;;;;DATF00205;
 DAT01360;Joes Hermanus;Fischer;m;DAT_KB013-046-05;1788-07-20;;;;;DATF00264;
 DAT01361;Joes Henr. Christophorus;Borck;m;DAT_KB013-047-02;1788-08-03;;;;;DATF00093;
@@ -1392,8 +1392,8 @@ DAT01395;Anna Maria Catharina Angela;Lechtenberg condictus Meinder?;w;DAT_KB013-
 DAT01396;Josephus;Lechtenberg condictus Meinder?;m;;;;;;;;Joseph Lechtenberg
 DAT01397;Angela;Grothaus?;w;;;;;;;;Angela Grothaus
 DAT01398;Joannes Theodorus Josephus;Burstedde;m;DAT_KB013-051-02;1789-01-14;;;;;DATF00328;
-DAT01399;Bernardus Theodorus;Burstedde;m;;;;;;;;Theodor Burstede
-DAT01400;Gertrudis;Phlips;w;;;;;;;;Gertrud Phlips
+DAT01399;Bernardus Theodorus;Burstedde;m;;;;;;;;Joannis Theodori Burstedde | Theodori Burstedde | Theodor Burstede
+DAT01400;Gertrudis;Phlips;w;;;;;;;;Annæ Gertrudis Phlips | Gertrud Phlips
 DAT01401;Josephus Vincentius;Rotman;m;DAT_KB013-052-02;1789-02-07;;;;;DATF00282;
 DAT01402;Joannes Henricus;Nagelschmidt;m;DAT_KB013-052-03;1789-02-17;;;;;DATF00285;
 DAT01403;Joannes Wilhelmus Antonius;Ensberg;m;DAT_KB013-052-04;1789-02-27;;DAT_KB020-051-03;;;DATF00301;Johann Wilhelm Anton Ensberg
@@ -1407,8 +1407,8 @@ DAT01410;Joannes Philippus;Niehaus condictus Timmer;m;DAT_KB013-054-04;1789-03-2
 DAT01411;Joannes Hermannus;Gladdi;m;DAT_KB013-054-01;1789-03-26;;;;;DATF00287;
 DAT01412;Joes Adolphus;Ohm;m;DAT_KB013-055-01;1789-03-30;;;;;DATF00129;
 DAT01413;Joannes Wilhelmus;Benterbusch;m;DAT_KB013-055-02;1789-04-01;;;;;DATF00329;
-DAT01414;Joannes Bernardus;Benterbusch;m;;;;;;;;Jois Bern. Benterbusch
-DAT01415;Anna Clara;Stucke;w;;;;;;;;Clara Stuck
+DAT01414;Joannes Bernardus;Benterbusch;m;;;;;;;;Jois Bern. Benterbusch | Joannis Bernardi Benterbusch | Jois Bernardi Benterbusch
+DAT01415;Anna Clara;Stucke;w;;;;;;;;Clara Stuck | Clara Stucke | Clara Stueck
 DAT01416;Anna Christina Angela Elisabetha;Peveling condictus Hötting;w;DAT_KB013-055-03;1789-04-04;;;;;DATF00295;
 DAT01417;Joannes Henricus;Rüping;m;DAT_KB013-055-04;1789-04-06;;;;;DATF00215;
 DAT01418;Anna Maria Elisabetha;Lobeck;w;DAT_KB013-055-05;1789-04-10;;;;;DATF00281;
@@ -1431,8 +1431,8 @@ DAT01434;Anna Gertrudis;Gützloe;w;;;;;;;;Anna Gert. Gützloe
 DAT01435;Joanna Maria Gertrudis;Grölcken;w;DAT_KB013-057-06;1789-06-08;;;;;DATF00252;
 DAT01436;Joannes Henricus;Winterberg;m;DAT_KB013-058-02;1789-06-14;;;;;DATF00213;
 DAT01437;Anna Mar. Cath. Bernardina;Storck dictus Hüning;w;DAT_KB013-058-03;1789-06-17;;;;;DATF00334;
-DAT01438;Jois Henr.;Storck dictus Hüning;m;;;;;;;;Jois Henr. Storck cdtus Hüning
-DAT01439;Anna Clara;Hüning;w;;;;;;;;Clara Elis. Hüning
+DAT01438;Jois Henr.;Storck dictus Hüning;m;;;;;;;;Jois Henr. Storck cdtus Hüning | Henr. Storck cdti Hüning
+DAT01439;Anna Clara;Hüning;w;;;;;;;;Clara Elis. Hüning | Clara Hüning
 DAT01440;Maria Elisabetha;Holthoff;w;DAT_KB013-058-05;1789-07-25;;;;;DATF00207;
 DAT01441;Anna Maria Christina Francisca;Auverkamp;w;DAT_KB013-059-03;1789-07-25;;;;;DATF00164;
 DAT01442;Friderica Catharina;Besten;w;DAT_KB013-059-05;1789-07-26;;;;;DATF00224;
@@ -1488,20 +1488,20 @@ DAT01491;Anna Maria Elisabetha Gertrudis;Breiman;w;DAT_KB013-069-05;1790-04-01;;
 DAT01492;Joes Gerardus;Siger;m;DAT_KB013-070-03;1790-04-16;;;;;DATF00176;
 DAT01493;Joes Theodorus;Witte;m;DAT_KB013-070-04;1790-04-16;;;;;DATF00111;
 DAT01494;Anna Maria;Schordel;w;DAT_KB013-070-05;1790-04-22;;;;;DATF00273;
-DAT01495;Joannes Theodorus;Schordel;m;;;;;;;;Jois Theod. Schordel | Theodor Schordel
+DAT01495;Joannes Theodorus;Schordel;m;;;;;;;;Jois Theod. Schordel | Joannis Theodori Scherdel | Theodor Schordel
 DAT01496;Angela;Paßman;w;;;;;;;;Angela Pasman | Angela Paßmann
 DAT01497;An. Mar. Angla Bernardina;Westhoff;w;DAT_KB013-070-07;1790-04-26;;;;;DATF00161;
 DAT01498;An. Mar. Cath. Josepha Bern.;Weisman;w;DAT_KB013-071-01;1790-04-30;;;;;DATF00342;
-DAT01499;Jois Henr.;Weisman;m;;;;;;;;Henr. Wiesman
-DAT01500;Elisb.;Siebel;w;;;;;;;;Elisb. Sibel
+DAT01499;Jois Henr.;Weisman;m;;;;;;;;Jois Henr. Wiesman | Henr. Wiesman
+DAT01500;Elisb.;Sibel;w;;;;;;;;Elisb. Siebel | Anna Elisb. Sibel
 DAT01501;Joannes Henricus;Sterneman;m;DAT_KB013-071-02;1790-05-02;;;;;DATF00310;
 DAT01502;Joes Henricus;Hubert;m;DAT_KB013-071-04;1790-05-10;;;;;DATF00343;
 DAT01503;Joes Philippus;Hubert;m;DAT_KB013-071-05;1790-05-10;;;;;DATF00343;
 DAT01504;Jois Wilh.;Hubert;m;;;;;;;;
 DAT01505;Anna Gert.;Reher;w;;;;;;;;
 DAT01506;Anna Maria Elisabetha;Westhoff;w;DAT_KB013-071-06;1790-05-11;;;;;DATF00344;
-DAT01507;Philipp;Westhoff;m;;;;;;;;Joannes Philippus Westhoff | Jois Philippus Westhoff
-DAT01508;Elisabetha;Schüteldreyer;w;;;;;;;;Elis. Schödteldreer | Elisabeth Schötteldreher | Elisabeth Schötteldreier | Elisabeth Schoteldreier
+DAT01507;Philipp;Westhoff;m;;;;;;;;Joannes Philippus Westhoff | Jois Philippus Westhoff | Philippi Westhoff
+DAT01508;Elisabetha;Schüteldreyer;w;;;;;;;;Elis. Schödteldreer | Elisabetha Schütteldreyer | Elisabeth Schötteldreher | Elisabeth Schötteldreier | Elisabeth Schoteldreier
 DAT01509;Christina Elisabetha;Mühlman cdtus Hetter;w;DAT_KB013-072-04;1790-06-05;;;;;DATF00276;
 DAT01510;Josephus Vincentius;Scheman;m;DAT_KB013-072-06;1790-06-10;;;;;DATF00114;
 DAT01511;Anna Maria Agnes;Wiesman;w;DAT_KB013-072-08;1790-06-13;;;;;DATF00255;
@@ -1512,13 +1512,13 @@ DAT01515;Anna Maria;Nathaus;w;DAT_KB013-073-03;1790-08-10;;;;;DATF00265;
 DAT01516;Joes Henricus;Spikerbaum;m;DAT_KB013-073-05;1790-08-24;;DAT_KB020-005-04;;;DATF00280;Henrich Spiekerbaum | Henrich Spickerbaum | Henrich Spiekerbohm | Henrich Speikerbaum | Heinrich Speickerbaum | Henrich Spierk.
 DAT01517;Franciscus Hermannus Engelbertus;Engelskamp condictus Dalhaus;m;DAT_KB013-073-07;1790-09-03;;;;;DATF00171;
 DAT01518;Catharina Elisabetha;Schnieder;w;DAT_KB013-074-03;1790-09-15;;;;;DATF00345;
-DAT01519;Joannes Wilhelmus;Schnieder;m;;;;;;;;Wilh. Schneiders
-DAT01520;Anna Gertrudis;Spiekerbohm;w;;;;;;;;Anna Gert. Spikerbaum
+DAT01519;Wilhelmi;Schnieder;m;;;;;;;;Joannes Wilhelmus Schnieder | Wilh. Schneiders | Jois Wilh. Schneider
+DAT01520;Anna Gertrudis;Spiekerbohm;w;;;;;;;;Anna Gert. Spikerbaum | Gert. Spikerbaum
 DAT01521;Joes Henricus;Gützloe;m;DAT_KB013-074-04;1790-09-20;;;;;DATF00289;
 DAT01522;Anna Maria Elisabetha;Kersen;w;DAT_KB013-074-06;1790-09-25;;;;;DATF00321;
 DAT01523;Franciscus Wilhelmus;Koch;m;DAT_KB013-074-07;1790-09-29;;;;;DATF00122;
 DAT01524;Anna Maria Sibilla;Böker;w;DAT_KB013-074-08;1790-10-04;;;;;DATF00346;
-DAT01525;Jois Henr.;Böker;m;;;;;;;;Henr. Böcker
+DAT01525;Henr.;Böker;m;;;;;;;;Jois Henr. Böker | Henr. Böcker
 DAT01526;Elisb.;Winterberg;w;;;;;;;;
 DAT01527;Joannes Henricus;Schulte Hubbert condictus Stoltenbuer;m;DAT_KB013-075-01;1790-10-07;;;;;DATF00271;
 DAT01528;Casparus Henricus Josephus;Bleeckman;m;DAT_KB013-075-03;1790-10-13;;;;;DATF00347;
@@ -1550,7 +1550,7 @@ DAT01553;Hermanus;Westhoff;m;DAT_KB013-079-07;1791-03-21;;;;;DATF00161;
 DAT01554;Anna Catharina Gertrud.;Lötte;w;DAT_KB013-080-01;1791-03-30;;;;;DATF00336;
 DAT01555;An. Mar. Elis. Xtina Bernardina;Breiman;w;DAT_KB013-080-02;1791-04-15;;;;;DATF00313;
 DAT01556;Anna Catharina Elisabetha;Brinckman;w;DAT_KB013-080-04;1791-04-24;;;;;DATF00352;
-DAT01557;Joannes Henricus;Brinckman;m;;;;;;;;Jois Henr. Brinkman | Henr. Brinkman
+DAT01557;Henr.;Brinkman;m;;;;;;;;Joannes Henricus Brinckman | Jois Henr. Brinkman
 DAT01558;Mar. Cath.;Frerich;w;;;;;;;;Anna Maria Catharina Frerich
 DAT01559;Mar. Cath.;Böker?;w;DAT_KB013-080-06;1791-04-30;;;;;DATF00268;
 DAT01560;Joes Wilhel.;Börgers;m;DAT_KB013-080-07;1791-05-05;;;;;DATF00304;
@@ -1590,11 +1590,11 @@ DAT01593;Anna Catharina;Kessen;w;DAT_KB013-088-06;1792-01-20;;;;;DATF00358;
 DAT01594;Joannes Theodorus;Kessen;m;;;;;;;;Jois Theod. Kersen
 DAT01595;Anna Maria;Siebel;w;;;;;;;;Anna Mar. Sibel
 DAT01596;Anna Mar. Antonetta;Luthe;w;DAT_KB013-088-07;1792-01-23;;;;;DATF00359;
-DAT01597;Henr.;Luthe;m;;;;;;;;Jois Henr. Luthe
-DAT01598;An. Mar.;Brinckman;w;;;;;;;;An. Mar. Brinkman
+DAT01597;Jois Henr.;Luthe;m;;;;;;;;Henr. Luthe
+DAT01598;An. Mar.;Brinkman;w;;;;;;;;An. Mar. Brinckman
 DAT01599;Anna Mar. Sibilla;Heidman;w;DAT_KB013-088-08;1792-01-29;;;;;DATF00360;
-DAT01600;Christophorus;Heidman;m;;;;;;;;Christoph. Heidman
-DAT01601;Mar. Sibilla;Specht;w;;;;;;;;
+DAT01600;Christoph.;Heidman;m;;;;;;;;Christophorus Heidman
+DAT01601;Mar. Sibilla;Specht;w;;;;;;;;Maria Sibilla Specht
 DAT01602;An. Mar. Sibil. Antonetta;Döddelman;w;DAT_KB013-088-09;1792-01-30;;;;;DATF00198;
 DAT01603;Maria Cath.;Wilms;w;DAT_KB013-089-01;1792-01-30;;;;;DATF00279;
 DAT01604;Georg. Henricus;Beisenhoff?;m;DAT_KB013-089-02;1792-02-04;;;;;DATF00361;
@@ -1628,9 +1628,9 @@ DAT01631;Joannes Henricus;Tenneman;m;;;;;;;;Henr Tennemann
 DAT01632;Anna Elisabetha;Breuckman;w;;;;;;;;Elisabeth Breukmann
 DAT01633;Angela Elisabetha;Köster;w;DAT_KB013-093-04;1792-04-05;;;;;DATF00294;
 DAT01634;Joes Bernardus;Westhoff;m;DAT_KB013-093-05;1792-04-07;;;;;DATF00344;
-DAT01635;Maria Christina Elis.;Sinderen;w;DAT_KB013-094-01;1792-04-11;;;;;DATF00367;
-DAT01636;Wilhelm;Sindern;m;;;;;;;;Jois Herm. Sinderen | Herm. Sindern | Wilh. Sindern | Hermann Sinderen | Hermann Sindern
-DAT01637;Elisabeth;Huxel;w;;;;;;;;Mar. Elis. Huxels | Elisb. Haxel | Elisb Huxels | Elis. Huxel
+DAT01635;Maria Christina Elis.;Sinderen;w;DAT_KB013-094-01;1792-04-11;;;;;DATF03758;
+DAT01636;Wilhelm;Sindern;m;;;;;;;;Herm. Sindern | Wilh. Sindern | Hermann Sinderen | Hermann Sindern
+DAT01637;Elisabeth;Huxel;w;;;;;;;;Elisb. Haxel | Elisb Huxels | Elis. Huxel
 DAT01638;Maria Elisabetha;Auverkamp;w;DAT_KB013-094-04;1792-04-22;;;;;DATF00308;
 DAT01639;Maria Catharina Margaretha Angela;Ritter condctus Peveling;w;DAT_KB013-094-05;1792-04-24;;;;;DATF00368;
 DAT01640;Hermannus;Ritter condctus Peveling;m;;;;;;;;
@@ -1653,8 +1653,8 @@ DAT01656;Joes Lucas;Sterneman;m;DAT_KB013-097-04;1792-09-03;;;;;DATF00310;
 DAT01657;Anna Mar. Wilh.;Nathaus;w;DAT_KB013-097-05;1792-09-04;;;;;DATF00278;
 DAT01658;Joes Wilh. Amandus;Funke;m;DAT_KB013-097-07;1792-09-05;;;;;DATF00306;
 DAT01659;Joannes Henricus;Geisman;m;DAT_KB013-098-02;1792-10-18;;;;;DATF00371;
-DAT01660;Joannes;Geisman;m;;;;;;;;Johann Geesmann
-DAT01661;Elisabetha;Gützloe;w;;;;;;;;Elisabeth Gützloe
+DAT01660;Joannes;Geisman;m;;;;;;;;Joannis Geisman | Johann Geesmann
+DAT01661;Elisabetha;Gützloe;w;;;;;;;;Anna Elisabetha Gützloe | Elisabeth Gützloe
 DAT01662;Joannes Henricus;Schlüter;m;DAT_KB013-098-03;1792-10-29;;;;;DATF00152;
 DAT01663;Joes Henr. Bernardus;Dickerhoff;m;DAT_KB013-098-04;1792-11-06;;DAT_KB020-023-04;;;DATF00037;Johann Bernard Dickerhoff
 DAT01664;Anna Mar. Elisb.;Breiman;w;DAT_KB013-098-05;1792-11-07;;;;;DATF00254;
@@ -1688,18 +1688,18 @@ DAT01691;Joannes Theodorus;Ketter;m;DAT_KB013-105-06;1793-08-22;;;;;DATF00356;
 DAT01692;An. Mar. Cath.;Spikerbaum;w;DAT_KB013-105-07;1793-08-24;;;;;DATF00253;
 DAT01693;Anna Maria Elisabetha;Pohlman condctus Schürman;w;DAT_KB013-106-01;1793-09-01;;;;;DATF00218;
 DAT01694;Anna Maria Gertrudis;Geisman;w;DAT_KB013-106-03;1793-09-07;;;;;DATF00373;
-DAT01695;Joannes Henricus;Geisman;m;;;;;;;;Heinrich Geismann
-DAT01696;Anna Maria Gertrudis;Witte;w;;;;;;;;Gertrud Witte
+DAT01695;Jois Henr.;Geisman;m;;;;;;;;Joannes Henricus Geisman | Heinrich Geismann
+DAT01696;An. Gertrud;Witte;w;;;;;;;;Anna Maria Gertrudis Witte | Gertrud Witte
 DAT01697;Joes Caspar. Theodor.;Kersen;m;DAT_KB013-106-08;1793-09-24;;;;;DATF00358;
 DAT01698;Angela Bernardina Henrica;Fischer;w;DAT_KB013-107-01;1793-09-25;;;;;DATF00166;
 DAT01699;Joes;Koch;m;DAT_KB013-107-06;1793-10-20;;;;;DATF00374;
 DAT01700;Henricus;Koch;m;DAT_KB013-107-07;1793-10-20;;;;;DATF00374;
 DAT01701;Jois Henr.;Koch;m;;;;;;;;Henr. Koch | Henrich Koch
-DAT01702;An. Mar.;Speckbrock;w;;;;;;;;Anna Maria Speckbrauck? | Anna Maria Speckbrauk
+DAT01702;An. Mar.;Speckbrock;w;;;;;;;;An. Mar. Speikbrock | Anna Maria Speckbrauck? | Anna Maria Speckbrauk
 DAT01703;Wilhelmus;Höfener;m;DAT_KB013-108-03;1793-10-25;;;;;DATF00309;
 DAT01704;Anna Maria Elisabetha;Pohlman condctus Dorff Schulte;w;DAT_KB013-108-05;1793-11-01;;;;;DATF00375;
-DAT01705;Joannes Wilhelmus;Pohlman condctus Dorff Schulte;m;;;;;;;;Wilh. Poolman | Wilh. Koolman | Wilhelm Pohlmann gen. Dorfschulte | Wilhelm Pohlmann gen: Dorfschulte
-DAT01706;Gert.;Uphoff;w;;;;;;;;Anna Gertrudis Uphoff | Gertrud Uphoff
+DAT01705;Joannes Wilhelmus;Pohlman condctus Dorff Schulte;m;;;;;;;;Jois Wilhelmi Pohlman | Wilh. Poolman | Wilh. Koolman | Wilhelm Pohlmann gen. Dorfschulte | Wilhelm Pohlmann gen: Dorfschulte
+DAT01706;Gert.;Uphoff;w;;;;;;;;Anna Gertrudis Uphoff | Annæ Gertrudis Uphoff | Gertrud Uphoff
 DAT01707;Joes Henricus Hermannus;Ritter condctus Peveling;m;DAT_KB013-108-06;1793-11-10;;;;;DATF00368;
 DAT01708;Joannes Henricus;Lettman;m;DAT_KB013-109-05;1793-12-05;;;;;DATF00370;
 DAT01709;An. Mar. Els.;Geisman cdtus Wilms;w;DAT_KB013-110-02;1793-12-17;;;;;DATF00354;
@@ -1776,7 +1776,7 @@ DAT01779;Joes Theod;Rensman;m;DAT_KB016-105-37;1809-01-31;;;;;DATF00450;
 DAT01780;Ernst Mauritii;Rensman;m;;;;;;;;Ernst Rensman
 DAT01781;Xtna;Halstrick;w;;;;;;;;
 DAT01782;Joes Bernd;Mengelkamp;m;DAT_KB016-106-01;1809-02-04;;;;;DATF00451;
-DAT01783;Bernd;Mengelkamp;m;;;;;;;;
+DAT01783;Bernd;Mengelkamp;m;;;;;;;;Jois Bernd Mengelkamp
 DAT01784;Angla;Schröder;w;;;;;;;;
 DAT01785;Mar. Sibil.;Wiesman;w;DAT_KB016-106-08;1809-02-20;;;;;DATF00453;
 DAT01786;Adolphi;Wiesman;m;;;;;;;;
@@ -1803,9 +1803,9 @@ DAT01806;Wilh.;Bleiming;m;;;;;;;;Theod Wilh. Bleuming | Wilh. Bleuming | Wilhelm
 DAT01807;Mar. Cath.;Rüping;w;;;;;;;;Mar Cath. Rüping | Catharina Rüping | Maria Cathar. Rüping | Maria Cath. Rüping | Maria Catharina Rüping
 DAT01808;An. Cath.;Hellenkamp;w;DAT_KB016-106-27;1809-04-03;;;;;DATF00418;
 DAT01809;Angla Elisb.;Gösling;w;DAT_KB016-106-28;1809-04-03;;;;;DATF00422;
-DAT01810;Joseph;Hellenkamp;m;;;;;;;;
+DAT01810;Joseph;Hellenkamp;m;;;;;;;;Josephi Hellenkamp
 DAT01811;Joes;Gösling;m;;;;;;;;Johann Goesling
-DAT01812;Gert.;Breukman;w;;;;;;;;Gertrud Breukmann
+DAT01812;Gertrud;Breuckman;w;;;;;;;;Gert. Breukman | Gertrud Breukmann
 DAT01813;An. Cath.;Laneman;w;;;;;;;;Catharina Linnemann
 DAT01814;Mar. Franca;Bencke;w;DAT_KB016-106-32;1809-04-24;;;;;DATF00461;
 DAT01815;Henr.;Bencke;m;;;;;;;;Henr. Benke
@@ -1818,9 +1818,9 @@ DAT01822;An. Mar.;Hülsdau;w;;;;;;;;An. Mar. Hülsdau? | An Mar Hülsdau | Anna 
 DAT01823;An. Mar.;Schneider;w;DAT_KB016-107-02;1809-05-09;;;;;DATF00465;
 DAT01824;Franc. Theod. Joseph;Witte;m;DAT_KB016-107-03;1809-05-09;;;;;DATF00386;
 DAT01825;Henr.;Schneider;m;;;;;;;;Henr Schneider
-DAT01826;Franc. Theod.;Witte;m;;;;;;;;Franz Theodor Witte
+DAT01826;Francisci Theodori;Witte;m;;;;;;;;Franc. Theod. Witte | Franz Theodor Witte
 DAT01827;Angla;Westhoff;w;;;;;;;;Angla Elisb. Westhoff | Angla Westhof
-DAT01828;Wilhelmina;Frönd;w;;;;;;;;Wilhelmine Frond?
+DAT01828;Wilhelmina;Fröndt;w;;;;;;;;Wilhelmina Frönd | Wilhelmine Frond?
 DAT01829;Mar. Gert.;Lettman;w;DAT_KB016-107-07;1809-05-11;;;;;DATF00466;
 DAT01830;Godefridi;Lettman;m;;;;;;;;
 DAT01831;An. Mar.;Klören;w;;;;;;;;An. Mar. Kloren
@@ -1911,9 +1911,8 @@ DAT01915;Mar. Sibil.;Kords;w;;;;;;;;
 DAT01916;Cath. Elisb.;Hofman;w;DAT_KB016-108-32;1810-01-29;;;;;DATF00399;
 DAT01917;Henr.;Hofman;m;;;;;;;;Henrich Hoffmann
 DAT01918;Mar. Cath.;Hauman;w;;;;;;;;Catharina Hamann
-DAT01919;An. Mar.;Sandhoven;w;DAT_KB016-109-05;1810-02-22;;;;;DATF00378;
-DAT01920;Wilhelm;Sandhove;m;;;;;;;;Wilh. Sandhoven
-DAT01921;Josepha;Witte;w;;;;;;;;
+DAT01920;Wilhelm;Sandhove;m;;;;;;;;Joannis Wilhelmi Sandhofer | Wilhelmi Sandhove
+DAT01921;Maria Josepha;Witte;w;;;;;;;;Josepha Witte
 DAT01922;Henr. Wilh.;Rensman;m;DAT_KB016-109-06;1810-02-23;;;;;DATF00494;
 DAT01923;Wilh.;Rensman;m;;;;;;;;Wilhelm Rensmann | Wilh. Rensmann | Wilh: Rensmann
 DAT01924;Mar. Sibil.;Schoman;w;;;;;;;;Mar. Sibil Schoman | Mar Sibil. Schoman | Mar. Sibilla Schoman | Sibil. Schoman | Sibilla Schaemann | Maria Sibilla Scheemann | A. Mar. Sib. Schaemann | Maria Sibilla Schamann | Sibilla Schehmann
@@ -2283,8 +2282,8 @@ DAT02291;Jos.;Beckman;m;;;;;;;;Joseph Beckmann
 DAT02292;Angla Elisb.;Schordel;w;;;;;;;;Anna Maria Schordel
 DAT02293;Mar. Fridca;Küper;w;DAT_KB016-117-27;1813-07-10;;;;;DATF00443;
 DAT02294;Joes Jos.;Fischer;m;DAT_KB016-117-28;1813-07-13;;DAT_KB020-059-05;;;DATF00401;Johann Joseph Fischer | Joseph Fischer
-DAT02295;Joes Theod.;Fischer;m;;;;;;;;Joh Theod. Fischer | Joh. Theod. Fischer
-DAT02296;Elisb.;Grein;w;;;;;;;;Elisabeth Rein | Anna Elis. Prein
+DAT02295;Jois Theodori;Fischer;m;;;;;;;;Joes Theod. Fischer | Joh Theod. Fischer | Joh. Theod. Fischer
+DAT02296;Anna Elisabetha;Prein;w;;;;;;;;Elisb. Grein | Elisabeth Rein | Anna Elis. Prein
 DAT02297;Xtna Frca Anta?;Kohlschröder;w;DAT_KB016-117-31;1813-07-24;;;;;DATF00546;
 DAT02298;Theod. Wilh.;Haxel;m;DAT_KB016-117-30;1813-07-25;;;;;DATF00530;
 DAT02299;Mar. Frca;Finger;w;DAT_KB016-117-32;1813-08-01;;;;;DATF00562;
@@ -3634,7 +3633,7 @@ DAT03658;Bernardina;Lobeck;w;;;;;;;;
 DAT03659;Gertrud;Wülfinghoff;w;;;;;;;;
 DAT03660;Hermann Wilhelm;Schültken;m;DAT_KB019-018-08;1827-07-06;1827-07-05;;;;DATF00864;
 DAT03661;Henrich;Ohm;m;;;;DAT_KB020-008-06;;;;
-DAT03662;Sibille;Tigs geboren Höfener;w;;;;DAT_KB020-008-06;;;;
+DAT03662;Sibille;Tigs geboren Höfener;w;;;;DAT_KB020-008-06;;;DATF03772;
 DAT03663;Elisabeth;Silvers?;w;DAT_KB019-018-09;1827-07-25;1827-07-25;DAT_KB020-110-02;;;DATF00921;Elisabeth Silvers
 DAT03664;Georg;Silvers;m;;;;;;;;Georg Silvers?
 DAT03665;Anna Maria;Buermann;w;;;;;;;;Anna Maria Biermann
@@ -4047,15 +4046,15 @@ DAT04084;Friederich;Neudorf;m;;;;DAT_KB020-014-02;;;;Georg Friederich Neudorf
 DAT04085;Anna Maria;Haselberg;w;;;;DAT_KB020-014-02;;;DATF03430;Anna Maria Haspelberg | Anna Maria Hasselberg
 DAT04086;Johann Henrich Franz;Weselbaum;m;DAT_KB019-040-02;1829-10-18;1829-10-17;;;;DATF00751;
 DAT04087;Theodor;Dreischhoff;m;;;;DAT_KB020-014-03;;;DATF00381;Johann Theodor Dreischhoff | Theodor Dreischhof
-DAT04088;Angela;Strunk;w;;;;;;;;Angela Strung
-DAT04089;Gerhard;Dreischhoff;m;;;;;;;;Johann Gerhard Dreischhof
+DAT04088;Angela;Strunk;w;;;;;;;;Angela Strunck
+DAT04089;Gerhard;Dreischhoff;m;;;;;;;;Jois Gerhardi Dreishoff | Johann Gerhard Dreischhof
 DAT04090;Francisca;Köster;w;;;;DAT_KB020-014-03;;;;Maria Francisca Köster
 DAT04091;Johann Theodor Wilhelm;Möcklinghoff;m;DAT_KB019-040-03;1829-10-21;1829-10-20;;;;DATF00928;
 DAT04092;Maria Elisabeth;Pathe;w;DAT_KB019-040-04;1829-10-24;1829-10-24;;;;DATF00941;
 DAT04093;Henrich;Pathe;m;DAT_KB019-040-05;1829-10-24;1829-10-24;;;;DATF00941;
 DAT04094;Jacobina Wilhelmine;Brauckmann;w;DAT_KB019-040-06;1829-10-25;1829-10-25;;;;DATF00897;
 DAT04095;Bernard;Winterberg;m;DAT_KB019-040-07;1829-10-27;1829-10-26;;;;DATF00917;
-DAT04096;Johann Hermann;Hans;m;;;;DAT_KB020-014-04;;;;Hermann Hans?
+DAT04096;Johann Hermann;Hans;m;;;;DAT_KB020-014-04;;;;Hermann Hans
 DAT04097;Anna Catharina;Möllmann gen. Reddemann;w;;;;DAT_KB020-014-04;;;;Anna Cath. Möllmann
 DAT04098;Henrich;Schürmann;m;DAT_KB019-040-08;1829-11-04;1829-11-03;;;;DATF00816;
 DAT04099;Franz Henrich;Wülfinghoff;m;DAT_KB019-040-09;1829-11-05;1829-11-03;;;;DATF00829;
@@ -4135,7 +4134,7 @@ DAT04172;Hermann Joseph;Ohm gen: Geldmann;m;DAT_KB019-047-07;1830-04-17;1830-04-
 DAT04173;Henrich;Ohm gen: Geldmann;m;;;;;;;;Henrich Ohm genannt Geltmann | Henrich Ohm gen. Geltmann
 DAT04174;Anna Maria;Pries;w;;;;;;;;
 DAT04175;Anna Catharina;Niermann;w;;;;DAT_KB020-016-05;;;;
-DAT04176;Johann Henrich;Westhoff;m;;;;DAT_KB020-016-06;;;DATF00344;Henrich Westhoff | Heinrich Westhoff
+DAT04176;Joannes Henricus;Westhoff;m;DAT_KB013-162-08;1799-04-17;;DAT_KB020-016-06,DAT_KB020-069-02;;;DATF00344;Johann Henrich Westhoff | Henrich Westhoff | Heinrich Westhoff
 DAT04177;Joseph;Limper;m;;;;DAT_KB020-016-07;;;;
 DAT04178;Elisabeth;Quinkenstein;w;;;;DAT_KB020-016-06;;;;
 DAT04179;Josephine;Rotermann;w;;;;DAT_KB020-016-07;;;;
@@ -4236,8 +4235,8 @@ DAT04277;Henrich Wilhelm;Grimm;m;DAT_KB019-054-09;1831-02-02;1831-02-01;;;;DATF0
 DAT04278;Bernard Henrich;Heckmann genannt Kleinkonacker;m;DAT_KB019-054-10;1831-02-02;1831-02-01;;;;DATF00805;
 DAT04279;Johann Wilhelm;Hockenbrink;m;DAT_KB019-055-01;1831-02-07;1831-02-06;;;;DATF01057;
 DAT04280;Henrich Wilhelm;Breukmann;m;;;;DAT_KB020-020-04;;;DATF00392;Henrich Wilhelm Breuckmann | Wilhelm Breuckmann | Wilhelm Breukmann
-DAT04281;Clara;Mußhoff;w;;;;;;;;
-DAT04282;Wilhelm;Breukmann;m;;;;;;;;
+DAT04281;Clara;Mußhoff;w;;;;;;;;Mar. Clara Mushoff | An. Clara Mushoff
+DAT04282;Wilhelm;Breukmann;m;;;;;;;;Jois Wilh. Breuckman | Wilh. Breuckman
 DAT04283;Johann Hermann;Otte;m;;;;DAT_KB020-020-05;;;;
 DAT04284;Johann Philipp;Brinkmann;m;;;;DAT_KB020-020-06;;;;
 DAT04285;Maria Bernardina;Schlüter vel Telger;w;;;;DAT_KB020-020-04;;;DATF00539;Bernardina Telger | Bernardina Schlüter genannt Telger | Bernardina Schlüter gen: Telger? | Bernardine Schlüter gen: Telger | Bernardina Schlüter gen. Telger | Bernardina Schlüter gen: Telger | Bernardina Felger
@@ -4424,7 +4423,7 @@ DAT04476;Henriette Wilhelmine;Döedelmann;w;DAT_KB019-069-01;1832-06-18;1832-06-
 DAT04477;Gerhard;Köster;m;DAT_KB019-069-02;1832-06-20;1832-06-19;;;;DATF00754;
 DAT04478;Maria Catharina Wilhelmine Antonette;Letmann;w;DAT_KB019-069-03;1832-06-26;1832-06-25;;;;DATF00893;
 DAT04479;Henrich Franz;Schwert;m;DAT_KB019-069-05;1832-06-28;1832-06-28;DAT_KB020-138-04;;;DATF00852;Heinrich Franz Schwert
-DAT04480;Bernard;Sibel;m;;;;DAT_KB020-023-02;;;;
+DAT04480;Bernard;Sibel;m;;;;DAT_KB020-023-02;;;DATF03785;
 DAT04481;Anna Maria;Voß geboren Lammert;w;;;;DAT_KB020-023-02;;;DATF00250;
 DAT04482;Bernard Wilhelm;Toggemann genannt Schulte;m;DAT_KB019-069-06;1832-07-10;1832-07-08;;;;DATF00988;
 DAT04483;Wilhelm;Weber genannt Schapmann;m;;;;DAT_KB020-023-03;;;;
@@ -4473,7 +4472,7 @@ DAT04528;Theodor;König gen: Wenner;m;;;;DAT_KB020-024-01;;;DATF00318;
 DAT04529;Stephan;Hauwe genannt Riethmann;m;;;;DAT_KB020-024-02;;;DATF00394;Stephan Hauve | Stephan Hauwe | Stephan Hauwe gen. Rielsmann?
 DAT04530;Elisabeth;Peveling genannt Hötting;w;;;;DAT_KB020-023-08;;;DATF00295;Elisabeth Peveling gen. Hötting | Elisabeth Peveling genannt Hölting
 DAT04531;Maria Catharina;Lammert;w;;;;DAT_KB020-024-01;;;;
-DAT04534;Josepha;Witte;w;;;;DAT_KB020-024-02;;;DATF03420;Maria Josepha Witte
+DAT04534;Josepha;Witte;w;;;;DAT_KB020-024-02;;;;Maria Josepha Witte
 DAT04537;Johann Hermann;Breimann;m;DAT_KB019-073-04;1832-10-23;1832-10-22;;;;DATF00987;
 DAT04538;Theodor Wilhelm;Speckbrauk;m;;;;DAT_KB020-024-03;;;DATF00504;Henrich Wilhelm Speckbrauck
 DAT04539;Elisabeth;Sontag;w;;;;;;;;
@@ -4491,11 +4490,11 @@ DAT04550;Agnes;Hensker;w;;;;;;;;Agnes Hensken | Agnes Havermann genannt Henskes?
 DAT04551;Anna Catharina;Wesselbaum;w;DAT_KB019-073-10;1832-11-10;1832-11-08;;;;DATF00751;
 DAT04552;Maria Sibilla;Finger;w;DAT_KB019-074-02;1832-11-18;1832-11-17;;;;DATF00992;
 DAT04553;Johann Henrich;Kindermann;m;;;;DAT_KB020-024-05;;;DATF00299;Henrich Kindermann | Heinrich Kindermann
-DAT04554;Theodor;Breimann;m;;;;DAT_KB020-024-06;;;;
+DAT04554;Theodor;Breimann;m;;;;DAT_KB020-024-06;;;DATF03795;
 DAT04555;Bernardina;Beißing;w;;;;DAT_KB020-024-05;;;DATF00421;Bernardina Reissing genannt Brune | Bernardina Reissing | Bernardina Reißing | Bernardina Reißing? | Bernardina Beising? | Bernardina Reißing? gen Brune
 DAT04556;Angela;Eikhoff genannt Brune;w;;;;;;;;Angela Eickhoff
 DAT04557;Theodor;Beißing;m;;;;;;;;Joh. Theodor Reißing
-DAT04558;Angela;Schmülling;w;;;;DAT_KB020-024-06;;;;
+DAT04558;Angela;Schmülling;w;;;;DAT_KB020-024-06;;;DATF03805;
 DAT04559;Maria Anna Francisca Joanna;Middeldorf;w;DAT_KB019-074-03;1832-11-21;1832-11-20;;;;DATF01031;
 DAT04560;Peter Adolph;Metzinghaus;m;DAT_KB019-074-04;1832-11-24;1832-11-23;;;;DATF01063;
 DAT04561;Christina Elisabeth;Lange;w;DAT_KB019-074-05;1832-12-01;1832-11-29;;;;DATF00939;
@@ -4882,8 +4881,8 @@ DAT04952;Adolph;Bömer;m;;;;DAT_KB020-032-05;;;;Adolph Böhmer
 DAT04953;Johann Bernard;Wilmes;m;;;;DAT_KB020-032-06;;;;Bernard Wilmes | Bernard Wilmes genannt Wehlmann | Bernard Wilmes gen. Wehlmann
 DAT04954;Elisabeth;Schaefer;w;;;;DAT_KB020-032-05;;;;Angela Elisabeth Schaefer | Elisabeth Schaeper | Angela Elisab. Schaefer
 DAT04955;Elisabeth;Wehlmann;w;;;;DAT_KB020-032-06;;;DATF00585;
-DAT04956;Anna Maria;Breukmann;w;;;;;;;;Anna Maria Breuckmann
-DAT04957;Wm.;Wehlmann;m;;;;;;;;Theod Wilhelm Wehlmann
+DAT04956;Anna Maria;Breuckman;w;;;;;;;;Anna Maria Breukmann | Anna Maria Breuckmann
+DAT04957;Henrici Wilhelmi;Wehlman;m;;;;;;;;Wm. Wehlmann | Theod Wilhelm Wehlmann
 DAT04958;Angela;Burstede;w;DAT_KB019-100-03;1835-05-16;1835-05-13;;;;DATF01207;
 DAT04959;Theodor;Burstede;m;;;;;;;;
 DAT04960;Maria Elisabeth;Bredeck;w;;;;;;;;Elisabeth Bredeck
@@ -5034,7 +5033,7 @@ DAT05109;Maria Catharina;Schnetger;w;DAT_KB019-103-08;1836-04-10;1836-04-09;;;;D
 DAT05110;Caroline Pauline Josefine;Rosenbaum genannt Cremer;w;DAT_KB019-103-09;1836-04-14;1836-04-12;;;;DATF00940;
 DAT05111;Maria Caroline;Rieggermann;w;DAT_KB019-103-10;1836-04-14;1836-04-12;;;;DATF00879;
 DAT05112;Hermann;Schreven;m;;;;DAT_KB020-036-04;;;;
-DAT05113;Theodor;Börger;m;;;;DAT_KB020-036-05;;;;Theodor Bärger?
+DAT05113;Theodor;Börger;m;;;;DAT_KB020-036-05;;;DATF03787;Theodor Bärger?
 DAT05114;Maria Catharina;Schwarz;w;;;;DAT_KB020-036-04;;;;
 DAT05115;Gertrud;Köster;w;;;;DAT_KB020-036-05;;;DATF00383;
 DAT05116;Friderica Wilhelmine;Sobbe;w;DAT_KB019-104-07;1836-04-20;1836-04-19;;;;DATF01245;
@@ -5231,7 +5230,7 @@ DAT05317;Johann Henrich;Mußhoff;m;;;;DAT_KB020-042-07;;;DATF00419;Henrich Musho
 DAT05318;Angela Elisabeth;Ensberg;w;;;;DAT_KB020-042-07;;;DATF03427;Angela Ensberg genannt Hüser | Angela Ensberg gen. Hueser
 DAT05319;Henrich;Möller;m;DAT_KB019-116-10;1837-07-23;1837-07-22;;;;DATF01138;
 DAT05320;Maria Catharina Bernardina;Jost;w;DAT_KB019-117-01;1837-07-24;1837-07-23;;;;DATF00866;
-DAT05321;Theodor Wilhelm;Witte;m;;;;DAT_KB020-043-01;;;DATF00386;
+DAT05321;Theodorus Wilhelmus;Witte;m;DAT_KB013-167-09;1800-03-09;;DAT_KB020-043-01;;;DATF00386;Theodor Wilhelm Witte
 DAT05322;Anna Maria Gertrud;Ridder genannt Peveling;w;;;;DAT_KB020-043-01;;;DATF00296;
 DAT05323;Franz Anton;vom Ried;m;DAT_KB019-117-03;1837-07-31;1837-07-31;;;;DATF00973;
 DAT05324;Johann Joseph;Dörlemann;m;;;;DAT_KB020-043-02;;;;
@@ -5442,7 +5441,7 @@ DAT05537;Maria Francisca;Funke;w;DAT_KB019-134-05;1838-10-26;1838-10-25;DAT_KB02
 DAT05538;Maria Francisca;Beckmann;w;DAT_KB019-134-06;1838-10-26;1838-10-24;;;;DATF00892;
 DAT05539;Maria Elisabeth;Vollmann;w;DAT_KB019-134-07;1838-10-27;1838-10-25;;;;DATF01292;
 DAT05540;Henrich;Dahlhaus;m;;;;DAT_KB020-047-06;;;;
-DAT05541;Anna Maria Gert:;Ensberg gen: Hueser;w;;;;DAT_KB020-047-06;;;;
+DAT05541;Anna Maria Gert:;Ensberg gen: Hueser;w;;;;DAT_KB020-047-06;;;DATF03804;
 DAT05542;Anna Maria Gertrud;Schroeder;w;DAT_KB019-134-08;1838-11-02;1838-11-01;;;;DATF01119;
 DAT05543;Maria Elisabeth;Steinberg;w;DAT_KB019-134-09;1838-11-06;1838-11-05;;;;DATF01058;
 DAT05544;Johann Wilhelm Henrich;Reddemann;m;;;;DAT_KB020-048-01;;;;Wilhelm Reddemann
@@ -5563,7 +5562,7 @@ DAT05668;Bernard Wilhelm;Hoffmann;m;;;;;;;;Bernard Hoffmann
 DAT05669;Bernardina;Winkelmann;w;;;;;;;;Bernardina Winkelmann gen Quinkenstein
 DAT05670;Francisca;Gothe;w;;;;DAT_KB020-051-03;;;;
 DAT05671;Friderica;Bomholt;w;DAT_KB019-146-01;1839-07-08;1839-07-06;;;;DATF01313;
-DAT05672;Johann Theodor;Scheemann;m;;;;DAT_KB020-052-01;;;;Theodor Schaemann? | Theodor Schaemann | Theodor Scheemann
+DAT05672;Johann Theodor;Scheemann;m;;;;DAT_KB020-052-01;;;DATF03786;Theodor Schaemann? | Theodor Schaemann | Theodor Scheemann
 DAT05673;Angela Bernardin;Quinkenstein;w;;;;DAT_KB020-052-01;;;;Angela Quinkenstein
 DAT05674;Maria Anna Eleonora Antonette;Stokmann;w;DAT_KB019-146-04;1839-07-21;1839-07-20;;;;DATF01364;
 DAT05675;Theodor;Stollmann;m;;;;;;;;Theodor Moritz Stokmann
@@ -5580,7 +5579,7 @@ DAT05685;Franz Hubert Anton Everhard;Strack;m;DAT_KB019-146-07;1839-08-10;1839-0
 DAT05686;Georg;Stracke;m;;;;;;;;Carl Georg Strack
 DAT05687;Christina;Lampmann;w;;;;;;;;
 DAT05688;Wilhelm;Hetkamp;m;DAT_KB019-146-08;1839-08-12;1839-08-11;;;;DATF01211;
-DAT05690;Joh. Henrich;Köster;m;;;;DAT_KB020-052-04;;;DATF00294;
+DAT05690;Joannes Henricus;Köster;m;DAT_KB013-122-03;1795-03-05;;DAT_KB020-052-04;;;DATF00294;Joh. Henrich Köster
 DAT05691;Angela Cath Elisabeth;Otte;w;;;;DAT_KB020-052-04;;;;
 DAT05692;Maria Gertrud;Riegermann;w;DAT_KB019-147-01;1839-08-19;1839-08-18;;;;DATF00879;
 DAT05693;Antonette Gertrud;Hölscher;w;DAT_KB019-147-02;1839-08-21;1839-08-19;DAT_KB025-024-04;;;DATF01303;
@@ -5705,7 +5704,7 @@ DAT05816;Maria Sibilla Gertrud;Imenkamp;w;;;;DAT_KB020-057-01;;;DATF03421;Maria 
 DAT05817;Maria Catharina;Bluming genannt Rüping;w;;;;DAT_KB020-057-02;;;DATF00459;Maria Catharina Bleaming gen. Rüping | Catharina Bleiming genannt Rüping | Maria Cathar. Bleuming gen Rüping | Catharina Rüping
 DAT05818;Anna Maria Gertrud;Stolherm;w;;;;DAT_KB020-057-03;;;;Gertrud Stalherm
 DAT05819;Georg;Hetkamp;m;;;;DAT_KB020-057-04;;;;
-DAT05820;Angela Elisab.;Dreischhoff;w;;;;DAT_KB020-057-04;;;DATF00381;
+DAT05820;Angela Elisab.;Dreischhoff;w;;;;DAT_KB020-057-04;;;;
 DAT05821;Johann Theodor;Reher;m;;;;DAT_KB020-057-05;;;;Theodor Reher
 DAT05822;Maria Cathar: Gertrud;Volmer;w;;;;DAT_KB020-057-05;;;;Maria Catharina Volmer | Catharina Volmer
 DAT05823;Johann Wilhelm;Philips;m;DAT_KB022-007-03;1840-06-24;1840-06-23;;;;DATF01260;
@@ -6065,7 +6064,6 @@ DAT06209;Maria Francisca Josepha;Kiffer?;w;;;;DAT_KB020-068-05;;;;Maria Francisc
 DAT06210;Johann Henrich Wilhelm;Besemann;m;;;;DAT_KB020-068-06;;;;
 DAT06211;Angela Elisabeth;Kels;w;;;;DAT_KB020-068-06;;;;
 DAT06212;Johann Philipp;Wehlmann gen: Freitag;m;;;;DAT_KB020-069-01;;;;Philipp Wehlmann gen: Freitag | Philipp Wehlmann gen Frÿdag | Philipp Wehlmann gt. Freitag | Philipp Wehlmann gt Freitag | Philipp Wehlmann gen. Kreitag
-DAT06213;Johann Henrich;Westhoff;m;;;;DAT_KB020-069-02;;;DATF00344;Henrich Westhoff
 DAT06214;Angela;Baukmann;w;;;;DAT_KB020-069-01;;;DATF00795;Angela Bauckmann | Angela Bauckmann?
 DAT06215;Elisabeth;Jochem;w;;;;;;;;Els. Jochem
 DAT06216;Henr.;Bauckman;m;;;;;;;;Bernard Henrich Bauckmann | Henrich Baukmann
@@ -6152,7 +6150,7 @@ DAT06306;Wilhelm;Winkelmann;m;;;;DAT_KB020-072-03;;;;
 DAT06307;Anna Maria Elisabeth;Hauwe gen Riethmann;w;;;;DAT_KB020-072-03;;;DATF00394;Elisabeth Hauwe
 DAT06308;Maria Francisca;Otte;w;DAT_KB022-046-08;1843-09-21;;;;;DATF01179;
 DAT06309;Clemens Anton;Westhoff;m;;;;DAT_KB020-072-04;;;;Anton Westhoff
-DAT06310;Anna Elisab;Scheemann;w;;;;DAT_KB020-072-04;;;;Elisabeth Schaemann | Elisabeth Schemann
+DAT06310;Anna Elisab;Scheemann;w;;;;DAT_KB020-072-04;;;DATF03808;Elisabeth Schaemann | Elisabeth Schemann
 DAT06311;Johann Wilhelm;Serger?;m;DAT_KB022-046-09;1843-09-27;;;;;DATF01444;
 DAT06312;Maria Elisabeth;Tüllmann;w;DAT_KB022-046-10;1843-09-27;;DAT_KB025-036-03;;;DATF00891;Elisabeth Tüllmann
 DAT06313;Hermann;Westhoff;m;DAT_KB022-047-01;1843-09-27;;;;;DATF01500;
@@ -8753,7 +8751,7 @@ DAT09095;Anna Maria Emilia;von der Wiede;w;DAT_KB024-100-02;1864-01-06;1864-01-0
 DAT09096;Henrich;Winterberg;m;DAT_KB024-100-04;1864-01-21;1864-01-20;;;;DATF01804;
 DAT09097;Caspar Anton;Schänzer;m;DAT_KB024-100-05;1864-01-23;1864-01-21;;;;DATF01880;
 DAT09098;Hermann Joseph;Seibmann? gt. Kötter?;m;DAT_KB024-100-06;1864-01-28;1864-01-25;;;;DATF02090;
-DAT09099;Heinrich;Jeibmann? gnt. Hätter;m;;;;DAT_KB025-009-05;;;;Heinrich Seibmann? gt. Kötter? | Heinrich Teibmann? gt. Hätter? | Heinrich Teibmann?
+DAT09099;Heinrich;Jeibmann gnt. Hätter;m;;;;DAT_KB025-009-05;;;;Heinrich Seibmann? gt. Kötter? | Heinrich Teibmann? gt. Hätter? | Heinrich Teibmann?
 DAT09100;Catharina;Lindemann;w;;;;DAT_KB025-009-05;;;;Maria Catharina Lindemann
 DAT09101;Franz;Schaemann;m;DAT_KB024-100-07;1864-02-01;1864-01-30;;;;DATF01780;
 DAT09102;Theodor;Möcklinghoff;m;DAT_KB024-100-08;1864-02-03;1864-02-01;;;;DATF02091;
@@ -9801,7 +9799,7 @@ DAT10174;Heinrich Wilhelm;Schötteldreier;m;DAT_KB024-182-12;1872-07-23;1872-07-
 DAT10175;Francisca;Lappe;w;DAT_KB024-183-01;1872-08-10;1872-08-07;;;;DATF02225;
 DAT10176;Gertrud Theodora;Michels;w;DAT_KB024-183-02;1872-08-11;1872-08-09;;;;DATF02253;
 DAT10177;Joseph Wilhelm;Michels;m;;;;DAT_KB025-047-09;;;;Joseph Michels
-DAT10178;Louise;Sinder;w;;;;DAT_KB025-047-09;;;;
+DAT10178;Louise;Sinder;w;;;;DAT_KB025-047-09,DAT_KB025-066-06;;;;
 DAT10179;Elisabeth;Möller;w;DAT_KB024-183-03;1872-08-15;1872-08-11;;;;DATF02135;
 DAT10180;Maria Elisabeth;Möcklinghoff;w;DAT_KB024-183-04;1872-08-18;1872-08-15;;;;DATF02091;
 DAT10181;Heinrich;Hülshoff;m;DAT_KB024-183-05;1872-08-27;1872-08-24;;;;DATF02254;
@@ -10879,7 +10877,7 @@ DAT11267;Joseph Louis;Bomas?;m;DAT_KB028-019-05;1879-07-27;1879-07-25;;;;DATF023
 DAT11268;Bernardina Francisca;Funcke?;w;DAT_KB028-019-07;1879-08-02;1879-07-30;;;;DATF02236;
 DAT11269;Maria Bernardine;Leibmann?;w;DAT_KB028-019-08;1879-08-03;1879-07-30;;;;DATF02429;
 DAT11270;Johann Wilhelm;Baumeister;m;DAT_KB028-019-09;1879-08-03;1879-08-02;;;;DATF02388;
-DAT11271;Philipp;Jeibmann?;m;;;;DAT_KB025-073-09;;;;Philipp Leibmann?
+DAT11271;Philipp;Jeibmann;m;;;;DAT_KB025-073-09;;;;Philipp Leibmann?
 DAT11272;Maria;Stappert;w;;;;DAT_KB025-073-09;;;;
 DAT11273;Ida;Sonntag;w;DAT_KB028-019-10;1879-08-05;1879-08-02;;;;DATF02389;
 DAT11274;Fritz;Köster;m;DAT_KB028-019-11;1879-08-06;1879-08-04;;;;DATF02340;
@@ -12088,7 +12086,7 @@ DAT12510;Francisca Elisabeth;Auferkamp?;w;DAT_KB028-130-07;1888-11-05;1888-11-02
 DAT12511;Peter;Grave;m;DAT_KB028-130-08;1888-11-08;1888-11-05;;;;DATF02180;
 DAT12512;Maria Louise;Beckmann;w;DAT_KB028-130-09;1888-11-18;1888-11-14;;;;DATF02207;
 DAT12513;Josephine;Schürmann;w;DAT_KB028-130-10;1888-11-19;1888-11-13;;;;DATF02613;
-DAT12515;Maria;Jeibmann?;w;;;;DAT_KB025-105-09;;;;Maria Seibmann? | Maria Leibmann? | Maria Teibmann?
+DAT12515;Maria;Jeibmann;w;;;;DAT_KB025-105-09;;;;Maria Seibmann? | Maria Leibmann? | Maria Teibmann? | Maria Jeibmann?
 DAT12516;Wilhelm Theodor;Kettler;m;DAT_KB028-131-03;1888-11-26;1888-11-22;;;;DATF02251;
 DAT12517;Johann Wilhelm;Brauckmann gt. Honacker?;m;DAT_KB028-131-05;1888-12-01;1888-11-27;;;;DATF02270;
 DAT12518;Maria;Vennemann;w;DAT_KB028-131-06;1888-12-02;1888-11-28;;;;DATF02411;
@@ -12194,7 +12192,7 @@ DAT12620;Caroline;Jansen;w;;;;;;;;
 DAT12621;Maria;Schäferhoff;w;;;;DAT_KB025-120-05;;;;
 DAT12622;Wilhelm;Kolöchter;m;DAT_KB028-140-05;1889-09-08;1889-09-05;;;;DATF02598;
 DAT12623;Maria Francisca;Quinkenstein;w;DAT_KB028-140-06;1889-09-08;1889-09-03;;;;DATF02562;
-DAT12626;Francisca;Jeibmann?;w;;;;DAT_KB025-108-08;;;;Francisca Seibmann? | Francisca Teibmann?
+DAT12626;Francisca;Jeibmann;w;;;;DAT_KB025-108-08;;;;Francisca Seibmann? | Francisca Teibmann?
 DAT12627;Ludwig;Brune;m;DAT_KB028-140-08;1889-09-24;1889-09-21;;;;DATF02454;
 DAT12628;Anna Maria;Lucas;w;DAT_KB028-140-09;1889-09-29;1889-09-26;;;;DATF02634;
 DAT12629;Anna Elisabeth;Baumeister;w;DAT_KB028-140-10;1889-09-29;1889-09-24;;;;DATF02605;
@@ -13630,7 +13628,7 @@ DAT14314;Johann Reiner;van Gember;m;;;;DAT_KB025-003-04;;;;
 DAT14315;Maria Louise;Euwens;w;;;;DAT_KB025-003-04;;;;
 DAT14316;Heinrich;Schwarzhoff;m;;;;DAT_KB025-006-05;;;;
 DAT14317;Maria Catharina;Lehmkühler;w;;;;DAT_KB025-006-05;;;;
-DAT14318;Hermann Joseph;Jeibmann? gnant Hätter;m;;;;DAT_KB025-003-05;;;;Joseph Teibmann? gnt. Hätter
+DAT14318;Hermann Joseph;Jeibmann gnant Hätter;m;;;;DAT_KB025-003-05;;;;Joseph Teibmann? gnt. Hätter
 DAT14319;Anna M. Dorothea;Boeckmann;w;;;;DAT_KB025-003-05;;;;Dorothea Böckmann
 DAT14320;Wilh.;Brendick gnnt Reismann;m;;;;DAT_KB025-003-08;;;;Wilhelm Brendick gt. Reismann
 DAT14321;Elisabeth;Rombeck;w;;;;DAT_KB025-003-08;;;;
@@ -13667,7 +13665,7 @@ DAT14351;Anna M. Gertrud;Ensberg gnt Kostie;w;;;;DAT_KB025-005-06;;;;Gertrud Ens
 DAT14352;Johann;Rüter;m;;;;DAT_KB025-006-12;;;;
 DAT14353;Anna Mar. Cath.;Hasenkamp genannt Freihoff;w;;;;DAT_KB025-006-12;;;;
 DAT14354;Friederich Henrich;Rensmann;m;DAT_KB019-030-05;1828-10-11;1828-10-10;DAT_KB025-005-09;;;DATF00494;Friedrich Rensmann
-DAT14355;Hermann;Hans?;m;;;;DAT_KB025-006-01;;;DATF01034;Hermann Hans gt. Reddemann
+DAT14355;Hermann;Hans;m;;;;DAT_KB025-006-01;;;DATF01034;Hermann Hans gt. Reddemann
 DAT14356;Anna M. Elisabeth;Frieding;w;;;;DAT_KB025-005-09;;;;Elisabeth Frieding
 DAT14357;Antonetta;Stegemann;w;;;;DAT_KB025-006-01;;;;Antonette Stegemann
 DAT14358;Theod. Wilhelm;Fehrmann;m;;;;DAT_KB025-006-03;;;;
@@ -13676,7 +13674,7 @@ DAT14360;Peter;Wagner;m;;;;DAT_KB025-007-01;;;;
 DAT14361;Christina;Lange;w;;;;DAT_KB025-007-01;;;;
 DAT14362;Johann Henrich;Wiedenhöfer;m;;;;DAT_KB025-007-02;;;;
 DAT14363;Elisabeth;Benterbusch;w;;;;DAT_KB025-007-02;;;;
-DAT14364;Joseph;Tutmann? gnt. Lantermann;m;;;;DAT_KB025-007-03;;;;Joseph Tatmann?
+DAT14364;Joseph;Tutmann gnt. Lantermann;m;;;;DAT_KB025-007-03;;;;Joseph Tatmann?
 DAT14365;Bernard Heinrich;Heckmann;m;;;;DAT_KB025-007-04;;;;
 DAT14366;Anna Mar. Bernadina;Sieger;w;;;;DAT_KB025-007-03;;;;Bernadina Sieger
 DAT14367;Elisabeth;Becker;w;;;;DAT_KB025-007-04;;;;
@@ -14193,7 +14191,7 @@ DAT14887;Maria;Schulte Strathaus;w;;;;DAT_KB025-056-01;;;;
 DAT14888;Elisabeth;Rosenberg;w;;;;DAT_KB025-056-02;;;;
 DAT14889;Theodor;Kirschbaum gt Strunk;m;;;;DAT_KB025-057-05;;;;
 DAT14890;Friederich;Heinrichs;m;;;;DAT_KB025-057-04;;;;
-DAT14891;Joseph;Jeibmann? gt. Hätter;m;;;;DAT_KB025-057-09;;;;Joseph Hätter
+DAT14891;Joseph;Jeibmann gt. Hätter;m;;;;DAT_KB025-057-09;;;;Joseph Hätter
 DAT14892;Bernardina;Boeckmann;w;;;;DAT_KB025-057-09;;;;Bernardine Böckmann
 DAT14893;Stephan;Dieckhöfer;m;;;;DAT_KB025-057-08;;;;
 DAT14894;Bernardina;Gützloe;w;;;;DAT_KB025-057-07;;;;
@@ -14264,7 +14262,6 @@ DAT14960;Johann Theodor;Kötter;m;DAT_KB022-058-04;1844-07-25;;DAT_KB025-043-03,
 DAT14961;Anna;Breuckmann;w;;;;DAT_KB025-066-02;;;;
 DAT14962;Gottfried;Schürmann;m;;;;DAT_KB025-066-05;;;;
 DAT14963;Christine;Gelsing;w;;;;DAT_KB025-066-05;;;;
-DAT14964;Louise;Sinder;w;;;;DAT_KB025-066-06;;;;
 DAT14965;Johann Hermann Theodor;Goos;m;DAT_KB024-215-01;1875-09-11;1875-09-08;;;;DATF03083;
 DAT14966;Heinrich;Welbhoff gnt. Goos;m;;;;DAT_KB025-066-07;;;;
 DAT14967;Theodor;Walter;m;;;;DAT_KB025-067-01;;;;
@@ -14521,9 +14518,8 @@ DAT15220;An. Mar.;Mönch;w;;;;;;;;Anna Maria Mönnich
 DAT15221;Stephan;Spikerbaum;m;DAT_KB016-112-16;1811-04-02;;;;;DATF03426;
 DAT15222;Theod.;Spikerbaum;m;;;;;;;;Theodor Spickerbaum
 DAT15223;Sibilla;Funcke;w;;;;;;;;Maria Sibilla Funke
-DAT15224;Angla Elsb.;Hölscher;w;DAT_KB016-112-18;1811-04-03;;;;;DATF03428;
-DAT15225;Wilh.;Hölscher;m;;;;;;;;Wilhelm Lobeck genannt Hölscher
-DAT15226;Mar. Cath.;Winterberg;w;;;;;;;;Maria Catharina Winterberg
+DAT15225;Wilhelmi;Lobeck;m;;;;;;;;Wilhelm Lobeck genannt Hölscher
+DAT15226;Maria Catharina;Winterberg;w;;;;;;;;
 DAT15227;Theod Wilh.;Sandhove;m;DAT_KB016-124-03;1816-06-25;;;;;DATF00693;
 DAT15228;Mar. Cath.;Schumacher;w;DAT_KB016-137-16;1822-02-21;;;;;DATF03441;
 DAT15229;Henr.;Schumacher;m;;;;;;;;Henrich Schumacher
@@ -14562,8 +14558,8 @@ DAT15261;Philipp;Neuhaus;m;;;;;;;;
 DAT15262;Anna Maria;Leenken;w;;;;;;;;Anna Maria Leenke
 DAT15263;Maria Sibilla;Seidenpfennig;w;;;;;;;;
 DAT15264;Georg;Haselberg;m;;;;;;;;Georg Haßelberg
-DAT15265;Elisabeth;Uphoff;w;;;;;;;;Elisab: Uphoff
-DAT15266;Franz Joseph;Witte;m;;;;;;;;Franz Witte
+DAT15265;Catharina Elisabetha;Uphoff;w;;;;;;;;Elisabeth Uphoff
+DAT15266;Francisco Josepho;Witte;m;;;;;;;;Franz Joseph Witte
 DAT15267;Maria;Kurch?;w;;;;;;;;
 DAT15268;Wilhelm;Kötter;m;;;;;;;;
 DAT15269;Maria Bernardina;Winkelmann;w;DAT_KB019-063-03;1831-12-25;1831-12-24;;;;DATF03451;
@@ -14572,8 +14568,8 @@ DAT15271;Isabella;Süncktrop?;w;;;;;;;;Isabella Suntrop
 DAT15272;Gertrud;Ahns;w;;;;;;;;Gert: Ahns | Gert Ahns
 DAT15273;Theodor;Weber;m;;;;;;;;
 DAT15274;Maria Bernardina;Straeterhoff;w;DAT_KB019-078-08;1833-05-02;1833-05-01;;;;DATF00529;
-DAT15275;Gertrud;Schlüter;w;;;;;;;;
-DAT15276;Gerhard;Imenkamp;m;;;;;;;;Gerh. Imenkamp
+DAT15275;Gertrud;Schlüter;w;;;;;;;;Gertrudis Schlüter
+DAT15276;Gerhard;Imenkamp;m;;;;;;;;Gerhardi Immenkamp | Gerh. Imenkamp
 DAT15277;Christina;Halstrik;w;;;;;;;;Christina Halstrick
 DAT15278;Ernest;Rensmann;m;;;;;;;;Ernest Mauritz Rensmann
 DAT15279;Angela;Schneider;w;;;;;;;;
@@ -15136,3 +15132,284 @@ DAT15835;Antonia Wilhelmine;Köster;w;DAT_KB028-247-01;1897-12-05;1897-11-30;;;;
 DAT15836;Theodor;Sindern;m;;;;;;;;
 DAT15837;Catharina;Westhoff gen. Geismann;w;;;;;;;;
 DAT15838;Elisabeth;Sindern;w;DAT_KB022-034-07;1842-08-09;;;;;DATF01432;
+DAT15839;Joanna Maria Elisabetha;Hove;w;DAT_KB013-034-03;1787-09-12;;;;;DATF03752;
+DAT15840;Georgius Wilhelmus;Hove;m;;;;;;;;Georgii Wilhelmi Howe
+DAT15841;Maria Elisabetha;Bröß dicta Cordt;w;;;;;;;;Elisabetha Cordts
+DAT15842;Angela Elisabetha;Elderman;w;DAT_KB013-070-06;1790-04-25;;;;;DATF03753;
+DAT15843;Theod. Wilh.;Elderman;m;;;;;;;;Henr. Wilh. Ellerman
+DAT15844;An. Elis.;Hövener;w;;;;;;;;An. Elsb. Hövener
+DAT15845;Joes Henricus;Quinkenstein dtus Degeman;m;DAT_KB013-080-05;1791-04-29;;;;;DATF03754;
+DAT15846;Jois Henr.;Quinkenstein dtus Degeman;m;;;;;;;;Jois Henr. Quinkenstein cdti Degeman
+DAT15847;Anna Angela;Wehlman;w;;;;;;;;Angela Wehlman
+DAT15848;Joes Wilh.;Schneider;m;DAT_KB013-081-02;1791-05-22;;;;;DATF03755;
+DAT15849;Jois Henr.;Schneider;m;;;;;;;;
+DAT15850;An. Mar.;Kords;w;;;;;;;;An. Mar. Koerd
+DAT15851;Joes Philippus;Reer cdtus Lorkaemper;m;DAT_KB013-081-07;1791-07-05;;;;;DATF03756;
+DAT15852;Jois Wilh;Reer cdtus Lorkaemper;m;;;;;;;;Jois Wilh. Rehr cdti Lorkamper | Wilhelmi Reher Condti Lahrkämper
+DAT15853;Mar. Cath.;Schlüter;w;;;;;;;;An. Mar. Cath. Schlüter | Maria Catharina Schlüter
+DAT15854;Anna Mar. Elisb.;Prein;w;DAT_KB013-082-09;1791-09-12;;;;;DATF03757;
+DAT15855;Jois Wilh.;Prein;m;;;;;;;;Wilh. Crein?
+DAT15856;Anna Elisb.;Brochterhoff;w;;;;;;;;Elisb. Brochterhof
+DAT15857;Jois Herm.;Sinderen;m;;;;;;;;Hermanni Sinderen
+DAT15858;Mar. Elis.;Huxels;w;;;;;;;;Maria Huxel
+DAT15859;Joes Theod.;Köster;m;DAT_KB013-100-02;1793-01-17;;;;;DATF03759;
+DAT15860;Jois Theod.;Köster;m;;;;;;;;Jois Theod Köster
+DAT15861;An. Mar.;Ohm cdta Geldman;w;;;;;;;;An. Mar. Ohm cdta Goldmans | An. Mar. Ohm cdto Geldman
+DAT15862;Joannes Theodorus;Bleckman;m;DAT_KB013-100-09;1793-02-21;;;;;DATF03760;
+DAT15863;Joannes Theodorus;Bleckman;m;;;;;;;;Theodori Bleckman
+DAT15864;Anna Margaretha;Kentzeler;w;;;;;;;;Maria Margaretha Känteler
+DAT15865;Joannes Hermannus;Borck condctus Martman;m;DAT_KB013-100-10;1793-02-25;;;;;DATF03761;
+DAT15866;Joannes Hermannus;Borck condctus Martman;m;;;;;;;;Hermanni Borck Condti Mattman | Jois Hermanni Borck cdti Martman | Hermanni Borck Condti Martman
+DAT15867;Gertrudis;Böckman;w;;;;;;;;Annæ Gertrudis Böckman | Gertrudis Boekman
+DAT15868;Maria Sibilla;Hüser;w;DAT_KB013-100-11;1793-02-26;;;;;DATF03762;
+DAT15869;Jois Steph.;Hüser;m;;;;;;;;Steph. Hüser
+DAT15870;Mar. Marg.;Schlüter;w;;;;;;;;An. Mar. Marg. Schlüter
+DAT15871;An. Mar. Sibilla;Hünewinkel;w;DAT_KB013-101-05;1793-03-08;;;;;DATF03763;
+DAT15872;Bernd Wilh.;Hünewinkel;m;;;;;;;;Bernardus Wilh. Hünewinkel
+DAT15873;Christ. Els.;Luthe;w;;;;;;;;Christ Elsb. Luthe | An. Christ. Els. Luthe
+DAT15874;Joes Theod. Wilh.;Stembroch;m;DAT_KB013-103-06;1793-06-25;;;;;DATF03764;
+DAT15875;Theod. Wilh.;Stembroch;m;;;;;;;;Jois Theod. Wilh. Stembroik
+DAT15876;Joanna Cath.;Hove;w;;;;;;;;Mar. Cath. Hove
+DAT15877;Ernestus Melchior Mauritius;Siman;m;DAT_KB013-104-02;1793-07-03;;;;;DATF03765;
+DAT15878;Herm.;Siman;m;;;;;;;;Jois Herm. Siman
+DAT15879;Anna Cath.;Rensman;w;;;;;;;;An. Cath. Rensman
+DAT15880;Mechtildis Elisabetha;Hölken;w;DAT_KB013-104-04;1793-07-11;;;;;DATF03766;
+DAT15881;Jois Henr.;Hölken;m;;;;;;;;Henr. Hölken
+DAT15882;An. Els.;Mölken;w;;;;;;;;Els. Mölken
+DAT15883;Franc. Carl. Joseph;Beste;m;DAT_KB013-104-07;1793-07-17;;;;;DATF03767;
+DAT15884;Jois Caroli;Beste;m;;;;;;;;
+DAT15885;Mar. Cath.;Schulten;w;;;;;;;;
+DAT15886;Wilhelm. Henr.;Kock;m;DAT_KB013-106-06;1793-09-21;;;;;DATF03768;
+DAT15887;Jois Henr.;Kock;m;;;;;;;;
+DAT15888;Anna Cath.;Peveling;w;;;;;;;;An. Cath. Peveling
+DAT15889;Anna Xtina;Berkenhoff;w;DAT_KB013-109-02;1793-11-20;;;;;DATF03769;
+DAT15890;Pet.;Berkenhoff;m;;;;;;;;Pet. Borkenhof
+DAT15891;Elisb.;Isselstein;w;;;;;;;;
+DAT15892;Cath. Elisb.;Storck;w;DAT_KB013-109-04;1793-11-27;;;;;DATF03770;
+DAT15893;Jois Theod.;Storck;m;;;;;;;;Jois Theod Storck
+DAT15894;An. Els.;Mehllman;w;;;;;;;;An. Elsb. Mehlman
+DAT15895;An. Marg.;Winterberg;w;DAT_KB013-112-04;1794-03-10;;;;;DATF03771;
+DAT15896;Henr.;Winterberg;m;;;;;;;;Jois Henr. Winterberg
+DAT15897;Anna Christ.;Heidkamp;w;;;;;;;;An. Christ. Heidkamp
+DAT15898;Anna gert.;Heimbröker;w;DAT_KB013-113-01;1794-03-22;;;;;DATF00231;
+DAT15899;Joes Bernardus;Spikerbaum;m;DAT_KB013-113-02;1794-03-29;;;;;DATF00280;
+DAT15900;Joannes Vincentius;Benterbusch;m;DAT_KB013-113-03;1794-04-13;;;;;DATF00329;
+DAT15901;Maria Catharina;Höfener;w;DAT_KB013-114-10;1794-05-26;;;;;DATF03772;
+DAT15902;Joannes Henricus;Höfener;m;DAT_KB013-114-11;1794-05-26;;;;;DATF03772;
+DAT15903;Melchioris;Höfener;m;;;;;;;;Melchior Höfener
+DAT15904;Gertrudis;Koch;w;;;;;;;;Gertrud Koch
+DAT15905;Joes Pet. Engelbertus;Schneider;m;DAT_KB013-115-05;1794-06-29;;;;;DATF03755;
+DAT15906;Joes Wilh. Jos. Henr.;König cdti Wenner;m;DAT_KB013-115-06;1794-07-03;;;;;DATF03773;
+DAT15907;Jois Henr.;König cdti Wenner;m;;;;;;;;
+DAT15908;Gertrud;Kersen;w;;;;;;;;An. Gert. Kersen
+DAT15909;Theodora Mar. Franc.;Rosenbaum;w;DAT_KB013-116-02;1794-08-02;;;;;DATF03774;
+DAT15910;Conradi;Rosenbaum;m;;;;;;;;
+DAT15911;Mar. Christ.;Schoman;w;;;;;;;;Christ. Schoman
+DAT15912;Joes gerard. Henr.;Rehr cdti Lorkamper;m;DAT_KB013-116-03;1794-08-06;;;;;DATF03756;
+DAT15913;Bernard Henrich;Heckman cdti Kleinhonacker;m;DAT_KB013-116-01;1794-08-11;;;;;DATF03775;
+DAT15914;Adolphi;Heckman cdti Kleinhonacker;m;;;;;;;;Adolphi Heckem cdti Kleinhonacker
+DAT15915;An. Mar.;Honacker;w;;;;;;;;
+DAT15916;Joes Petrus Josephus;Köster;m;DAT_KB013-116-06;1794-08-17;;;;;DATF03759;
+DAT15917;Joes Goswin. Bernard;Raesfeld;m;DAT_KB013-117-03;1794-10-13;;;;;DATF03776;
+DAT15918;Jois Josephi;Raesfeld;m;;;;;;;;Jois Raesfeld
+DAT15919;An. Xtinæ;Plettenberg;w;;;;;;;;An. Christna Plettenberg
+DAT15920;Joes Henricus Theodorus;Welphoff Condti Goes;m;DAT_KB013-117-06;1794-10-25;;;;;DATF03777;
+DAT15921;Joannis Henrici;Welphoff Condti Goes;m;;;;;;;;Jois Henrici Welphoff Condti Goes
+DAT15922;Annæ Elisabethæ;Lechtenfeldt;w;;;;;;;;
+DAT15923;Joes Theod.;Hüser;m;DAT_KB013-118-08;1794-12-07;;;;;DATF03762;
+DAT15924;Joanna Maria Sibilla Petronilla;Heinewinckel;w;DAT_KB013-120-04;1795-01-04;;;;;DATF03778;
+DAT15925;Joannis Henrici;Heinewinckel;m;;;;;;;;Joannis Henrici Hünewinckel
+DAT15926;Mariæ Catharinæ;Brune;w;;;;;;;;
+DAT15927;Joannes Wilhelmus;Stembroek;m;DAT_KB013-120-05;1795-01-06;;;;;DATF03779;
+DAT15928;Theodoro Wilhelmi;Stembroek;m;;;;;;;;Theodori Wilhelmi Stembrock | Wilhelmi Stenbrock
+DAT15929;Annæ Gertrudis;Auverkamp;w;;;;;;;;Annae Gertrudis Auverkamp | Gertrudis Auverkamp
+DAT15930;An. Mar. Sibl.;Kock;w;DAT_KB013-121-08;1795-02-17;;;;;DATF03768;
+DAT15931;Anna Mar.;Schneider;w;DAT_KB013-122-08;1795-03-19;;;;;DATF00345;
+DAT15932;Joannes Wilhelmus;Borck Condti Mattman;m;DAT_KB013-122-09;1795-03-21;;;;;DATF03761;
+DAT15933;An. Mar. Sibill.;Wiesman cdti Lötte;w;DAT_KB013-123-08;1795-04-02;;;;;DATF03780;
+DAT15934;Bernd. Theod.;Wiesman cdti Lötte;m;;;;;;;;Jois Theodori Wiesman cdti Lotte
+DAT15935;Mar. gert.;Lenneman;w;;;;;;;;Annae Gertrudis Leneman
+DAT15936;Joannes Ferdinandus Josephus;Schulte Meckinghoven;m;DAT_KB013-124-02;1795-05-03;;;;;DATF03781;
+DAT15937;Jois Hermanni;Schulte Meckinghoven;m;;;;;;;;Hermanni Schulte Meckinghofen
+DAT15938;Agnetis;Berteling;w;;;;;;;;Mariae Agnetis Berteling
+DAT15939;Joes Theod Henr.;Kersen;m;DAT_KB013-125-04;1795-07-22;;;;;DATF03782;
+DAT15940;Jois Theod.;Kersen;m;;;;;;;;
+DAT15941;An. Mar.;Hubberts;w;;;;;;;;An. Mar. Hubbert
+DAT15942;An. Mar. Clara;Breuckman;w;DAT_KB013-125-08;1795-08-02;;;;;DATF00392;
+DAT15943;Cath. Elsb.;Böker;w;DAT_KB013-126-02;1795-08-09;;;;;DATF00268;
+DAT15944;Joannes Bernardus;Burstedde;m;DAT_KB013-126-05;1795-08-30;;;;;DATF00328;
+DAT15945;Joes Werner.;Siman;m;DAT_KB013-127-03;1795-09-20;;;;;DATF03765;
+DAT15946;Angela Elisb.;Rothman;w;DAT_KB013-127-07;1795-11-02;;;;;DATF03783;
+DAT15947;Franc. Jos.;Rothman;m;;;;;;;;Francisci Josephi Rottman
+DAT15948;Mar. Cath.;Feibman;w;;;;;;;;Anna Maria Catharina Jeibman
+DAT15949;Joes Adolphus;Compall;m;DAT_KB013-128-01;1795-11-27;;;;;DATF03784;
+DAT15950;Adolph;Compall;m;;;;;;;;Adolph Compsal
+DAT15951;An. Elisb.;Brinkman;w;;;;;;;;Elisb. Brinckman
+DAT15952;Joes Henr.;Böker;m;DAT_KB013-128-05;1795-12-24;;;;;DATF00346;
+DAT15953;Hermannus;Welphoff Condti Goes;m;DAT_KB013-129-02;1796-01-01;;;;;DATF03777;
+DAT15954;Joes Henr.;Crein?;m;DAT_KB013-129-06;1796-01-13;;;;;DATF03757;
+DAT15955;Joes Henr.;Rehr;m;DAT_KB013-129-07;1796-01-22;;;;;DATF00227;
+DAT15956;Henr.;Koch;m;DAT_KB013-130-03;1796-02-07;;;;;DATF00374;
+DAT15957;Maria Gertrudis;Pohlman;w;DAT_KB013-130-04;1796-02-09;;;;;DATF00375;
+DAT15958;Joes Theod. Wilh.;Sibel;m;DAT_KB013-131-05;1796-02-24;;;;;DATF03785;
+DAT15959;Jois Theod.;Sibel;m;;;;;;;;Theodori Siebel | Theodor Sibel
+DAT15960;An. Gert.;Wolfinghof;w;;;;;;;;Gertrudis Ruhoff dicta Wulfinghoff | Gertrud Wulfinghoff
+DAT15961;Jacobus David Henricus;Hünewinckel;m;DAT_KB013-132-01;1796-03-09;;;;;DATF03778;
+DAT15962;Joes Henr.;Winterberg;m;DAT_KB013-133-05;1796-04-15;;;;;DATF03771;
+DAT15963;An. Mar. Gert.;Küper;w;DAT_KB013-133-06;1796-04-17;;;;;DATF00225;
+DAT15964;An. Mar. Elisb.;Luthe;w;DAT_KB013-133-07;1796-04-18;;;;;DATF00359;
+DAT15965;Anna Maria Margaretha;Immenkamp;w;DAT_KB013-134-02;1796-04-29;;;;;DATF03421;
+DAT15966;Mar. Agnes;Heckem cdti Kleinhonacker;w;DAT_KB013-134-01;1796-05-06;;;;;DATF03775;
+DAT15967;Joes Theod.;Fischer;m;DAT_KB013-135-02;1796-06-06;;;;;DATF03788;
+DAT15968;Josephi;Fischer;m;;;;;;;;Joseph. Fischer
+DAT15969;An. Elisb.;Spikerbaum;w;;;;;;;;
+DAT15970;Joanna Mar. Xina Elisb.;Stembroik;w;DAT_KB013-135-07;1796-07-28;;;;;DATF03764;
+DAT15971;Gerard Henr.;Auverkamp;m;DAT_KB013-136-03;1796-08-22;;;;;DATF00320;
+DAT15972;Mar. Theres. Friderica;Beste;w;DAT_KB013-136-01;1796-08-30;;;;;DATF03767;
+DAT15973;Anna Maria Catharina Gertrudis;Stembrock;w;DAT_KB013-136-05;1796-09-11;;;;;DATF03779;
+DAT15974;Joes Henricus;Breijman;m;DAT_KB013-136-07;1796-09-19;;;;;DATF00313;
+DAT15975;Joes Vincenz;Grölken;m;DAT_KB013-137-03;1796-10-16;;;;;DATF00252;
+DAT15976;Mar. Sibilla;Geisman;w;DAT_KB013-137-07;1796-11-11;;;;;DATF00373;
+DAT15977;Anna Gertrud Lucia;Quinkenstein cdti Degeman;w;DAT_KB013-138-01;1796-11-19;;;;;DATF03754;
+DAT15978;Joes Henricus;Börgers;m;DAT_KB013-138-04;1796-12-11;;;;;DATF03789;
+DAT15979;Joes Theod.;Börgers;m;DAT_KB013-138-05;1796-12-11;;;;;DATF03789;
+DAT15980;Jois Theod;Börgers;m;;;;;;;;
+DAT15981;Elisb.;Heidkamp;w;;;;;;;;
+DAT15982;Angla Elisb.;Rosenbaum;w;DAT_KB013-140-03;1797-01-24;;;;;DATF03774;
+DAT15983;Christina Elisabetha;Burstedde;w;DAT_KB013-140-04;1797-01-26;;;;;DATF00328;
+DAT15984;Joes Henricus Wilhelmus;Borck cdti Martman;m;DAT_KB013-140-07;1797-01-30;;;;;DATF03761;
+DAT15985;Joes Henr.;Borkenhof;m;DAT_KB013-140-12;1797-02-10;;;;;DATF03769;
+DAT15986;An. Chrna Elisb.;Hüser;w;DAT_KB013-140-15;1797-02-15;;;;;DATF03762;
+DAT15987;An. Mar Cath.;Grove;w;DAT_KB013-141-03;1797-02-20;;;;;DATF03790;
+DAT15988;Henr.;Grove;m;;;;;;;;Henr. Grover
+DAT15989;An. Mar. Marg.;Rensman;w;;;;;;;;Mar. Marg. Rensman
+DAT15990;Joes Christoph.;Raesfeld;m;DAT_KB013-141-10;1797-03-25;;;;;DATF03776;
+DAT15991;An. Mar. Cath.;Kersen;w;DAT_KB013-141-15;1797-04-10;;;;;DATF03782;
+DAT15992;An. Mar. Clara;Wehlman;w;DAT_KB013-142-05;1797-04-21;;;;;DATF03791;
+DAT15993;Wilh.;Wehlman;m;;;;;;;;Theod. Wilh. Wehlman
+DAT15994;An. Mar.;Breuckman;w;;;;;;;;
+DAT15995;Bernard Wilh.;Abbenhard cdti Höver;m;DAT_KB013-142-08;1797-05-01;;;;;DATF03792;
+DAT15996;Henr. Wilh.;Abbenhard cdti Höver;m;;;;;;;;Henr. Wilh. Abbenhard dti Höver
+DAT15997;Angla Elisb.;Polman;w;;;;;;;;Angla Els. Polman
+DAT15998;Joa Wilhna;Funke;w;DAT_KB013-142-09;1797-05-19;;;;;DATF00306;
+DAT15999;Joes Bernardus Clemens Josephus;Schulte Meckinghofen;m;DAT_KB013-142-10;1797-05-22;;;;;DATF03781;
+DAT16000;Jodocus Wilh. Herman;Böker;m;DAT_KB013-143-01;1797-06-21;;;;;DATF00268;
+DAT16001;Mar. Berndna;Köster;w;DAT_KB013-143-02;1797-06-27;;;;;DATF03759;
+DAT16002;Maria Elisabetha;Wiesman cdti Lotte;w;DAT_KB013-143-05;1797-07-02;;;;;DATF03780;
+DAT16003;An Mar. Angla Gertrud;Schulte Hubbert;w;DAT_KB013-143-14;1797-08-23;;;;;DATF00271;
+DAT16004;Joes Henr.;Breldhof?;m;DAT_KB013-144-05;1797-09-21;;;;;DATF03793;
+DAT16005;Wilh.;Breldhof?;m;;;;;;;;Wilh. Feldhoff
+DAT16006;An. Mar.;Keller;w;;;;;;;;
+DAT16007;Joes Franc Theod.;König cdti Wenner;m;DAT_KB013-144-08;1797-09-24;;;;;DATF03773;
+DAT16008;Joes Theod Wilh.;Breuckman;m;DAT_KB013-144-09;1797-09-25;;;;;DATF00392;
+DAT16009;Mar. Gertrud;Weisman;w;DAT_KB013-144-12;1797-10-07;;;;;DATF00342;
+DAT16010;Joannes Theodorus Wilhelmus;Pathe;m;DAT_KB013-144-14;1797-10-16;;;;;DATF03794;
+DAT16011;Joes Hermannus Ferdinandus;Pathe;m;DAT_KB013-144-15;1797-10-16;;;;;DATF03794;
+DAT16012;Joannis Wilhelmi;Pathe;m;;;;;;;;
+DAT16013;Angelae;Tögeman;w;;;;;;;;
+DAT16014;Joes Henr. Casparus;Ritter;m;DAT_KB013-145-01;1797-10-20;;;;;DATF00296;
+DAT16015;Anna Maria Catharina;Benterbusch;w;DAT_KB013-145-03;1797-11-01;;;;;DATF00329;
+DAT16016;An. Mar. Elisb.;Fischer;w;DAT_KB013-146-03;1797-11-22;;;;;DATF03788;
+DAT16017;Joes Wilhelmus Hermannus;Breyman;m;DAT_KB013-146-05;1797-11-25;;;;;DATF03795;
+DAT16018;Adolphi Henrici;Breyman;m;;;;;;;;Adolph Henrich Breimann
+DAT16019;Gertrudis;Tigges;w;;;;;;;;Gertrud Tigges
+DAT16020;Joes Henr.;Storck cdti Hüning;m;DAT_KB013-146-10;1797-12-18;;;;;DATF00334;
+DAT16021;Maria Francisca;Grein;w;DAT_KB013-146-13;1797-12-29;;;;;DATF03796;
+DAT16022;Francisci;Grein;m;;;;;;;;Francisci Prein
+DAT16023;Anna Gertrudis;Strunk;w;;;;;;;;Gertrudis Strunck
+DAT16024;Joes Wilh. Chrisost;Hünewinkel;m;DAT_KB013-147-02;1798-01-27;;;;;DATF03763;
+DAT16025;Franc Jacob Christian;Middeldorf;m;DAT_KB013-147-06;1798-02-01;;;;;DATF03797;
+DAT16026;Dni Franc;Middeldorf;m;;;;;;;;Franc Middeldorf
+DAT16027;Lucia;Rölen;w;;;;;;;;Lucia Kölen
+DAT16028;Anna Maria Gertrudis Henrica;Siebel;w;DAT_KB013-150-03;1798-04-22;;;;;DATF03798;
+DAT16029;Jois Theodori;Siebel;m;;;;;;;;Joes Theod Sibel
+DAT16030;Gertrudis;Ruhoff;w;;;;;;;;An. Gert. Ruhoff
+DAT16031;Joes Henr;Storck;m;DAT_KB013-151-02;1798-05-22;;;;;DATF03770;
+DAT16032;Joes Henr.;Rothman;m;DAT_KB013-151-05;1798-06-08;;;;;DATF03799;
+DAT16033;Henr.;Rothman;m;;;;;;;;Jois Henr. Rottman
+DAT16034;Angla;Köster;w;;;;;;;;An. Angla Köster
+DAT16035;Angla Elsb;Brinkman;w;DAT_KB013-152-01;1798-06-26;;;;;DATF00352;
+DAT16036;Henricus Wilhelmus;Lobeck;m;DAT_KB013-152-03;1798-07-08;;;;;DATF03428;
+DAT16037;An. Mar. Clara;Kemman;w;DAT_KB013-152-08;1798-07-24;;;;;DATF00300;
+DAT16038;Maria Elisabetha;Scheman Condti Tenweyer;w;DAT_KB013-154-03;1798-09-20;;;;;DATF03800;
+DAT16039;Jois Henrici;Scheman Condti Tenweyer;m;;;;;;;;Joannis Henrici Scheman Condti Tenweyer
+DAT16040;Anna Maria;Tillman;w;;;;;;;;Anna Maria Pillman
+DAT16041;Mar. Christna Elisb.;Geisman;w;DAT_KB013-155-02;1798-10-21;;;;;DATF00373;
+DAT16042;An. Mar. Elisb;Böker;w;DAT_KB013-155-03;1798-10-22;;;;;DATF00346;
+DAT16043;Joannes Gerhardus Wilhelmus;Möller;m;DAT_KB013-155-05;1798-10-25;;;;;DATF03801;
+DAT16044;Joannis Wilhelmi;Möller;m;;;;;;;;Wilhelmi Möller
+DAT16045;Maria Catharina;Netthöfel;w;;;;;;;;Anna Catharina Nethöfel
+DAT16046;Anna Mar. Gert.;Spikerbaum;w;DAT_KB013-155-07;1798-10-28;;;;;DATF00280;
+DAT16047;Anna Maria Cath. Wilhelmina;Rottman;w;DAT_KB013-156-06;1798-11-21;;;;;DATF03783;
+DAT16048;Mar. Gertrud;Grover;w;DAT_KB013-157-03;1798-12-02;;;;;DATF03790;
+DAT16049;Bernardus Antonius;Sandhofer;m;DAT_KB013-158-02;1798-12-28;;;;;DATF00378;
+DAT16050;Anna Mar. Gert.;Wilms;w;DAT_KB013-159-04;1799-01-20;;;;;DATF00279;
+DAT16051;Joannes Wilhelmus;Scherdel;m;DAT_KB013-160-02;1799-02-02;;;;;DATF00273;
+DAT16052;Henricus Wilhelmus;Schnieder;m;DAT_KB013-160-05;1799-02-14;;;;;DATF00345;
+DAT16053;Joes Wilhelmus;Heidman;m;DAT_KB013-160-06;1799-02-15;;;;;DATF00360;
+DAT16054;Angela Elisabetha;Hoffman;w;DAT_KB013-160-07;1799-02-15;;;;;DATF03802;
+DAT16055;Henrici;Hoffman;m;;;;;;;;
+DAT16056;Maria Catharina;Hauman;w;;;;;;;;
+DAT16057;Hermannus;Stenbrock;m;DAT_KB013-161-08;1799-03-16;;;;;DATF03779;
+DAT16058;Joannes Henricus;Scheman;m;DAT_KB013-162-10;1799-04-21;;;;;DATF03786;
+DAT16059;Joannis;Scheman;m;;;;;;;;Johan Scheemann
+DAT16060;Anna Maria;Rindels;w;;;;;;;;A. Maria Rendel?
+DAT16061;Regina;Siman;w;DAT_KB013-162-13;1799-05-03;;;;;DATF00123;
+DAT16062;Joannes Henricus;Borck Condti Martman;m;DAT_KB013-163-03;1799-05-28;;;;;DATF03761;
+DAT16063;Henricus Wilhelmus;Geisman;m;DAT_KB013-163-06;1799-05-30;;;;;DATF00371;
+DAT16064;Christna Elsb.;Hünewinkel;w;DAT_KB013-163-08;1799-06-07;;;;;DATF03763;
+DAT16065;Maria Josepha;Witte;w;DAT_KB013-163-14;1799-07-07;;;;;DATF03420;
+DAT16066;Anna Maria Catharina;Bleckman;w;DAT_KB013-164-02;1799-07-28;;;;;DATF03760;
+DAT16067;Elisabeth;Hellenkamp;w;DAT_KB013-164-04;1799-08-18;;;;;DATF00418;
+DAT16068;Henr. Wilh.;Abbenhard dti Höver;m;DAT_KB013-164-05;1799-08-28;;;;;DATF03792;
+DAT16069;Joannes Theodorus;Dreishoff;m;DAT_KB013-165-07;1799-10-23;;;;;DATF00381;
+DAT16070;Joes Pet. Joseph.;Funke;m;DAT_KB013-165-08;1799-10-28;;;;;DATF00306;
+DAT16071;Henricus Wilhelmus;Wehlman;m;DAT_KB013-165-09;1799-10-29;;;;;DATF00585;
+DAT16072;Anna Maria Elisabetha;Immenkamp;w;DAT_KB013-165-10;1799-11-03;;;;;DATF03421;
+DAT16073;Anna Mar. Gert.;Rehr;w;DAT_KB013-165-11;1799-11-06;;;;;DATF03803;
+DAT16074;Jois Theod.;Rehr;m;;;;;;;;Joes Theod Rehr
+DAT16075;An. Mar. Cath.;Prein;w;;;;;;;;Mar. Cath. Prein
+DAT16076;Franciscus;Prein;m;DAT_KB013-165-13;1799-11-23;;;;;DATF03796;
+DAT16077;Joes Wilh. Joseph.;Middeldorf;m;DAT_KB013-166-05;1799-12-28;;;;;DATF03797;
+DAT16078;Henricus Wilhelmus;Scheman Condti Tenweyer;m;DAT_KB013-166-17;1800-02-17;;;;;DATF03800;
+DAT16079;Henricus Wilhelmus;Reher Condti Lahrkämper;m;DAT_KB013-167-05;1800-02-27;;;;;DATF03756;
+DAT16080;Bernardus Theodorus;Sinderen;m;DAT_KB013-167-13;1800-03-20;;;;;DATF03758;
+DAT16081;Anna Maria Gertrudis;Ensberg Condti Hüser;w;DAT_KB013-168-01;1800-04-17;;;;;DATF03804;
+DAT16082;Joannes Josephus;Schmülling;m;DAT_KB013-168-02;1800-04-17;;;;;DATF03805;
+DAT16083;Joannis Theodori;Ensberg Condti Hüser;m;;;;;;;;Theodor Ensberg gen: Hueser
+DAT16084;Wilhelmi;Schmülling;m;;;;;;;;Wilhelm Schmülling
+DAT16085;Anna Maria;Breuckman;w;;;;;;;;Anna Maria Breukmann
+DAT16086;Anna Maria;Beckman;w;;;;;;;;Anna Maria Beckmann
+DAT16087;Joes Casp. Jos.;Hölken;m;DAT_KB013-168-06;1800-05-03;;;;;DATF03766;
+DAT16088;Gerard Henr.;Wiesman;m;DAT_KB013-168-15;1800-06-07;;;;;DATF00342;
+DAT16089;An. Mar. Elsb.;Ellerman;w;DAT_KB013-168-16;1800-06-10;;;;;DATF03753;
+DAT16090;Christina Josephina;Schönebeck;w;DAT_KB013-169-01;1800-06-23;;;;;DATF03806;
+DAT16091;Josephi;Schönebeck;m;;;;;;;;Jos. Schönebeck
+DAT16092;Catharina Elisabetha;Jeibman;w;;;;;;;;Cath. Elisb. Feibman?
+DAT16093;Joannes Henricus;Hoffman;m;DAT_KB013-169-03;1800-06-29;;;;;DATF03802;
+DAT16094;Henricus Wilhelmus;Schnieder;m;DAT_KB013-169-06;1800-07-13;;;;;DATF00345;
+DAT16095;Henricus;Börger;m;DAT_KB013-169-09;1800-07-28;;;;;DATF03787;
+DAT16096;Joannis Theodori;Börger;m;;;;;;;;Theodor Börger
+DAT16097;Elisabetha;Schlatkötter;w;;;;;;;;Elisabeth Schlotkötter
+DAT16098;Angela Wilhelmina;Howe;w;DAT_KB013-169-10;1800-08-07;;;;;DATF03752;
+DAT16099;Joes Henr.;Rottman;m;DAT_KB013-169-11;1800-08-08;;;;;DATF03799;
+DAT16100;Joannes Franciscus Bernardus Wilhelmus;Hünewinckel;m;DAT_KB013-169-12;1800-08-13;;;;;DATF00288;
+DAT16101;Anna Maria Agnes Wilhelmina;Siebel;w;DAT_KB013-169-14;1800-09-10;;;;;DATF03785;
+DAT16102;Joannes Franciscus;Sandhove;m;DAT_KB013-170-03;1800-10-08;;;;;DATF00378;
+DAT16103;Anna Maria Catharina Isabella;Möller;w;DAT_KB013-171-04;1800-10-28;;;;;DATF03801;
+DAT16104;Joannes Henricus;Ritter;m;DAT_KB013-171-07;1800-11-16;;;;;DATF00296;
+DAT16105;Joes Bernd Wilh.;Mengelkamp;m;DAT_KB013-172-02;1800-11-29;;;;;DATF00451;
+DAT16106;Maria Gertrudis;Sprenger;w;DAT_KB013-172-04;1800-12-02;;;;;DATF03807;
+DAT16107;Josephi;Sprenger;m;;;;;;;;Jos. Sprenger
+DAT16108;Elis.;Küper;w;;;;;;;;
+DAT16109;Anna Maria Catharina;Scheman;w;DAT_KB013-172-05;1800-12-04;;;;;DATF03808;
+DAT16110;Hermanni;Scheman;m;;;;;;;;Hermann Schemann
+DAT16111;Anna Maria;Mueshoff;w;;;;;;;;Anna Maria Mußhoff
+DAT16112;Anna Maria Gertrudis Francisca;Fischer;w;DAT_KB013-172-06;1800-12-07;;;;;DATF00401;
+DAT16113;An. Elisb.;Compsal;w;DAT_KB016-106-24;1809-03-24;;;;;DATF03784;
+DAT16114;Joes Henr.;Feldhoff;m;DAT_KB016-108-12;1809-12-02;;;;;DATF03793;
+DAT16115;Peter Joseph;Schönebeck;m;DAT_KB016-108-13;1809-12-03;;;;;DATF03806;
+DAT16116;Joes Henr.;Sibel;m;DAT_KB016-109-15;1810-03-09;;;;;DATF03798;
+DAT16117;An. Gert.;Rehr;w;DAT_KB016-109-30;1810-05-18;;;;;DATF03803;
+DAT16118;Xtina Elisb.;Wehlman;w;DAT_KB016-119-26;1814-07-10;;;;;DATF03791;
+DAT16119;Joes Theod;Sprenger;m;DAT_KB016-122-27;1815-12-21;;;;;DATF03807;

@@ -61,10 +61,16 @@ def main(ziel):
     if os.path.commonpath([ziel, R]) == str(R):
         sys.exit("Zielordner liegt im Repository – bitte außerhalb ablegen (Bildlizenzen).")
     alle = {r["ID"]: r for t in TABELLEN for r in lies(R / t)}
+    auswaertig = {r["ID"]: r for r in lies(R / "horneburg/auswaertige_eintraege.csv") if r["ID"] not in alle}
     pakete = {}
     for r in lies(R / "datteln/kb025_vorschlaege.csv"):
         bilder = []
         for n, i in enumerate([r["ID"], *r["Vergleich"].split()]):
+            if i in auswaertig:  # Buch nicht im Projekt erfasst, nur Link
+                a = auswaertig[i]
+                bilder.append({"quelle": f"Matricula {a['Ort']} {a['Signatur']} Bild {a['Bild']}, Eintrag {a['Nr']} auf dem Bild",
+                               "link": a["Link"], "linktext": "Original bei Matricula", "farbe": "b"})
+                continue
             e = {**alle[i], "Ausschnitt": alle[i]["Ausschnitt"].replace("~", "")}
             laden(e)
             bilder.append(bild(e, "a" if n == 0 else "b", ziel))

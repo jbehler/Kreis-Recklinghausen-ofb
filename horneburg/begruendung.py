@@ -23,6 +23,8 @@ for kz, (_, f) in PFARREI.items():
 # erfasste Bücher (oben) haben Vorrang
 if os.path.exists(os.path.join(D, "auswaertige_eintraege.csv")):
     for a in L("auswaertige_eintraege.csv"): a["_art"] = "A"; Q.setdefault(a["ID"], a)
+# Dattelner Trauungen und Aufgebote zuletzt, die Einträge oben haben Vorrang
+for h in L("../datteln/heiraten_datteln.csv"): h["_art"] = "H"; Q.setdefault(h["ID"], h)
 FEHLT = []
 MON = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
 def dat(iso):
