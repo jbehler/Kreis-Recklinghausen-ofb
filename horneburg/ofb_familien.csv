@@ -1582,15 +1582,15 @@ F01589;I05801;Bernard Theodor Abenath;I05387;Anna Maria Stöve;1873-08-12 (HOR_K
 F01590;I04923;Johannes Henricus Wilhelmus Elfert;I05129;Machtildis Josepha Stratmann;1873-11-25 (HOR_KB006_2-024-05);I05840, I05874, I05904, I05955, I06004;5;
 F01591;I05817;Franz Heinrich Leinke;I05818;Lucia Wieland;;I05816;1;
 F01592;I05825;Johann Huster;I05826;Josephina Paul;;I05824, I05867;2;
-F01593;I05831;Johannes Luckas;I05832;Anna Maria Albert;;I05830, I05907, I06358;3;
+F01593;I05831;Johannes Luckas;I05832;Anna Maria Albert;1860-07-24 (SUD_KB006_1-021-06);I05830, I05907, I06358;3;
 F01594;I05836;Theodor Havermann;I05837;Gertrud Iffland;;I05835, I05893, I05938, I05979, I06023, I06071;6;
 F01595;I05203;Godfrid Behler;I05226;Francisca Bernadina Fleitmann;1874-01-13 (HOR_KB006_2-025-01);I05843, I05886, I05931, I05995, I06049, I06117, I06186, I06278;8;
 F01596;I05158;Johannes Friderich Spörkel;I05813;Helena Tappe gt. Göddeken;1874-01-20 (HOR_KB006_2-025-02);I05849, I05871, I05913, I05942, I05969, I05999, I06031, I06057, I06094, I06135, I06199, I06227, I06309;13;
 F01597;I05814;Hermann Plessmann;I05236;Anna Maria Gertrud Schwarzhoff;1874-01-27 (HOR_KB006_2-025-03);;0;
 F01598;I05822;Hubert Friedomer Keimer;I05242;Johanna Henrietta Louise Stratmann;1874-05-19 (HOR_KB006_2-025-04);;0;
-F01599;I05833;Joseph Westhoff genannt Hullermann;I05834;Anna Maria Henrica Schildkamp;1874-09-08 (HOR_KB006_2-025-05);;0;
+F01599;I05792;Joseph Westhoff genannt Hullermann;I05834;Anna Maria Henrica Schildkamp;1874-09-08 (HOR_KB006_2-025-05);;0;
 F01600;I05842;Simon Kerwer;I05144;Maria Angela Wilhelmina Benke;1874-11-24 (HOR_KB006_2-025-06), 1874-11-19 (STA_H_1874-006);;0;
-F01601;I05851;Franz Winkelmann;I05852;Anna Hövener;;I05850;1;
+F01601;I05851;Franz Winkelmann;I05852;Anna Hövener;1875-01-26 (DAT_KB025-063-03);I05850;1;
 F01602;I05855;Joseph Westhoff gt. Hullern;I05856;Friederica Schildkamp;;I05854, I05885;2;
 F01603;I05143;Franz Theodor Beckmann;I05857;Elisabeth Paul;1875-10-05 (HOR_KB006_2-026-01), 1875-10-02 (STA_H_1875-025);I05890, I05932;2;
 F01604;I05858;Heinrich Hubert Nicolaus Stratmann;I05859;Maria Gertrud Bönte;1875-10-09 (HOR_KB006_2-026-02), 1875-11-06 (STA_H_1875-034);;0;
@@ -2117,3 +2117,9 @@ FA0034;A00054;Henrich Schlüter;A00053;Elisabeth Hauwe;;I04948;1;J
 FA0035;A00056;Wilh Meer;A00055;Elisabeth Hofzumberge;;I05111;1;J
 FA0036;A00058;Wilhelm Stallherm;;;;A00057;1;J
 FA0037;I05110;Joseph Sindern;A00057;Elisabeth Stallherm;1853-01-18 (DAT_KB020-115-01);I05901;1;J
+FA0038;A00059;Ferdinand Lucas;A00064;Anna Maria Balster;;I05831;1;J
+FA0039;A00060;Heinrich Albers;;;;I05832;1;J
+FA0040;A00061;Theodor Hermann Ohlmeyer gt. Kreimer;I05056;Maria Christina Ketteler;1865-09-12 (SUD_KB006_1-025-02);;0;J
+FA0041;A00062;Theodor Hermann Ohlmeyer gt. Kreimer;;;;A00061;1;J
+FA0042;;;I05638;Mar. Lisette Hövener;;I05852;1;J
+FA0043;A00063;Bernard Winkelmann;;;;I05851;1;J
