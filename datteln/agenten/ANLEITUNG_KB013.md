@@ -26,3 +26,8 @@ Gesucht ist die Taufe von **Johann Adolph Henrich Sindern**, später Schenkwirth
 - Zu erwartende Formen: Joannes/Joes Adolphus Henricus oder nur ein Teil der Vornamen, Sindern, Sinderen, Sinder, Synderen. Besonders gründlich 1796–1799 lesen.
 - Jeden Kandidaten melden, auch bei abweichendem Vornamen oder Datum. Nichts verknüpfen, die Entscheidung trifft Jörg.
 - Außerdem **alle** Nennungen von Sindern (Kind, Eltern, Paten, Stellvertreter) mit ID, Datum und Rolle melden, besonders weitere Kinder des Johann Wilhelm Sindern.
+
+## Erfassungsabschluss
+
+- Alle 188 Bilder sind erfasst. Der Bestand umfasst 1.555 Taufbelege und 141 sonstige Einträge. Die letzte Taufe ist [[DAT_KB013-188-09]], Maria Wilhelmina Conradina, am 11. Mai 1802. [Matricula, Bild 188](https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB013/?pg=188)
+- Die 87 erfassten Taufen von 1800 stimmen mit der Buchsumme überein. Für 1801 nennt der Abschluss 85 Taufen, erfasst sind 84. Ein möglicher Grund ist der gestrichene Eintrag zu Maria Sibilla Gertrudis vom 11. November 1801. [Gestrichener Eintrag](https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB013/?pg=184), [Jahresabschluss 1801](https://data.matricula-online.eu/de/deutschland/muenster/datteln-st-amandus/KB013/?pg=185)
