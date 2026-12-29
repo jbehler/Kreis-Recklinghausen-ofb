@@ -474,6 +474,13 @@ def ds_vornamen(taufen, ziel):
     schreib(ziel / "vornamen.csv", ["Ort", "Geschlecht", "Name", "Jahrzehnt", "Anzahl", "Getauft"], zeilen)
 
 
+def ds_namensstammbaum(ziel, namen):
+    """Weitergabe der Rufnamen von Paten an Taufkinder, bisher nur Horneburg (Verfahren in namensstammbaum.py)."""
+    from namensstammbaum import datensatz
+    (ziel / "namensstammbaum.json").write_text(
+        json.dumps(datensatz(lies, HOR, vornamen_formen(), namen.schluessel), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def ds_kindersterblichkeit(ziel):
     n = defaultdict(lambda: [0, 0, 0])
     for p in hor_ofb("ofb_personen.csv"):
@@ -1801,6 +1808,7 @@ def main():
     ds_monate(erg, daten)
     wolke, netznamen = ds_familien(erg, daten, namen, alias)
     ds_vornamen(mit_kreis(taufen_je_ort()), daten)
+    ds_namensstammbaum(daten, namen)
     ds_kindersterblichkeit(daten)
     ds_erstes_kind(daten)
     ds_lebensalter(daten)

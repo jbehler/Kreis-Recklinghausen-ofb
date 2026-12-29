@@ -15,6 +15,7 @@
 <script src="js/beziehungsdiagramm.js"></script>
 <script src="js/personenbelege.js"></script>
 <link rel="stylesheet" href="css/ansicht.css">
+<link rel="stylesheet" href="css/namensstammbaum.css">
 </head>
 <body>
 <main id="dash-root">
@@ -2215,6 +2216,41 @@ body.netz-vollbild-offen { overflow: hidden; }
     <div class="ofb-chart ofb-h300 dash-skeleton" data-draw="vornamenchart" data-source="vornamen"></div>
   </section>
 
+  <section class="ofb-card" id="namensstammbaum">
+    <h2>Namensstammbaum: Wer gab wem den Namen?</h2>
+    <p id="ns-einleitung"></p>
+    <div class="ns-steuerung">
+      <label>Rufname (Zahl der Weitergaben)
+        <select class="dash-select" id="ns-name"></select>
+      </label>
+      <label>Zuordnungen
+        <select class="dash-select" id="ns-umfang">
+          <option value="alle">gestützte und Vorschläge</option>
+          <option value="gestuetzt">nur gestützte</option>
+        </select>
+      </label>
+      <label class="ns-person">Person suchen
+        <input type="search" id="ns-suche" list="ns-personen" placeholder="Name eingeben und auswählen">
+        <datalist id="ns-personen"></datalist>
+      </label>
+    </div>
+    <div>
+      <strong id="ns-stand"></strong>
+      <div class="ns-legende">
+        <span><svg width="26" height="10" aria-hidden="true"><path d="M0 5H26" stroke="var(--ns-verwandt)" stroke-width="2"/></svg>Pate nah verwandt</span>
+        <span><svg width="26" height="10" aria-hidden="true"><path d="M0 5H26" stroke="var(--ns-fremd)" stroke-width="2"/></svg>keine nahe Verwandtschaft im OFB</span>
+        <span><svg width="26" height="10" aria-hidden="true"><path d="M0 5H26" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/></svg>Vorschlag</span>
+        <span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4.5" fill="currentColor"/></svg>Jahr der Taufe</span>
+        <span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Taufe unbekannt, erster Beleg</span>
+      </div>
+      <div class="ns-rollen" data-draw="namensstammbaum" data-source="namensstammbaum" data-ort="Horneburg"></div>
+      <div class="ns-karte" id="ns-karte" aria-live="polite" hidden></div>
+    </div>
+    <p class="ofb-note">Die Linien führen vom Paten zum Taufkind, nicht von Eltern zu Kindern. Gezeigt sind nur Weitergaben, bei denen Kind und Pate denselben Rufnamen tragen. Johann, Johanna, Maria und Anna bleiben außen vor. Lateinische und deutsche Formen sind zusammengefasst, Theodor und Dietrich gelten als ein Name.</p>
+    <p class="ofb-note">Alle Zuordnungen der Paten sind rechnerisch und noch nicht von Hand geprüft. „Gestützt“ heißt: Nur eine Person im OFB passt nach Name und Lebenszeit, und sie ist nah mit dem Kind verwandt oder stimmt in mindestens zwei Vornamen überein. Ein Vorschlag stützt sich nur auf einen Rufnamen, auf eine unsichere Lesung oder auf mehrere mögliche Personen. „Keine nahe Verwandtschaft“ heißt nur, dass das OFB keine kennt. Bei Taufen mit einem Stellvertreter wird niemand zugeordnet, weil nicht immer klar ist, ob der Vertreter oder der eigentliche Pate gemeint ist<span id="ns-vertretung"></span>.</p>
+    <p class="ofb-note" id="ns-gegenprobe"></p>
+  </section>
+
   <section class="ofb-card" id="stand">
     <h2>Quellen und Bearbeitungsstand</h2>
     <div class="ofb-bar">
@@ -3202,6 +3238,7 @@ fetch('daten/stand.json').then((r) => r.json()).then((s) => {
 </main>
 <script src="js/wikitree.js"></script>
 <script src="js/ortsstammbaeume.js"></script>
+<script src="js/namensstammbaum.js"></script>
 <script src="js/navigation.js"></script>
 </body>
 </html>

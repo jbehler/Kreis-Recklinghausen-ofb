@@ -36,6 +36,7 @@ window.dash = (() => {
     mutter_kind: 'daten/mutter_kind.csv',
     berufe: 'daten/berufe.csv',
     vornamen: 'daten/vornamen.csv',
+    namensstammbaum: 'daten/namensstammbaum.json',
     quellen: 'daten/quellen.csv',
     quellen_zeit: 'daten/quellen_zeit.csv',
     entscheidungen: 'daten/entscheidungen.csv'

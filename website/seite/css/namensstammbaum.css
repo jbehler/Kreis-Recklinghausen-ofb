@@ -1,0 +1,33 @@
+/* Namensstammbaum: Weitergabe der Rufnamen von Paten an Taufkinder */
+#namensstammbaum { --ns-verwandt: #00897b; --ns-fremd: #cf772c; }
+@media (prefers-color-scheme: dark) { #namensstammbaum { --ns-verwandt: #2fa593; --ns-fremd: #d98236; } }
+#namensstammbaum .ns-steuerung { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+#namensstammbaum .ns-steuerung label { display: grid; gap: 4px; font-size: 14px; color: var(--color-fg-muted); min-width: 0; }
+#namensstammbaum .ns-steuerung .ns-person { flex: 1 1 260px; max-width: 420px; }
+#namensstammbaum input[type=search] {
+  font: 500 14px/1.35 system-ui; width: 100%; min-height: 40px; padding: 9px 12px; border-radius: 9px;
+  border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg);
+}
+#namensstammbaum .ns-legende { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; color: var(--color-fg-muted); margin: 14px 0 6px; }
+#namensstammbaum .ns-legende span { display: inline-flex; align-items: center; gap: 7px; }
+#namensstammbaum .ns-rollen { overflow-x: auto; }
+#namensstammbaum .ns-rollen svg { display: block; }
+#namensstammbaum .ns-gitter { stroke: var(--cds-chart-grid); }
+#namensstammbaum .ns-achse { fill: var(--color-fg-muted); font: 13px system-ui; }
+#namensstammbaum .ns-linie { fill: none; stroke-width: 2; }
+#namensstammbaum .ns-vorschlag { stroke-dasharray: 5 4; }
+#namensstammbaum .ns-knoten { cursor: pointer; }
+#namensstammbaum .ns-knoten .ns-flaeche { fill: transparent; }
+#namensstammbaum .ns-knoten:hover .ns-flaeche { fill: var(--hell); }
+#namensstammbaum .ns-knoten circle { fill: var(--color-fg); stroke: var(--color-panel); stroke-width: 2; }
+#namensstammbaum .ns-knoten .ns-ohne { fill: var(--color-panel); stroke: var(--color-fg); }
+#namensstammbaum .ns-knoten text { fill: var(--color-fg); font: 14px system-ui; }
+#namensstammbaum .ns-knoten .ns-jahr { fill: var(--color-fg-muted); }
+#namensstammbaum .ns-gewaehlt text { font-weight: 600; }
+#namensstammbaum .ns-matt { opacity: .28; }
+#namensstammbaum .ns-karte { border: 1px solid var(--color-border-line); border-radius: 10px; padding: 14px 18px; margin-top: 12px; font-size: 15px;
+  position: sticky; bottom: 10px; max-height: 45vh; overflow-y: auto; background: var(--color-panel); box-shadow: var(--cds-shadow-popover); }
+#namensstammbaum .ns-karte h3 { margin: 0 0 6px; font-size: 17px; }
+#namensstammbaum .ns-karte p { margin: 6px 0; max-width: 84ch; }
+#namensstammbaum .ns-karte ul { margin: 4px 0; padding-left: 20px; }
+#namensstammbaum .ns-karte a { overflow-wrap: anywhere; color: var(--akzent); }

@@ -147,6 +147,16 @@ den Ausschnitt. Im Vollbild genügen ein Finger zum Verschieben und das Mausrad 
 Bei fokussierter Wolke verschieben Umschalt- und Pfeiltasten den Ausschnitt.
 „Einpassen“ oder die Taste 0 zeigt wieder das ganze Bild.
 
+**Namensstammbaum** (Namen → Namensstammbaum, bisher nur Horneburg) – `namensstammbaum.py` schreibt
+`daten/namensstammbaum.json`, gezeichnet wird in `js/namensstammbaum.js`. Eine Linie führt vom Paten zum Taufkind,
+wenn beide denselben Rufnamen tragen und der Pate einer Person im OFB zugeordnet ist. Die Zuordnung der Paten ist
+rechnerisch, von Jörg noch nicht geprüft und gilt nur für diese Ansicht. Sie geht nicht in OFB, PID-Register oder GEDCOM ein.
+„Gestützt“ und „Vorschlag“ sowie die Regeln stehen im Kopf von `namensstammbaum.py`. Taufen mit Stellvertreter
+(„pro absente …“, „vertreten durch …“) bleiben ohne Zuordnung. `python3 website/namensstammbaum.py` gibt die Gegenprobe
+mit um 100 Jahre verschobenen Daten aus. Nach Regeländerungen ausführen, dazu
+`python -m unittest discover -s website -p "test_namensstammbaum.py"`.
+Direkter Link: `#Horneburg/namen/namensstammbaum/<Rufname>/<PID>`.
+
 **Teilgruppen im Familiennetz** – Eine farbige Linie verbindet eine Person mit einer
 Familie in einer anderen Teilgruppe. Jedes Ende trägt die Farbe seiner Teilgruppe.
 In der Gruppenübersicht hebt die Maus die direkten Nachbarn hervor. Nach Auswahl
