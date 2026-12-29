@@ -63,6 +63,10 @@ A00061;Theodor Hermann;Ohlmeyer gt. Kreimer;m;;;;;;FA0041;FA0040;;;J;SUD_KB006_1
 A00062;Theodor Hermann;Ohlmeyer gt. Kreimer;m;;;;;;;FA0041;;;J;SUD_KB006_1-025-02
 A00063;Bernard;Winkelmann;m;;;;;;;FA0043;;;J;DAT_KB025-063-03
 A00064;Anna Maria;Balster;w;;;;;;;FA0038;;;J;DAT_KB019-118-06
+A00065;Christina;Löpping;w;;;;;;;FA0044;;;J;DAT_KB017-017-12
+A00066;Joïs Henr.;Sinderen;m;;;;;;;FA0044;;;J;DAT_KB017-017-12
+A00067;An. Cath.;Milms;w;;;;;;;FA0045;;;J;DAT_KB017-017-12
+A00068;Joïs;Wisman;m;;;;;;;FA0045;;;J;DAT_KB017-017-12
 I00001;Wernerus;Wulf;m;1642-02-15;HOR_KB001_1-003-01;;;;F00001;;;;;
 I00002;Wenceslaus;Wulf;m;;;;;;;F00001;;;;
 I00003;Margaretha Sibilla;Schulten;w;;;;;;;F00001;;;;
@@ -3685,8 +3689,8 @@ I03640;Joannes Nicolaus;Luthe;m;;;;;;;F01126;;;;
 I03641;Maria Sibilla;Geibmans;w;;;;;;;F01126;;;;
 I03642;Maria Francisca Wilhelmina;Peffeling;w;1792-04-10;HOR_KB003-018-08;;;;F01078;;;;;
 I03643;Maria Cristina Elisabetha;Sindern;w;1792-04-11;HOR_KB003-018-09;;;;F01127;;;;;
-I03644;Joannes Hermannus;Sindern;m;;;;;;;F01127;;;;DAT_KB016-114-01, DAT_KB020-055-03, DAT_KB020-071-01
-I03645;Maria Elisabetha;Huxel;w;;;;;;;F01127;;;;DAT_KB016-114-01, DAT_KB020-055-03, DAT_KB020-071-01
+I03644;Joannes Hermannus;Sindern;m;;;;;;FA0044;F01127;;;;DAT_KB016-114-01, DAT_KB020-055-03, DAT_KB020-071-01, DAT_KB013-146-12, DAT_KB017-017-12
+I03645;Maria Elisabetha;Huxel;w;;;;;;FA0045;F01127;;;;DAT_KB016-114-01, DAT_KB020-055-03, DAT_KB020-071-01, DAT_KB013-146-12, DAT_KB017-017-12
 I03646;Anna Maria;Funcke gen. Döhne;w;;;;1792-04-13;HOR_KB005-008-22;;;;;;
 I03647;Anna Maria Wilhelmina;Auferkamp;w;;;;1792-04-14;HOR_KB005-008-23;;;;;;
 I03649;Joannes Wilhelmus;Bencke;m;;;;1792-04-24;HOR_KB005-008-25;;;;;;
@@ -4807,7 +4811,7 @@ I04785;Angela;Buerstedde;w;1835-05-16;HOR_KB003-061-10;;;;F01370;;;;;
 I04786;Theodor;Buerstedde;m;;;;;;;F01370;;;;
 I04787;Maria Elisabeth;Brendick;w;;;;;;;F01370;;;;
 I04788;Franz Adolph;Beste;m;1835-05-25;HOR_KB006_1-005-06;1861-01-22 (HOR_KB006_2-015-05);1897-04-13;HOR_KB008_2-052-04, STA_S_1897-056;F01300;F01541;Beste-185;;;
-I04789;Johann Adolph Henrich;Sindern;m;;;1835-07-02 (HOR_KB006_2-003-06);1872-02-14;HOR_KB008_2-016-03;F01127;F01375;Sindern-6;;;
+I04789;Johann Adolph Henrich;Sindern;m;;;1835-07-02 (HOR_KB006_2-003-06);1872-02-14;HOR_KB008_2-016-03;F01127;F01375;Sindern-6;;;DAT_KB013-146-12
 I04790;Angela Elisabeth;Meer;w;;;1835-07-02 (HOR_KB006_2-003-06);1870-11-30;HOR_KB008_2-012-06;;F01375;Meer-65;;;
 I04791;Carl Theodor;Hubbert;m;1835-07-08;HOR_KB006_1-005-07;;1856-05-04;HOR_KB006_3-029-05;F01287;;;;;
 I04792;Sibilla Josephina Antonetta;Möller;w;1835-07-15;HOR_KB006_1-005-08;1862-05-27 (HOR_KB006_2-016-03);;;F01347;F01546;;;;

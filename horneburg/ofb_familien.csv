@@ -1120,7 +1120,7 @@ F01123;I03628;Joannes Henricus Leve;I03629;Maria Elisabetha Thelman;;I03627;1;
 F01124;I03633;Nicolaus Hake;I03634;Anna Maria Schuls;;I03632;1;
 F01125;I03636;Joannes Everardus Niehaus;I03637;Maria Margaretha Neveling;;I03635;1;
 F01126;I03640;Joannes Nicolaus Luthe;I03641;Maria Sibilla Geibmans;;I03639;1;
-F01127;I03644;Joannes Hermannus Sindern;I03645;Maria Elisabetha Huxel;;I03643, I03710, I03762, I04007, I04077, I04789, I04947, I05110;8;
+F01127;I03644;Joannes Hermannus Sindern;I03645;Maria Elisabetha Huxel;1791-11-15 (DAT_KB017-017-12);I03643, I03710, I03762, I04007, I04077, I04789, I04947, I05110;8;
 F01128;I03652;Joannes Wilhelmus Rüping genannt Möller;I03653;Maria Margaretha Hamphoff;;I03651;1;
 F01129;I03013;Joannes Franciscus Bernardus Fleitmann;I03049;Maria Catharina Wilhelmina Spörkel;1792-11-27 (HOR_KB004-011-02);I03718, I03791, I03877, I03958, I03982;5;
 F01130;I03673;Joannes Theodorus Jöeman;I03674;Maria Clara Saler aufm Damm;;I03672;1;
@@ -2123,3 +2123,5 @@ FA0040;A00061;Theodor Hermann Ohlmeyer gt. Kreimer;I05056;Maria Christina Kettel
 FA0041;A00062;Theodor Hermann Ohlmeyer gt. Kreimer;;;;A00061;1;J
 FA0042;;;I05638;Mar. Lisette Hövener;;I05852;1;J
 FA0043;A00063;Bernard Winkelmann;;;;I05851;1;J
+FA0044;A00066;Joïs Henr. Sinderen;A00065;Christina Löpping;;I03644;1;J
+FA0045;A00068;Joïs Wisman;A00067;An. Cath. Milms;;I03645;1;J
