@@ -9,11 +9,14 @@ website/
   seite/              Seite selbst – hier wird gestaltet (HTML, JS, CSS, d3)
     index.html          alle Abschnitte und Zeichenfunktionen
     js/dash.js          lädt die Datensätze (Liste QUELLEN) und ruft die Zeichenfunktionen auf
+    js/entdecken.js     globale Sofortsuche und datengetriebene Einstiegsgeschichten
     impressum.html      Impressum und Datenschutz, verlinkt im Fuß von Übersicht und Personenseite
     weihnachtsbote-2026/  Horneburger Weihnachtsbote 2026, eine fertige Datei, feste Ausgabe mit Stand 25.12.2026 (wird nicht neu berechnet)
     css/basis.css       Farben, Schriften, Hell/Dunkel
+    css/entdecken.css   Gestaltung der Sofortsuche und der Entdeckungskarten
     lib/                d3 v7.9.2 (ISC-Lizenz)
-  bauen.py            erzeugt daraus website/_site/ mit daten/*.csv, familiennetz.json, familiennetz_ahsen.json und bilder/wolke_*.png
+  bauen.py            erzeugt daraus website/_site/ mit daten/*.csv, daten/entdecken.json, familiennetz*.json und bilder/wolke_*.png
+  entdecken.py        erzeugt daten/entdecken.json (Einstiegsgeschichten, Berufe, Todesursachen, Querverweis-Orte) und daten/suche_personen_<ort>.json
   quellen_stamm.csv   Bücherliste je Ort (Art, Zeitraum, Stand, Bemerkung, Link) – von Hand gepflegt
   namensgruppen.csv   Familiennamen, die zusätzlich zusammengefasst werden (z. B. Berse/Besse/Berz)
   vornamen_formen.csv lateinische/abgekürzte Vornamen -> eine Form (Henricus -> Heinrich)
@@ -21,6 +24,8 @@ website/
   berufe_gruppen.csv         Beruf im Wortlaut der Quelle -> Beruf und Berufsfeld, mit Hinweis (z. B. Kellner vor 1800 = Amt); Vorschlag, von Jörg noch zu prüfen. Ausgelesen von horneburg/berufe.py
 ```
 `website/_site/` wird **nicht** eingecheckt. Bei jedem Push auf `main` baut GitHub Actions (`.github/workflows/website.yml`) die Seite neu und veröffentlicht sie mit GitHub Pages.
+
+**Entdecken & Suchen** – Auf der Übersicht steht ganz oben ein Entdeckungs-Einstieg mit Sofortsuche, Beispiel-Chips und vier aus den aktuellen Daten berechneten Einstiegsgeschichten je Ort bzw. für den Kreis. Zusätzlich ist im Kopf ein kompaktes Schnellsuchfeld (Tastaturkürzel `/`) von allen Unterseiten aus erreichbar. Durchsucht werden gleichzeitig Personen (`daten/suche_personen_<ort>.json`, ohne auswärtige Personen `A…`), Familiennamen einschließlich Schreibvarianten (`nachnamen.csv`), Jahre und Jahrzehnte samt überlieferten Quellen (`jahre.csv`, `quellen_zeit.csv`), Berufe und Todesursachen (Horneburg), Querverweis-Orte (`querverweise.csv`), druckbare Ortsstammbäume und Themenansichten. Die Daten erzeugt `website/entdecken.py` bei jedem Bau (auch mit `--ohne-netz`). Tests: `python3 -m unittest discover -s website -p "test_entdecken.py"`.
 
 **Ereignisse im Zeitverlauf** – Die Zahlen über dem Diagramm schalten die Linien (Wunsch Jörg 12/2026): Sind alle sichtbar,
 zeigt ein Klick nur diese Ereignisart, die anderen Zahlen werden grau. Ein Klick auf eine graue Zahl blendet ihre Linie wieder ein,

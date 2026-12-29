@@ -38,7 +38,8 @@ window.dash = (() => {
     vornamen: 'daten/vornamen.csv',
     quellen: 'daten/quellen.csv',
     quellen_zeit: 'daten/quellen_zeit.csv',
-    entscheidungen: 'daten/entscheidungen.csv'
+    entscheidungen: 'daten/entscheidungen.csv',
+    entdecken: 'daten/entdecken.json'
   };
   const zustand = {};
   const calcs = {};
