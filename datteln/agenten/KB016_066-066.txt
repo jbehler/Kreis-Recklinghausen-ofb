@@ -1,0 +1,22 @@
+DAT_KB016-066-01|66||11ma Novbr.|1796-11-11|Mar. Cath.|w|Jois David|Held||Mar. Agn.|Vogdes|Joe Math. Schmitz|Mar. Cath. Vogdes|||Leg.|0.00 0.044 0.49 0.132
+DAT_KB016-066-02|66||ead. 11. 9br.|1796-11-11|Mar. Sibl.|w|Jois Henr.|Geisman||An. Gert.|Witte|Joe Theod. Kalthaus|Sibil. Witte||Bemerkung|Leg.; Randnummer 78?|0.00 0.133 0.49 0.221
+DAT_KB016-066-03|66||19 Novbr.|1796-11-19|An. Gert. Lucia|w|Jois Henr.|Quinkenstein dti Dogeman||Angla|Wehlman|Henr. Heimgarten|Lucia Rölen dta Niedeldorff|||Leg.|0.00 0.222 0.49 0.335
+DAT_KB016-066-04|66||26. 9br.|1796-11-26|Gerard|m|Gerardi|Bleckman||Mar. Cath.|Grein|Gerardo Bleckman|An. Mar. Abbenhard dta Grein|||Leg.|0.00 0.336 0.49 0.41
+DAT_KB016-066-05|66||29. 9br.|1796-11-29|Joes Wilh.|m|Wilh.|Rentels||Cath. Marg.|Schalmeister|Joe Schoman|An. Mar. Sandhofens|||Leg.|0.00 0.411 0.49 0.482
+DAT_KB016-066-06|66||11ma Decembr.|1796-12-11|Joes Henr.|m|Jois Theod.|Börgers||Elisb.|Heidkamp|Joe Henr. Heidkamp|Elisb. Köning|||Leg.; Gemelli, erster Zwilling|0.00 0.483 0.49 0.587
+DAT_KB016-066-07|66||11ma Decembr.|1796-12-11|Joes Theod.|m|Jois Theod.|Börgers||Elisb.|Heidkamp|Joe Theod. Grein|Clara Elisb. Heidkamp|||Leg.; Gemelli, zweiter Zwilling|0.00 0.483 0.49 0.587
+DAT_KB016-066-08|66||14ta Xbris|1796-12-14|Joes Herm.|m|Wilh.|Münch dti Philips||An. Mar.|Breuckman|Herm. Brinkman dto Schoman|Elisb. Möller dta Berkenhöfer|||Leg.|0.00 0.588 0.49 0.665
+DAT_KB016-066-09|66||ead. 14 Xbr.|1796-12-14|An. Mar. Jos.|w|Wilh.|Hake||An. Mar.|Schulte|Henr. Wilh. Hieske|An. Mar. Josep. Leppelman dta Berger|||Leg.|0.00 0.666 0.49 0.737
+DAT_KB016-066-10|66||18va Xbr.|1796-12-18|An. Mar. Berndna|w|Georg.|Holsberg||Elisb.|Stierman|Friderico Stierman|An. Mar. Leppelman dta Berger|||Leg.|0.00 0.738 0.49 0.815
+DAT_KB016-066-11|66||22da Xbr.|1796-12-22|Joes Bernd|m|Jois Theod.|Rusche||Mar. Cath.|Rehr|Bernd Strohm|Elisb. Bömer dta Bröker|||Leg.|0.00 0.816 0.49 0.887
+DAT_KB016-066-12|66||23 Xbr.|1796-12-23|An. Elisb. Marg.|w|Wilh.|Seer||An. Mar.|Köning|Henr. Köning|Elisb. Seer dta Stalherm|||Leg.|0.00 0.888 0.49 0.959
+DAT_KB016-066-13|66|62|26ta Xbris|1796-12-26|An. Mar. Gert.|w|Jois Henr.|Fischer||Angla|Leichtenfeld|Henr. Hölscher|An. Gert. Fischer|||Leg.|0.48 0.04 1.00 0.118
+DAT_KB016-066-14|66|62|29 Xbr.|1796-12-29|Franc|m|Jois Theod.|Spikerbaum||Mar. Sibill.|Hüser|Franc Gutzloe|Elisb. Wimber|||Leg.|0.48 0.119 1.00 0.181
+DAT_KB016-066-15|66|62|31ma Xbr.|1796-12-31|Joes Herm.|m|Jois Henr.|Düping||An. Mar.|Fimpeler|Herm. Brisplinghof dto Schlüter|Mar. Angla Vatrop dta Schulte Bokum|||Leg.|0.48 0.182 1.00 0.26
+DAT_KB016-066-16|66|62|10ma Jary 1797|1797-01-10|Joes Pet.|m|Jois Henr.|Schnetker||An. Mar. Cath.|Schmidtman|Pet. Ohm|An. Mar. Schnetker|||Leg.|0.48 0.371 1.00 0.46
+DAT_KB016-066-17|66|62|ead. 10 Jary|1797-01-10|Franca Josepha Theodna|w|Gerard|Ceveling||Franca|Wiesman|Franc Witte|An. Mar. Brinckman dta Luthe|||Leg.|0.48 0.461 1.00 0.535
+DAT_KB016-066-18|66|62|12 Jary|1797-01-12|An. Mar. Gertrud|w|Jois Theod.|Baurichter||Mar. Cath.|Hülsman|Joseph Schönebeck|An. Marg. Hülsman|||Leg.|0.48 0.536 1.00 0.608
+DAT_KB016-066-19|66|62|24 Jary|1797-01-24|Angla Elisb.|w|Conradi|Rosenbaum||Christina|Schoman|Gerardo Schoman|Elisb. Buschman|||Leg.|0.48 0.609 1.00 0.688
+DAT_KB016-066-20|66|62|26 Jary|1797-01-26|Christna Elisb.|w|Theod.|Burstede||Gertrud|Philips|Wilh. Michels|Elisb. Burstede|||Leg.|0.48 0.689 1.00 0.758
+DAT_KB016-066-21|66|62|29 Jary|1797-01-29|Bernd Henr.|m|Jois Bernd|Möcklinghof||Elisb.|Olfers|Joe Henr. Buers|Mar. Cath. Olfers|||Leg.|0.48 0.759 1.00 0.836
+DAT_KB016-066-22|66|62|30 Jary|1797-01-30|Joes Philip|m|Jois Theod.|Storck dti Buschman||An. Elisb.|Mellman|Joe Philip Wehlman dto Overhaick|An. Elisb. Gorman dta Wildöer|||Leg.|0.48 0.837 1.00 0.923
