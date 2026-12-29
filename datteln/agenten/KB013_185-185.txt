@@ -1,0 +1,8 @@
+DAT_KB013-185-01|185|184|29na Xbris|1801-12-29|Anna Gertrudis|w|Theodori Henrici|Heeltkamp||Christina|Diercks|Henrico Diercks|Anna Gertrude Heeltkamp|||ehelich|0.48 0.04 1.00 0.135
+DAT_KB013-185-02|185|184|1ma Jan.|1802-01-01|Amandus Wilhelmus|m|Hermanno|Fenneman Condto Känteler||Angela|Kümpeler|Wilhelmo Kümpeler Condto Känteler|Elisabetha Lobeck Condta Mandeman?||Pate2|ehelich|0.48 0.161 1.00 0.261
+DAT_KB013-185-03|185|184|3tia Jan.|1802-01-03|Anna Maria Francisca Josepha|w|Joannis Henrici|Brünner||Bernardina|Schmidt|Josepho Schulte Erpsum?|Maria Francisca Schmid||Pate1|ehelich|0.48 0.261 1.00 0.348
+DAT_KB013-185-04|185|184|Eadem|1802-01-03|Joannes Theodorus|m|Adolphi Henrici|Greiman||Gertrudis|Sigges|Joanne Theodoro Beinstedde?|Anna Catharina Falshaus? Condta Sigges||Pate1, Pate2|ehelich|0.48 0.348 1.00 0.419
+DAT_KB013-185-05|185|184|6ta Jan.|1802-01-06|Angela Elisabetha|w|Josephi|Wenner||Elisabetha|Büsing Condta Olfers?|Nicolao Wenner Condto Keyneck?|Angela Elisabetha Büsing||Mutter_Nachname, Pate1|ehelich|0.48 0.419 1.00 0.523
+DAT_KB013-185-06|185|184|7ve Jan.?|1802-01-07|Mar. Cath.|w|Jois|Becks dto Höneman||Christina|Wesels|Herm. Wesel|An. Cath. Bilk dta Mehring||Datum_Quelle, Datum_ISO|ehelich|0.48 0.523 1.00 0.638
+DAT_KB013-185-07|185|184|8 Jan.|1802-01-08|Franc. Adolph.|m|Herm.|Lokem?||An. Mar.|Philips|Adolph Philips|Gert. Winkelman||Vater_Nachname|ehelich|0.48 0.638 1.00 0.748
+DAT_KB013-185-08|185|184|10 Jan.|1802-01-10|Mar. Christa Elsb Mechtild|w|Jois Theod.|Bilke||Christa|Hölter|Herm. Hubbert|Mechtild. Bilke|||ehelich, vor Hölter Streichung|0.48 0.748 1.00 0.83
