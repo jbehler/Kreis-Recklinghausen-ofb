@@ -11,6 +11,20 @@ KB017;007;;Nummernprüfung;;Bild 007 links springt die Randnummerierung von 31 a
 KB017;008;4;Jahresabschluss;hoc anno;Hoc anno N. 28 Cop. (Datum_ISO=1783, Ausschnitt=0.48 0.543 1.00 0.574)
 KB017;008;;Nummernprüfung;;Die Randnummerierung setzt sich auf Bild 008 nach Nr. 68 von 1783 mit Nr. 69 unter 1784 fort. Links neben dem Jahreswechsel steht die Summe N. 28 Cop.
 KB017;009;;Nummernprüfung;;Bild 009 links folgen Nr. 76 und Nr. 78 vom 11. Mai 1784 unmittelbar aufeinander. Auf dem Bild steht kein eigener Eintrag mit Nr. 77.
+KB017;010;;Jahresabschluss;N. 29 Cop;N. 29 Cop. (Datum_ISO=1784, Ausschnitt=0.00 0.426 0.52 0.462)
+KB017;010;;Nummernprüfung;;Bild 010 links: Auf Nr. 98 unter 1784 folgt nach dem Jahresabschluss unmittelbar Nr. 99 unter 1785. Die Nummerierung läuft weiter.
+KB017;011;7a;Jahresbeginn;Anno 1786;Anno 1786 sub Pastore Math. Nagel Matrimonio juncti sunt. (Datum_ISO=1786, Ausschnitt=0.00 0.02 0.52 0.132)
+KB017;012;9;Jahresabschluss;Numerus 20;Numerus 20. Nagel Pastor. (Datum_ISO=1786, Ausschnitt=0.48 0.834 1.00 0.88)
+KB017;014;;Jahresbeginn;1788;1788 me Remigio Kürßgen? Pastore Matrimonio juncti sunt. (Datum_ISO=1788, Unsicher=Bemerkung, Ausschnitt=0.00 0.028 0.52 0.107)
+KB017;015;;Jahresabschluss;Summa 17;Summa 17. R. Kürßgen? Ptor. (Datum_ISO=1788, Unsicher=Bemerkung, Ausschnitt=0.00 0.837 0.52 0.898)
+KB017;015;12;Jahresbeginn;1789 Copulati;1789 Copulati. (Datum_ISO=1789, Ausschnitt=0.48 0.023 1.00 0.071)
+KB017;016;;Jahresabschluss;Sa 15 par;Sa 15 par. R. Kürßgen? Ptor. (Datum_ISO=1789, Unsicher=Bemerkung, Ausschnitt=0.00 0.836 0.52 0.892)
+KB017;016;13;Jahresbeginn;1790 Copulati;1790 Copulati. (Datum_ISO=1790, Ausschnitt=0.48 0.025 1.00 0.057)
+KB017;017;;Jahresabschluss;Sa 11 par;Sa 11 par. R. Kürßgen? Pastor. (Datum_ISO=1790, Unsicher=Bemerkung, Ausschnitt=0.00 0.318 0.52 0.352)
+KB017;017;;Jahresbeginn;1791;1791. (Datum_ISO=1791, Ausschnitt=0.00 0.346 0.52 0.39)
+KB017;017;14;Jahresabschluss;Sa 11 par;Sa 11 par. R. Kürßgen? Pastor. (Datum_ISO=1791, Unsicher=Bemerkung, Ausschnitt=0.48 0.652 1.00 0.685)
+KB017;017;14;Jahresbeginn;1792;1792. (Datum_ISO=1792, Ausschnitt=0.48 0.684 1.00 0.732)
+KB017;018;;Fortsetzung;1792;Oben die beiden Zeugen zum Eintrag DAT_KB017-017-15, dort erfasst. (Datum_ISO=1792, Ausschnitt=0.00 0.035 0.52 0.136)
 KB020;001;;Deckblatt;;"Archivzettel Bistumsarchiv Münster: St. Amandus Datteln, Kirchenbuch Nr. 20, Heiraten 1826-1859, datiert 1.6.1984; rechte Seite leer (Ausschnitt=0.00 0.20 1.00 0.50)"
 KB020;002;;Titelblatt;;"Verzeichniß der Aufgebotenen und Getrauten in der Pfarre anfangend vom Jahre 1800 zwanzig sechs und endigend mit dem Jahre 1859; Fußnote: Die bei einer Kirche blos aufgebotenen und anderwärts kopulirten Paare müssen ohne Nummer eingetragen werden; Bleistift II oben rechts; linke Seite leer (Ausschnitt=0.00 0.15 1.00 0.90)"
 KB020;006;7;Jahresabschluss;den ein und dreißigsten December 1800 zwanzig sechs;In fidem scripsit et subscripsit Datteln den ein und dreißigsten December 1800 zwanzig sechs - Hackfurth Pfarrer (Datum_ISO=1826-12-31, Ausschnitt=0.00 0.62 1.00 0.75)
