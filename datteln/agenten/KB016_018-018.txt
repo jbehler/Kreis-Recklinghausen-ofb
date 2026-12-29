@@ -1,0 +1,19 @@
+DAT_KB016-018-01|18||29na|1785-05-29|Joannes Henricus|m|Petri|Lefsen?||Annæ Cath.|Hölten|Joanne Henrico Hölten|Anna Maria Brune id. Lefsen?||Vater_Nachname, Pate2|leg.|0.00 0.015 0.52 0.074
+DAT_KB016-018-02|18||eod.|1785-05-29|Petrus|m|Jois Philippi|Lötter|id. Hülshoff|Mariæ Cath.|Brune id. Göecken?|Petro Lötter|Angela Küsters||Mutter_Nachname|leg.|0.00 0.075 0.52 0.13
+DAT_KB016-018-03|18||1ma Junii|1785-06-01|Anna Maria Elisabeth|w|Joannis Bernardi|Mardman|id. Mözinkhoff?|Annæ Elis.|Ostrüm?|Joanne Henrico Witthöft?|Anna Maria Elis. Serras?||Vater_Ort_Hof, Mutter_Nachname, Pate1, Pate2|leg.|0.00 0.133 0.52 0.23
+DAT_KB016-018-04|18||12ma|1785-06-12|Joannes Wilhelmus Josephus|m|Jodoci Henrici|Stierman||Elis.|Hillbrink|Joanne Wilh. Schlüter|Magdalena Hillbrink|||leg.|0.00 0.232 0.52 0.334
+DAT_KB016-018-05|18||17.|1785-06-17|Franciscus Adolph|m|Gerhardi|Imenkamp||Elis.|Epfer|Frans. Adolph. Herzman|Anna Maria Heilberger|||leg.|0.00 0.335 0.52 0.455
+DAT_KB016-018-06|18||eodem|1785-06-17|Maria Gertrudis Antonette|w||||Annæ Mariæ|Wilke|Maria Gert. Speckbrock id. Wetterkamp|Frans. Witte|||illegitima Militis cæsarei, ut Mater coram Ampl.mo fassa est|0.00 0.457 0.52 0.541
+DAT_KB016-018-07|18||19.|1785-06-19|Stephanus|m|Joannis Henrici|Lammert||Annæ Catharinæ|Hüfers|Stephano Wespelbaum|Anna Marg. Hülsman|||leg.|0.00 0.543 0.52 0.627
+DAT_KB016-018-08|18||29.|1785-06-29|Angela Elizabeth|w|Joannis Theod.|Hetter|id. Lammerkamp|Annæ Mariæ|Driskamp id. Mushof|Gerhardo Kruse|Angela Elis. Keher? id. Driskamp||Pate2|leg.|0.00 0.628 0.52 0.734
+DAT_KB016-018-09|18||2da Julii|1785-07-02|Anna Maria Sybilla Gertrud|w|Joannis Henrici|Halstrick|id. Berger|Cath. Elis.|Schulte Möckinghoven id. Halstrick|Joanne Petro Vöttelbeck?|Anna Maria Melchiors||Pate1|leg.|0.00 0.735 0.52 0.874
+DAT_KB016-018-10|18||12.|1785-07-12|Theodorus Henricus|m|Josephi|Otte||Annæ Mariæ|Elbers|Theodoro Henr. Elbers|Angela Otte|||leg.|0.00 0.876 0.52 0.943
+DAT_KB016-018-11|18||20.|1785-07-20|Johanna Maria Sybilla|w|Henrici|Auverkamp||Annæ Margarethæ|Schotte|Joanne Auverkamp|Mar. Sybilla Heyman|||leg.|0.48 0.017 1.00 0.107
+DAT_KB016-018-12|18||22.|1785-07-22|Anna Maria Gertrud|w|Georgii|Cahlöchter|id. Lindeman|Mariæ|Schepers|Anna Maria Lötte|Bernardo Theodoro Schepers id. Kirchhoff|||leg.|0.48 0.108 1.00 0.202
+DAT_KB016-018-13|18||24.|1785-07-24|Anna Gertrud|w|Wilhelmi|Schüp||Catharinæ Elis.|Köpper|Henrico Köpper|Anna Gertrude Höster?||Pate2|leg.|0.48 0.203 1.00 0.277
+DAT_KB016-018-14|18||3.|1785|Anna Maria Catharina Gertrud|w|Wilhelmi|Böcker||Cath. Elis.|Jochem|Bernd. Henr. Niekauß? id. Klein Honaker|Anna Maria Cath. Jochem id. Balster||Pate1, Bemerkung|leg., Monat nicht ausdrücklich genannt?|0.48 0.28 1.00 0.401
+DAT_KB016-018-15|18||14ta Augusti|1785-08-14|Anna Margareth. Gertrud|w|Joannis|Breyman|id. Winzelman|Annæ Gertrud.|Winzelman|Theodoro Henr. Winzelman|Anna Margareth. Breyman id. Alers|||leg.|0.48 0.402 1.00 0.54
+DAT_KB016-018-16|18||3.|1785|Anna Maria Gertrud|w|Joannis Henrici|Lütke||Gertrud|Levems? id. Lütke|Joanne Henr. Tuscher|Gertrud. Levems?||Mutter_Nachname, Pate2, Bemerkung|leg., Tag nach dem 14. August eingetragen, Monatszuordnung unsicher?|0.48 0.542 1.00 0.631
+DAT_KB016-018-17|18||4ta Septemb.|1785-09-04|Anna Angela|w|Hermanni|Spizerbehn?||Mariæ Sybillæ|Peters|Frans. Theod. Eifert|Anna Angela Klauke||Vater_Nachname|leg.|0.48 0.632 1.00 0.744
+DAT_KB016-018-18|18||eod.|1785-09-04|Anna Maria Cath.|w|Joannis Theod.|Hülsman|in Markfeld|Mariæ Cath.|Lüping|Joan. Theod. Witte|Elis. Lüping id. Wesselbohm|||leg.|0.48 0.745 1.00 0.845
+DAT_KB016-018-19|18||8va|1785-09-08|Anna Catharina Margaretha|w|Joannis Henrici|Bröckel|id. Frenger|Annæ Margareth.|Schlüter|Nicolao Schlüter|Anna Cath. Bröcker id. Frenger|||leg., Randname Bröcker|0.48 0.846 1.00 0.938

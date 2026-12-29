@@ -1,0 +1,18 @@
+DAT_KB016-021-01|21||4.|1786-02-04|Angela Elisabeth|w|Joannis Theod.|Dreishoff||Annæ Angelæ|Berkenkamp|Joe Gerhardo Dreishoff|Elisabeth Berkenkamp id. Berckman|||leg.|0.00 0.015 0.52 0.103
+DAT_KB016-021-02|21||12.|1786-02-12|Maria Catharina|w|Theodori|Nathaus||Mariæ Sybillæ|Witte|Hermanno Nathaus|Maria Cath. Edelbreinck? id. Witte||Pate2|leg.|0.00 0.105 0.52 0.199
+DAT_KB016-021-03|21||13.|1786-02-13|Catharina Elis.|w|Joannis Henr.|Rüping|id. Oser|Annæ Mariæ|Oser|Joanne Henr. Jochem id. Schepersese?|Elis. Otten id. Buthem||Pate1|leg.|0.00 0.20 0.52 0.307
+DAT_KB016-021-04|21||eod.|1786-02-13|Joannes Petrus|m|Georgii|Wenzeler||Annæ Mariæ|Pöpping|Arnoldo Schreiber|Gertrud Honacker id. Küper|||leg., Randname Wenzel|0.00 0.309 0.52 0.388
+DAT_KB016-021-05|21||26.|1786-02-26|Wilhelmina|w|Jois Henr.|Sterneman||Gertrudis|Güzloe?|Wilhelmo Sterneman|Wilhelmina Güzloe?||Mutter_Nachname, Pate2|leg.|0.00 0.389 0.52 0.482
+DAT_KB016-021-06|21||28.|1786-02-28|Theodorus|m|Jois Henr.|Scheirman||Cath.|Winbar?|Theodoro Cornelison|Maria Agnete Crüzie?||Mutter_Nachname, Pate2|leg.|0.00 0.483 0.52 0.554
+DAT_KB016-021-07|21||eodem|1786-02-28|Gerhardus Henricus|m|Joannis Henrici|Wilms||Gertrudis|Hülshof|Gerhardo Hülshof|Anna Cath. Wespelbaum id. Wilms|||leg.|0.00 0.555 0.52 0.651
+DAT_KB016-021-08|21||eod.|1786-02-28|Joannes Henricus|m|Jois Theod.|Heytkamp||Annæ Margarethæ|Sträter|Joe Henr. König|Cath. Elis. Wedelget?||Pate2|leg.|0.00 0.653 0.52 0.756
+DAT_KB016-021-09|21||8va Martii|1786-03-08|Joannes Henricus|m|Jois Theodori|Engelskamp|modo Kiffer|Annæ Mariæ|Winterberg|Joanne Henr. Winterberg|Mar. Cath. Ohm id. Deltman|||leg., Randname Engelskamp, Nachtrag Kiffer|0.00 0.803 0.52 0.945
+DAT_KB016-021-10|21|17|eod.|1786-03-08|Angela Elis.|w|Jois Wilh.|Schröder||Mariæ Cath.|Mering|Joanne Mering|Angela Elis. Vickerhoff? id. Leve||Pate2|leg.|0.48 0.017 1.00 0.076
+DAT_KB016-021-11|21|17|10.|1786-03-10|Anna Christina Elis.|w|Jois Henr.|Hölscher||Annæ Angelæ|Tuscher|Joe Henr. Hölscher|Anna Christina Elis. Schlüter id. Brinckman|||leg.|0.48 0.077 1.00 0.177
+DAT_KB016-021-12|21|17|12.|1786-03-12|Joannes Franciscus Antonius|m|Franc.|Rohe||Angelæ|Spiekerhoff|Antonio Horn|Antonette Lütke|||leg.|0.48 0.179 1.00 0.267
+DAT_KB016-021-13|21|17|eod.|1786-03-12|Anna Angela Gertrud|w|Jois Henrici|Kahleuchter|id. Pöhler|Angelæ|Schnider|Georg. Henr. Simberg|Annæ Gertrud Schnider|||leg.|0.48 0.269 1.00 0.362
+DAT_KB016-021-14|21|17|14.|1786-03-14|Joanna Christina Elis.|w|Jois Petri|Uphoff||Gertrudis|Hoffstede|Joanne Henr. Küper|Joanna Elis. Schmitz id. Horn|||leg.|0.48 0.363 1.00 0.451
+DAT_KB016-021-15|21|17|18.|1786-03-18|Joannes Bernardus|m|Bernardi Henrici|Hofman||Mariæ Cath.|Koch|Joanne Henrico Koch|Anna Maria Elis. Hoffmann|||leg.|0.48 0.453 1.00 0.545
+DAT_KB016-021-16|21|17|20.|1786-03-20|Wilhelmus Joseph Bernard|m|Bernardi|Kämper||Elis.|Jochem|Wilhelmo Rüping|Agnete Bertlich id. Marianhof? in Meckinghoven||Pate2|leg., Schreibkorrekturen Kämper und Jochem|0.48 0.546 1.00 0.653
+DAT_KB016-021-17|21|17|25.|1786-03-25|Anna Maria Elis.|w|Francisci Theod.|Knipping||Annæ Elis.|Kefsen?|Arnoldo Schreiber|Anna Maria Kefsen?||Mutter_Nachname, Pate2|leg.|0.48 0.689 1.00 0.782
+DAT_KB016-021-18|21|17|30.|1786-03-30|Anna Maria|w|Jois Theod.|Winterberg||Annæ Margarethæ|Does|Joe Bernd. Winterberg|Anna Maria Crerhag id. Wehlman|||leg.|0.48 0.784 1.00 0.888

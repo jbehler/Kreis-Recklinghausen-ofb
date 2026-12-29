@@ -1,0 +1,18 @@
+DAT_KB016-017-01|17||13.|1785-04-13|Henricus Wilhelmus|m|Joannis Henrici|Suntrop|id. Theel|Annæ Margareth.|Rips?|Wilh. Lackhaus? id. Öman?|Anna Elis. Meyers id. Stierman||Mutter_Nachname, Pate1|leg.|0.00 0.018 0.52 0.113
+DAT_KB016-017-02|17||24.|1785-04-24|Hermannus|m|Joannis Theodori|Bürgers||Annæ Mariæ Elis.|Heitkamp|Hermanno Heitkamp|Gertrude Koch|||leg., Meyers vor Bürgers gestrichen|0.00 0.115 0.52 0.204
+DAT_KB016-017-03|17||eod.|1785-04-24|Franciscus Wilhelmus Josephus|m|Francisci|Schröterhoff||Elisabeth|Spithoff|Wilhel. Michels|Maria Cath. Melchiors id. Leck?||Pate2|leg.|0.00 0.205 0.52 0.30
+DAT_KB016-017-04|17||2da Maji|1785-05-02|Anna Maria Christina|w|Joannis Wilh.|Koch||Mariæ Sybillæ|Remmelman|Christina Dugloe?|Joan. Henr. Schragen||Pate1|leg.|0.00 0.304 0.52 0.399
+DAT_KB016-017-05|17||eod.|1785-05-02|Anna Maria Antonette|w|Joan. Henr.|Reher||Annæ Cath.|Bilcke?|Maria Cath. Scheman|Gerhardo Scheman||Mutter_Nachname|leg.|0.00 0.401 0.52 0.508
+DAT_KB016-017-06|17||eod.|1785-05-02|Angela Margaretha|w|Georgii|Leineweber|id. Honerman|Annæ Mariæ|Retthövel|Joanna Angela Sontag id. Böhmer|Joanne Henr. Mering|||leg.|0.00 0.51 0.52 0.602
+DAT_KB016-017-07|17||3.|1785-05-03|Anna Maria Gertrud|w|Hermanni|Löckum?||Annæ Mariæ|Philips id. Schlüters|Hermanno Mus|Anna Gertrud Thel id. Philips||Vater_Nachname|leg.|0.00 0.604 0.52 0.702
+DAT_KB016-017-08|17||4.|1785-05-04|Anna Maria Sybilla|w|Joannis Wilh.|Stromberg||Annæ Mariæ|Witte|Maria Sybilla Witte id. Nathauß|Joan. Wilh. Witte|||leg.|0.00 0.704 0.52 0.802
+DAT_KB016-017-09|17||6.|1785-05-06|Anna Maria Catharina|w|Joannis Theodori|Wildauer||Mariæ Catharinæ|Grothus|Joanne Henrico Wildauer|Mar. Cath. Voth id. Calshauß|||leg.|0.00 0.804 0.52 0.922
+DAT_KB016-017-10|17|13|12.|1785-05-12|Joannes Theodorus|m|Wilhelmi|Brinckman?|id. Honaker|Elizabeth|Honaker|Joanne Theod. Mushoff|Anna Maria Brinckman?||Vater_Nachname, Pate2|leg.|0.48 0.016 1.00 0.102
+DAT_KB016-017-11|17|13|eod.|1785-05-12|Anna Maria Bernardina|w|Hermanni|Simon|id. Leasman?|Catharina|Schulte Selcum?|Henrico Schepman|Maria Cath. Hottenkamp id. Simons||Vater_Ort_Hof, Mutter_Nachname|leg.|0.48 0.105 1.00 0.199
+DAT_KB016-017-12|17|13|16.|1785-05-16|Theodorus Wilhelmus|m|Joannis Wilhelmi|Abankarth|id. Höver|Annæ Catharinæ|Pehlem?|Joan. Theod. Speckbrock|Anna Cath. Abankarth||Mutter_Nachname|leg.|0.48 0.201 1.00 0.299
+DAT_KB016-017-13|17|13|17.|1785-05-17|Maria Francisca Elisabeth|w|Henrici|Prein||Annæ Mariæ|Lechtenberg|Maria Franc. Iselstein id. Bergerhoff|Franc. Jos. Lechtenberg|||leg.|0.48 0.30 1.00 0.402
+DAT_KB016-017-14|17|13|19na|1785-05-19|Joannes Philippus|m|Joannis Theodori|Brinckman?||Mariæ Catharinæ|Wespelbaum|Joanne Philippo Wespelbaum|Maria Cath. Borgman id. Brinckman?||Vater_Nachname, Pate2|leg.|0.48 0.404 1.00 0.512
+DAT_KB016-017-15|17|13|eod.|1785-05-19|Anna Elisabeth|w|Everhardi|Neuhaus||Mariæ Margarethæ|Timmers|Joanne Henrico Neuhaus|Anna Elis. Brinckman? id. Timmers||Pate2|leg.|0.48 0.513 1.00 0.624
+DAT_KB016-017-16|17|13|21.|1785-05-21|Joannes Henricus Wilhelmus|m|Joannis Henrici|Scheirman|id. Leging|Annæ Angelæ|Wehlman|Hermanno Wehlman|Elis. Scheirman id. Breuckers?||Pate2|leg.|0.48 0.626 1.00 0.724
+DAT_KB016-017-17|17|13|24.|1785-05-24|Anna Maria Elis.|w|Gerhardi|Mellman||Catharinæ Elis.|Brösterhuß|Jodoco Henr. Brösterhof|Elis. Schäffers|||leg.|0.48 0.726 1.00 0.832
+DAT_KB016-017-18|17|13|25.|1785-05-25|Maria Sybilla|w|Joannis Henrici|Nathus||Annæ Margareth.|Zitter|Melchiore Lutke|Maria Sybilla Witte id. Nathus|||leg.|0.48 0.834 1.00 0.931
