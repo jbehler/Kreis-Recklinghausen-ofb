@@ -1,0 +1,39 @@
+DAT_KB016-088-01|88||2 Aug|1802-08-02|An. Mar. Gert.|w|Theod.|Gützloe||An. Marg.|Stemmer|Joe Henr. Brinkhoff|An. Mar. Gert. Spikerbaum dta Gützloe|||Leg.|0.00 0.026 0.49 0.075
+DAT_KB016-088-02|88||8 Aug|1802-08-08|Henr. Wilh.|m|Jois Henr.|Geisman dti Wilms||Angla|Herms|Henr. Wilh. Hubbert dto Nierhoven|An. Elsb. Herms|||Leg.|0.00 0.076 0.49 0.119
+DAT_KB016-088-03|88||17 Aug|1802-08-17|Joes Henr.|m|Adolph|Kampalz||Els.|Brinkman dta Cedekamper?|Joes Jos. Schlanker?|An. Mar. Cedekamper?||Mutter_Nachname, Pate1, Pate2|Leg.|0.00 0.12 0.49 0.169
+DAT_KB016-088-04|88||21 Aug|1802-08-21|An. Mar. Gert. Wilh.|w|Gerd|Schoman||Mar. Sibill.|Schröder|Wilh. Möller|Gert. Schröder dta Kebrüzki?||Pate2|Leg.|0.00 0.17 0.49 0.212
+DAT_KB016-088-05|88||22 Aug|1802-08-22|An. Mar. Els. Henr.|w|Theod. Henr.|Beckman||Mar. Soph.|Cleggener dta Joos in Böken|Gerd Henr. Pinkhoff|An. Mar. Köbbe dta Beckman|||Leg.|0.00 0.213 0.49 0.274
+DAT_KB016-088-06|88||23 Aug|1802-08-23|An. Mar. Cath.|w|Jois Bernd|Benterbusch||Clara|Stuick|Joe Henr. Möller|Mar. Cath. Honacker dta Mushof|||Leg.|0.00 0.275 0.49 0.319
+DAT_KB016-088-07|88||25 Aug|1802-08-25|Mar. Franc Clementna|w|Melch.|Averkamp||Sibilla|Rehr|Clemente Dickhöver dto Siman|Mar. Cath. Buschman dta Kampman|||Leg.|0.00 0.32 0.49 0.365
+DAT_KB016-088-08|88||31 Aug|1802-08-31|Mar. Els. Regna Wilhna|w|Henr.|Schrage||Angla|Uphof|Wilh. Cohlman dto Dorfschult|Els. Schrage|||Leg.|0.00 0.366 0.49 0.404
+DAT_KB016-088-09|88||6. 7br|1802-09-06|Joes Casp.|m|Jois Casp.|Grundman||An. Mar.|Kölker|Joe Caspar. Grundman|Mar. Sibill. Goos dta Kölker|||Leg.|0.00 0.405 0.49 0.445
+DAT_KB016-088-10|88||7. 7br|1802-09-07|Joes Henr.|m|Jois Henr.|Jöman dti Berkenkamp||An. Mar.|Otten|Joe Henr. Jöman dto Berkenkamp|Angla Otten dta Lizer?||Pate2|Leg.|0.00 0.446 0.49 0.486
+DAT_KB016-088-11|88||9. 7br|1802-09-09|Joes Wilh.|m|Henr.|Winkelman||Els.|Gützloe|Joe Wilh. Nethövel|Gert. Westhoff|||Leg.|0.00 0.487 0.49 0.528
+DAT_KB016-088-12|88||12. 7br|1802-09-12|Mar. Eva|w|Adolphi|Stahlschmid||Agnetis|Pöppeler|Jodoco Heingarten|Mar. Eve Pöppeler|||Leg., Vater Militis Bonn.|0.00 0.529 0.49 0.574
+DAT_KB016-088-13|88||17. 7br|1802-09-17|An. Mar. Gert. Jos.|w|Franc Jos.|Witte||Elsb.|Uphof|Jos. Witte|Gert. Uphof dta Dorfschult|||Leg.|0.00 0.575 0.49 0.623
+DAT_KB016-088-14|88||22. 7br|1802-09-22|Mar. Cath.|w|Engelb.|Heidfeld dti Klembt||An. Mar.|Kalffhaus|Joe Henr. Heidfeld|Mar. Cath. Burichter dta Kalffhaus|||Leg.|0.00 0.624 0.49 0.663
+DAT_KB016-088-15|88||6. 8br|1802-10-06|Joes Bernd|m|Gerd|Kostie||An. Mar.|Ensberg|C. R. P. Joe Bernd Goß de Raesfeld, vic. in Mallenburg?|An. Cath. Thier||Pate1|Leg.|0.00 0.664 0.49 0.703
+DAT_KB016-088-16|88||7. 8br|1802-10-07|Joes Herm. Angelus|m|Jois|Nethövel||Angla|Hünewinkel|Joe Herm. Nethövel|An. Angla Schult Bokum dta Hünewinkel|||Leg.|0.00 0.704 0.49 0.747
+DAT_KB016-088-17|88||13. 8br|1802-10-13|An. Mar. Elsb. Theod.|w||||Mar. Sibill.|Fischer|Joe Theod. Averkamp|Mar. Els. Crein dta Fischer|||illeg.|0.00 0.748 0.49 0.785
+DAT_KB016-088-18|88||ead 13. 8br|1802-10-13|An. Mar. Cath.|w|Henr.|Brune dti Jöken||Gert.|Hasenkamp|Bernd Hasenkamp|An. Mar. Cath. Brune dta Hülshof|||Leg.|0.00 0.786 0.49 0.827
+DAT_KB016-088-19|88||20. 8br|1802-10-20|An. Mar. Cath.|w|Wilh.|Nethövel||An. Cath.|Wenzel|Vinc. Wenzel|An. Cath. Nethövel dta Möller|||Leg.|0.00 0.828 0.49 0.867
+DAT_KB016-088-20|88||22. 8br|1802-10-22|Joes Nicol.|m|Henr.|Engelskamp||Elsb.|Heinckhold|Nicol. Heinckhold|Angla Engelskamp|||Leg.|0.00 0.868 0.49 0.907
+DAT_KB016-088-21|88||24. 8br|1802-10-24|Melch.|m|Gerd|Bleckman||Mar. Cath.|Crein|Melch. Bleckman|An. Els. Brostrop dta Crein|||Leg.|0.00 0.908 0.49 0.955
+DAT_KB016-088-22|88|84|26. 8br|1802-10-26|Joes Wilh.|m|Jois Henr.|Schoper||Elsb.|Kersen|Joe Wilh. Kersen|An. Mar. Liethman|||Leg.|0.49 0.031 1.00 0.08
+DAT_KB016-088-23|88|84|28. 8br|1802-10-28|Joes Simon|m||||An. Mar.|Beckman|Joe Henr. Heimgarten|Margrtna Spikerbaum dta Gützloe|||illeg.|0.49 0.081 1.00 0.135
+DAT_KB016-088-24|88|84|21. 9br|1802-11-21|Joes Wilh.|m|Herm.|Dickhöver||Angela|Klaake|Joe Wilh. Klaake|An. Cath. Siman dta Dickhöver|||Leg., am Rand Dickhöver dictus Klaake|0.49 0.136 1.00 0.182
+DAT_KB016-088-25|88|84|ead 21. 9br?|1802-11-21|Mar. Elsb.|w|Herm.|Hockenbrink||An. Mar.|Stoltenbur|Bernd Theod. Engelskamp dto Lüken|Angla Hockenbrink||Datum_Quelle|Leg., Monatsziffer überschrieben, Datum nach Folge|0.49 0.183 1.00 0.221
+DAT_KB016-088-26|88|84|29. 9br|1802-11-29|Mar. Els. Adolphna|w|Herm.|Sindern||Els.|Auxel|Adolpho Auxel|Els. Schulte dta Schlüter|||Leg.|0.49 0.222 1.00 0.26
+DAT_KB016-088-27|88|84|5. Xbr|1802-12-05|An. Mar. Gert. Henr.|w|Steph.|Witte||An. Els.|Averkamp|Herm. Keller|Mar. Gert. Witte dta Geisman|||Leg.|0.49 0.261 1.00 0.301
+DAT_KB016-088-28|88|84|10. Xbr|1802-12-10|An. Mar.|w|Henr.|Koch||An. Mar.|Speickbrock|Theod. Nathaus|An. Mar. Fischer dta Hölscher|||Leg.|0.49 0.302 1.00 0.345
+DAT_KB016-088-29|88|84|16. Xbr|1802-12-16|An. Mar. Angl. Els. Henr.|w|Gerd|Grothausman||An. Cath.|Chlistscherm?|Joe Henr. Drüing|Angla Grothausman||Mutter_Nachname|Leg.|0.49 0.346 1.00 0.39
+DAT_KB016-088-30|88|84|19. Xbr|1802-12-19|Joes Henr.|m|Franc Theod.|Witte||Wilhelna|Frönd|Joe Henr. Witte|An. Mar. Frönd dta Dickhöver|||Leg.|0.49 0.391 1.00 0.43
+DAT_KB016-088-31|88|84|22. Xbr|1802-12-22|Theod. Wilh.|m|Jois Henr.|Niehaus dti Kariich||Gert.|Auxel|Theod. Wilh. Kötter|Mar. Cath. Auxel|||Leg.|0.49 0.431 1.00 0.471
+DAT_KB016-088-32|88|84|23. Xbr|1802-12-23|Angl. Berndna|w|Jois Henr.|Clips||Angla|Wilms|Everard Grothöller dto Winkelman|An. Xtna Sontag dta Melchers|||Leg., Jochem gestrichen und Clips darübergesetzt, Randname ebenfalls geändert|0.49 0.472 1.00 0.511
+DAT_KB016-088-33|88|84|27. Xbr|1802-12-27|Mar. Sibilla|w|Theod. Wilh.|Stembrock||Gert.|Averkamp|Joe Henr. Geisman|An. Elsb. Brinckman|||Leg.|0.49 0.512 1.00 0.55
+DAT_KB016-088-34|88|84|30. Xbr|1802-12-30|Joa Wilhna Petronel.|w|Jois Henr.|Hünewinkel||Mar. Cath.|Brune|Joe Pet. Reinhard|Joa Wilhna Brune|||Leg.|0.49 0.551 1.00 0.601
+DAT_KB016-088-35|88|84|1ma Jary|1803-01-01|An. Mar. Gert.|w|Anton.|Ringer||Elsb.|Dalhaus|Everh. Grothöller dto Winkelman|Gert. Hülshoff dta Wilms|||Leg.|0.49 0.69 1.00 0.754
+DAT_KB016-088-36|88|84|2 Jary|1803-01-02|Mar. Franc Berndna|w|Jois Theod.|Köster||An. Mar.|Ohm|Herm. Bisplinghof dto Schlüter|Mar. Franc Storck dta Burman|||Leg.|0.49 0.755 1.00 0.803
+DAT_KB016-088-37|88|84|eod 2 Jary|1803-01-02|An. Mar. Angla Berndna|w|Georg. Wilh.|Hauve||Els.|Kords|Theod. Hauve dto Liethman|An. Els. Kords dta Kersen|||Leg.|0.49 0.804 1.00 0.853
+DAT_KB016-088-38|88|84|4 Jary|1803-01-04|An. Mar. Gert. Henr.|w|Jois Theod.|Schoman dti Feuweyer||An. Gert.|Hofman|Joe Henr. Schoman dto Feuweyer|Mar. Cath. Kolk dta Hofman|||Leg.|0.49 0.854 1.00 0.901
+DAT_KB016-088-39|88|84|5 Jary|1803-01-05|Joes Franc Bernd Clemens|m|Herm.|Schulte Strathaus dti Berger||An. Els.|Schulte Berger|Joe Henr. Hilbring|An. Mar. Berndna Leppelman dta Bramseel|||Leg.|0.49 0.902 1.00 0.958

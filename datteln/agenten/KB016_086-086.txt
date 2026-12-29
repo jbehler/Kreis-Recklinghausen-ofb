@@ -1,0 +1,29 @@
+DAT_KB016-086-01|86||16 9br|1801-11-16|Cath. Elsb.|w|Jois Pet.|Guinkenstein||An. Cath.|Kruse|Theod. Wilh. Guinkenstein|Cath. Elsb. Kötters|||Leg.|0.00 0.028 0.49 0.094
+DAT_KB016-086-02|86||19. 9br|1801-11-19|Angla Elsb.|w|Jois Wilh.|Schneider||An. Gert.|Spikerbaum|Theod. Lichtenfeld|Elsb. Jochem dta Kalffhaus|||Leg.|0.00 0.095 0.49 0.168
+DAT_KB016-086-03|86||23. 9br|1801-11-23|An. Mar. Elsb.|w|Jois Theod.|Hauve||Gert.|Kamp dta Liethman|Joe Wilh. Hauve|An. Gert. Speickbrock dta Liethman|||Leg.|0.00 0.169 0.49 0.24
+DAT_KB016-086-04|86||24. 9br|1801-11-24|Franc Vinc.|m|Franc|Schlüter||Mar. Cath.|Bordeman|Vinc. Schlüter|Marg. Lenzler dta Bleckman|||Leg.|0.00 0.241 0.49 0.306
+DAT_KB016-086-05|86||28. 9br|1801-11-28|An. Mar. Elsb.|w|Wilh.|Cohlman dti Dorfschult||An. Gert.|Uphof|Henr. Schrage|An. Mar. Elsb. Cohlman dta Wilking|||Leg.|0.00 0.307 0.49 0.373
+DAT_KB016-086-06|86||eod 28. 9br|1801-11-28|Joes Wilh.|m|Theod. Wilh.|Mengelkamp||Elsb.|Bröker|Joe Henr. Bröker|Mar. Agnete Mengelkamp dta Beckman|||Leg.|0.00 0.374 0.49 0.45
+DAT_KB016-086-07|86||29. 9br|1801-11-29|Joseph Wilh.|m|Jois Henr.|Gros Honacker||An. Cath.|Geisman|Wilh. Gros Honacker|An. Mar. Cath. Siman dta Geisman|||illeg., Vater juxta propriam Confessionem|0.00 0.451 0.49 0.531
+DAT_KB016-086-08|86||2. Xbr|1801-12-02|Franc Adolp.|m|Jois Casp.|Schoman dti Martman||An. Elsb.|Kikebusch|Franc Adolph Kikebusch|An. Mar. Schoman|||Leg.|0.00 0.532 0.49 0.59
+DAT_KB016-086-09|86||4. Xbr|1801-12-04|An. Mar. Angla|w|Gerd|Ceveling||Franc|Wiesman|Wilh. Möller|Angla Hünewinkel dta Nethövel|||Leg.|0.00 0.591 0.49 0.658
+DAT_KB016-086-10|86||8. Xbr|1801-12-08|Franc Theod.|m|Franc|Crein||An. Gert.|Strung|Joe Theod. Fischer|Cath. Grosfeldman dta Hofstede|||Leg.|0.00 0.659 0.49 0.71
+DAT_KB016-086-11|86||13. Xbr|1801-12-13|An. Mar. Gert.|w|Theod. Wilh.|Schumacher||Gert.|Knapp|Henr. Döddelbeck?|An. Marg. König dta Seer||Pate1|Leg.|0.00 0.711 0.49 0.768
+DAT_KB016-086-12|86||15. Xbr|1801-12-15|Ang. Mar. Antonet.|w|Christoph.|Heidman||Mar. Sibilla|Specht|Franc Anton Specht|An. Mar. Ohm dta Köster|||Leg.|0.00 0.769 0.49 0.825
+DAT_KB016-086-13|86||16. Xbr|1801-12-16|Gertrud|w|Georg. Wilh.|Schofer||Angla|Köster|Melch. Schreiber|Gert. Honacker dta Köper|||Leg.|0.00 0.826 0.49 0.878
+DAT_KB016-086-14|86||22. Xbr|1801-12-22|An. Mar. Gert.|w|Jois Theod.|Löhr||Clara|Hünewinkel|Joe Henr. Hünewinkel|Gert. Löhr|||Leg.|0.00 0.879 0.49 0.922
+DAT_KB016-086-15|86||eod 22. Xbr|1801-12-22|Joes Wilh. Jos.|m|Wilh.|Schmülling||An. Mar.|Beckman|Wilh. Schmülling|Gert. Beckman|||Leg.|0.00 0.923 0.49 0.968
+DAT_KB016-086-16|86|82|27. Xbr|1801-12-27|Joes|m|Jois Theod.|Lichtenfeld||Mar. Cath.|Speickbrock|Joe Henr. Dickerhoff|Elsb. Lichtenfeld dta Goos|||illeg., Vater juxta propriam Confessionem ad Protocolum Sinodale|0.49 0.03 1.00 0.14
+DAT_KB016-086-17|86|82|29 Xbr|1801-12-29|An. Gert.|w|Theod. Henr.|Heidkamp||Christ.|Dircks|Henr. Dircks|An. Gert. Heidkamp|||Leg.|0.49 0.141 1.00 0.187
+DAT_KB016-086-18|86|82|1ma Jary|1802-01-01|Amandus Wilh.|m|Herm.|Fenneman dti Lenzler||Angla|Pimpler|Wilh. Pimpler dto Lenzler|Elsb. Löbeck dta Fenneman|||Leg.|0.49 0.269 1.00 0.351
+DAT_KB016-086-19|86|82|3 Jary|1802-01-03|An. Mar. Franc. Jos.|w|Jois Henr.|Kramer||Berndna|Schmid|Josepho Schulte Eversum|Mar. Francisca Schmid|||Leg.|0.49 0.352 1.00 0.41
+DAT_KB016-086-20|86|82|eod 3 Jary|1802-01-03|Joes Theod.|m|Adolph Henr.|Breiman||Gertrudis|Figges|Joe Theod. Burstede|An. Cath. Kalffhaus dta Figges|||Leg.|0.49 0.411 1.00 0.47
+DAT_KB016-086-21|86|82|6 Jary|1802-01-06|Angela Elsb.|w|Josephi|Weber||Els.|Rüping dta Offer|Nicolao Wever dto Heinckhold|Angla Els. Rüping|||Leg.|0.49 0.471 1.00 0.535
+DAT_KB016-086-22|86|82|8 Jary|1802-01-08|Mar. Cath.|w|Jois|Becks dti Honerman||Christna|Wesfeld|Herm. Wesel|An. Cath. Bilk dta Mehring|||Leg.|0.49 0.536 1.00 0.587
+DAT_KB016-086-23|86|82|eod 8 Jary|1802-01-08|Franc Adolph|m|Herm.|Lökem||An. Mar.|Clips|Adolph. Clips|Gert. Lünkelman|||Leg.|0.49 0.588 1.00 0.638
+DAT_KB016-086-24|86|82|10 Jary|1802-01-10|Margrtna Els. Mechtild|w|Jois Theod.|Bilke||Xtna|Hölter|Herm. Hubbert|Mechtilde Bilke|||Leg.|0.49 0.639 1.00 0.686
+DAT_KB016-086-25|86|82|12 Jary|1802-01-12|An. Mar. Gert.|w|Jois Wilh.|Großhonacker||Mar. Agnete|Kruse|Joe Wilh. Geisman|An. Mar. Gert. Kruse dta Heinckhold|||Leg.|0.49 0.687 1.00 0.741
+DAT_KB016-086-26|86|82|14 Jary|1802-01-14|Joes Wilh. Adolph.|m|Theod. Wilh.|Stembrock||Cath.|Hauve|Adolph Henr. Wiesman|Elsb. Kords dta Hauve|||Leg.|0.49 0.742 1.00 0.796
+DAT_KB016-086-27|86|82|19 Jary|1802-01-19|Bernd Wilh.|m|Petri|Reinhard||Mar. Xtna|Efert|Bernd Wilh. Efelt|An. Mar. Hünewinkel|||Leg.|0.49 0.797 1.00 0.842
+DAT_KB016-086-28|86|82|26 Jary|1802-01-26|An. Mar. Cath.|w|Lucio|Frerich||An. Cath.|Ostrop|Joe Ludovico Ostrop|An. Mar. Frerich|||Leg.|0.49 0.843 1.00 0.886
+DAT_KB016-086-29|86|82|27 Jary|1802-01-27|Joes Henr. Theod.|m|Theod.|Rehr dti Wigenester||Elsb.|Schürman|Joe Henr. Wenber|An. Mar. Rehr|||Leg.|0.49 0.887 1.00 0.943

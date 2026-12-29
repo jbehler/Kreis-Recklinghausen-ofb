@@ -1,0 +1,24 @@
+DAT_KB016-080-01|80||6ti Jary|1800-01-06|Margrtna Wilhna Sibill.|w|Jois Wilh.|Stembrock||Mar. Cath.|Hove|Wilh. Hove|Mar. Sibilla Stembrock|||Leg.|0.00 0.025 0.49 0.109
+DAT_KB016-080-02|80||9 Jary|1800-01-09|An. Mar. Gert.|w|Theod.|Pelgen||Gertrudis|Kleinheidfeld|Engelberto Berkenhöver|An. Mar. Bökers dta Heidfeld|||Leg.|0.00 0.11 0.49 0.182
+DAT_KB016-080-03|80||18 Jary|1800-01-18|An. Mar. Angla Elsb.|w|Jois Wilh.|Seer||Marg.|König|Henr. König dto Wenner|Angla Bözemans dta Lathe|||Leg.|0.00 0.183 0.49 0.258
+DAT_KB016-080-04|80||23 Jary|1800-01-23|Joes Henr. Bernd|m|Henr.|Winterberg dti Lathe||An. Mar.|Fischer|Joe Bernd. Winterberg|Elisb. Fischer|||Leg.|0.00 0.259 0.49 0.337
+DAT_KB016-080-05|80||29 Jary|1800-01-29|Theod. Wilh.|m|Jois Herm.|Lettman||An. Mar.|Hölscher|Wilh. Borck|Elisb. Schoper dta Lettman|||Leg.|0.00 0.338 0.49 0.407
+DAT_KB016-080-06|80||2 Feb|1800-02-02|An. Mar. Elsb.|w|Jodoci Wilh.|Breuckman dti Honacker||Mar. Agnetis|Niehaus|Henr. Niehaus dto Krause|Elsb. Honacker dta Breuckman|||Leg.|0.00 0.408 0.49 0.49
+DAT_KB016-080-07|80||5 Feb|1800-02-05|Mar. Cath.|w|Gerardi|Bleckman||Mar. Cath.|Crein|Henr. Crein|An. Marg. Lenzler dta Bleckman|||Leg.|0.00 0.491 0.49 0.555
+DAT_KB016-080-08|80||8 Feb|1800-02-08|Georg. Wilh.|m|Jois Henr.|Leve||Elsb.|Pillman|Georg. Wilh. Hove|An. Cath. Pillman dta Schmidt|||Leg.|0.00 0.556 0.49 0.62
+DAT_KB016-080-09|80||11 Feb|1800-02-11|Joes Bernd. Wilh.|m|Wilh.|Rüping dti Möller||Mar. Marg.|Hamphof|Wilh. Michels|Angla Elsb. Hamphof dta Dieter|||Leg.|0.00 0.621 0.49 0.692
+DAT_KB016-080-10|80||ead 11 Feb|1800-02-11|Joes Joseph|m|Jois Henr.|Schoper||Elis.|Kersen|Pet. Kersen|Gert. Winkelman dta Breiman|||Leg.|0.00 0.693 0.49 0.752
+DAT_KB016-080-11|80||16 Feb|1800-02-16|Joes Henr.|m|Danielis|Schmitz||An. Mar.|Schladhölter|Joe Henr. Schladhölter|Elsb. Mölken dta Hölken|||illegit., Patris juxta propriam Confessionem, Vater Militis Bonnensis|0.00 0.753 0.49 0.852
+DAT_KB016-080-12|80||17 Feb|1800-02-17|Henr. Wilh.|m|Jois Henr.|Schoman dti Feuweyer||An. Mar.|Pillman|Wilh. Pillman dto Möller|An. Gert. Ensberg dta Schoman|||Leg., vor Wilh. beim Paten gestrichenes Wort|0.00 0.853 0.49 0.939
+DAT_KB016-080-13|80|76|ead 17 Feb|1800-02-17|Henr. Georg. Arnold|m|Lamberti|Vieth||Cath.|Absming?|Jodoco Henr. Wagener Milite Bonnensi|Cath. Molin dta Deimel||Mutter_Nachname|Leg., Vater Militis Bonnensis|0.49 0.03 1.00 0.112
+DAT_KB016-080-14|80|76|18 Feb|1800-02-18|An. Mar. Cath. Gert.|w|Vinc.|Döddelman||Mar. Sibil.|Lathe|Joe Henr. Hensman dto Schulte Pelkum|Gert. Clampe|||Leg.|0.49 0.113 1.00 0.194
+DAT_KB016-080-15|80|76|ead 18 Feb|1800-02-18|Joes Herm. Adolph.|m|Herm.|Hockenbrink||An. Mar.|Stoltenbur|Adolpho Hockenbrink|Cath. Lüke dta Stoltenbur|||Leg.|0.49 0.195 1.00 0.274
+DAT_KB016-080-16|80|76|23 Feb|1800-02-23|An. Mar. Cath. Gert.|w|Jois Henr.|Schürman||Elsb.|Berkenkamp|Joe Henr. Berkenkamp|Gert. Lohaus dta Breijhof|||Leg.|0.49 0.275 1.00 0.35
+DAT_KB016-080-17|80|76|27 Feb|1800-02-27|Henr. Wilh.|m|Wilh.|Rehr dti Lahrkamper||Mar. Cath.|Schlüter|Henr. Winterberg|Elsb. Hetter dta Loëick?||Pate2|Leg.|0.49 0.351 1.00 0.436
+DAT_KB016-080-18|80|76|28 Feb|1800-02-28|Mar. Cath.|w|Jois Theod.|Gützloe||Marg.|Peters|Lucia Brerich|Mar. Cath. Gützloe|||Leg.|0.49 0.437 1.00 0.49
+DAT_KB016-080-19|80|76|1ma Mars|1800-03-01|An. Mar. Cath.|w|Theod. Henr.|Buck||Angla Elsb.|Sandhoven|Joe Henr. König|Mar. Cath. Hötting dta Ceveling|||Leg., am Rand Buck dta Sandhove|0.49 0.491 1.00 0.578
+DAT_KB016-080-20|80|76|2 Mars|1800-03-02|Joes Henr.|m|Jois Henr.|Jöman dti Berkenkamp||An. Mar.|Otte|Joe Scheper|Elsb. Otte|||Leg., gestrichener Zusatz zur Patin|0.49 0.579 1.00 0.634
+DAT_KB016-080-21|80|76|9 Mars|1800-03-09|Theod. Wilh.|m|Franc. Theod.|Witte||Wilhelna|Frönd|Joe Wilh. Frönd|An. Marg. Geldman dta Witte|||Leg.|0.49 0.635 1.00 0.715
+DAT_KB016-080-22|80|76|15 Mars|1800-03-15|Mar. Christ. Els.|w|Jois Henr.|Hünewinkel||Mar. Cath.|Brune|Christoph. Anton. Beckman|Christina Brune dta Schlüter|||Leg.|0.49 0.716 1.00 0.801
+DAT_KB016-080-23|80|76|16 Mars|1800-03-16|Joes Henr.|m|Jois Theod.|Rehr||An. Cath.|Becke|Joe Henr. Reher|An. Mar. Becken dta Schafman|||Leg., Randname Reher|0.49 0.802 1.00 0.854
+DAT_KB016-080-24|80|76|19 Mars|1800-03-19|Mar. Angla Joseph.|w|Friderici|Cohlschröder||An. Mar.|Steinhoff|Jacobo Witte|Mar. Angela Hünewinkel|||Leg.|0.49 0.855 1.00 0.937
