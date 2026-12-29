@@ -1,0 +1,31 @@
+DAT_KB016-095-01|95||18va Mart|1805-03-18|An. Mar. Wilhna|w||||An. Mar.|Böse|Henr. Wilh. Wehlman|An. Mar. Overhach dta Wehlman|||illeg., ohne Randnamen, „Böcker“ über Böse|0.00 0.03 0.51 0.106
+DAT_KB016-095-02|95||19 Mart|1805-03-19|Mar. Xtna|w|Herm.|Merman||Joa Cath.|Heidfeld|Herm. Siman|Mar. Xtna Halstrück dta Rensman|||Leg.|0.00 0.099 0.51 0.174
+DAT_KB016-095-03|95||26 Mart|1805-03-26|An. Mar. Franc Els.|w|Jois Henr.|Rensman dti Schulte Belkem||An. Mar.|Brinckman|Maurit Rensman|Mar. Franc Brinckman dta Küper|||Leg.|0.00 0.166 0.51 0.241
+DAT_KB016-095-04|95||28 Mart|1805-03-28|Joes Theod.|m|Jois Henr.|Weselbaum||Joa Elsb.|Böker|Joe Theod. Weselbaum|Joa Elsb. Quinkenstein dta Hageneuer|||Leg.|0.00 0.231 0.51 0.303
+DAT_KB016-095-05|95||30 Mart|1805-03-30|Christina Elsb.|w|Henr.|Engelskamp||Elsb.|Möller dta Heinhölt|Joe Henr. Sonntag|Xtna Engelskamp|||Leg.|0.00 0.294 0.51 0.37
+DAT_KB016-095-06|95||8. Apl|1805-04-08|Joes Wilh.|m|Bernd Wilh.|Kords dti Michels||An. Elsb.|Scheper|Joe Wilh. Kords dto Michels|Clara Elsb. Scheper dta Lettman|||Leg.|0.00 0.361 0.51 0.447
+DAT_KB016-095-07|95||14 Apl|1805-04-14|Mar. Clara|w|Melch.|Rensman dti Jöman||An. Mar.|Mönner?|Henr. Bersworder? dto Nethövel|Mar. Clara Honacker dta Breuckman||Mutter_NN, Pate1|Leg.|0.00 0.439 0.51 0.518
+DAT_KB016-095-08|95||13 Apl|1805-04-13|Joes Herm.|m|Theod. Wilh.|Stenbrock||An. Gert.|Auverkamp|Herm. Engelskamp dto Küper|An. Mar. Schütteidrey? dta Wember||Pate2|Leg., Klammer beim Eintrag und beim Eintrag vom 12. April|0.00 0.515 0.51 0.591
+DAT_KB016-095-09|95||12 Apl|1805-04-12|Joa Mar. Agnes|w|Herm.|Schulte Meckinghoven||Agn.|Bertling|Herm. Bertling dto Spikerman|Angela Berndna Berger dta Bramsel|||Leg., Klammer beim Eintrag und beim Eintrag vom 13. April|0.00 0.587 0.51 0.66
+DAT_KB016-095-10|95||5ta Maji|1805-05-05|Xtna Elsb.|w|Henr.|Schrage||Angla|Lyshof?|Franc Witte|Xtna Schrage||Mutter_NN|Leg.|0.00 0.65 0.51 0.705
+DAT_KB016-095-11|95||eod. 5 Maj|1805-05-05|Joes Herm.|m||||Angla Elsb.|Kivitt|Herm. Brücher?|Sibilla Kivitt||Pate1|illeg., ohne Randnamen|0.00 0.703 0.51 0.766
+DAT_KB016-095-12|95||8 Maj|1805-05-08|Joes Henr.|m|Theod. Henr.|Beckman||Mar. Sophi|Blegger|Joe Henr. Backman|Elsb. Blegger dta Schütteldreijer||Bemerkung|Leg., Randname Beckman alias Goos in Böfken?|0.00 0.761 0.51 0.841
+DAT_KB016-095-13|95||eod. 8 Maj|1805-05-08|Wilh. Pet.|m|Herm.|Bitter||Marg.|Brüggeman|Wilh. Bitter|An. Mar. Reher|||Leg.|0.00 0.833 0.51 0.884
+DAT_KB016-095-14|95||14 Maj|1805-05-14|Angla Els.|w|Jois|Geisman||Els.|Gutzloe|Theod. Henr. Kivitt|Angela Els. Gutzloe|||Leg.|0.00 0.879 0.51 0.937
+DAT_KB016-095-15|95|91|eod. 14 Maj|1805-05-14|Joes Georg.|m|Henr.|Grandman||An. Mar.|Kölker|Joe Georg. Kölker|Mar. Cath. Jöman dta Borck|||Leg.|0.49 0.027 1.00 0.112
+DAT_KB016-095-16|95|91|18 Maj|1805-05-18|An. Mar. Els.|w|Theod. Wilh.|Kordman||An. Mar.|Ensberg|Wern. Hildebrand|Cath. Els. Keler dta Kordman|||Leg.|0.49 0.101 1.00 0.159
+DAT_KB016-095-17|95|91|22 Maj|1805-05-22|Mar. Sibilla|w|Jois Theod.|Köster||An. Mar.|Ohm|An. Mar. Webers dta Geldman|Joe Melch. Jöman|||Leg.|0.49 0.152 1.00 0.209
+DAT_KB016-095-18|95|91|23 Maj|1805-05-23|Mar. Angla|w|Jois Bernd|Besem||Angla|Burman|Joe Henr. Ohm|Mar. Angela Hasenkamp|||Leg.|0.49 0.205 1.00 0.258
+DAT_KB016-095-19|95|91|26 Maj|1805-05-26|Joes Bernd Jos.|m|Jois|Honacker dti Stöerbrock||Elsb.|Dörlöchter|Theod. Burstede|An. Mar. Möller dta Renweijer|||Leg.|0.49 0.251 1.00 0.332
+DAT_KB016-095-20|95|91|eod. 26 Maj|1805-05-26|Joes Jos. Theod. Wilh.|m|Georg Wilh.|Hauve||Elisb.|Kord|Theod. Wilh. Stembrock|Angela Hölker dta Münch|||Leg.|0.49 0.326 1.00 0.365
+DAT_KB016-095-21|95|91|1ma Jun|1805-06-01|Mar. Agnes|w||||Agnetis|Haverman|Theod. Korckhof?|Gert. Honacker dta Hansken||Pate1|illeg., ohne Randnamen|0.49 0.36 1.00 0.43
+DAT_KB016-095-22|95|91|3. Jun|1805-06-03|Joes Henr.|m|Anton|Otte||Elsb.|Bleickman|Henr. Bleickman|Angla Lenneman dta Otte|||Leg.|0.49 0.429 1.00 0.479
+DAT_KB016-095-23|95|91|4 Jun|1805-06-04|Joes Henr.|m|Henr.|Hülsman dti Benterbusch||An. Cath.|Nierman|Henr. Nierman|Elsb. Benterbusch dta Hülsman|||illeg., Vater ex propria Confessione|0.49 0.474 1.00 0.544
+DAT_KB016-095-24|95|91|8. Jun|1805-06-08|Mar. Elsb.|w|Jois Henr.|Goos||Elsb.|Lichtenfeld|Mar. Elsb. Ohm|Christoph. Borck|||Leg.|0.49 0.541 1.00 0.59
+DAT_KB016-095-25|95|91|23 Jun|1805-06-23|Mar. Cath|w|Jois Theod.|Schoman||Gert.|Hofman|Wilh. Schoman|Mar. Cath. Hauman dta Hofman|||Leg.|0.49 0.582 1.00 0.63
+DAT_KB016-095-26|95|91|26 Jun|1805-06-26|Christin. Elsb.|w|Henr.|Hünewinkel||Mar. Cath.|Brune|Franc Burman|Xtna Elsb. Luthe dta Hünewinkel|||Leg.|0.49 0.625 1.00 0.678
+DAT_KB016-095-27|95|91|eod. 26 Jun|1805-06-26|An. Mar. Ag.|w|Henr. Wilh.|Wehlman||An. Mar.|Breuckman|Philippo Wehlman|An. Agn. Breuckman dta Geisman|||Leg.|0.49 0.671 1.00 0.746
+DAT_KB016-095-28|95|91|3 Jul|1805-07-03|Mar. Wilhna|w|Herm.|Dickhöver||Angla|Schulte Bokum dta Klauke|Pet. Lathe|Mar. Wilhna Witte|||Leg.|0.49 0.737 1.00 0.778
+DAT_KB016-095-29|95|91|14 Jul|1805-07-14|Henr. Wilh.|m|Jois Henr.|Jöman dti Berkenkamp||An. Mar.|Otte|Henr. Wilh. Schürman|An. Mar. Eickenerstiege? dta Otte||Pate2|Leg.|0.49 0.773 1.00 0.842
+DAT_KB016-095-30|95|91|eod. 14 Jul|1805-07-14|Mar. Elsb.|w|Franc|Island||Elsb.|Schlips|Henr. Island|An. Elsb. Siepser dta Island|||Leg.|0.49 0.833 1.00 0.875
+DAT_KB016-095-31|95|91|17 Jul|1805-07-17|Joes Bernd Theod.|m|Jois Henr.|Niehaus dti Kurick||Gert.|Haxel|Joe Bernd Niehaus|An. Mar. Middelman dta Haxel|||Leg.|0.49 0.873 1.00 0.961

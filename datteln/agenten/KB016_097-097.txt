@@ -1,0 +1,34 @@
+DAT_KB016-097-01|97|92a|19. 9br|1805-11-19|An. Mar. Angl. Elsb.|w|Henr.|Stalherm||Elsb.|Seer|Georg Wilh. Stalherm|Mar. Angl. Els. Fögeman dta Lathe|||Leg.|0.00 0.023 0.51 0.098
+DAT_KB016-097-02|97|92a|22. 9br|1805-11-22|An. Mar. Cath.|w|Jois Henr.|Löchtenkamp dti Schmied||Isabella|Stembrock|Theod Wilh. Stembrock|Mar. Cath. Löchtenkamp dta Bilman|||Leg.|0.00 0.09 0.51 0.174
+DAT_KB016-097-03|97|92a|eod. 22. 9br|1805-11-22|An. Mar. Gert.|w|Jois Henr.|Möllman dti Reddeman||An. Mar. Gert.|Haxel|Joe Bernd Möllman|Gert. Brinckman|||Leg.|0.00 0.163 0.51 0.235
+DAT_KB016-097-04|97|92a|29. 9br|1805-11-29|Joa Carolina|w|Anton|Witte||Joa|Beste|Franc Witte|Mar. Cath. Witte dta Edelbrock|||Leg.|0.00 0.226 0.51 0.279
+DAT_KB016-097-05|97|92a|6. Xbr|1805-12-06|Mar. An. Jos.|w|Henr. Jos.|Timmerman||Mar. Xtna|Schröder|Pet. Jos. Lathe|Mar. Xtna Maes dta Schröder|||Leg.|0.00 0.273 0.51 0.342
+DAT_KB016-097-06|97|92a|9 Xbr|1805-12-09|An. Cath.|w|Henr.|Fenneman dti Rasche||Elisb.|Breuckman|Henr. Schapman|An. Cath. Fenneman dta Greig?||Pate2|Leg.|0.00 0.336 0.51 0.402
+DAT_KB016-097-07|97|92a|13 Xbr|1805-12-13|An. Cath.|w|Jois Theod.|Speickbrock||Els.|Winkelman|Theod Wilh. Abbenhard|An. Cath. Winkelman dta Borck|||Leg.|0.00 0.397 0.51 0.46
+DAT_KB016-097-08|97|92a|14 Xbr|1805-12-14|Joes Theod.|m|Theod. Henr.|Buck||Angla Elisb.|Sandhovens|Joe Theod. Freirich|An. Mar. Sandhovens|||Leg., Randname Buck ad Sandhove|0.00 0.453 0.51 0.509
+DAT_KB016-097-09|97|92a|18. Xbr|1805-12-18|Joes Henr.|m|Jois Theod.|Linneman||An. Cath.|Dircks|Joe Henr. Dircks|Angla Els. Freijtag dta Henning|||Leg.|0.00 0.504 0.51 0.565
+DAT_KB016-097-10|97|92a|eod. 18 Xbr|1805-12-18|Franc Henr.|m|Henr.|Winkelman||Elsb.|Gutzloe|Joe Henr. Schapman|Franc Wiesman dta Peveling|||Leg.|0.00 0.558 0.51 0.608
+DAT_KB016-097-11|97|92a|20 Xbr|1805-12-20|Mar. Franc|w|Wilh.|Münch dti Schlips||An. Mar.|Breuckman|Joe Henr. Breuckman|An. Mar. Honacker dta Schoman|||Leg.|0.00 0.601 0.51 0.658
+DAT_KB016-097-12|97|92a|27 Xbr|1805-12-27|Mar. An.|w|Theod.|Gehrman dti Schminghof||An. Mar.|Budde|Anton Luhlman?|An. Mar. Schürman dta Budde||Pate1, Bemerkung|Leg., nach „Mar. An.“ ein Vorname durchgestrichen (Theodna?)|0.00 0.653 0.51 0.713
+DAT_KB016-097-13|97|92a|eod. 27 Xbr|1805-12-27|An. Mar. Els.|w|Frider.|Hageneuer||Elsb.|Quinkenstein|Henr. Nethövel|An. Mar. Hockenbring dta Stuck|||Leg.|0.00 0.71 0.51 0.753
+DAT_KB016-097-14|97|93|1 Jaa|1806-01-01|An. Mar. Gert.|w|Bernd|Mengelkamp||Angla|Schröder|Ernest Luthe|Mar. Mengelkamp|||Leg.|0.49 0.022 1.00 0.067
+DAT_KB016-097-15|97|93|5ta Jaa|1806-01-05|Joes Theod. Wilh.|m|Jois Henr.|Schnetker||Mar. Cath.|Schmidman|Theod. Wilh. Mengelkamp dto Bröker|An. Mar. Schulte dta Dieckman|||Leg.|0.49 0.064 1.00 0.137
+DAT_KB016-097-16|97|93|15 Jaa|1806-01-15|Angla Elisb.|w|Jois Henr.|Eickhof dti Brune||Gertrude|Hasenkamp|Joe Philip Hasenkamp|Angela Ohm|||Leg.|0.49 0.131 1.00 0.181
+DAT_KB016-097-17|97|93|17 Jaa|1806-01-17|Joes Henr.|m|Henr.|Lipperheide||Josepha|Lübbert|Henr. Lappe|Mar. Bornförd|||Leg.|0.49 0.178 1.00 0.225
+DAT_KB016-097-18|97|93|18 Jaa|1806-01-18|Joes Henr. Franc|m|Franc Anton|Brox||An. Louise|Grosse|Henr. Schulte Hubbert|Gert. Buschman dta Döhne|||Leg.|0.49 0.221 1.00 0.27
+DAT_KB016-097-19|97|93|19 Jaa|1806-01-19|Mar. Jos. Gertrud|w|Steph.|Hüser||Marg.|Schlüter|Melch. Nethövel|Mar. Sibil. Funke dta Spikerbaum|||Leg.|0.49 0.265 1.00 0.317
+DAT_KB016-097-20|97|93|28 Jaa|1806-01-28|An. Mar. Gertrud|w|Herm.|Hockenbring||Anna Mar.|Stoltenbur|Theod. Fridhof|Gert. Stoltenbur dta Köster|||Leg.|0.49 0.312 1.00 0.366
+DAT_KB016-097-21|97|93|eod. 28 Jaa|1806-01-28|Mar. Gert.|w|Jois Henr.|Schulte Hubbert dti Nierhoven||Angla Elisb.|Lathe dta Kostic|Herm. Schulte Hubbert dto Nierhoven|An. Elsb. Möllman dta Kostic|||Leg.|0.49 0.358 1.00 0.425
+DAT_KB016-097-22|97|93|30 Jaa|1806-01-30|An. Mar. Cath.|w|Jois Henr.|Rehr||Gert.|Böker|Wilh. Böker|Mar. Franc Schürman dta Rehr|||Leg.|0.49 0.42 1.00 0.462
+DAT_KB016-097-23|97|93|4 Febr|1806-02-04|An. Mar. Cath.|w|Jois Henr.|Otten dti Elbert||An. Mar.|Frischer|Jos. Otten|An. Mar. Denninghaus|||Leg.|0.49 0.458 1.00 0.503
+DAT_KB016-097-24|97|93|24 Febr|1806-02-24|Joes Theod Wilh.|m|Jois Henr.|Hülsman||Mar. Cath.|Buschman|Theod. Henr. Keker dto Buschman|Angla Schürman|||Leg.|0.49 0.499 1.00 0.546
+DAT_KB016-097-25|97|93|eod. 24 Febr|1806-02-24|An. Mar. Sibilla|w|Henr.|Bernsman||An. Mar.|Schöldreijer|Joe Philip Westhoff dto Heidkamp|An. Mar. Bernsman dta Bredeck|||Leg.|0.49 0.544 1.00 0.61
+DAT_KB016-097-26|97|93|25 Febr|1806-02-25|An. Mar. Gert.|w|Henr.|Schlips||Angla|Wilms|Franc Island|Gertrude Winkelman|||Leg.|0.49 0.605 1.00 0.654
+DAT_KB016-097-27|97|93|1. Mart|1806-03-01|Mar. Franc|w|Vinc.|Strang||Christna|Nitter?|Joe Theod. Schlüter dto Telger|Mar. Cath. Möcklinghoff||Mutter_NN|Leg.|0.49 0.648 1.00 0.698
+DAT_KB016-097-28|97|93|2 Mart|1806-03-02|An. Mar. Cath.|w|Wilh.|Lobeck||Mar. Cath.|Winterberg|Herm. Engelskamp|Mar. Cath. Lobeck|||Leg.|0.49 0.69 1.00 0.733
+DAT_KB016-097-29|97|93|3 Mart|1806-03-03|An. Mar. Elisb.|w|Adolph.|Compall||Elisb.|Brinckman|Joe Theod. Compall|Mar. Cath. Brinckman|||Leg.|0.49 0.727 1.00 0.776
+DAT_KB016-097-30|97|93|6 Mart|1806-03-06|Joes Theod.|m|Gerhardi|Immenkamp||Gertrud|Schlüter|Joe Theod. Spikerbaum|An. Mar. Immenkamp dta Bökmer|||Leg.|0.49 0.771 1.00 0.831
+DAT_KB016-097-31|97|93|9 Mart|1806-03-09|Ernest. Wilh.|m|Bernd|Hünewinkel||Christina|Lathe|Ernst Melch. Bohlschröder|Christna Halstrück dta Rensman|||Leg.|0.49 0.822 1.00 0.871
+DAT_KB016-097-32|97|93|13 Mart|1806-03-13|Joes Henr.|m|Theod. Henr.|Fenneman||Elisb.|Lobeck|Henr. Brein|Cath. Bruns|||Legtmi, gemelli, 1mam|0.49 0.861 1.00 0.931
+DAT_KB016-097-33|97|93|13 Mart|1806-03-13|Theod. Ernestus|m|Theod. Henr.|Fenneman||Elisb.|Lobeck|Theod. Schoman|An. Mar. Kötters|||Legtmi, gemelli, 2dum|0.49 0.861 1.00 0.931
+DAT_KB016-097-34|97|93|15 Mart|1806-03-15|Theod.|m|Jois Henr.|Hörster||An.|Klöver|Theod. Henr. Hörster|Elisb. Klöver|||Leg.|0.49 0.92 1.00 0.973

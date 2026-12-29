@@ -1,0 +1,34 @@
+DAT_KB016-096-01|96||18va Jul|1805-07-18|An. Mar. Cath.|w|Jois Theod.|Reher dti Wigenester||Elsb.|Abbenhard|Wilh. Abbenhard dto Höver|An. Mar. Koy? dta Rüsslinghof||Pate2|Leg.|0.00 0.026 0.51 0.101
+DAT_KB016-096-02|96||22 Jul|1805-07-22|Joes Pet.|m|Pet.|Ohm||Gert.|Dükerhof|Joe Pet. Peveling dto Schlüter|Gert. Hagman dta Dükerhof|||Leg.|0.00 0.093 0.51 0.154
+DAT_KB016-096-03|96||eod. 22 Jul|1805-07-22|Joes Franc Wilh. Theod|m|Franc|Kordman||An. Mar.|Grim|Theod Wilh. Kordman|An. Mar. Maes dta Grim|||Leg.|0.00 0.149 0.51 0.204
+DAT_KB016-096-04|96||31 Jul|1805-07-31|An. Mar. Marg.|w|Jois Henr.|Winber||An. Mar.|Heantrei|Theod. Scheman|An. Marg. Heantrei|||Leg.|0.00 0.197 0.51 0.247
+DAT_KB016-096-05|96||6 Aug|1805-08-06|Joes Theod. Henr.|m|Henr.|Breuckman dti Abbenhard||Angla Elsb.|Holterman|Joe Theod. Breuckman|An. Mar. Vierhaus dta Holterman|||Leg.|0.00 0.242 0.51 0.323
+DAT_KB016-096-06|96||14 Aug|1805-08-14|Wilh.|m|Jois Gerd|Grothusen||An. Cath.|Verens?|Wilh. Benterbusch|Els. Grothusens||Mutter_NN|Leg.|0.00 0.315 0.51 0.367
+DAT_KB016-096-07|96||17 Aug|1805-08-17|An. Mar. Cath.|w|Jois Henr.|Overhaich dti Salhaus||An. Mar.|Bernsman|Herm. Eikterhof?|An. Mar. Els. Overhach||Pate1|Leg., gemellae, 1ma|0.00 0.367 0.51 0.486
+DAT_KB016-096-08|96||17 Aug|1805-08-17|An. Cath.|w|Jois Henr.|Overhaich dti Salhaus||An. Mar.|Bernsman|Vin. Overhaich|An. Cath. Küper dta Bernsman|||Leg., gemellae, 2da|0.00 0.367 0.51 0.486
+DAT_KB016-096-09|96||19 Aug|1805-08-19|Joa Mar. Elsb.|w|Jois Henr.|Schaper||Elsb.|Kersen|Joe Theod. Hölscher|Angela Els. Hölken dta Kersen|||Leg.|0.00 0.479 0.51 0.54
+DAT_KB016-096-10|96||20 Aug|1805-08-20|Bernd Herm. Hubertus|m|Herm.|Möcklinghof||Gert.|Heidkamp|Bernd Wilh. Möcklinghoff|Christna Heidkamp dta Winterberg|||Leg.|0.00 0.533 0.51 0.607
+DAT_KB016-096-11|96||22 Aug|1805-08-22|Joes Steph. Henr. Eliseus|m|Jois Henr.|Bensörder dti Nethövel||Els.|Rensman|Joe Steph. Haus dto Höveler|Els. Dollman dta Bensörder|||Leg.|0.00 0.60 0.51 0.683
+DAT_KB016-096-12|96||25. Aug|1805-08-25|Henr. Herm.|m|Henr.|Funke||Elsb.|Quaast|Herm. Funke|Elsb. Schnetker dta Quaast|||Leg.|0.00 0.68 0.51 0.728
+DAT_KB016-096-13|96||6. 7br|1805-09-06|Cath. Elsb.|w|Christoph.|Köper||Elsb.|Lauzenberg|Wilh. Schapp|Cath. Siegel|||Leg.|0.00 0.723 0.51 0.778
+DAT_KB016-096-14|96||9. 7br|1805-09-09|An. Mar. Angl. Sibil.|w|Jois|Nethövel||Angla|Hünewinkel|Melch. Nethövel|Mar. Sibil. Hünewinkel|||Leg.|0.00 0.776 0.51 0.82
+DAT_KB016-096-15|96||10. 7br|1805-09-10|Joa Gert. Berndna|w|Henr.|Schulte||Elsb.|Fragge|Bernd Engelskamp dto Lüke|Joa Gert. Hasenkamp dta Brune|||Leg.|0.00 0.818 0.51 0.888
+DAT_KB016-096-16|96||11. 7br|1805-09-11|Joes Herm. Wilh.|m|Nicol.|Jochem||Mar. Agn.|Lüktefeld|Herm. Borck dto Martman|Elsb. Lüktefeld dta Goos|||Leg.|0.00 0.885 0.51 0.975
+DAT_KB016-096-17|96|92|14. 7br|1805-09-14|An. Mar. Berndna|w|Wilh.|Borck||An. Cath.|Winkelman|Henr. Borck|An. Marg. Sontag dta Leinweber|||Leg.|0.49 0.023 1.00 0.082
+DAT_KB016-096-18|96|92|15. 7br|1805-09-15|An. Mar. Gert.|w|Melch.|Böker dto Gehrman||An. Mar.|Winterberg|Joe Vin. Strang|An. Marg. Winterberg|||Leg.|0.49 0.076 1.00 0.125
+DAT_KB016-096-19|96|92|eod. 15. 7br|1805-09-15|An. Mar. Franc|w|Jois Henr.|Schoman||Mar. Sibilla|Kaets|Franc Schminghof dto Bünt|Mar. Cath. Auverkamp dta Senhövels|||Leg.|0.49 0.119 1.00 0.204
+DAT_KB016-096-20|96|92|16. 7br|1805-09-16|Franc|m|Theod.|Möller||Gert.|Geldman|D. Franc Burman|Mar. Schlüter|||Leg.|0.49 0.199 1.00 0.251
+DAT_KB016-096-21|96|92|29. 7br|1805-09-29|Angla Elsb.|w|Henr.|Linneman||Angla|Freijtag dta Henning|Theod. Gersman|Angela Freitag|||Leg.|0.49 0.246 1.00 0.312
+DAT_KB016-096-22|96|92|30. 7br|1805-09-30|Franca Wilhna Xtna|w|Wilh.|Witte||Franca|Gutzloe|Wilh. Witte|Xtna Fatman? dta Gutzloe||Pate2|Leg.|0.49 0.289 1.00 0.343
+DAT_KB016-096-23|96|92|6. 8br|1805-10-06|Joes Henr.|m|Henr. Wilh.|Küper||Elsb.|Brinckman|Henr. Küper|Cath. Freirich? dta Brinckman||Pate2|Leg.|0.49 0.337 1.00 0.388
+DAT_KB016-096-24|96|92|14. 8br|1805-10-14|Theod Henr.|m|Wern.|Reddeman||Angla Elisb.|Winber|Theod. Henr. Beckman dto Goos in Böken|An. Gert. Reddeman dta Bachmerhof|||Leg.|0.49 0.381 1.00 0.45
+DAT_KB016-096-25|96|92|20. 8br|1805-10-20|An. Mar. Gert.|w|Henr.|Leve||Mar. Elsb.|Bilman|Joe Henr. Peters dto Breckholt|An. Mar. Gert. Bilman|||Leg.|0.49 0.446 1.00 0.504
+DAT_KB016-096-26|96|92|eod. 20 8br|1805-10-20|Herm. Wilh.|m|Wilh.|Schneider||Elsb.|Rehr|Wilh. Spikerbaum|An. Cath. Rehr|||Leg.|0.49 0.488 1.00 0.537
+DAT_KB016-096-27|96|92|25ta 8br|1805-10-25|Mar. Elsb.|w|Wilh.|Greve||Berndna|Pepping|Henr. Weingarten|Elsb. Storck dta Burman|||Leg.|0.49 0.533 1.00 0.583
+DAT_KB016-096-28|96|92|29. 8br|1805-10-29|Bernd Vinc.|m|Bernd|Hasenkamp dti Freijhof||Gert.|Döddelman|Vinc. Döddelman|Gert. Loghus dta Hasenkamp|||Leg.|0.49 0.579 1.00 0.638
+DAT_KB016-096-29|96|92|30. 8br|1805-10-30|Theod. Henr.|m|Adolph.|Wiesman||Cath. Elsb.|Gräling|Theod. Henr. Nordeman dto Gräling|Mar. Sibil. Schulte Bokum dta Wiesman|||Leg., „Rapen“ nach dem Vater über der Zeile|0.49 0.63 1.00 0.698
+DAT_KB016-096-30|96|92|31. 8br|1805-10-31|Theod. Wilh.|m|Gerhardi|Dreischhof||Angla|Strang|Theod. Wilh. Bilke|Gert. Strang dta Brein|||Leg.|0.49 0.69 1.00 0.74
+DAT_KB016-096-31|96|92|5. 9br|1805-11-05|Mar. An. Sibl.|w|Gere.|Schoman||Mar. Sibil.|Schröder|Joe Weser?|Berndna Bitter||Pate1|Leg.|0.49 0.733 1.00 0.781
+DAT_KB016-096-32|96|92|8. 9br|1805-11-08|Joes Theod.|m|Jois Theod.|Brüse||Clara|Honacker dta Breickman|Joe Henr. Friesprenger? dto Brüse|Gert. Honacker dta Hansken||Pate1|Leg., Randname Brüse alias Breuckman|0.49 0.772 1.00 0.85
+DAT_KB016-096-33|96|92|18. 9br|1805-11-18|An. Mar. Gert.|w|Wilh.|Feldhof||An. Mar.|Keker|Theod. Köster|Gert. Lotter dta Wilms|||Leg.|0.49 0.844 1.00 0.892
+DAT_KB016-096-34|96|92|eod. 18. 9br|1805-11-18|An. Mar. Wilhna|w|Theod. Wilh.|Stalherm||Elisb.|Kapler|Henr. Leick|Mar. Wilhna Kamping dta Hamphoff|||Leg., beim Mutternamen „Kappeler“ durchgestrichen, „Kapler“ danach|0.49 0.886 1.00 0.964
