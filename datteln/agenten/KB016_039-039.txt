@@ -1,0 +1,23 @@
+DAT_KB016-039-01|39||20ma 7bris|1789-09-20|Joes Henr.|m|Herm.|Böckman||An. Mar.|Phlips|Joe Henr. Böckman dto Lötte|An. Mar. Elisb. Schlüter|||Leg.; Randname Böckman|0.00 0.029 0.52 0.122
+DAT_KB016-039-02|39||27ma 7bris|1789-09-27|Joes Henr.|m|Jois|Rosfeld||An. Xtina|Plettenberg|Michaele Keller|An. Mar. Witte dta Stronberg|||Leg.; Randname Rosfeld|0.00 0.124 0.52 0.198
+DAT_KB016-039-03|39||29na 7bris|1789-09-29|Joes Herm.|m|Georg.|Leinweber|dti Honertman|An. Margare.|Hensken|Joe Herm. Fischer|Angl. Ensberg dta Hensken|||Leg.; Randvermerk Leinweber dtus Honerman|0.00 0.199 0.52 0.274
+DAT_KB016-039-04|39||1ma 8bris|1789-10-01|An. Mar. Gert.|w|Henr.|Dickerhoff||An. Gert.|Hackmans|Joe Henr. Wilh. Leverman|An. Mar. Elman dta Hackman|||Leg.; Randname Dickerhoff; Mutternachname über Streichung ergänzt|0.00 0.276 0.52 0.353
+DAT_KB016-039-05|39||13tia 8bris|1789-10-13|Casp. Henr. Joseph.|m|Jois Henr.|Kinderman|dti Schürman|An. Elisb.|Leichtenfeld|Bernardo Casp. Schürman|Elisb. Nathaus dta Leichtenfeld|||Leg.; Randvermerk Kinderman dtus Schürman|0.00 0.354 0.52 0.452
+DAT_KB016-039-06|39||14ta 8bris|1789-10-14|Joa Mar. Gert.|w|Jois Gerard.|Kottman||Elisb.|Beckman|Philipo Leichheuer|Joa Gert. Leneman dta Böckman|||Leg.; Randname Kottman|0.00 0.453 0.52 0.522
+DAT_KB016-039-07|39||18va 8bris|1789-10-18|Joseph. Vinc.|m|Jois Theod.|Nathaus||Mar. Sibl.|Witte|Joseph. Vinc. Gützloe|Mar. Elisb. Storck dta Burmans|||Leg.; Randname Nathaus|0.00 0.523 0.52 0.594
+DAT_KB016-039-08|39||1ma 9bris|1789-11-01|Herm. Jos. Wilh.|m|Herm.|Schulte|Meckinghoven|Agnetis|Johandeboeck|Joe Wilh. Schulte|An. Mar. Agatha Johandeboeck|||Leg.; Randvermerk Schulte Meckinghoven; Ortsname über der Zeile|0.00 0.595 0.52 0.683
+DAT_KB016-039-09|39||3tia 9bris|1789-11-03|An. Mar. Franc.|w|Jois Henr.|Fischer||An. Angela|Leichtenfeld|Theod. Wilh. Reddeman|Mar. Schlüter dta Büsplinghoff|||Leg.; Randname Fischer|0.00 0.684 0.52 0.747
+DAT_KB016-039-10|39||6ta 9bris|1789-11-06|Joes Christoph.|m|Jois Pet.|Kesen||An. Cath.|Hölken|Joe Christoph. Hölken|An. Cath. Kesen|||Leg.; Randname Kesen|0.00 0.748 0.52 0.83
+DAT_KB016-039-11|39||7ma 9bris|1789-11-07|Xtiannus? Bern.|m|Leonard.|Melman||An. Mar.|Edelkamp|D. Advo L. Bernard. Vincent. Gützloe|An. Xtina Hötting nata Rive||Kind_Vorname|Leg.; Randname Melman|0.00 0.83 0.52 0.904
+DAT_KB016-039-12|39|35|16ta 9bris|1789-11-16|Joes Theod.|m|Bern.|Rensman||Mar. Cath.|Stricker|Joe Theod. Fischer|An. Angla Bockholt|||Leg.; Randname Rensman|0.48 0.033 1.00 0.116
+DAT_KB016-039-13|39|35|19na 9bris|1789-11-19|An. Cath.|w|Gerardi|Immekamp||Elisb.|Ofer|Franc. Roje|An. Cath. Bömers|||Leg.; Randname Immekamp|0.48 0.117 1.00 0.178
+DAT_KB016-039-14|39|35|20ma 9bris|1789-11-20|Angla Clara Theodora|w|Jois Bern.|Böcker||An. Angla|Küper|Joe Theod. Küster|Clara Xtina Kartie?||Pate2|Leg.; Randname Böcker; Name der Patin nach Streichung neu eingetragen|0.48 0.178 1.00 0.25
+DAT_KB016-039-15|39|35|20ma 9bris|1789-11-20|An. Mar. Elisb.|w|Jois Theod.|Bilke||Elisb.|Winterberg|Henr. Hülsman|An. Mar. Winterberg dta Engelskamp|||Leg.; Randname Bilke|0.48 0.25 1.00 0.33
+DAT_KB016-039-16|39|35|22da 9bris|1789-11-22|An. Mar.|w|Jois Henr.|Lammert||An. Cath.|Hüser|Joe Petro Bockum|An. Mar. Rüping|||Leg.; Randname Lammert|0.48 0.331 1.00 0.385
+DAT_KB016-039-17|39|35|29na 9bris|1789-11-29|Angla Elisb.|w|Melch.|Adrian||Elisb.|Sandhoven|Henr. Heimgarten|Angla Elisb. Möllers dta Sandhoven|||Leg.; Randname Adrian|0.48 0.385 1.00 0.451
+DAT_KB016-039-18|39|35|6ta Xbris|1789-12-06|An. Mar. Elisb. Bern.|w|Henr.|Kinderman||An. Gert.|Hove|Joe Bern. Kinderman|Mar. Elisb. Korts dta Hove|||Leg.; Randname Kinderman|0.48 0.453 1.00 0.517
+DAT_KB016-039-19|39|35|7ma Xbris|1789-12-07|An. Mar. Gert.|w||||An. Mar. Gert.|Averkamp|Joe Hermano Keller dto Busckman?|An. Mar. Edelbusch||Pate1|illegitima; Strich am Rand|0.48 0.518 1.00 0.603
+DAT_KB016-039-20|39|35|8va Xbris|1789-12-08|An. Mar. Gert.|w|Steph.|Hüser||An. Marg.|Schlüter dta Stöckel|Joe Theod. Hanns dto Höveler|An. Mar. Schlüter|||Leg.; Randname Hüser|0.48 0.603 1.00 0.669
+DAT_KB016-039-21|39|35|9na Xbris|1789-12-09|Joes Henr. Casp.|m|Jois Henr.|Köning|dti Wenner|An. Gert.|Heisen|Joe Casp. Kersen|Marg. Sandhoven dta Köning|||Leg.; Randvermerk Köning dti Wenner|0.48 0.67 1.00 0.757
+DAT_KB016-039-22|39|35|10ma Xbris|1789-12-10|An. Mar. Cath.|w|Vinc.|Kentzler||Mar. Cath.|Ellerman|Wilh. Ellerman|An. Marg. Schlüter dta Bonneman|||Leg.; Randname Kentzler|0.48 0.757 1.00 0.843
+DAT_KB016-039-23|39|35|18ve Xbris|1789-12-18|An. Angla Elisb.|w|Jois Georg.|Wenceler||An. Mar.|Röpel|Wilh. Rothman|An. Angla Klauke dta Hünewinkel|||Leg.; Randname Wenceler; Strich am Rand|0.48 0.843 1.00 0.89
