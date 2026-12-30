@@ -1,0 +1,19 @@
+DAT_KB016-019-01|19||9na|1785-09-09|Anna Maria|w|Jois Wilhelmi|Rottman||Annæ Elis.|Kellner|Henr. Rottman|Maria Cath. Lerman|||leg.|0.00 0.01 0.52 0.073
+DAT_KB016-019-02|19||11.|1785-09-11|Joannes Theodorus Josephus|m|Jois Hermanni Josephi|Schulte Hubert||Annæ Mariæ Gertrud.|Stoltenbuke|Joe Theod. Stoltenbuke|Anna Cath. Elis. Schmitz|||leg.|0.00 0.074 0.52 0.173
+DAT_KB016-019-03|19||14.|1785-09-14|Frans. Joseph|m|Henrici|Stierman||Annæ Theodoræ|Remmelman|Frans. Wilh. Amando Middeldorff|Anna Maria Cath. Güzloe?||Pate2|leg.|0.00 0.174 0.52 0.262
+DAT_KB016-019-04|19||eod.|1785-09-14|Anna Maria Francisca|w|Henrici|Witte||Annæ Angelæ|Scheffer|Anna Maria Francisca Wieman|Henr. Seepman|||leg.|0.00 0.264 0.52 0.372
+DAT_KB016-019-05|19||18.|1785-09-18|Joannes Wilhelm Nicolas|m|Nicolai|Hauve?||Annæ Mariæ|Schulze|Joe Wilh. Pothe|Anna Cath. Hauve?||Vater_Nachname, Pate2|leg.|0.00 0.373 0.52 0.454
+DAT_KB016-019-06|19||23.|1785-09-23|Hermannus|m|Jois Henrici|Schaffers||Angelæ|Lettman|Hermanno Schulte Hubert|Elis. Grosse|||leg.|0.00 0.456 0.52 0.528
+DAT_KB016-019-07|19||25.|1785-09-25|Joannes Hermannus|m|Jois Henrici|Rüping||Annæ Mariæ|Rüping|Joe Herm. Bieblinghoff id. Schlüter|Elis. Rüping|||leg.|0.00 0.53 0.52 0.635
+DAT_KB016-019-08|19||30.|1785-09-30|Angela Elizabeth Wilhelmina|w|Jois Hermanni|Affman||Annæ Elizabeth|Retthövel|Georgio Wilh. Hauve?|Angela Elis. Vickerhoff? id. Leve||Pate1, Pate2|leg.|0.00 0.636 0.52 0.735
+DAT_KB016-019-09|19||4ta Octobr.|1785-10-04|Joannes Henricus Adolphus|m|Adolphi|Pereling||Mariæ Elis.|Wehling id. Hölting|Joe Henr. Visserhoff?|Maria Elis. Wehlman||Pate1|leg.|0.00 0.737 0.52 0.827
+DAT_KB016-019-10|19||8.|1785-10-08|Anna Maria Elisabeth|w|Henrici|Stopman||Annæ Elis.|Nierman|Anna Theodora Nierman|Conrad. Pohlman|||leg.|0.00 0.829 0.52 0.951
+DAT_KB016-019-11|19|15|11.|1785-10-11|Maria Catharina|w|Wilhelmi|Mönich||Annæ Mariæ|Breuckman?|Elis. Jörgens|Henr. Breuckman?||Mutter_Nachname, Pate2, Bemerkung|leg., Randzusatz Philipps? zu Drybern?|0.48 0.015 1.00 0.086
+DAT_KB016-019-12|19|15|14.|1785-10-14|Joannes Bernard. Theodor|m|Bernardi|Olfen||Mariæ Margarethæ|Grothus|Joanne Bernardo Calshaus|Elis. Olfen|||leg.|0.48 0.088 1.00 0.191
+DAT_KB016-019-13|19|15|24.|1785-10-24|Franciscus Antonius|m|Jois Wilhelmi|Güzloe?||Mariæ Christinæ|Tuttman|R. D. Vicario Frans. Ant. Holthoff|Anna Margaretha Tuttman id. Böuning?||Vater_Nachname, Pate2|leg.|0.48 0.192 1.00 0.286
+DAT_KB016-019-14|19|15|25.|1785-10-25|Gerhardus Henricus|m|Antonii|Peters||Mariæ Catharinæ|Neuhaus|Gerh. Neuhaus|Cath. Weuber id. Scheman|||leg., Peters im Text und am Rand über gestrichenem Bauer|0.48 0.287 1.00 0.378
+DAT_KB016-019-15|19|15|1ma Novembr.|1785-11-01|Maria Catharina|w|Henrici|Hürener|id. Egelbrink|Mariæ Cath.|Küper|Joe Henr. Küper|Annæ Cath. Egelbrink|||leg.|0.48 0.38 1.00 0.474
+DAT_KB016-019-16|19|15|13.|1785-11-13|Joannes Wilhelm|m|Lucæ|Schulte|id. Klauke|Angelæ|Pothe|Joe Wilh. Schulte|Cath. Elis. Schröder id. Pothe|||leg., Randname Schulte Klauke, dazwischen gestrichenes Wort|0.48 0.476 1.00 0.575
+DAT_KB016-019-17|19|15|15.|1785-11-15|Joannes Wilhelm Joseph|m|Joannis Henrici|Kinderman||Annæ Gertrud.|Hauve? id. Kinderman|Joe Hauve?|Anna Christ. Elmenhorst id. Lenneman||Mutter_Nachname, Pate1|leg.|0.48 0.578 1.00 0.671
+DAT_KB016-019-18|19|15|22.|1785-11-22|Maria Christina Elizabeth|w|Friderici|Pohlschröder||Mariæ Christinæ|Steinhoff|Joe Vincentio Güzloe?|Sophia Elis. Böhmer id. Steinhoff||Pate1|leg.|0.48 0.674 1.00 0.785
+DAT_KB016-019-19|19|15|20ma Decembr.|1785-12-20|Anna Maria Gertrudis|w|Rudolfi|Schreiber||Annæ Margarethæ|Deithe|Joe Wilh. Schreiber|Anna Gertrude Honaker id. Küper|||leg.|0.48 0.788 1.00 0.925

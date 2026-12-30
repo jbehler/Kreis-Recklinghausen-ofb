@@ -1,0 +1,17 @@
+DAT_KB016-024-01|24||26.|1786-08-26|Anna Maria Gertrudis|w|Joannis Wilh.|Reher||Mariæ Cath.|Schlüter|Annæ Gertrude Reher|Joan. Theod. Hülsman|||leg.|0.00 0.02 0.52 0.125
+DAT_KB016-024-02|24||27. Aug.|1786-08-27|Joannes Theodorus|m|Joannis Petri|Bockum||Mariæ Cath.|Hülshoff|Joan. Theod. Beckman id. Bockum|Maria Cath. Brune id. Hülshoff|||leg., Monat nachgetragen, Bockum beim Paten gestrichen|0.00 0.127 0.52 0.222
+DAT_KB016-024-03|24||31.|1786-08-31|Joannes Henricus Josephus|m|Josephi|Schmülling||Annæ Mariæ|Nierhove|Josepho Tuscher|Anna Cath. Nierhove|||illegitimus|0.00 0.223 0.52 0.311
+DAT_KB016-024-04|24||10ma Septembr.|1786-09-10|Amandus Wilhelm|m|Joannis Melchioris|Lütke||Annæ Gertrud.|Mueshoff|Amando Wilhelmo Güzloe?|Angela Elis. Mueshoff||Pate1|leg.|0.00 0.313 0.52 0.417
+DAT_KB016-024-05|24||eod.|1786-09-10|Joannes Wilhelmus Josephus|m|Joannis|Brinckman|id. Hüning|Annæ Margarethæ|Speckbrock id. Schepers|Joan. Wilh. Jos. Schmidt zu Wentrop|Maria Josepha Mechelen|||leg.|0.00 0.419 0.52 0.541
+DAT_KB016-024-06|24||2da Octobr.|1786-10-02|Anna Elisabeth|w|Jodoci Wilh.|Westhoff||Elis.|Trümpeler|Angela Kümpeler|Adolpho Westhoff|||leg.|0.00 0.543 0.52 0.64
+DAT_KB016-024-07|24||15.|1786-10-15|Maria Catharina Angela Elisabeth|w|Joannis Theodori|Breuckman||Annæ Cath.|Abbenhardt|Joanne Theod. Schörder|Maria Angela Steinberg id. Hildebrandt|||leg.|0.00 0.642 0.52 0.76
+DAT_KB016-024-08|24||eod.|1786-10-15|Joannes Henricus|m|Jois Henr.|Kemman||Annæ Angelæ|Buschman|Joe Henr. Overslag|Anna Elis. Melman|||leg.|0.00 0.761 0.52 0.866
+DAT_KB016-024-09|24||12 Novembr.|1786-11-12|Maria Elis.|w|Hermanni|Spiekerbohm||Mariæ Sybillæ|Peters|Frans. Kinderman|Maria Elis. Spiekerbohm|||leg.|0.00 0.868 0.52 0.963
+DAT_KB016-024-10|24|20|14.|1786-11-14|Anna Maria Christina Elisabeth|w|Joannis Vincentii|Vördelman||Mariæ Sybillæ|Lütke|Joe Henr. Schurz?|Christina Elis. Lütke id. Hünewinckel||Pate1|leg.|0.48 0.016 1.00 0.129
+DAT_KB016-024-11|24|20|21.|1786-11-21|Joannes Joseph Herman|m|Hermanni|Hasenkamp|id. Fryhoff|Mariæ Gertrud.|Reehoff?|Joseph Schulte Hubert id. Stoltenbuke|Maria Cath. Brune id. Hülshoff||Mutter_Nachname|leg.|0.48 0.13 1.00 0.253
+DAT_KB016-024-12|24|20|23.|1786-11-23|Joannes Hermannus|m|Joannis Henrici|Wildöer||Mariæ Margarethæ|Pereling|Joanne Hermanno Wildöer|Elisabeth Hölting id. Pereling|||leg.|0.48 0.254 1.00 0.363
+DAT_KB016-024-13|24|20|29.|1786-11-29|Maria Catharina Josepha|w|Henrici|Reher|id. Wever|Annæ Catharinæ|Böhmer|Joanne Henrico Hülsman id. Benterbusch|Maria Cath. Hulderman|||leg.|0.48 0.365 1.00 0.499
+DAT_KB016-024-14|24|20|5ta Decembr.|1786-12-05|Angela Elisabeth|w|Joannis Theodori|Huckel?|id. Lütke zu Redde|Elizabethæ|Schulte zu Börste|Joanne Theod. Schulte zu Börste|Anna Angela Huckel?||Vater_Nachname, Pate2|leg., Korrekturen bei Börste|0.48 0.50 1.00 0.614
+DAT_KB016-024-15|24|20|19.?|1786-12|Anna Maria Elis. Christina|w|Joannis Henrici|Lütke||Annæ Mariæ|Brinckman|Bernardo Wilhelmo Hünewinckel|Anna Maria Otterpohl id. Güzloe?||Datum_Quelle, Pate2|leg., Zwilling, pro Prima, Elis. über Christina nachgetragen|0.48 0.615 1.00 0.806
+DAT_KB016-024-16|24|20|19.?|1786-12|Anna Maria Gertrudis|w|Joannis Henrici|Lütke||Annæ Mariæ|Brinckman|Hermanno Bieblinghoff id. Schlüter zu Hoffstedde|Anna Elis. Schlüter id. Brinckman||Datum_Quelle|leg., Zwilling, pro Secunda|0.48 0.615 1.00 0.806
+DAT_KB016-024-17|24|20|16ta Novembr.|1786-11-16|Anna Maria Catharina Bernardina|w|Wilhelmi|Böcker||Cath. Elis.|Jochem|Joe Henr. Plegener|Anna Maria Jochem|||leg., im Dezember nachgetragen|0.48 0.807 1.00 0.938
