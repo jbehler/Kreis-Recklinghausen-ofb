@@ -27,6 +27,8 @@
   }
   const adresse = seite => '#' + ort.value + (seite === 'uebersicht' ? '' : '/' + seite);
   const brauchtNetz = seite => ['netz', 'ortsstammbaeume'].includes(seite);
+  const verfuegbar = seite => seite === 'zeitmaschine' ? ort.value === 'Horneburg'
+    : !brauchtNetz(seite) || window.ofbNetze.includes(ort.value);
   function anzeigen() {
     const [ortsteil, pfad, thema] = location.hash.slice(1).split('/');
     const bereich = pfad === 'netz' && history.state?.seite === 'uebersicht' ? 'uebersicht' : pfad;
@@ -34,12 +36,15 @@
     const kreis = ort.value === 'Kreis';
     window.ofbZeige();
     const mitNetz = window.ofbNetze.includes(ort.value);
-    const seite = [...links].some(a => a.dataset.seite === bereich) && (!brauchtNetz(bereich) || mitNetz)
+    const seite = [...links].some(a => a.dataset.seite === bereich) && verfuegbar(bereich)
       ? bereich : 'uebersicht';
+    if (document.body.dataset.bereich === 'zeitmaschine' && seite !== 'zeitmaschine') {
+      window.dispatchEvent(new Event('zeitmaschine:verlassen'));
+    }
     document.body.dataset.bereich = seite;
     for (const a of links) {
       const ziel = a.dataset.seite;
-      a.hidden = brauchtNetz(ziel) && !mitNetz;
+      a.hidden = !verfuegbar(ziel);
       a.href = adresse(ziel);
       if (ziel === seite) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
@@ -64,7 +69,7 @@
     }
     const sichtbar = aktiv ? [aktiv[0]]
       : seite === 'quellen' ? ['stand', 'methode']
-      : brauchtNetz(seite) ? [seite]
+      : brauchtNetz(seite) || seite === 'zeitmaschine' ? [seite]
       : ['entdecken', 'jahre', 'quellzeit', mitNetz ? 'netz' : 'monate'];
     for (const abschnitt of abschnitte) {
       abschnitt.hidden = !sichtbar.includes(abschnitt.id);
@@ -77,7 +82,7 @@
   }
   ort.addEventListener('change', () => {
     const seite = document.body.dataset.bereich;
-    const ziel = brauchtNetz(seite) && !window.ofbNetze.includes(ort.value) ? 'uebersicht' : seite;
+    const ziel = verfuegbar(seite) ? seite : 'uebersicht';
     const thema = location.hash.split('/')[2];
     window.ofbZeige();
     const behalten = seiten[ziel]?.some(([id]) => id === thema && !document.querySelector('#' + id + ' [data-draw]').hidden);

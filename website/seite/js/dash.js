@@ -13,6 +13,7 @@
 window.dash = (() => {
   const QUELLEN = {
     jahre: 'daten/jahre.csv',
+    zeitmaschine: 'daten/zeitmaschine/index.json',
     monate: 'daten/monate.csv',
     familien: 'daten/familien.csv',
     familien_jahrzehnte: 'daten/familien_jahrzehnte.csv',
