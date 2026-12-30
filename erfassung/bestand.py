@@ -37,8 +37,9 @@ def fertig(pfad, sig):
 
 
 def ziel(ort, art):
-    if ort.name == "ahsen" and art in ("taufen", "heiraten"):
-        return ort / f"{art}_ahsen_alle.csv"
+    # Bei zusammengeführten Belegen enthält nur der Gesamtbestand jede einzelne ID.
+    if (ort.name, art) in {("datteln", "taufen"), ("ahsen", "taufen"), ("ahsen", "heiraten")}:
+        return ort / f"{art}_{ort.name}_alle.csv"
     return ort / f"{art}_{ort.name}.csv"
 
 
