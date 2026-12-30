@@ -1,0 +1,38 @@
+DAT_KB016-101-01|101||eod. 27 Mart|1807-03-27|Cath. Els.|w|Henr.|Jochem dti Schoper Goos||An. Mar.|Hülsman dto Benterbusch|Herm. Ahlenbrinck|Els. Hülsman dta Benterbusch|||Leg., „eod.“ bezieht sich auf den 27. März auf Bild 100, am Rand „Benterbusch“ durchgestrichen, darunter „Schopergoos“|0.00 0.025 0.51 0.094
+DAT_KB016-101-02|101||eod. 27 Mart|1807-03-27|An. Mar. Elsb.|w|Theod.|Schoman||Mar. Gert.|Hofman|Henr. Hofman|An. Mar. Möller dta Bilman|||Leg.|0.00 0.09 0.51 0.143
+DAT_KB016-101-03|101||31 Mart|1807-03-31|An. Elisb.|w|Franc|Island||Elisb.|Schlipsman|Henr. Schlipsman|Elsb. Möller dta Engelskamp|||Leg.|0.00 0.139 0.51 0.19
+DAT_KB016-101-04|101||3 Apl|1807-04-03|An. Mar. Elsb.|w|Georg Henr.|Stimberg||Angla|Haxel|Henr. Stimberg|An. Mar. Elsb. Middelman dta Haxel|||Leg.|0.00 0.186 0.51 0.242
+DAT_KB016-101-05|101||5 Apl|1807-04-05|Stephan|m|Theod. Henr.|Beickman||Mar. Soph.|Blegger|Steph. Mengelkamp|Mar. Backman dta Boerman|||Leg., beim Vater erste Schreibform durchgestrichen|0.00 0.235 0.51 0.315
+DAT_KB016-101-06|101||7 Apl|1807-04-07|Joes Ferd.|m|Franc|Quinkenstein||An. Mar.|Hölken|Ferd. Hölken|An. Mar. Geldman dta Quinkenstein|||Leg.|0.00 0.309 0.51 0.36
+DAT_KB016-101-07|101||10 Apl|1807-04-10|Joes Henr.|m|Herm.|Strathaus dti Berger||Elsb.|Berger|Joe Henr. Lück|Clara Döbbeling|||Leg.|0.00 0.357 0.51 0.408
+DAT_KB016-101-08|101||24 Apl|1807-04-24|Theod Wilh.|m|Jois Theod.|Rehr dti Wigenester||Elis.|Abbenhard|Henr. Wilh. Abbenhard dto Höver|An. Mar. Rehr|||Leg.|0.00 0.405 0.51 0.465
+DAT_KB016-101-09|101||8 Maj|1807-05-08|Franc Henr.|m|Wilh.|Overhach||Gert.|Schlips|Henr. Overhaich|An. Mar. Schlips|||Leg.|0.00 0.457 0.51 0.512
+DAT_KB016-101-10|101||14 Maj|1807-05-14|Joes Bernd|m|Jois Nicol.|Charpfalz||Marg.|Schröder|Joe Henr. Hüser|An. Berndna Schröder|||Leg.|0.00 0.501 0.51 0.558
+DAT_KB016-101-11|101||17 Maj|1807-05-17|Henricus|m|Henr.|Geisman dti Wilmsman||Angla|Herms|Henr. Schoper dto Lettman|Mar Cath. Wilms|||Leg.|0.00 0.554 0.51 0.605
+DAT_KB016-101-12|101||28 Maj|1807-05-28|An. Mar. Franc.|w|Henr. Wilh.|Wehlman||An. Mar.|Breuckman|Henr. Wehlman|Franca Brinckman dta Beste|||Leg.|0.00 0.60 0.51 0.655
+DAT_KB016-101-13|101||29 Maj|1807-05-29|An. Mar. Cath.|w|Bernd Wilh.|Kortendick||Mar. Cath.|Siman|Pet. Lathe|Mar. Cath. Hottenkamp dta Siman|||Leg.|0.00 0.649 0.51 0.694
+DAT_KB016-101-14|101||30 Maj|1807-05-30|An. Mar. Cath.|w|Jois Henr.|Wiesman||Elsb.|Sibel|Bernd Theod. Haxel|An. Gert. Grage dta Lüketerfeld|||Leg.|0.00 0.689 0.51 0.757
+DAT_KB016-101-15|101||7 Jun|1807-06-07|Joes Henr.|m|Henr.|Honacker dti Mushof?||Angla Elisb.|Möcklinghof|Joe Henr. Boners|Elsb. Honacker dta Fimpler||Vater_NN|Leg.|0.00 0.753 0.51 0.804
+DAT_KB016-101-16|101||13 Jun|1807-06-13|Henr. Wilh.|m|Henr.|Winkelman dti Sonntag||Cath.|Haxel|Wilh. Haxel dto Lathe|Elsb. Winkelman dta Speickbrock|||Leg.|0.00 0.796 0.51 0.869
+DAT_KB016-101-17|101||eod. 13 Jun|1807-06-13|Theod Wilh.|m|Casp.|Winkels||Clara|Schoman|Theod. Wilh. Schoman|An. Cath. Kersen dta Abbenhard||Bemerkung|Leg., blasser Zusatz „Funke?“ unter Randnamen|0.00 0.858 0.51 0.898
+DAT_KB016-101-18|101||15 Jun|1807-06-15|Joes Henr.|m|Herm.|Hövener||Mar. Cath.|Hofman|Henr. Hofman|Christina Eickels|||Leg.|0.00 0.893 0.51 0.941
+DAT_KB016-101-19|101|97|17 Jun|1807-06-17|Mar. Els.|w|Jois Henr.|Bilman dti Möller||An. Mar.|Freirich|Wilh. Bilman dto Möller|An. Mar. Elis. Freirich|||Leg.|0.49 0.02 1.00 0.072
+DAT_KB016-101-20|101|97|18 Jun|1807-06-18|Gerd Henr.|m|Jois Henr.|Bömers||An. Mar.|Immekamp|Gerd Henr. Immekamp|An. Mar. Bömer|||Leg.|0.49 0.07 1.00 0.119
+DAT_KB016-101-21|101|97|22 Jun|1807-06-22|Pet. Jos.|m|Henr.|Funcke||Elisb.|Quaast|Pet. Jos. Quaast|Cath. Elisb. Funcke|||Leg.|0.49 0.115 1.00 0.162
+DAT_KB016-101-22|101|97|26 Jun|1807-06-26|An. Mar. Gert.|w|Jois Herm.|Ritter||Angla|Peveling|Pet. Peveling|Gert. Peveling dta Grage|||Leg.|0.49 0.154 1.00 0.204
+DAT_KB016-101-23|101|97|2 Jul|1807-07-02|Berndna|w|Wilh.|Nethövel||An. Cath.|Wenzler|Melch. Nethövel|Elisb. Wenzler dta Bonneman|||Leg.|0.49 0.201 1.00 0.25
+DAT_KB016-101-24|101|97|5 Jul|1807-07-05|An. Mar. Cath. Els.|w|Wilh.|Schneider||Els.|Rehr|Wilh. Schneider|An. Cath. Rehr|||Leg.|0.49 0.247 1.00 0.295
+DAT_KB016-101-25|101|97|26 Jul|1807-07-26|Mar. Cath. Friderica|w|Herm.|Bitter||An. Marg.|Böker|Jacobo Witte|Mar. Cath. Friderica Beste|||Leg.|0.49 0.289 1.00 0.334
+DAT_KB016-101-26|101|97|27 Jul|1807-07-27|An. Mar. Els.|w|Wilh.|Schumacher||Christna|Schefsinck?|Wilh. Kamp|An. Mar. Hetter dta Lobeck||Mutter_NN|Leg.|0.49 0.328 1.00 0.379
+DAT_KB016-101-27|101|97|30 Jul|1807-07-30|Joes Herm. Henr.|m|Theod.|Möller dtus Hofstede||Gertrudis|Welker|Pet. Peveling|Cath. Elsb. Storck dta Burman|||Leg.|0.49 0.37 1.00 0.419
+DAT_KB016-101-28|101|97|eod. 30 Jul|1807-07-30|An. Mar. Franca Antta|w|Franc|Witte||Antta|Luthe|Franc Witte|An. Mar. Brinckman dta Lathe|||Leg.|0.49 0.414 1.00 0.463
+DAT_KB016-101-29|101|97|5 Aug|1807-08-05|Mar. Xtna Sopha|w|Gerd|Leinweber||Elsb.|Jochem|Herm. Funke|Xtna Sindern|||Leg.|0.49 0.453 1.00 0.505
+DAT_KB016-101-30|101|97|eod. 5 Aug|1807-08-05|Mar. Franca|w|Jois Theod.|Viehof||Agn.|Vogdes|D. Joe Henr. Füchten Med. Doct.|Mar. Cath. Viehoff|||Leg.|0.49 0.498 1.00 0.551
+DAT_KB016-101-31|101|97|22 Aug|1807-08-22|An. Mar.|w|Jois Henr.|Grölken||Angla|Möller|Bernd Henr. Hölscher|An. Mar. Möller|||Leg.|0.49 0.546 1.00 0.591
+DAT_KB016-101-32|101|97|24 Aug|1807-08-24|Franc Bartholm.|m|Gerd|Peveling||Franca|Wiesman|Franc Witte|An. Mar. Schlüter dta Peveling|||Leg.|0.49 0.586 1.00 0.636
+DAT_KB016-101-33|101|97|29 Aug|1807-08-29|Angla Elisb.|w||||Mar. Cath.|Speickbrock|Joe Henr. Leineweber dto Sontag|Elisb. Börger|||illeg., ohne Randnamen|0.49 0.629 1.00 0.71
+DAT_KB016-101-34|101|97|1ma 7br|1807-09-01|Joes Jos.|m|Jois Henr.|Leve||Elisb.|Tillman|Joe Jos. Tillman|Elisb. Bens|||Leg.|0.49 0.707 1.00 0.747
+DAT_KB016-101-35|101|97|3 7br|1807-09-03|An. Elsb.|w|Pet.|Leineweber||Angla|Leneken|Henr. Leneken|Elisb. Leineweber|||Leg.|0.49 0.745 1.00 0.792
+DAT_KB016-101-36|101|97|5. 7br|1807-09-05|Mar. Franca|w|Wilh.|Sandhove||Mar. Jos.|Witte|Jacobo Witte|An. Mar. Brinckman dta Schulte Belkem|||Leg.|0.49 0.787 1.00 0.845
+DAT_KB016-101-37|101|97|6. 7br|1807-09-06|Cath. Berndna|w|Wilh.|Lohlman dti Dorfschult||Mar. Gert.|Uphoff|Joe Lohlman dto Schütman|Cath. Els. Uphoff|||Leg.|0.49 0.836 1.00 0.892
+DAT_KB016-101-38|101|97|15. 7br|1807-09-15|Mar. Franc|w|Franc|Kordman||An. Mar.|Grim|Joe Henr. Grim|Angela Köster dta Kordman|||Leg.|0.49 0.88 1.00 0.93

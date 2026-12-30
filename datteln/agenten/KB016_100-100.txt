@@ -1,0 +1,32 @@
+DAT_KB016-100-01|100|95a|1ma Jaa|1807-01-01|An. Mar.|w|Henr.|Hötting||Gertrudis|Ebbinghaus|Melch. Schreiber|Marg. Elfert|||Leg., „Goos“ durchgestrichen, „Hötting“ darüber im Eintrag und am Rand|0.00 0.018 0.51 0.085
+DAT_KB016-100-02|100|95a|2 Jaa|1807-01-02|An. Mar.|w|Petri|Kalthof||Elisb.|Stromberg|Pet. Kalthof|An. Mar. Witte dta Stromberg|||Leg.|0.00 0.081 0.51 0.131
+DAT_KB016-100-03|100|95a|3 Jaa|1807-01-03|Joes Christoph.|m|Casp.|Lothof||Gert.|Storck|Christoph. Hauschmidt|Gert. Strang dta Schulte|||Leg.|0.00 0.123 0.51 0.181
+DAT_KB016-100-04|100|95a|6 Jaa|1807-01-06|Mar. Franca|w|Bernd Theod.|Liethman||Elisb.|Gehrman|Wilh. Friding|Cath. Els. Brune dta Hünewinkel|||Leg.|0.00 0.172 0.51 0.252
+DAT_KB016-100-05|100|95a|7 Jaa|1807-01-07|An. Mar. Cath.|w|Henr.|Böker||Elsb.|Winterberg|Wilh. Lobeck dto Hölscher|An. Mar. Frischer dta Winterberg|||Leg., Randzusatz Nethövel|0.00 0.246 0.51 0.322
+DAT_KB016-100-06|100|95a|8 Jaa|1807-01-08|Xtna Cath. Elsb.|w|Pet.|Forck||Mar. Cath.|Brune|Franc Büsslinghof|Xtna Siman dta Kivitt|||Leg.|0.00 0.316 0.51 0.365
+DAT_KB016-100-07|100|95a|12 Jaa|1807-01-12|Theod. Wilh.|m|Bernd Wilh.|Schoman||An. Mar.|Reuter|Theod. Wilh. Schoman|An. Mar. Els. Piper dta Reuter|||Leg., bei der Patin „Schoman“ durchgestrichen, „Reuter“ danach|0.00 0.363 0.51 0.435
+DAT_KB016-100-08|100|95a|14 Jaa|1807-01-14|An. Mar. Cath.|w|Vinc.|Gutzloe||Mar. Cath.|Spikerhof|Henr. Spikerhoff|Mar. Cath. Gutzloe dta Fimpler|||Leg.|0.00 0.433 0.51 0.503
+DAT_KB016-100-09|100|95a|eod. 14 Jaa|1807-01-14|Joes Henr.|m|Theod Wilh.|Kötter||An. Mar.|Niehaus|Joe Henr. Hölken dto Mölken|An. Mar. Niehaus|||Leg.|0.00 0.498 0.51 0.569
+DAT_KB016-100-10|100|95a|17 Jaa|1807-01-17|An. Mar. Angla Els.|w|Henr.|Eickhof||Angla|Mehring|Theod. Bilke dto Kuhlman|Elsb. Schaper dta Hölscher|||Leg.|0.00 0.564 0.51 0.652
+DAT_KB016-100-11|100|95a|22 Jaa|1807-01-22|Mar. An.|w|Wilh.|Witte||Mar. Franc|Gutzloe|Wilh. Gutzloe|An. Mar. Witte dta Stromberg|||Leg.|0.00 0.649 0.51 0.698
+DAT_KB016-100-12|100|95a|23 Jaa|1807-01-23|Joes Theod|m|Henr.|Rensman dti Schulte Belkem||An. Mar.|Brinckman|Joe Theod. Siman|Mar. Franc Brinckman dta Beste|||Leg.|0.00 0.694 0.51 0.766
+DAT_KB016-100-13|100|95a|29 Jaa|1807-01-29|An. Mar. Angla Els.|w|Bernd Wilh.|Michels||Angla Eli.|Lettman|Henr. Lettman|Elsb. Michels dta Schwein|||Leg.|0.00 0.76 0.51 0.812
+DAT_KB016-100-14|100|95a|1 Febr|1807-02-01|Joes Theod|m|Wilh.|Nierman||Angla|Schoman|Theod. Schoman|Dorothea Remmelman dta Nierman|||Leg., „Dorothea“ als Korrektur über dem Namen der Patin|0.00 0.808 0.51 0.869
+DAT_KB016-100-15|100|95a|4 Febr|1807-02-04|Joes Philip|m||||Mar. Cath.|Brinckman dta Berlekamper?|Philip Klauke|An. Mar. Marg. Bellendorf||Mutter_NN|illeg., ohne Randnamen|0.00 0.861 0.51 0.941
+DAT_KB016-100-16|100|96|8 Febr|1807-02-08|Joes Henr.|m|Herm.|Funcke||Angla|Specht|Joe Henr. Specht|Xtna Elsb. Lyshof? dta Funcke||Pate2|Leg.|0.49 0.022 1.00 0.079
+DAT_KB016-100-17|100|96|26 Febr|1807-02-26|Mar. Christna|w|Brend Henr.|Breuer||Gert.|Witte|Michel Möcklinghoff|Mar. Xtna Witte|||Leg.|0.49 0.074 1.00 0.124
+DAT_KB016-100-18|100|96|3 Mart|1807-03-03|Mar. Franca|w|Gerardi|Friding||An. Mar.|Sandhove|Ernsto Melch. Friding|Mar. Cath. Auverkamp dta Sandhove|||Leg.|0.49 0.117 1.00 0.167
+DAT_KB016-100-19|100|96|eod. 3 Mart|1807-03-03|Joes Henr. Wilh.|m|Jois Theod.|Haxel||An. Mar.|Middelman|Henr. Middelman|Mar. Cath. Stimberg|||Leg.|0.49 0.161 1.00 0.213
+DAT_KB016-100-20|100|96|eod. 3 Mart|1807-03-03|Joes Theod|m|Jois Henr.|Haverman dti Hansken||Gert.|Honacker|Joe Theod. Honacker|An. Mar. Hansken dta Mushof?||Pate2|Leg.|0.49 0.204 1.00 0.278
+DAT_KB016-100-21|100|96|5 Mart|1807-03-05|Franc Theod|m|Theod. Wilh.|Koch||An. Marg.|Witte|Franc Theod. Witte|Mar. Franca Remmelman dta Koch|||Leg.|0.49 0.273 1.00 0.33
+DAT_KB016-100-22|100|96|eod. 5 Mart|1807-03-05|Gerard Henr.|m|Henr.|Heidkamp||Xtna|Möllers|Gerd Henr. Hetter|Cath. Marg. Heidkamp|||Leg.|0.49 0.324 1.00 0.367
+DAT_KB016-100-23|100|96|14 Mart|1807-03-14|Henr. Wilh.|m|Anton|Specht||An. Elisb.|Frombach|Henr. Wilh. Frombach|Angla Springmühl dta Sprungoram?||Pate2, Bemerkung|Leg., kleiner Zusatz über Henr. (unleserlich ?)|0.49 0.363 1.00 0.418
+DAT_KB016-100-24|100|96|eod. 14 Mart|1807-03-14|Steph. Amandus|m|Theod.|Gutzloe||Marg.|Peters|Steph. Gutzloe|Mar. Cath. Brune dta Hünewinkel|||Leg.|0.49 0.415 1.00 0.464
+DAT_KB016-100-25|100|96|18 Mart|1807-03-18|Mar. Bernd. Marg.|w|Herm.|Dickhöver||Angla|Schulte dto Klauke|Wilh. Schulte|Marg. Feldman dta Dickhöver|||Leg., Randname Dickhöver dta Klauke|0.49 0.458 1.00 0.515
+DAT_KB016-100-26|100|96|eod. 18 Mart|1807-03-18|Joes Herm. Theod.|m|Theod.|Rusche||Mar. Cath.|Rehr|Henr. Bömer|Mar. Cath. Haxel dta Rensman|||Leg.|0.49 0.508 1.00 0.559
+DAT_KB016-100-27|100|96|eod. 18 Mart|1807-03-18|Angla Gert. Els.|w|Joseph|Schulte||Gert.|Peveling dto Grage|Jos. Stoltenbur|Elsb. Geisman dta Peveling|||Leg., Randname Schulte dta Grage|0.49 0.552 1.00 0.609
+DAT_KB016-100-28|100|96|eod. 18 Mart|1807-03-18|Bernd|m|Jois Herm.|Sindern||Mar. Elsb.|Haxel|Bernd Theod. Haxel|Mar. Elsb. Hauve|||Leg.|0.49 0.603 1.00 0.654
+DAT_KB016-100-29|100|96|22 Mart|1807-03-22|Mar. Franc Elis.|w|Franc|Döbbeler||Mar. Eva Christina||Godfrid Deune|Mar. Elsb. Storck dta Burman|||Leg.|0.49 0.647 1.00 0.713
+DAT_KB016-100-30|100|96|24 Mart|1807-03-24|Joes Henr.|m|Bernd Wilh.|Wulfinghof||Mar.|Honacker dto Mushof?|Henr. Luhof dto Wulfinghof|Mar. Cath. Wildöer dta Mushof?||Mutter_NN, Pate2|illeg., „Patris Bernd Wilh. Wulfinghof ex propria mihi Pastori facta confessione“|0.49 0.701 1.00 0.783
+DAT_KB016-100-31|100|96|27 Mart|1807-03-27|Joes Bernd Theod.|m||||Elisb.|Rensman|Theod. Barsteder?|Gert. Schaper dta Winkelman||Pate1|illeg., ohne Randnamen|0.49 0.775 1.00 0.852
+DAT_KB016-100-32|100|96|eod. 27 Mart|1807-03-27|Angla Elisb.|w||||Angla Elsb.|Frigge|Henr. Heimgarten|Cath. Möller||Bemerkung|illeg., ohne Randnamen, „Böhler?“ über dem Namen der Mutter|0.49 0.845 1.00 0.921
