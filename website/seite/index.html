@@ -15,6 +15,7 @@
 <script src="js/beziehungsdiagramm.js"></script>
 <script src="js/personenbelege.js"></script>
 <link rel="stylesheet" href="css/ansicht.css">
+<link rel="stylesheet" href="css/entdecken.css">
 </head>
 <body>
 <main id="dash-root">
@@ -86,6 +87,15 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
         </svg>
         <div>Ortsfamilienbücher<small>Kreis Recklinghausen</small></div>
       </div>
+      <div class="kopf-suche-wrap" data-draw="kopfsuche">
+        <div class="kopf-suche-feld">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+          <input id="kopf-suche" type="search" autocomplete="off" placeholder="Suchen: Name, Jahr, Beruf, Ort …" aria-label="Schnellsuche in Personen, Namen, Jahren, Berufen, Todesursachen und Orten">
+          <kbd class="kopf-suche-kbd" aria-hidden="true">/</kbd>
+          <button id="kopf-suche-clear" class="ent-clear" type="button" hidden aria-label="Suche leeren">×</button>
+        </div>
+        <div id="kopf-suche-panel" class="kopf-suche-panel ent-ergebnisse" hidden aria-live="polite"></div>
+      </div>
       <select class="dash-select" id="ofb" aria-label="Ort oder Kreis wählen">
         <option>Horneburg</option><option>Datteln</option><option>Waltrop</option><option>Ahsen</option><option>Oer</option>
         <option value="Kreis">Kreis Recklinghausen</option>
@@ -124,6 +134,14 @@ window.ofbZeige = () => {
   document.querySelectorAll('[data-ort]').forEach((e) => { e.hidden = !e.dataset.ort.split(' ').includes(o); });
 };
 </script>
+
+  <section class="ofb-card" id="entdecken">
+    <div class="ent-kopf">
+      <h2>Entdecken &amp; Suchen</h2>
+      <p class="ent-untertitel">Ein Einstieg für alle Daten: nach Personen, Familiennamen, Jahren, Berufen, Todesursachen, Orten oder Auswertungen suchen – oder direkt über eine Geschichte aus dem Bestand starten.</p>
+    </div>
+    <div class="ent-suche-box" data-draw="entdecken" data-source="entdecken"></div>
+  </section>
 
   <section class="ofb-card" id="jahre">
     <div class="diagrammkopf">
@@ -3202,6 +3220,7 @@ fetch('daten/stand.json').then((r) => r.json()).then((s) => {
 </main>
 <script src="js/wikitree.js"></script>
 <script src="js/ortsstammbaeume.js"></script>
+<script src="js/entdecken.js"></script>
 <script src="js/navigation.js"></script>
 </body>
 </html>

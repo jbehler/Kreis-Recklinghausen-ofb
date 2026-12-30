@@ -15,7 +15,7 @@
   const links = document.querySelectorAll('[data-seite]');
   const abschnitte = document.querySelectorAll('.ofb > section, #methode');
   for (const abschnitt of abschnitte) {
-    if (['netz', 'jahre', 'quellzeit', 'stand', 'methode'].includes(abschnitt.id)) continue;
+    if (['entdecken', 'netz', 'jahre', 'quellzeit', 'stand', 'methode'].includes(abschnitt.id)) continue;
     const hinweise = abschnitt.querySelectorAll(':scope > p.ofb-note');
     if (!hinweise.length) continue;
     const details = document.createElement('details');
@@ -65,13 +65,14 @@
     const sichtbar = aktiv ? [aktiv[0]]
       : seite === 'quellen' ? ['stand', 'methode']
       : brauchtNetz(seite) ? [seite]
-      : ['jahre', 'quellzeit', mitNetz ? 'netz' : 'monate'];
+      : ['entdecken', 'jahre', 'quellzeit', mitNetz ? 'netz' : 'monate'];
     for (const abschnitt of abschnitte) {
       abschnitt.hidden = !sichtbar.includes(abschnitt.id);
       if (!abschnitt.hidden) {
         for (const el of abschnitt.querySelectorAll('[data-draw]')) dash.draw(el.dataset.draw);
       }
     }
+    dash.draw('kopfsuche');
     if (seite !== 'uebersicht') dash.draw('lead');
   }
   ort.addEventListener('change', () => {

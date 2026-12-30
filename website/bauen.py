@@ -1811,6 +1811,17 @@ def main():
     ds_entscheidungen(daten)
     ds_quellen_zeit(daten, ds_quellen(daten))
     wikitree = ds_wikitree(daten)
+    import entdecken
+    entdecken.bauen(
+        daten,
+        erg=erg,
+        wolke=wolke,
+        lies=lies,
+        hor_ofb=hor_ofb,
+        ist_totgeburt=ist_totgeburt,
+        ahsen_pids=ahsen_pids,
+        aktiv_kreis=aktiv,
+    )
     katalog = {}
     if not a.ohne_netz:
         stamm = {}
