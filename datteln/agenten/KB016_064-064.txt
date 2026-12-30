@@ -1,0 +1,24 @@
+DAT_KB016-064-01|64||29na febr.|1796-02-29|Bernd Franc Joseph|m|Jois Henr.|Grim||Elisb.|Leichtenfeld|Bernd Breiman dto Winkelman|Mar. Franc Schulte Ostrop dta Schulte Hubbert|||Leg.|0.00 0.027 0.49 0.131
+DAT_KB016-064-02|64||8va Martij|1796-03-08|Franc|m|Henr.|Rodman||Angla|Köster|Franc Theod. Witte|Angla Küper dta Bockman|||Leg.|0.00 0.132 0.49 0.203
+DAT_KB016-064-03|64||9na Mart.|1796-03-09|David Jacob. Henr.|m|Jois Henr.|Hünewinkel||Mar. Cath.|Brune|Jacob Davide Reinerd|Mar. Elisb. Brune|||Leg.|0.00 0.204 0.49 0.278
+DAT_KB016-064-04|64||16 Mart.|1796-03-16|Mar. Gertrud|w|Wilh.|Düping dti Möller||Mar. Marg.|Diekhöfer|Casp. Westhof dto Hamphof|Mar. Gert. Jochem dta Düping|||Leg.|0.00 0.279 0.49 0.352
+DAT_KB016-064-05|64||17 Mart.|1796-03-17|An. Mar. Angl. Elisb.|w|Herm.|Sinderen||Elisb.|Hauvel|Wilh. Holzumberg|Elisb. Sinderen|||Leg.; Wilh. über Herm. beim Vater ergänzt|0.00 0.353 0.49 0.405
+DAT_KB016-064-06|64||19 Mart.|1796-03-19|Joes Joseph Henr.|m|Jois Henr.|Möller dti Brune||Mar. Cath.|Breuckman|Henr. Celle|Elisb. Breuckman dta Venneman|||Leg.|0.00 0.406 0.49 0.474
+DAT_KB016-064-07|64||24 Mart.|1796-03-24|Mar. Cath.|w|Theod. Herm.|Dieckhauer?||Angla|Schulte Bokum dta Klauke|Luca Schulte Bokum dto Klauke|Mar. Cath. Luthe dta Löerman||Vater_Nachname,Bemerkung|Leg.; Luthe gestrichen und Dieckhauer? ergänzt, Randnummer 30|0.00 0.475 0.49 0.549
+DAT_KB016-064-08|64||26 Mart.|1796-03-26|An. Mar.|w|Jois Wilh.|Scharman||An. Mar.|Kords|Josepho Uphof dto Berenbrock|An. Mar. Overhaick dta Wehlman|||Leg.; Randnummer 31|0.00 0.55 0.49 0.63
+DAT_KB016-064-09|64||27 Mart.|1796-03-27|An. Mar. Cath.|w|Jois Wilh.|Geisman||Mar. Agnetis|Breuckman dta Grashonacker|Wilh. Breuckman dto Honacker|Mar. Cath. Brinkman dta Stromm|||Leg.|0.00 0.631 0.49 0.709
+DAT_KB016-064-10|64||28 Mart.|1796-03-28|Angla Berndna|w|Jois Henr.|Schoman dti Lobeck||Elisb.|Hetter|Joe Schoman|Angla Wenker|||Leg.|0.00 0.71 0.49 0.774
+DAT_KB016-064-11|64||1ma Apl.|1796-04-01|Joes Theod.|m|Jois|Schoman||An. Mar.|Lindel|Joe Theod. Speckbrock|An. Mar. Schoman|||Leg.; Randzusatz Schaemann|0.00 0.775 0.49 0.839
+DAT_KB016-064-12|64||3 Apl.|1796-04-03|Angela Elisb.|w|Vinc.|Kanzler||Mar. Cath.|Ellerman|Christoph. Boddeman|Angela Elisb. Ellerman|||Leg.|0.00 0.84 0.49 0.92
+DAT_KB016-064-13|64|60|9ta Apl.|1796-04-09|Joes Henr.|m|Christoph.|Heidman||Mar. Sibilla|Specht|Joe Henr. Möller dto Brune|An. Mar. Demans dta Halstrick dta Melchers|||Leg.|0.48 0.022 1.00 0.104
+DAT_KB016-064-14|64|60|12 Apl.|1796-04-12|Joes Steph.|m|Melch.|Nethövel||Christ. Elisb.|Otterpohl|Steph. Hüser|An. Cath. Nethövel|||Leg.|0.48 0.105 1.00 0.168
+DAT_KB016-064-15|64|60|15 Apl.|1796-04-15|Joes Henr.|m|Jois Henr.|Winterberg||An. Christ.|Heidkamp|Joe Henr. König|Cath. Winterberg|||Leg.; Randnummer 37|0.48 0.169 1.00 0.222
+DAT_KB016-064-16|64|60|17 Apl.|1796-04-17|An. Mar. Gert.|w|Jois Henr.|Küper||An. Gert.|Honacker|Christo Boddeman|Cath. Gert. Welker dta Schulte|||Leg.|0.48 0.223 1.00 0.299
+DAT_KB016-064-17|64|60|18 Apl.|1796-04-18|An. Mar. Elisb.|w|Jois Henr.|Luthe||An. Mar.|Brinkman|Joe Henr. Rensman dto Schulte|Mar. Elisb. Schulte Düping|||Leg.|0.48 0.30 1.00 0.38
+DAT_KB016-064-18|64|60|23 Apl.|1796-04-23|An. Mar. Marg.|w|Henr.|Ruhof dti Wulfinghof||Mar. Agnet.|Drüing|Wilh. Drüing|An. Marg. Hötting dta Wulfinghof|||Leg.|0.48 0.381 1.00 0.458
+DAT_KB016-064-19|64|60|27 Apl.|1796-04-27|Mar. Berndna|w|Jois Theod.|Schorl||Angla|Casman|An. Mar. Schorl|Pet. Ohm dto Gelleman|||Leg.|0.48 0.459 1.00 0.511
+DAT_KB016-064-20|64|60|29 Apl.|1796-04-29|An. Mar. Marg.|w|Gerardi|Immekamp||Gert.|Schlüter|Steph. Hüser|An. Marg. Schlüter dta Immekamp|||Leg.|0.48 0.512 1.00 0.584
+DAT_KB016-064-21|64|60|30 Apl.|1796-04-30|An. Mar. Elisb.|w|Jois Henr.|Lammert||An. Cath.|Hüser|Conrado Holzumberge dto Fimpeler|An. Mar. Albert dta Casman dta Kötter|||Leg.|0.48 0.585 1.00 0.664
+DAT_KB016-064-22|64|60|3tia Maji|1796-05-03|Joes Henr.|m|Jois Theod.|Kampman||Elisb.|Stoltenbar dta Lüken|Joe Henr. Stoltenbar|Gert. Bathe|||Leg.|0.48 0.665 1.00 0.734
+DAT_KB016-064-23|64|60|4ta Maji|1796-05-04|Henr. Nicol.|m|Henr.|Hülsman dti Berkenhöver||Angla Elisb.|Möller|Henr. Nicol. Hülsman|Elisb. Möller|||Leg.|0.48 0.735 1.00 0.806
+DAT_KB016-064-24|64|60|6 Maji|1796-05-06|An. Mar. Gert.|w|Herm.|Loekman||An. Mar.|Philips|Georg. Löckman dto Lensman|Mar. Gert. Leneman dta Lötte|||Leg.|0.48 0.807 1.00 0.897

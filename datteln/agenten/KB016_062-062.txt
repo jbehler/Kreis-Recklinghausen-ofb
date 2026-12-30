@@ -1,0 +1,21 @@
+DAT_KB016-062-01|62||30ma Aug.|1795-08-30|Joes Bernd|m|Jois Theod.|Burstede||An. Gert.|Philips|Joe Bernd Lammert|Angla Burstede|||Leg.|0.00 0.032 0.49 0.099
+DAT_KB016-062-02|62||2da 7bris|1795-09-02|Maximilianus Adolph|m|Caroli|Buckelkamp||Adelh.|Schulz|Engelb. Bruns|Mar. Cath. Vethack|||Leg.|0.00 0.10 0.49 0.183
+DAT_KB016-062-03|62||ead. 2. 7bris|1795-09-02|Theod. Wilh.|m|Bernd Henr.|Hockenbring||An. Cath.|Leichtenfeld|Wilh. Hockenbring|Cath. Marg. Seibman|||Leg.|0.00 0.184 0.49 0.263
+DAT_KB016-062-04|62||3ta 7br.|1795-09-03|An. Mar. Cath.|w|Bernd.|Heidfeld dti Klimbt||An. Mar.|Kalthaus dto Rehr|Joe Grosheidfeld|An. Cath. Hülsman dta Kalthaus||Bemerkung|Leg.; Kleiner Zusatz hinter Kalthaus „Henrici?“|0.00 0.264 0.49 0.384
+DAT_KB016-062-05|62||6ta 7br.|1795-09-06|Joes Bernd|m|Jois Bernd|Freyhof||Angla|Boddeman|Joe Henr. Delhaus|Angla Ohm|||Leg.|0.00 0.385 0.49 0.461
+DAT_KB016-062-06|62||ead. 6. 7br.|1795-09-06|Christna Berndna|w|Theod. Henr.|Venneman?||Christ.|Siman|Everhardo Venneman|Christina Laubeck||Vater_Nachname|Leg.|0.00 0.462 0.49 0.548
+DAT_KB016-062-07|62||20ma 7bris|1795-09-20|Joes Wern.|m|Jois Herm.|Siman||An. Cath.|Rensman|Joe Wern. Rechtman|An. Cath. Siman dta Eichhofer|||Leg.|0.00 0.549 0.49 0.63
+DAT_KB016-062-08|62||27ma 7br.|1795-09-27|An. Mar. Sibl.|w|Jois Henr.|Wiesman||Elisb.|Siebel|Wilh. Schumacher|Mar. Sibl. Wiesman dta Schulte Bösing|||Leg.|0.00 0.631 0.49 0.714
+DAT_KB016-062-09|62||25ta 8bris|1795-10-25|Mar. Marg.|w||||An. Gert.|Goos|Joe Henr. Goos|An. Marg. Sontag dta Linneweber|||Illegitima|0.00 0.715 0.49 0.795
+DAT_KB016-062-10|62||1ma 9bris|1795-11-01|Franc Henr.|m|Gerardi|Immekamp||Elisb.|Offer|Franc Henr. Niehaus|An. Elisb. Otten dta Buthman|||Leg.|0.00 0.796 0.49 0.878
+DAT_KB016-062-11|62||2da 9bris|1795-11-02|Angla Elisb.|w|Franc Joseph|Rothman||Mar. Cath.|Seibman|Joe Seibman|Angla Weshof? dta Rothman||Pate2|Leg.|0.00 0.879 0.49 0.956
+DAT_KB016-062-12|62|58|8va 9bris|1795-11-08|An. Mar. Cath.|w|Adolp|Ceveling||An. Elisb.|Wehlman|Joe Henr. Wehlman dto Schult zu Ahsen|Mar. Cath. Hötting dta Ceveling|||Leg.|0.48 0.022 1.00 0.115
+DAT_KB016-062-13|62|58|23tia 9bris|1795-11-23|Angela Elisb.|w||||Wilhelmina|Becker|Joe Henr. Söman|Mar. Elisb. Dalhaus|||Illegitima|0.48 0.116 1.00 0.198
+DAT_KB016-062-14|62|58|27ma 9bris|1795-11-27|Joes Adolph|m|Adolph|Compall||An. Elisb.|Brinkman|Joe Theod. Compall|An. Elisb. Rothman dta Cerdenkemper?||Pate2|Leg.|0.48 0.199 1.00 0.28
+DAT_KB016-062-15|62|58|28va 9bris|1795-11-28|An. Mar. Sibilla|w|Henr.|Winterberg dti Luthe||An. Mar.|Fischer|Jacobo Fischer|Mar. Sibil. Groge dta Luthe|||Leg.|0.48 0.281 1.00 0.367
+DAT_KB016-062-16|62|58|20ma Xbris|1795-12-20|Mar. Christ. Franca|w|Franc|Röhe||Angla|Spikerhof|Joe Gutzloe?|Mar. Christina Franca Steinhof dta Sohlschroder||Pate1|Leg.|0.48 0.368 1.00 0.447
+DAT_KB016-062-17|62|58|21ma Xbris|1795-12-21|Mar. Clara|w|Bernd Henr.|Brauckman||Elisb.|Balster dta Rehr|Joe Theod. Wigerester dto Rehr|Clara Muskoff dta Brauckman|||Leg.|0.48 0.448 1.00 0.525
+DAT_KB016-062-18|62|58|24ta Xbris|1795-12-24|Joes Henr.|m|Henr.|Böker||Elsb.|Winterberg|Henr. Winterberg dto Luthe|An. Marg. Brinkman dta Cerdenkemper?||Pate2|Leg.|0.48 0.526 1.00 0.601
+DAT_KB016-062-19|62|58|25ta Xbris|1795-12-25|Mar. Berndna|w|Philip.|Lobeck||Angla|Hülsman|Joe Henr. Böker|An. Cath. Lobeck dta Casman|||Leg.|0.48 0.602 1.00 0.67
+DAT_KB016-062-20|62|58|29na Xbris|1795-12-29|Joes Pet. Jos.|m|Franc.|Kinderman||Mar. Elisb.|Haverkamp|Joe Pet. Bathe|An. Elisb. Dreischhoff? dta Haverkamp||Pate2|Leg.|0.48 0.671 1.00 0.749
+DAT_KB016-062-21|62|58|31ma Xbris|1795-12-31|An. Mar. Angela|w|Jois Adolphi|Breiman||Mar. Gert.|Fiegs|Joe Bernd Becker|An. Mar. Fiegs dta Hillbrand|||Leg.|0.48 0.75 1.00 0.831
