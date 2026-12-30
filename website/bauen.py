@@ -905,11 +905,13 @@ def ds_berufe(ziel):
     berufe_gruppen.csv). Jede Person zählt je Jahrzehnt einmal mit dem dort am häufigsten genannten Beruf."""
     sys.path.insert(0, str(HOR))
     import berufe
-    pj = berufe.personen_je_jahrzehnt(berufe.nennungen())
+    nennungen = berufe.nennungen()
+    pj = berufe.personen_je_jahrzehnt(nennungen)
     zaehl = Counter((r["Jahrzehnt"], r["Geschlecht"], r["Berufsfeld"], r["Beruf"]) for r in pj)
     schreib(ziel / "berufe.csv", ["Ort", "Jahrzehnt", "Geschlecht", "Berufsfeld", "Beruf", "Personen"],
             [["Horneburg", *k, n] for k, n in sorted(zaehl.items())])
     print(f"Berufe: {len(pj)} Person-Jahrzehnte, davon Frauen {sum(1 for r in pj if r['Geschlecht'] == 'w')}")
+    return nennungen
 
 
 def ds_entscheidungen(ziel):
@@ -1439,7 +1441,7 @@ def ortsnetz_ausgeben(ziel, namen, stamm, ort, personen, familien, *, taufen, he
                           {feste_id[pid]: p for pid, p in personen.items()}, stamm)
 
 
-def belegte_jahre(geburt, eintraege):
+def eigene_jahre(geburt, eintraege):
     """Nur eigene Ereignisse begrenzen die Lebenszeit. Ein Begräbnis kann im Folgejahr liegen."""
     jahre = set()
     todesjahre = set()
@@ -1450,6 +1452,11 @@ def belegte_jahre(geburt, eintraege):
         (todesjahre if art == "Tod" else jahre).add(jahr)
     if len(todesjahre) == 1 and (not jahre or max(jahre) <= min(todesjahre)):
         jahre.update(todesjahre)
+    return jahre
+
+
+def belegte_jahre(geburt, eintraege):
+    jahre = eigene_jahre(geburt, eintraege)
     return [min(jahre), max(jahre)] if jahre else None
 
 
@@ -1480,6 +1487,38 @@ def zeitungsbelege(eigene_quellen):
         raise ValueError(f"Fehlende Zeitungsfunde: {', '.join(zuordnungen)}")
     return {pid: sorted(nach_link.values(), key=lambda b: (b["datum"], b["titel"], b["seite"]))
             for pid, nach_link in belege.items()}
+
+
+def horneburg_gedcom(quellen):
+    # Der GEDCOM-Export trennt die eigene auswärtige Taufe von Erwähnungen
+    # als Elternteil. Offene Zuordnungsvorschläge bleiben unberücksichtigt.
+    eigene_taufen = defaultdict(list)
+    ged_namen = defaultdict(list)
+    taufe = False
+    texte = defaultdict(list)
+    pid = None
+    fortsetzung = False
+    for zeile in (HOR / "horneburg_ofb.ged").read_text(encoding="utf-8-sig").splitlines():
+        if zeile.startswith("0 "):
+            pid = zeile.split("@")[1] if zeile.endswith("@ INDI") else None
+            taufe = False
+        if pid and zeile.startswith("1 "):
+            taufe = zeile == "1 CHR"
+        if pid and zeile.startswith("1 NAME "):
+            ged_namen[pid].append(zeile[7:].replace("/", "").strip())
+        if pid and taufe and zeile.startswith("3 NOTE "):
+            treffer = re.search(r"\(ID ([^()]+)\)$", zeile)
+            if treffer and treffer[1] in quellen:
+                eigene_taufen[pid].append(treffer[1])
+        if pid and zeile.startswith("1 NOTE Identifizierung: "):
+            texte[pid].append(zeile.removeprefix("1 NOTE Identifizierung: "))
+            fortsetzung = True
+        elif fortsetzung and zeile.startswith("2 CONC "):
+            texte[pid][-1] += zeile[7:]
+        else:
+            fortsetzung = False
+
+    return eigene_taufen, ged_namen, texte
 
 
 def personenbelege(ziel, lebensdaten, wikitree):
@@ -1519,33 +1558,7 @@ def personenbelege(ziel, lebensdaten, wikitree):
     for r in lies(DAT / "taufen_datteln.csv"):
         quellen.setdefault(r["ID"], dict(art="Taufe", ort="Datteln", datum=r["Datum_ISO"], link=r["Link"]))
 
-    # Der GEDCOM-Export trennt die eigene auswärtige Taufe von Erwähnungen
-    # als Elternteil. Offene Zuordnungsvorschläge bleiben unberücksichtigt.
-    eigene_taufen = defaultdict(list)
-    ged_namen = defaultdict(list)
-    taufe = False
-    texte = defaultdict(list)
-    pid = None
-    fortsetzung = False
-    for zeile in (HOR / "horneburg_ofb.ged").read_text(encoding="utf-8-sig").splitlines():
-        if zeile.startswith("0 "):
-            pid = zeile.split("@")[1] if zeile.endswith("@ INDI") else None
-            taufe = False
-        if pid and zeile.startswith("1 "):
-            taufe = zeile == "1 CHR"
-        if pid and zeile.startswith("1 NAME "):
-            ged_namen[pid].append(zeile[7:].replace("/", "").strip())
-        if pid and taufe and zeile.startswith("3 NOTE "):
-            treffer = re.search(r"\(ID ([^()]+)\)$", zeile)
-            if treffer and treffer[1] in quellen:
-                eigene_taufen[pid].append(treffer[1])
-        if pid and zeile.startswith("1 NOTE Identifizierung: "):
-            texte[pid].append(zeile.removeprefix("1 NOTE Identifizierung: "))
-            fortsetzung = True
-        elif fortsetzung and zeile.startswith("2 CONC "):
-            texte[pid][-1] += zeile[7:]
-        else:
-            fortsetzung = False
+    eigene_taufen, ged_namen, texte = horneburg_gedcom(quellen)
 
     personen = {p["PID"]: p for p in lies(HOR / "ofb_personen.csv")}
     familien = {f["FID"]: f for f in lies(HOR / "ofb_familien.csv")}
@@ -1781,6 +1794,15 @@ def versionieren(ziel):
         seite.write_text(s, encoding="utf-8")
 
 
+def ds_zeitmaschine(ziel, ereignisse, berufsnennungen):
+    import zeitmaschine
+
+    zeitmaschine.bauen(ziel, ereignisse, berufsnennungen, hor=HOR, dat=DAT, lies=lies, hor_ofb=hor_ofb, jahreszahl=jahr,
+                       rollen_ids=rollen_ids, netz_lebensdaten=netz_lebensdaten,
+                       eigene_jahre=eigene_jahre, horneburg_gedcom=horneburg_gedcom,
+                       zeitungsbelege=zeitungsbelege)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ziel", type=Path, default=WEB / "_site")
@@ -1807,7 +1829,7 @@ def main():
     ds_heiratsalter(daten)
     ds_todesursachen(daten)
     ds_mutter_kind(daten)
-    ds_berufe(daten)
+    berufsnennungen = ds_berufe(daten)
     ds_entscheidungen(daten)
     ds_quellen_zeit(daten, ds_quellen(daten))
     wikitree = ds_wikitree(daten)
@@ -1822,6 +1844,7 @@ def main():
         ahsen_pids=ahsen_pids,
         aktiv_kreis=aktiv,
     )
+    ds_zeitmaschine(daten, erg["Horneburg"], berufsnennungen)
     katalog = {}
     if not a.ohne_netz:
         stamm = {}

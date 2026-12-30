@@ -16,6 +16,7 @@
 <script src="js/personenbelege.js"></script>
 <link rel="stylesheet" href="css/ansicht.css">
 <link rel="stylesheet" href="css/entdecken.css">
+<link rel="stylesheet" href="css/zeitmaschine.css">
 </head>
 <body>
 <main id="dash-root">
@@ -103,6 +104,7 @@ button.qz-name:hover, button.qz-name:focus-visible { text-decoration: underline;
     </div>
     <nav id="bereiche" aria-label="Hauptnavigation">
       <a data-seite="uebersicht">Übersicht</a>
+      <a data-seite="zeitmaschine" hidden>Zeitmaschine</a>
       <a data-seite="netz">Familiennetz</a>
       <a data-seite="ortsstammbaeume">Ortsstammbäume</a>
       <a data-seite="namen">Namen</a>
@@ -141,6 +143,10 @@ window.ofbZeige = () => {
       <p class="ent-untertitel">Ein Einstieg für alle Daten: nach Personen, Familiennamen, Jahren, Berufen, Todesursachen, Orten oder Auswertungen suchen – oder direkt über eine Geschichte aus dem Bestand starten.</p>
     </div>
     <div class="ent-suche-box" data-draw="entdecken" data-source="entdecken"></div>
+  </section>
+
+  <section class="ofb-card" id="zeitmaschine" hidden>
+    <div data-draw="zeitmaschine" data-source="zeitmaschine"></div>
   </section>
 
   <section class="ofb-card" id="jahre">
@@ -3221,6 +3227,7 @@ fetch('daten/stand.json').then((r) => r.json()).then((s) => {
 <script src="js/wikitree.js"></script>
 <script src="js/ortsstammbaeume.js"></script>
 <script src="js/entdecken.js"></script>
+<script src="js/zeitmaschine.js"></script>
 <script src="js/navigation.js"></script>
 </body>
 </html>

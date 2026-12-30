@@ -22,6 +22,9 @@
 
   // Themen-Verzeichnis für direkte Navigation über die Suche
   const THEMEN = [
+    {titel: 'Zeitmaschine', bereich: 'zeitmaschine', orte: ['Horneburg'],
+      stichworte: 'zeitreise jahr jahreschronik dorf menschen altersgruppen zeitgleich',
+      beschreibung: 'Ein Jahr in Horneburg mit Personen, Familienereignissen und Originalquellen erkunden.'},
     {titel: 'Familiennetz', bereich: 'netz', orte: ['Horneburg', 'Datteln', 'Ahsen', 'Oer', 'Kreis'],
       stichworte: 'familiennetz netzwerk verwandtschaft verbindung stammbaum vorfahren nachfahren graph',
       beschreibung: 'Interaktives Verwandtschaftsnetz mit Vorfahren-, Nachfahren- und Verbindungssuche.'},
@@ -207,8 +210,10 @@
           }
         }
       }
-      if (lokal.gesamt > 0 || kreis.gesamt > 0 || aktiveQuellen.length > 0) {
+      const zeitmaschine = aktuellerOrt === 'Horneburg' && !istJahrzehnt && lokal.treffer > 0;
+      if (zeitmaschine || lokal.gesamt > 0 || kreis.gesamt > 0 || aktiveQuellen.length > 0) {
         ergebnis.jahrInfo = {
+          zeitmaschine,
           titel: istJahrzehnt ? von + 'er Jahre (' + von + '–' + bis + ')' : 'Jahr ' + basis,
           von, bis, istJahrzehnt, lokal, kreis, aktiveQuellen: aktiveQuellen.slice(0, 10),
         };
@@ -411,8 +416,9 @@
       karte.append(kopf);
 
       const kennzahlen = el('div', '', 'ent-kennzahlen');
-      const kDaten = ji.lokal.gesamt > 0 ? ji.lokal : ji.kreis;
-      const kOrtHinweis = ji.lokal.gesamt > 0 ? '' : ' (Kreis)';
+      const lokal = ji.zeitmaschine || ji.lokal.gesamt > 0;
+      const kDaten = lokal ? ji.lokal : ji.kreis;
+      const kOrtHinweis = lokal ? '' : ' (Kreis)';
       for (const [label, wert] of [
         ['Taufen' + kOrtHinweis, kDaten.taufen],
         ['Heiraten' + kOrtHinweis, kDaten.heiraten],
@@ -439,7 +445,10 @@
       }
 
       const akt = el('div', '', 'ent-aktionen');
-      akt.append(linkMitSchliessen('Zeitverlauf öffnen', '#' + ergebnis.aktuellerOrt, 'ent-primaer'));
+      if (ji.zeitmaschine) {
+        akt.append(linkMitSchliessen('Jahr in der Zeitmaschine öffnen', '#Horneburg/zeitmaschine/' + ji.von, 'ent-primaer'));
+      }
+      akt.append(linkMitSchliessen('Zeitverlauf öffnen', '#' + ergebnis.aktuellerOrt, ji.zeitmaschine ? '' : 'ent-primaer'));
       akt.append(linkMitSchliessen('Quellen & Bücher', '#' + ergebnis.aktuellerOrt + '/quellen'));
       if (ergebnis.aktuellerOrt !== 'Kreis') {
         const krBtn = el('button', 'Im Kreis Recklinghausen ansehen');
@@ -725,7 +734,9 @@
       eingabe.focus();
       aktualisieren();
     });
-    personenListener.push(() => { if (eingabe.value.trim()) aktualisieren(); });
+    personenListener.push(() => {
+      if (eingabe.value.trim() && (!overlay || !ergebnisEl.hidden)) aktualisieren();
+    });
 
     return {aktualisieren, setzen: q => { eingabe.value = q; aktualisieren(); }};
   }
@@ -738,7 +749,7 @@
   if (kopfEingabe && kopfClear && kopfPanel) {
     kopfSteuerung = suchsteuerung(kopfEingabe, kopfClear, kopfPanel, {overlay: true});
     dash.draw('kopfsuche', () => {
-      if (kopfEingabe.value.trim()) kopfSteuerung.aktualisieren();
+      if (!kopfPanel.hidden && kopfEingabe.value.trim()) kopfSteuerung.aktualisieren();
     });
     document.addEventListener('click', ev => {
       if (!ev.target.closest('.kopf-suche-wrap')) kopfPanel.hidden = true;

@@ -1,0 +1,193 @@
+#zeitmaschine {
+  --zm-akzent: light-dark(#14615a, #82d5c7);
+  --zm-hervor: color-mix(in srgb, var(--zm-akzent) 12%, var(--color-panel));
+}
+
+#zeitmaschine [data-draw] { min-width: 0; }
+#zeitmaschine h2, #zeitmaschine h3 { margin: 0; }
+#zeitmaschine h3 { font-family: var(--font-anthropic-serif); font-size: 1.45rem; }
+#zeitmaschine button, #zeitmaschine input, #zeitmaschine select { font: inherit; }
+#zeitmaschine :where(button, input:not([type=checkbox], [type=range]), select) {
+  color: inherit;
+  background: var(--color-panel);
+  border: 1px solid var(--cds-border);
+  border-radius: var(--cds-radius);
+}
+#zeitmaschine button { cursor: pointer; }
+#zeitmaschine button:disabled { opacity: .48; cursor: default; }
+#zeitmaschine :is(button, a, input, select, summary):focus-visible {
+  outline: 2px solid var(--zm-akzent);
+  outline-offset: 3px;
+}
+
+.zm-kopf {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  align-items: end;
+  gap: 1rem 2rem;
+  padding: clamp(.85rem, 2vw, 1.5rem);
+  border: 1px solid var(--color-border-line);
+  border-radius: .8rem;
+  background: linear-gradient(125deg, var(--zm-hervor), var(--color-panel) 75%);
+}
+.zm-jahreskopf h2 { font-size: clamp(1rem, 2.4vw, 1.45rem); }
+.zm-jahr {
+  display: block;
+  font: normal clamp(3rem, 8vw, 5.25rem)/1 var(--font-anthropic-serif);
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--zm-akzent);
+}
+.zm-transport { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+.zm-transport :is(button, input) { min-height: 2.4rem; padding: .25rem .55rem; }
+.zm-transport label { margin-inline-start: auto; display: flex; gap: .4rem; align-items: center; }
+.zm-transport input { width: 5.7rem; }
+#zm-regler { display: block; width: 100%; margin: .85rem 0 .1rem; accent-color: var(--zm-akzent); }
+.zm-grenzen { display: flex; justify-content: space-between; font-size: .82rem; color: var(--color-fg-muted); }
+.zm-status { padding: .5rem 0; color: var(--color-fg-muted); }
+.zm-status:has(+ .zm-spalten:not([hidden])) { position: absolute; }
+.zm-spalten[aria-busy=true] { visibility: hidden; }
+#zeitmaschine [data-z=summen] { display: flex; gap: .8rem; }
+#zeitmaschine [data-z=summen] span { flex: 1; font-size: .82rem; line-height: 1.25; }
+#zeitmaschine [data-z=summen] b { display: block; font-size: 1.35rem; color: var(--tinte); margin-bottom: .15rem; }
+#zeitmaschine .zm-transport [data-z=abspielen] { color: var(--color-panel); background: var(--zm-akzent); border-color: var(--zm-akzent); min-width: 6rem; }
+#zeitmaschine .zm-sprung { color: var(--akzent); padding: 0; border: 0; text-decoration: underline; }
+.zm-sprung:not(:focus-visible) { position: absolute; clip-path: inset(50%); }
+
+.zm-spalten {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  margin: 1.4rem 0;
+}
+.zm-spalten > section { min-width: 0; }
+.zm-leise { color: var(--color-fg-muted); font-size: .87rem; margin: .55rem 0; }
+.zm-filter { display: flex; flex-wrap: wrap; align-items: end; gap: .6rem 1rem; font-size: .9rem; }
+.zm-filter fieldset { margin: 0; padding: 0; min-width: 0; border: 0; }
+.zm-filter legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.zm-filter fieldset label { display: flex; align-items: center; gap: .35rem; }
+.zm-filter select { display: block; min-height: 2.1rem; padding: .15rem .4rem; }
+.zm-filter input[type=checkbox] { accent-color: var(--zm-akzent); }
+
+.zm-gruppen { position: relative; border: 1px solid var(--color-border-line); border-radius: .6rem; padding: 0 .55rem; }
+.zm-altersgruppe {
+  display: grid;
+  grid-template-columns: 7rem 1fr;
+  gap: .4rem;
+  padding: .45rem .2rem;
+  align-items: start;
+}
+.zm-altersgruppe + .zm-altersgruppe { border-top: 1px solid var(--color-border-line); }
+.zm-alter { font-size: .8rem; font-variant-numeric: tabular-nums; color: var(--color-fg-muted); }
+.zm-punktraster { display: grid; grid-template-columns: repeat(auto-fill, minmax(18px, 1fr)); gap: 2px; }
+#zeitmaschine .zm-punkt {
+  --zm-punktfarbe: light-dark(hsl(var(--zm-ton, 200) 55% 40%), hsl(var(--zm-ton, 200) 70% 69%));
+  place-self: start;
+  display: inline-block;
+  position: relative;
+  padding: 0;
+  width: 18px;
+  height: 18px;
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+}
+.zm-punkt::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: 2px solid var(--zm-punktfarbe);
+  border-radius: 50%;
+}
+.zm-punkt[data-art=direkt]::after { background: var(--zm-punktfarbe); }
+.zm-punkt[data-art=erwaehnt]::after { border-style: dashed; }
+#zeitmaschine .zm-punkt:is(:hover, [aria-pressed=true]) {
+  outline: 2px solid var(--zm-akzent);
+  outline-offset: 0;
+  background: var(--zm-hervor);
+}
+#zeitmaschine .zm-punkt:focus-visible { z-index: 1; }
+#zeitmaschine .zm-punkt.zm-rest { --zm-punktfarbe: var(--color-fg-muted); }
+#zeitmaschine .zm-legende { place-self: center; flex: 0 0 18px; }
+
+.zm-suche { display: block; margin-top: 1rem; font-size: .9rem; }
+.zm-suche input { width: 100%; padding: .45rem .6rem; margin-top: .2rem; }
+.zm-kurzliste, .zm-chronik { list-style: none; padding: 0; margin: .55rem 0; overflow: auto; scrollbar-gutter: stable; }
+.zm-kurzliste { max-height: 18rem; }
+.zm-chronik { max-height: 35rem; }
+.zm-kurzliste li, .zm-chronik li { padding: .5rem .65rem; border-bottom: 1px solid var(--color-border-line); }
+.zm-kurzliste small, .zm-chronik small, .zm-details small { display: block; color: var(--color-fg-muted); }
+.zm-chronik time {
+  display: block;
+  font-size: .8rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-fg-muted);
+}
+#zeitmaschine :is(.zm-kurzliste, .zm-chronik) button {
+  display: block;
+  font-weight: 600;
+  padding: .15rem 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  text-align: left;
+}
+#zeitmaschine :is(.zm-kurzliste, .zm-chronik) button:hover { text-decoration: underline; }
+#zeitmaschine .zm-kurzliste button[aria-pressed=true] { color: var(--zm-akzent); text-decoration: underline; }
+.zm-chronik li.zm-markiert { background-color: var(--zm-hervor); box-shadow: inset 3px 0 var(--zm-akzent); }
+.zm-chronik a, .zm-details a { font-size: .87rem; overflow-wrap: anywhere; }
+.zm-details { margin-top: .85rem; padding: .6rem .75rem; border: 1px solid var(--color-border-line); border-radius: .6rem; }
+.zm-details ul { padding-inline-start: 1.15rem; }
+.zm-forschung { background: var(--zm-hervor); }
+.zm-forschung details { margin: .35rem 0; }
+
+.zm-personenkarte {
+  margin-top: .75rem;
+  padding: .8rem;
+  border: 1px solid var(--zm-akzent);
+  border-radius: .65rem;
+  background: var(--color-panel);
+}
+.zm-kartenkopf { display: flex; align-items: baseline; gap: .4rem; margin-bottom: .2rem; }
+.zm-kartenkopf strong { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.zm-kartenkopf button { min-width: 2rem; }
+.zm-belegliste { max-height: 16rem; overflow: auto; margin-top: .5rem; overflow-wrap: anywhere; font-size: .9rem; }
+.zm-belegliste h4 { margin: .65rem 0 .2rem; }
+.zm-belegliste .n-quelle { display: flex; flex-wrap: wrap; gap: .2rem .55rem; padding: .4rem 0; border-top: 1px solid var(--color-border-line); }
+.zm-belegliste .n-quelle span { color: var(--color-fg-muted); }
+.zm-personenkarte.gross .zm-belegliste { max-height: 65vh; }
+
+@media (max-width: 680px) {
+  .zm-kopf, .zm-spalten { grid-template-columns: minmax(0, 1fr); }
+  .zm-kopf { gap: .65rem; }
+  .zm-jahreskopf { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+  #dash-root .zm-jahreskopf h2 { font-size: 1rem; }
+  .zm-transport { gap: .3rem; }
+  .zm-transport :is(button, input) { padding: .2rem .38rem; }
+  .zm-transport input { width: 4.7rem; }
+  .zm-transport label { font-size: 0; gap: 0; }
+  #zeitmaschine .zm-transport label input { font-size: 1rem; }
+  .zm-sprung:not(:focus-visible) { position: static; clip-path: none; }
+  #zeitmaschine .zm-sprung { margin: .55rem .8rem 0 0; font-size: .9rem; }
+  .zm-filter { align-items: center; }
+  .zm-filter select { display: inline-block; margin-left: .4rem; }
+  .zm-altersgruppe { grid-template-columns: 5.5rem 1fr; }
+  .zm-punktraster { grid-template-columns: repeat(auto-fill, minmax(21px, 1fr)); }
+  #zeitmaschine .zm-punkt:not(.zm-legende) { width: 21px; height: 21px; }
+  .zm-chronik { max-height: 29rem; }
+}
+@media (max-width: 355px) {
+  #zeitmaschine .zm-transport [data-z=abspielen] { min-width: 0; }
+  .zm-transport { font-size: .85rem; }
+  .zm-transport input { width: 4.1rem; }
+  .zm-transport :is(button, input) { padding-inline: .24rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #zeitmaschine * { scroll-behavior: auto; }
+}
+
+.zm-farblegende { display: flex; flex-wrap: wrap; gap: .25rem .75rem; list-style: none; padding: 0; font-size: .82rem; }
+.zm-farblegende li { display: flex; align-items: center; gap: .2rem; }
+.zm-beteiligte { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .65rem; }
+.zm-beteiligte[hidden] { display: none; }
+#zeitmaschine .zm-chronik .zm-beteiligte button { font-size: .88rem; font-weight: normal; text-decoration: underline; }

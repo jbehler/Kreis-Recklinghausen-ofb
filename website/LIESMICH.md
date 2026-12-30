@@ -10,6 +10,7 @@ website/
     index.html          alle Abschnitte und Zeichenfunktionen
     js/dash.js          lädt die Datensätze (Liste QUELLEN) und ruft die Zeichenfunktionen auf
     js/entdecken.js     globale Sofortsuche und datengetriebene Einstiegsgeschichten
+    js/zeitmaschine.js  Jahreswahl, Personen nach Altersgruppen, Chronik und Forschungshinweise
     impressum.html      Impressum und Datenschutz, verlinkt im Fuß von Übersicht und Personenseite
     weihnachtsbote-2026/  Horneburger Weihnachtsbote 2026, eine fertige Datei, feste Ausgabe mit Stand 25.12.2026 (wird nicht neu berechnet)
     css/basis.css       Farben, Schriften, Hell/Dunkel
@@ -17,6 +18,7 @@ website/
     lib/                d3 v7.9.2 (ISC-Lizenz)
   bauen.py            erzeugt daraus website/_site/ mit daten/*.csv, daten/entdecken.json, familiennetz*.json und bilder/wolke_*.png
   entdecken.py        erzeugt daten/entdecken.json (Einstiegsgeschichten, Berufe, Todesursachen, Querverweis-Orte) und daten/suche_personen_<ort>.json
+  zeitmaschine.py     erzeugt daten/zeitmaschine/index.json und eine JSON-Datei je Kalenderjahr für Horneburg
   quellen_stamm.csv   Bücherliste je Ort (Art, Zeitraum, Stand, Bemerkung, Link) – von Hand gepflegt
   namensgruppen.csv   Familiennamen, die zusätzlich zusammengefasst werden (z. B. Berse/Besse/Berz)
   vornamen_formen.csv lateinische/abgekürzte Vornamen -> eine Form (Henricus -> Heinrich)
@@ -26,6 +28,43 @@ website/
 `website/_site/` wird **nicht** eingecheckt. Bei jedem Push auf `main` baut GitHub Actions (`.github/workflows/website.yml`) die Seite neu und veröffentlicht sie mit GitHub Pages.
 
 **Entdecken & Suchen** – Auf der Übersicht steht ganz oben ein Entdeckungs-Einstieg mit Sofortsuche, Beispiel-Chips und vier aus den aktuellen Daten berechneten Einstiegsgeschichten je Ort bzw. für den Kreis. Zusätzlich ist im Kopf ein kompaktes Schnellsuchfeld (Tastaturkürzel `/`) von allen Unterseiten aus erreichbar. Durchsucht werden gleichzeitig Personen (`daten/suche_personen_<ort>.json`, ohne auswärtige Personen `A…`), Familiennamen einschließlich Schreibvarianten (`nachnamen.csv`), Jahre und Jahrzehnte samt überlieferten Quellen (`jahre.csv`, `quellen_zeit.csv`), Berufe und Todesursachen (Horneburg), Querverweis-Orte (`querverweise.csv`), druckbare Ortsstammbäume und Themenansichten. Die Daten erzeugt `website/entdecken.py` bei jedem Bau (auch mit `--ohne-netz`). Tests: `python3 -m unittest discover -s website -p "test_entdecken.py"`.
+
+### Zeitmaschine für Horneburg
+
+Unter „Zeitmaschine“ öffnet sich das Beispieljahr 1842. Die Eingabe einer Jahreszahl
+in der Suche führt ebenfalls zur passenden Ansicht. Beim Wechsel mit Regler, Eingabefeld,
+Jahresschritten oder Wiedergabe folgt die Adresse dem Jahr, etwa `#Horneburg/zeitmaschine/1842`.
+Ein Punkt öffnet die Personenkarte und hebt die zugehörigen Einträge in der Chronik hervor.
+Ein Klick auf einen Eintrag zeigt die zugeordneten Beteiligten. Die Auswahl der Belegarten
+filtert Punktdiagramm und Namensliste, die Suche unter dem Diagramm nur die Liste.
+
+Jede örtliche OFB-Person erscheint pro Jahr höchstens einmal. Die Zuordnung erfolgt nach
+Quellen-ID und Rolle. Es gilt diese Reihenfolge:
+
+1. **Eigener Beleg** aus Geburt, Taufe, Heirat oder Tod. Bei widersprüchlichen Todesjahren
+   bleibt der Tod als Zeitgrenze unberücksichtigt.
+2. **Zwischen eigenen Belegen** für die Jahre dazwischen. Die Spanne sagt nichts über
+   den Wohnort im gewählten Jahr aus.
+3. **Weitere Erwähnung** etwa als Elternteil in einem Taufeintrag. Diese Gruppe ist
+   anfangs ausgeblendet. Aufgebote und Begräbnisse allein begründen keine Lebensspanne.
+
+Das Alter ist die Differenz der Kalenderjahre. Ohne belegtes Geburtsjahr bleibt es offen.
+Die Punktzahlen hängen von Erfassung und Verknüpfungen ab und sind keine Einwohnerzahlen.
+Die Farbwahl hebt die häufigsten Familiennamen oder eindeutig zugeordneten Berufsfelder
+der sichtbaren Personen hervor. Berufsnennungen beziehen sich auf das Quellenjahr.
+
+Die Chronik übernimmt die Ereignisse aus der Jahresstatistik mit derselben Behandlung
+von Doppelbelegen. Sie unterscheidet Aufgebot und Trauung sowie Begräbnis und Tod.
+Die Bücherliste berücksichtigt zusätzlich zu den Laufzeiten die tatsächlich vertretenen
+Signaturen. Zeitungen erscheinen nach Erscheinungsdatum mit Verweis zur jeweiligen Seite.
+Die Forschungshinweise zeigen fehlende Verknüpfungen und zählen offene Vorschläge einmal
+je betroffenem Jahr. Entscheidungen bleiben im bisherigen Forschungsablauf.
+
+`ds_zeitmaschine()` erzeugt die Jahresdateien bei jedem Bau, auch mit `--ohne-netz`.
+Die Personenkarten und weiterführenden Personenseiten benötigen den vollständigen Bau.
+Tests mit `python -m unittest discover -s website -p "test_zeitmaschine.py"`.
+
+### Weitere Ansichten
 
 **Ereignisse im Zeitverlauf** – Die Zahlen über dem Diagramm schalten die Linien (Wunsch Jörg 12/2026): Sind alle sichtbar,
 zeigt ein Klick nur diese Ereignisart, die anderen Zahlen werden grau. Ein Klick auf eine graue Zahl blendet ihre Linie wieder ein,

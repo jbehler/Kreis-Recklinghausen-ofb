@@ -401,5 +401,8 @@ body:has(.wortvoll) { overflow: hidden; }
 @media (max-width: 740px) {
   #bereiche { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 0 6px; }
   #bereiche a { justify-content: center; }
+  #bereiche:has([data-seite="zeitmaschine"]:not([hidden])) {
+    display: flex; justify-content: center; column-gap: 16px;
+  }
   #netz [data-n=tafel] { padding: 7px; font-size: 12px; }
 }
