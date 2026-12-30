@@ -1,0 +1,21 @@
+DAT_KB016-033-01|33||24ta Martij|1788-03-24|Anna Mar. Cath. Elisb.|w|Bernardi|Breiman||Gert.|Winkelman|Henr. Winkelman|Elisb. Plumpe|||Leg.; Randname Breiman|0.00 0.024 0.52 0.119
+DAT_KB016-033-02|33||30ma Martij|1788-03-30|Joes Henr.|m|Theod.|Bilke||Elisb.|Winterberg|Henr. Winterberg|Anna Natrop dta Schulte Bockum|||Leg.; Randname Bilke|0.00 0.12 0.52 0.203
+DAT_KB016-033-03|33||30ma Martij|1788-03-30|Joes Wilh.|m|Jois Theod.|Hülsman||Mar. Cath.|Rüping|Joe Wilh. Hülsman|Anna Mar. Rüping|||Leg.; Randname Hülsman|0.00 0.204 0.52 0.286
+DAT_KB016-033-04|33||31ma Martij|1788-03-31|Franc. Wilh.|m|Jois Wilh.|Sinderen||Mar. Cath.|Engells|Henr. Wilh. Witte|Mar. Sib. Franc. Jos. Witte|||Leg.; Randname Sinderen; roter Strich|0.00 0.287 0.52 0.374
+DAT_KB016-033-05|33||5ta Apl.|1788-04-05|Mar. Anna Gert.|w|Georg.|Hollöchter|dti Leineman|Angela|Rosenbaum|Joe Henr. Bockman|Gert. Rosenbaum|||Leg.; Randname Hollöchter|0.00 0.375 0.52 0.482
+DAT_KB016-033-06|33||6ta Apl.|1788-04-06|Joes Philippus|m|Jois Henr.|Sontag|dti Wilms|Gert.|Kötter dta Hülshof|Joe Philip. Kötter|Mar. Sib. Isfelstein|||Leg.; Randname Sontag|0.00 0.483 0.52 0.573
+DAT_KB016-033-07|33||7ma Apl.|1788-04-07|Anna Mar. Elisb.|w|Jois Philip.|Siman||Mar. Cath.|Hoddenkamp|Joe Hermano Siman dto Rensman|Anna Mar. Elisb. Hoddenkamp|||Leg.; Randname Siman|0.00 0.575 0.52 0.675
+DAT_KB016-033-08|33||9na Apl.|1788-04-09|Joanna Mar. Elisb. Jos.|w|Jois Henr.|Quinkenstein|alias Degeman|Angela|Welems|Joe Henr. Berbach?|Anna Mar. Welems||Pate1|Leg.; Alias über der Zeile; Randvermerk Degeman alias Quinkenstein|0.00 0.676 0.52 0.772
+DAT_KB016-033-09|33||10ma Apl.|1788-04-10|Anna Mar. Marg.|w|Gerardi|Immenkamp||Elisb.|Ofer|Joe Wilh. Böcker|Anna Mar. Schlüter dta Müller|||Leg.; Randname Immenkamp|0.00 0.773 0.52 0.858
+DAT_KB016-033-10|33||11ma Apli|1788-04-11|Joes Henr.|m|Jois Henr.|Osterman||Anna Mar. Gert.|Rieren?|Joe Henr. Koch|Anna Mar. Elisb. Hofman||Mutter_Nachname|Leg.; Randname Osterman|0.00 0.858 0.52 0.939
+DAT_KB016-033-11|33|29|11ma Apl.|1788-04-11|Anna Cath. Elisb.|w|Jois Melchioris|Frides||Anna Elis.|Sandhoven|Wilh. Sandhof|Elisb. Isfelstein|||Leg.; Randname Frides|0.48 0.024 1.00 0.115
+DAT_KB016-033-12|33|29|19na Apl.|1788-04-19|Joes Henr.|m|Michaelis|Möcklinghof||Mar. Sibil.|Meerman|Joe Henr. Geisman|Mar. Sibil. Halderman|||Leg.; Randname Möcklinghof|0.48 0.117 1.00 0.204
+DAT_KB016-033-13|33|29|20ma Apl.|1788-04-20|Joes Henr.|m|Jois Henr.|Gützloe||Anna Mar.|Bergman|Joe Henr. Brinkman|Anna Mar. Cath. Gützloe dta Cornelisen|||Leg.; Randname Gützloe|0.48 0.205 1.00 0.289
+DAT_KB016-033-14|33|29|30ma Apl.|1788-04-30|Mar. Christ. Jos.|w|Jois Wilh.|Witte||Anna Gert.|Stronberg|Dno Vincent. Jos. Gützloe|Christina Elisb. Suelman? dta Gützloe||Pate2|Leg.; Randname Witte|0.48 0.29 1.00 0.40
+DAT_KB016-033-15|33|29|1ma Maj.|1788-05-01|Joes Henr.|m|Jois Henr.|König||Anna Gert.|Hesen dta Wenner|Joe Henr. König|Anna Gert. Wenner dta Hesen|||Leg.; Randname König|0.48 0.401 1.00 0.468
+DAT_KB016-033-16|33|29|3tia Maji|1788-05-03|Franc. Wilh.|m|Wilh.|Hembrock||Mar. Cath.|Stöcker|Franc. Carlo Ellrop?|Anna Cath. Nethövel||Pate1|Leg.; Randname Hembrock|0.48 0.469 1.00 0.555
+DAT_KB016-033-17|33|29|5ta Maji|1788-05-05|Anna Marg.|w|Henr.|Storck||Anna Gert.|Borck|Henr. Borck|Anna Marg. Göttken dta Storck|||Leg.; Randname Storck|0.48 0.556 1.00 0.623
+DAT_KB016-033-18|33|29|6ta Maji|1788-05-06|Bern. Franc.|m|Franc.|Rohe||Angel.|Spickerhof|Bernardo Rensman|Cath. Spickerhof|||Leg.; Randname Rohe|0.48 0.623 1.00 0.711
+DAT_KB016-033-19|33|29|13tia Maji|1788-05-13|Anna Mar. Elis.|w|Jois Theod.|Börgers||Mar. Elis.|Heidkamp|Joe Henr. Börgers|Mar. Elis. Mersman dta Schlathöller?||Pate2|Leg.; Randname Börgers|0.48 0.711 1.00 0.785
+DAT_KB016-033-20|33|29|15va Maji|1788-05-15|Joes Herm. Franc.|m|Jois Henr.|Rüping|dti Ofer|Anna Mar.|Ofer|Herm. Altenbrinck|Anna Mar. Olen dta Ofer|||Leg.; Randname Rüping; Wort nach dem Nachnamen der Mutter gestrichen|0.48 0.785 1.00 0.859
+DAT_KB016-033-21|33|29|18va Maji|1788-05-18|Joes Bern.|m||||Anna Mar.|Benterbusch|Joe Bern. Benterbusch|Anna Cath. Fridman? dta Netthövel||Pate2|illeg.; Strich am Rand|0.48 0.859 1.00 0.945
