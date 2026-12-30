@@ -49,6 +49,12 @@ KB006;050;48;Notiz;1704-02-02;"Vater „Joes Bernardus“ Dunckewinckel? [[DAT_K
 KB006;051;48a;Notiz;1704-02-17;Vater Wilhelmus Winber [[DAT_KB006-051-01]] – vgl. Winpeler/Vrnipelers 1696–1700 (in früheren *_sonstiges), Name endet hier deutlich auf -ber, kein Peler
 KB006;051;49;Notiz;1704-03-09;Mutter Elisabeth zur Hove [[DAT_KB006-051-09]] – im-Hove-Spur, in querverweise.csv
 KB006;051;49;Notiz;1704-03;Abschrift AS001 (Bild 185) für Bild 051 durchgehend verglichen, Abweichungen in der Bemerkung
+KB011;1;;Archivvermerk;13.7.39;Datteln St. Amandus. Dieses Kirchenbuch nr. 11 von 130 Blättern enthält Taufen 1753–1775. Der Diözesanarchivar Dr. Börsting? (Datum_ISO=1939-07-13, Unsicher=Bemerkung, Ausschnitt=0.00 0.185 0.52 0.457)
+KB011;1;;Leerseite;;Rechte Seite ohne Einträge. (Ausschnitt=0.48 0.015 1.00 0.975)
+KB011;2;;Leerseite;;Linke Seite ohne Einträge. (Ausschnitt=0.00 0.015 0.49 0.975)
+KB011;8;13;Gestrichener Taufeintrag;6ta 9bris;Gestrichen: baptizatus joes Ernestus Henricus legitimus Theodori gödde, levabant Ernestus Klemet? et. Darunter neu eingetragen, siehe [[DAT_KB011-008-08]]. Abschrift AS005 Bild 005 enthält nur den gültigen Eintrag (Datum_ISO=1753-11-06, Unsicher=Bemerkung, Ausschnitt=0.48 0.038 1.00 0.14)
+KB011;9;14;Jahresabschluss;89;89 Taufen, Bestand KB011 für 1753 mit 89 Taufeinträgen abgeglichen (Datum_ISO=1753, Ausschnitt=0.00 0.871 0.52 0.911)
+KB011;9;;Nummernprüfung;;KB011 Bild 009 S. 15: Zwischen den sichtbaren Randnummern 4 und 8 stehen drei Taufen (20., 22. und 24. Januar 1754). Ihre Randnummern sind im Falz nicht sicher lesbar. Alle drei Einträge sind erfasst.
 KB012;1;;Titelblatt;;Datteln St. Amandus, Dieses Kirchenbuch nr. 12 von 77 Blättern enthält Taufen 1775-1784, Der Diözesanarchivar Dr. Börsting 13.7.39 (Datum_ISO=1775, Ausschnitt=0.00 0.15 1.00 0.45)
 KB012;8;7;Jahresabschluss;;Vermerk unter 1775: „gebohren [gestrichen] 90“, darunter Jahresüberschrift „1776.“ (Datum_ISO=1775, Ausschnitt=0.48 0.245 1.00 0.36)
 KB012;17;16;Jahresabschluss;;Vermerk unter 1776: „gebohren 79“, darunter Jahresüberschrift „1777.“ (Datum_ISO=1776, Ausschnitt=0.48 0.515 1.00 0.625)
