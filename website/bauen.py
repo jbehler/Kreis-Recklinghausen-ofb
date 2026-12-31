@@ -1276,9 +1276,10 @@ def familiennetz_datteln(ziel, namen, stamm):
     heiraten = {h["ID"]: h for h in lies(DAT / "heiraten_datteln.csv")} if (DAT / "heiraten_datteln.csv").exists() else {}
     tote = {s["ID"]: s for s in lies(DAT / "sterbefaelle_datteln.csv")} if (DAT / "sterbefaelle_datteln.csv").exists() else {}
     links = {i: z["Link"] for q in (taufen, heiraten, tote) for i, z in q.items()}
-    if (DAT / "taufen_datteln_alle.csv").exists():
-        for z in lies(DAT / "taufen_datteln_alle.csv"):
-            links.setdefault(z["ID"], z["Link"])
+    for datei in ("taufen_datteln_alle.csv", "heiraten_datteln_alle.csv"):
+        if (DAT / datei).exists():
+            for z in lies(DAT / datei):
+                links.setdefault(z["ID"], z["Link"])
     for datei, quelle in (("taufen", taufen), ("heiraten", heiraten), ("sterbefaelle", tote)):
         dub = DAT / f"{datei}_datteln_dubletten.csv"
         if dub.exists():
